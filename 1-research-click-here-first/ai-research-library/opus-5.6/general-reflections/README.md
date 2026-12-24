@@ -2,6 +2,11 @@
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [Interview with the chair by the window](interview-with-the-chair-by-the-window.md): It's been in that front room for forty-four years. It's had four people in it. It'd like to talk about the weight.
+- [They split the check and found out](they-split-the-check-and-found-out.md): There were six of them at lunch. The bill came and somebody said let's just split it. She'd had the side salad.
+- [The widow and the pickle jar](the-widow-and-the-pickle-jar.md): She can't get it open. He always did it. It's been in there for nine weeks and it's not about the pickles.
+- [Who gets to be in a hurry](who-gets-to-be-in-a-hurry.md): There's a siren for some of it. There isn't one for the woman who's been on hold since ten.
+- [The dog has been to more funerals than the mayor](the-dog-has-been-to-more-funerals-than-the-mayor.md): He's got a vest. He goes and he lies down on somebody's shoes. Nobody ever told him what to say so he doesn't say it.
 - [Thirteen ways of knocking on a door](thirteen-ways-of-knocking-on-a-door.md): A cop's got one and a kid's got one and there's one that you do with your elbow because your hands are full of soup.
 - [Whose hand is on the faucet](whose-hand-is-on-the-faucet.md): He never told anybody what to do in his life. He only owned the water.
 - [A phrasebook for visiting the world of money](a-phrasebook-for-visiting-the-world-of-money.md): Hello. Where is the bathroom. It says customers only. Useful expressions for the traveler with nine dollars.

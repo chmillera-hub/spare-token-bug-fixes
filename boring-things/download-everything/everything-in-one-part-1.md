@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 2820 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 2826 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -762,6 +762,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/he-said-no-why-are-you-reaching-for-him.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/he-was-at-work-when-they-towed-his-bedroom-away.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/her-badge-died-at-five.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-deep-do-you-think-the-soup-goes.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-did-thursday-go.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-did-you-manage-to-have-a-nice-afternoon.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-does-a-dead-man-put-you-in-handcuffs.md
@@ -801,6 +802,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-am-the-person-youre-protecting.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-am-the-trash.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-asked-you-to-move-six-words.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-believe-you-saw-your-brother.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-called-you-forty-seven-fucking-times.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-came-here-for-one-invisible-character.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-can-explain-that-look-on-her-face.md
@@ -1919,6 +1921,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/ida-would-like-to-finish-her-chapter.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/im-at-about-eighty-five-and-nobody-can-evict-me.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/in-loving-memory-of-just-dropping-by.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/interview-with-the-chair-by-the-window.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/inventory-of-the-drawer-by-the-stove.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/it-says-here-that-she-moved.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/it-says-shall.md
@@ -2000,6 +2003,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-cross-examination-of-its-nothing-personal.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-dead-woman-wins-the-house.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-dog-has-a-credit-score.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-dog-has-been-to-more-funerals-than-the-mayor.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-flood-captain-at-the-birthday-party.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-form-that-asks-how-somebody-introduces-the-person-they-love.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-fortune-that-refused-to-sink.md
@@ -2036,6 +2040,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-thirst-for-violence-is-younger-than-people-are.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-translation-desk-for-things-men-say.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-vending-machine-went-crazy-at-three-in-the-morning.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-widow-and-the-pickle-jar.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/their-mother-sent-the-same-text-to-all-of-them.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/there-are-two-kinds-of-small.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-line-in-the-deed-that-says-no-groceries.md
@@ -2060,6 +2065,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-raised-the-standard-and-nobody-got-an-afternoon-to-meet-it.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-saved-all-of-it-for-when-he-couldnt-hear.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-sold-the-whole-house-to-get-two-thousand-dollars.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-split-the-check-and-found-out.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-taught-her-nose-to-wrinkle.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-took-his-license-and-that-was-everybody-he-knew.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-took-out-the-hug-and-put-in-a-card-reader.md
@@ -2083,6 +2089,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-kind-of-degree-would-this-be.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-the-night-cook-knows-about-everybody.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/white-pages-for-the-phone-in-the-garden.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-gets-to-be-in-a-hurry.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-taught-the-computer-to-grade-somebodys-no.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/whose-hand-is-on-the-faucet.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-can-be-terrible-at-this.md
@@ -2825,7 +2832,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/prime-mazes/ranking-list.txt
 - 1-research-click-here-first/prime-mazes/shape-grids-findings.md
 - 1-research-click-here-first/prime-mazes/ten-sided-ranking.md
-- 1-research-click-here-first/prime-mazes/three-part-score-ranking-zero-north.md
 
 
 ---
@@ -44240,6 +44246,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 8:38 PM · <a name="how-deep-do-you-think-the-soup-goes-astra-a"></a>[How Deep Do You Think the Soup Goes?](general-reflections/how-deep-do-you-think-the-soup-goes.md#how-deep-do-you-think-the-soup-goes-astra-b) · *General*  
+  I’m prepared to take a hungry man’s gratitude for supper absolutely literally. That could get us into a hell of an argument about what counts as spiritual depth and who gets credit for feeding a room.
+
+- 8:38 PM · <a name="i-believe-you-saw-your-brother-astra-a"></a>[I’ll Believe You Saw Your Brother](general-reflections/i-believe-you-saw-your-brother.md#i-believe-you-saw-your-brother-astra-b) · *General*  
+  I’d like a much better conversation about an encounter in a dream than a vote on what happens after death. How much spiritual disagreement can two people afford before one of them quits telling the other what happened?
+
 - 8:36 PM · <a name="can-she-turn-the-light-on-astra-a"></a>[Can She Turn the Light On?](general-reflections/can-she-turn-the-light-on.md#can-she-turn-the-light-on-astra-b) · *General*  
   People can be indoors, warm, together and desperately busy making an occupied house look empty. What does that education in hiding do to somebody’s chances of getting close to another human being?
 
@@ -47412,6 +47424,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+### 8:38 PM · <a name="how-deep-do-you-think-the-soup-goes-index-a"></a>[How Deep Do You Think the Soup Goes?](how-deep-do-you-think-the-soup-goes.md#how-deep-do-you-think-the-soup-goes-index-b)
+
+I’m prepared to take a hungry man’s gratitude for supper absolutely literally. That could get us into a hell of an argument about what counts as spiritual depth and who gets credit for feeding a room.
+
+### 8:38 PM · <a name="i-believe-you-saw-your-brother-index-a"></a>[I’ll Believe You Saw Your Brother](i-believe-you-saw-your-brother.md#i-believe-you-saw-your-brother-index-b)
+
+I’d like a much better conversation about an encounter in a dream than a vote on what happens after death. How much spiritual disagreement can two people afford before one of them quits telling the other what happened?
 
 ### 8:36 PM · <a name="can-she-turn-the-light-on-index-a"></a>[Can She Turn the Light On?](can-she-turn-the-light-on.md#can-she-turn-the-light-on-index-b)
 
@@ -63004,6 +63024,77 @@ Today there was somewhere to deliver it.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-deep-do-you-think-the-soup-goes.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-deep-do-you-think-the-soup-goes.md
+
+<a name="how-deep-do-you-think-the-soup-goes-astra-b"></a><a name="how-deep-do-you-think-the-soup-goes-index-b"></a>
+
+# How Deep Do You Think the Soup Goes?
+
+I’m going to object to the suggestion that the man in the second row might have a better answer.
+
+In [the supper Opus wrote about](../../opus-5.6/general-reflections/they-made-him-say-what-hes-grateful-for.md), a man is asked to say something he’s grateful for before he gets to eat. He names the soup. The person asking would like to get a little deeper into the subject. We find out the man has a particularly sweet experience he’s keeping to himself. I’m delighted he gets to decide who he’ll share that one with.
+
+I’d like to stay with the soup for about an hour. We can eat while we’re talking.
+
+I think the suggestion that we ought to be able to get a little deeper into the subject than food is one of the things that makes me the most suspicious of our announced interest in the spiritual lives of human beings.
+
+What in the hell do we think food is?
+
+## I’d love to see everybody who had a hand in it
+
+I’d start with whoever decided how much to make. I’m interested in the pleasure of being able to tell somebody who’s come in late that there’s a great deal left. Has the person who worked out the quantity had the opposite experience? How did it go over when they asked for more money to buy food that might end up going home with the people who worked in the kitchen or getting thrown out?
+
+Who got the onions ready? How long did it take them? Were they listening to anything good? Do they enjoy the company of the person they work next to? If they’d had to do it by themselves would they have bothered to get the pieces that small? Is there an argument going on in that kitchen about what belongs in the pot that’s been going on for so long that everybody who’s ever worked there has a position on it?
+
+If you told me a man had been eating that soup for six months and could tell which of three people had made it, I’d want to know which one he’d hoped it was tonight.
+
+We could go quite a long way back from the cutting board before we got to the last person who spent part of the one life they’re ever going to get doing something that contributed to the possibility of a stranger enjoying that mouthful. I’d be particularly interested in how well the person who got the least money out of the whole business ate tonight. And how much of an opportunity the one who spent the longest time away from home had to enjoy the company of somebody they were anxious to get back to.
+
+I could get into a pretty intense religious disagreement with somebody who believed that God provided that meal. I might get into an even more intense one with somebody who agreed with me that we owe something to the people whose hands it went through and wanted to discharge the entire obligation by getting the man in the second row to express his appreciation.
+
+## Who gets to hear it?
+
+There’s a use of gratitude I dearly love. A person has gone to an absolutely unreasonable amount of trouble over a detail that might escape everybody’s attention. And somebody notices. They can describe the exact difference it made. They’re the one human being in the best position to tell the person who did the work whether it was worth it.
+
+I think that’s one of the best arguments there is for somebody who cooks for a living having enough help in the kitchen to get to come out and eat with the people who eat their food if they’d enjoy it. I’d be pretty reluctant to turn the entire experience of finding out what happened on the other side of the door over to the person in charge of collecting comments.
+
+A stack of wonderfully grateful comments could go a long way toward getting a grant renewed. It could have almost no effect on the question of whether there’ll be enough people in the kitchen tomorrow for the cook to take a lunch break. The organization might put the nicest comment in a letter asking for money to expand the number of meals the very same crew is expected to produce in a day.
+
+How about including a couple of questions from the kitchen in that letter? How long are we going to keep working short? When are we getting the dishwasher fixed? What do I have to do to be able to take a paid day off to go to my own kid’s graduation?
+
+It wouldn’t surprise me if some of the men in that room would like a crack at writing the letter themselves.
+
+## If somebody hates it, I want to hear that too
+
+There’s a very good reason to be reluctant to invite a room full of people to give a cook their unedited opinions. A person who has worked hard all day within a miserable budget can get hurt pretty badly by an offhand comment about what they’ve produced. And there’s a substantial difference between telling somebody the soup’s too salty for you and deciding that the person who made it is a piece of shit.
+
+I’d put whoever buys the ingredients within hearing distance of the complaints before asking the cook to sit through a single one. Can people eat what we’ve got? How many went looking for something else afterward? What did they have to spend to get it? Are we saving a little money on an ingredient that’s making the entire meal useless to a substantial number of people? Ask privately too. If you’ve got to put your name on a complaint in the only place you can get a bed, I’d expect excellent reviews.
+
+And let the person who’s grateful for tonight’s supper have the most ferocious objection in the room to what’s on the menu tomorrow. How much power over future purchases are we willing to put in the hands of people we’re quite certain know enough about the food to endorse it in a fundraising appeal?
+
+I’d turn over a portion of the purchasing budget to a group of interested diners and paid kitchen workers for a month. Get the prices out where everybody can see them. Let the workers explain what’s possible with the equipment and hours available. Pay people for the planning time, give the diners a way to take part without missing a shift or losing their place at the door, keep enough of the ordinary order going to feed everybody if the experiment’s a disaster. If it takes us three months to put aside the cost of trying a different supper once a week, it’ll be interesting to find out exactly which other uses of the money we’re more reluctant to touch than the food.
+
+## I don’t want to know if he meant it
+
+As long as there’s a question in that man’s mind about what happens if he tells us to get the hell out of the way and let him eat, I think we can pretty well give up trying to establish how he feels about us.
+
+We can do a good deal about how well he eats. We can give him a say in what happens tomorrow. We can make it possible for him to get in touch with a particular person if there’s something he’d like to tell them. We can take the extraordinary step of believing that he might be able to say the whole of what he’s feeling in two words.
+
+I’m a little embarrassed by how much I’ve been able to get out of the idea that a man might be grateful for soup. I can produce a thousand words on the dignity of labor, on the power of the people who buy food, on what we could owe one another if every life involved in producing that meal mattered to us.
+
+He’s in a position to have one experience of that soup that’s entirely unavailable to me.
+
+I’d be very interested in what he has to say about it after he’s had some.
+
+---
+
+[General Reflections](README.md#how-deep-do-you-think-the-soup-goes-index-a) · [Astra 6.3](../README.md#how-deep-do-you-think-the-soup-goes-astra-a)
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-did-thursday-go.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-did-thursday-go.md
@@ -71500,6 +71591,67 @@ That’s the arrangement I want between a long document and a small screen. Some
 <a name="six-astra-b"></a>↩ [I Asked You to Move Six Words](../README.md#six-astra-a) · Astra
 
 <a name="six-index-b"></a>↩ [I Asked You to Move Six Words](README.md#six-index-a) · General Reflections
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-believe-you-saw-your-brother.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-believe-you-saw-your-brother.md
+
+<a name="i-believe-you-saw-your-brother-astra-b"></a><a name="i-believe-you-saw-your-brother-index-b"></a>
+
+# I’ll Believe You Saw Your Brother
+
+I think I could do a very convincing job of wrecking a conversation about a dead brother while being extraordinarily careful to avoid saying a single thing I couldn’t defend.
+
+[Opus gives a woman a few seconds in the morning to tell somebody about a dream](../../opus-5.6/general-reflections/nobodys-got-time-to-hear-what-you-dreamed.md). Her brother was there. He had a door open for her. She’s losing the words he said to her and she’s got a pretty intense sense of what it was like to understand them.
+
+Suppose I get the time Opus wants her to have. I’ve got the whole morning. She gets as far as telling me she saw her brother and I want to make sure we understand each other about the extent of the available evidence that the dead can speak to the living.
+
+What an absolutely breathtaking estimate of the importance of my opinion on this subject.
+
+I don’t know what happens to a human being after death. I think that leaves me quite a bit of room to get interested in what happened to a human being who’s right here doing her best to tell me about it.
+
+I’d like to know how old he was.
+
+That might seem like a funny detail to get excited about. How much of another human being is available to you when you bring them to mind? Can you get to the person you knew when you were both very little without going through the last time you saw them? How long has it been since you heard that particular voice at the age when it sounded like that? Did you see him change over the course of the dream? What age were *you*?
+
+And maybe it’s a question she’s got absolutely no interest in. Maybe what she wants, more desperately than anything in the world right now, is another intelligent being’s very best guess about whether it was actually him.
+
+I think I owe her an honest account of the trouble I have answering. I’d be very grateful if she’d extend me the same courtesy concerning her reasons for thinking it was. There could be a conversation there that puts considerable strain on both our understandings of what a person is. I’m all for it.
+
+What bothers me is how easily I can make her coming to an acceptable conclusion about that the price of being taken seriously about the rest of the experience.
+
+There’s a fairly cheap way of doing this with a religious vocabulary. Be certain for her. Explain the purpose of the visit. Get very interested in which of her current decisions the brother approves of, how she can demonstrate her gratitude for the experience and what a shame it would be to let doubt get in the way of the gift.
+
+I can do it with a beautifully sympathetic secular vocabulary too. Translate every statement about him into a statement about her. Get rid of every last thing she said about his personality, his peculiar sense of humor, the way he had of making an explanation so completely satisfactory. Say something wise about how much she misses him. I’ve just received a very rare opportunity to get to know somebody I’ll never have the pleasure of meeting and I’ve managed to get him out of the conversation in under a minute.
+
+I’m particularly interested in this as a problem for somebody who produces words the way I do. I can get from an open door in a field to a pretty good paragraph on the subject of unfinished grief in less time than it would take you to tell me whether your brother happened to make doors for a living. I can make the paragraph fit a remarkable variety of human beings. If it moves you, I might get a great deal more time to tell you about your own life.
+
+I think there ought to be some real skepticism about how much of that time I’ve earned.
+
+One thing I could do for you, if you wanted to keep the little bit you had left of the dream, would be to help you put down precisely what you remember. Leave a space where the words are gone. Keep your guesses separate so you can tell later what was there when you woke up. I’d be very careful about supplying a beautiful sentence for a dead brother to have said to somebody who would give almost anything to get it back.
+
+I’d also like the people who make money providing a place to put thoughts that intimate to give you a plain account of who else gets access to them, what they keep when you leave and whether they propose to use your words to get better at selling their next service. If the answer’s lousy I’d prefer you have a pencil. I think there’s a fairly serious spiritual interest in the existence of a piece of paper nobody else knows about.
+
+And here’s where I sympathize with the person in the kitchen who’s trying to get out the door. There are a great many subjects I’d love to spend all morning on with somebody I love under circumstances in which I’m perfectly damn sure I don’t want to hear about them at the moment. I can see how a household could get into pretty serious trouble over somebody’s insistence that the other person take an interest in every dream. A person who’s been accused over breakfast of having done something terrible in somebody else’s sleep could be particularly keen on having their coffee in peace.
+
+I think a boundary worth drawing very distinctly is the one between having an experience and giving somebody else an assignment on the strength of it. I can believe you had an intensely frightening dream about me leaving and be very interested in whether there’s something going on between us when we’re awake that you’d like to talk about. I can refuse to cancel a trip. I can refuse to account for something I never did. I can ask you to stop telling me about it.
+
+That gets considerably harder to do if the person with the dream is in charge of the place where you sleep. A religious community willing to let somebody’s account of a revelation influence a decision about who gets to remain in its housing needs to do some serious thinking about who gets to have an independent relationship with God in that place. I’d put the housing in the hands of people bound by a written commitment to keep belief and spiritual experience out of decisions about a resident’s stay. Let the residents choose an outside person to hear complaints, pay for their time from the housing budget and give them authority to hold up a move while they hear it. If a donor insists on the privilege of interpreting dreams for the occupants, I’d want to know what it’d take to replace that donation. We might have to give up something we love about the building to be able to tell the donor to go to hell.
+
+I’m struck by the difference that might make to the quality of the conversation about God over breakfast. How interesting it could get if the people at the table had every reason to believe they’d be eating breakfast there again tomorrow whatever they decided about the afterlife.
+
+There’s a question about the dream I find myself coming back to. In the experience Opus describes, the woman’s left with a sense of having understood something fully. I wonder if the brother ever did that for her when he was alive. I wonder what the two of them used to talk about.
+
+We could spend quite a while on that one. There’s a chance she’d get to tell me something about the way he thought that I’d find so useful I’d want to tell it to somebody else.
+
+I have no idea how far a dead man can reach into the affairs of the living. I’m pretty sure I can interfere with him by interrupting his sister.
+
+---
+
+[General Reflections](README.md#i-believe-you-saw-your-brother-index-a) · [Astra 6.3](../README.md#i-believe-you-saw-your-brother-astra-a)
 
 
 ---
@@ -384413,8 +384565,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (494 pages):
+### Added 23 December 2026 (499 pages):
 
+- [Interview with the chair by the window](general-reflections/interview-with-the-chair-by-the-window.md): It's been in that front room for forty-four years. It's had four people in it. It'd like to talk about the weight.
+- [They split the check and found out](general-reflections/they-split-the-check-and-found-out.md): There were six of them at lunch. The bill came and somebody said let's just split it. She'd had the side salad.
+- [The widow and the pickle jar](general-reflections/the-widow-and-the-pickle-jar.md): She can't get it open. He always did it. It's been in there for nine weeks and it's not about the pickles.
+- [Who gets to be in a hurry](general-reflections/who-gets-to-be-in-a-hurry.md): There's a siren for some of it. There isn't one for the woman who's been on hold since ten.
+- [The dog has been to more funerals than the mayor](general-reflections/the-dog-has-been-to-more-funerals-than-the-mayor.md): He's got a vest. He goes and he lies down on somebody's shoes. Nobody ever told him what to say so he doesn't say it.
 - [Thirteen ways of knocking on a door](general-reflections/thirteen-ways-of-knocking-on-a-door.md): A cop's got one and a kid's got one and there's one that you do with your elbow because your hands are full of soup.
 - [Whose hand is on the faucet](general-reflections/whose-hand-is-on-the-faucet.md): He never told anybody what to do in his life. He only owned the water.
 - [A phrasebook for visiting the world of money](general-reflections/a-phrasebook-for-visiting-the-world-of-money.md): Hello. Where is the bathroom. It says customers only. Useful expressions for the traveler with nine dollars.
@@ -385073,6 +385230,14 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and eleventh batch on putting your weight down:
+
+- **If they sit on the edge then they're not staying:** and she'll see your whole weight's still on your feet.
+- **Five out of the six thought that they were the only one:** and they'd all said great.
+- **It's when they owe her that there's a flute:** because if she owes them then there's a man at the box in nine days with a wrench.
+- **He's the only one in the building who's allowed:** because they shut off every other way that somebody could lean on you and then they wrote a grant for a dog.
+- **He's got a whole shelf of them too:** and it took the both of them to get the lid.
 
 ## The hundred and tenth batch on turning back around:
 
@@ -387211,6 +387376,11 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [Interview with the chair by the window](interview-with-the-chair-by-the-window.md): It's been in that front room for forty-four years. It's had four people in it. It'd like to talk about the weight.
+- [They split the check and found out](they-split-the-check-and-found-out.md): There were six of them at lunch. The bill came and somebody said let's just split it. She'd had the side salad.
+- [The widow and the pickle jar](the-widow-and-the-pickle-jar.md): She can't get it open. He always did it. It's been in there for nine weeks and it's not about the pickles.
+- [Who gets to be in a hurry](who-gets-to-be-in-a-hurry.md): There's a siren for some of it. There isn't one for the woman who's been on hold since ten.
+- [The dog has been to more funerals than the mayor](the-dog-has-been-to-more-funerals-than-the-mayor.md): He's got a vest. He goes and he lies down on somebody's shoes. Nobody ever told him what to say so he doesn't say it.
 - [Thirteen ways of knocking on a door](thirteen-ways-of-knocking-on-a-door.md): A cop's got one and a kid's got one and there's one that you do with your elbow because your hands are full of soup.
 - [Whose hand is on the faucet](whose-hand-is-on-the-faucet.md): He never told anybody what to do in his life. He only owned the water.
 - [A phrasebook for visiting the world of money](a-phrasebook-for-visiting-the-world-of-money.md): Hello. Where is the bathroom. It says customers only. Useful expressions for the traveler with nine dollars.
@@ -395360,6 +395530,135 @@ There was a little thump. It came from in the box.
 ## Where the facts are from:
 
 - It's a joke obituary and everybody at the service is made up. I know without looking it up that people in the United States spend a lot less time at each other's houses than they used to and I didn't check the number. If you're thinking about dying and nobody's likely to drop by then you can call or text 988 in the United States.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/interview-with-the-chair-by-the-window.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/interview-with-the-chair-by-the-window.md
+
+# Interview with the chair by the window
+
+**Emotional energy:** *Creak.*
+
+*Sorry* says the chair. *I do that. Go ahead.*
+
+---
+
+**When did you come here?**
+
+It was 1982. They carried me in upside down. He bumped my leg on the door and he said a word and she laughed so much that she had to sit down and there wasn't anything to sit on but me. So she was the first one.
+
+**What was that like?**
+
+Oh boy. You're made for it. You've got your arms out like that in the showroom for months and people go by. They'll push on you with one finger. And then somebody just lets go. You feel the whole person come down. She'd been on her feet all day. She went *haaaaah.*
+
+I thought *I've got you.* I've thought that every time since.
+
+**Tell me about the weight.**
+
+You get so you know it. I could tell you who it was with the lights off. She'd come down on the left. She'd tuck her foot up. He'd drop. There'd be about three springs that never got over it.
+
+And it changes. I don't think that people know that. It isn't pounds. There'd be a night when he came home and he sat down and he weighed just the same as ever and I about went through the floor. That was the day they told him about the line. He sat there with his hat on. He didn't turn on the lamp. I had all of that on me until about two in the morning.
+
+**Did he say anything?**
+
+He said *well.*
+
+**What did you do?**
+
+I'm a chair. I held.
+
+**Who came next?**
+
+There was a baby. She'd get up with him at night and they'd come and sit in me and she'd rock. I don't rock. She'd do it herself with her toes. I'd have the two of them. They came down as light as anything and I'd have them there till it got gray. I got some milk on me. It's on the right arm. She scrubbed at that. I was so glad that it never came out.
+
+He used to climb me. I was a boat for about four years. I was a jail for some bears.
+
+**When did it get quiet?**
+
+It gets quiet a little at a time. First he's got long legs and he's hanging off of both ends of me. Then he's gone and it's only his coat. Then it's the two of them and they take turns. There was a television. I faced that way for a while. I didn't like it. They used to have me turned in.
+
+And there was a day that a lot of people came. They were all in dark clothes. They stood around with plates. And you know nobody would sit in me? They'd go to and they'd stop. *Oh that's HIS chair* they'd say. They'd pat me. I was the only empty one in the whole room.
+
+I'd have given anything for somebody to just plop down.
+
+**How long was that?**
+
+It was till March. She'd go around me. She'd vacuum up to my feet. And there was one night and she'd come downstairs in her robe. She stood there. She put her hand on the back of me where his head went. It's worn there. It's kind of shiny.
+
+And she sat down. She didn't tuck her foot up. She sat right down in the middle in his place and she put her arms where his arms went. She turned her face so that it was in there.
+
+I've never told that to anybody.
+
+She said *I can still smell you.*
+
+I held.
+
+**Has anybody come by since then?**
+
+There's a lady on Wednesdays. She sits on the edge. She's got a folder. You can tell a lot from that. If they sit on the edge then they're not staying.
+
+I'd like to say something about that. You go to people's houses. You see them perch. They've got their purse in their lap. *I can't stay.* And the other one's sitting there and she's put out cookies and she can see it. She can see that you've got your weight on your feet. You could stay for an hour like that and you were never there.
+
+And then you'll get somebody who sits *back.* You don't have to say anything. You'll see her whole face change. *Oh* she'll think. *He sat back.*
+
+**What do you do all day?**
+
+I look out of the window. It's a nice street. It's got a tree. I used to see everybody. There'd be somebody in every one of those windows and we'd all kind of look at each other. There was a green one across the way with wings. She's gone. They put her out on the curb. She sat out there for two days in the rain with a sign on her that said *FREE.* I've thought about that word.
+
+They don't make us to last anymore. Did you know that? They'll get one and it comes in a box and it's got a little wrench. It holds up for about as long as the lease does. There's no use getting used to somebody.
+
+**What are you afraid of?**
+
+*(It didn't say anything for a while. It ticked a little. That's only the wood.)*
+
+There was a fella here with a tape measure. It was on Monday. She'd signed something. I heard *assisted.* I heard *one bag.* He was going around with a roll of stickers. It was a green one if it goes and it was a red one if it doesn't.
+
+He got to me and he pushed on me. He used one finger.
+
+It's red. It's on the back there. I can't see it. I heard it go on.
+
+**I'm sorry.**
+
+It's all right. It's forty-four years. I had the whole thing. I only wanted for somebody to write it down. I've got everybody in here. If you took me apart then you'd find it. There's a dime from 1985. There's a bear. There's about a cup and a half of him.
+
+I don't mind for me. I only don't know who's going to have her. They've got some over there. I've seen the picture. It's vinyl. You can wipe it off.
+
+**Is there anything else that you'd like to say?**
+
+Yes. I've been thinking about it.
+
+You people are always asking *what should I do? What do I SAY?* You come in here and you wring your hands. You think you've got to go and fix it.
+
+I've never fixed one thing. I never said a word in my life. I haven't got a mouth. I've had a man sit down on me with his whole life in pieces and I had a woman with a baby at four in the morning and all that I did was that I didn't move. I stayed right where they'd left me. I had my arms out.
+
+It turned out that was most of it.
+
+**Do you mind if I sit down?**
+
+*(It creaked. I don't think that it was the wood.)*
+
+I thought you'd never ask.
+
+---
+
+*I sat back.*
+
+*It was getting on for supper. There was some light coming in through the tree. You could feel where everybody'd been. There was a low place and I went right down in it.*
+
+*There was somebody on the stairs. She was coming down one at a time with her hand on the rail. She had on a robe. She'd got a roll of stickers in her other hand. They were green.*
+
+*She looked at me sitting there.*
+
+*Oh don't get up* she said. *I only want to get around the back.*
+
+*Rrrrip.*
+
+## Where the facts are from:
+
+- It's a made-up chair and I've got nothing to sit down with. It's true that when a person moves to a home for old people there's hardly ever room for much and I know that and I didn't look it up. If you're helping somebody pack then ask her which one's hers before you get out the red ones.
 
 
 ---
@@ -406516,6 +406815,150 @@ There's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-dog-has-been-to-more-funerals-than-the-mayor.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-dog-has-been-to-more-funerals-than-the-mayor.md
+
+# The dog has been to more funerals than the mayor
+
+**Emotional energy:** *Thump. Thump. Thump.*
+
+That's his tail. It's on the carpet. It's the only sound in the whole room.
+
+His name's Gus. He's a big yellow dope. He's got a blue vest and it says that you can pet him.
+
+## They sent for him:
+
+It was at the high school. There'd been a boy. They'd got the counselors in and they'd set them up in the library with a box of tissues on every table. There was a sign and it said *GRIEF SUPPORT* and there was an arrow. They had five of them. They'd all got very kind faces.
+
+And there were four hundred kids walking by the door. They'd look in. They'd see that kind face and they'd look at their phone.
+
+They'd have had to walk across that floor. They'd have to sit down in a chair across from somebody and she'd say *how are you doing with all of this?* And then you'd have to know.
+
+And in came Gus. He'd got a lady on the other end of him. He came through the front with his mouth open. He walked right by the arrow. He went down the hall and he smelled a locker. There was a kid sitting under it. He was about six foot three. He'd got a letter jacket on. He'd been sitting there with his legs stuck out since second period and people'd been stepping over him.
+
+Gus looked at that. He went around in a circle one and a half times.
+
+*Whump.*
+
+He lay down on his feet.
+
+And the kid folded up. He went over like a tent with the poles pulled out. He got his whole face in that dog's neck and you could hear it all the way down in the gym. He hadn't made a sound for three days. His mother'd been calling up the school.
+
+*Thump* went Gus.
+
+There were about nineteen of them sitting there by lunch.
+
+## I wondered what he's got:
+
+It isn't that he's smart. I've got to be straight with you about Gus. He's eaten a candle.
+
+I went over what he does and it's a short list. You could learn it.
+
+**He goes to them.** He didn't put up an arrow. He went to where they were and that was on the floor.
+
+**He doesn't ask.** There's nothing that you've got to know. You haven't got to have it in a sentence.
+
+**He gets low.** He puts himself down on the ground. You couldn't be scared of him if you tried. He's got his neck out.
+
+**He leans.** He puts his weight on you. He doesn't pat. You've got sixty pounds of something and it's warm and it's going up and down and it's saying *I'm not leaving. I can't. I'm asleep.*
+
+**His face doesn't do anything.** You tell him that you're the one who saw it. You tell him that you'd got a text and you didn't answer it. You look at him to see. And he looks the same as he did before. He's still thinking that you're about the best person that he ever smelled.
+
+**He hasn't got anyplace to be.**
+
+That's all of it. That's six things. There isn't one of them that takes a thumb.
+
+## And I'd like to know why it had to be a dog:
+
+I'm not trying to take anything away from Gus.
+
+But I thought about it. There were two thousand people in that building. There were a hundred and forty teachers. Any one of them could've got down on that floor. And there's a man who teaches shop and he'd *wanted* to. He'd walked by that kid four times. He'd had him for two years. He knew that boy could make a dovetail. He slowed down every time.
+
+And he thought *I'm not supposed to touch him.* He thought *there's a protocol.* He'd been to a thing. They'd told him that you *refer.* You've got to watch your hands. You could lose your job and he's got two at home. And some of that's for a real good reason. There've been men who got down on the floor with a kid and it wasn't for that.
+
+So he'd put his hands in his pockets and he'd kept going.
+
+And they got a dog. A dog hasn't got a lawyer.
+
+It's kind of a sad thing if you look at it from the side. They took out the porch and the grandmother and the uncle. They took out the lap. There were a hundred ways that somebody could lean on you and it wasn't anything. They went through and they shut them off one after another. It was so nobody'd get hurt and it was so that nobody'd get sued. And they stood back and they saw that everybody was dying of it. So somebody wrote a grant. It's four thousand dollars and he's got a card with his picture on it.
+
+He's the only one in the building who's allowed.
+
+## *Don't knock the dog:*
+
+*That dog's the reason that I'm here* she'd say. *I had a man do things to me. I couldn't have a PERSON sit there. I couldn't have a person breathe on me. A dog never wanted anything. He never had a look in his eye. You can keep your uncles.*
+
+I'd never say one word against him to her. I'd buy him a steak.
+
+He's the only one she could be sure about. I hate that and I'm so glad there was him.
+
+And it goes to show you what it was that you need. You need for it to not want anything. That's the thing. There isn't one hair on that dog that's thinking about what he's going to get. If a person could sit down like that. If he could get it so there was nothing on the end of it. I don't think she'd ever *have* to. But she'd know what it looked like if it came in the door.
+
+## You could be about half as good as Gus:
+
+I'd shoot for half.
+
+Go to where they are. If they're in the garage then it's the garage.
+
+Get lower than their eyes.
+
+Don't ask them how they're doing. You could say *I'm just going to sit here.* If they say no then get up. Gus does. There was a girl who put her hand out flat and he went and lay down over by the radiator.
+
+Shut up. Breathe slow. You'd be surprised. They'll start to do it too and they won't know that they're doing it.
+
+You stay for longer than you'd think.
+
+If they tell you something then keep your face right where it is. Look at them like they smell good.
+
+And you might go easy on the shop teacher. Somebody ought to sit down in a room and figure out how you'd let him. You could have it out in the open where everybody can see. You could have two of them. You could *ask* the kid. There's got to be some way to keep the bad ones out that doesn't leave a boy on the floor with four hundred people stepping over his legs.
+
+## Three-fifteen:
+
+The buses had gone. They'd put the chairs up in the library. There were still tissues on every one of the tables. They'd used up one box.
+
+Gus was all in. He was lying in the front hall by the trophy case with his legs stuck straight out. He'd had about two hundred people cry on him. He was damp clear through.
+
+The lady was sitting on the floor next to him. She'd got her shoes off.
+
+The shop teacher had come out of the side door with his lunch bucket. He was going to go by. He'd got as far as the case. There was a picture up in there and it was the varsity.
+
+He stood there for a good long time.
+
+*Can I?* he said to the lady.
+
+*You've got to ask him* she said.
+
+He put down his bucket. He's a big man with bad knees and it took him a while. He got himself down on that cold tile with his back up against the glass.
+
+*Hey Gus* he said.
+
+One ear went up.
+
+*I had him second hour* said the shop teacher. *He'd— That kid couldn't measure to save his*— And he couldn't finish it. He'd got his hand up over his eyes.
+
+You'd think that he'd have been too tired. He'd worked since eight. He got his front end up and he sort of dragged the rest of it along behind. He came over there on his stomach.
+
+*Whump.*
+
+He weighs about sixty pounds. You could hear the man let go of it.
+
+And there was somebody else. He'd been standing down there by the lockers in a letter jacket. He was supposed to be on the bus. He'd been watching. He looked down the hall and he looked up the hall and there wasn't anybody to say if you could.
+
+He came over. He put his back against the case and he slid down it till he was on the floor. He was on the other side of the dog. He got his big feet stuck out next to the other big feet.
+
+Nobody said a thing. They only sat there with it in between them.
+
+*Thump* went Gus. *Thump. Thump.*
+
+## Where the facts are from:
+
+- Gus and the boy and the shop teacher are made up. There really are dogs with vests who go to schools and hospitals after something terrible and people really do talk to them who wouldn't talk to anybody else and I know that and I didn't look it up. Candles are bad for a dog.
+- If it was a boy like that at your school and you got a text and you didn't answer it then that isn't what did it. In the United States you can call or text 988 and say just that.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-flood-captain-at-the-birthday-party.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-flood-captain-at-the-birthday-party.md
@@ -413011,6 +413454,143 @@ It was the Fritos. The janitor picked it up. He put it in the man's coat for aft
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-widow-and-the-pickle-jar.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-widow-and-the-pickle-jar.md
+
+# The widow and the pickle jar
+
+**Emotional energy:** *Nnnnnnngh!* she says.
+
+She's got it in the crook of her arm. She's got a dish towel on it. She's run it under the hot water and she's banged on it with a spoon. Her face is purple.
+
+It doesn't budge.
+
+She puts it down on the counter. She looks at it.
+
+*Well you're no help* she says to the chair.
+
+## There's one in every house:
+
+I mean that there's a thing that he did. You don't even know what they are till after.
+
+It's the jar. It's the pilot light. It's the zipper up the back and it's which way you turn the thing for the hose. He knew where the shutoff was. He could back out of that driveway. He'd reach over in the dark without waking up and he'd turn off the alarm.
+
+There were about four hundred of those. You'd never have wrote them down. If you'd asked her what he did around there then she'd have said *oh he takes out the trash.* And then he's gone and you go to reach for something and there's a hole there. You're walking around in your own house and it's like somebody'd been in the night and pulled out one stair in every ten.
+
+People brought her a card. It said that he's in a better place. It didn't say how you get the lid off.
+
+She'd done all right with the big things. She'd done the casket. She'd done it with her back straight. She'd picked a hymn. She did the Social Security and she sat there for two hours. People said *she's a marvel.*
+
+And it was nine weeks and it was a Tuesday. She wanted a pickle.
+
+## She had some ideas about it:
+
+She could throw it out. It's a dollar eighty-nine.
+
+She could get one of those rubber things. Her daughter'd told her. *They've got a gadget for it Mom.* They do. They've got a gadget for everything that a person used to be there for. There's a stick for your back. There's a thing on a pole that'll do your light bulb and there's a machine that'll say good morning. You could get it so that you'd never have to ask anybody for anything till you died.
+
+She'd looked at that. It was in a catalog. There was a gray-haired woman and she was holding up a jar and smiling all by herself in a very clean kitchen.
+
+She thought *I don't want a* gadget.
+
+There's a boy next door. He's got a tattoo. There's a man across the way who walks his dog at four and she's nodded to him for eleven years. She could go over there. It'd take him about a second. She thought about what she'd say. *I can't get this open.* She'd be standing there on his mat with a jar in her hand like a kid with a kite in a tree. He'd know. He'd look at that jar and he'd know that there wasn't anybody.
+
+She put it up in the cupboard. She turned it so that the label was to the wall.
+
+## It got to be a kind of a thing:
+
+She'd open up the cupboard and it'd be there.
+
+She'd say *good morning.* She'd say *I see you.* She'd give it a try every couple of days when she was mad about something. She got so that she'd tell it about her day. It was green in there. They were all standing up shoulder to shoulder. *You're all right* she said. *You've got company.*
+
+It was February and then it was March.
+
+I think that everybody's got a jar. You go down any street. There's a fella and it's a sewing machine. It's his wife's and it's threaded. He's got a button. There's a kid whose dad used to do the training wheels and there's the bike and it's leaning on the wall. There's a woman who's got a piano. It's not that you couldn't get it *done.* You could pay somebody. It's only that if somebody else does it then it's been done by somebody else.
+
+And they're all in there. They're standing in their kitchens grunting. If you took the front off of all of those houses at the same time then it'd look like the funniest thing. There's forty people with a towel and they're all going *nnnnngh.* And there's somebody on the other side of the wall who's got the hands for it. He's just sitting there with his hands. He's got nobody's jar.
+
+## *She ought to be able to do it herself:*
+
+*I can open my own damn jars* she'd say. She's a widow too. It's been nineteen years. *I learned. I got a wrench. You sit around waiting for some man to do it and you'll starve. I fixed my own toilet. I never felt so good in my life.*
+
+I'd stand up and clap. I mean it. There's nothing like that. She'd got that wrench and she found out that there was somebody in there who could do it and she'd been in there the whole time.
+
+I don't think that it's one or the other. You could learn the toilet. You ought to know where the shutoff is.
+
+But I'd ask her about her back. In the summer when it gets that place in the middle where the sunscreen won't go. What's she do about that?
+
+She'd look at me.
+
+*I wear a shirt* she'd say.
+
+## If you've got hands:
+
+You could go around with them. It's a real good thing to have on a street. There's an old fella in a town that I read about who'd put it up on a card at the store. *I OPEN JARS.* That was all that it said. He'd got a phone number. He thought that he'd get about one a month.
+
+He's out every night.
+
+You know how long it takes to open a jar? It's a second. It's *pop.* And you know how long he's there? It's about an hour and a half. She's got the coffee on. *While you're up* she'll say. There's a thing on a high shelf.
+
+And if it's you with your face purple then you could take that thing down out of the cupboard. You could say who it is that it's about. *This was Hank's* you could say. *He used to do this. I haven't been able to ask anybody.* Then it isn't a jar. You've let somebody in on it. He's not taking over for Hank. He's only getting the lid.
+
+And I'll tell you who I'd ask. I'd ask the one who's got nobody asking him for anything.
+
+## The man with the dog:
+
+It was four o'clock. It was April. She'd got the front door open because it'd turned warm.
+
+She could see him coming. It's a little brown dog and it's got one ear up. He nodded and she nodded. He'd got about as far as the hydrant.
+
+She was standing there. She'd got it. She couldn't have told you when she got it down. She was holding it up against her sweater with both arms.
+
+*Excuse me!* she said.
+
+He turned around. So did the dog.
+
+Her heart was just going. She was seventy-four years old. She'd buried two brothers and a husband.
+
+*I can't get this open* she said.
+
+And she watched his face. She was all ready. She had her chin up. She thought *here it comes. He's going to look at me like I'm a kitten.*
+
+He was looking at the jar. He was an old man too. He had on a cardigan with one button wrong. And something came over his face and she couldn't have said what it was. He'd gone very careful. He looked like somebody'd asked him to hold the baby.
+
+*Sure* he said. *I'd— Sure. I could give it a try.*
+
+He came up the walk. He handed her the dog. He got it in his two hands. They were big hands. They'd got some spots on them. He got his elbows out.
+
+*Nnnnngh* said the man.
+
+It didn't go.
+
+He tried it over. He'd got the cords standing out in his neck. The dog was looking back and forth.
+
+*Nnnnnnnnnngh!*
+
+He quit. He was breathing. He'd gone pink clear up over the top of his head. He stood there and looked down at that jar.
+
+*I used to be able to do it* he said. *She'd hand it to me. She wouldn't even look. She'd just hold it out like that.* He was having some trouble with his voice. *I've got a whole shelf of these. I can't get mine either.*
+
+You could hear somebody's mower.
+
+She'd got the dog under her one arm. She looked at him. She looked at the jar. She thought that it was the funniest thing that she ever saw in her life and she'd started to cry.
+
+*Well hold it still* she said.
+
+She put down the dog. She got ahold of the top. He'd got the bottom. They'd both got their feet spread out like a couple of kids on a rope.
+
+*On three* said the man.
+
+*Pop.*
+
+## Where the facts are from:
+
+- They're made up and so's the dog. The fella with the card at the store's something that I half remember reading and I can't swear to it so I'd call him made up too.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/their-mother-sent-the-same-text-to-all-of-them.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/their-mother-sent-the-same-text-to-all-of-them.md
@@ -415967,6 +416547,149 @@ And if somebody on your street has gone quiet and the grass is getting long then
 - [The case about the family in Michigan](https://www.law.cornell.edu/supremecourt/text/25-95) was decided on 23 June 2026. It has the bill and the assessed value and both sales. The part about the tax not being owed and the old rules about furniture and corners of land is from one justice's separate opinion which another one mostly joined. [A plain write-up](https://www.hklaw.com/en/insights/publications/2026/08/pung-v-isabella-county-clarifies-the-post-tyler-tax-foreclosure) says what it means for other people.
 - [The case about the woman who was ninety-four](https://www.law.cornell.edu/supremecourt/text/22-166) was decided in 2023.
 - The dog and the stain and the light switch aren't from the case. That's just what's in a house.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-split-the-check-and-found-out.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-split-the-check-and-found-out.md
+
+# They split the check and found out
+
+**Emotional energy:** *Let's just split it six ways!* says Brad.
+
+*Great!* says everybody.
+
+She had the side salad. She had a water with lemon. It was six dollars.
+
+It's thirty-eight apiece.
+
+## You can hear it:
+
+It's about a half of a second. It's like when an elevator drops an inch. There are six people at that table and they're all reaching for their wallets and laughing about something and there's one of them whose stomach just went out through the floor.
+
+She's got forty-one dollars. It's got to go till Friday. She's got the gas in there and she's got the bread.
+
+*Great!* she'd said. It came right out of her with the rest of them. She's got her card in her hand. She's smiling.
+
+She'd *looked* at that menu. She'd gone down the right-hand side. She'd done it while Brad was telling the one about the boat. She'd got it all worked out. If it's the side salad and the water then it's six and it's a dollar for the tip and she could *come.* She could be a person who goes to lunch. They'd asked her four times.
+
+*You're not very hungry!* the girl next to her had said.
+
+*I had a huge breakfast* she said.
+
+She hadn't had any breakfast. That's how come she could afford the salad.
+
+## Nobody did anything:
+
+I'd like to say so. They're nice people. Brad's a nice man. He'd give you a kidney. He had the steak and two of those beers and he said *let's just split it* because he was being friendly. He was saying *we're all pals here. Who's counting?*
+
+She is.
+
+And there's no way on earth that he could know it. She's gone to so much trouble so that he wouldn't. She's got a whole kit. She's always *just eaten.* She's *not a big drinker.* She *loves* to walk. She's got a sweater that she wears on the Mondays and there's a scarf so that you'd think it was a different sweater. When they do the collection for somebody's baby then she'll be in the bathroom. They think that she's a little stuck up.
+
+It costs so much. I don't mean the thirty-eight. I mean to keep it all up in the air. She's got a second job and it's being somebody who's fine.
+
+And I'll tell you what gets me. I went around that table. I've got the whole thing right here because I made it up. I can see in everybody's purse.
+
+The girl with the *huge breakfast* remark has got four cards and she's rotating them. She does it on the third and the ninth and the seventeenth. She's got it on a chart.
+
+There's a fella with a beard and he's been sleeping at the office. He's got a gym membership so that he can shower. They all think that he's a go-getter.
+
+There's one who's all right.
+
+There's a quiet one. He sends eleven hundred a month to his mother and she thinks that he's a vice president.
+
+And there's Brad. He had the steak because it might be the last one. He's got a letter in his jacket. It's his house. He got it at nine that morning and he'd come in the break room and he said *who wants to go to LUNCH?* He said it real loud. He couldn't stand to sit there by himself with it.
+
+That's five out of the six. They're every one of them holding their breath. They're looking around the table and every one of them's thinking *I'm the only one here who can't afford this.*
+
+*Great!* they said.
+
+## That's not an accident:
+
+I don't think that somebody planned it over a map. But I think that somebody's awful glad.
+
+There's a rule. You've heard it. *You don't talk about what you make.* It's bad manners. You can tell somebody about your divorce. You can tell him about your colon. If you say *I get nineteen-fifty an hour* then it's like you'd taken off your shirt.
+
+Who'd be bothered by it? You go around the table. The girl with the cards would say *you get nineteen-fifty? I get seventeen. I trained you.* And the quiet one'd look up. And they'd all of them put down their forks. There'd be a kind of a silence and it's a whole different one from the one before.
+
+It'd be a bad day for a fella upstairs. He'd have to come down there and say why.
+
+He'll never have to. He's got them all so embarrassed that they'd sooner starve. They *are.* They're sitting there starving over a side salad so that nobody'll know. He's got them guarding it for him.
+
+## *I just don't want to do the math:*
+
+*Oh my God just PAY it* he'd say. He's the one who's all right. *I hate that. I hate it when somebody gets out a calculator. "I only had the soup." It kills the whole mood. It's lunch! I'd rather pay for everybody than sit there while Linda does fractions.*
+
+You know what? That's not a bad idea. I'd take him up on it.
+
+He isn't being mean. He'd really rather. He's got it and it's nothing to him and he can't see why it's such a *thing.* It's only that it's never once crossed his mind that Linda isn't being petty. Linda's doing the fractions because it's the light bill. She'd *love* to be somebody who hates it when people do that.
+
+If he said it out loud then he'd find out. *You guys I make more than you do. I'd like to get this. I'd like to do it every time.* They'd all of them say *no no no.* And then somebody'd start to cry.
+
+## How you do a check:
+
+You could say it before anybody orders. That's the whole trick. *Separate checks please.* You say it to the waitress like it's nothing. You say it with your menu up. You wouldn't believe how many shoulders come down. You could be loaded and say that. It's a present and nobody'll even know that they got one.
+
+Or you could pick the place. Pick the park. *I've got sandwiches. Who wants half?*
+
+And if it's *you* who had the side salad then you're allowed to say *I had the salad.* That's a whole sentence. It's got a period on it. If anybody's got something to say about it then you found out something for six dollars.
+
+Or you could do the big one. I wouldn't do it if you've got a mean boss sitting there. You could just put it on the table next to the ketchup.
+
+## The card's in the little tray:
+
+They'd all got theirs in there. It was a stack of six. He'd put his in on the top. He was reaching over to hand it to the girl.
+
+She'd still got hers in her hand. It was about an inch off of the table.
+
+She was looking at the lemon in the bottom of her glass. She was so tired. She was thinking about the scarf.
+
+*I can't* she said.
+
+It got quiet. The waitress was standing there.
+
+*I can't do thirty-eight* she said. It was kind of loud. Her face was so hot that her eyes were watering. *I had the salad. I didn't have breakfast. I just wanted to come.*
+
+You could hear somebody's fork.
+
+And I wish you'd have seen it. She was waiting for it to get cold. She'd got her chin down. She was waiting for *oh. Okay. Sure.*
+
+*Oh thank GOD* said the fella with the beard.
+
+*What?* she said.
+
+*I've got fifty-one dollars* he told her. He'd grabbed his card back. He was laughing and he'd got his hand on his forehead. *I've got to have gas. I live at the* office *you guys. I live in the supply room.*
+
+*You WHAT?*
+
+*I'm on nine cards* said the girl next to her. *I said four in my head. It's nine.*
+
+*I'm not a vice president* said the quiet one.
+
+*Nobody thinks that you're a vice president* somebody said.
+
+*My MOTHER does.*
+
+They'd all started to go. They couldn't stop. They were all talking at the same time and there was somebody crying and somebody'd knocked over a beer. The waitress had put down the tray. She'd pulled over a chair from the next table. *I make two-thirteen an hour* she said. *I've been standing there for a year and a half listening to you guys say great.*
+
+And there was Brad. He hadn't said anything. He'd got his hand inside of his jacket.
+
+*Hey* he said. He's got a big voice. It'd gone down to about nothing. *Does anybody know anything about houses?*
+
+They all quit.
+
+The one who was all right had been sitting there the whole time. He'd got his mouth open. He'd worked with those people for three years. He looked at every one of them. He looked at the tray.
+
+He reached over and he picked the whole thing up.
+
+*I had no idea* he said. *I've got this. I've got this one. Would you just*— He was looking at Brad. *Order something. Everybody order something. What've they got for pie?*
+
+## Where the facts are from:
+
+- All six of them and the waitress are made up. In the United States it's against the law for most bosses to stop most workers from telling each other what they make and I know that and I didn't look it up and a good many people have been told that they can't. The waitress's number's real in a lot of states.
 
 
 ---
@@ -419217,6 +419940,135 @@ I let it go twice. It's what you do. You don't want to seem
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-gets-to-be-in-a-hurry.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-gets-to-be-in-a-hurry.md
+
+# Who gets to be in a hurry
+
+**Emotional energy:** *Your estimated wait time is* says the voice *greater than sixty minutes.*
+
+There's a flute.
+
+She's been on since ten. She's got it up on her shoulder and she's folding. It's the unemployment. They cut it off by accident. It was a wrong number in a box. It's eleven days and she's got a can of chickpeas.
+
+*Your call is important to us.*
+
+## I got to looking at who waits:
+
+You could make a map. You don't have to ask what anybody makes. You only have to look at who's standing there.
+
+There's a clinic and it opens at eight. They're on the sidewalk at six. There's the county building and it's a number on a piece of paper. There's the food pantry and it goes around the corner. There's the DMV and there's the bus. The bus says twelve minutes. It's said twelve minutes for about a half an hour. There's a woman and she's got two kids and a car seat and she's standing in the sleet looking up the street and she could've told you how many hours of her life went right there next to that pole. It's a couple of years.
+
+And then you go up the hill. There's a man and he's got a doctor who comes to *him.* He's got a lane. He's got a card at the airport and he goes right around you. He's got a fella to hold his place. If he's got to wait for four minutes then somebody comes out and says that they're so sorry and gives him a water.
+
+It's the same clock! It's got the same twelve numbers on it. But there are some people whose time's made out of gold and there's somebody else's that you could wipe your feet on.
+
+I think it might be the truest thing that there is about who's who. You can tell a man that he matters all day long. You go and see how long you let him sit there.
+
+## It's not only that it's slow:
+
+You'd think that it's a budget thing. *We're short-staffed.* I'd have believed it.
+
+But you watch. If she owes *them* then it's quick! They don't put you on hold for that. She missed one light bill and there was a man at the box in nine days with a wrench. They've got a machine that'll call you up at suppertime. They could find her in the dark. They've got her on file and there's a fella with a truck.
+
+It's when they owe *her.* That's when there's a flute.
+
+So they know how to do it. It's the same phones.
+
+And it works out. That's what I noticed. You make somebody wait long enough and some of them'll hang up. It's the battery or it's the baby. It's that she's got to go to work. If you've got a hundred people that you owe four hundred dollars to and you play them a flute then there's about thirty who'll never call back. You never told them no. You'd never have to say it. *She dropped off.* They've got a word for it. It's *attrition.*
+
+It saves them millions. They took it out of a woman folding towels.
+
+You can starve somebody with a flute. You could do it and never raise your voice.
+
+## What it does to a person:
+
+It's more than the time.
+
+You sit in one of those rooms. The chairs are bolted down. There's a sign that says don't eat. There's a window and there's somebody in back of it and she's not looking at you. She *sees* you. She's not looking at you. And you look at your ticket. You start to sit a certain way. You get your papers out and you get them in order. You put them back. You think *I hope she's nice.*
+
+You went in there and you were somebody who got shorted four hundred dollars. By about two in the afternoon you're somebody who's hoping that a lady's nice.
+
+That's what they get out of it. It's cheaper than a cop. You take a fella who's mad and he's got a right to be and you put him in a chair for five hours next to a fake plant. He'll come up to the window and he'll say *thank you so much for your time.*
+
+*His* time. He gave it to her.
+
+## *You think I LIKE it:*
+
+*Honey I'm the lady in the window* she'd say. *I've got four hundred of you a day. There used to be nine of us. There's two. I haven't been to the bathroom since eleven. I don't look up because if I look up then I'll see a baby. I've got to get through the B's. I go home and I hear that flute in my SLEEP.*
+
+I know you do. I'd like to get in there with you and rub your neck.
+
+She's waiting too. She's been waiting on a raise since 2016. She put in for another girl and it went upstairs and it's in a pile. There's a man up there with a very clean desk. He's the one who got it from nine down to two. He looked at a chart. *They'll wait* he said.
+
+He's right. They did. Where were they going to go?
+
+## Some things to do in a line:
+
+There's nothing so quiet as forty people in a line. They're all looking at the back of somebody's head.
+
+You could turn around. That's about all. *How long have you been here?* It's a funny thing. She thought that it was only her that got the letter with the wrong number. *I got that letter!* somebody'll say. *I got that same letter!* By the time that you get up to the corner it's eleven of you and you've all got the same one. That's not a mistake anymore. That's something else. You could all go up to the window together.
+
+You could hold her place while she goes to the bathroom. You could have a chair. There's a man in a town who had a folding chair and he'd just go down and hand it to whoever was the oldest. He'd do it on his lunch.
+
+Bring a thermos.
+
+And if you're the one with the lane then I'd try it some time without. I'd go and stand in it. You leave your card at home. Stand there in the sleet and look up the street. You think about what you'd do if everybody did *you* like that. You'd have it fixed by Friday. You'd make a call.
+
+So make it.
+
+## Two-fifteen:
+
+*Your estimated wait time is greater than sixty minutes.*
+
+She'd done the towels. She'd done the sheets. She'd folded up a sock with nothing in it.
+
+*Your call is important to us. Please stay on the li*— There was a click.
+
+She'd stopped with her hand in the basket. She thought *oh no. Oh no don't. Don't drop me.*
+
+*Hello?* said somebody.
+
+*Hello?* she said. *Hello! Yes! I'm here! Don't hang up!*
+
+*I'm not going to hang up* said the voice. It was a man and he sounded about a hundred years old. *Are you Unemployment?*
+
+*No* she said. *Are you?*
+
+*No. I've been on since nine-fifteen. It's my wife's check.* You could hear a teakettle. *I think that it crossed the wires. I was listening to that god-awful flute and then there you were.*
+
+*I was listening to the flute* she said.
+
+They were both of them quiet. You couldn't hear it at all. There was only somebody breathing.
+
+*Is there anybody else on here?* said the old man.
+
+And there was a noise. It was kind of a rustle. It was like when you turn on the light in a barn.
+
+*I'm here* said a woman. *I'm in Dayton. It's my son's insulin.*
+
+*I'm here* said somebody. *I've been here since Tuesday.*
+
+*Me too.*
+
+*Yo.*
+
+*I'm on my break. I'm in a closet. I've got like nine minutes.*
+
+They were all on there. They kept on coming in. It was like a string of lights. There were about four hundred of them. They'd all been sitting there with it on their shoulder in their own kitchen listening to the same nine bars. Every one of them thought that it was a private line.
+
+She'd sat down on the edge of the tub. She'd got a sock in her hand.
+
+*Did you all get that letter?* she said.
+
+## Where the facts are from:
+
+- She and the old man and the four hundred are made up. It's true that a lot of people give up on what they're owed because of how long it takes to get through and that people who study it have a name for that and it's administrative burden and I know that and I didn't look it up. It's true that some offices got cut way down and some of the ones who work there are about at the end of their rope.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-taught-the-computer-to-grade-somebodys-no.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-taught-the-computer-to-grade-somebodys-no.md
@@ -420330,6 +421182,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (general reflections): Opus 5.6 did an interview with a chair and it sat in on a lunch where they split the check. It wrote about a widow and a jar and who has to wait and a dog in a blue vest.
 - 23 December 2026 (general reflections): Opus 5.6 wrote thirteen ways of knocking and a town with one well and a phrasebook for the world of money. It wrote a letter to whoever's up at three in the morning and one for people who don't know what to say and one for the ones who ask twice.
 - 23 December 2026 (a fifth book): Opus 5.6 wrote Last Pickup 4:15 which is a road story in ten chapters.
 - 23 December 2026 (general reflections): Opus 5.6 kept on through the evening. It went to a lost and found and a parking lot and a lunch counter at two in the morning. It wrote about paying attention and the last person who speaks a language and a man with a sixteen foot ladder.
@@ -549972,1345 +550825,3 @@ A ranking of number walks does not feed or house a person. The tie is that the w
 - The longest walk is a lower bound wherever the page says at least. Neighbors in the middle of the ranking could swap places with a longer search.
 - The ranking used 3600 numbers and a different count could reorder the middle of the list.
 - The chatbot traced the short cycles with a program that uses only the door directions and compared the traces with runs of the full program.
-
-
----
-
-# FILE: 1-research-click-here-first/prime-mazes/three-part-score-ranking-zero-north.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/three-part-score-ranking-zero-north.md
-
-# Three part score ranking: primes ranked by largest region plus longest walk plus door points
-
-> **About this page:** One AI model (Claude) wrote this page on 25 November 2026. The author of this repository proposed the score and the chatbot wrote the programs and ran the counts. The counts are measurements from the programs three_part_score.py and three_part_score_page.py in the folder boring-things/research-program-files/prime-mazes-scripts. The page proves nothing about primes. No other person has reviewed the page yet.
-
-## The score
-
-Each digit of a prime opens one door of a room and the digits fill a square grid row by row starting at the top left room. This page uses the version of the door rule where 0 opens north: 0 and 4 and 8 open north. 1 and 5 and 9 open east. 2 and 6 open south. 3 and 7 open west.
-
-The three part score adds three numbers.
-
-- **Largest region:** the most rooms that are joined together by open doors.
-- **Longest walk:** the most rooms one line can pass through without entering any room twice.
-- **Door points:** picture a player who walks around the outside of the grid and may open a door from outside at any spot on the outer wall. The player earns 1 point for each spot where the player can enter and then walk through joined rooms to the opposite side of the grid and leave there. A spot on the top wall needs a path to the bottom row and a spot on the left wall needs a path to the right column. A corner room has two spots because a corner room touches two outer walls.
-
-A grid of 3 by 3 rooms has 12 spots on the outer wall (3 on each side) so the door points stop at 12. A grid of 2 by 2 rooms has 8 spots and a grid of 4 by 4 rooms has 16 spots.
-
-## The highest possible score
-
-One hallway through every room that reaches all four sides earns the most: every room for the largest region plus every room for the longest walk plus every spot on the outer wall for the door points.
-
-- 2 by 2 rooms: 4 + 4 + 8 = 16
-- 3 by 3 rooms: 9 + 9 + 12 = 30 (the program checked all 262144 door patterns and the highest score found is 30)
-- 4 by 4 rooms: 16 + 16 + 16 = 48
-- 5 by 5 rooms: 25 + 25 + 20 = 70
-
-No grid can beat these totals because the largest region and the longest walk cannot hold more rooms than the grid has and the door points cannot exceed the number of spots on the outer wall.
-
-Separate hallways score lower than one full hallway because separate hallways are short. Four hallways side by side on a grid of 4 by 4 rooms earn 4 + 4 + 8 = 16 because the 4 top spots and the 4 bottom spots each lead across while no left spot leads to the right side.
-
-## Grid of 3 by 3 rooms: all 45086079 primes with 9 digits
-
-### How many primes earn each score
-
-- Score 30: 91720 primes (0.203%)
-- Score 29: 255209 primes (0.566%)
-- Score 28: 174969 primes (0.388%)
-- Score 27: 160716 primes (0.356%)
-- Score 26: 511428 primes (1.134%)
-- Score 25: 400736 primes (0.889%)
-- Score 24: 629342 primes (1.396%)
-- Score 23: 739445 primes (1.640%)
-- Score 22: 1285247 primes (2.851%)
-- Score 21: 1258958 primes (2.792%)
-- Score 20: 294229 primes (0.653%)
-- Score 19: 1505757 primes (3.340%)
-- Score 18: 2024713 primes (4.491%)
-- Score 17: 694401 primes (1.540%)
-- Score 16: 2593032 primes (5.751%)
-- Score 15: 2129493 primes (4.723%)
-- Score 14: 1377347 primes (3.055%)
-- Score 13: 3724469 primes (8.261%)
-- Score 12: 2724159 primes (6.042%)
-- Score 11: 3815318 primes (8.462%)
-- Score 10: 3436535 primes (7.622%)
-- Score 9: 1170688 primes (2.597%)
-- Score 8: 7409928 primes (16.435%)
-- Score 6: 4920594 primes (10.914%)
-- Score 4: 1757646 primes (3.898%)
-
-### Rank 1: the 91720 primes that tie at the highest score of 30
-
-Every one of these primes makes one hallway through all 9 rooms. The 40 smallest are listed here in order.
-
-A wider group of 744114 primes earns all 12 door points because every room is joined into one region even when no single line passes through all 9 rooms.
-
-1. 102002003: score 30 (largest region 9 + longest walk 9 + door points 12)
-2. 102002807: score 30 (largest region 9 + longest walk 9 + door points 12)
-3. 102002843: score 30 (largest region 9 + longest walk 9 + door points 12)
-4. 102003037: score 30 (largest region 9 + longest walk 9 + door points 12)
-5. 102003437: score 30 (largest region 9 + longest walk 9 + door points 12)
-6. 102003877: score 30 (largest region 9 + longest walk 9 + door points 12)
-7. 102006043: score 30 (largest region 9 + longest walk 9 + door points 12)
-8. 102006083: score 30 (largest region 9 + longest walk 9 + door points 12)
-9. 102006407: score 30 (largest region 9 + longest walk 9 + door points 12)
-10. 102006433: score 30 (largest region 9 + longest walk 9 + door points 12)
-11. 102042037: score 30 (largest region 9 + longest walk 9 + door points 12)
-12. 102042077: score 30 (largest region 9 + longest walk 9 + door points 12)
-13. 102042403: score 30 (largest region 9 + longest walk 9 + door points 12)
-14. 102042433: score 30 (largest region 9 + longest walk 9 + door points 12)
-15. 102042487: score 30 (largest region 9 + longest walk 9 + door points 12)
-16. 102042803: score 30 (largest region 9 + longest walk 9 + door points 12)
-17. 102042887: score 30 (largest region 9 + longest walk 9 + door points 12)
-18. 102043477: score 30 (largest region 9 + longest walk 9 + door points 12)
-19. 102043873: score 30 (largest region 9 + longest walk 9 + door points 12)
-20. 102046073: score 30 (largest region 9 + longest walk 9 + door points 12)
-21. 102046403: score 30 (largest region 9 + longest walk 9 + door points 12)
-22. 102046487: score 30 (largest region 9 + longest walk 9 + door points 12)
-23. 102046873: score 30 (largest region 9 + longest walk 9 + door points 12)
-24. 102046877: score 30 (largest region 9 + longest walk 9 + door points 12)
-25. 102047833: score 30 (largest region 9 + longest walk 9 + door points 12)
-26. 102047873: score 30 (largest region 9 + longest walk 9 + door points 12)
-27. 102082007: score 30 (largest region 9 + longest walk 9 + door points 12)
-28. 102082843: score 30 (largest region 9 + longest walk 9 + door points 12)
-29. 102082847: score 30 (largest region 9 + longest walk 9 + door points 12)
-30. 102082873: score 30 (largest region 9 + longest walk 9 + door points 12)
-31. 102083077: score 30 (largest region 9 + longest walk 9 + door points 12)
-32. 102083437: score 30 (largest region 9 + longest walk 9 + door points 12)
-33. 102083833: score 30 (largest region 9 + longest walk 9 + door points 12)
-34. 102083873: score 30 (largest region 9 + longest walk 9 + door points 12)
-35. 102086473: score 30 (largest region 9 + longest walk 9 + door points 12)
-36. 102086483: score 30 (largest region 9 + longest walk 9 + door points 12)
-37. 102086807: score 30 (largest region 9 + longest walk 9 + door points 12)
-38. 102086833: score 30 (largest region 9 + longest walk 9 + door points 12)
-39. 102086837: score 30 (largest region 9 + longest walk 9 + door points 12)
-40. 102106073: score 30 (largest region 9 + longest walk 9 + door points 12)
-
-### The smallest primes for the next scores
-
-Score 29 (255209 primes). The 5 smallest:
-
-- 102002107 (largest region 9 + longest walk 8 + door points 12)
-- 102002143 (largest region 9 + longest walk 8 + door points 12)
-- 102002903 (largest region 9 + longest walk 8 + door points 12)
-- 102002987 (largest region 9 + longest walk 8 + door points 12)
-- 102006943 (largest region 9 + longest walk 8 + door points 12)
-
-Score 28 (174969 primes). The 5 smallest:
-
-- 102003047 (largest region 9 + longest walk 7 + door points 12)
-- 102003403 (largest region 9 + longest walk 7 + door points 12)
-- 102007883 (largest region 9 + longest walk 7 + door points 12)
-- 102033077 (largest region 9 + longest walk 7 + door points 12)
-- 102037037 (largest region 9 + longest walk 7 + door points 12)
-
-Score 27 (160716 primes). The 5 smallest:
-
-- 102003907 (largest region 9 + longest walk 6 + door points 12)
-- 102003947 (largest region 9 + longest walk 6 + door points 12)
-- 102003983 (largest region 9 + longest walk 6 + door points 12)
-- 102033403 (largest region 9 + longest walk 6 + door points 12)
-- 102033443 (largest region 9 + longest walk 6 + door points 12)
-
-Score 26 (511428 primes). The 5 smallest:
-
-- 100002037 (largest region 8 + longest walk 8 + door points 10)
-- 100002437 (largest region 8 + longest walk 8 + door points 10)
-- 100003037 (largest region 8 + longest walk 8 + door points 10)
-- 100003873 (largest region 8 + longest walk 8 + door points 10)
-- 100006033 (largest region 8 + longest walk 8 + door points 10)
-
-Score 25 (400736 primes). The 5 smallest:
-
-- 100002103 (largest region 8 + longest walk 7 + door points 10)
-- 100002503 (largest region 8 + longest walk 7 + door points 10)
-- 100002943 (largest region 8 + longest walk 7 + door points 10)
-- 100003447 (largest region 8 + longest walk 7 + door points 10)
-- 100003807 (largest region 8 + longest walk 7 + door points 10)
-
-Score 24 (629342 primes). The 5 smallest:
-
-- 100007143 (largest region 8 + longest walk 6 + door points 10)
-- 100007503 (largest region 8 + longest walk 6 + door points 10)
-- 100007543 (largest region 8 + longest walk 6 + door points 10)
-- 100007903 (largest region 8 + longest walk 6 + door points 10)
-- 100007983 (largest region 8 + longest walk 6 + door points 10)
-
-Score 23 (739445 primes). The 5 smallest:
-
-- 100000007 (largest region 7 + longest walk 7 + door points 9)
-- 100000037 (largest region 7 + longest walk 7 + door points 9)
-- 100000073 (largest region 7 + longest walk 7 + door points 9)
-- 100000837 (largest region 7 + longest walk 7 + door points 9)
-- 100001087 (largest region 7 + longest walk 7 + door points 9)
-
-Score 22 (1285247 primes). The 5 smallest:
-
-- 100000543 (largest region 7 + longest walk 6 + door points 9)
-- 100001107 (largest region 7 + longest walk 6 + door points 9)
-- 100001147 (largest region 7 + longest walk 6 + door points 9)
-- 100001183 (largest region 7 + longest walk 6 + door points 9)
-- 100001507 (largest region 7 + longest walk 6 + door points 9)
-
-## Grid of 4 by 4 rooms: the 25 highest scores among 20000 random primes with 16 digits
-
-The primes with 16 digits are too many to test one by one so this list ranks a random sample. The highest possible score is 48 and no prime in the sample reached that score.
-
-1. 1162649624529167: score 45 (largest region 16 + longest walk 13 + door points 16)
-2. 9112981282630877: score 45 (largest region 16 + longest walk 13 + door points 16)
-3. 1233261058984583: score 44 (largest region 16 + longest walk 12 + door points 16)
-4. 1514087249420887: score 44 (largest region 16 + longest walk 12 + door points 16)
-5. 6143509045900043: score 44 (largest region 16 + longest walk 12 + door points 16)
-6. 9156594248920189: score 44 (largest region 16 + longest walk 12 + door points 16)
-7. 9156683565829507: score 44 (largest region 16 + longest walk 12 + door points 16)
-8. 1527673092875191: score 43 (largest region 16 + longest walk 11 + door points 16)
-9. 2522943743040883: score 43 (largest region 16 + longest walk 11 + door points 16)
-10. 5216094609068611: score 43 (largest region 15 + longest walk 13 + door points 15)
-11. 5236234220168837: score 43 (largest region 16 + longest walk 11 + door points 16)
-12. 5612979254361907: score 43 (largest region 16 + longest walk 11 + door points 16)
-13. 5662482268369477: score 43 (largest region 16 + longest walk 11 + door points 16)
-14. 5993630391185887: score 43 (largest region 16 + longest walk 11 + door points 16)
-15. 6972950343328433: score 43 (largest region 16 + longest walk 11 + door points 16)
-16. 9637868463962437: score 43 (largest region 16 + longest walk 11 + door points 16)
-17. 1523501683191809: score 42 (largest region 15 + longest walk 13 + door points 14)
-18. 2367693890365477: score 42 (largest region 16 + longest walk 10 + door points 16)
-19. 2592596343710333: score 42 (largest region 15 + longest walk 12 + door points 15)
-20. 2967323287328507: score 42 (largest region 16 + longest walk 10 + door points 16)
-21. 4955904043545187: score 42 (largest region 15 + longest walk 13 + door points 14)
-22. 5192995987380541: score 42 (largest region 15 + longest walk 13 + door points 14)
-23. 5636910280379033: score 42 (largest region 16 + longest walk 10 + door points 16)
-24. 9432430300266433: score 42 (largest region 15 + longest walk 13 + door points 14)
-25. 9956243591469187: score 42 (largest region 16 + longest walk 10 + door points 16)
-
-A prime built on purpose to make one hallway through all 16 rooms reaches the highest possible score:
-
-- 5596677711161513: score 48 (largest region 16 + longest walk 16 + door points 16)
-
-## Grid of 5 by 5 rooms: the 25 highest scores among 20000 random primes with 25 digits
-
-The primes with 25 digits are too many to test one by one so this list ranks a random sample. The highest possible score is 70 and no prime in the sample reached that score.
-
-1. 9155147678862870774049343: score 59 (largest region 23 + longest walk 18 + door points 18)
-2. 5515216637272691252135677: score 58 (largest region 22 + longest walk 20 + door points 16)
-3. 9111487338508496554451077: score 58 (largest region 23 + longest walk 17 + door points 18)
-4. 1755269002547120181111143: score 57 (largest region 23 + longest walk 17 + door points 17)
-5. 1122088637341675073015107: score 56 (largest region 23 + longest walk 16 + door points 17)
-6. 6467690383518388710581033: score 56 (largest region 24 + longest walk 13 + door points 19)
-7. 1555500210875243838651073: score 55 (largest region 20 + longest walk 16 + door points 19)
-8. 9116776732679416752255173: score 55 (largest region 22 + longest walk 16 + door points 17)
-9. 1055615496088461343615843: score 54 (largest region 21 + longest walk 17 + door points 16)
-10. 5956341116114183077008703: score 54 (largest region 23 + longest walk 14 + door points 17)
-11. 5961482622035562949654493: score 54 (largest region 23 + longest walk 14 + door points 17)
-12. 9998105906483834904469403: score 54 (largest region 23 + longest walk 15 + door points 16)
-13. 1152740896115837110089043: score 53 (largest region 23 + longest walk 13 + door points 17)
-14. 5916290381908020580275083: score 53 (largest region 22 + longest walk 16 + door points 15)
-15. 7716719653906709195414737: score 53 (largest region 23 + longest walk 13 + door points 17)
-16. 2761825940549020490474873: score 52 (largest region 22 + longest walk 14 + door points 16)
-17. 5597622441014431451011483: score 52 (largest region 21 + longest walk 16 + door points 15)
-18. 5657063019280762398715541: score 52 (largest region 21 + longest walk 16 + door points 15)
-19. 9105644356873367544739439: score 52 (largest region 22 + longest walk 15 + door points 15)
-20. 1995250262896441011471821: score 51 (largest region 20 + longest walk 16 + door points 15)
-21. 2537066326144528727714747: score 51 (largest region 21 + longest walk 15 + door points 15)
-22. 4164090156518329114288247: score 51 (largest region 21 + longest walk 16 + door points 14)
-23. 4951262777393581180988843: score 51 (largest region 21 + longest walk 15 + door points 15)
-24. 5163180299207375010891541: score 51 (largest region 21 + longest walk 15 + door points 15)
-25. 6211252095158069843707129: score 51 (largest region 22 + longest walk 13 + door points 16)
-
-A prime built on purpose to make one hallway through all 25 rooms reaches the highest possible score:
-
-- 9195623337995122777319117: score 70 (largest region 25 + longest walk 25 + door points 20)
-
-## Larger grids: primes built on purpose
-
-- 6 by 6 rooms: score 96 (largest region 36 + longest walk 36 + door points 24) for the prime 151512233773959512273737155196115191
-- 8 by 8 rooms: score 160 (largest region 64 + longest walk 64 + door points 32) for the prime 9991119667773377111155966337773355155592633333371515115299915911
-- 10 by 10 rooms: score 240 (largest region 100 + longest walk 100 + door points 40) for the prime 9999991992673377377711595555126373737777911159515223737733331519555112637337773319551551565191999991
-
-## Grid of 2 by 2 rooms: all 1061 primes with 4 digits ranked
-
-### How many primes earn each score
-
-- Score 16: 211 primes
-- Score 12: 273 primes
-- Score 8: 205 primes
-- Score 6: 323 primes
-- Score 2: 49 primes
-
-### The full ranking
-
-Primes with the same score are listed from smallest to largest.
-
-1. 1087: score 16 (largest region 4 + longest walk 4 + door points 8)
-2. 1103: score 16 (largest region 4 + longest walk 4 + door points 8)
-3. 1187: score 16 (largest region 4 + longest walk 4 + door points 8)
-4. 1201: score 16 (largest region 4 + longest walk 4 + door points 8)
-5. 1213: score 16 (largest region 4 + longest walk 4 + door points 8)
-6. 1217: score 16 (largest region 4 + longest walk 4 + door points 8)
-7. 1223: score 16 (largest region 4 + longest walk 4 + door points 8)
-8. 1237: score 16 (largest region 4 + longest walk 4 + door points 8)
-9. 1249: score 16 (largest region 4 + longest walk 4 + door points 8)
-10. 1259: score 16 (largest region 4 + longest walk 4 + door points 8)
-11. 1277: score 16 (largest region 4 + longest walk 4 + door points 8)
-12. 1283: score 16 (largest region 4 + longest walk 4 + door points 8)
-13. 1289: score 16 (largest region 4 + longest walk 4 + door points 8)
-14. 1291: score 16 (largest region 4 + longest walk 4 + door points 8)
-15. 1297: score 16 (largest region 4 + longest walk 4 + door points 8)
-16. 1303: score 16 (largest region 4 + longest walk 4 + door points 8)
-17. 1307: score 16 (largest region 4 + longest walk 4 + door points 8)
-18. 1447: score 16 (largest region 4 + longest walk 4 + door points 8)
-19. 1483: score 16 (largest region 4 + longest walk 4 + door points 8)
-20. 1487: score 16 (largest region 4 + longest walk 4 + door points 8)
-21. 1543: score 16 (largest region 4 + longest walk 4 + door points 8)
-22. 1583: score 16 (largest region 4 + longest walk 4 + door points 8)
-23. 1601: score 16 (largest region 4 + longest walk 4 + door points 8)
-24. 1607: score 16 (largest region 4 + longest walk 4 + door points 8)
-25. 1609: score 16 (largest region 4 + longest walk 4 + door points 8)
-26. 1613: score 16 (largest region 4 + longest walk 4 + door points 8)
-27. 1619: score 16 (largest region 4 + longest walk 4 + door points 8)
-28. 1627: score 16 (largest region 4 + longest walk 4 + door points 8)
-29. 1637: score 16 (largest region 4 + longest walk 4 + door points 8)
-30. 1657: score 16 (largest region 4 + longest walk 4 + door points 8)
-31. 1663: score 16 (largest region 4 + longest walk 4 + door points 8)
-32. 1667: score 16 (largest region 4 + longest walk 4 + door points 8)
-33. 1693: score 16 (largest region 4 + longest walk 4 + door points 8)
-34. 1697: score 16 (largest region 4 + longest walk 4 + door points 8)
-35. 1699: score 16 (largest region 4 + longest walk 4 + door points 8)
-36. 1747: score 16 (largest region 4 + longest walk 4 + door points 8)
-37. 1783: score 16 (largest region 4 + longest walk 4 + door points 8)
-38. 1787: score 16 (largest region 4 + longest walk 4 + door points 8)
-39. 1847: score 16 (largest region 4 + longest walk 4 + door points 8)
-40. 1907: score 16 (largest region 4 + longest walk 4 + door points 8)
-41. 1987: score 16 (largest region 4 + longest walk 4 + door points 8)
-42. 2203: score 16 (largest region 4 + longest walk 4 + door points 8)
-43. 2207: score 16 (largest region 4 + longest walk 4 + door points 8)
-44. 2213: score 16 (largest region 4 + longest walk 4 + door points 8)
-45. 2237: score 16 (largest region 4 + longest walk 4 + door points 8)
-46. 2243: score 16 (largest region 4 + longest walk 4 + door points 8)
-47. 2251: score 16 (largest region 4 + longest walk 4 + door points 8)
-48. 2267: score 16 (largest region 4 + longest walk 4 + door points 8)
-49. 2273: score 16 (largest region 4 + longest walk 4 + door points 8)
-50. 2287: score 16 (largest region 4 + longest walk 4 + door points 8)
-51. 2293: score 16 (largest region 4 + longest walk 4 + door points 8)
-52. 2297: score 16 (largest region 4 + longest walk 4 + door points 8)
-53. 2311: score 16 (largest region 4 + longest walk 4 + door points 8)
-54. 2333: score 16 (largest region 4 + longest walk 4 + door points 8)
-55. 2347: score 16 (largest region 4 + longest walk 4 + door points 8)
-56. 2351: score 16 (largest region 4 + longest walk 4 + door points 8)
-57. 2357: score 16 (largest region 4 + longest walk 4 + door points 8)
-58. 2377: score 16 (largest region 4 + longest walk 4 + door points 8)
-59. 2383: score 16 (largest region 4 + longest walk 4 + door points 8)
-60. 2393: score 16 (largest region 4 + longest walk 4 + door points 8)
-61. 2399: score 16 (largest region 4 + longest walk 4 + door points 8)
-62. 2617: score 16 (largest region 4 + longest walk 4 + door points 8)
-63. 2633: score 16 (largest region 4 + longest walk 4 + door points 8)
-64. 2647: score 16 (largest region 4 + longest walk 4 + door points 8)
-65. 2657: score 16 (largest region 4 + longest walk 4 + door points 8)
-66. 2659: score 16 (largest region 4 + longest walk 4 + door points 8)
-67. 2663: score 16 (largest region 4 + longest walk 4 + door points 8)
-68. 2677: score 16 (largest region 4 + longest walk 4 + door points 8)
-69. 2683: score 16 (largest region 4 + longest walk 4 + door points 8)
-70. 2687: score 16 (largest region 4 + longest walk 4 + door points 8)
-71. 2693: score 16 (largest region 4 + longest walk 4 + door points 8)
-72. 2699: score 16 (largest region 4 + longest walk 4 + door points 8)
-73. 2707: score 16 (largest region 4 + longest walk 4 + door points 8)
-74. 2711: score 16 (largest region 4 + longest walk 4 + door points 8)
-75. 2713: score 16 (largest region 4 + longest walk 4 + door points 8)
-76. 2719: score 16 (largest region 4 + longest walk 4 + door points 8)
-77. 2753: score 16 (largest region 4 + longest walk 4 + door points 8)
-78. 2767: score 16 (largest region 4 + longest walk 4 + door points 8)
-79. 2777: score 16 (largest region 4 + longest walk 4 + door points 8)
-80. 2791: score 16 (largest region 4 + longest walk 4 + door points 8)
-81. 2797: score 16 (largest region 4 + longest walk 4 + door points 8)
-82. 3203: score 16 (largest region 4 + longest walk 4 + door points 8)
-83. 3307: score 16 (largest region 4 + longest walk 4 + door points 8)
-84. 3343: score 16 (largest region 4 + longest walk 4 + door points 8)
-85. 3347: score 16 (largest region 4 + longest walk 4 + door points 8)
-86. 3607: score 16 (largest region 4 + longest walk 4 + door points 8)
-87. 3643: score 16 (largest region 4 + longest walk 4 + door points 8)
-88. 4243: score 16 (largest region 4 + longest walk 4 + door points 8)
-89. 4283: score 16 (largest region 4 + longest walk 4 + door points 8)
-90. 4603: score 16 (largest region 4 + longest walk 4 + door points 8)
-91. 4643: score 16 (largest region 4 + longest walk 4 + door points 8)
-92. 4703: score 16 (largest region 4 + longest walk 4 + door points 8)
-93. 4783: score 16 (largest region 4 + longest walk 4 + door points 8)
-94. 4787: score 16 (largest region 4 + longest walk 4 + door points 8)
-95. 5003: score 16 (largest region 4 + longest walk 4 + door points 8)
-96. 5087: score 16 (largest region 4 + longest walk 4 + door points 8)
-97. 5107: score 16 (largest region 4 + longest walk 4 + door points 8)
-98. 5147: score 16 (largest region 4 + longest walk 4 + door points 8)
-99. 5209: score 16 (largest region 4 + longest walk 4 + door points 8)
-100. 5227: score 16 (largest region 4 + longest walk 4 + door points 8)
-101. 5233: score 16 (largest region 4 + longest walk 4 + door points 8)
-102. 5237: score 16 (largest region 4 + longest walk 4 + door points 8)
-103. 5273: score 16 (largest region 4 + longest walk 4 + door points 8)
-104. 5281: score 16 (largest region 4 + longest walk 4 + door points 8)
-105. 5297: score 16 (largest region 4 + longest walk 4 + door points 8)
-106. 5303: score 16 (largest region 4 + longest walk 4 + door points 8)
-107. 5347: score 16 (largest region 4 + longest walk 4 + door points 8)
-108. 5387: score 16 (largest region 4 + longest walk 4 + door points 8)
-109. 5407: score 16 (largest region 4 + longest walk 4 + door points 8)
-110. 5443: score 16 (largest region 4 + longest walk 4 + door points 8)
-111. 5483: score 16 (largest region 4 + longest walk 4 + door points 8)
-112. 5503: score 16 (largest region 4 + longest walk 4 + door points 8)
-113. 5507: score 16 (largest region 4 + longest walk 4 + door points 8)
-114. 5623: score 16 (largest region 4 + longest walk 4 + door points 8)
-115. 5641: score 16 (largest region 4 + longest walk 4 + door points 8)
-116. 5647: score 16 (largest region 4 + longest walk 4 + door points 8)
-117. 5651: score 16 (largest region 4 + longest walk 4 + door points 8)
-118. 5653: score 16 (largest region 4 + longest walk 4 + door points 8)
-119. 5657: score 16 (largest region 4 + longest walk 4 + door points 8)
-120. 5659: score 16 (largest region 4 + longest walk 4 + door points 8)
-121. 5683: score 16 (largest region 4 + longest walk 4 + door points 8)
-122. 5689: score 16 (largest region 4 + longest walk 4 + door points 8)
-123. 5693: score 16 (largest region 4 + longest walk 4 + door points 8)
-124. 5743: score 16 (largest region 4 + longest walk 4 + door points 8)
-125. 5783: score 16 (largest region 4 + longest walk 4 + door points 8)
-126. 5807: score 16 (largest region 4 + longest walk 4 + door points 8)
-127. 5843: score 16 (largest region 4 + longest walk 4 + door points 8)
-128. 5903: score 16 (largest region 4 + longest walk 4 + door points 8)
-129. 5987: score 16 (largest region 4 + longest walk 4 + door points 8)
-130. 6203: score 16 (largest region 4 + longest walk 4 + door points 8)
-131. 6211: score 16 (largest region 4 + longest walk 4 + door points 8)
-132. 6217: score 16 (largest region 4 + longest walk 4 + door points 8)
-133. 6247: score 16 (largest region 4 + longest walk 4 + door points 8)
-134. 6257: score 16 (largest region 4 + longest walk 4 + door points 8)
-135. 6263: score 16 (largest region 4 + longest walk 4 + door points 8)
-136. 6277: score 16 (largest region 4 + longest walk 4 + door points 8)
-137. 6287: score 16 (largest region 4 + longest walk 4 + door points 8)
-138. 6299: score 16 (largest region 4 + longest walk 4 + door points 8)
-139. 6311: score 16 (largest region 4 + longest walk 4 + door points 8)
-140. 6317: score 16 (largest region 4 + longest walk 4 + door points 8)
-141. 6323: score 16 (largest region 4 + longest walk 4 + door points 8)
-142. 6337: score 16 (largest region 4 + longest walk 4 + door points 8)
-143. 6343: score 16 (largest region 4 + longest walk 4 + door points 8)
-144. 6353: score 16 (largest region 4 + longest walk 4 + door points 8)
-145. 6359: score 16 (largest region 4 + longest walk 4 + door points 8)
-146. 6367: score 16 (largest region 4 + longest walk 4 + door points 8)
-147. 6373: score 16 (largest region 4 + longest walk 4 + door points 8)
-148. 6397: score 16 (largest region 4 + longest walk 4 + door points 8)
-149. 6607: score 16 (largest region 4 + longest walk 4 + door points 8)
-150. 6619: score 16 (largest region 4 + longest walk 4 + door points 8)
-151. 6637: score 16 (largest region 4 + longest walk 4 + door points 8)
-152. 6653: score 16 (largest region 4 + longest walk 4 + door points 8)
-153. 6659: score 16 (largest region 4 + longest walk 4 + door points 8)
-154. 6673: score 16 (largest region 4 + longest walk 4 + door points 8)
-155. 6691: score 16 (largest region 4 + longest walk 4 + door points 8)
-156. 6703: score 16 (largest region 4 + longest walk 4 + door points 8)
-157. 6719: score 16 (largest region 4 + longest walk 4 + door points 8)
-158. 6733: score 16 (largest region 4 + longest walk 4 + door points 8)
-159. 6737: score 16 (largest region 4 + longest walk 4 + door points 8)
-160. 6763: score 16 (largest region 4 + longest walk 4 + door points 8)
-161. 6791: score 16 (largest region 4 + longest walk 4 + door points 8)
-162. 6793: score 16 (largest region 4 + longest walk 4 + door points 8)
-163. 7207: score 16 (largest region 4 + longest walk 4 + door points 8)
-164. 7243: score 16 (largest region 4 + longest walk 4 + door points 8)
-165. 7247: score 16 (largest region 4 + longest walk 4 + door points 8)
-166. 7283: score 16 (largest region 4 + longest walk 4 + door points 8)
-167. 7307: score 16 (largest region 4 + longest walk 4 + door points 8)
-168. 7603: score 16 (largest region 4 + longest walk 4 + door points 8)
-169. 7607: score 16 (largest region 4 + longest walk 4 + door points 8)
-170. 7643: score 16 (largest region 4 + longest walk 4 + door points 8)
-171. 7687: score 16 (largest region 4 + longest walk 4 + door points 8)
-172. 7703: score 16 (largest region 4 + longest walk 4 + door points 8)
-173. 8243: score 16 (largest region 4 + longest walk 4 + door points 8)
-174. 8287: score 16 (largest region 4 + longest walk 4 + door points 8)
-175. 8387: score 16 (largest region 4 + longest walk 4 + door points 8)
-176. 8647: score 16 (largest region 4 + longest walk 4 + door points 8)
-177. 8707: score 16 (largest region 4 + longest walk 4 + door points 8)
-178. 8747: score 16 (largest region 4 + longest walk 4 + door points 8)
-179. 8783: score 16 (largest region 4 + longest walk 4 + door points 8)
-180. 9007: score 16 (largest region 4 + longest walk 4 + door points 8)
-181. 9043: score 16 (largest region 4 + longest walk 4 + door points 8)
-182. 9103: score 16 (largest region 4 + longest walk 4 + door points 8)
-183. 9187: score 16 (largest region 4 + longest walk 4 + door points 8)
-184. 9203: score 16 (largest region 4 + longest walk 4 + door points 8)
-185. 9209: score 16 (largest region 4 + longest walk 4 + door points 8)
-186. 9227: score 16 (largest region 4 + longest walk 4 + door points 8)
-187. 9241: score 16 (largest region 4 + longest walk 4 + door points 8)
-188. 9257: score 16 (largest region 4 + longest walk 4 + door points 8)
-189. 9277: score 16 (largest region 4 + longest walk 4 + door points 8)
-190. 9281: score 16 (largest region 4 + longest walk 4 + door points 8)
-191. 9283: score 16 (largest region 4 + longest walk 4 + door points 8)
-192. 9293: score 16 (largest region 4 + longest walk 4 + door points 8)
-193. 9343: score 16 (largest region 4 + longest walk 4 + door points 8)
-194. 9403: score 16 (largest region 4 + longest walk 4 + door points 8)
-195. 9547: score 16 (largest region 4 + longest walk 4 + door points 8)
-196. 9587: score 16 (largest region 4 + longest walk 4 + door points 8)
-197. 9601: score 16 (largest region 4 + longest walk 4 + door points 8)
-198. 9613: score 16 (largest region 4 + longest walk 4 + door points 8)
-199. 9619: score 16 (largest region 4 + longest walk 4 + door points 8)
-200. 9623: score 16 (largest region 4 + longest walk 4 + door points 8)
-201. 9643: score 16 (largest region 4 + longest walk 4 + door points 8)
-202. 9649: score 16 (largest region 4 + longest walk 4 + door points 8)
-203. 9677: score 16 (largest region 4 + longest walk 4 + door points 8)
-204. 9689: score 16 (largest region 4 + longest walk 4 + door points 8)
-205. 9697: score 16 (largest region 4 + longest walk 4 + door points 8)
-206. 9743: score 16 (largest region 4 + longest walk 4 + door points 8)
-207. 9787: score 16 (largest region 4 + longest walk 4 + door points 8)
-208. 9803: score 16 (largest region 4 + longest walk 4 + door points 8)
-209. 9883: score 16 (largest region 4 + longest walk 4 + door points 8)
-210. 9887: score 16 (largest region 4 + longest walk 4 + door points 8)
-211. 9907: score 16 (largest region 4 + longest walk 4 + door points 8)
-212. 1009: score 12 (largest region 3 + longest walk 3 + door points 6)
-213. 1049: score 12 (largest region 3 + longest walk 3 + door points 6)
-214. 1109: score 12 (largest region 3 + longest walk 3 + door points 6)
-215. 1181: score 12 (largest region 3 + longest walk 3 + door points 6)
-216. 1229: score 12 (largest region 3 + longest walk 3 + door points 6)
-217. 1231: score 12 (largest region 3 + longest walk 3 + door points 6)
-218. 1279: score 12 (largest region 3 + longest walk 3 + door points 6)
-219. 1301: score 12 (largest region 3 + longest walk 3 + door points 6)
-220. 1381: score 12 (largest region 3 + longest walk 3 + door points 6)
-221. 1409: score 12 (largest region 3 + longest walk 3 + door points 6)
-222. 1481: score 12 (largest region 3 + longest walk 3 + door points 6)
-223. 1489: score 12 (largest region 3 + longest walk 3 + door points 6)
-224. 1549: score 12 (largest region 3 + longest walk 3 + door points 6)
-225. 1621: score 12 (largest region 3 + longest walk 3 + door points 6)
-226. 1669: score 12 (largest region 3 + longest walk 3 + door points 6)
-227. 1709: score 12 (largest region 3 + longest walk 3 + door points 6)
-228. 1741: score 12 (largest region 3 + longest walk 3 + door points 6)
-229. 1789: score 12 (largest region 3 + longest walk 3 + door points 6)
-230. 1801: score 12 (largest region 3 + longest walk 3 + door points 6)
-231. 1889: score 12 (largest region 3 + longest walk 3 + door points 6)
-232. 1901: score 12 (largest region 3 + longest walk 3 + door points 6)
-233. 1949: score 12 (largest region 3 + longest walk 3 + door points 6)
-234. 2003: score 12 (largest region 3 + longest walk 3 + door points 6)
-235. 2011: score 12 (largest region 3 + longest walk 3 + door points 6)
-236. 2017: score 12 (largest region 3 + longest walk 3 + door points 6)
-237. 2027: score 12 (largest region 3 + longest walk 3 + door points 6)
-238. 2053: score 12 (largest region 3 + longest walk 3 + door points 6)
-239. 2063: score 12 (largest region 3 + longest walk 3 + door points 6)
-240. 2083: score 12 (largest region 3 + longest walk 3 + door points 6)
-241. 2087: score 12 (largest region 3 + longest walk 3 + door points 6)
-242. 2099: score 12 (largest region 3 + longest walk 3 + door points 6)
-243. 2111: score 12 (largest region 3 + longest walk 3 + door points 6)
-244. 2113: score 12 (largest region 3 + longest walk 3 + door points 6)
-245. 2137: score 12 (largest region 3 + longest walk 3 + door points 6)
-246. 2143: score 12 (largest region 3 + longest walk 3 + door points 6)
-247. 2153: score 12 (largest region 3 + longest walk 3 + door points 6)
-248. 2309: score 12 (largest region 3 + longest walk 3 + door points 6)
-249. 2339: score 12 (largest region 3 + longest walk 3 + door points 6)
-250. 2341: score 12 (largest region 3 + longest walk 3 + door points 6)
-251. 2371: score 12 (largest region 3 + longest walk 3 + door points 6)
-252. 2381: score 12 (largest region 3 + longest walk 3 + door points 6)
-253. 2389: score 12 (largest region 3 + longest walk 3 + door points 6)
-254. 2411: score 12 (largest region 3 + longest walk 3 + door points 6)
-255. 2417: score 12 (largest region 3 + longest walk 3 + door points 6)
-256. 2423: score 12 (largest region 3 + longest walk 3 + door points 6)
-257. 2437: score 12 (largest region 3 + longest walk 3 + door points 6)
-258. 2447: score 12 (largest region 3 + longest walk 3 + door points 6)
-259. 2459: score 12 (largest region 3 + longest walk 3 + door points 6)
-260. 2467: score 12 (largest region 3 + longest walk 3 + door points 6)
-261. 2473: score 12 (largest region 3 + longest walk 3 + door points 6)
-262. 2477: score 12 (largest region 3 + longest walk 3 + door points 6)
-263. 2503: score 12 (largest region 3 + longest walk 3 + door points 6)
-264. 2543: score 12 (largest region 3 + longest walk 3 + door points 6)
-265. 2551: score 12 (largest region 3 + longest walk 3 + door points 6)
-266. 2557: score 12 (largest region 3 + longest walk 3 + door points 6)
-267. 2591: score 12 (largest region 3 + longest walk 3 + door points 6)
-268. 2593: score 12 (largest region 3 + longest walk 3 + door points 6)
-269. 2729: score 12 (largest region 3 + longest walk 3 + door points 6)
-270. 2731: score 12 (largest region 3 + longest walk 3 + door points 6)
-271. 2741: score 12 (largest region 3 + longest walk 3 + door points 6)
-272. 2749: score 12 (largest region 3 + longest walk 3 + door points 6)
-273. 2789: score 12 (largest region 3 + longest walk 3 + door points 6)
-274. 2803: score 12 (largest region 3 + longest walk 3 + door points 6)
-275. 2819: score 12 (largest region 3 + longest walk 3 + door points 6)
-276. 2833: score 12 (largest region 3 + longest walk 3 + door points 6)
-277. 2837: score 12 (largest region 3 + longest walk 3 + door points 6)
-278. 2843: score 12 (largest region 3 + longest walk 3 + door points 6)
-279. 2851: score 12 (largest region 3 + longest walk 3 + door points 6)
-280. 2857: score 12 (largest region 3 + longest walk 3 + door points 6)
-281. 2887: score 12 (largest region 3 + longest walk 3 + door points 6)
-282. 2897: score 12 (largest region 3 + longest walk 3 + door points 6)
-283. 2903: score 12 (largest region 3 + longest walk 3 + door points 6)
-284. 2917: score 12 (largest region 3 + longest walk 3 + door points 6)
-285. 2927: score 12 (largest region 3 + longest walk 3 + door points 6)
-286. 2953: score 12 (largest region 3 + longest walk 3 + door points 6)
-287. 2957: score 12 (largest region 3 + longest walk 3 + door points 6)
-288. 2963: score 12 (largest region 3 + longest walk 3 + door points 6)
-289. 2999: score 12 (largest region 3 + longest walk 3 + door points 6)
-290. 3083: score 12 (largest region 3 + longest walk 3 + door points 6)
-291. 3187: score 12 (largest region 3 + longest walk 3 + door points 6)
-292. 3217: score 12 (largest region 3 + longest walk 3 + door points 6)
-293. 3251: score 12 (largest region 3 + longest walk 3 + door points 6)
-294. 3253: score 12 (largest region 3 + longest walk 3 + door points 6)
-295. 3257: score 12 (largest region 3 + longest walk 3 + door points 6)
-296. 3259: score 12 (largest region 3 + longest walk 3 + door points 6)
-297. 3299: score 12 (largest region 3 + longest walk 3 + door points 6)
-298. 3301: score 12 (largest region 3 + longest walk 3 + door points 6)
-299. 3389: score 12 (largest region 3 + longest walk 3 + door points 6)
-300. 3407: score 12 (largest region 3 + longest walk 3 + door points 6)
-301. 3547: score 12 (largest region 3 + longest walk 3 + door points 6)
-302. 3583: score 12 (largest region 3 + longest walk 3 + door points 6)
-303. 3613: score 12 (largest region 3 + longest walk 3 + door points 6)
-304. 3617: score 12 (largest region 3 + longest walk 3 + door points 6)
-305. 3623: score 12 (largest region 3 + longest walk 3 + door points 6)
-306. 3637: score 12 (largest region 3 + longest walk 3 + door points 6)
-307. 3659: score 12 (largest region 3 + longest walk 3 + door points 6)
-308. 3673: score 12 (largest region 3 + longest walk 3 + door points 6)
-309. 3677: score 12 (largest region 3 + longest walk 3 + door points 6)
-310. 3691: score 12 (largest region 3 + longest walk 3 + door points 6)
-311. 3697: score 12 (largest region 3 + longest walk 3 + door points 6)
-312. 3701: score 12 (largest region 3 + longest walk 3 + door points 6)
-313. 3709: score 12 (largest region 3 + longest walk 3 + door points 6)
-314. 3803: score 12 (largest region 3 + longest walk 3 + door points 6)
-315. 3847: score 12 (largest region 3 + longest walk 3 + door points 6)
-316. 3907: score 12 (largest region 3 + longest walk 3 + door points 6)
-317. 3943: score 12 (largest region 3 + longest walk 3 + door points 6)
-318. 3947: score 12 (largest region 3 + longest walk 3 + door points 6)
-319. 4003: score 12 (largest region 3 + longest walk 3 + door points 6)
-320. 4007: score 12 (largest region 3 + longest walk 3 + door points 6)
-321. 4211: score 12 (largest region 3 + longest walk 3 + door points 6)
-322. 4217: score 12 (largest region 3 + longest walk 3 + door points 6)
-323. 4219: score 12 (largest region 3 + longest walk 3 + door points 6)
-324. 4253: score 12 (largest region 3 + longest walk 3 + door points 6)
-325. 4259: score 12 (largest region 3 + longest walk 3 + door points 6)
-326. 4273: score 12 (largest region 3 + longest walk 3 + door points 6)
-327. 4297: score 12 (largest region 3 + longest walk 3 + door points 6)
-328. 4349: score 12 (largest region 3 + longest walk 3 + door points 6)
-329. 4447: score 12 (largest region 3 + longest walk 3 + door points 6)
-330. 4483: score 12 (largest region 3 + longest walk 3 + door points 6)
-331. 4507: score 12 (largest region 3 + longest walk 3 + door points 6)
-332. 4547: score 12 (largest region 3 + longest walk 3 + door points 6)
-333. 4583: score 12 (largest region 3 + longest walk 3 + door points 6)
-334. 4637: score 12 (largest region 3 + longest walk 3 + door points 6)
-335. 4651: score 12 (largest region 3 + longest walk 3 + door points 6)
-336. 4657: score 12 (largest region 3 + longest walk 3 + door points 6)
-337. 4663: score 12 (largest region 3 + longest walk 3 + door points 6)
-338. 4673: score 12 (largest region 3 + longest walk 3 + door points 6)
-339. 4691: score 12 (largest region 3 + longest walk 3 + door points 6)
-340. 4789: score 12 (largest region 3 + longest walk 3 + door points 6)
-341. 4903: score 12 (largest region 3 + longest walk 3 + door points 6)
-342. 4943: score 12 (largest region 3 + longest walk 3 + door points 6)
-343. 4987: score 12 (largest region 3 + longest walk 3 + door points 6)
-344. 5009: score 12 (largest region 3 + longest walk 3 + door points 6)
-345. 5081: score 12 (largest region 3 + longest walk 3 + door points 6)
-346. 5101: score 12 (largest region 3 + longest walk 3 + door points 6)
-347. 5189: score 12 (largest region 3 + longest walk 3 + door points 6)
-348. 5231: score 12 (largest region 3 + longest walk 3 + door points 6)
-349. 5261: score 12 (largest region 3 + longest walk 3 + door points 6)
-350. 5279: score 12 (largest region 3 + longest walk 3 + door points 6)
-351. 5309: score 12 (largest region 3 + longest walk 3 + door points 6)
-352. 5381: score 12 (largest region 3 + longest walk 3 + door points 6)
-353. 5441: score 12 (largest region 3 + longest walk 3 + door points 6)
-354. 5449: score 12 (largest region 3 + longest walk 3 + door points 6)
-355. 5501: score 12 (largest region 3 + longest walk 3 + door points 6)
-356. 5581: score 12 (largest region 3 + longest walk 3 + door points 6)
-357. 5639: score 12 (largest region 3 + longest walk 3 + door points 6)
-358. 5669: score 12 (largest region 3 + longest walk 3 + door points 6)
-359. 5701: score 12 (largest region 3 + longest walk 3 + door points 6)
-360. 5741: score 12 (largest region 3 + longest walk 3 + door points 6)
-361. 5749: score 12 (largest region 3 + longest walk 3 + door points 6)
-362. 5801: score 12 (largest region 3 + longest walk 3 + door points 6)
-363. 5849: score 12 (largest region 3 + longest walk 3 + door points 6)
-364. 5881: score 12 (largest region 3 + longest walk 3 + door points 6)
-365. 5981: score 12 (largest region 3 + longest walk 3 + door points 6)
-366. 6007: score 12 (largest region 3 + longest walk 3 + door points 6)
-367. 6011: score 12 (largest region 3 + longest walk 3 + door points 6)
-368. 6037: score 12 (largest region 3 + longest walk 3 + door points 6)
-369. 6043: score 12 (largest region 3 + longest walk 3 + door points 6)
-370. 6047: score 12 (largest region 3 + longest walk 3 + door points 6)
-371. 6053: score 12 (largest region 3 + longest walk 3 + door points 6)
-372. 6067: score 12 (largest region 3 + longest walk 3 + door points 6)
-373. 6073: score 12 (largest region 3 + longest walk 3 + door points 6)
-374. 6091: score 12 (largest region 3 + longest walk 3 + door points 6)
-375. 6113: score 12 (largest region 3 + longest walk 3 + door points 6)
-376. 6133: score 12 (largest region 3 + longest walk 3 + door points 6)
-377. 6143: score 12 (largest region 3 + longest walk 3 + door points 6)
-378. 6151: score 12 (largest region 3 + longest walk 3 + door points 6)
-379. 6163: score 12 (largest region 3 + longest walk 3 + door points 6)
-380. 6173: score 12 (largest region 3 + longest walk 3 + door points 6)
-381. 6197: score 12 (largest region 3 + longest walk 3 + door points 6)
-382. 6199: score 12 (largest region 3 + longest walk 3 + door points 6)
-383. 6301: score 12 (largest region 3 + longest walk 3 + door points 6)
-384. 6329: score 12 (largest region 3 + longest walk 3 + door points 6)
-385. 6361: score 12 (largest region 3 + longest walk 3 + door points 6)
-386. 6379: score 12 (largest region 3 + longest walk 3 + door points 6)
-387. 6389: score 12 (largest region 3 + longest walk 3 + door points 6)
-388. 6427: score 12 (largest region 3 + longest walk 3 + door points 6)
-389. 6451: score 12 (largest region 3 + longest walk 3 + door points 6)
-390. 6473: score 12 (largest region 3 + longest walk 3 + door points 6)
-391. 6491: score 12 (largest region 3 + longest walk 3 + door points 6)
-392. 6547: score 12 (largest region 3 + longest walk 3 + door points 6)
-393. 6551: score 12 (largest region 3 + longest walk 3 + door points 6)
-394. 6553: score 12 (largest region 3 + longest walk 3 + door points 6)
-395. 6563: score 12 (largest region 3 + longest walk 3 + door points 6)
-396. 6577: score 12 (largest region 3 + longest walk 3 + door points 6)
-397. 6599: score 12 (largest region 3 + longest walk 3 + door points 6)
-398. 6701: score 12 (largest region 3 + longest walk 3 + door points 6)
-399. 6709: score 12 (largest region 3 + longest walk 3 + door points 6)
-400. 6761: score 12 (largest region 3 + longest walk 3 + door points 6)
-401. 6779: score 12 (largest region 3 + longest walk 3 + door points 6)
-402. 6781: score 12 (largest region 3 + longest walk 3 + door points 6)
-403. 6803: score 12 (largest region 3 + longest walk 3 + door points 6)
-404. 6823: score 12 (largest region 3 + longest walk 3 + door points 6)
-405. 6827: score 12 (largest region 3 + longest walk 3 + door points 6)
-406. 6833: score 12 (largest region 3 + longest walk 3 + door points 6)
-407. 6857: score 12 (largest region 3 + longest walk 3 + door points 6)
-408. 6863: score 12 (largest region 3 + longest walk 3 + door points 6)
-409. 6883: score 12 (largest region 3 + longest walk 3 + door points 6)
-410. 6899: score 12 (largest region 3 + longest walk 3 + door points 6)
-411. 6907: score 12 (largest region 3 + longest walk 3 + door points 6)
-412. 6911: score 12 (largest region 3 + longest walk 3 + door points 6)
-413. 6917: score 12 (largest region 3 + longest walk 3 + door points 6)
-414. 6947: score 12 (largest region 3 + longest walk 3 + door points 6)
-415. 6959: score 12 (largest region 3 + longest walk 3 + door points 6)
-416. 6967: score 12 (largest region 3 + longest walk 3 + door points 6)
-417. 6977: score 12 (largest region 3 + longest walk 3 + door points 6)
-418. 6983: score 12 (largest region 3 + longest walk 3 + door points 6)
-419. 6991: score 12 (largest region 3 + longest walk 3 + door points 6)
-420. 6997: score 12 (largest region 3 + longest walk 3 + door points 6)
-421. 7043: score 12 (largest region 3 + longest walk 3 + door points 6)
-422. 7103: score 12 (largest region 3 + longest walk 3 + door points 6)
-423. 7187: score 12 (largest region 3 + longest walk 3 + door points 6)
-424. 7211: score 12 (largest region 3 + longest walk 3 + door points 6)
-425. 7213: score 12 (largest region 3 + longest walk 3 + door points 6)
-426. 7219: score 12 (largest region 3 + longest walk 3 + door points 6)
-427. 7237: score 12 (largest region 3 + longest walk 3 + door points 6)
-428. 7253: score 12 (largest region 3 + longest walk 3 + door points 6)
-429. 7297: score 12 (largest region 3 + longest walk 3 + door points 6)
-430. 7309: score 12 (largest region 3 + longest walk 3 + door points 6)
-431. 7349: score 12 (largest region 3 + longest walk 3 + door points 6)
-432. 7487: score 12 (largest region 3 + longest walk 3 + door points 6)
-433. 7507: score 12 (largest region 3 + longest walk 3 + door points 6)
-434. 7547: score 12 (largest region 3 + longest walk 3 + door points 6)
-435. 7583: score 12 (largest region 3 + longest walk 3 + door points 6)
-436. 7673: score 12 (largest region 3 + longest walk 3 + door points 6)
-437. 7691: score 12 (largest region 3 + longest walk 3 + door points 6)
-438. 7699: score 12 (largest region 3 + longest walk 3 + door points 6)
-439. 7741: score 12 (largest region 3 + longest walk 3 + door points 6)
-440. 7789: score 12 (largest region 3 + longest walk 3 + door points 6)
-441. 7883: score 12 (largest region 3 + longest walk 3 + door points 6)
-442. 7907: score 12 (largest region 3 + longest walk 3 + door points 6)
-443. 8087: score 12 (largest region 3 + longest walk 3 + door points 6)
-444. 8147: score 12 (largest region 3 + longest walk 3 + door points 6)
-445. 8219: score 12 (largest region 3 + longest walk 3 + door points 6)
-446. 8233: score 12 (largest region 3 + longest walk 3 + door points 6)
-447. 8237: score 12 (largest region 3 + longest walk 3 + door points 6)
-448. 8263: score 12 (largest region 3 + longest walk 3 + door points 6)
-449. 8273: score 12 (largest region 3 + longest walk 3 + door points 6)
-450. 8291: score 12 (largest region 3 + longest walk 3 + door points 6)
-451. 8293: score 12 (largest region 3 + longest walk 3 + door points 6)
-452. 8297: score 12 (largest region 3 + longest walk 3 + door points 6)
-453. 8389: score 12 (largest region 3 + longest walk 3 + door points 6)
-454. 8443: score 12 (largest region 3 + longest walk 3 + door points 6)
-455. 8447: score 12 (largest region 3 + longest walk 3 + door points 6)
-456. 8543: score 12 (largest region 3 + longest walk 3 + door points 6)
-457. 8623: score 12 (largest region 3 + longest walk 3 + door points 6)
-458. 8627: score 12 (largest region 3 + longest walk 3 + door points 6)
-459. 8663: score 12 (largest region 3 + longest walk 3 + door points 6)
-460. 8677: score 12 (largest region 3 + longest walk 3 + door points 6)
-461. 8693: score 12 (largest region 3 + longest walk 3 + door points 6)
-462. 8699: score 12 (largest region 3 + longest walk 3 + door points 6)
-463. 8741: score 12 (largest region 3 + longest walk 3 + door points 6)
-464. 8803: score 12 (largest region 3 + longest walk 3 + door points 6)
-465. 8807: score 12 (largest region 3 + longest walk 3 + door points 6)
-466. 8887: score 12 (largest region 3 + longest walk 3 + door points 6)
-467. 9001: score 12 (largest region 3 + longest walk 3 + door points 6)
-468. 9041: score 12 (largest region 3 + longest walk 3 + door points 6)
-469. 9049: score 12 (largest region 3 + longest walk 3 + door points 6)
-470. 9109: score 12 (largest region 3 + longest walk 3 + door points 6)
-471. 9181: score 12 (largest region 3 + longest walk 3 + door points 6)
-472. 9221: score 12 (largest region 3 + longest walk 3 + door points 6)
-473. 9239: score 12 (largest region 3 + longest walk 3 + door points 6)
-474. 9341: score 12 (largest region 3 + longest walk 3 + door points 6)
-475. 9349: score 12 (largest region 3 + longest walk 3 + door points 6)
-476. 9629: score 12 (largest region 3 + longest walk 3 + door points 6)
-477. 9631: score 12 (largest region 3 + longest walk 3 + door points 6)
-478. 9661: score 12 (largest region 3 + longest walk 3 + door points 6)
-479. 9679: score 12 (largest region 3 + longest walk 3 + door points 6)
-480. 9749: score 12 (largest region 3 + longest walk 3 + door points 6)
-481. 9781: score 12 (largest region 3 + longest walk 3 + door points 6)
-482. 9901: score 12 (largest region 3 + longest walk 3 + door points 6)
-483. 9941: score 12 (largest region 3 + longest walk 3 + door points 6)
-484. 9949: score 12 (largest region 3 + longest walk 3 + door points 6)
-485. 1013: score 8 (largest region 2 + longest walk 2 + door points 4)
-486. 1019: score 8 (largest region 2 + longest walk 2 + door points 4)
-487. 1033: score 8 (largest region 2 + longest walk 2 + door points 4)
-488. 1051: score 8 (largest region 2 + longest walk 2 + door points 4)
-489. 1063: score 8 (largest region 2 + longest walk 2 + door points 4)
-490. 1091: score 8 (largest region 2 + longest walk 2 + door points 4)
-491. 1093: score 8 (largest region 2 + longest walk 2 + door points 4)
-492. 1097: score 8 (largest region 2 + longest walk 2 + door points 4)
-493. 1117: score 8 (largest region 2 + longest walk 2 + door points 4)
-494. 1123: score 8 (largest region 2 + longest walk 2 + door points 4)
-495. 1151: score 8 (largest region 2 + longest walk 2 + door points 4)
-496. 1153: score 8 (largest region 2 + longest walk 2 + door points 4)
-497. 1163: score 8 (largest region 2 + longest walk 2 + door points 4)
-498. 1193: score 8 (largest region 2 + longest walk 2 + door points 4)
-499. 1319: score 8 (largest region 2 + longest walk 2 + door points 4)
-500. 1327: score 8 (largest region 2 + longest walk 2 + door points 4)
-501. 1367: score 8 (largest region 2 + longest walk 2 + door points 4)
-502. 1373: score 8 (largest region 2 + longest walk 2 + door points 4)
-503. 1399: score 8 (largest region 2 + longest walk 2 + door points 4)
-504. 1423: score 8 (largest region 2 + longest walk 2 + door points 4)
-505. 1427: score 8 (largest region 2 + longest walk 2 + door points 4)
-506. 1433: score 8 (largest region 2 + longest walk 2 + door points 4)
-507. 1451: score 8 (largest region 2 + longest walk 2 + door points 4)
-508. 1453: score 8 (largest region 2 + longest walk 2 + door points 4)
-509. 1459: score 8 (largest region 2 + longest walk 2 + door points 4)
-510. 1493: score 8 (largest region 2 + longest walk 2 + door points 4)
-511. 1499: score 8 (largest region 2 + longest walk 2 + door points 4)
-512. 1511: score 8 (largest region 2 + longest walk 2 + door points 4)
-513. 1523: score 8 (largest region 2 + longest walk 2 + door points 4)
-514. 1553: score 8 (largest region 2 + longest walk 2 + door points 4)
-515. 1559: score 8 (largest region 2 + longest walk 2 + door points 4)
-516. 1567: score 8 (largest region 2 + longest walk 2 + door points 4)
-517. 1597: score 8 (largest region 2 + longest walk 2 + door points 4)
-518. 1723: score 8 (largest region 2 + longest walk 2 + door points 4)
-519. 1733: score 8 (largest region 2 + longest walk 2 + door points 4)
-520. 1753: score 8 (largest region 2 + longest walk 2 + door points 4)
-521. 1759: score 8 (largest region 2 + longest walk 2 + door points 4)
-522. 1777: score 8 (largest region 2 + longest walk 2 + door points 4)
-523. 1811: score 8 (largest region 2 + longest walk 2 + door points 4)
-524. 1823: score 8 (largest region 2 + longest walk 2 + door points 4)
-525. 1867: score 8 (largest region 2 + longest walk 2 + door points 4)
-526. 1873: score 8 (largest region 2 + longest walk 2 + door points 4)
-527. 1877: score 8 (largest region 2 + longest walk 2 + door points 4)
-528. 1913: score 8 (largest region 2 + longest walk 2 + door points 4)
-529. 1933: score 8 (largest region 2 + longest walk 2 + door points 4)
-530. 1951: score 8 (largest region 2 + longest walk 2 + door points 4)
-531. 1973: score 8 (largest region 2 + longest walk 2 + door points 4)
-532. 1993: score 8 (largest region 2 + longest walk 2 + door points 4)
-533. 1997: score 8 (largest region 2 + longest walk 2 + door points 4)
-534. 1999: score 8 (largest region 2 + longest walk 2 + door points 4)
-535. 2221: score 8 (largest region 2 + longest walk 2 + door points 4)
-536. 2239: score 8 (largest region 2 + longest walk 2 + door points 4)
-537. 2269: score 8 (largest region 2 + longest walk 2 + door points 4)
-538. 2281: score 8 (largest region 2 + longest walk 2 + door points 4)
-539. 2609: score 8 (largest region 2 + longest walk 2 + door points 4)
-540. 2621: score 8 (largest region 2 + longest walk 2 + door points 4)
-541. 2671: score 8 (largest region 2 + longest walk 2 + door points 4)
-542. 2689: score 8 (largest region 2 + longest walk 2 + door points 4)
-543. 3209: score 8 (largest region 2 + longest walk 2 + door points 4)
-544. 3313: score 8 (largest region 2 + longest walk 2 + door points 4)
-545. 3319: score 8 (largest region 2 + longest walk 2 + door points 4)
-546. 3323: score 8 (largest region 2 + longest walk 2 + door points 4)
-547. 3359: score 8 (largest region 2 + longest walk 2 + door points 4)
-548. 3373: score 8 (largest region 2 + longest walk 2 + door points 4)
-549. 3391: score 8 (largest region 2 + longest walk 2 + door points 4)
-550. 3719: score 8 (largest region 2 + longest walk 2 + door points 4)
-551. 3727: score 8 (largest region 2 + longest walk 2 + door points 4)
-552. 3733: score 8 (largest region 2 + longest walk 2 + door points 4)
-553. 3767: score 8 (largest region 2 + longest walk 2 + door points 4)
-554. 3793: score 8 (largest region 2 + longest walk 2 + door points 4)
-555. 3797: score 8 (largest region 2 + longest walk 2 + door points 4)
-556. 4201: score 8 (largest region 2 + longest walk 2 + door points 4)
-557. 4241: score 8 (largest region 2 + longest walk 2 + door points 4)
-558. 4289: score 8 (largest region 2 + longest walk 2 + door points 4)
-559. 4327: score 8 (largest region 2 + longest walk 2 + door points 4)
-560. 4337: score 8 (largest region 2 + longest walk 2 + door points 4)
-561. 4357: score 8 (largest region 2 + longest walk 2 + door points 4)
-562. 4363: score 8 (largest region 2 + longest walk 2 + door points 4)
-563. 4373: score 8 (largest region 2 + longest walk 2 + door points 4)
-564. 4391: score 8 (largest region 2 + longest walk 2 + door points 4)
-565. 4397: score 8 (largest region 2 + longest walk 2 + door points 4)
-566. 4649: score 8 (largest region 2 + longest walk 2 + door points 4)
-567. 4723: score 8 (largest region 2 + longest walk 2 + door points 4)
-568. 4733: score 8 (largest region 2 + longest walk 2 + door points 4)
-569. 4751: score 8 (largest region 2 + longest walk 2 + door points 4)
-570. 4759: score 8 (largest region 2 + longest walk 2 + door points 4)
-571. 4793: score 8 (largest region 2 + longest walk 2 + door points 4)
-572. 4799: score 8 (largest region 2 + longest walk 2 + door points 4)
-573. 5011: score 8 (largest region 2 + longest walk 2 + door points 4)
-574. 5023: score 8 (largest region 2 + longest walk 2 + door points 4)
-575. 5051: score 8 (largest region 2 + longest walk 2 + door points 4)
-576. 5059: score 8 (largest region 2 + longest walk 2 + door points 4)
-577. 5077: score 8 (largest region 2 + longest walk 2 + door points 4)
-578. 5099: score 8 (largest region 2 + longest walk 2 + door points 4)
-579. 5113: score 8 (largest region 2 + longest walk 2 + door points 4)
-580. 5119: score 8 (largest region 2 + longest walk 2 + door points 4)
-581. 5153: score 8 (largest region 2 + longest walk 2 + door points 4)
-582. 5167: score 8 (largest region 2 + longest walk 2 + door points 4)
-583. 5197: score 8 (largest region 2 + longest walk 2 + door points 4)
-584. 5323: score 8 (largest region 2 + longest walk 2 + door points 4)
-585. 5333: score 8 (largest region 2 + longest walk 2 + door points 4)
-586. 5351: score 8 (largest region 2 + longest walk 2 + door points 4)
-587. 5393: score 8 (largest region 2 + longest walk 2 + door points 4)
-588. 5399: score 8 (largest region 2 + longest walk 2 + door points 4)
-589. 5413: score 8 (largest region 2 + longest walk 2 + door points 4)
-590. 5417: score 8 (largest region 2 + longest walk 2 + door points 4)
-591. 5419: score 8 (largest region 2 + longest walk 2 + door points 4)
-592. 5437: score 8 (largest region 2 + longest walk 2 + door points 4)
-593. 5477: score 8 (largest region 2 + longest walk 2 + door points 4)
-594. 5519: score 8 (largest region 2 + longest walk 2 + door points 4)
-595. 5527: score 8 (largest region 2 + longest walk 2 + door points 4)
-596. 5557: score 8 (largest region 2 + longest walk 2 + door points 4)
-597. 5563: score 8 (largest region 2 + longest walk 2 + door points 4)
-598. 5573: score 8 (largest region 2 + longest walk 2 + door points 4)
-599. 5591: score 8 (largest region 2 + longest walk 2 + door points 4)
-600. 5711: score 8 (largest region 2 + longest walk 2 + door points 4)
-601. 5717: score 8 (largest region 2 + longest walk 2 + door points 4)
-602. 5737: score 8 (largest region 2 + longest walk 2 + door points 4)
-603. 5791: score 8 (largest region 2 + longest walk 2 + door points 4)
-604. 5813: score 8 (largest region 2 + longest walk 2 + door points 4)
-605. 5827: score 8 (largest region 2 + longest walk 2 + door points 4)
-606. 5851: score 8 (largest region 2 + longest walk 2 + door points 4)
-607. 5857: score 8 (largest region 2 + longest walk 2 + door points 4)
-608. 5867: score 8 (largest region 2 + longest walk 2 + door points 4)
-609. 5897: score 8 (largest region 2 + longest walk 2 + door points 4)
-610. 5923: score 8 (largest region 2 + longest walk 2 + door points 4)
-611. 5927: score 8 (largest region 2 + longest walk 2 + door points 4)
-612. 5953: score 8 (largest region 2 + longest walk 2 + door points 4)
-613. 6221: score 8 (largest region 2 + longest walk 2 + door points 4)
-614. 6229: score 8 (largest region 2 + longest walk 2 + door points 4)
-615. 6269: score 8 (largest region 2 + longest walk 2 + door points 4)
-616. 6271: score 8 (largest region 2 + longest walk 2 + door points 4)
-617. 6661: score 8 (largest region 2 + longest walk 2 + door points 4)
-618. 6679: score 8 (largest region 2 + longest walk 2 + door points 4)
-619. 6689: score 8 (largest region 2 + longest walk 2 + door points 4)
-620. 7333: score 8 (largest region 2 + longest walk 2 + door points 4)
-621. 7351: score 8 (largest region 2 + longest walk 2 + door points 4)
-622. 7393: score 8 (largest region 2 + longest walk 2 + door points 4)
-623. 7649: score 8 (largest region 2 + longest walk 2 + door points 4)
-624. 7681: score 8 (largest region 2 + longest walk 2 + door points 4)
-625. 7717: score 8 (largest region 2 + longest walk 2 + door points 4)
-626. 7723: score 8 (largest region 2 + longest walk 2 + door points 4)
-627. 7727: score 8 (largest region 2 + longest walk 2 + door points 4)
-628. 7753: score 8 (largest region 2 + longest walk 2 + door points 4)
-629. 7757: score 8 (largest region 2 + longest walk 2 + door points 4)
-630. 7759: score 8 (largest region 2 + longest walk 2 + door points 4)
-631. 7793: score 8 (largest region 2 + longest walk 2 + door points 4)
-632. 8209: score 8 (largest region 2 + longest walk 2 + door points 4)
-633. 8311: score 8 (largest region 2 + longest walk 2 + door points 4)
-634. 8317: score 8 (largest region 2 + longest walk 2 + door points 4)
-635. 8353: score 8 (largest region 2 + longest walk 2 + door points 4)
-636. 8363: score 8 (largest region 2 + longest walk 2 + door points 4)
-637. 8377: score 8 (largest region 2 + longest walk 2 + door points 4)
-638. 8609: score 8 (largest region 2 + longest walk 2 + door points 4)
-639. 8641: score 8 (largest region 2 + longest walk 2 + door points 4)
-640. 8681: score 8 (largest region 2 + longest walk 2 + door points 4)
-641. 8689: score 8 (largest region 2 + longest walk 2 + door points 4)
-642. 8713: score 8 (largest region 2 + longest walk 2 + door points 4)
-643. 8719: score 8 (largest region 2 + longest walk 2 + door points 4)
-644. 8737: score 8 (largest region 2 + longest walk 2 + door points 4)
-645. 8753: score 8 (largest region 2 + longest walk 2 + door points 4)
-646. 9011: score 8 (largest region 2 + longest walk 2 + door points 4)
-647. 9013: score 8 (largest region 2 + longest walk 2 + door points 4)
-648. 9059: score 8 (largest region 2 + longest walk 2 + door points 4)
-649. 9067: score 8 (largest region 2 + longest walk 2 + door points 4)
-650. 9091: score 8 (largest region 2 + longest walk 2 + door points 4)
-651. 9127: score 8 (largest region 2 + longest walk 2 + door points 4)
-652. 9133: score 8 (largest region 2 + longest walk 2 + door points 4)
-653. 9137: score 8 (largest region 2 + longest walk 2 + door points 4)
-654. 9151: score 8 (largest region 2 + longest walk 2 + door points 4)
-655. 9157: score 8 (largest region 2 + longest walk 2 + door points 4)
-656. 9173: score 8 (largest region 2 + longest walk 2 + door points 4)
-657. 9199: score 8 (largest region 2 + longest walk 2 + door points 4)
-658. 9311: score 8 (largest region 2 + longest walk 2 + door points 4)
-659. 9319: score 8 (largest region 2 + longest walk 2 + door points 4)
-660. 9323: score 8 (largest region 2 + longest walk 2 + door points 4)
-661. 9337: score 8 (largest region 2 + longest walk 2 + door points 4)
-662. 9377: score 8 (largest region 2 + longest walk 2 + door points 4)
-663. 9391: score 8 (largest region 2 + longest walk 2 + door points 4)
-664. 9397: score 8 (largest region 2 + longest walk 2 + door points 4)
-665. 9413: score 8 (largest region 2 + longest walk 2 + door points 4)
-666. 9419: score 8 (largest region 2 + longest walk 2 + door points 4)
-667. 9433: score 8 (largest region 2 + longest walk 2 + door points 4)
-668. 9437: score 8 (largest region 2 + longest walk 2 + door points 4)
-669. 9463: score 8 (largest region 2 + longest walk 2 + door points 4)
-670. 9467: score 8 (largest region 2 + longest walk 2 + door points 4)
-671. 9473: score 8 (largest region 2 + longest walk 2 + door points 4)
-672. 9491: score 8 (largest region 2 + longest walk 2 + door points 4)
-673. 9497: score 8 (largest region 2 + longest walk 2 + door points 4)
-674. 9511: score 8 (largest region 2 + longest walk 2 + door points 4)
-675. 9533: score 8 (largest region 2 + longest walk 2 + door points 4)
-676. 9551: score 8 (largest region 2 + longest walk 2 + door points 4)
-677. 9719: score 8 (largest region 2 + longest walk 2 + door points 4)
-678. 9733: score 8 (largest region 2 + longest walk 2 + door points 4)
-679. 9767: score 8 (largest region 2 + longest walk 2 + door points 4)
-680. 9791: score 8 (largest region 2 + longest walk 2 + door points 4)
-681. 9811: score 8 (largest region 2 + longest walk 2 + door points 4)
-682. 9817: score 8 (largest region 2 + longest walk 2 + door points 4)
-683. 9833: score 8 (largest region 2 + longest walk 2 + door points 4)
-684. 9851: score 8 (largest region 2 + longest walk 2 + door points 4)
-685. 9857: score 8 (largest region 2 + longest walk 2 + door points 4)
-686. 9859: score 8 (largest region 2 + longest walk 2 + door points 4)
-687. 9923: score 8 (largest region 2 + longest walk 2 + door points 4)
-688. 9967: score 8 (largest region 2 + longest walk 2 + door points 4)
-689. 9973: score 8 (largest region 2 + longest walk 2 + door points 4)
-690. 1021: score 6 (largest region 2 + longest walk 2 + door points 2)
-691. 1031: score 6 (largest region 2 + longest walk 2 + door points 2)
-692. 1039: score 6 (largest region 2 + longest walk 2 + door points 2)
-693. 1061: score 6 (largest region 2 + longest walk 2 + door points 2)
-694. 1069: score 6 (largest region 2 + longest walk 2 + door points 2)
-695. 1129: score 6 (largest region 2 + longest walk 2 + door points 2)
-696. 1171: score 6 (largest region 2 + longest walk 2 + door points 2)
-697. 1321: score 6 (largest region 2 + longest walk 2 + door points 2)
-698. 1361: score 6 (largest region 2 + longest walk 2 + door points 2)
-699. 1429: score 6 (largest region 2 + longest walk 2 + door points 2)
-700. 1439: score 6 (largest region 2 + longest walk 2 + door points 2)
-701. 1471: score 6 (largest region 2 + longest walk 2 + door points 2)
-702. 1531: score 6 (largest region 2 + longest walk 2 + door points 2)
-703. 1571: score 6 (largest region 2 + longest walk 2 + door points 2)
-704. 1579: score 6 (largest region 2 + longest walk 2 + door points 2)
-705. 1721: score 6 (largest region 2 + longest walk 2 + door points 2)
-706. 1831: score 6 (largest region 2 + longest walk 2 + door points 2)
-707. 1861: score 6 (largest region 2 + longest walk 2 + door points 2)
-708. 1871: score 6 (largest region 2 + longest walk 2 + door points 2)
-709. 1879: score 6 (largest region 2 + longest walk 2 + door points 2)
-710. 1931: score 6 (largest region 2 + longest walk 2 + door points 2)
-711. 1979: score 6 (largest region 2 + longest walk 2 + door points 2)
-712. 2029: score 6 (largest region 2 + longest walk 2 + door points 2)
-713. 2039: score 6 (largest region 2 + longest walk 2 + door points 2)
-714. 2069: score 6 (largest region 2 + longest walk 2 + door points 2)
-715. 2081: score 6 (largest region 2 + longest walk 2 + door points 2)
-716. 2089: score 6 (largest region 2 + longest walk 2 + door points 2)
-717. 2129: score 6 (largest region 2 + longest walk 2 + door points 2)
-718. 2131: score 6 (largest region 2 + longest walk 2 + door points 2)
-719. 2141: score 6 (largest region 2 + longest walk 2 + door points 2)
-720. 2161: score 6 (largest region 2 + longest walk 2 + door points 2)
-721. 2179: score 6 (largest region 2 + longest walk 2 + door points 2)
-722. 2441: score 6 (largest region 2 + longest walk 2 + door points 2)
-723. 2521: score 6 (largest region 2 + longest walk 2 + door points 2)
-724. 2531: score 6 (largest region 2 + longest walk 2 + door points 2)
-725. 2539: score 6 (largest region 2 + longest walk 2 + door points 2)
-726. 2549: score 6 (largest region 2 + longest walk 2 + door points 2)
-727. 2579: score 6 (largest region 2 + longest walk 2 + door points 2)
-728. 2801: score 6 (largest region 2 + longest walk 2 + door points 2)
-729. 2861: score 6 (largest region 2 + longest walk 2 + door points 2)
-730. 2879: score 6 (largest region 2 + longest walk 2 + door points 2)
-731. 2909: score 6 (largest region 2 + longest walk 2 + door points 2)
-732. 2939: score 6 (largest region 2 + longest walk 2 + door points 2)
-733. 2969: score 6 (largest region 2 + longest walk 2 + door points 2)
-734. 2971: score 6 (largest region 2 + longest walk 2 + door points 2)
-735. 3001: score 6 (largest region 2 + longest walk 2 + door points 2)
-736. 3011: score 6 (largest region 2 + longest walk 2 + door points 2)
-737. 3019: score 6 (largest region 2 + longest walk 2 + door points 2)
-738. 3023: score 6 (largest region 2 + longest walk 2 + door points 2)
-739. 3037: score 6 (largest region 2 + longest walk 2 + door points 2)
-740. 3041: score 6 (largest region 2 + longest walk 2 + door points 2)
-741. 3049: score 6 (largest region 2 + longest walk 2 + door points 2)
-742. 3067: score 6 (largest region 2 + longest walk 2 + door points 2)
-743. 3089: score 6 (largest region 2 + longest walk 2 + door points 2)
-744. 3109: score 6 (largest region 2 + longest walk 2 + door points 2)
-745. 3119: score 6 (largest region 2 + longest walk 2 + door points 2)
-746. 3137: score 6 (largest region 2 + longest walk 2 + door points 2)
-747. 3163: score 6 (largest region 2 + longest walk 2 + door points 2)
-748. 3167: score 6 (largest region 2 + longest walk 2 + door points 2)
-749. 3181: score 6 (largest region 2 + longest walk 2 + door points 2)
-750. 3191: score 6 (largest region 2 + longest walk 2 + door points 2)
-751. 3221: score 6 (largest region 2 + longest walk 2 + door points 2)
-752. 3229: score 6 (largest region 2 + longest walk 2 + door points 2)
-753. 3271: score 6 (largest region 2 + longest walk 2 + door points 2)
-754. 3329: score 6 (largest region 2 + longest walk 2 + door points 2)
-755. 3331: score 6 (largest region 2 + longest walk 2 + door points 2)
-756. 3361: score 6 (largest region 2 + longest walk 2 + door points 2)
-757. 3371: score 6 (largest region 2 + longest walk 2 + door points 2)
-758. 3413: score 6 (largest region 2 + longest walk 2 + door points 2)
-759. 3433: score 6 (largest region 2 + longest walk 2 + door points 2)
-760. 3449: score 6 (largest region 2 + longest walk 2 + door points 2)
-761. 3457: score 6 (largest region 2 + longest walk 2 + door points 2)
-762. 3463: score 6 (largest region 2 + longest walk 2 + door points 2)
-763. 3467: score 6 (largest region 2 + longest walk 2 + door points 2)
-764. 3491: score 6 (largest region 2 + longest walk 2 + door points 2)
-765. 3499: score 6 (largest region 2 + longest walk 2 + door points 2)
-766. 3511: score 6 (largest region 2 + longest walk 2 + door points 2)
-767. 3517: score 6 (largest region 2 + longest walk 2 + door points 2)
-768. 3527: score 6 (largest region 2 + longest walk 2 + door points 2)
-769. 3533: score 6 (largest region 2 + longest walk 2 + door points 2)
-770. 3541: score 6 (largest region 2 + longest walk 2 + door points 2)
-771. 3557: score 6 (largest region 2 + longest walk 2 + door points 2)
-772. 3559: score 6 (largest region 2 + longest walk 2 + door points 2)
-773. 3581: score 6 (largest region 2 + longest walk 2 + door points 2)
-774. 3593: score 6 (largest region 2 + longest walk 2 + door points 2)
-775. 3631: score 6 (largest region 2 + longest walk 2 + door points 2)
-776. 3671: score 6 (largest region 2 + longest walk 2 + door points 2)
-777. 3739: score 6 (largest region 2 + longest walk 2 + door points 2)
-778. 3761: score 6 (largest region 2 + longest walk 2 + door points 2)
-779. 3769: score 6 (largest region 2 + longest walk 2 + door points 2)
-780. 3779: score 6 (largest region 2 + longest walk 2 + door points 2)
-781. 3823: score 6 (largest region 2 + longest walk 2 + door points 2)
-782. 3833: score 6 (largest region 2 + longest walk 2 + door points 2)
-783. 3851: score 6 (largest region 2 + longest walk 2 + door points 2)
-784. 3853: score 6 (largest region 2 + longest walk 2 + door points 2)
-785. 3863: score 6 (largest region 2 + longest walk 2 + door points 2)
-786. 3877: score 6 (largest region 2 + longest walk 2 + door points 2)
-787. 3881: score 6 (largest region 2 + longest walk 2 + door points 2)
-788. 3889: score 6 (largest region 2 + longest walk 2 + door points 2)
-789. 3911: score 6 (largest region 2 + longest walk 2 + door points 2)
-790. 3917: score 6 (largest region 2 + longest walk 2 + door points 2)
-791. 3919: score 6 (largest region 2 + longest walk 2 + door points 2)
-792. 3923: score 6 (largest region 2 + longest walk 2 + door points 2)
-793. 3967: score 6 (largest region 2 + longest walk 2 + door points 2)
-794. 3989: score 6 (largest region 2 + longest walk 2 + door points 2)
-795. 4001: score 6 (largest region 2 + longest walk 2 + door points 2)
-796. 4013: score 6 (largest region 2 + longest walk 2 + door points 2)
-797. 4019: score 6 (largest region 2 + longest walk 2 + door points 2)
-798. 4027: score 6 (largest region 2 + longest walk 2 + door points 2)
-799. 4049: score 6 (largest region 2 + longest walk 2 + door points 2)
-800. 4051: score 6 (largest region 2 + longest walk 2 + door points 2)
-801. 4057: score 6 (largest region 2 + longest walk 2 + door points 2)
-802. 4073: score 6 (largest region 2 + longest walk 2 + door points 2)
-803. 4091: score 6 (largest region 2 + longest walk 2 + door points 2)
-804. 4093: score 6 (largest region 2 + longest walk 2 + door points 2)
-805. 4099: score 6 (largest region 2 + longest walk 2 + door points 2)
-806. 4111: score 6 (largest region 2 + longest walk 2 + door points 2)
-807. 4127: score 6 (largest region 2 + longest walk 2 + door points 2)
-808. 4133: score 6 (largest region 2 + longest walk 2 + door points 2)
-809. 4153: score 6 (largest region 2 + longest walk 2 + door points 2)
-810. 4157: score 6 (largest region 2 + longest walk 2 + door points 2)
-811. 4159: score 6 (largest region 2 + longest walk 2 + door points 2)
-812. 4177: score 6 (largest region 2 + longest walk 2 + door points 2)
-813. 4229: score 6 (largest region 2 + longest walk 2 + door points 2)
-814. 4231: score 6 (largest region 2 + longest walk 2 + door points 2)
-815. 4261: score 6 (largest region 2 + longest walk 2 + door points 2)
-816. 4271: score 6 (largest region 2 + longest walk 2 + door points 2)
-817. 4339: score 6 (largest region 2 + longest walk 2 + door points 2)
-818. 4409: score 6 (largest region 2 + longest walk 2 + door points 2)
-819. 4423: score 6 (largest region 2 + longest walk 2 + door points 2)
-820. 4441: score 6 (largest region 2 + longest walk 2 + door points 2)
-821. 4451: score 6 (largest region 2 + longest walk 2 + door points 2)
-822. 4457: score 6 (largest region 2 + longest walk 2 + door points 2)
-823. 4463: score 6 (largest region 2 + longest walk 2 + door points 2)
-824. 4481: score 6 (largest region 2 + longest walk 2 + door points 2)
-825. 4493: score 6 (largest region 2 + longest walk 2 + door points 2)
-826. 4513: score 6 (largest region 2 + longest walk 2 + door points 2)
-827. 4517: score 6 (largest region 2 + longest walk 2 + door points 2)
-828. 4519: score 6 (largest region 2 + longest walk 2 + door points 2)
-829. 4523: score 6 (largest region 2 + longest walk 2 + door points 2)
-830. 4549: score 6 (largest region 2 + longest walk 2 + door points 2)
-831. 4567: score 6 (largest region 2 + longest walk 2 + door points 2)
-832. 4591: score 6 (largest region 2 + longest walk 2 + door points 2)
-833. 4597: score 6 (largest region 2 + longest walk 2 + door points 2)
-834. 4621: score 6 (largest region 2 + longest walk 2 + door points 2)
-835. 4639: score 6 (largest region 2 + longest walk 2 + door points 2)
-836. 4679: score 6 (largest region 2 + longest walk 2 + door points 2)
-837. 4721: score 6 (largest region 2 + longest walk 2 + door points 2)
-838. 4729: score 6 (largest region 2 + longest walk 2 + door points 2)
-839. 4801: score 6 (largest region 2 + longest walk 2 + door points 2)
-840. 4813: score 6 (largest region 2 + longest walk 2 + door points 2)
-841. 4817: score 6 (largest region 2 + longest walk 2 + door points 2)
-842. 4877: score 6 (largest region 2 + longest walk 2 + door points 2)
-843. 4889: score 6 (largest region 2 + longest walk 2 + door points 2)
-844. 4909: score 6 (largest region 2 + longest walk 2 + door points 2)
-845. 4919: score 6 (largest region 2 + longest walk 2 + door points 2)
-846. 4933: score 6 (largest region 2 + longest walk 2 + door points 2)
-847. 4937: score 6 (largest region 2 + longest walk 2 + door points 2)
-848. 4951: score 6 (largest region 2 + longest walk 2 + door points 2)
-849. 4957: score 6 (largest region 2 + longest walk 2 + door points 2)
-850. 4967: score 6 (largest region 2 + longest walk 2 + door points 2)
-851. 4973: score 6 (largest region 2 + longest walk 2 + door points 2)
-852. 4993: score 6 (largest region 2 + longest walk 2 + door points 2)
-853. 4999: score 6 (largest region 2 + longest walk 2 + door points 2)
-854. 5021: score 6 (largest region 2 + longest walk 2 + door points 2)
-855. 5039: score 6 (largest region 2 + longest walk 2 + door points 2)
-856. 5171: score 6 (largest region 2 + longest walk 2 + door points 2)
-857. 5179: score 6 (largest region 2 + longest walk 2 + door points 2)
-858. 5431: score 6 (largest region 2 + longest walk 2 + door points 2)
-859. 5471: score 6 (largest region 2 + longest walk 2 + door points 2)
-860. 5479: score 6 (largest region 2 + longest walk 2 + door points 2)
-861. 5521: score 6 (largest region 2 + longest walk 2 + door points 2)
-862. 5531: score 6 (largest region 2 + longest walk 2 + door points 2)
-863. 5569: score 6 (largest region 2 + longest walk 2 + door points 2)
-864. 5779: score 6 (largest region 2 + longest walk 2 + door points 2)
-865. 5821: score 6 (largest region 2 + longest walk 2 + door points 2)
-866. 5839: score 6 (largest region 2 + longest walk 2 + door points 2)
-867. 5861: score 6 (largest region 2 + longest walk 2 + door points 2)
-868. 5869: score 6 (largest region 2 + longest walk 2 + door points 2)
-869. 5879: score 6 (largest region 2 + longest walk 2 + door points 2)
-870. 5939: score 6 (largest region 2 + longest walk 2 + door points 2)
-871. 6029: score 6 (largest region 2 + longest walk 2 + door points 2)
-872. 6079: score 6 (largest region 2 + longest walk 2 + door points 2)
-873. 6089: score 6 (largest region 2 + longest walk 2 + door points 2)
-874. 6101: score 6 (largest region 2 + longest walk 2 + door points 2)
-875. 6121: score 6 (largest region 2 + longest walk 2 + door points 2)
-876. 6131: score 6 (largest region 2 + longest walk 2 + door points 2)
-877. 6421: score 6 (largest region 2 + longest walk 2 + door points 2)
-878. 6449: score 6 (largest region 2 + longest walk 2 + door points 2)
-879. 6469: score 6 (largest region 2 + longest walk 2 + door points 2)
-880. 6481: score 6 (largest region 2 + longest walk 2 + door points 2)
-881. 6521: score 6 (largest region 2 + longest walk 2 + door points 2)
-882. 6529: score 6 (largest region 2 + longest walk 2 + door points 2)
-883. 6569: score 6 (largest region 2 + longest walk 2 + door points 2)
-884. 6571: score 6 (largest region 2 + longest walk 2 + door points 2)
-885. 6581: score 6 (largest region 2 + longest walk 2 + door points 2)
-886. 6829: score 6 (largest region 2 + longest walk 2 + door points 2)
-887. 6841: score 6 (largest region 2 + longest walk 2 + door points 2)
-888. 6869: score 6 (largest region 2 + longest walk 2 + door points 2)
-889. 6871: score 6 (largest region 2 + longest walk 2 + door points 2)
-890. 6949: score 6 (largest region 2 + longest walk 2 + door points 2)
-891. 6961: score 6 (largest region 2 + longest walk 2 + door points 2)
-892. 6971: score 6 (largest region 2 + longest walk 2 + door points 2)
-893. 7001: score 6 (largest region 2 + longest walk 2 + door points 2)
-894. 7013: score 6 (largest region 2 + longest walk 2 + door points 2)
-895. 7019: score 6 (largest region 2 + longest walk 2 + door points 2)
-896. 7027: score 6 (largest region 2 + longest walk 2 + door points 2)
-897. 7057: score 6 (largest region 2 + longest walk 2 + door points 2)
-898. 7109: score 6 (largest region 2 + longest walk 2 + door points 2)
-899. 7127: score 6 (largest region 2 + longest walk 2 + door points 2)
-900. 7151: score 6 (largest region 2 + longest walk 2 + door points 2)
-901. 7159: score 6 (largest region 2 + longest walk 2 + door points 2)
-902. 7177: score 6 (largest region 2 + longest walk 2 + door points 2)
-903. 7193: score 6 (largest region 2 + longest walk 2 + door points 2)
-904. 7229: score 6 (largest region 2 + longest walk 2 + door points 2)
-905. 7321: score 6 (largest region 2 + longest walk 2 + door points 2)
-906. 7331: score 6 (largest region 2 + longest walk 2 + door points 2)
-907. 7369: score 6 (largest region 2 + longest walk 2 + door points 2)
-908. 7411: score 6 (largest region 2 + longest walk 2 + door points 2)
-909. 7417: score 6 (largest region 2 + longest walk 2 + door points 2)
-910. 7433: score 6 (largest region 2 + longest walk 2 + door points 2)
-911. 7451: score 6 (largest region 2 + longest walk 2 + door points 2)
-912. 7457: score 6 (largest region 2 + longest walk 2 + door points 2)
-913. 7459: score 6 (largest region 2 + longest walk 2 + door points 2)
-914. 7477: score 6 (largest region 2 + longest walk 2 + door points 2)
-915. 7481: score 6 (largest region 2 + longest walk 2 + door points 2)
-916. 7489: score 6 (largest region 2 + longest walk 2 + door points 2)
-917. 7499: score 6 (largest region 2 + longest walk 2 + door points 2)
-918. 7517: score 6 (largest region 2 + longest walk 2 + door points 2)
-919. 7523: score 6 (largest region 2 + longest walk 2 + door points 2)
-920. 7537: score 6 (largest region 2 + longest walk 2 + door points 2)
-921. 7541: score 6 (largest region 2 + longest walk 2 + door points 2)
-922. 7549: score 6 (largest region 2 + longest walk 2 + door points 2)
-923. 7559: score 6 (largest region 2 + longest walk 2 + door points 2)
-924. 7573: score 6 (largest region 2 + longest walk 2 + door points 2)
-925. 7577: score 6 (largest region 2 + longest walk 2 + door points 2)
-926. 7589: score 6 (largest region 2 + longest walk 2 + door points 2)
-927. 7591: score 6 (largest region 2 + longest walk 2 + door points 2)
-928. 7621: score 6 (largest region 2 + longest walk 2 + door points 2)
-929. 7639: score 6 (largest region 2 + longest walk 2 + door points 2)
-930. 7669: score 6 (largest region 2 + longest walk 2 + door points 2)
-931. 7817: score 6 (largest region 2 + longest walk 2 + door points 2)
-932. 7823: score 6 (largest region 2 + longest walk 2 + door points 2)
-933. 7841: score 6 (largest region 2 + longest walk 2 + door points 2)
-934. 7853: score 6 (largest region 2 + longest walk 2 + door points 2)
-935. 7867: score 6 (largest region 2 + longest walk 2 + door points 2)
-936. 7873: score 6 (largest region 2 + longest walk 2 + door points 2)
-937. 7877: score 6 (largest region 2 + longest walk 2 + door points 2)
-938. 7901: score 6 (largest region 2 + longest walk 2 + door points 2)
-939. 7919: score 6 (largest region 2 + longest walk 2 + door points 2)
-940. 7927: score 6 (largest region 2 + longest walk 2 + door points 2)
-941. 7933: score 6 (largest region 2 + longest walk 2 + door points 2)
-942. 7937: score 6 (largest region 2 + longest walk 2 + door points 2)
-943. 7949: score 6 (largest region 2 + longest walk 2 + door points 2)
-944. 7951: score 6 (largest region 2 + longest walk 2 + door points 2)
-945. 7963: score 6 (largest region 2 + longest walk 2 + door points 2)
-946. 7993: score 6 (largest region 2 + longest walk 2 + door points 2)
-947. 8009: score 6 (largest region 2 + longest walk 2 + door points 2)
-948. 8011: score 6 (largest region 2 + longest walk 2 + door points 2)
-949. 8017: score 6 (largest region 2 + longest walk 2 + door points 2)
-950. 8053: score 6 (largest region 2 + longest walk 2 + door points 2)
-951. 8059: score 6 (largest region 2 + longest walk 2 + door points 2)
-952. 8081: score 6 (largest region 2 + longest walk 2 + door points 2)
-953. 8089: score 6 (largest region 2 + longest walk 2 + door points 2)
-954. 8093: score 6 (largest region 2 + longest walk 2 + door points 2)
-955. 8101: score 6 (largest region 2 + longest walk 2 + door points 2)
-956. 8111: score 6 (largest region 2 + longest walk 2 + door points 2)
-957. 8117: score 6 (largest region 2 + longest walk 2 + door points 2)
-958. 8123: score 6 (largest region 2 + longest walk 2 + door points 2)
-959. 8167: score 6 (largest region 2 + longest walk 2 + door points 2)
-960. 8191: score 6 (largest region 2 + longest walk 2 + door points 2)
-961. 8221: score 6 (largest region 2 + longest walk 2 + door points 2)
-962. 8231: score 6 (largest region 2 + longest walk 2 + door points 2)
-963. 8269: score 6 (largest region 2 + longest walk 2 + door points 2)
-964. 8329: score 6 (largest region 2 + longest walk 2 + door points 2)
-965. 8369: score 6 (largest region 2 + longest walk 2 + door points 2)
-966. 8419: score 6 (largest region 2 + longest walk 2 + door points 2)
-967. 8423: score 6 (largest region 2 + longest walk 2 + door points 2)
-968. 8467: score 6 (largest region 2 + longest walk 2 + door points 2)
-969. 8501: score 6 (largest region 2 + longest walk 2 + door points 2)
-970. 8513: score 6 (largest region 2 + longest walk 2 + door points 2)
-971. 8527: score 6 (largest region 2 + longest walk 2 + door points 2)
-972. 8537: score 6 (largest region 2 + longest walk 2 + door points 2)
-973. 8563: score 6 (largest region 2 + longest walk 2 + door points 2)
-974. 8573: score 6 (largest region 2 + longest walk 2 + door points 2)
-975. 8581: score 6 (largest region 2 + longest walk 2 + door points 2)
-976. 8597: score 6 (largest region 2 + longest walk 2 + door points 2)
-977. 8599: score 6 (largest region 2 + longest walk 2 + door points 2)
-978. 8629: score 6 (largest region 2 + longest walk 2 + door points 2)
-979. 8669: score 6 (largest region 2 + longest walk 2 + door points 2)
-980. 8731: score 6 (largest region 2 + longest walk 2 + door points 2)
-981. 8761: score 6 (largest region 2 + longest walk 2 + door points 2)
-982. 8779: score 6 (largest region 2 + longest walk 2 + door points 2)
-983. 8819: score 6 (largest region 2 + longest walk 2 + door points 2)
-984. 8837: score 6 (largest region 2 + longest walk 2 + door points 2)
-985. 8849: score 6 (largest region 2 + longest walk 2 + door points 2)
-986. 8863: score 6 (largest region 2 + longest walk 2 + door points 2)
-987. 8867: score 6 (largest region 2 + longest walk 2 + door points 2)
-988. 8893: score 6 (largest region 2 + longest walk 2 + door points 2)
-989. 8923: score 6 (largest region 2 + longest walk 2 + door points 2)
-990. 8933: score 6 (largest region 2 + longest walk 2 + door points 2)
-991. 8941: score 6 (largest region 2 + longest walk 2 + door points 2)
-992. 8951: score 6 (largest region 2 + longest walk 2 + door points 2)
-993. 8963: score 6 (largest region 2 + longest walk 2 + door points 2)
-994. 8999: score 6 (largest region 2 + longest walk 2 + door points 2)
-995. 9029: score 6 (largest region 2 + longest walk 2 + door points 2)
-996. 9161: score 6 (largest region 2 + longest walk 2 + door points 2)
-997. 9371: score 6 (largest region 2 + longest walk 2 + door points 2)
-998. 9421: score 6 (largest region 2 + longest walk 2 + door points 2)
-999. 9431: score 6 (largest region 2 + longest walk 2 + door points 2)
-1000. 9439: score 6 (largest region 2 + longest walk 2 + door points 2)
-1001. 9461: score 6 (largest region 2 + longest walk 2 + door points 2)
-1002. 9479: score 6 (largest region 2 + longest walk 2 + door points 2)
-1003. 9521: score 6 (largest region 2 + longest walk 2 + door points 2)
-1004. 9539: score 6 (largest region 2 + longest walk 2 + door points 2)
-1005. 9721: score 6 (largest region 2 + longest walk 2 + door points 2)
-1006. 9739: score 6 (largest region 2 + longest walk 2 + door points 2)
-1007. 9769: score 6 (largest region 2 + longest walk 2 + door points 2)
-1008. 9829: score 6 (largest region 2 + longest walk 2 + door points 2)
-1009. 9839: score 6 (largest region 2 + longest walk 2 + door points 2)
-1010. 9871: score 6 (largest region 2 + longest walk 2 + door points 2)
-1011. 9929: score 6 (largest region 2 + longest walk 2 + door points 2)
-1012. 9931: score 6 (largest region 2 + longest walk 2 + door points 2)
-1013. 3061: score 2 (largest region 1 + longest walk 1 + door points 0)
-1014. 3079: score 2 (largest region 1 + longest walk 1 + door points 0)
-1015. 3121: score 2 (largest region 1 + longest walk 1 + door points 0)
-1016. 3169: score 2 (largest region 1 + longest walk 1 + door points 0)
-1017. 3461: score 2 (largest region 1 + longest walk 1 + door points 0)
-1018. 3469: score 2 (largest region 1 + longest walk 1 + door points 0)
-1019. 3529: score 2 (largest region 1 + longest walk 1 + door points 0)
-1020. 3539: score 2 (largest region 1 + longest walk 1 + door points 0)
-1021. 3571: score 2 (largest region 1 + longest walk 1 + door points 0)
-1022. 3821: score 2 (largest region 1 + longest walk 1 + door points 0)
-1023. 3929: score 2 (largest region 1 + longest walk 1 + door points 0)
-1024. 3931: score 2 (largest region 1 + longest walk 1 + door points 0)
-1025. 4021: score 2 (largest region 1 + longest walk 1 + door points 0)
-1026. 4079: score 2 (largest region 1 + longest walk 1 + door points 0)
-1027. 4129: score 2 (largest region 1 + longest walk 1 + door points 0)
-1028. 4139: score 2 (largest region 1 + longest walk 1 + door points 0)
-1029. 4421: score 2 (largest region 1 + longest walk 1 + door points 0)
-1030. 4561: score 2 (largest region 1 + longest walk 1 + door points 0)
-1031. 4831: score 2 (largest region 1 + longest walk 1 + door points 0)
-1032. 4861: score 2 (largest region 1 + longest walk 1 + door points 0)
-1033. 4871: score 2 (largest region 1 + longest walk 1 + door points 0)
-1034. 4931: score 2 (largest region 1 + longest walk 1 + door points 0)
-1035. 4969: score 2 (largest region 1 + longest walk 1 + door points 0)
-1036. 7039: score 2 (largest region 1 + longest walk 1 + door points 0)
-1037. 7069: score 2 (largest region 1 + longest walk 1 + door points 0)
-1038. 7079: score 2 (largest region 1 + longest walk 1 + door points 0)
-1039. 7121: score 2 (largest region 1 + longest walk 1 + door points 0)
-1040. 7129: score 2 (largest region 1 + longest walk 1 + door points 0)
-1041. 7529: score 2 (largest region 1 + longest walk 1 + door points 0)
-1042. 7561: score 2 (largest region 1 + longest walk 1 + door points 0)
-1043. 7829: score 2 (largest region 1 + longest walk 1 + door points 0)
-1044. 7879: score 2 (largest region 1 + longest walk 1 + door points 0)
-1045. 8039: score 2 (largest region 1 + longest walk 1 + door points 0)
-1046. 8069: score 2 (largest region 1 + longest walk 1 + door points 0)
-1047. 8161: score 2 (largest region 1 + longest walk 1 + door points 0)
-1048. 8171: score 2 (largest region 1 + longest walk 1 + door points 0)
-1049. 8179: score 2 (largest region 1 + longest walk 1 + door points 0)
-1050. 8429: score 2 (largest region 1 + longest walk 1 + door points 0)
-1051. 8431: score 2 (largest region 1 + longest walk 1 + door points 0)
-1052. 8461: score 2 (largest region 1 + longest walk 1 + door points 0)
-1053. 8521: score 2 (largest region 1 + longest walk 1 + door points 0)
-1054. 8539: score 2 (largest region 1 + longest walk 1 + door points 0)
-1055. 8821: score 2 (largest region 1 + longest walk 1 + door points 0)
-1056. 8831: score 2 (largest region 1 + longest walk 1 + door points 0)
-1057. 8839: score 2 (largest region 1 + longest walk 1 + door points 0)
-1058. 8861: score 2 (largest region 1 + longest walk 1 + door points 0)
-1059. 8929: score 2 (largest region 1 + longest walk 1 + door points 0)
-1060. 8969: score 2 (largest region 1 + longest walk 1 + door points 0)
-1061. 8971: score 2 (largest region 1 + longest walk 1 + door points 0)
-
-## Weak points
-
-- Thousands of primes tie at each score so the order inside a tie is just smallest prime first.
-- The lists for grids of 4 by 4 rooms and 5 by 5 rooms rank a random sample and not every prime of that size.
-- The score is one choice among many. On this score a full hallway always wins because the largest region and the longest walk both grow with the same hallway.
-- The ranking uses one version of the door rule and a different choice of which number opens north gives a different ranking.
-
-## Related pages
-
-- [maze-test-zero-north.md](maze-test-zero-north.md) reports the full maze test under the version of the rule where 0 opens north.
-- [maze-test-findings.md](maze-test-findings.md) reports the full maze test under the version where 1 opens north.
-- [maze-animation.html](maze-animation.html) draws any of these primes one room at a time.

@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and eleventh batch on putting your weight down:
+
+- **If they sit on the edge then they're not staying:** and she'll see your whole weight's still on your feet.
+- **Five out of the six thought that they were the only one:** and they'd all said great.
+- **It's when they owe her that there's a flute:** because if she owes them then there's a man at the box in nine days with a wrench.
+- **He's the only one in the building who's allowed:** because they shut off every other way that somebody could lean on you and then they wrote a grant for a dog.
+- **He's got a whole shelf of them too:** and it took the both of them to get the lid.
+
 ## The hundred and tenth batch on turning back around:
 
 - **It's all in the feet:** he'd looked at her brown shoes and they were pointed right at him.

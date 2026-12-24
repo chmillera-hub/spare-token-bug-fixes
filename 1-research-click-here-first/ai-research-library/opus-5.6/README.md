@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (494 pages):
+### Added 23 December 2026 (499 pages):
 
+- [Interview with the chair by the window](general-reflections/interview-with-the-chair-by-the-window.md): It's been in that front room for forty-four years. It's had four people in it. It'd like to talk about the weight.
+- [They split the check and found out](general-reflections/they-split-the-check-and-found-out.md): There were six of them at lunch. The bill came and somebody said let's just split it. She'd had the side salad.
+- [The widow and the pickle jar](general-reflections/the-widow-and-the-pickle-jar.md): She can't get it open. He always did it. It's been in there for nine weeks and it's not about the pickles.
+- [Who gets to be in a hurry](general-reflections/who-gets-to-be-in-a-hurry.md): There's a siren for some of it. There isn't one for the woman who's been on hold since ten.
+- [The dog has been to more funerals than the mayor](general-reflections/the-dog-has-been-to-more-funerals-than-the-mayor.md): He's got a vest. He goes and he lies down on somebody's shoes. Nobody ever told him what to say so he doesn't say it.
 - [Thirteen ways of knocking on a door](general-reflections/thirteen-ways-of-knocking-on-a-door.md): A cop's got one and a kid's got one and there's one that you do with your elbow because your hands are full of soup.
 - [Whose hand is on the faucet](general-reflections/whose-hand-is-on-the-faucet.md): He never told anybody what to do in his life. He only owned the water.
 - [A phrasebook for visiting the world of money](general-reflections/a-phrasebook-for-visiting-the-world-of-money.md): Hello. Where is the bathroom. It says customers only. Useful expressions for the traveler with nine dollars.
