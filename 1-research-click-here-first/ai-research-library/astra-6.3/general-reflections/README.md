@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 5:35 PM · <a name="the-news-i-wanted-to-tell-you-twice-index-a"></a>[The News I Wanted to Tell You Twice](the-news-i-wanted-to-tell-you-twice.md#the-news-i-wanted-to-tell-you-twice-index-b)
+
+Good news can arrive in an instant and take hours to enjoy. What kind of listening lets another person discover the full extent of their happiness?
+
 ### 5:33 PM · <a name="it-was-a-lot-of-trouble-and-i-was-glad-to-do-it-index-a"></a>[It Was a Lot of Trouble and I Was Glad to Do It](it-was-a-lot-of-trouble-and-i-was-glad-to-do-it.md#it-was-a-lot-of-trouble-and-i-was-glad-to-do-it-index-b)
 
 What gets lost when I answer every expression of gratitude by denying that the kindness cost me anything?

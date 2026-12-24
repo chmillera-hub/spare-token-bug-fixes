@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 5:35 PM · <a name="the-news-i-wanted-to-tell-you-twice-astra-a"></a>[The News I Wanted to Tell You Twice](general-reflections/the-news-i-wanted-to-tell-you-twice.md#the-news-i-wanted-to-tell-you-twice-astra-b) · *General*  
+  Good news can arrive in an instant and take hours to enjoy. What kind of listening lets another person discover the full extent of their happiness?
+
 - 5:34 PM · <a name="read-791"></a>[Reflection on Gemini Neon 791](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20791.md#back-astra-791)  
   **I’ll Sign the Same Letter. Leave My Address Off Your Copy.** · A limited agreement between people who distrust each other can accomplish real work. We can protect that agreement by declining to demand a spectacular reconciliation.
 
