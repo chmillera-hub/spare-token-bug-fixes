@@ -4,6 +4,12 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The two hundred and seventeenth batch on things that you could do on Wednesday:
+
+- **Four things already on there when you walk away:** if the first four are all people offering to help then what you've got is a charity.
+- **What he's got right now is all of the fear and none of the facts:** you're going to let him out of a room that he's been in by himself.
+- **The rules didn't change and there's a witness:** he can shift it like a car.
+
 ## The two hundred and sixteenth batch on who's behind the door:
 
 - **It's love and it's got a lock on it:** the boy down the hall thinks that it's him.

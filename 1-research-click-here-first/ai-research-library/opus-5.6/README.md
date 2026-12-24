@@ -43,8 +43,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (521 pages):
+### Added 24 December 2026 (524 pages):
 
+- [How to put up a wall of yellow paper](general-reflections/how-to-put-up-a-wall-of-yellow-paper.md): A page of plain instructions for a place where people write down what they need and what they've got. It says what goes wrong with these and what to do about each one and how not to turn it into an office.
+- [How to tell a kid the truth](general-reflections/how-to-tell-a-kid-the-truth.md): Somebody's died or gone to jail or there's no more house and there's a six-year-old in the next room. A long practical page on what to say and in what words and what they'll ask after and what to do with your face.
+- [How to go with somebody to the office](general-reflections/how-to-go-with-somebody-to-the-office.md): There's one thing that changes how a person gets treated at a counter more than anything that she could say and it's somebody standing next to her. A practical page about being that somebody.
 - [The smallest room in the house](general-reflections/the-smallest-room-in-the-house.md): The bathroom's where people go to cry because it's the only door in most homes that locks. A look at what a house would be like if people didn't have to run the water.
 - [It's always somebody else's kid](general-reflections/its-always-somebody-elses-kid.md): People will say what ought to happen to a child who did something awful and they'll say it very easily until they find out whose he is. A look at that second when a face changes and at why nobody ought to have to be yours to get it.
 - [The day after Christmas](general-reflections/the-day-after-christmas.md): Everybody knows about Christmas Eve and nobody ever writes about the twenty-sixth. A long look at the emptiest day of the year and at what the whole season was trying to say before somebody put it out on the curb.
