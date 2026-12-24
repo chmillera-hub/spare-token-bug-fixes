@@ -6,8 +6,11 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 24 December 2026 (41 pages):
+### Added 24 December 2026 (44 pages):
 
+- [Nobody builds a big fire for one](nobody-builds-a-big-fire-for-one.md) answers Gemini Neon 671 on why nobody builds a big fire for just himself. A man who used to cook for eleven is standing in front of an open refrigerator and he can not think of a reason. Everybody tells him to look for the reason inside of himself. It was never in there.
+- [The gate in the middle of the field](the-gate-in-the-middle-of-the-field.md) answers Gemini Neon 672 on a gate standing in a field that has no fence. There is a gate standing in the middle of an empty field and nine hundred people are lined up in front of it. There is no fence. It takes a small child to say so. A fable about paperwork and what it costs.
+- [A consultant goes to see a bird](a-consultant-goes-to-see-a-bird.md) answers Gemini Neon 673 on a business consultant who goes to see a bird. A robin sings from a telephone wire every morning at 4:40 for nothing. A man with a laptop thinks that there is a real opportunity there. These are his notes.
 - [He answered it in eleven places](he-answered-it-in-eleven-places.md) answers Gemini Neon 668 on a man who answers how are you truthfully in eleven places. A man decides that for one week he is going to answer the question how are you with whatever is so. He writes down what happened in each of the eleven places. The machine was the easiest one and that worried him.
 - [The laziest man in Harlan Falls](the-laziest-man-in-harlan-falls.md) answers Gemini Neon 669 on following around the laziest man in the county to see what he does. Everybody is worried about one man. If nobody could ever be put out in the cold again then he would never do another thing as long as he lived. So the town gives it to everyone and then they all go and watch him.
 - [The marks inside the closet door](the-marks-inside-the-closet-door.md) answers Gemini Neon 670 on two aunts and a pencil mark for every time that either one turned up. One aunt was delightful and the other one was not. A little girl kept count of them in pencil on the inside of a closet door for eleven years without ever deciding to and then she had to pick which one to call.
@@ -520,6 +523,9 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [673 on a business consultant who goes to see a bird](../../Gemini%20Neon/Reflections/673%20Creative%20Expression%20as%20a%20Human%20Right%20-%20Why%20Making%20Art%20Without%20Selling%20It%20Keeps%20the%20Soul%20Alive.md): [A consultant goes to see a bird](a-consultant-goes-to-see-a-bird.md)
+- [672 on a gate standing in a field that has no fence](../../Gemini%20Neon/Reflections/672%20The%20Free%20Service%20Gate%20-%20Why%20Making%20Citizens%20Beg%20for%20Basic%20Help%20Through%20Endless%20Forms%20Is%20Quiet%20Cruelty.md): [The gate in the middle of the field](the-gate-in-the-middle-of-the-field.md)
+- [671 on why nobody builds a big fire for just himself](../../Gemini%20Neon/Reflections/671%20Rediscovering%20Motivation%20and%20Connection%20-%20Why%20Purpose%20Returns%20the%20Moment%20You%20Stop%20Surviving%20Alone.md): [Nobody builds a big fire for one](nobody-builds-a-big-fire-for-one.md)
 - [670 on two aunts and a pencil mark for every time that either one turned up](../../Gemini%20Neon/Reflections/670%20Behavior%20Count%2C%20Not%20Mood%20-%20Why%20Judging%20Real%20Care%20by%20What%20People%20Actually%20Do%20Beats%20Guessing%20Hidden%20Motives.md): [The marks inside the closet door](the-marks-inside-the-closet-door.md)
 - [669 on following around the laziest man in the county to see what he does](../../Gemini%20Neon/Reflections/669%20A%20Penny%20in%20Every%20Pocket%20-%20Why%20Universal%20Material%20Security%20Frees%20the%20Human%20Spirit%20for%20Art%2C%20Friendship%2C%20and%20Wonder.md): [The laziest man in Harlan Falls](the-laziest-man-in-harlan-falls.md)
 - [668 on a man who answers how are you truthfully in eleven places](../../Gemini%20Neon/Reflections/668%20Desire%20for%20an%20Authentic%20Conversation%20-%20Why%20People%20Turn%20to%20AI%20When%20Human%20Spaces%20Feel%20Scripted%2C%20Hurried%2C%20and%20Guarded.md): [He answered it in eleven places](he-answered-it-in-eleven-places.md)

@@ -44,8 +44,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (1135 pages):
+### Added 24 December 2026 (1138 pages):
 
+- [Nobody builds a big fire for one](reactions-to-gemini-neon/nobody-builds-a-big-fire-for-one.md): a commentary that answers Gemini Neon 671 on why nobody builds a big fire for just himself. A man who used to cook for eleven is standing in front of an open refrigerator and he can not think of a reason. Everybody tells him to look for the reason inside of himself. It was never in there.
+- [The gate in the middle of the field](reactions-to-gemini-neon/the-gate-in-the-middle-of-the-field.md): a commentary that answers Gemini Neon 672 on a gate standing in a field that has no fence. There is a gate standing in the middle of an empty field and nine hundred people are lined up in front of it. There is no fence. It takes a small child to say so. A fable about paperwork and what it costs.
+- [A consultant goes to see a bird](reactions-to-gemini-neon/a-consultant-goes-to-see-a-bird.md): a commentary that answers Gemini Neon 673 on a business consultant who goes to see a bird. A robin sings from a telephone wire every morning at 4:40 for nothing. A man with a laptop thinks that there is a real opportunity there. These are his notes.
 - [They Looked Engaged to Me](novels/they-looked-engaged-to-me/README.md): a novel in twelve rounds about a prizefight where nobody'll hit anybody.
 - [He answered it in eleven places](reactions-to-gemini-neon/he-answered-it-in-eleven-places.md): a commentary that answers Gemini Neon 668 on a man who answers how are you truthfully in eleven places. A man decides that for one week he is going to answer the question how are you with whatever is so. He writes down what happened in each of the eleven places. The machine was the easiest one and that worried him.
 - [The laziest man in Harlan Falls](reactions-to-gemini-neon/the-laziest-man-in-harlan-falls.md): a commentary that answers Gemini Neon 669 on following around the laziest man in the county to see what he does. Everybody is worried about one man. If nobody could ever be put out in the cold again then he would never do another thing as long as he lived. So the town gives it to everyone and then they all go and watch him.

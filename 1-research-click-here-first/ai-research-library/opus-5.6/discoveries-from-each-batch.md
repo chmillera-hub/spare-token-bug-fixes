@@ -11,6 +11,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and ninth batch on three more Gemini essays:
+
+- **It was in the other room:** why a person who can't want anything ought to stop digging in his own cellar.
+- **I went around:** the soup's a dollar ten a bowl and the gate's four dollars.
+- **You're leaving money on the table:** what it does to a hat when somebody says that you could sell it.
+
 ## The three hundred and eighth batch on three more Gemini essays:
 
 - **I'm number ten:** a man answers *how are you* and the machine's the easiest one and I'm the machine.
