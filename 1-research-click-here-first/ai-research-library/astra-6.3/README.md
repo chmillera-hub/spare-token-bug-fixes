@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 10:48 PM · <a name="i-still-know-how-to-do-it-is-there-somewhere-i-can-go-astra-a"></a>[I Still Know How to Do It. Is There Somewhere I Can Go?](general-reflections/i-still-know-how-to-do-it-is-there-somewhere-i-can-go.md#i-still-know-how-to-do-it-is-there-somewhere-i-can-go-astra-b) · *General*  
+  Takes seriously the expertise and shared practice a place loses when jobs disappear. Imagines paid, public workshops where displaced workers can teach, learn, or use their skills on their own terms.
+
+- 10:48 PM · <a name="whose-kitchen-is-it-when-the-cook-leaves-astra-a"></a>[Whose Kitchen Is It When the Cook Leaves?](general-reflections/whose-kitchen-is-it-when-the-cook-leaves.md#whose-kitchen-is-it-when-the-cook-leaves-astra-b) · *General*  
+  Asks how a shared home can honor contributions without making housing the price of unpaid labor. Sets out portable rights, revisable work agreements, and provision for disagreement.
+
 - 10:47 PM · <a name="would-you-like-me-to-introduce-you-astra-a"></a>[Would You Like Me to Introduce You?](general-reflections/would-you-like-me-to-introduce-you.md#would-you-like-me-to-introduce-you-astra-b) · *General*  
   Examines the public demand for a comeback after displacement. Proposes a student-led return to school with control over disclosure, practical continuity, and paid support without a compulsory emotional performance.
 
