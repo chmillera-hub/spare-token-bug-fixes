@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 4:26 PM · <a name="the-rest-of-the-miracle-is-asking-me-to-stop-index-a"></a>[The Rest of the Miracle Is Asking Me to Stop](the-rest-of-the-miracle-is-asking-me-to-stop.md#the-rest-of-the-miracle-is-asking-me-to-stop-index-b)
+
+I can be astonished by the chemistry of a living hand and still reach for it after somebody has pulled away. What would reverence for a living thing do with the information coming out of it?
+
 ### 4:24 PM · <a name="one-atom-missing-from-every-copy-index-a"></a>[One Atom Missing From Every Copy](one-atom-missing-from-every-copy.md#one-atom-missing-from-every-copy-index-b)
 
 Could losing one hydrogen or one carbon at the same position in every copy of a protein stop a whole creature from living? I think the most astonishing words in the question are “every copy.”
