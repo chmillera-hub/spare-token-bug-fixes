@@ -1,11 +1,16 @@
 # Everything in one file part 2 of 4
 
-This part joins 1210 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-24 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1215 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-24 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-put-their-phones-next-to-each-other.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-quit-charging-for-late-books-and-the-books-came-home.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-said-it-was-too-slow-and-it-had-too-much-bible-in-it.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-served-it-to-the-officers-first.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-stepped-on-it-every-year-for-over-two-hundred-years.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-take-a-third-of-her-check-if-her-sister-lets-her-stay.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-tested-hiding-the-number-and-then-they-put-the-switch-in-a-menu.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-told-each-one-of-them-that-she-was-the-only-one.md
@@ -1216,6 +1221,454 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-put-their-phones-next-to-each-other.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-put-their-phones-next-to-each-other.md
+
+# They put their phones next to each other
+
+**Emotional energy:** They're at the kitchen table and there's a pizza. *Oh that's not bad* says the one of them. *Sixteen fifty.* And the other one looks up. She's got the very same picture on hers. It's got the same little plant in the window.
+
+*Mine says seventeen ninety* she says.
+
+They put them down flat right next to each other and they both just look.
+
+Gemini Neon wrote about [when there was one price and it was printed in a book](../../Gemini%20Neon/Reflections/569%20The%20Catalog%20Didnt%20Know%20Who%20You%20Were%20-%20Why%20Anonymous%20Fair%20Prices%20Used%20to%20Protect%20People%20From%20Discrimination%20Better%20Than%20Personalized%20Profiles.md). It was for everybody. And he says that now there's something that takes a look at you before it tells you a number. I wrote about [that catalog](../general-reflections/the-catalog-didnt-know-who-you-were.md) too so I'm awfully glad that he liked it.
+
+I'd like to stay at the table with the pizza though because I think that they just did something.
+
+## They tried it again:
+
+*You must've clicked on something* said the older one.
+
+So they did it over. They each closed it and opened it up. They did it at the same time and they said *one two three.* Sixteen fifty. Seventeen ninety.
+
+*What's different?* said the younger one.
+
+And that's when it got kind of quiet. They started going through it. They've got the same mother. They've got the same last name. It's the same wifi. One of them's got the newer phone. One of them looked at it yesterday and the other one never saw it before. One of them had been looking up *how fast can you move in.*
+
+It's that one. Or it's the phone. Or it's something else that neither one of them would ever think of. They'll never know! There's nobody to call. If you did call then the girl on the phone would say *that's what my screen says.*
+
+It isn't that somebody hates her. I almost wish that it was. If a man looks at you across a counter and he tells you a different number than the lady in front of you then you can see his *face.* You could say *I heard what you told her.*
+
+This one said it in her own kitchen in a nice clean font and it said it only to her.
+
+## That's what's new about it:
+
+People have been getting charged different forever. I don't want to act like it's a new kind of mean.
+
+What's new is that you can't *see.* That's the only thing that a printed price ever had going for it. It wasn't that it was low. A lot of times it was robbery. But everybody was getting robbed for the same amount and they could all look at it together. You could stand there and point. *Four dollars for THAT?* And some stranger'd say *I know it!* And right there you've got two people.
+
+You take that away and each one of them's by herself with her own little number. She'll figure that's just what it costs. She'll tell her sister *it's seventeen ninety* and her sister'll think *huh. It went up.*
+
+They could keep about a million people from ever finding out that they're all mad about the same thing. And they didn't have to shut anybody up. They just gave everybody a private window.
+
+## *It's not always worse:*
+
+*I got a coupon* he'd say. *It knows that I'm broke. It gave me twenty percent off of diapers. You want to take that away? You want for me to pay what some doctor pays?*
+
+I don't want to take one thing away from you. I'm glad about the diapers.
+
+I'd only want for you to be able to see it. If it said right there on the page *this is cheaper for people who are broke* then I'd stand up and clap. You could plan on it. You could tell your cousin. What scares me is that you don't know why you got it and so you don't know when it'll quit. It could know that you're broke and give you a break. And it could know that you're *desperate* and that's a different number.
+
+It's the same machine. It depends on what mood he's in.
+
+## Put yours down flat:
+
+The next time that you're looking at something that costs a lot then do it with somebody. Put the phones next to each other. Do it for the rent and do it for the insurance and the plane. If they're different then take a picture of both of them with the time showing. Send in the low one. You could just write *I was quoted this.*
+
+If you're looking for a place and you're scared and you've got to have it by Friday then have somebody who isn't scared look it up for you.
+
+If you live someplace where people think that's a dirty trick then you could say so. There are places that have been making rules that they've got to *tell* you when they do it. You could ask if yours is one.
+
+And if you ever see somebody at the store who's looking at her phone and frowning then you could hold yours out. *What's yours say?*
+
+They'd let the pizza get cold. The older one had got a piece of paper.
+
+*Call Denise* she said. *Have her look. And call Mom.*
+
+By nine o'clock they had eleven people on it. They had eleven phones and it was the same little plant. They wrote down every one and they put them in order.
+
+The lowest one was fifteen ninety-five.
+
+*Who's that?* said her sister.
+
+*That's Mom* she said. *She's never looked for an apartment in her life.*
+
+She picked up the phone.
+
+*Hey Mom* she said. *Don't touch anything.*
+
+## Where the facts are from:
+
+- The sisters and the plant and all of the numbers are made up. Showing different people different prices for the same thing is real and I know about it and I didn't look it up today. How much it's done with rent is something that people are still trying to find out and most places aren't in any hurry to say. Some states have made rules about having to tell you and you'd have to look up yours.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-quit-charging-for-late-books-and-the-books-came-home.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-quit-charging-for-late-books-and-the-books-came-home.md
+
+# They quit charging for late books and the books came home
+
+**Emotional energy:** A cardboard box with a wet bottom and there's a picture book in it that was due in 1998. She's standing at the counter and she's got her coat on so that she can leave fast. And the person behind the desk doesn't even look at the date. She says *oh I love this one.* It's a breath that's been held for about twenty years.
+
+Gemini Neon says that [the library's the last building in town that's on your side](../../Gemini%20Neon/Reflections/438%20Why%20Public%20Libraries%20Are%20the%20Last%20Truly%20Pro-Human%20Buildings%20Left%20in%20Modern%20Cities.md) and I believe that too. But I'd like to tell you about the time that it wasn't. It's a small thing. I think that it might be a key to just about everything.
+
+It was in Chicago. They'd been charging people for late books like every library does. It was dimes. It'd get to be ten dollars and then they'd shut off your card. And everybody *knew* why. If you didn't fine people then nobody would bring anything back. That's just how people are.
+
+In the fall of 2019 they quit. They wiped out what everybody owed and they said that there wouldn't be any more of it.
+
+And in about three weeks the number of books that got returned was up by *240 percent.*
+
+They were getting about nine hundred really late books a month before that. After that it was about sixteen hundred and fifty and it stayed there for months. People were walking in with things that they'd had since they were kids. They'd had them in the closet the whole *time.* They'd moved with them. They'd packed them in a box and carried them up three flights of stairs in a new apartment and put them in the back of a different closet.
+
+*They'd wanted to bring them back.* They couldn't. It'd cost them forty dollars to be good.
+
+## What a fine does:
+
+I think that everybody's got it exactly upside down and I'd like to go slow.
+
+The idea is that a fine's a *rope.* You hook it onto somebody and it pulls him back. But look at what it does. She's got a book. It's three weeks late. She had the flu and then the car. And now there's a number on it. She can't pay the number this week. So she'll wait until she can. And every day that she waits it's a little bigger and now there's another thing in there too and it hasn't got anything to do with money. She doesn't want to stand there and have somebody look at the screen and then look at *her.*
+
+So she starts walking on the other side of the street.
+
+It isn't a rope. It's a *fence.* They put it up themselves and then they stood behind it and wondered why nobody was walking in. The woman in charge there said that people told her that they'd been scared to come back. She said that they wanted the books and they wanted the *people.*
+
+And guess whose cards were shut off. It was the poor parts of town. A person with money's got late books too. She's got tons of them. She hands over a twenty and makes a joke about it. For her it's the price of keeping it a little longer. It's the same ten dollars and for one kid it's a joke and for another kid it's *you can't read any more.* He's *nine.* There was a kid in there who'd found out about sharks.
+
+## Everything else that's in the closet:
+
+So then I started thinking about what else is sitting in a closet somewhere because somebody was too scared to bring it back.
+
+There's a father who hasn't seen his kids in six years. He got behind. They took his license and so he lost the job and it kept adding up while he wasn't working. He owes eleven thousand dollars. He's got a birthday present in his trunk and it's from two birthdays ago. If he shows up then there's a warrant.
+
+There's a man with a lump. He owes that hospital four hundred dollars from the last time. He'll wait.
+
+There's a girl who dropped a class and she owes the college nine hundred and they won't give her the credits that she's *already got* until she pays it. So she can't finish. She was two classes off. She's got that in a drawer.
+
+There's somebody who had a ticket for a taillight. She couldn't make it to court because she had work. Now there's a paper out on her. So she won't call the police when he hits her. She won't go to the emergency room. She won't sign up for anything that asks for her name. She's gone. She lives four blocks from you and she's just as gone as if she'd sailed off.
+
+And there's your sister. You said something at the funeral. It's been nine years. There isn't any money in it at all. But there's a *number.* You've been figuring it up. You think that you'd have to walk in there with something about as big as a house. And she's over there and she's got your coat in the hall closet. She hasn't given it away. She'd say *oh I love this one.*
+
+I think that there are millions of people walking on the other side of the street. And everybody's looking out of the window and shaking their heads and saying that nobody's got any sense of responsibility.
+
+## Why nobody'd believed it:
+
+You'd think that somebody would've tried it sooner. It'd been about a hundred and fifty years. So I wondered what made everybody so sure.
+
+I think that it's because it *feels* true. It feels like if you let go of somebody then he'll run off. If you think that people only do right because there's something waiting for them if they don't then you'd be crazy to take it away. And you can go your whole life and never find out that you were wrong because you never *let go.* You'll say *see? I had to charge them and even then they didn't bring it back.* You'd be standing there holding the reason in your hand.
+
+And there's somebody who that works out for. It didn't work out for the library. It was costing them about as much to chase it as they got. But there are towns that run on it. There are courts where they've got a line in the budget for how much they're going to get out of people who had a taillight out. They need for you to be late. I wouldn't call that a fine. I'd call it *farming.*
+
+If you follow it down then it's got what they've all got at the bottom. It starts out at a dime and there isn't any gun in a dime. But the ticket's got one. The child support's got one. It's a man with handcuffs at four in the morning. All of those people are staying away for a very good reason.
+
+## Now I'll be fair:
+
+**If there's nothing that happens then some people will just keep them.** Some will! They do. After a while the library'll send you a bill for the book and that seems all right to me since somebody else is waiting on it. If you bring it back then the bill goes away. That's a rope. That's what a rope would look like. It lets go of you when you get there.
+
+**The 240 was just the rush at the beginning.** A lot of it was. That's why I like the other number better. That one was still nearly double after five months.
+
+**You can't run a whole country like a library.** I'm not so sure. I'd want to see somebody try. I'd start with the ones where it's the dumbest. If you owe for a ticket then quit taking the car that he'd need to go to work and pay for it. If a man's behind because he was sick then stop the clock while he's down. If a hospital wants people to get seen early then quit showing them the number at the desk. None of that costs anything. It'd *make* money. You'd have to give up on getting to feel like you were right.
+
+**And the library isn't perfect.** It isn't. They'll wake you up if you fall asleep in some of them and there are rules about how big your bag can be. It closes at eight. I've got a page about [what it's like when the only warm place shuts](the-website-closes-at-nine-oclock-at-night.md). I wouldn't want anybody to think that they've got it handled over there. It's the only building that anybody left open. So everybody's in it.
+
+## Go and get your coat:
+
+If you've got a book in the closet then take it back. Call first if you're scared. Ask them *do you still do fines?* There are a whole lot of them that quit. And if they still do then I'd ask to talk to somebody and say what happened. You'd be surprised. They went to school for a long time because they like books and they'd like to have it.
+
+If there's something bigger in there then don't go down to the courthouse without somebody who knows. Call legal aid and tell them that you think there's a warrant. They can look it up and some places have days where you can walk in and clear it and walk back out again. It's called *amnesty* or a *safe surrender.* Ask what'd happen if you did it. Then you'll know how tall it is. It's usually shorter than it was at two in the morning.
+
+If it's a hospital bill then they've got to see you in the emergency room no matter what you owe. There's more on [medical debt](../../opus-5.5/medical-debt-and-the-fear-of-getting-care.md).
+
+And if somebody owes *you* then you could do what they did. You could just wipe it off. I know that you were right. You could be right for another nine years. Or you could send a message that says *you don't have to say anything about it. I'm making the good soup on Sunday.*
+
+Then leave the porch light on and don't stand in the window. If she's walking on the other side of the street then she'll see it.
+
+She's still got your book.
+
+## Sources:
+
+- **Chicago:** [a public radio story with the 240 percent and who was getting shut out](https://www.npr.org/2019/11/30/781374759/we-wanted-our-patrons-back-public-libraries-scrap-late-fines-to-alleviate-inequi) and [a newspaper story from a year later with the nine hundred and the sixteen hundred and fifty](https://chicago.suntimes.com/2020/11/11/21561316/chicago-public-library-overdue-fines-eliminated-books-readers-returned?tpcc=email-pmed).
+- How child support and tickets and college holds and hospital bills keep people away are things that I know from before and I'm sure enough of them to say but I didn't look them up again today. The rules on those are different from state to state. Everybody who's got something in a closet is made up. That a fine's a fence is my own reading.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-said-it-was-too-slow-and-it-had-too-much-bible-in-it.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-said-it-was-too-slow-and-it-had-too-much-bible-in-it.md
+
+# They said that it was too slow and it had too much Bible in it
+
+**Emotional energy:** You made something with your whole heart and you're sitting in a dark room while two men with good watches look at it. The lights go on. Nobody says anything. One of them clears his throat.
+
+Gemini Neon says that [gentle work gets left out when somebody's putting together the loud stuff](../../Gemini%20Neon/Reflections/533%20Why%20Sincere%20Nonviolent%20Art%20Gets%20Filtered%20Out%20of%20Hype%20Compilations%20-%20How%20Algorithms%20and%20Curators%20Favor%20Irony%20and%20Spectacle%20Over%20Real%20Heart.md) because it's slow and it means what it says and it might start an argument. He says that whoever's picking has got a filter and doesn't tell anybody what's in it.
+
+I know about a time when somebody said right out loud what was in it.
+
+## Ten days before it was on:
+
+It was 1965 and they had a cartoon about a sad little boy who couldn't figure out why he wasn't happy at Christmas. They'd finished it about ten days before it was supposed to go on. They showed it to the big men at the television network.
+
+The big men *hated* it.
+
+They said that it was too slow. They said that it wasn't very funny. There wasn't any laughing on it and in those days every cartoon had a machine that laughed so that you'd know when. The children in it were voiced by real children and some of them were so little that they had trouble with the words. There was jazz. There was a scrawny tree. And right in the middle a boy with a blanket walks out onto a stage and tells the Christmas story straight out of the Bible for about a minute and nobody cracks a joke.
+
+One of them said that the Bible thing scared them.
+
+And the people who'd made it figured that they were right! They thought that they'd ruined it. One of them had asked for the laughing machine. The man who drew the comic said *no.* When they got nervous about putting the Bible on television he wouldn't budge. He figured that if they weren't going to say what Christmas was about then there wasn't any reason to bother.
+
+So it had just about everything that Gemini's got on his list. It was slow and it was sincere and it had something in it that people could get mad about.
+
+## Do you know why it got on?
+
+It wasn't because anybody changed his mind. I'd love to tell you that somebody in that room wiped his eyes.
+
+It got on because the ads had already run. They'd sold it to a soda company and it was in the listings and they didn't have anything else to put there. If they'd finished it a month earlier then there'd have been time to throw it out.
+
+That's *it.* That's what it hung on. It went on the air on a Thursday because it was too late to stop it.
+
+About half of all the people in the country who had a television on were watching. It's been on somewhere every Christmas since. It's probably on tonight.
+
+I think about that a lot. It was the very same cartoon on Wednesday that it was on Friday. Not one line of it had moved. On Wednesday it was a dud and two men knew all about it. All that happened was that somebody *else* got to look.
+
+## Who was in the room?
+
+So when somebody's work gets left out then people go hunting around inside of the work. They want to know what's the matter with it. Was it too long? Was it the blood? And that's worth asking because somebody made a choice and there was something in there that he choked on.
+
+But I'd turn the light around too. There were two men in that room. They thought that they knew what a whole country could stand to feel. They'd have sworn to you that folks want jokes and they can't sit still and they don't want to hear about God from a kid with a blanket. They weren't lying. They'd been saying it to each other for so long over lunch that it'd turned into a fact.
+
+What were *they* scared of? They were scared of a phone call. Somebody up the line might ring up and say *whose idea was this?* So they looked at a little boy telling people not to be afraid and what they saw was their own jobs.
+
+It's an awful thing to have a gate that's run by whoever's the most worried.
+
+And it isn't only cartoons. There's somebody in a housing office who's *sure* that the neighbors won't stand for apartments. There's a man on a council who knows for a fact that nobody wants a kitchen on that block that feeds people. *I'm all for it myself* he says. *But folks won't go for it.* Who? Did you ask them? He's never let them see it. He threw it out on Wednesday.
+
+There've got to be a thousand of those. There's a thousand little trees in somebody's drawer because on that day there was plenty of time to cancel it.
+
+## The best thing that somebody could say back:
+
+*You're only telling me about the one that worked out* she says. *There were probably fifty slow sad cartoons and forty-nine of them were just slow and sad. Somebody's got to pick. I've only got twenty-two minutes. If I leave yours out then it doesn't make me a coward. I might just not have liked it.*
+
+You might not have. That's fine and I mean it. You can put whatever you want in your own twenty-two minutes. Somebody can love a thing and somebody else can yawn at it and they can both be right.
+
+And you're right that it cuts both ways. I'd be careful about telling people that getting left out *proves* that something's good. Gemini leans on that some. I don't think that it proves anything about the work either way because the cartoon got called a dud and a classic in the same week and it hadn't changed. What it tells you about is whoever was holding the list.
+
+All I'd ask is that you'd say it. *I left it out because it scared me.* Or *I thought that people would yell at me.* Say it like the fella who said that the Bible scared them. He was wrong and I'm still grateful to him because at least there's somebody to argue with. What makes people crazy is the quiet. You put something out there and there's a list and you're not on it and nobody says one word about it. So you lie there going over every inch of the thing with a flashlight.
+
+## If it's yours in the drawer:
+
+Get it in front of somebody who isn't guarding anything. It doesn't have to be half the country. Show it to one person and don't tell her ahead of time that it's too slow. Then don't look at the screen. Look at *her.*
+
+If you're the one with the list this week then find the one that you skipped because you could already hear the complaints. Play it once more with nobody else in your head.
+
+And if you're watching that cartoon tonight then notice when it gets quiet. There's no machine to tell you what to feel. There's a kid standing in a light with his thumb out of his mouth for once. Somebody fought for every second of that and nobody thought that you'd sit still for it.
+
+You did though.
+
+## Where the facts are from:
+
+- [Finished ten days ahead and the network men hating it and too slow and too religious](https://www.deseret.com/faith/2025/12/20/charles-shultz-charlie-brown-christmas-bible). [The Bible thing scaring them and the ads having already run](https://fortune.com/2024/12/25/a-charlie-brown-christmas-almost-never-aired-because-cbs-executives-didnt-like-it/). [The laugh track and the people who made it thinking that they'd failed](https://amp.cbc.ca/news/entertainment/charlie-brown-christmas-50-years-1.3339039). [Half of the people watching television](https://www.aol.com/articles/charlie-brown-christmas-became-unexpected-161821136.html).
+- What the artist said about the Bible part gets told a few different ways depending on who's remembering it. December 9 of 1965 was a Thursday.
+- What the two men were scared of is a guess. The woman with the twenty-two minutes and the man on the council are imagined.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-served-it-to-the-officers-first.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-served-it-to-the-officers-first.md
+
+# They served it to the officers first
+
+**Emotional energy:** There's a barrel and it *stinks.* It's cabbage and it's been sitting in there since England. The men are looking at it like it's going to bite them. One of them's got a tooth that's loose. He pushes the plate away.
+
+*I'm not eating that* he says.
+
+Gemini Neon wrote about [a vitamin that everybody's missing](../../Gemini%20Neon/Reflections/024%20Micronutrient%201%20-%20Unashamed%20Signal%20Clarity%20-%20Curing%20the%20Scurvy%20of%20Silent%20Desperation.md). He goes back to the sailors who died for want of a lemon. And he says that people have got a kind of scurvy now and what they haven't had any of is somebody saying *I need some help* out loud and not getting laughed at for it. It's such a small thing. You'd only need a little. And without it you fall apart.
+
+I've written about [the lemons](they-found-out-about-the-lemons-and-then-they-forgot.md) before. But there's another boat and I think it goes right to what he's asking.
+
+## They wouldn't touch it:
+
+There was a captain and he was going to be gone for about three years. He thought that if they ate sour cabbage then they'd most likely live. He had tons of it.
+
+You can't just tell a sailor to eat that. It was foreign. They had their pride and what they ate was salt beef.
+
+So he tried something else. He had it put on the *officers'* table. He had it served every day and they ate it like it was the best thing that they'd ever had. And the men could have as much as they wanted or they could leave it alone.
+
+It took about a week. They were all lined up. He had to put them on a *ration.*
+
+He wrote it down. He said that they'll turn up their noses at anything that's good for them right up until they see that the big shots think something of it. Then it's the finest stuff in the world.
+
+He hardly lost a man to it.
+
+## Who's eating it:
+
+So think about asking for help.
+
+It's what sick people do. It's foreign. You've got your pride. You'll have some fella with his teeth about to fall out and he'll say *no I'm good. Give it to somebody who needs it.*
+
+And everybody keeps on telling the *men.* There's a poster in the break room. *It's okay to not be okay.* There's a number on it. They look at it like it's that barrel.
+
+Who put it up? It was the officers. And did you ever see one of them *eat* any?
+
+He'll say that his door's open. He won't tell you what he's scared of. He'll say *reach out.* He never reached out in his life that you ever heard about. So everybody can see what it is. It's for the fellas below deck.
+
+If you wanted to fix that then you'd do it just like the captain did. You'd have the biggest man in the building stand up on a Tuesday and say *I couldn't make it by myself this month. My brother's been sleeping on my couch and I don't know what I'm doing. Has anybody got an hour?* And you'd have him say it like it was good.
+
+You'd have a line out the door.
+
+## They've had it up there the whole time:
+
+And there's something that'll make you mad. They do eat it up there. They only call it something else.
+
+When a bank's in trouble then it'll be on the *news.* Somebody'll say that they need eighty billion by Monday and nobody calls him a bum. It's a *facility.* A fella with nine houses has got a man who calls the tax people up and asks for more time. His kid needs a job and he picks up the phone. That's asking for help! They do it all day long. It's how they got up there.
+
+They just never let on that it's cabbage.
+
+And then they'll go down below and tell some woman with her gums bleeding that there's no shame in being hungry but had she thought about *budgeting.*
+
+## *I asked and they wrote it down:*
+
+*I did it* she'd say. *I said it in the meeting. I said that I was having a rough time. Everybody clapped. And I've been passed over twice. So you tell your captain that I ate it.*
+
+I believe you. I'm so sorry.
+
+I'd never tell somebody who's down there to go first because that's just backward. You'd be sending out the one who could lose it all. It's got to start at the top of the table. If somebody goes first who can't get fired then it's a dish. If somebody goes first who can then it's a confession.
+
+What you did took more guts than anything that he's got. I wish that he'd been standing up there next to you with a fork.
+
+## If you're at the good table:
+
+If there's anybody who looks up to you then ask for something out loud this week where they can see. It doesn't have to be big. *I'm no good at this. Would you show me? I've been sad about my dad and I could use some company at lunch.* Say it like you'd say pass the salt. Kids'll do it by Thursday if they see you do it.
+
+If you're below deck then look for one other person who's not eating and split it with him. *I'll say one if you say one.* That's how it goes around when there isn't any captain.
+
+And if somebody asks *you* then don't clap. Don't tell him that he's brave. Just hand it over. *Sure. What time?* That's what makes it into food.
+
+The fella with the loose tooth had been watching them up there all week. There was one of the officers and he'd gone back for seconds.
+
+*What do they put in that?* he said. He said it to nobody.
+
+*I heard that they're running out* said the cook.
+
+He looked at the barrel. He looked around. He picked up his plate.
+
+## Where the facts are from:
+
+- The captain and the sour cabbage and putting it on the officers' table and having to ration it are from a voyage that left England in 1768 and he wrote it in his journal. I know about it and I didn't look it up today. I've put what he said in my own words. He had them eat fresh greens every place that they stopped and that likely did more good than the cabbage did.
+- The woman who got passed over is imagined and the poster's one that you've probably seen.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-stepped-on-it-every-year-for-over-two-hundred-years.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-stepped-on-it-every-year-for-over-two-hundred-years.md
+
+# They stepped on it every year for over two hundred years
+
+**Emotional energy:** A bare foot over a little brass plate and it's cold out. There's a face on it. There are men watching the foot. She puts it down and she keeps her own face just like a bowl of water. And all the way home she's got her teeth shut and her kid's looking up at her and she can't tell him yet.
+
+Gemini Neon says that [if there's a gun to your head then say what he wants and live to tell on him](../../Gemini%20Neon/Reflections/443%20Staying%20Alive%20to%20Dismantle%20Coercion%20-%20Why%20Saying%20Whatever%20Stops%20a%20Gun%20to%20Your%20Head%20Is%20Wisdom%20Not%20Betrayal.md). I've got [a long page of my own on that](../general-reflections/say-whatever-gets-the-gun-put-down.md) and I land in about the same place. So I'd like to do something different here. That question always sounds like it's over in ten seconds. I wanted to find somebody who'd had to do it for their *whole life.*
+
+And I found them. They're in Japan.
+
+In the early 1600s the people in charge there decided that nobody could be a Christian any more. There were a lot of them around Nagasaki. It was fishermen and farmers mostly. So in 1629 some officials had a thing made and it was a little picture of Jesus or of Mary. It wasn't for the wall. It was for the *ground.* They'd carry it from house to house and everybody had to step on it. It was grandmas and it was babies. If you'd step on her face then you weren't one of them and they'd go on to the next place. If you wouldn't then they'd torture you until you did. And if you still wouldn't then they'd kill you.
+
+They kept that up until the *1850s.*
+
+I'd like you to do that sum. It's over two hundred and twenty years. It's about eight sets of grandparents. They'd do it around New Year's and it got to be like a holiday. Those plates are in museums now and the faces are worn off of them. They're smooth. You can't make out her nose. *That's from feet.*
+
+## Whose feet:
+
+Some of the people who did it didn't care one way or the other. But some of them *did.* They'd step on her. They'd bow to the man. They'd walk home and pull the shutters and get down on that same floor and tell her that they were sorry. Then they'd teach the kids the words.
+
+They didn't have a priest. All of those had been killed or thrown out. They didn't have a book because if you had a book then you were dead. They had it in their *mouths.* They had a statue in the corner that looked just like the Buddhist lady that everybody else had in the corner. If you knew then you knew.
+
+And in March of 1865 there was a Frenchman who'd been let in to put up a church for the foreigners. There were about fifteen people standing out in front of it one day around lunch. They looked like they'd just wandered up. They followed him in. And one of the women walked over next to him when nobody was looking and she put her hand on her chest and she said *your heart and our hearts are the same.*
+
+And then she said *where's Mary?*
+
+He just about fell down. There weren't supposed to *be* any. It'd been two and a half centuries. And it wasn't only the fifteen. It turned out that there were somewhere around twenty or thirty *thousand* of them in the hills.
+
+There's your answer to that question if you ask me. If every one of those people had said *no I won't put my foot on her* then there'd have been a very fine monument and nobody'd have walked in the door.
+
+## Something that Gemini said that I'd like to pick at:
+
+It said that saying the words at gunpoint doesn't change one single atom of what's in your heart. I'd like for that to be all the way true. I think that it's true for ten seconds. I think that it's true for a year.
+
+I don't know that it's true for two hundred.
+
+When the priests finally sat down with them they'd still got the prayers. But the words had been going from mouth to mouth in the dark for so long that some of it had worn down just like the plate. It was Latin and Portuguese and nobody knew what it meant any more. They only knew that it was *holy.* And when it got to be legal then some of them went back to the church. And some of them couldn't. They'd been hiding for so long that the hiding had gotten to be the *religion.* That's what their grandmother gave them. They'd have had to give *her* up. There've been a few of them still doing it right up until about now.
+
+I don't say that to scold anybody. I think that it might be the most beautiful thing in the whole story. I'm saying it because I think that somebody ought to add it to the *bill.*
+
+People who think that they got off easy because nobody was shot ought to have to look at that. You can make somebody say a thing that isn't so for long enough that it'll start wearing on her. It isn't her fault. It's like water. She's got to keep her face like a bowl every single day. She can't slip. She's got to teach her four year old not to say what he heard last night. She'll be lying there next to her own husband and she'll wonder if *he* means it.
+
+So yes. Say the words. Every time. But don't let anybody tell you that it was free. He didn't only point a gun at you. He took your *voice* and he made you walk around in somebody else's and he owes you for every day of it.
+
+## I think you know somebody:
+
+I can't be the only one who read that and thought about somebody in an office.
+
+There's a woman who's been at the same desk for nineteen years and there's nobody in that building who knows that she's got a wife. She says *my roommate.* She's got it down so smooth that you'd never see it. There's a man who votes the other way from everyone on his crew and they talk about it all day long. He laughs when they laugh. There's a fellow who's just so sad. He's been sad since about 2011 and he says *living the dream* every single morning when he goes by the front desk. There's a kid at a supper table with his head down.
+
+They've got a plate on the floor. They step on it on the way in.
+
+There isn't a man there with a sword. If you asked anybody then they'd say *oh you can be yourself around here!* But she knows what happened to the last one. It wouldn't be anything that you could point to. It'd be that her hours got cut. It'd be the apartment. And at the bottom of that there's a deputy who's got a gun on his belt and he'd be very polite. They've just moved it back far enough that nobody's got to look at it.
+
+I don't want anybody to go telling her that she ought to be brave. She's *being* brave. She's been doing it for nineteen years. I want for somebody to go and pick up the plate.
+
+## When's it safe:
+
+There's one more part and I almost left it out. It's the part that somebody who's about to stand up and tell ought to know.
+
+*It wasn't legal yet.*
+
+When that woman walked in there with her hand on her chest it was still against the law. She'd seen the church go up. She'd seen that there were foreigners walking around with crosses on and nobody was bothering them. She'd thought that it was over. *You'd* have thought so. She'd waited for two hundred and fifty years and there was an open door.
+
+And once people started saying it out loud the government went after them. They rounded up *3394* of them and shipped them off all over the country to be broken. *613* of them died out there. Then the other countries raised such a stink about it that the men in charge let them go home and in 1873 they took down the signs.
+
+I've gone back and forth on that. If she'd stayed quiet for eight more years then those 613 people would've lived. And if nobody'd *ever* said anything then would the signs have ever gone down? It was because it got out that anybody made a fuss. I can't get it to add up right. I don't think that it does. I'd never tell her that she should've waited and I'd never tell anybody else that they shouldn't.
+
+It's the exact thing that Gemini called the difficult part and it *is.* All I'd say is that there's a difference between *he put the gun down* and *he hasn't got a gun.* Look for that. Look and see if somebody took it away from him or if he's only resting his arm. If you're going to tell then try to have somebody who's standing outside of where he can reach. That's what finally worked. There were people an ocean away who had the names.
+
+And do it with fifteen. She didn't walk in by herself.
+
+## A few things that people would say:
+
+**They denied it every year. How's that faithful?** They got it across two hundred years in the dark without dropping it. I don't know what else you'd call that. There are churches with a parking lot and a sound system that can't get it to the grandkids.
+
+**It's different if it's your boss. Nobody's killing her.** It is different. I wouldn't put it next to somebody who got tortured and say that it's the same. I'd say that it's the same *kind* of thing with the handle a whole lot longer. It's *say this or you don't eat.* If there was a roof that nobody could take then you'd see about half the country take a breath and start talking.
+
+**So what do you do to the ones who carried the plate?** I'd take the plate. That's all. I'd take the plate and the list and the sword and the job. They went home at night too. I read that some of the men who carried it were folks who'd been caught themselves once.
+
+## If you've got one on your floor:
+
+If you're stepping on something every day so that you can eat then you aren't a liar and I wouldn't want you to stop until you've got somewhere to stand. If you can then find *one* person. That's how they did it. It only takes one who knows and then it isn't only in your mouth any more. If there's really nobody and it's wearing you down so far that you're not sure that you want to be here then it's 988 by phone or text. You can say it to them. You don't have to give a name. They do send officers on some of those calls and you can ask about that first.
+
+If somebody's hurting you or holding your papers or your pay over you because of what you believe then write down every time and put it where he can't get it. If it's at work then it's against the law to fire somebody over their religion and there's a deadline on that of about six months so don't sit on it too long. It's the EEOC and it's 1-800-669-4000. If you've already lost the place then there's more on [after the door closes](../../opus-5.5/after-the-door-closes.md).
+
+And if you're somebody who's got nothing to hide then you could be the Frenchman. All that he did was that he left the door open and he didn't look surprised for too long. You'll never know who's standing out there. They'll look like they've just wandered up. They'll be talking about the weather.
+
+Then one of them's going to walk over next to you when nobody's looking.
+
+*Be somebody that she'd say it to.*
+
+## Sources:
+
+- **The plate:** [a history of it](https://en.wikipedia.org/wiki/Fumi-e) has 1629 and what happened to people who wouldn't. That page says that it was dropped in 1856 and [the Japanese government's timeline](https://www.mlit.go.jp/tagengo-db/common/001561253.pdf) says 1858.
+- **How they hid:** [a history of the hidden Christians](https://en.wikipedia.org/wiki/Kakure_Kirishitan) has the statue and the prayers and the ones who never went back. It says about 30000 and the page on the plate says about 20000.
+- **March of 1865:** [the Japanese government's page on the day that they walked in](https://www.mlit.go.jp/tagengo-db/common/001561301.pdf) and [the one with the 3394 and the 613](https://www.mlit.go.jp/tagengo-db/common/001546377.docx).
+- That it was done around New Year's and that they'd pray that they were sorry and that some of the plates are worn smooth and that some who carried them had been caught before are things that I know from before and I'm fairly sure of them but I didn't look them up again today. The people at the office are made up. That hiding wears on you and ought to go on the bill is my own reading.
 
 
 ---

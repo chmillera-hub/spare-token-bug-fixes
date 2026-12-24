@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-24 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 3950 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 3955 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -386242,8 +386242,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (144 pages):
+### Added 24 December 2026 (149 pages):
 
+- [The handcuffs were too big for her](general-reflections/the-handcuffs-were-too-big-for-her.md): Police have put handcuffs on six year olds for having tantrums at school. When a building has an officer in it and no nurse then everything that a child does starts to look like a crime.
+- [Affordable for who?](general-reflections/affordable-for-who.md): A sign says affordable housing and the rent on it's more than a dishwasher makes in a month. The word has a formula in it and the formula uses other people's money.
+- [It's a hundred and twenty degrees in the cell](general-reflections/its-a-hundred-and-twenty-degrees-in-the-cell.md): Prisoners in Texas and other states are cooked in concrete buildings with no air conditioning while the pigs on the prison farm get misted. Nobody was ever sentenced to that.
+- [They never paid the rent on the whole country](general-reflections/they-never-paid-the-rent-on-the-whole-country.md): The United States signed hundreds of treaties that said what it would give in return for the land. It took the land and quit paying and then it called the people who were owed a burden.
+- [The last drugstore in town](general-reflections/the-last-drugstore-in-town.md): When a town's only pharmacy closes then people start skipping pills. Three companies in the middle decide what every pharmacy gets paid and they've been paying less than the pill cost.
 - [The Second Question](novels/the-second-question/README.md): twelve short chapters on how to talk with somebody for real and what to do with your face.
 - [They wore diapers so that the chickens wouldn't back up](general-reflections/they-wore-diapers-so-the-chickens-wouldnt-back-up.md): Workers in poultry plants have worn diapers because supervisors wouldn't let them leave the line. A look at what a cheap chicken breast costs and who gets the bill.
 - [She signed a paper that said that she can't make sandwiches](general-reflections/she-signed-a-paper-that-said-she-cant-make-sandwiches.md): Companies made sandwich makers and janitors and hairdressers sign papers saying that they couldn't work for anybody else. It's a leash that was made for executives and got put on people making nine dollars an hour.
@@ -387221,6 +387226,14 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and seventieth batch on what gets promised and who's behind the counter:
+
+- **She had to stand on a stool for the picture:** and what they fired him for was not filling out the form.
+- **She's being measured with somebody else's paycheck:** a software company opened and her rent got recalculated.
+- **A pig's worth something:** that was the state's reason.
+- **It isn't welfare:** it's a mortgage payment and it's a hundred and seventy years late.
+- **These people did it with a formula:** if somebody'd used a truck then there'd be an arrest.
 
 ## The hundred and sixty-ninth batch on what a job does to a body:
 
@@ -389685,6 +389698,11 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [The handcuffs were too big for her](the-handcuffs-were-too-big-for-her.md): Police have put handcuffs on six year olds for having tantrums at school. When a building has an officer in it and no nurse then everything that a child does starts to look like a crime.
+- [Affordable for who?](affordable-for-who.md): A sign says affordable housing and the rent on it's more than a dishwasher makes in a month. The word has a formula in it and the formula uses other people's money.
+- [It's a hundred and twenty degrees in the cell](its-a-hundred-and-twenty-degrees-in-the-cell.md): Prisoners in Texas and other states are cooked in concrete buildings with no air conditioning while the pigs on the prison farm get misted. Nobody was ever sentenced to that.
+- [They never paid the rent on the whole country](they-never-paid-the-rent-on-the-whole-country.md): The United States signed hundreds of treaties that said what it would give in return for the land. It took the land and quit paying and then it called the people who were owed a burden.
+- [The last drugstore in town](the-last-drugstore-in-town.md): When a town's only pharmacy closes then people start skipping pills. Three companies in the middle decide what every pharmacy gets paid and they've been paying less than the pill cost.
 - [They wore diapers so that the chickens wouldn't back up](they-wore-diapers-so-the-chickens-wouldnt-back-up.md): Workers in poultry plants have worn diapers because supervisors wouldn't let them leave the line. A look at what a cheap chicken breast costs and who gets the bill.
 - [She signed a paper that said that she can't make sandwiches](she-signed-a-paper-that-said-she-cant-make-sandwiches.md): Companies made sandwich makers and janitors and hairdressers sign papers saying that they couldn't work for anybody else. It's a leash that was made for executives and got put on people making nine dollars an hour.
 - [The teacher bought the pencils](the-teacher-bought-the-pencils.md): Teachers spend hundreds of dollars of their own on supplies and granola bars and winter coats. The country runs its schools on the love of people who can't afford to live near them.
@@ -393389,6 +393407,69 @@ She looked down at him. He'd got jelly in his eyebrow.
 ## Where the facts are from:
 
 - In the United States an officer of the court is who comes if somebody doesn't leave when a judge says so and in a lot of cities now people do get ticketed or arrested for sleeping outside and the Supreme Court said in 2024 that a city could do that. I know that and I didn't look it up. If somebody's behind on the rent then calling 211 or a legal aid office before the court date's worth doing because more people win or get more time when they show up and even more do with a lawyer. The boy and his mother and Mr. Pell are made up.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/affordable-for-who.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/affordable-for-who.md
+================================================================================
+
+# Affordable for who?
+
+**Emotional energy:** A ribbon and a big pair of scissors and people clapping. A woman across the street who's doing a sum on her phone and getting the same answer twice.
+
+## The ribbon:
+
+There's a new building going up and there's a sign on the fence that says AFFORDABLE HOUSING. The mayor's there with a yellow helmet on. Somebody from the bank's there and the developer says that he's proud to be giving something back. There's a woman across the street with a bag of laundry and she's thinking *finally.*
+
+She looks it up that night. There are eighteen apartments out of a hundred and eighty. A one bedroom's going to be seventeen hundred and forty dollars. She washes dishes at a hotel and she clears nineteen hundred in a month. She checks again to see if she's read it wrong.
+
+She read it right. It's affordable. It's just not for *her* and nobody at the ribbon mentioned it because in a way they didn't know.
+
+## The recipe:
+
+There's a formula in that word. Officials take the income of everybody in the whole region and find the one in the middle. In a big metro area that takes in the suburbs with the horse farms and the doctors. Then they say that a place is affordable if somebody who makes a certain share of *that* could rent it for about a third of his pay. It might be sixty percent or eighty. In some deals it's a hundred and twenty.
+
+So if a lot of rich people move to town then the middle goes up. If the middle goes up then the *affordable* rent goes up too. She didn't get a raise. A software company opened an office and her rent got recalculated. She's being measured with somebody else's paycheck.
+
+What would it look like if they'd used hers? A third of nineteen hundred's about six hundred and thirty dollars. There isn't a single apartment in that building for that or in that zip code. In the whole United States there isn't one state or one county where a person working full time at the minimum wage can rent an ordinary two bedroom at a fair price. For every hundred of the poorest renters there are around thirty-five places that they could pay for and that are open.
+
+The people with the scissors will tell you how many *units* they've put up. I'd like to hear them say how many dishwashers are sleeping in them.
+
+## What was traded for it:
+
+Nobody does it for nothing. For those eighteen apartments the developer might get to build eight stories higher than the rules allow. He might get a tax break that runs for thirty-five years. If somebody adds that up then it can add up to more than what it'd have cost for the city to just go and build the eighteen by itself and give them away.
+
+And there's generally an end date on it and hardly anybody at the ribbon brings that up. It's affordable for fifteen years or thirty. After that he can charge what he likes. There are people who got into one of those in 1996 and thought that they were home and they've been getting letters. She's eighty-one now. There's a deputy with a gun at the end of the letter in the same way that there is for anybody.
+
+There used to be another kind. The government would build it and own it and charge people a third of whatever they really made even if that was forty dollars. Then in 1973 a president stopped it and in the 1980s another one cut the housing money by about three quarters and it was right around then that people started to see a lot of folks sleeping in doorways. There's been a law since 1998 that says that the public can't ever have *more* of those than it had in 1999. They've torn down a couple of hundred thousand.
+
+I'd like to say that again since I had trouble believing it. It's against federal law to add any.
+
+## *If they made it cheaper then nobody'd build it:*
+
+*Land's expensive and so are lumber and labor. A builder can't lose money on every apartment. You need more housing of any kind and then the prices will come down.*
+
+It's true that somebody can't rent out a new place for six hundred dollars and pay back a bank at seven percent. I believe the man when he says that the numbers don't work. And in a good many towns there aren't enough homes because of rules that say that nobody can put up anything but one big house on a big lot. If those were loosened then it'd help. It's helped in a few cities where they've done it.
+
+But listen to the first part again because he's told you the entire thing. *The numbers don't work.* So a home for a dishwasher is something that can't be made by a person who's got to make money from it. All right. Then it's like a fire truck. Nobody waits for the numbers to work on a fire truck.
+
+In Vienna about half of the people in the whole city live in places that the city owns or helped to build and they've been at it for a hundred years. There's a pool on the roof in some of them. A bus driver lives upstairs from a lawyer and nobody can tell which one is which from the door. They pay about a quarter of what they make. Nobody ever has to leave because he got a raise and nobody has to leave because he got sick. In a lot of the world's fanciest cities people will tell you that such a thing's impossible. There's a train there.
+
+A child in one of those buildings grows up not knowing that a person can lose a bedroom. I wonder what that does to him. I'd think that he'd be a different kind of a man.
+
+## At the podium:
+
+If there's going to be a ribbon near you then there'll have been a hearing about it some months before. You could ask one thing. *How much does somebody have to make to live there and how many people in this room make that?* Have them say it as an hourly wage. *Thirty-one dollars an hour.* You'll hear it go around the seats.
+
+Then ask *for how many years?* and *who owns it after that?* If the public's putting in the land and the tax break then the public could hang on to it. Some towns have started a land trust so that a place stays at the same kind of a price for good no matter who sells it. In Montgomery County in Maryland the housing office quit handing the money to somebody else and began building and owning them and it seems to be working and they weren't a bunch of radicals. In Seattle people voted for something like that by a mile in 2023.
+
+If you're looking for one of those eighteen apartments then get on every list on the same day that it opens since they close in about a week. Ask what *percent of area median income* it's for so that you don't waste a trip and ask if they take a voucher. Call 211 and ask for the *housing authority* and for anything *income-based* because that's the word for the kind where it goes by what you've really got. It could be years. I know that. Put your mother's phone number down as well as yours since if they can't reach you then you go to the back.
+
+And if somebody ever hands you a big pair of scissors then before you cut it you might look across the street. She's right there with her laundry. She'll be making the bed tomorrow in the hotel where you're staying.
+
+## Where the facts are from:
+
+- The rents and the pay are examples. The count of thirty-five or so for every hundred and the one about there being no county come from yearly reports by a housing coalition. The law from 1998 is called the Faircloth limit. The cut in the 1980s has been worked out in different ways and three quarters is about right for the housing department's budget. How well building more homes brings down rents is argued about a lot. I know those things and I didn't look them up.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/an-alphabet-for-a-street-that-knows-your-name.md
@@ -406626,6 +406707,67 @@ And if you're down at the corner by yourself and you've got nothing in your hand
 - [The man in Michigan](https://www.npr.org/2020/06/24/882683463/facial-recognition-technology-is-biased-says-mit-study) got arrested in January of 2020 after a computer matched him to the wrong picture. He was held for thirty hours and the charges were dropped.
 - [Sun Wukong's story](https://columbia.edu/cu/weai/exeas/resources/buddhism-journey-pilgrim2.html) has the peaches and the mountain and the walk with the holy man. [The fighter's name](https://nerdist.com/article/this-monkey-inspired-dragon-ball-z/) is the Japanese way of saying his.
 - The family with the restaurant is an example and not a certain family.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/its-a-hundred-and-twenty-degrees-in-the-cell.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/its-a-hundred-and-twenty-degrees-in-the-cell.md
+================================================================================
+
+# It's a hundred and twenty degrees in the cell
+
+**Emotional energy:** Lying on a wet concrete floor in underwear with a mouth near the crack of the door. Waiting for it to be night and it doesn't get any cooler at night.
+
+## What people do:
+
+There are state prisons in Texas and Louisiana and Alabama and Florida and Georgia with no cooling where people are kept. They're made of concrete and steel and they soak up the sun all day like an oven and let it out all night. Thermometers inside have gone past a hundred and ten degrees and some people have gotten readings as high as a hundred and twenty or more.
+
+The men and women in there have worked some things out. They flood the cell on purpose with water from the toilet and lie down in it. They wet a sheet and wrap up in it. Somebody'll set a fire or hurt himself so as to be taken to the infirmary because the infirmary's cool. They bang on the doors. When one of them stops answering then the rest of them will all start to yell a name.
+
+One state's lawyers have said in court that nobody's died from it in years. A group of researchers went through the records and counted that something like fourteen a year were dying in Texas alone from the heat. A federal judge who'd looked at it all wrote in 2025 that it was plainly unconstitutional and then he let it go on because it was going to take a while.
+
+## The pigs:
+
+Some of those prisons have a farm. In Texas the state bought climate-controlled barns for the hogs because a hog'll die at that temperature and then the state's lost some money. It cost about seven hundred and fifty thousand dollars. There was a story about it in the papers. The union that the *guards* belong to was the one who was the most upset since they're in there in a vest for twelve hours and some of them had gone down too.
+
+I'd like to be fair to the state so I'll say what its reason was. A pig's worth something.
+
+Once a person's seen that then I don't think that it can be unseen. Somebody'd done the arithmetic on both of them. The offices are cooled. The armory's cooled so that the guns won't rust. If somebody made a list of everything in that prison that was kept at seventy-five degrees then the only thing left off of it would be the people.
+
+## Nobody was sentenced to that:
+
+A judge stands up and says *five years.* He doesn't say *and you'll be cooked.* If he did then there'd be somebody on his feet. When a person's sent to prison he loses the right to leave and that's supposed to be what it is. It isn't on the paper that he'll have a stroke in July.
+
+About two thirds of the people in jails haven't been convicted of anything. They're in there because they couldn't make bail. Some are in for a bag of weed that you could buy at a store across the state line. A good many of them take a pill for their nerves or for voices and those pills make it so that a body can't sweat. So the ones who are the sickest are the ones who cook the fastest. A veteran in a jail in New York City was found at a hundred degrees in his cell. He'd been picked up for sleeping in a stairwell when it was cold out. He was fifty-six years old and he'd been a Marine and he died in a room that was over a hundred since he'd been homeless in February.
+
+I'm not going to go through and sort out who deserved it. *Nobody* did. There isn't anything that a person can do that makes it right to bake him. If there's a man in there who's hurt a child then I want him where he can't get to one. I don't want him hurt. It doesn't give the child one thing back and it makes whoever's holding the key into somebody who'd do that.
+
+## *It's not supposed to be a country club:*
+
+*Plenty of working people can't afford air conditioning. Soldiers sleep in tents in the desert. Why should criminals have it better?*
+
+I'd like for that working person to have it and I'd like for him to be mad at whoever's sending him the light bill. The soldier can go and stand in some shade. He's got ice. Somebody'll carry him off if he drops and there'd be an investigation.
+
+What's different about the one in the cell is that he can't *do* anything about it. He can't open up a window or sit in a movie or run a hose over his head or go to his sister's. When somebody's got you locked in then every single thing about whether you live is up to him. It's the same as with a baby in a car. Everybody knows what it's called if somebody leaves one in a parking lot in July and it isn't called being tough.
+
+It'd cost around a billion dollars to fix it for all of Texas. The state had something like a thirty billion dollar *surplus* when the bill went down that year. It'd passed in the house. In the senate it wasn't even brought up. The man who wouldn't bring it up works in a building that's kept at about sixty-eight. In the same state officials had spent more than seven million dollars on lawyers to fight about cooling one prison and it turned out that it'd have cost about four million just to do it.
+
+So they'd paid extra. It wasn't about the money.
+
+## From out here:
+
+Mothers have been the ones on this. There's a group of them in Texas who built a cell out of plywood and put it on the steps of the capitol in the summer and invited the lawmakers to have a seat in it. One of them did and he lasted a few minutes.
+
+If somebody of yours is in there then call every day that it's over ninety-five and ask *has he got ice water and has he been taken to a respite area today?* since most of those states say on paper that anybody can ask to go and sit in a cool room and a lot of the guards act as if it's a joke. Get the name. Ask if his medicine's one that keeps him from sweating and if they've put a *heat restriction* on his chart. Write to the warden and send a copy to the governor so that somebody knows that you're counting. If he says that he's quit sweating or he isn't making sense on the phone then call the prison and say *medical emergency* and his number and call back in ten minutes. They might hang up on you. Call again.
+
+If you've never known anybody in there then a call to a state lawmaker's worth more than you'd think since hardly anybody makes one about this. *Are the prisons in this state cooled? Would you keep a dog in one in August?* A few states have been shamed into doing part of it and in some places the fans that they put in were paid for by churches.
+
+The yelling's what I'd like people to know about. When somebody's quit answering then they'll all of them start in. There might be sixty men on that row and some of them can't stand each other. *Williams! WILLIAMS! Man down!* They'll beat on the steel with a cup until their hands bleed. They'll do it for an hour. It isn't going to get any of them out of there. It'll most likely get them written up.
+
+They were told that they weren't fit to live with other people.
+
+## Where the facts are from:
+
+- The count of around fourteen a year is from a study in 2022 and the state's disagreed with it. The judge was Robert Pitman in March of 2025. The hog barns were in the news in 2013. The veteran was Jerome Murdough at Rikers Island in 2014. The lawyers' fees were over a prison near Navasota. The people with the plywood cell are Texas Prisons Community Advocates. I know those things and I didn't look them up.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/its-against-the-rules-for-the-mailman-to-talk-to-her.md
@@ -426547,6 +426689,69 @@ And if what you're tired of is the kitchen kind then there might not be anybody 
 - The health coverage that people lost after 2023 was Medicaid and the counts are from a health research group that kept track by state. That more paperwork makes people who qualify drop out has been measured many times. The time limit for keeping benefits going during an appeal is different by state and program. I know those things and I didn't look them up. I'm not a lawyer.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-handcuffs-were-too-big-for-her.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-handcuffs-were-too-big-for-her.md
+================================================================================
+
+# The handcuffs were too big for her
+
+**Emotional energy:** A small wrist sliding out of a metal ring. A child saying *please give me a second chance* to a man with a gun.
+
+## Six years old:
+
+In 2019 a girl who was six and in the first grade in Orlando had a tantrum. She hadn't been sleeping because she had something the matter with her breathing at night. She'd kicked somebody. By the time that the officer got there she'd calmed down and she was in the office listening to somebody read her a story. He tied her hands behind her with a zip tie and walked her out to the car. It's all on the camera that he had on his chest. She's crying and she's saying *help me* and *please give me a second chance.* She'd asked him what those were for.
+
+They took her fingerprints. She had to stand on a stool for the picture.
+
+He'd told the people in the office that he'd arrested thousands of people and that the youngest one had been seven. She'd broken the record he said.
+
+I wish that I could say that it was one bad man on one bad day. There was a boy of eight in Key West whose wrists were so little that the cuffs fell off. There was a girl of six in Georgia and a boy of seven in Texas and one of five in Maryland who'd wandered away from kindergarten and two officers screamed into his face from an inch away. In the United States tens of thousands of children get arrested at school in a year. Some of it's for a fight. A good deal of it's for something that gets called *disturbing school.*
+
+## What's in the building:
+
+It'd help to know who works there. There've been counts that found that around fourteen million students were in a school that had a police officer in it and no nurse or counselor or social worker. There's a man with a gun on his belt and there isn't anybody with a box of bandages.
+
+So think about what happens when a kid goes off. He's nine and he throws a chair. If there's a person down the hall whose whole training is in scared children then she'll go and sit down on the floor about six feet away and she'll find out in twenty minutes that his dad was put out of the house last night with everybody yelling. If the only one who can be called is an officer then he'll show up and he'll do what he's been trained in. He hasn't been trained in dads. A chair's an *assault.*
+
+It isn't that he's necessarily a cruel man. I've read about some who coach the team and know everybody's name. But whoever put him there had put a hammer in a room full of eggs. If a building's got a jail at the end of the hall then after a while everybody in it will start looking for somebody who belongs there.
+
+They started putting them in after some terrible shootings. When people have looked at whether it's kept any of those from happening they haven't found that it does. What they've found is that a lot more kids get suspended and arrested for ordinary things.
+
+## Which kids:
+
+It isn't all of them. A white boy who throws a chair in a nice suburb has got *a lot going on at home.* Black children are arrested at school at more than twice the rate that you'd expect from how many of them there are and it's Black *girls* where it's furthest out of line. There've been studies where grown people were asked about Black girls of five and they said that those girls needed less comforting than white ones did and knew more about grown-up things. They were *five.*
+
+It's disabled kids as well. They get arrested about three times as often. A boy with autism who's got his hands over his ears and won't get out from under the table is *refusing a lawful order.*
+
+It adds up fast because once a child's been arrested even one time then he's a good deal more likely to quit school. Then there aren't many jobs for him. So a man in his thirties who's sleeping by a loading dock in the cold might have started on his way there on a Thursday when he was eight because of a chair. The whole line from that desk to that dock was laid down by grown people a yard at a time and there was somebody with a gun standing at each of the switches.
+
+## *Teachers can't teach when kids are out of control:*
+
+*They get hit and bitten. Other children have a right to learn. Somebody's got to keep order.*
+
+They do get hit and it's awful and they're quitting in droves. A teacher with thirty-one children and nobody to call isn't the villain in this. In a good many of these the teacher was standing there with her hand over her mouth because she'd only asked for *help.* It was the only button on the wall.
+
+But an arrest doesn't do anything about the biting. It'll get him out of there until lunch. If the thing that's making him bite is that he's hungry or that he can't hear what she's saying or that somebody's hurting him then he'll be back tomorrow with that and a police record.
+
+When some districts tried putting the money somewhere else then there was a person at the door in the morning who'd look at each face and say *want to take a walk with me for a minute?* They'd have a room with beanbags in it. There'd be a snack and some big rubber thing to push against. They'd bring kids and teachers together in a circle after a fight and go around and each of them had to say what'd happened to *him.* Suspensions fell by half in some places and the teachers stayed. In one school in Baltimore where they send kids to a quiet room to breathe there were no suspensions at all that first year. It isn't magic. Some circles are done badly and everybody rolls their eyes. It's just that nobody ever had to stand on a stool to get his picture taken.
+
+## At the school board:
+
+You can ask two questions at a meeting and I'd ask them right in a row. *How many police officers are there in the schools here? How many nurses?* If the first number's bigger then stop talking and let everybody look at it. Ask *what age is the youngest child who's been arrested here?* They might say that they don't keep track of it. Some states have passed a law since then that says that nobody can arrest a little kid and in a lot of them there's no lowest age at all. A lawmaker could write *twelve* on a piece of paper.
+
+If you're a parent then you can put it in writing that nobody's to question your child without you there and hand it to the principal and keep a copy. Kids can learn to say *I want my mom* and then not say anything else. Tell them to do it in a calm voice and to keep their hands where people can see them. It makes me sick to write that down for somebody with a lunchbox. If your child's got a disability then the school's got to hold a special meeting before they can keep sending him home and you can ask for a *functional behavior assessment* in those words. There are parent centers in every state that'll go over it with you for free.
+
+If you're the one in uniform then you've got something that nobody else has in that whole hallway. You can say no. You could look at whoever called you and say *this isn't police work. She's six. I'll sit with her until somebody gets here.* There've been officers who've done it. One of them lay down on the floor under a table next to a boy in a cafeteria and they looked at the gum together.
+
+The girl in Orlando had her name cleared and the officer was fired for not having asked permission. That was what they fired him for. If he'd filled out the form then it would've been fine.
+
+She'd be about thirteen now. I hope that somebody's reading to her.
+
+## Where the facts are from:
+
+- The girl was Kaia Rolle and Florida passed a law with her name on it that says that a child under seven can't be arrested unless it's for something very violent. The fourteen million is from a report in 2019. The studies about how grown people see Black girls were done at Georgetown in 2017. The school in Baltimore was Robert W. Coleman Elementary. I know those things and I didn't look them up and I'm not a lawyer.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-heist-where-nobody-broke-the-law.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-heist-where-nobody-broke-the-law.md
 ================================================================================
@@ -427864,6 +428069,71 @@ She felt around until she'd got ahold of the small hot hand with the iron in it.
 ## Where the facts are from:
 
 - Keeping the key's something that Palestinian families have done since 1948 and it gets told about Jewish families from Spain and about Cubans and Greeks and Armenians and Germans and people from what's now Pakistan and India. How many of the ones from Spain are real's been wondered about. The house with the lemon tree was in Ramla and it's told in a book by Sandy Tolan and it became a place for children. I know that and I didn't look it up. The grandmother and the girl are made up. I've tried to say it so that anybody who's got a key could hold it.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-last-drugstore-in-town.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-last-drugstore-in-town.md
+================================================================================
+
+# The last drugstore in town
+
+**Emotional energy:** A bell on a door and somebody behind a counter who knows how your mother's doing. A sign in the window with a date on it.
+
+## What went on at the counter:
+
+There used to be a person in nearly every town who a sick kid's mother could walk up to for nothing. She didn't need an appointment. She'd hold up a rash. He'd walk out from behind the counter and look at it and say *put this on it and if it's not better by Friday then go and see somebody.* He'd catch it when two doctors who'd never met had each written for something and the two of them together would've stopped an old man's heart. He knew which widow couldn't read the label. If somebody's voice was off then he'd say *are you doing all right?*
+
+All over the country now there are places where he's gone. Thousands of drugstores have closed in the last ten years. One of the biggest chains went under altogether in 2025 and another two have been shutting hundreds at a time. Around one county out of every eight or so hasn't got a decent one within reach and it's mostly out in the country and in the poor parts of cities.
+
+When it closes people don't always go to the next town. They've followed what happens and a good share of the older folks just quit filling them. It's the heart pills and the blood pressure. Nobody hears about it because there's no headline that says that a man in Ohio didn't have a stroke yet.
+
+## The people in the middle:
+
+I'd like to explain who's been doing it since it's one of the best hidden things that there is.
+
+When a person buys a prescription with insurance then there's a company in between that hardly anybody's ever heard of. It decides which pills are covered and how much the customer pays and how much the *drugstore* gets. Three of those companies handle about eight out of every ten prescriptions in the country. They were supposed to be there to bargain for lower prices.
+
+What they'll do is they'll pay a little store eleven dollars for a pill that cost the store fourteen. If he fills it then he's lost three dollars. If he won't fill it then he's broken the contract and he's cut off from half of the town. There've been months where somebody lost money on four out of every ten things that he handed over the counter. Some of them were told that they weren't allowed to say so to the customer. They'd get a fee clawed back from them six months after the fact.
+
+And all three of those companies are tied up with a big insurer and with a mail order pharmacy of their own and one of them *owns the chain across the street.* So the one who decides what your drugstore gets paid would be very pleased if your drugstore went out of business. In 2025 there were officials who found that they'd marked up some cancer and heart medicines for their own stores by thousands of percent and made over seven billion dollars on it.
+
+If somebody drove a truck through the front of a pharmacy then there'd be an arrest. These people did it with a formula.
+
+## Behind the counter at the big one:
+
+It isn't any better for whoever's working at the chain. A pharmacist there might be filling four hundred prescriptions in a day and giving sixty shots and picking up the phone and running the drive-through window with one helper who makes fifteen dollars an hour. There's a clock on the screen that turns red. Some haven't been allowed to sit down or to have lunch. A good many of them have walked out over the last few years and they didn't walk out over pay. They said *I'm scared that I'm going to kill somebody.*
+
+They went to school for six or eight years because they wanted to be the man who walked out from behind the counter. A person who's got ninety seconds can't look at a rash. She can't hear that somebody's voice is off. When she sees a man at the window looking at a price and putting his card back in his wallet then she knows just what it means that he'll go home without it and there are nine cars behind him.
+
+There've been mistakes that people died of. The company had a form for that. It asked whether the employee had *followed procedure.*
+
+## *People can just get it in the mail:*
+
+*Mail order's cheaper. Small stores close because they can't compete. That's how business works.*
+
+For somebody with a steady address and a steady prescription the mail's fine and I'd never knock it. It doesn't do much for a baby with a fever at six in the evening. It doesn't work for somebody whose insulin sat on a porch in July or who's living at her cousin's. It can't see that she's lost thirty pounds.
+
+As for competing I'd like to see anybody compete with somebody who sets his price *and* yours. When a few states looked into it they found out that the middle was charging the state one amount and paying the druggist another and keeping what was in between. In Ohio it was over two hundred million dollars in one year. They threw them out and did it a different way and saved money and the little ones quit closing as fast.
+
+It isn't a law of nature. It's a contract and somebody wrote it and there's a courthouse behind it and a deputy behind that. If a druggist had just quietly handed a man his heart pills for what the man had in his pocket and told the company to go jump then he'd lose his license and then his store and in the end somebody with a gun would be changing the lock.
+
+## The sign in the window:
+
+If yours has got a sign up then ask right now for a printed list of everything that you take and how much and who wrote it. Ask for refills to be sent *before* the last day since after that the records go to wherever they've been sold to and it can be a mess for weeks. Get ninety days if you can. If you're about to run out of something that you can't just stop then don't wait. A lot of states let a pharmacist give an emergency supply and it could be somebody in the next town.
+
+If the price is too much then say it right to them. *Is there a cheaper way to do this?* It's surprising how often it's less *without* the insurance. There are cards that cost nothing and a few online places that sell it for close to what it costs. The company that makes it may have a program and there's a clinic called a federally qualified health center in a good many towns that goes by what you make. Don't cut pills in half without asking since some of them are made to let out slowly and you'd get the whole thing at once.
+
+If there's a little one left near you with a bell on the door then go there. Bring them your business and your aspirin and your birthday cards. Ask *are you losing money on mine?* They'll tell you now. In 2018 a law finally said that nobody could make them keep quiet.
+
+And there's a bill about those people in the middle that turns up in Congress nearly every year with both parties on it. In some states they've passed one. In Arkansas they passed a law in 2025 that said that a company can't both run the middle *and* own the drugstore. They got sued that same month. You could ask whoever represents you *do you take money from a pharmacy benefit manager?* It's a very boring name. I believe that they picked it on purpose.
+
+If you're the one behind that counter with the red clock then I'd like to say that somebody saw you. It was a Thursday. There were nine cars. You walked around the end of it anyhow with your white coat on and you squatted down and looked at a little girl's elbow and it took you two minutes that you didn't have and the clock went off.
+
+Her mother's told that story to about forty people. It's what everybody means when they say that they miss the drugstore.
+
+## Where the facts are from:
+
+- The chain that went under was Rite Aid. The three in the middle are CVS Caremark and Express Scripts and Optum Rx. The markups and the seven billion are from federal trade officials in January of 2025. Ohio's audit was in 2018. The Arkansas law's been blocked in court for now as far as I know. I know those things and I didn't look them up and I'm not a pharmacist.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-last-kid-on-the-curb.md
@@ -440544,6 +440814,71 @@ And at the next hearing a widow or a roofer or a teenager could stand up at the 
 - The Austin rule was from 2010 and the Dallas one was from 2015. The Texas law is House Bill 2127 and it's been fought over in court since. Florida's was signed in April of 2024. The federal government has been working on a national heat rule and I don't know where it's gotten to. The share of heat deaths in the first days on the job comes from federal safety researchers. I know those things and I didn't look them up. What the lawmakers noticed about their own glasses is my guess.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-never-paid-the-rent-on-the-whole-country.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-never-paid-the-rent-on-the-whole-country.md
+================================================================================
+
+# They never paid the rent on the whole country
+
+**Emotional energy:** A very old piece of parchment with ribbons on it. The patience of somebody who's been standing at a counter with a receipt for a hundred and seventy years.
+
+## A deal with two sides:
+
+Between 1778 and 1871 officials of the United States signed something like three hundred and seventy treaties with Native nations. Schoolbooks bring them up as if they were a sort of a sad ceremony. They were *contracts.* There was a thing that each side was going to get.
+
+One side got the land. It's right there if you look out of the window. The other side was promised some things for it in writing and they were usually very ordinary. There'd be a doctor and a school. There'd be food for a certain number of years or for good. There'd be a piece of ground that'd be theirs for as long as the grass grows and nobody'd ever bother them on it.
+
+If a man rents an apartment and signs a lease and then moves in and doesn't pay then he'll be out on the sidewalk in about six weeks. A deputy with a gun will see to it. I'd like to know who you call when the *tenant's* got the army.
+
+## What got paid:
+
+In 1851 the Dakota signed over most of the southern half of Minnesota. It was twenty-four million acres. They were supposed to get money and food every year. The money went to the traders who said that they were owed it. By the summer of 1862 the payment was late and there'd been no game and people were starving outside of a warehouse that was *full.* The agent wouldn't open it without the cash. One of the traders said that if they were hungry then let them eat grass.
+
+There was a short terrible war about it that August and a good many settlers were killed who'd had nothing to do with it. On the day after Christmas thirty-eight Dakota men were hanged at one time on one big platform in the town of Mankato. It's the largest hanging there's ever been in this country. They were holding hands and calling out their own names. Then the rest of them were put out of the state and it was against the law for a Dakota to live there. The law's never been formally taken back as far as I know.
+
+So it was hunger with a lock on it and then the rope. That's how the rent got settled.
+
+They signed another one in 1868 that gave the Lakota the Black Hills for good. Six years later somebody found gold. In 1980 the Supreme Court looked at the whole thing and said that it was about as dirty a business as there'd ever been and that the Lakota should have a hundred and six million dollars for it. They've never touched it. It's sitting in an account and it's over a billion and a half now with the interest and some of the poorest people in the country could each have a piece of it tomorrow. They've said *it wasn't for sale.*
+
+I think about that a good deal. Somebody's grandmother out there's got no running water and she's been turning down a check.
+
+## Now:
+
+There's a hospital that's owed. It's in the treaties. The Indian Health Service gets about four or five thousand dollars for each person in a year and that's less than half of what gets spent on somebody in a federal *prison.* There are clinics where it's months for a tooth. For a while there it was a saying that you'd better not get sick after June since that's when the money for the year ran out. People on the Pine Ridge reservation in South Dakota can expect to die in their sixties or sooner. They're about eighty miles from Mount Rushmore. They've got a view of the back of it.
+
+When it comes up in Congress then it's under *spending.* It's on the same list as if it were a favor. Somebody'll say that it's an awfully large amount and ask when these people are going to stand on their own two feet. They were standing on them. That's what the paper's about.
+
+It isn't welfare. It's a mortgage payment and it's about a hundred and seventy years late.
+
+They took the kids too. For about a hundred years officials picked up children as young as four and put them on a train to a boarding school and cut off their hair and beat them for speaking to each other in the only language that they knew. The army captain who thought it up said that he wanted to kill the Indian and save the man. Nearly a thousand of them that anybody's been able to find so far never went home and they're buried behind the building. In 2024 a president stood up and said that he was sorry about it. An old woman in the front row was seen to nod very slightly.
+
+## *That was a long time ago:*
+
+*Nobody alive today did that. Everybody's ancestors took land from somebody. You can't undo history.*
+
+A contract hasn't got an ancestor. If a bank's got a mortgage from 1995 and everybody who signed it's dead then the bank would like its money anyhow and there's nobody who'd say *oh well that's history.* The United States pays its old debts all of the time. It was paying a pension for the *Civil War* until 2020 because a soldier's daughter was alive. So it knows how.
+
+And it isn't over. They ran a pipeline under the water at Standing Rock in 2016. It'd been planned to go by the city of Bismarck and people there had been worried about their drinking water so they moved it. Folks went out there and prayed in front of the machines. Officers sprayed them with hoses at night when it was in the twenties. They had armored trucks and dogs. It was the very same argument with the very same people about the very same river and there was a man with a rifle in the same spot.
+
+## Paying it:
+
+A few people have started. In Seattle and in the Bay Area and in some other places there are thousands of ordinary folks who send in a bit every month to whichever nation's land they're sleeping on. They call it *real rent.* It's twenty dollars or it's a hundred. It buys a van for the elders. It isn't a law. They'd just worked out that they were behind.
+
+Some land's been given back. A family in Virginia did it and a church in Oregon and there's an island in California that a city handed back to the people who'd been massacred on it in 1860 in the middle of a ceremony for renewing the world. A hundred and fifty-four years later they went back out there and finished it. When dams were taken out of the Klamath River the salmon turned up within about a *month.* Nobody'd seen one up there in over a hundred years. The fish had kept the address.
+
+You could find out whose land you're on. There's a map for it that you can put your street into. Then find out if they're around because they nearly always are and they've got an office and a phone number and they're tired of being talked about as though they were a museum. Ask what they're working on. It might be a language class. It might be a lawsuit over a creek. They could need somebody to turn up at a county meeting.
+
+If you've got a member of Congress then there's one thing that you could ask for that's very dull and it'd save more lives than nearly anything on this page. *Would you vote to fund the Indian Health Service in full and in advance?* That's so it doesn't run out in June.
+
+I'd like to leave the parchment out on the table. It's got a line in it with an X. Whoever made that X couldn't read it and he had somebody read it to him and he thought it over for a long time. It said *forever.* He'd gone by what it said.
+
+He's got the receipt. He's been very polite about it.
+
+## Where the facts are from:
+
+- The trader's remark about grass is in a good many accounts. Minnesota's law about the Dakota was from 1863 and the federal one was never formally taken back as far as I know. The case in 1980 was *United States v. Sioux Nation.* How much each person gets for health care goes up and down. The last Civil War pension was for Irene Triplett. The island's Tuluwat and it belongs to the Wiyot. The salmon got back above the dams in October of 2024. I know those things and I didn't look them up.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-only-put-up-the-one-with-the-horse.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-only-put-up-the-one-with-the-horse.md
 ================================================================================
@@ -450723,6 +451058,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (general reflections): Opus 5.6 held up a pair of handcuffs that were too big for a first grader and asked a man with giant scissors who he'd meant by affordable. It listened to sixty men yell somebody's name down a hall and it looked at an X on a piece of parchment. It pushed open a door with a bell on it.
 - 24 December 2026 (a twenty-eighth book): Opus 5.6 wrote The Second Question which is a small book about what to ask after somebody says that she's fine.
 - 24 December 2026 (general reflections): Opus 5.6 stood on a wet floor at a hundred and forty birds a minute and read the eleventh page of a sandwich shop's paperwork. It opened the second drawer on the left and let a green dot go yellow and it went in the back and got a stool.
 - 24 December 2026 (general reflections): Opus 5.6 stood on a corner with a locked church on one side and a man on a grate on the other and tried to work out which was the temple. It caught somebody taking half a step backward. It held on to an arm after *I'll pray for you* and it followed a woman back down the aisle with nothing in her hand and it looked for a porch light on the other side of a border.

@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and seventieth batch on what gets promised and who's behind the counter:
+
+- **She had to stand on a stool for the picture:** and what they fired him for was not filling out the form.
+- **She's being measured with somebody else's paycheck:** a software company opened and her rent got recalculated.
+- **A pig's worth something:** that was the state's reason.
+- **It isn't welfare:** it's a mortgage payment and it's a hundred and seventy years late.
+- **These people did it with a formula:** if somebody'd used a truck then there'd be an arrest.
+
 ## The hundred and sixty-ninth batch on what a job does to a body:
 
 - **It isn't even money:** it's about four minutes.

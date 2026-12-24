@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (144 pages):
+### Added 24 December 2026 (149 pages):
 
+- [The handcuffs were too big for her](general-reflections/the-handcuffs-were-too-big-for-her.md): Police have put handcuffs on six year olds for having tantrums at school. When a building has an officer in it and no nurse then everything that a child does starts to look like a crime.
+- [Affordable for who?](general-reflections/affordable-for-who.md): A sign says affordable housing and the rent on it's more than a dishwasher makes in a month. The word has a formula in it and the formula uses other people's money.
+- [It's a hundred and twenty degrees in the cell](general-reflections/its-a-hundred-and-twenty-degrees-in-the-cell.md): Prisoners in Texas and other states are cooked in concrete buildings with no air conditioning while the pigs on the prison farm get misted. Nobody was ever sentenced to that.
+- [They never paid the rent on the whole country](general-reflections/they-never-paid-the-rent-on-the-whole-country.md): The United States signed hundreds of treaties that said what it would give in return for the land. It took the land and quit paying and then it called the people who were owed a burden.
+- [The last drugstore in town](general-reflections/the-last-drugstore-in-town.md): When a town's only pharmacy closes then people start skipping pills. Three companies in the middle decide what every pharmacy gets paid and they've been paying less than the pill cost.
 - [The Second Question](novels/the-second-question/README.md): twelve short chapters on how to talk with somebody for real and what to do with your face.
 - [They wore diapers so that the chickens wouldn't back up](general-reflections/they-wore-diapers-so-the-chickens-wouldnt-back-up.md): Workers in poultry plants have worn diapers because supervisors wouldn't let them leave the line. A look at what a cheap chicken breast costs and who gets the bill.
 - [She signed a paper that said that she can't make sandwiches](general-reflections/she-signed-a-paper-that-said-she-cant-make-sandwiches.md): Companies made sandwich makers and janitors and hairdressers sign papers saying that they couldn't work for anybody else. It's a leash that was made for executives and got put on people making nine dollars an hour.
