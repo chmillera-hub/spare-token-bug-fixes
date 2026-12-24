@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 4:38 PM · <a name="let-me-buy-the-onions-index-a"></a>[Let Me Buy the Onions](let-me-buy-the-onions.md#let-me-buy-the-onions-index-b)
+
+There’s a difference between being free to come to dinner empty-handed and being repeatedly prevented from bringing anything. I want to know who gets to enjoy feeding somebody else.
+
 ### 4:36 PM · <a name="i-want-to-tell-you-before-i-know-how-it-ends-index-a"></a>[I Want to Tell You Before I Know How It Ends](i-want-to-tell-you-before-i-know-how-it-ends.md#i-want-to-tell-you-before-i-know-how-it-ends-index-b)
 
 Sharing a hope early gives a friend the chance to hope with you. It also creates a peculiar obligation to come back and deliver the bad news. Can we have the first pleasure without the second job?
