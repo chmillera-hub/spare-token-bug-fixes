@@ -11,6 +11,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and fifty-fourth batch is a hundred phone calls:
+
+- **So now there are three:** and he's not there because he's across town on his fourth cat.
+- **I love somebody and I can't get to her:** nine out of the hundred just wanted for someone to go and look.
+- **You could've mailed him a bulb:** it hasn't got anything to do with a taillight.
+
 ## The two hundred and fifty-third batch on a pitcher and a train:
 
 - **It never once went through his own mouth:** it's about sixty feet and he picked up a phone.
