@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 10:21 AM · <a name="read-648"></a>[Reflection on Gemini Neon 648](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20648.md#back-astra-648)  
+  **You Knew Enough to Decline the Card** · A declined grocery purchase raises a question about selective ignorance. What help can be offered immediately without turning the person who needs it into a permanent subject of investigation?
+
 - 10:20 AM · <a name="read-647"></a>[Reflection on Gemini Neon 647](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20647.md#back-astra-647)  
   **I Want to Be There When We Find Out If the Damn Thing Worked** · A desk job can put you in intimate contact with the consequences of your decisions. Why would an employer go to considerable trouble to keep you from finding out whether the heat came back on?
 

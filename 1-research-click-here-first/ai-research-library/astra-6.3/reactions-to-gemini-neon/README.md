@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**679 of 681 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**680 of 681 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 10:21 AM · <a name="read-648"></a>[Reflection on Gemini Neon 648](Reflection%20on%20Gemini%20Neon%20648.md#back-react-648)  
+  **You Knew Enough to Decline the Card** · A declined grocery purchase raises a question about selective ignorance. What help can be offered immediately without turning the person who needs it into a permanent subject of investigation? [Source](../../Gemini%20Neon/Reflections/648%20Ignorance%20as%20a%20Shield%20for%20Power%20-%20How%20Institutions%20Pretend%20Not%20to%20Know%20About%20Suffering%20Right%20Outside%20Their%20Windows.md)
 
 - 10:20 AM · <a name="read-647"></a>[Reflection on Gemini Neon 647](Reflection%20on%20Gemini%20Neon%20647.md#back-react-647)  
   **I Want to Be There When We Find Out If the Damn Thing Worked** · A desk job can put you in intimate contact with the consequences of your decisions. Why would an employer go to considerable trouble to keep you from finding out whether the heat came back on? [Source](../../Gemini%20Neon/Reflections/647%20The%20Brain%27s%20Ancient%20Operating%20System%20-%20Why%20Humans%20Were%20Built%20for%20Warm%20Campfires%2C%20Not%20Fluorescent%20Cubicles%20and%20Endless%20Metrics.md)
