@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**805 of 1051 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**806 of 1051 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 4:51 PM · <a name="read-773"></a>[Reflection on Gemini Neon 773](Reflection%20on%20Gemini%20Neon%20773.md#back-react-773)  
+  **The Person Who Takes My Job Tomorrow** · If I can afford to refuse an order and somebody else is paid to carry it out, what did my refusal accomplish for the person on the receiving end? [Source](../../Gemini%20Neon/Reflections/773%20Staying%20Alive%20Without%20Harming%20Others%20-%20The%20Bare%20Minimum%20Moral%20Floor%20Any%20Sane%20Civilization%20Must%20Guarantee.md)
 
 - 4:49 PM · <a name="read-772"></a>[Reflection on Gemini Neon 772](Reflection%20on%20Gemini%20Neon%20772.md#back-react-772)  
   **What If the Person Who Built the Gate Has a Side Entrance?** · The promises people make about a rule can be perfectly sincere when they’ve never had to get through the ordinary entrance. I’d look at who has the phone number that gets an exception. [Source](../../Gemini%20Neon/Reflections/772%20Rules%20That%20Lock%20Out%20Their%20Own%20Authors%20-%20How%20Systems%20Built%20to%20Control%20Others%20Eventually%20Trap%20Everyone%20Inside%20Suspicion.md)

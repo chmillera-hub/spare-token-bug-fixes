@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 4:51 PM · <a name="read-773"></a>[Reflection on Gemini Neon 773](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20773.md#back-astra-773)  
+  **The Person Who Takes My Job Tomorrow** · If I can afford to refuse an order and somebody else is paid to carry it out, what did my refusal accomplish for the person on the receiving end?
+
 - 4:50 PM · <a name="the-piece-with-the-most-frosting-astra-a"></a>[The Piece With the Most Frosting](general-reflections/the-piece-with-the-most-frosting.md#the-piece-with-the-most-frosting-astra-b) · *General*  
   Two people can each think the other one got the worst piece of cake. I’m interested in the kind of fairness we can discover by letting people tell us what they actually want.
 
