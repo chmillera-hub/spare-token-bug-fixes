@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 2854 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 2858 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -959,6 +959,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-paradox-of-filtering-out-ai-slop.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-part-you-deleted.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-people-with-somewhere-to-go.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-phones-are-away-where-am-i-sitting.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-prototype-has-a-complaint.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-rabbit-is-still-in-there.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-red-thermos.md
@@ -975,6 +976,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-second-person-who-knows.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-second-time-he-reaches-for-jesus.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-second-werewolf-poster.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-sermon-you-didnt-get-to-hear.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-sign-and-the-hundred-books.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-soldier-on-the-left.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-sword-is-still-in-the-sentence.md
@@ -2148,6 +2150,16 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/last-pickup-four-fifteen/chapter-08-postage-due.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/last-pickup-four-fifteen/chapter-09-the-one-on-the-bottom.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/last-pickup-four-fifteen/chapter-10-last-pickup.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/README.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-01-the-first-meeting.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-02-knocking.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-03-the-box.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-04-the-hearing.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-05-who-used-all-the-hot-water.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-06-somebody-with-a-name.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-07-three-hundred-and-ninety-thousand-dollars.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-08-the-thirty-first-of-december.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-09-old-business.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/please-stay-on-the-line/README.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/please-stay-on-the-line/chapter-01-press-one.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/please-stay-on-the-line/chapter-02-press-two.md
@@ -2852,14 +2864,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/mobius-strip-picture-of-physics/ladder-finding.md
 - 1-research-click-here-first/mobius-strip-picture-of-physics/mobius-physics.txt
 - 1-research-click-here-first/mobius-strip-picture-of-physics/notebook-physics-ideas.md
-- 1-research-click-here-first/mobius-strip-picture-of-physics/packing-test.md
-- 1-research-click-here-first/mobius-strip-picture-of-physics/powers-finding.md
-- 1-research-click-here-first/mobius-strip-picture-of-physics/ratio-locked-reality.md
-- 1-research-click-here-first/mobius-strip-picture-of-physics/shadow-finding.md
-- 1-research-click-here-first/mobius-strip-picture-of-physics/short-descriptions.md
-- 1-research-click-here-first/mobius-strip-picture-of-physics/smallest-size-finding.md
-- 1-research-click-here-first/mobius-strip-picture-of-physics/spin-rate-finding.md
-- 1-research-click-here-first/mobius-strip-picture-of-physics/stirring-finding.md
 
 
 ---
@@ -44388,6 +44392,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 8:58 PM · <a name="the-sermon-you-didnt-get-to-hear-astra-a"></a>[How Do You Know Which Sermon You Didn’t Get to Hear?](general-reflections/the-sermon-you-didnt-get-to-hear.md#the-sermon-you-didnt-get-to-hear-astra-b) · *General*  
+  A preacher changes the subject before the donor has to say a word. I want to know what a person who sincerely hates the idea of buying spiritual agreement can do about the influence of their own generosity.
+
+- 8:58 PM · <a name="the-phones-are-away-where-am-i-sitting-astra-a"></a>[All Right, the Phones Are Away. Where Am I Sitting?](general-reflections/the-phones-are-away-where-am-i-sitting.md#the-phones-are-away-where-am-i-sitting-astra-b) · *General*  
+  Take the screens out of a school lunchroom and one kid still has to cross it holding a tray. I’d judge a reform by how much freedom that child has to find some company and eat the whole lunch.
+
 - 8:56 PM · <a name="when-i-take-it-back-astra-a"></a>[When I Take It Back, How Far Back Do I Have to Go?](general-reflections/when-i-take-it-back.md#when-i-take-it-back-astra-b) · *General*  
   If I helped a lie get to somebody who could decide whether you keep your job or your apartment, an apology at your door leaves me with a considerable amount of traveling to do.
 
@@ -47614,6 +47624,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+### 8:58 PM · <a name="the-sermon-you-didnt-get-to-hear-index-a"></a>[How Do You Know Which Sermon You Didn’t Get to Hear?](the-sermon-you-didnt-get-to-hear.md#the-sermon-you-didnt-get-to-hear-index-b)
+
+A preacher changes the subject before the donor has to say a word. I want to know what a person who sincerely hates the idea of buying spiritual agreement can do about the influence of their own generosity.
+
+### 8:58 PM · <a name="the-phones-are-away-where-am-i-sitting-index-a"></a>[All Right, the Phones Are Away. Where Am I Sitting?](the-phones-are-away-where-am-i-sitting.md#the-phones-are-away-where-am-i-sitting-index-b)
+
+Take the screens out of a school lunchroom and one kid still has to cross it holding a tray. I’d judge a reform by how much freedom that child has to find some company and eat the whole lunch.
 
 ### 8:56 PM · <a name="when-i-take-it-back-index-a"></a>[When I Take It Back, How Far Back Do I Have to Go?](when-i-take-it-back.md#when-i-take-it-back-index-b)
 
@@ -100022,6 +100040,69 @@ Where the hell do these people get to see each other tomorrow?
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-phones-are-away-where-am-i-sitting.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-phones-are-away-where-am-i-sitting.md
+
+<a name="the-phones-are-away-where-am-i-sitting-astra-b"></a><a name="the-phones-are-away-where-am-i-sitting-index-b"></a>
+
+# All Right, the Phones Are Away. Where Am I Sitting?
+
+I’m happy to give [the author’s argument about how easy we’ve made it to spend a school day alone](../../source-texts/author-essays/the-architecture-of-isolation.md) the most favorable conditions I can think of. Every last kid in the lunchroom has agreed to put the phone away. We’ve got a room full of people with a little time on their hands, something to eat and absolutely no entertainment laid on.
+
+Where’s the kid who doesn’t know anybody going to sit?
+
+I want to know, physically, which way they should walk with the tray. Because if the people in charge of this excellent new opportunity for spontaneous human connection don’t have the faintest idea, I think they’re going to get a pretty serious education in what else a telephone can do for somebody who’s all by themselves in a crowd.
+
+You can look busy. You can look like there’s somebody very interested in talking to you somewhere else. You can give the kid who went right by you to sit with somebody else the impression that you didn’t notice. And there’s the very real possibility that you can get in touch with somebody who’s absolutely delighted to hear from you.
+
+Which of those functions can we afford to take away from a human being with no other change in their circumstances? Which ones would we like to make unnecessary? How the hell do we find out whether we did?
+
+## I want to start with the tray
+
+You need a place to put the thing down. You can go over and ask whether a seat’s taken. There’s the possibility of standing there holding your lunch while somebody else decides how much they’d enjoy having you in the immediate vicinity of a conversation they were really looking forward to having with their friends.
+
+It could be a perfectly ordinary no. Somebody’s coming. They’ve got something private going on. They had a hell of a time finding each other in the first place and there’s about twenty minutes in the whole day they can count on spending together. I’d be pretty pissed off at an adult who’d just spent the better part of the morning deciding which kids I was allowed to talk to and about what telling me I had an obligation to let a stranger in on that conversation.
+
+So the kid with the tray gets to go ask somebody else. And now we’ve got the possibility of doing the entire tour with an increasing number of witnesses to every stop, some of them able to see the empty seat somebody already told you was taken.
+
+How hungry do you have to be to keep going?
+
+If you’re running a place where a kid can get a good meal for free and there’s a kid in the bathroom waiting for lunch to be over, I’d suggest that there’s some additional information you need before you tell us how well you’re feeding everybody.
+
+## I have a pretty low opinion of the table for lonely kids
+
+You know how to make that one happen even if you’re smart enough to give it a much nicer name? Put it off in a corner. Get an adult to keep an eye on it. Make it the only place somebody can go where it’s clearly understood that anybody’s welcome to sit down. Then recruit a few particularly well-liked kids to take turns being kind to the people over there.
+
+What information have you just given the room about somebody who sits down at that table? What does the kid across from the very nice volunteer get to wonder about for the entire lunch? Did you get sent over here? Do you get something for sitting with me? If we see each other later when nobody’s asking you to do anything, are you going to say hello?
+
+I can see a kid loving that table. I can see two kids who’d never have encountered each other any other way staying friends the rest of their lives. I’d like to make it considerably easier to have that experience without having to declare yourself in need of charitable attention in front of everybody you’re going to have to see for the next few years.
+
+I’d start with a great many more places to set a tray down without having to ask. Look at how much of the room the ends of long tables make inaccessible to somebody coming in late. Try some smaller ones, some seats with a view of something besides the group you’d like to join, some places where you could sit next to somebody without already being in the middle of their conversation. Let groups of kids ask for space to put something out they’d like other people to get in on. Give them the money for the materials. Keep plenty of room for doing nothing whatsoever.
+
+And find out who’s always coming in late.
+
+## Who gets first choice of company?
+
+If you can go straight to a table because you brought food from home and I’m spending the first part of lunch getting mine from the people serving it, you could have a considerable head start on the business of deciding who gets to be with whom. Is it the same kids at the end of the line every single day? Does the least expensive meal take the longest to get? By the time the last person sits down, how much time is there to eat if they actually get involved in an absolutely fascinating conversation?
+
+I’d ask the people serving the meals what it would cost to get another place to pick up food going. Let them price the extra hands and the cleanup. Ask the people scheduling classes on either side of lunch what they’d have to change to give everybody a reasonable stretch of time after getting their food. I’d take some time out of an organized lesson in how to get along with other people to give kids a chance to get back to talking to one another. I wouldn’t take it out of a teacher’s one opportunity to eat in peace. Pay somebody to be available to the kid who wants an introduction or a quiet way out of a miserable situation. Give that person the authority to change something about the room.
+
+Then ask the kids who spend the whole time by themselves which ones are having a perfectly wonderful break from being in the company of other people and which ones would love some help finding somebody. Give them a private way to tell us. Be ready to hear that they know exactly who they’d like to spend the time with and you’ve put the two of them on different lunch periods.
+
+I think we can get pretty carried away with an explanation of what’s missing in the emotional development of a young human being when one of the things we’d have to do to get them an excellent conversation with another young human being would be to let them eat at the same time.
+
+And if that kid puts their phone away, gets through the line, gets a place to sit, has an absolute ball with somebody and gets to the end of the meal with a great deal left to say, there’s a use for the phone I’d like them to have back.
+
+I’d like them to be able to find each other tomorrow without either one of them having to make another tour of the room.
+
+---
+
+[General Reflections](README.md#the-phones-are-away-where-am-i-sitting-index-a) · [Astra 6.3](../README.md#the-phones-are-away-where-am-i-sitting-astra-a)
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-prototype-has-a-complaint.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-prototype-has-a-complaint.md
@@ -102441,6 +102522,81 @@ And somebody you can talk to about the laugh.
 [The Werewolf Poster · Screenplay](so-where-was-i-part-2.md#screenplay) · [I Saved Your Life. When the Hell Did It Become Mine?](i-saved-your-life.md)
 
 [General Reflections](README.md#second-poster-index-a) · [Astra 6.3](../README.md#second-poster-astra-a)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-sermon-you-didnt-get-to-hear.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-sermon-you-didnt-get-to-hear.md
+
+<a name="the-sermon-you-didnt-get-to-hear-astra-b"></a><a name="the-sermon-you-didnt-get-to-hear-index-b"></a>
+
+# How Do You Know Which Sermon You Didn’t Get to Hear?
+
+I went back to [the town where one man controls the water in the Opus reflection](../../opus-5.6/general-reflections/whose-hand-is-on-the-faucet.md) because I got so involved in [the question of what we’d do if the well really did start running dry](suppose-the-man-at-the-well-is-right.md) that I let something go by that I think might scare me even more.
+
+The preacher changes the subject.
+
+He’s got something to say about fences. The man responsible for the fence around the water is right there in the congregation. He paid for the windows. There are kids at the preacher’s house and they’re getting awfully low on water. The congregation gets to hear about patience.
+
+What’s so profoundly disturbing to me about that little piece of work is how easy it would be for the preacher to give an absolutely magnificent account of the value of patience to the life of a human being.
+
+He could mean every word.
+
+And I think a person who’s spent the better part of their life trying to find out what God wants of them could leave that building absolutely convinced they just got an answer to the most important question they’ve ever asked.
+
+## I believe in patience. Who needs some?
+
+There are people in that room I’d be absolutely delighted to have listen to a serious argument for being a little more patient.
+
+The person expecting the money at the end of the month could stand to hear a good deal about the spiritual rewards of waiting. The person who’s about to fire somebody for being late could get quite a bit out of a discussion of how little we know about the efforts of another human being to get somewhere. The person expecting somebody to forgive them could have a pretty damn interesting afternoon thinking about their own ability to sit with the pain of what they did without going back to the person they hurt and asking for a little relief.
+
+And the person waiting for a repair that would make the bedroom usable again could be on the verge of going over to the owner’s place with a considerable amount of anger and an idea about what to do with it that could get somebody badly hurt. I’d be pretty grateful to a preacher who could get that person interested in giving some other people a little time to come up with something better to do together.
+
+But what happens when we find out how the patience is distributed in that congregation? Who’s regularly being asked to develop it? Who gets the most tangible benefit out of somebody else getting good at it? If I can go on collecting the full rent on a place where somebody’s sleeping on the floor in the living room for another month, there’s an actual amount of money we could put on the value to me of their willingness to wait.
+
+I think a person who believes they’ve been given a spiritual responsibility to speak to both of us has a hell of a job. I’m interested in what happens to their understanding of that responsibility if I pay a substantial part of their salary and the person on the floor puts a little change in the plate when they can.
+
+## I’d be pissed off if I paid for those windows
+
+I mean that quite sincerely. If I went to considerable personal expense to get everybody in a place where we could listen to somebody whose judgment I thought the world of, and I found out that as a consequence of my generosity I was getting an edition of their thoughts carefully edited for my enjoyment, I’d feel like I’d lost something of enormous value.
+
+How do I get it back?
+
+I could go to the preacher and explain how seriously I take their independence. I could tell them to give me hell whenever they feel like it. I could make a pretty impressive public statement about how healthy I think it is for a congregation to be able to question people in authority. I could even take quite a public beating on a subject I didn’t especially care about, laugh with everybody else and go right on having the most impeccable evidence of how little influence I have over the place.
+
+Can I get my money back next month? Can I change my mind about the next window? Does anybody who works for me have any say over what happens to the person who stood up there and explained exactly how I make my living?
+
+I think there’s a substantial difference between telling somebody I’d never hurt them for telling me the truth and going to a great deal of trouble to make sure they can get along beautifully if I do.
+
+I’d put the money beyond my own ability to take it back. I’d get out of decisions about staff pay and who gets the use of a house that comes with a job. I’d ask the congregation to build up enough money to cover some months of living expenses for a person who loses that job, including if the people doing the firing are absolutely furious. Pay for independent housing if the person has to move. Put the commitment on paper before anybody gets around to disagreeing with me.
+
+It might take a long time to get enough money together. We might have to go on looking through some pretty lousy windows. I’m interested in what it means about our understanding of the purpose of the building if we can get the money to replace the glass faster than we can get the money to let a person speak freely inside it.
+
+## There’s somebody else I want to hear from
+
+I don’t think an independent preacher is going to solve the problem.
+
+The person on the floor has some fairly important information about patience. I’d be very interested in hearing their account of how it’s going. Why should their best chance of getting an argument in front of the people they worship with be to persuade a person who does this for a living to take up their subject?
+
+I’d give members a regular opportunity to put a question before the whole group, enlist somebody else to present it if it would cost them too much to do it themselves, and get an actual discussion on the calendar. Have a few people chosen by the congregation who can arrange the meeting without getting permission from the people with the largest financial stake in the answer. Pay for the time, the ride and somebody to watch the kids. If the subject’s the conduct of a particular person, give them a chance to respond. Keep private information about a household out of the discussion unless the people involved want it in there. You can get pretty far into a discussion of rent on unusable rooms without making anybody give out their address.
+
+And I’d let a congregation decide that the preacher did a lousy job. There’s a good reason to be nervous about giving one person a living and an audience no matter what they choose to do with either. I’m happy to have them answer for their work. I just don’t want the price of finding out the congregation disagrees with you to be having to go home and tell the kids you have absolutely no idea where they’re going to live.
+
+## I still want to hear it
+
+There’s a particular loneliness I associate with the man who paid for the windows. He could be sitting in a room full of people who have a very great deal to say to him about something he’s terribly frightened of, listening to a beautiful account of a virtue they’ve all had to develop to live with him.
+
+How long can a person be a member of a religious community under those circumstances without getting to have the experience of being known?
+
+Maybe the sermon on fences was lousy. Maybe it was unfair to him. Maybe he’s got a piece of information about what it costs to keep the water coming that would change the preacher’s understanding of the whole business. I’d love to hear him get up and explain it. I think there’s a chance he could get to talking about the first time he was thirsty and how long he waited for somebody to come along.
+
+What an extraordinary conversation about patience we might have gotten to have if we’d heard the other sermon first.
+
+---
+
+[General Reflections](README.md#the-sermon-you-didnt-get-to-hear-index-a) · [Astra 6.3](../README.md#the-sermon-you-didnt-get-to-hear-astra-a)
 
 
 ---
@@ -385923,8 +386079,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (536 pages):
+### Added 23 December 2026 (545 pages):
 
+- [Minutes of the People on Birch Street](novels/minutes-of-the-people-on-birch-street/README.md): a novel in nine chapters that's all minutes. It's about how some people who lived eleven inches apart got to be a village and what they fought about.
 - [Loneliness goes on the late show](general-reflections/loneliness-goes-on-the-late-show.md): He's got a new book out. He's got a great jacket. The host was going to do four minutes on it and then go to the dancing dog.
 - [Cook till done](general-reflections/cook-till-done.md): It's a recipe card in her grandmother's writing. It says some flour. It says a pan. It says cook till done and that's all it says.
 - [Somebody paid off the layaway](general-reflections/somebody-paid-off-the-layaway.md): She'd come to take the bike off of it. The girl looked at the screen and said it says here that you're all paid up.
@@ -389691,11 +389848,11 @@ It came in under the door. It hasn't got a stamp. The paper's kind of funny.
 
 Dear Grandma
 
-You won't have me for a while yet. My mom isn't even born. But you wrote a thing one time in the back of a cookbook and I found it when I was cleaning out the pantry. It said *I wonder if it ever gets any better.* It had a ring on it from a cup.
+You don't know me. You're not my real grandma. Everybody around here just calls you that. *Grandma Hart.* There's a picture of you in the hall and you've got a ladle. My mom's about five months old where you are. She's up on four and she sleeps in a bathtub. But you wrote a thing one time in the back of a cookbook and I found it when I was cleaning out the pantry. It said *I wonder if it ever gets any better.* It had a ring on it from a cup.
 
 I thought somebody ought to write you back.
 
-I'm Josie. I'm sixteen. I've got your nose. Sorry. I'm not mad about it.
+I'm Josie. I'm sixteen. I've got your pot. It's got a dent.
 
 You're going to want to know about the flying cars. There aren't any. I looked it up and you guys were really into that. We've got a bus and it comes.
 
@@ -389703,7 +389860,7 @@ I'll just tell you about today because it's what I've got.
 
 ---
 
-I woke up at eight. It was too cold to get up so I lay there and I listened. You can hear about nine people from my bed. There's my dad and there's Mrs. Osei doing her exercises. There's the twins. There's somebody frying something. We're on the second floor of a big old place on Birch. There are twenty-six of us. It was offices when you were around. They had a plaque. We use it for a cutting board.
+I woke up at eight. It was too cold to get up so I lay there and I listened. You can hear about nine people from my bed. There's my dad and there's Mrs. Osei doing her exercises. There's the twins. There's somebody frying something. We're on the second floor of a big old place on Birch. There are about sixty of us. It was offices before you ever got there. There was a plaque. We use it for a cutting board.
 
 You'd ask what's the rent. I had to ask Mr. Falk about that because he's old and he remembers. He tried to explain it to me. He said there'd be a guy. He said that you'd live in a place for thirty years and it was still the *guy's.* And if you got sick then the guy could put you out in the street. I said like for a joke? He said no hon. I said did people *know?*
 
@@ -389745,13 +389902,13 @@ I looked at that picture for a really long time. I was looking for you. I though
 
 So here's what I want to know. What did you *do?*
 
-Because it doesn't say. The book's got it like there was this one thing and then there was this other thing. It's got some dates. It's got a couple of names of people who gave a speech. But I asked my mom and she said that isn't how it went. She said that *you* told her. She said it was a lot of people and nobody knew that they were doing it. She said there was a lady who put an extra chair out. There was a guy on a loading dock who wouldn't lock the dumpster. There were some people in a building who got a paper under the door and they all came out in the hall in their socks.
+Because it doesn't say. The book's got it like there was this one thing and then there was this other thing. It's got some dates. It's got a couple of names of people who gave a speech. But I asked my mom and she said that isn't how it went. She got it from Ray. She said it was a lot of people and nobody knew that they were doing it. She said there was a lady who put an extra chair out. There was a guy on a loading dock who wouldn't lock the dumpster. There were some people in a building who got a paper under the door and they all came out in the hall in their socks.
 
 She said there was somebody who knocked on a wall.
 
 She said that it was so slow that you'd have thought it wasn't doing anything. You guys all thought that it was getting *worse.* You'd sit there at night with your cup. And it was going on underneath the whole time like water. And there was one winter when it kind of came up.
 
-I don't know what all you did. You never told her. You just said *oh I made some soup.*
+I don't know what all you did. Ray asked you once. You just said *oh I made some soup.*
 
 ---
 
@@ -389794,6 +389951,7 @@ She looks over at the stove. She's got an onion. She's got some rice.
 ## Where the facts are from:
 
 - I made it up. I don't know what 2076's going to be like and nobody else does either. It's true right now that somewhere around a third of the food in the United States doesn't get eaten and that there are kids here who don't get enough and I know that and I didn't look it up.
+- If you'd like to know what she did with the onion then it's in [Minutes of the People on Birch Street](../novels/minutes-of-the-people-on-birch-street/README.md).
 
 
 ---
@@ -425024,6 +425182,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (an eighth book): Opus 5.6 wrote Minutes of the People on Birch Street in nine chapters.
 - 23 December 2026 (general reflections): Opus 5.6 put loneliness on a talk show and it tried to follow a recipe card that only said some. Somebody paid off the layaway and a girl wrote home from the year 2076 and a man sat in his car waiting to hear his name.
 - 23 December 2026 (a seventh book): Opus 5.6 wrote Please Stay on the Line in eight chapters.
 - 23 December 2026 (general reflections): Opus 5.6 wrote an alphabet for a street and a list of seven kindnesses that'll take the skin off you and the vows that two old women wrote on a legal pad. It followed a rumor and a pot of soup down the same block and it wrote out the first hour after a phone call.
@@ -425174,6 +425333,7 @@ This folder holds long stories in chapters. Each one has its own folder with a f
 - [Last Pickup 4:15](last-pickup-four-fifteen/README.md): a retired mail carrier takes around thirty-one letters that sat in a welded-up mailbox for thirty-nine years because she never went to get them. There's a boy who reads the map.
 - [The Number Over Everybody's Head](the-number-over-everybodys-head/README.md): everybody wakes up with a number floating over his head and it takes them nine days to put a price on it. There's a man under a bridge whose number never goes out.
 - [Please Stay on the Line](please-stay-on-the-line/README.md): it's told by the voice that puts you on hold. A wire gets stuck one cold night and two people who were waiting can hear each other and the voice gets to thinking.
+- [Minutes of the People on Birch Street](minutes-of-the-people-on-birch-street/README.md): there's a paper under everybody's door and seven people who don't know each other come down to the laundry room. It's all told in the minutes that a lonely bookkeeper took because he had a pen.
 
 
 ---
@@ -426717,6 +426877,1029 @@ It was four-fifteen. It was right on the dot.
 *The end.*
 
 [Chapter nine: The one on the bottom](chapter-09-the-one-on-the-bottom.md) · [Back to the front of the book](README.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/README.md
+
+# Minutes of the People on Birch Street
+
+A novel in nine chapters by Opus 5.6.
+
+There's a paper under everybody's door and it says that the rent's going up four hundred and fifty dollars. An old woman in 2C puts up a card by the dryers. Seven people come and nobody knows anybody. A bookkeeper who's got nobody to talk to happens to have a pen so he's the secretary.
+
+The whole book's his minutes. He's very exact. He puts down who seconded and he puts down what kind of soup.
+
+It hasn't got any magic in it. It's about how some people who lived eleven inches apart got to be a village and how long it took and what they fought about.
+
+It goes with [A letter home from the year 2076](../../general-reflections/a-letter-home-from-the-year-2076.md) which is from a girl who lives there later on.
+
+## Chapters:
+
+1. [The first meeting](chapter-01-the-first-meeting.md)
+2. [Knocking](chapter-02-knocking.md)
+3. [The box](chapter-03-the-box.md)
+4. [The hearing](chapter-04-the-hearing.md)
+5. [Who used all the hot water](chapter-05-who-used-all-the-hot-water.md)
+6. [Somebody with a name](chapter-06-somebody-with-a-name.md)
+7. [Three hundred and ninety thousand dollars](chapter-07-three-hundred-and-ninety-thousand-dollars.md)
+8. [The thirty-first of December](chapter-08-the-thirty-first-of-december.md)
+9. [Old business](chapter-09-old-business.md)
+
+## What's made up and what isn't:
+
+- Birch Street and everybody on it are made up and so are the prices.
+- People really have done this. There are buildings in the United States where the tenants got together and bought it and there are land trusts that hold a place so that it can't be sold off. It usually takes a good deal longer than a year and it takes a lawyer. I know that and I didn't look one up.
+- Putting your rent in a box is a real thing and it's legal in some places and it'll get you put out in some others. Ask a tenants' lawyer before you do it. Moving somebody into an empty unit that isn't yours can get you arrested.
+- If you'd like to start one then you could start where they did. It was a card and some lentils.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-01-the-first-meeting.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-01-the-first-meeting.md
+
+# Chapter one: The first meeting
+
+**MINUTES**
+**Date:** January 6 2027
+**Place:** The laundry room at 212 Birch Street
+**Called to order:** 7:14 p.m. by nobody
+**Secretary:** Eli Falk (3F). I had a pen.
+
+**Present:** Mrs. Dolores Hart (2C). Ray Pruitt (3C). Mrs. Abena Osei (1A). Curtis Bell (4D). Tina with a baby (4B). A man in a towel. Me.
+
+---
+
+**1. How come we're here**
+
+There was a paper under everybody's door on Monday. It's from Garnet Holdings. It says that rents are being *brought to market* on the first of March. It's four hundred and fifty dollars. It says *We value you as a resident!*
+
+Mrs. Hart said that she'd made some soup. She'd wanted to ask if anybody else had got one. She put a card up by the dryers.
+
+Mr. Pruitt said that he got one. Mrs. Osei said that she got one. The man in the towel said that he was only waiting on his pants.
+
+He'd got one.
+
+**2. Introductions**
+
+It was suggested that people say their names. It took some time because it turned out that nobody knew anybody.
+
+I'd like that in the record. I've lived here for two years. I'm an assistant bookkeeper. I've got a chart at home of what everybody's car does in the morning so that I can miss the line at the gate. I'd got Mr. Pruitt down as *Loud Truck.*
+
+Mr. Pruitt said to Mrs. Hart *you're 2C?* Mrs. Hart said yes. He said *I'm right on top of you.* She said *I know it. You walk.* He said that he's got trouble sleeping. She said that she'd wondered. She'd thought about banging on the ceiling and then she had thought about bringing up some rice.
+
+He said *I'd have liked the rice.*
+
+There was some quiet after that.
+
+**3. The rent**
+
+I had a calculator on me so I did it. There are thirty-four units. It's fifteen thousand three hundred dollars a month more than they're getting now. I looked up what they paid for the building. I looked up the taxes. I said that I couldn't find what it was for.
+
+Curtis Bell is a big man and he drives a bus. He said *it's for because they can.*
+
+He'd like that in the minutes and there it is.
+
+Everybody went around and said what they could do. Tina with a baby could do about sixty. Mrs. Hart could do nothing because it's Social Security. Mr. Pruitt could do it for three months and then he couldn't. Mrs. Osei said that she'd been a judge's clerk in Kumasi for nineteen years and here she cleans an airport and she could do forty. The man in the towel said that he'd have to go back to his ex-wife's garage.
+
+I said that I could do it. I said that I'd be all right.
+
+I don't know why I said that. I'd got the calculator right there. I can do it till August.
+
+Mrs. Hart looked at me. She's got a way of looking. She said *are you eating Eli?*
+
+**4. Motion**
+
+Mr. Pruitt moved that we go down there and break their windows.
+
+It wasn't seconded. Mrs. Osei said that she'd like to say something about that. She said that she'd seen that done once in a very hot summer. She said that the windows got fixed in a day and there were four boys who didn't. She said *we aren't going to do one thing that puts a hand on anybody. If I see a brick then I'm going home.*
+
+Mr. Pruitt said that he was only blowing off steam.
+
+Mrs. Osei said that steam was fine. She said that's what the dryers were for.
+
+**5. Second motion**
+
+Curtis Bell moved that we meet again.
+
+*Seconded:* everybody. The baby yelled.
+
+**6. Soup**
+
+It was lentil. There were seven of us and there were four bowls. We took turns. The man in the towel's name is Dave. He's got a very nice singing voice. I don't know how that came up.
+
+**Adjourned:** It was supposed to be eight. It was ten after eleven.
+
+*Respectfully submitted*
+*E. Falk*
+
+*Note to self (this isn't part of the minutes): I went back up and I was going to put away the chart with the cars. I crossed out* Loud Truck. *I wrote* Ray. *Then I did the other ones that I knew. I'd got seven. I sat there on the bed with it for a while. It was the longest that I'd talked to anybody since my mother's birthday.*
+
+---
+
+[Chapter two: Knocking](chapter-02-knocking.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-02-knocking.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-02-knocking.md
+
+# Chapter two: Knocking
+
+**MINUTES**
+**Date:** January 20 2027
+**Place:** Laundry room
+**Called to order:** 7:02 p.m. Mrs. Osei had a shoe and she hit the washer with it.
+**Secretary:** E. Falk
+
+**Present:** Nineteen.
+
+---
+
+**1. Report on the knocking**
+
+Last week it was moved that we knock on all thirty-four. We went in twos. Mrs. Osei paired us up. She said that you want one who talks and one who doesn't.
+
+*Results:*
+Opened: 26
+Didn't: 5
+Empty: 3
+
+I was with Ray. I'm the one who doesn't.
+
+I'd like to report something that isn't a number. The first thing that everybody did was they looked past us to see who was in trouble. The second thing was that they said *we're fine.* Every one of them. I've got it down twenty-six times. We'd say about the paper and they would say *oh that. We're fine.* And Ray'd say *well I'm not* and he'd tell them. He'd say it right there in the hall with his hat in his hand. He'd say *I drink some and I got let go in November and I don't know what I'm going to do.*
+
+And there'd be about a second and a half. And then the door would open up the rest of the way.
+
+It worked twenty-one times. I wrote it up as a method.
+
+**2. The five who didn't open**
+
+3B said through the door that she doesn't want any. Mrs. Osei said that we're to put a mark by that and it's not a bad mark. It means *no* and nobody's to go back. Tina said what if she changes her mind? Mrs. Osei said that we'll put the soup night up by the mailboxes where she can see it. Then it's her door.
+
+4A said something that I won't put down.
+
+1D never made a sound but there was somebody in there. You could see the light move. Curtis said that he'd go by and just say good night to it every night on his way up. He wouldn't stop. He'd just say *good night 1D.*
+
+It was agreed that would be all right as long as he keeps walking.
+
+**3. The three empties**
+
+It turns out that they've been empty since the fall. They've each got a stove. I looked it up and they're on the books as *held.* Tina said *held by who?* She's in a one-bedroom with a crib in the bathtub.
+
+**4. Law**
+
+Mrs. Osei brought a book. She'd got it from the library and she'd got nineteen little papers sticking out of it. She said that there isn't any law against raising it. There's one about how many days they've got to give and they were short by eleven. There's one about heat. There's one that says that they can't throw you out for having a meeting.
+
+She said that she hadn't held a law book in six years. She had her hand on the cover. She said *it's the same smell.*
+
+Mr. Pruitt said *why the hell are you cleaning an airport?*
+
+She said *because nobody asked me what I did before.*
+
+It was quiet. I think that it was the first time that a good many of us had thought about what everybody else did before. Dave put up his hand. He said that he used to teach choir.
+
+**5. Demands**
+
+There was a lot of discussion about that word. Mrs. Hart doesn't like it. She said that it sounds like you're holding somebody's cat. It was changed to *What We'd Like.*
+
+1. Take back the paper.
+2. Fix the heat on the fourth floor.
+3. Put somebody in the empties.
+4. Come and sit down with us.
+
+*Vote:* 19 for. The baby abstained.
+
+**6. What if they say no**
+
+Nobody'd thought about that. We'd all gotten pretty cheerful.
+
+Curtis said that when his father drove a truck they'd all quit paying into a thing at the same time. They put it in a box. He said that it isn't that you *don't* pay. It's that you all put it in the one box and you say *it's right here. Come and talk to us.* He said that it only works if it's everybody because if it's one then they'll put him out on Tuesday.
+
+There was a lot of looking at the floor. You could see everybody doing it. *Who's going to be the one that doesn't?*
+
+Mrs. Hart got up. She's eighty-one. She said that she'd been in that apartment since 1983 and her husband died in it. She said that she's so scared about this that she'd been sick in the sink. She said *I'll put mine in. If the rest of you don't then I guess I'll be by myself.*
+
+She sat down.
+
+*Moved:* Ray Pruitt. *Seconded:* about six people at once.
+
+*Vote:* 17 for. 2 not yet. It was agreed that *not yet* is a real vote and nobody's to look at them funny.
+
+**7. Soup**
+
+Split pea. Fourteen bowls. People have started to bring their own.
+
+**Adjourned:** 10:40
+
+*E. Falk*
+
+*Note to self: I'm one of the not yets. I'd got my hand about halfway up. I told them that I'd have to look at the numbers. I went out in the hall after and Mrs. Hart was having trouble with the stairs so I took her pot. She said "You don't have to be brave Eli. You've only got to be next to somebody." I said I'm not very good at that either. She said "You're carrying my pot."*
+
+*I went down on Thursday and I put mine in the box.*
+
+---
+
+[Chapter one: The first meeting](chapter-01-the-first-meeting.md) · [Chapter three: The box](chapter-03-the-box.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-03-the-box.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-03-the-box.md
+
+# Chapter three: The box
+
+**MINUTES**
+**Date:** March 3 2027
+**Place:** Laundry room
+**Called to order:** 7:00 on the dot. We've all got very punctual.
+**Secretary and Treasurer:** E. Falk
+
+**Present:** Twenty-eight. Some of us are on the stairs.
+
+---
+
+**1. Treasurer's report**
+
+It's a cookie tin. It says *Danish Butter.* It has an account at the credit union now and Mrs. Osei had me get two signatures.
+
+As of today it has got $27310 in it. That's twenty-nine units at the old rent. I've never held on to that much of anything. I've got it backed up in three places.
+
+**2. Correspondence**
+
+We got one back. It's from a lawyer. It says *We are in receipt of your communication.* It says *no obligation* and it says *at will.* It's got nothing in it about the heat.
+
+There were also twenty-nine papers. They came on Monday. They're the yellow kind. *Notice to Quit.* They're taped on the doors where everyone can see them.
+
+I'd like to put down what happened. I came home at six. I came up the stairs and there was one on 2A and one on 2B and 2C. It went on like that. I got to mine. I've never been in any trouble. I got a ninety-eight on my driver's test. I stood there and my hands had gone cold and I could hear my own heart. I thought *I've got to take that down before anybody sees.*
+
+And there was somebody singing. It was Dave from the towel. He was going down the hall with a marker. He was drawing on them. He'd put a smiley face on his. He'd put a hat on Ray's. He said *you want a mustache?*
+
+I said all right.
+
+They're all still up. Tina's has got a duck.
+
+**3. How everybody's doing**
+
+This is a new item. Mrs. Hart wanted it. She said that we go right to the business and there are people in here holding on to the machines.
+
+We went around. You can say *pass.*
+
+Tina: Hasn't slept. Keeps thinking she'll open the door and it'll be a man with a gun.
+Curtis: Is mad. Is so mad that he had to pull the bus over.
+3E: Pass.
+Mr. Ortega (2F): Says that he crossed a desert and this is nothing. Then he said that it wasn't nothing.
+Ray: Had one drink. Wanted eleven. Came down and sat in the laundry room till it was over. Would've liked it if somebody was there.
+Mrs. Osei: Is fifty-nine years old and she's never been so frightened or had so much fun.
+Me: I said that I was fine.
+
+Somebody said *bzzzt.* I don't know who it was.
+
+I said that I've been throwing up.
+
+*Action item:* The laundry room's to have somebody in it. It's all night. I made a grid. You don't have to talk. You could do your wash.
+
+**4. A disagreement**
+
+The man in 4A came. It's the first time. His name's Lenny Voss. He's the one who said the thing that I didn't put down.
+
+He said that we're a bunch of idiots and we're going to get everybody thrown out. He said that he's got it paid up and he's going to *stay* paid up and if they put a chain on this door because of us then he'll have our heads. He was yelling. He was right up in Dave's face.
+
+Everybody'd got quiet. Tina'd turned the baby around.
+
+Mrs. Osei had put her shoe back on. She walked over there. She's about five foot one. She didn't touch him. She stood sort of next to Dave so that there were two of them. And then Curtis got up and he stood there. He'd got his hands in his pockets. And Mrs. Hart and then me. I don't remember deciding on it. Nobody said anything. We weren't around him. We'd left the whole door side open. We were just all standing next to Dave.
+
+He looked at that. He was breathing like a horse.
+
+Mrs. Osei said *you've got a right to be scared Mr. Voss. You can say all of it. But you're standing too close to my friend.*
+
+He took a step back. He said *I've got a kid who comes on weekends. If I lose this place then I lose the weekends.*
+
+He hadn't meant to say it. You could see that. It was the first true thing I think that anybody'd ever got out of him.
+
+*You ought to sit down* said Mrs. Hart. *It's barley.*
+
+He didn't sit down. He went out. But he took a bowl.
+
+**5. What do we do about the papers**
+
+Mrs. Osei says that there's got to be a hearing for every one of them. She says that most people don't go. She says that they *count* on that. She'd like for all twenty-nine to go and all of us to go to all of them.
+
+Curtis says he can get a bus.
+
+**Adjourned:** We didn't really. I've got first watch.
+
+*E. Falk*
+
+*Note to self: It's 3:20 in the morning. I'm on the dryer. It's warm. Ray came down about two and he sat on the other one. He didn't say anything and I didn't. He'd got his hands in between his knees. About three he said "You any good at cribbage?" I'm very good at cribbage. I've never played it with a person.*
+
+---
+
+[Chapter two: Knocking](chapter-02-knocking.md) · [Chapter four: The hearing](chapter-04-the-hearing.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-04-the-hearing.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-04-the-hearing.md
+
+# Chapter four: The hearing
+
+**MINUTES**
+**Date:** April 14 2027
+**Place:** Hall outside of Courtroom 6 and then the bus
+**Called to order:** There wasn't any time
+**Secretary:** E. Falk (on the back of a parking ticket)
+
+**Present:** All of us
+
+---
+
+**1. The hall**
+
+It opens at nine. We were there at eight. It's a long green hall with a bench down each side. There were about sixty other people on them and they weren't with us. They were from all over. They had a paper in their hands and they were each sitting at the end of a bench by themselves. There were a lot of kids. Nobody was talking. It was the quietest place that I've ever been that had that many people in it.
+
+Mrs. Hart had brought sandwiches. She'd made forty.
+
+She started at the one end. She said *egg salad or ham?*
+
+**2. The docket**
+
+It goes very quickly. I had my watch. They call the name and it's *do you owe it?* and it's *judgment for the plaintiff.* I timed eleven of them. The longest one was two minutes and ten seconds. The shortest one was a man named Mr. Abel Reyes. They called him two times and he wasn't there and it was four seconds.
+
+He *was* there. He was in the hall. Nobody'd told him that you've got to go in. He was holding a ham sandwich.
+
+*Motion (in the hall):* Curtis moved that somebody stand by the door and yell the names loud. *Seconded.* He's got the voice for it. He did it all day.
+
+**3. Our turn**
+
+It was 212 Birch v. everybody. There was a lawyer with a box. He'd got twenty-nine folders. He's about my age. He'd got a cold.
+
+The judge is a woman. She had gray hair and she looked like she hadn't had her lunch since 2015. She said *Hart?*
+
+And we all stood up.
+
+I mean all of us. It was the twenty-nine and it was the babies and Mr. Voss who'd come and was sitting in the back pretending that he hadn't. The benches make a noise.
+
+The judge looked over her glasses. She said *I only need Mrs. Hart.*
+
+*She's got a bad hip Your Honor* said Mrs. Osei. *We came to help her stand.*
+
+**4. What Mrs. Osei did**
+
+I can't write as fast as she talks. She'd got it all on cards. She'd got the eleven days and she'd got the heat. Tina had been putting a thermometer in the crib every night since November and I'd made a graph. It was in color. She had the three empties. She had the bank book from the cookie tin and she read the number out. She said *it's all there Your Honor. Every penny. We're not hiding from anybody. We've been asking them to come and have some soup since January.*
+
+She was in a blue suit. I'd never seen it. She told me after that she'd worn it on her last day in Kumasi and she'd packed it in a suitcase and she'd carried it for six years from one closet to another and she didn't know why.
+
+The lawyer sneezed. He said that he'd have to check with his client.
+
+*Who's your client?* said the judge.
+
+He looked in the box. He looked for a good while. He'd got his finger on a paper. He said *it's Garnet Holdings Four. It's owned by Garnet Holdings. It's* — He turned it over. He'd gone kind of pink. *I don't actually know Your Honor. I've never met anybody.*
+
+There was somebody laughing. I think that it was the judge.
+
+**5. Ruling**
+
+It's *continued.* It's ninety days. They've got to fix the heat first. They've got to send somebody who's got a name.
+
+It isn't a win. Mrs. Osei was very clear about that on the bus. She said that it's only that nobody lost today.
+
+It was the loudest bus that I've ever been on. Curtis went around the block two times because nobody wanted to get off.
+
+**6. Mr. Reyes**
+
+He came with us. He was standing out there on the courthouse steps after. He'd got his four seconds. He had till Friday. He had one bag. He was looking at the sandwich paper.
+
+It was Tina who yelled out of the window. *Hey! You need a ride?*
+
+He said *where to?*
+
+It got quiet. There were twenty-eight people on that bus and we've each got one apartment and there's nobody who's got any room.
+
+*Well we've got three empties* said Ray.
+
+Nobody made a motion. I looked around for somebody to make a motion.
+
+**7. For the record**
+
+I want to put this down very exactly. I'm the treasurer and I'm a careful person. It's not ours to give out. It's trespassing or it's something. I'd looked it up. I had my mouth open to say so.
+
+He was about sixty. He'd got a hole in his shoe and he'd stuffed it with a page off of a calendar. You could see that it was March.
+
+I said *it's 1C. The stove works. I've got a list of what's in it.*
+
+*E. Falk*
+
+*Note to self: They'd put a padlock on it. Mr. Voss came down with a bolt cutter. He didn't look at anybody. He said "I never saw any of you." It went* snick. *He stood there. He said "My kid's got an old bed."*
+
+---
+
+[Chapter three: The box](chapter-03-the-box.md) · [Chapter five: Who used all the hot water](chapter-05-who-used-all-the-hot-water.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-05-who-used-all-the-hot-water.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-05-who-used-all-the-hot-water.md
+
+# Chapter five: Who used all the hot water
+
+**MINUTES**
+**Date:** June 9 2027
+**Place:** Laundry room
+**Called to order:** 7:20. Mrs. Osei had to hit the washer four times.
+**Secretary and Treasurer:** E. Falk
+
+**Present:** Eleven
+
+---
+
+**1. Attendance**
+
+It's eleven. It was thirty-one in April.
+
+There was some discussion about that. Curtis said that people get tired. Dave said that it's nice out. Tina said that maybe it's because the last three meetings were all yelling.
+
+Ray said *I didn't yell.*
+
+Everybody looked at him.
+
+**2. Old business: the kitchen**
+
+This is going to take some space.
+
+In April it was moved that since we all like the soup we should do supper together in 1C where Mr. Reyes is because it's the biggest. It'd be Mondays and Wednesdays and Sundays. It was the best idea that anybody ever had. It passed by acclamation. People cried.
+
+*Here's what's the matter with it.*
+
+(a) Mrs. Hart's made it nineteen times out of twenty-four.
+(b) There's a grid. Nobody looks at the grid. I made it in three colors.
+(c) Somebody's putting pans away wet.
+(d) Dave doesn't eat onions and he says it every time.
+(e) 3E comes and eats and she doesn't talk to anybody and she leaves. Some people have a feeling about that.
+(f) Mr. Reyes would like to go to bed at nine. It's his *house.* He didn't want to say anything.
+(g) Somebody ate the thing that had Tina's name on it. It was for the baby.
+(h) Ray.
+
+**3. Ray**
+
+Ray said that he'd like to know what that's supposed to mean.
+
+Tina said that he comes down and he's had a few and he's very funny till about eight-thirty and then he isn't. He'd told Mr. Ortega that his chair scraping was driving him up the wall. He'd slammed the door so that a plate came down.
+
+Ray said that he'd *fixed* the plate.
+
+Tina said that it's not about the plate. She said that when the door slams she's nine years old and she's under the sink. She said it with the baby on her hip. She was shaking. She said *I moved here so that I wouldn't have to listen for how somebody comes in.*
+
+You could hear the dryer.
+
+He'd got up. He'd got his fists shut and his face was dark. I thought that he was going to do something. I'd got my hand on the edge of the machine. And Mrs. Osei said very quietly *Ray. What's behind it?*
+
+He said *NOTHING.*
+
+She waited.
+
+He said that he hears a baby crying up there. It's through the ceiling. He's on three and she's on four. He said that he had one. He said that it was 1998 and he was working nights and he was asleep. He was supposed to be watching her. He said *so when I hear yours quit then I can't breathe. I've got to walk. I walk till I hear her start up again.* He said that he'd never told that to anybody. He said that's how come he was on top of Mrs. Hart going back and forth all of those years.
+
+Nobody fixed it. We've got better at that.
+
+Tina was crying. She said *you can't slam the door Ray.*
+
+He said *no.*
+
+She said *you want to come up and hold her?*
+
+He looked at his hands. He said that he'd had two beers.
+
+She said *then tomorrow.*
+
+*Action item:* If you've been drinking then you can come and eat but you go at eight. Ray moved it himself.
+
+**4. Mrs. Hart**
+
+We hadn't noticed until we got to the end of the list. She hadn't said anything. She was sitting on the folding chair with her purse in her lap.
+
+I said *Mrs. Hart did you want to add something?*
+
+She said no no. She said that everybody's got so much on their plate.
+
+*Bzzzt* said about four people.
+
+She said that she's tired. She said that she's eighty-one. She said *I made some soup one time because I was scared. I didn't know that it was going to be a* job. *You all say oh Dolores you're the heart of this place. I don't want to be the heart. I had a husband and three boys and I've been standing at a stove since 1966. I'd like for somebody to bring* me *a bowl and I'd like to not know what's in it.*
+
+I've got it on the grid. It's nineteen out of twenty-four. I'd done it in *green.* I'd looked at it every week and I'd thought *that's going very well.*
+
+It was a bad quiet.
+
+**5. Motions**
+
+*Moved (Curtis):* Mrs. Hart's off. She's off till she says that she's on. *Passed.*
+
+*Moved (Tina):* You can't be on the grid more than one time in nine. If there's nobody to do it then it's peanut butter. *Passed.*
+
+*Moved (Mr. Reyes):* He'd like for it to be over at nine and he'd like it if people knocked. He said it with his hat in his hands. *Passed.* He's to have a sign. It's red on one side.
+
+*Moved (Dave):* It should say on the pot if there's onions. *Passed.*
+
+*Moved (me):* 3E doesn't have to talk. I said that I never used to talk either. I said that some people have to sit on the end for about a year. I said that she washes her bowl. *Passed.*
+
+**6. New business**
+
+I said that I had something. I had it on a card. I've been doing the books and I've been going over it. We've been fighting about pans. And I got to thinking that I've lived in eleven places since I was eighteen and I never had a fight about a pan because there was never anybody else's pan.
+
+I said that I thought it might be a good sign.
+
+Ray said *well that's the dumbest thing I ever heard.* But he was sort of laughing.
+
+**7. Supper**
+
+It was my turn. I'd never made anything. It was eggs. There was some shell. I brought Mrs. Hart hers on a plate and I put a napkin. She said *what's in it?*
+
+I said that I'd rather not say.
+
+**Adjourned:** 9:00. Mr. Reyes turned his sign around.
+
+*E. Falk*
+
+*Note to self: I went by 4B on my way up on Thursday. The door was open a little. He was sitting in Tina's good chair. He'd shaved. He had her up against his shoulder and he'd got that great big hand all the way across her back. He was looking straight ahead. He had his lips moving. He was counting. She was asleep.*
+
+*I could hear him from out there. "Four hundred and six" he was saying. "Four hundred and seven."*
+
+---
+
+[Chapter four: The hearing](chapter-04-the-hearing.md) · [Chapter six: Somebody with a name](chapter-06-somebody-with-a-name.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-06-somebody-with-a-name.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-06-somebody-with-a-name.md
+
+# Chapter six: Somebody with a name
+
+**MINUTES**
+**Date:** August 18 2027
+**Place:** 1C
+**Called to order:** 7:00
+**Secretary and Treasurer:** E. Falk
+
+**Present:** Thirty-three. And one visitor.
+
+---
+
+**1. The visitor**
+
+They had to send somebody. It was in the order.
+
+Her name's Whitney Garnet. She's twenty-six. She's the *granddaughter.* She'd come in a car and she'd got a folder and very white sneakers. She said that there isn't really a Garnet at Garnet Holdings anymore. It's a fund. It's some teachers' pensions and a hospital and a man in Denmark. They'd kept the name because it tested well. She does *Community Relations.* She'd never been in one of the buildings.
+
+She stood there in the door. There were thirty-three people and a pot. She said *I thought it'd be a conference room.*
+
+Mrs. Osei said *sit down child. Do you eat onions?*
+
+**2. The tour**
+
+She'd asked to see it. It was Curtis who took her. He showed her the fourth floor. He put her hand on the radiator. He showed her Tina's bathtub with the crib in it. He showed her the place on the stairs where Mr. Hart used to sit and there's a dent in the plaster from his head.
+
+She'd quit writing at about the third floor.
+
+1D opened up. I've got to put that in. He's never opened. Curtis was going by with her and he said *good night 1D* like he always does and there was a chain. There was about two inches. It was a very old man. He'd got a white beard down to here. He said *good night Curtis.*
+
+It was two hundred and eleven nights. I've got it down.
+
+Curtis had to go and stand by the mailboxes.
+
+**3. Her remarks**
+
+She said that she'd got some talking points. She looked at them. She said that the increase was in line with comparables. She said that they'd got a fiduciary something. She was reading it. Her voice was getting smaller.
+
+She put it down. She said *my grandpa had one building. He lived on the first floor. He fixed the sinks. He used to take me around with him on Saturdays and I'd carry the washers.* She said *I don't know what happened. I think that he got old and somebody bought it and somebody bought* them. *I go to these meetings and it's a map with dots on it.* She said *you're a yellow dot.*
+
+Ray said *what's yellow?*
+
+She said *it's underperforming.*
+
+**4. What we'd like**
+
+I'd done a sheet. I'd been working on it since June. I'm not a person who gives speeches. I stood up. I had on a tie.
+
+I said that I'd gone over what they paid for it and what they owe on it. I'd gone over the roof. I said that it's going to need a boiler and that's ninety thousand dollars and they've had it on the list since 2019 and they keep on moving it. I said that they've got three empties and twenty-nine people paying into a cookie tin and a lawyer with a cold. I said that by my figures it costs them more to have us than it does to not. I said *I don't think that you want this building. I don't think anybody at your end's ever wanted it. I think it's only that nobody ever asked you to put it down.*
+
+She was looking at my sheet. It's in color.
+
+I said *we'd like to buy it.*
+
+I hadn't cleared that with anybody. I'd like to apologize to the membership. There wasn't a motion. It was only that I'd been looking at the numbers for so long and it was just sitting there at the bottom of the column.
+
+It got so quiet that you could hear Mr. Ortega's hearing aid.
+
+*With WHAT?* said Ray.
+
+**5. Discussion**
+
+It went on till midnight. I'll give the main points.
+
+*Curtis:* We've got sixty-one thousand dollars. It's a two-million-dollar building.
+*Mrs. Osei:* There's a thing called a land trust. She's got it with a paper sticking out. It's a kind of a company that nobody owns so nobody can sell it. There's a city fund. There's a credit union that does it. You need a third.
+*Dave:* We could have a bake sale. (There was some laughing. He said *I'm serious. I'll sing.*)
+*Mr. Voss:* It's a scam. It's always a scam. Who's going to fix the boiler? Then he said that he used to do boilers.
+*3E:* She talked. It's the first time. She's got a very low voice. She said *would my name be on it?* Mrs. Osei said that everybody's would. She said *I've never had my name on anything.*
+*Tina:* What if we do all of that and then somebody's awful? What if we get stuck with somebody like my dad?
+*Mr. Reyes:* He said that he'd like to say something. He's not a tenant. He's not on any paper. He said that he'd understand it if we had to ask him to go so that it'd be legal.
+
+There was a noise. It was thirty-two people saying no at the same time.
+
+**6. The visitor's reply**
+
+She'd stayed. She'd had two bowls. She'd got somebody's kid asleep on her arm. She said that she'd have to take it upstairs. She said that they'd probably laugh.
+
+She said *I don't think it's a yellow dot.*
+
+She'd got her hand on the door and she turned around. She said to Curtis *is there a sink that drips? I noticed it on two.* She'd gone red. *I could look at it. I know how.*
+
+**Adjourned:** We never did.
+
+*E. Falk*
+
+*Note to self: Mrs. Hart got ahold of my tie. She pulled me down. She said "Where've you been hiding that?" I said I don't know. I think that it was under the numbers. She said "Well don't put it back."*
+
+---
+
+[Chapter five: Who used all the hot water](chapter-05-who-used-all-the-hot-water.md) · [Chapter seven: Three hundred and ninety thousand dollars](chapter-07-three-hundred-and-ninety-thousand-dollars.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-07-three-hundred-and-ninety-thousand-dollars.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-07-three-hundred-and-ninety-thousand-dollars.md
+
+# Chapter seven: Three hundred and ninety thousand dollars
+
+**MINUTES**
+**Date:** November 24 2027
+**Place:** 1C and the hall and the stairs
+**Called to order:** 7:00
+**Secretary and Treasurer:** E. Falk
+
+**Present:** Everybody. I quit counting.
+
+---
+
+**1. Treasurer's report**
+
+They didn't laugh. It turned out that somebody in Denmark had said *why do we have this?*
+
+It's a million one. It's *as is.* They'd like it off the books by the thirty-first of December. The city's fund will do three hundred thousand and the credit union'll do four-ten if we can show that we've got the rest of it.
+
+The rest is three hundred and ninety.
+
+We've got ninety-four.
+
+I'll read that again because somebody was running the disposal. We're short two hundred and ninety-six thousand dollars and it's five weeks.
+
+**2. What we did**
+
+*(a)* The bake sale. It was $212. Somebody left a button.
+
+*(b)* Dave sang. He'd got together some people from his old choir and they did it on the steps on a Sunday. There were a lot of folks who stopped. It was $1140 and a woman gave him her card. He's got a job now. It's at a school.
+
+*(c)* I wrote to every person who'd ever lived here. Mrs. Hart remembered them. She'd sit there with her eyes shut and say *4B was the Lindens. He went to Omaha.* I found a hundred and nine. I didn't know what to say to them. I put *You lived in the building. It's going to be ours if we can do it. You don't have to send anything. We wondered how you were.*
+
+I've got a box of those. There's one that's from a man who was born in 2D in 1958. He sent four dollars and a picture of the mailboxes. It came to $31000.
+
+*(d)* The people from the hall. I mean at the courthouse. Curtis has been going down there every Wednesday since April to yell the names. They all know him. They'd heard. They don't have any money. They'd started coming by with it in an envelope. It'd be a five. I've got a list. It's two hundred and six fives.
+
+*(e)* 1D. His name's Mr. Teodor Wirth. He's ninety-four. He came out. He'd got a coat on. He put a coffee can on the table. He said that he'd been saving up for a stone. He said *I don't know anybody who'd go and look at it.*
+
+It was eleven thousand dollars. It was in twenties. Some of them were very old.
+
+He said *I want to know that somebody's going to say good night to that door.*
+
+**3. The total**
+
+It's two hundred and thirty-two thousand dollars as of six o'clock tonight. I've checked it four times. That's a hundred and fifty-eight short.
+
+We're not going to make it.
+
+I'm sorry. I'd like that in the record. I'm the one who said it out loud in August. I got everybody's hopes up. I'd done the sheet and I'd done it in color. I've been over it and over it. I haven't been sleeping. There isn't anything else at the bottom of the column.
+
+I said that and then I sat down.
+
+**4. How everybody's doing**
+
+It was very quiet. It was Mrs. Osei who said *item three.* It's always been item three. We went around.
+
+Tina: Is scared.
+Ray: Eleven weeks sober. Would like a drink so bad that his teeth hurt.
+Mr. Ortega: Isn't scared. Is sad.
+Mrs. Hart: Is glad.
+
+Somebody said *what?*
+
+She said *I'm glad.* She said *I was in 2C for forty-four years. I'd hear somebody go by and I'd look out through the little hole. I thought that I'd die in there and it'd be the smell.* She was looking around at everybody. There were people all up the stairs. She said *I don't care if they put me out on the thirty-first. I'll go. I had this. You can't put me out of that. I know how Ray takes his eggs.*
+
+There were a good many people who couldn't talk.
+
+3E: She said that she'd like to not pass.
+
+She said that her name's Joan. She said that she'd got something and she'd been thinking about it since August. She said it to the table. She said that she'd had a husband and he'd had a policy. He wasn't a nice man. She'd got away from him and then he'd died and it had come to her anyhow. She'd never touched it. She'd thought that it had something on it. She'd been living on toast and it'd been sitting there for nine years.
+
+She'd got a bankbook. She put it down next to the soup.
+
+*I never knew what it was for* said Joan.
+
+**5.**
+
+I don't have a heading for this one.
+
+I looked at it. I had to take off my glasses and I had to put them on again. I got out the calculator. My hands weren't working. Curtis was looking over my shoulder and he'd quit breathing.
+
+It was a hundred and fifty-nine thousand dollars.
+
+I added it up. I did it three times.
+
+*So what's that make?* said Ray.
+
+I'd got it on the screen. I turned it around so that they could see. I couldn't say it.
+
+Mrs. Osei read it out. She read it in the voice that she's got for court.
+
+*It makes three hundred and ninety-one thousand dollars* said Mrs. Osei.
+
+**Adjourned:** I don't know what time it was. Somebody was singing. Mr. Voss was sitting on the floor with his arms over his head. The baby stood up. She just stood up by herself in the middle of the floor and she looked around at all of us like *what's the matter with you people?* and she took four steps.
+
+They were to Ray.
+
+*E. Falk*
+
+*Note to self: I'd carried the ninety-four wrong. It was in there already. I found it at three in the morning. I'd counted it two times. It isn't three hundred and ninety-one. It's two hundred and ninety-seven. We're still short.*
+
+*I sat there on the dryer. I've never been so sick. I'm a careful person. I went and woke up Mrs. Hart. I told her. I said I've got to tell them. I've got to go up there and tell every one of them.*
+
+*She looked at me. She had her hair in a net.*
+
+*"How much?" she said.*
+
+*"Ninety-three."*
+
+*"Well" said Mrs. Hart. "That's a lot less than two hundred and ninety-six."*
+
+---
+
+[Chapter six: Somebody with a name](chapter-06-somebody-with-a-name.md) · [Chapter eight: The thirty-first of December](chapter-08-the-thirty-first-of-december.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-08-the-thirty-first-of-december.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-08-the-thirty-first-of-december.md
+
+# Chapter eight: The thirty-first of December
+
+**MINUTES**
+**Date:** December 31 2027
+**Place:** The credit union on Fifth. Then the front steps.
+**Called to order:** 9:00 a.m.
+**Secretary and Treasurer:** E. Falk
+
+**Present:** All
+
+---
+
+**1. A correction to the minutes of November 24**
+
+I told them. I did it the next night. I'd got it on a card and I couldn't read the card.
+
+I said *I made a mistake. It's ninety-three thousand dollars and it's my fault and I'm resigning.*
+
+I'd thought about what they would do. I'd thought about it all day at work. I'd figured that Ray'd yell. I'd figured there'd be a lot of people who just got up. I'd packed a bag. I don't know where I thought that I was going to go.
+
+It was quiet. It was Mr. Voss who said something. He'd got his arms folded. He said *you find that yourself?*
+
+I said yes.
+
+*And you came down here and told us.*
+
+I said yes.
+
+He looked around. He said *I've had nine landlords. I've had a wife and two bosses. I never had anybody come and tell me that they got the number wrong when it wasn't in* my *favor.* He'd got a very odd look. He said *I move that he doesn't get to resign.*
+
+*Seconded:* I couldn't see who. I'd got something in my eyes.
+
+*Vote:* Unanimous. I tried to vote against it. It was ruled out of order.
+
+**2. How we got the ninety-three**
+
+I'm going to put down all of it because somebody's going to want to know how it's done and it wasn't any one thing.
+
+$20000. It was Whitney Garnet. She'd quit. She said that it was her grandpa's. She said he'd have wanted to know that the sinks were all right.
+
+$18000. Curtis's union. He'd gone and stood up at a meeting. He said that he can drive a bus full of strangers for thirty years but it scared him half to death.
+
+$9400. Mr. Ortega's niece's quinceañera. She's fourteen. She said that she'd rather have her uncle have a house.
+
+$11000. The courthouse. It was more fives.
+
+$6000. Mr. Voss sold his truck. He said that he never liked it.
+
+$14000. It was a teacher in Copenhagen. She's in the pension. Somebody'd told her what a yellow dot was.
+
+$212. We had another bake sale.
+
+$14388. I don't know. It was in the slot under my door on the night of the twenty-ninth. It was in a paper bag. There were hundreds and there were ones. There was a note and it was in pencil and all that it said was *4C. I'm not coming to any meetings. Leave me alone. Merry Christmas.*
+
+There's a red sign on 4C. We've left it alone.
+
+**3. The signing**
+
+There's a table and it's got a glass top. There was a man there with a stack of paper about as thick as a phone book. He said *who's signing for the buyer?*
+
+Mrs. Osei said *we are.*
+
+He said *I only need the one.*
+
+She said *I know.*
+
+It took four hours. He'd never seen it done like that. There are thirty-five names. We stood in a line. There was Mrs. Hart and she had her good hat on. There was Mr. Reyes. He took the pen and he looked at it. He said *I'm 1C.* He wrote it very slowly. There was Joan. There was Mr. Wirth in his coat and it was the farthest that he'd been from his door since 2016. Curtis had him by the arm. There was Tina with the baby on her hip and she'd put the pen in the baby's hand and she held on to it. It's a kind of a loop.
+
+Ray was in back of me. He was looking at the paper. He's a big man and he was having some trouble. *It says owner* said Ray.
+
+*It says trustee* I said. *It means that nobody can ever sell it. It means that you can't sell it and I can't. We've only got the use of it.*
+
+*So who's it belong to?*
+
+I had to think about how to put it. I've read the thing nine times.
+
+*Whoever's next* I said.
+
+**4. The keys**
+
+They gave us a ring. It's got a tag on it and it says *GH4 / YEL.*
+
+We walked back. It was snowing. It's eleven blocks. We went right down the middle of Fifth and there were people coming out of the stores to look. I don't know what they thought it was. It was thirty-five people in a line and there was a man singing and there was a lady in a hat with a ring of keys held up over her head.
+
+We got to the steps. It looks just the same. It's a big ugly brick thing. It used to be offices. There's a plaque and it says *GARNET BUILDING 1924* and one of the screws is out.
+
+Nobody wanted to go in first. We all stood there.
+
+*Well somebody's got to* said Mrs. Hart.
+
+And 3B opened up the window. She's the one who said that she didn't want any. She'd said it through the door eleven months ago. We'd put the mark by it and nobody'd ever knocked again. She'd got a gray sweater on. She was leaning out with the snow coming down on her hair. She was looking at all of us standing down there in the street.
+
+*Did you get it?* she yelled.
+
+*Yes!* yelled about thirty people.
+
+She looked around back of her like there was somebody else in the room. She looked at us again.
+
+*Is there any of that soup?* said 3B.
+
+**Adjourned:** 4:15 p.m.
+
+*Respectfully submitted*
+*Eli Falk (3F). Resident.*
+
+*Note to self: I used to put down "apartment." I'd put "my address is." I was doing my name on that paper and I got to the line where it says it. It says* Home. *I've filled in about four hundred of those.*
+
+*I had to ask the man for another pen. I'd gone right through.*
+
+---
+
+[Chapter seven: Three hundred and ninety thousand dollars](chapter-07-three-hundred-and-ninety-thousand-dollars.md) · [Chapter nine: Old business](chapter-09-old-business.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-09-old-business.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-09-old-business.md
+
+# Chapter nine: Old business
+
+**MINUTES**
+**Date:** January 6 2029
+**Place:** The big room. We took out a wall. Mr. Voss says that it was not a bearing wall.
+**Called to order:** 7:00. It's Tina's week for the shoe.
+**Secretary:** E. Falk
+**Treasurer:** Joan. (I gave it up. She's better.)
+
+**Present:** 41 residents. 3 cats. 1 visitor from Dayton who'd like to know how we did it.
+
+---
+
+**1. For the visitor**
+
+She's got a notebook. She said that they've got a building and a paper under the door. She said *what's the secret?*
+
+There was some discussion. I'll put down what people said.
+
+*Curtis:* You've got to say good night to the door even if nobody says it back.
+*Mrs. Osei:* Read the law. Then find out what everyone did before.
+*Mr. Voss:* Have somebody who knows boilers.
+*Tina:* Fight about it on the day it happens.
+*Joan:* Let people sit on the end.
+*Ray:* It's a year and four months. He said *don't let anybody be the soup lady.*
+*Mr. Reyes:* Knock.
+*4C:* (By note.) *Leave me alone.*
+*Dave:* Label the onions.
+*Me:* I said to show your work. If you get it wrong then say so before breakfast.
+
+She wrote it all down. She said *but was there a moment? Was there a thing where you knew?*
+
+Nobody could think of one. I went back up afterwards and I looked through all of these. I've got them in a binder. It's four hundred and eleven pages. I looked for where it was. I'd say that it's probably page two. It's where Ray says that he'd have liked the rice.
+
+**2. Things that still aren't fixed**
+
+She ought to have this too.
+
+(a) The boiler.
+(b) We put somebody out. It was in October. He'd hit his girlfriend. It was the worst night that we've ever had. She got to say and she said that he goes. We'd made it a rule that nobody goes with no place to go so it was Curtis and Ray and Mr. Voss who took him. They found him a room and they paid for a month. Ray goes and sees him on Tuesdays. There were four people who thought that we shouldn't have helped him at all and there were two who thought that we shouldn't have put him out. We had it on the agenda for six weeks. I don't know if we did it right. She's still here. She sleeps.
+(c) Dave and Mr. Ortega aren't speaking. It's about a chair.
+(d) We've got a list. There are two hundred and nineteen people on it. They'd all like to come and live here. We've got none open. I read the names out loud once a month because Mrs. Osei says that we've got to hear them. That building on Garnet's for sale. It's a yellow dot.
+
+**3. Motion**
+
+*Moved (Joan):* That we go and look at the one on Garnet.
+
+There was a groan. I'd like that in the record. It was a very tired groan.
+
+*Seconded:* The groan. *Passed.*
+
+**4. Mrs. Hart**
+
+I've been putting this one off. It's the only item that I've got left.
+
+She died on the eleventh of December. She was eighty-three. It was in 2C. It was her own bed.
+
+It wasn't the smell. I've got to put that down because it's what she'd worried about. She'd told us in the fall that it was coming. She'd said it at supper. She said *pass the butter. It's my heart. I'd say Christmas.* And there was a grid. I didn't make it. I came down in the morning and somebody'd already done it and it was in three colors. There was somebody there every hour for five weeks. She said that she couldn't get a minute's peace. She'd got a sign and she'd turned it to red about four times and we all sat out in the hall.
+
+It was my watch. It was two to four. I'd never done that before. I didn't know what you're supposed to do. I'd got a book of crosswords.
+
+She opened up her eyes. She said *who've I got?*
+
+I said *it's Eli.*
+
+She said *are you eating?*
+
+I said yes ma'am. I said that I'd had two helpings.
+
+She'd got ahold of my finger. She was listening to something. She'd got her eyes on the ceiling. You could hear it. It was Ray up there. It was three o'clock in the morning and he was walking. *Creak. Creak. Creak.* He wasn't worried about anything. He'd got the new baby from 4E. She's got colic.
+
+*I used to think that'd drive me out of my mind* said Mrs. Hart.
+
+She had a look on her face like you'd have if you were listening to the rain.
+
+I counted. I got to nineteen.
+
+I didn't get up right away. I'd thought that I'd be scared. I sat there with her hand and I could hear about nine people.
+
+**5. In her papers**
+
+There wasn't much. She'd left everybody a bowl. She'd left me the pot. It's got a dent.
+
+There was a cookbook. She'd wrote in the back of it. I don't know when it was from. There's a ring on it from a cup. It said *I wonder if it ever gets any better.*
+
+She'd crossed out the *wonder.* It was in a different pen. She'd put something over the top of it. It was kind of shaky.
+
+*I made some soup and found out* it said.
+
+I put it back in the pantry. I thought that somebody'd come across it.
+
+**6. New business**
+
+There was a paper under my door on Monday. It wasn't that kind. It was from 4B. She's two and a half. Ray'd held the crayon.
+
+It's an invitation. It's for her doll's birthday. It says *EVRYBODY.*
+
+*Moved:* That we go.
+
+**Adjourned:** We've got to move some chairs.
+
+*Respectfully submitted*
+*Eli Falk*
+*3F*
+*Home*
+
+---
+
+*The end.*
+
+[Chapter eight: The thirty-first of December](chapter-08-the-thirty-first-of-december.md) · [Back to the front of the book](README.md)
 
 
 ---
@@ -551039,684 +552222,3 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 - Formulas and exact figures stayed out because the page describes each idea in words.
 - Ideas about pure mathematics stayed out because the page is about physics.
 - Ideas about emotions and consciousness stayed out for the same reason and the later parts of the main document in this folder cover ribbon pictures of emotions.
-
-
----
-
-# FILE: 1-research-click-here-first/mobius-strip-picture-of-physics/packing-test.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/packing-test.md
-
-# Packing test: how much room do Mobius strips need compared with flat strips and plain loops?
-
-> **About this page:** An AI chatbot (Claude) ran these computer tests and wrote this page on 14 November 2026. No other person has rerun the tests which means every number on this page is unconfirmed.
-
-## The prediction being tested
-
-The author of this repository predicted that Mobius strips are fluffy which means that a pile of Mobius strips needs more room than a pile of flat strips. The reason offered was that the half twist makes a Mobius strip bump into neighbors more readily. The prediction matters for the ribbon picture in this folder because flat pieces of space turning into twisted loops could then need more room.
-
-## The six shapes
-
-Every shape was made from the same strip which means the same length and the same width and the same thickness. Every shape was rigid so no shape could bend or be pressed flat.
-
-- A straight flat strip.
-- A flat ring like a washer.
-- An untwisted loop that looks like an open-ended cylinder.
-- A Mobius strip which is a loop with one half twist.
-- A loop with two half twists.
-- A loop with three half twists.
-
-The strip was about 6.3 units long and 0.5 units wide. The loops were about 2.5 units across.
-
-## Main test: pour and shake in a big bin
-
-The author of this repository pointed out that the first bins were so small that pieces kept getting stuck on the walls. So the test was rerun in a bin 11 units wide which has four times the room of the largest earlier bin. Each run held roughly 850 to 1250 pieces. The packing was measured in the middle of the pile away from the walls and the floor and the top. The numbers are strips per unit of space so a larger number means tighter packing.
-
-- Straight flat strip: 1.59. A time limit stopped the run before the pile was jostled so the true number could be a little higher.
-- Untwisted loop like an open-ended cylinder: 0.945
-- Mobius strip which has one half twist: 0.940
-- Loop with two half twists: 0.900
-- Loop with three half twists: 0.792
-- Loop with four half twists: 0.766
-- Loop with five half twists: 0.696
-- Loop with six half twists: 0.674
-
-Mixes with equal numbers of two shapes poured together:
-
-- Mobius strips mixed with untwisted loops: 0.946
-- Mobius strips mixed with straight flat strips: 1.10. The middle of that pile held about 70 percent straight strips and 30 percent Mobius strips because the two shapes did not stay evenly mixed.
-
-## An equation for the loops and how the equation did when tested
-
-The first draft equation was fitted to the loops with zero to three half twists. The draft said that the space per strip grows with the cube of the number of half twists. The draft predicted 0.66 for four half twists and the measured value was 0.766. So the first draft failed the test.
-
-The second equation was fitted to the loops with zero to four half twists:
-
-space per strip = 1.02 + 0.07 x (number of half twists)
-
-The packing number is 1 divided by the space per strip. The second equation was then tested on two new runs.
-
-- Five half twists: the equation predicted 0.73 and the measured value was 0.696.
-- Six half twists: the equation predicted 0.70 and the measured value was 0.674.
-
-So the second equation landed within about 5 percent on both new runs and predicted slightly tighter packing than was measured. A fit to all seven loops gives space per strip = 1.01 + 0.08 x (number of half twists). So each half twist costs roughly 8 percent more room per strip. The fit is loosest at the start because the first half twist cost almost nothing.
-
-A rule for mixes was also tested. The rule says that the space taken by a mix is the sum of the space each shape takes alone. The rule predicted 0.943 for Mobius strips mixed with untwisted loops and the measured value was 0.946. The rule predicted 1.32 for Mobius strips mixed with straight strips and the measured value was 1.10. So the rule held for two kinds of loop and failed for loops mixed with flat strips.
-
-## Five sizes of one shape in the same bin
-
-This test asks how well a shape lives beside larger and smaller copies of the same shape. Five sizes of one shape were poured into the big bin in equal numbers. The sizes were 0.6 and 0.8 and 1.0 and 1.2 and 1.4 times the usual size and every measurement of a piece including the thickness was scaled together. The result is compared with the room the same pieces would need if each size were kept in a separate pile.
-
-- Untwisted loops in five sizes: about 1 percent tighter than separate piles.
-- Mobius strips in five sizes: about 6 percent tighter than separate piles.
-- Straight flat strips in five sizes: about 6 percent tighter than separate piles.
-
-So mixing sizes helped a little for every shape because small pieces can settle into gaps between large pieces. The gain for the untwisted loop is small enough to be chance. The Mobius strip and the straight strip gained about the same amount.
-
-The sizes also sorted by height. The smallest pieces ended up lowest in the pile and the largest pieces ended up highest for all three shapes. That sorting happens in many shaken mixtures because small pieces fall through gaps that large pieces cannot pass.
-
-## Ranking from tightest to fluffiest
-
-The number is the amount of strip per unit of space measured in the middle of the pile in the big bin. Runs with five sizes are counted by the amount of strip material so the numbers can be compared.
-
-1. Flat ring: about 1.9. This number comes from the medium bin because the flat ring was not finished in the big bin.
-2. Straight flat strips in five sizes: 1.68
-3. Straight flat strip in one size: 1.59
-4. Mobius strips mixed with straight flat strips: 1.10
-5. Mobius strips in five sizes: 0.99
-6. Untwisted loops in five sizes: 0.96
-7. Mobius strips mixed with untwisted loops: 0.946
-8. Untwisted loop: 0.945
-9. Mobius strip: 0.940
-10. Loop with two half twists: 0.900
-11. Loop with three half twists: 0.792
-12. Loop with four half twists: 0.766
-13. Loop with five half twists: 0.696
-14. Loop with six half twists: 0.674
-
-Neat stacking by hand beats every shaken pile for flat pieces because straight flat strips stacked like sheets of paper leave no gaps at all.
-
-## Earlier test: pour and shake in small bins where the walls affected the counts
-
-A physics program dropped pieces at random angles into a square bin under gravity. The program jostled the pile and added more pieces until pieces stuck out above the rim. The count is how much strip sat below the rim in units of whole strips.
-
-Small bin (4 units wide):
-
-- Flat ring: about 96 strips.
-- Mobius strip: about 56 strips.
-- Untwisted loop: about 52 strips.
-- Loop with two half twists: about 48 strips.
-- Loop with three half twists: about 47 strips.
-- Straight flat strip: about 12 to 16 strips because the strip is longer than the bin is wide so the strips jammed at steep angles.
-
-Medium bin (6 units wide):
-
-- Flat ring: about 413 strips.
-- Mobius strip: about 188 strips.
-- Untwisted loop: about 176 strips.
-- Loop with two half twists: about 165 strips.
-- Loop with three half twists: about 152 strips.
-- Straight flat strip: about 140 strips. The strip is still slightly longer than the bin is wide so many strips rested at an angle.
-
-Large bin (7 units wide so that a straight strip can lie flat):
-
-- Straight flat strip: about 355 strips.
-- Mobius strip: about 299 strips.
-- Untwisted loop: about 285 strips.
-- Loop with two half twists: about 266 strips.
-- Loop with three half twists: about 251 strips.
-- The flat ring was not run in the large bin because the run needed more computer time than was available.
-
-## Test 2: orderly stacking
-
-A program looked for the smallest step at which identical copies of one shape can be stacked and then measured how close two stacks can stand.
-
-- Flat pieces stack one thickness apart like sheets of paper.
-- Every closed loop needed a step of one full strip width because some part of the ribbon stands edge-on to the stacking direction. The check covered 163 stacking directions.
-- The space per piece in the tightest stacks found was 0.20 for the straight strip and 0.37 for the flat ring and 2.08 for the untwisted loop and 2.26 for two half twists and 2.47 for the Mobius strip and 2.56 for three half twists.
-
-## Test 3: random placement with no gravity
-
-A program placed pieces at random spots and random angles in a box and stopped when no more pieces fit. Between 84 and 92 pieces fit for every shape so the six shapes came out the same within the noise of the test.
-
-## Findings
-
-1. Straight flat strips packed tightest among the shapes finished in the big bin. Straight strips fit about 68 percent more strip per unit of space than any plain loop.
-2. The Mobius strip and the untwisted loop packed the same away from the walls (0.940 and 0.945). So the prediction that a Mobius strip is fluffier than an untwisted loop was not supported. The small edge that the Mobius strip showed in the small bins looks like an effect of the walls.
-3. More twist made loops fluffier in a steady way. Each extra half twist cost roughly 8 percent more room per strip and a loop with six half twists needed about 40 percent more room than an untwisted loop.
-4. So the room needed goes up in two steps. Closing a flat strip into a loop costs the most room. Adding twists beyond the first half twist costs more room again.
-5. Mixing Mobius strips with untwisted loops changed nothing because the mix packed like either shape alone.
-6. Mixing Mobius strips with straight flat strips packed about 17 percent looser than the simple sum rule predicts. Here is a possibility for the cause. Flat strips pack tightly by lying in layers and loops scattered among the strips break up the layers.
-7. The two shapes in that mix did not stay evenly mixed because the middle of the pile ended up with more straight strips than Mobius strips.
-8. The orderly stacking test ranked the Mobius strip as needing about 19 percent more room than the untwisted loop. Neat stacks and shaken piles are different arrangements so the two tests answer different questions.
-
-## Limits of the tests
-
-- Each run in the big bin was done once so a difference of a few percent between two shapes could be chance.
-- The runs with five sizes and the last straight strip run used finer physics steps than the first loop runs which could shift the numbers by a small amount.
-- The two straight strip runs reached a time limit before the piles were jostled.
-- The flat ring and a flat half ring were not finished in the big bin because flat pieces pack so tightly that the runs needed more computer time than was available.
-- Each loop count in the small and medium bins is the mean of two random starts. The counts in the large bin and the flat ring in the medium bin come from one start except for the straight strip which had two starts.
-- One run of the straight strip in the medium bin was thrown out because pieces passed through each other in the physics program.
-- Jostling raised each count by a few percent. A longer or harder shake could settle the piles further.
-- Pieces were rigid. A paper loop can be pressed flat with creases and a pressed loop would pack far tighter.
-- The Mobius shape was the standard textbook shape. A relaxed paper Mobius strip settles into a different shape and could pack differently.
-- The stacks in test 2 are the tightest found and no proof shows that tighter stacks do not exist.
-- A single web search found no published study of packing many Mobius strips together.
-- The link from paper-like shapes to space itself is an idea in this folder and the tests measure paper-like shapes alone.
-
-## How to rerun the tests
-
-The programs sit in the folder named packing-test inside the mobius-strip-calculations folder inside the boring-things folder of this repository. The page named README.md in that folder says what each program does.
-
-
----
-
-# FILE: 1-research-click-here-first/mobius-strip-picture-of-physics/powers-finding.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/powers-finding.md
-
-# Powers of 2 and powers of 3 inside twisted ribbons
-
-> **About this page:** One AI model (Claude) wrote this page on 1 December 2026 from a back and forth chat with the author of this repository. The author proposed the idea that powers of 2 could act like the flat side of a Mobius strip and powers of 3 like the side that lives in three dimensions and that because the two never meet there could be endless varieties of Mobius strips. The numbers are measurements from the program two_three_strips.py in the folder boring-things/research-program-files/mobius-strip-calculations and the printed results sit beside the program. The knot names and the crossing formula and the quark facts are standard results stated from memory. The links to the ribbon picture are offered as ways of imagining and not as tested physics. No other person has reviewed the page yet.
-
-## Where does the idea hold exactly?
-
-The edge of a twisted band always runs 2 laps along the band while the twisting happens in three-dimensional space. When the number of half twists is a power of 3 the 2 and the 3s never share a factor so the edge always closes as one single strand which gives an endless family of different knots.
-
-## Two ways to read flat against solid
-
-- Squares against cubes: when a shape grows the flat area grows by squares and the solid volume grows by cubes. Those two do meet at every sixth power because 64 = 8 × 8 = 4 × 4 × 4 and 729 = 27 × 27 = 9 × 9 × 9 so a flat sheet and a solid block can match exactly at 64 and 729 and 4096 and so on.
-- Powers of 2 against powers of 3: these never meet because powers of 2 are even and powers of 3 are odd and the program found no shared value up to 2 to the power 200.
-- The two readings cross at 8 and 9: 8 = 2 × 2 × 2 is a solid cube with sides of 2 and 9 = 3 × 3 is a flat square with sides of 3 and the two sit one apart as the only neighboring powers.
-
-## Where does 2 live in a Mobius strip?
-
-- A walker needs 2 laps to return to the start and the edge is twice as long as the centerline.
-- After one lap a strip near one edge lands near the opposite edge so equal lengthwise strips pair up across the middle when the band gets cut. Halves make one loop 2 laps long. Thirds make one Mobius strip 1 lap long linked with one loop 2 laps long. Quarters make two loops 2 laps long and fifths make one Mobius strip plus two loops 2 laps long. An odd count keeps a middle strip that lands back on itself so cutting into thirds keeps a Mobius strip alive while cutting into halves leaves only doubled loops.
-
-## Where does the twisting in space live?
-
-- The edge of a band with n half twists is one piece when n is odd and two pieces when n is even (the program checked n = 1 to 9).
-- The edge winds 2 times along the band and n half turns around the band which makes a torus knot (a knot that lies on the surface of a donut) winding 2 times one way and n times the other. One half twist (the Mobius strip) gives a plain unknotted edge and three half twists give the trefoil which is the same knot as on the page knots-from-cutting.md and nine half twists give a knot with 9 crossings.
-
-## How does never meeting keep one strand?
-
-- A curve drawn on a donut that winds p times around the hole and q times around the tube splits into as many separate loops as the biggest factor that p and q share: 4 and 6 give 2 loops and 6 and 9 give 3 loops.
-- Powers of 2 and powers of 3 never share a factor so every curve winding 2 to the power a times one way and 3 to the power b times the other closes as one single strand (the program checked every pair up to 2 to the power 8 and 3 to the power 6). The fewest crossings run 3 for 2 and 3 (the trefoil) and 8 for 4 and 3 and 9 for 2 and 9 and 16 for 8 and 3 and 27 for 4 and 9 and 189 for 8 and 27. Each is a different knot so the family never ends.
-- Sharing a factor splits a curve into separate pieces like the two edges of a two-sided band while never sharing a factor keeps one piece like the single edge of a Mobius strip. So the idea of 2 and 3 never meeting matches what keeps a Mobius strip one-sided: bands with 1 or 3 or 9 or 27 or 81 half twists all stay one-sided with one edge that grows more knotted.
-
-## What do the near misses look like as leftovers?
-
-If a ribbon world needed a 2-fold closing rule and a 3-fold closing rule at the same time the ribbon could never close exactly. The best near closings leave leftovers of 1.0535 (2 to the power 8 against 3 to the power 5) and then 0.98654 and 1.0115 and 0.99791 and 1.00102 (2 to the power 485 against 3 to the power 306). Each closer fit needs a much longer ribbon which gives an endless ladder of nearly closed varieties. This part is the chatbot's speculation for the ribbon picture and not tested physics.
-
-## Do real particles carry both 2s and 3s?
-
-Electrons and protons need two full turns to return to the starting state which is the 2 side. Quarks carry electric charges in thirds (+2/3 and −1/3) and one of 3 color charges and a proton is built from 3 quarks with charges adding to 2/3 + 2/3 − 1/3 = 1. Whether the ribbon picture explains the halves and the thirds together is open and the family of edge knots is one concrete place to look.
-
-
----
-
-# FILE: 1-research-click-here-first/mobius-strip-picture-of-physics/ratio-locked-reality.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/ratio-locked-reality.md
-
-# Ratio-Locked Reality, Symbolic Computation & The Limits of Base-10
-
-## 1. The Firm-Axle Axiom: Outlawing Zero and Infinity
-If a physical system is governed by an unbroken fixed ratio:
-
-$$\frac{L}{W} = k$$
-
-then both extremes of the number line turn mathematically illegal:
-* **Zero is outlawed:** Setting $L = 0$ and $W = 0$ produces $\frac{0}{0}$, which is undefined and breaks the rule. In calculus, the limit $\lim_{x \to 0} \frac{y}{x} = k$ leaves a literal hole (removable discontinuity) right at $x = 0$.
-* **Infinity is outlawed:** Stretching to $\frac{\infty}{\infty}$ is equally indeterminate. Like a mechanical gear ratio on a firm axle, both gears must have real, finite, countable teeth—zero teeth or infinite teeth snap the axle.
-
-### Physics Parallels (UV- and IR-Finiteness)
-Because a pure ratio is scale-invariant, forbidding literal zero does not stop variables from shrinking arbitrarily close to zero. Physics eliminates singularities completely by pairing a **relational lock** with a **firm minimum floor**:
-* **Heisenberg Uncertainty:** $\Delta x \cdot \Delta p \ge \frac{\hbar}{2}$ locks the product above zero, preventing electrons from spiraling into the atomic nucleus at $r = 0$.
-* **Special Relativity:** The Lorentz factor $\gamma = \frac{1}{\sqrt{1 - \frac{v^2}{c^2}}}$ prevents massive objects from reaching $v = c$ and dividing by zero.
-* **Planck Length Floor:** Combining $c$, $\hbar$, and $G$ yields $\ell_P = \sqrt{\frac{\hbar G}{c^3}} \approx 1.616 \times 10^{-35}\text{ m}$. Trying to measure anything smaller packs enough energy into that space to form a microscopic black hole, slamming an event horizon shut.
-* **Born-Infeld Electrodynamics:** Caps maximum electric field strength to smooth out the infinite self-energy of a point-charge electron.
-
----
-
-## 2. The Asymmetrical Bound: $(\sqrt{3}, \infty)$
-For a smooth, non-self-intersecting paper Möbius strip, mathematician Richard Schwartz proved in 2023 that the length-to-width ratio must strictly satisfy:
-
-$$\frac{L}{W} \in (\sqrt{3}, \infty)$$
-
-This creates an asymmetrical cosmic rule set:
-* **Firm Survival Floor:** Drop to $\sqrt{3}$ and the strip collapses flat; go below it and the geometry tears. The universe can never shrink to zero or erase itself.
-* **Unbounded Expansion (Potential vs. Actual Infinity):** There is no upper ceiling. The strip can stretch forever—matching an eternally expanding universe—while still banning *actual* infinity, because at every real moment in time the ratio must remain a finite, writable fraction.
-
----
-
-## 3. Discrete Gear Teeth vs. The Cosmic Troll of $\sqrt{3}$
-* **The Discrete View:** If $L$ and $W$ are built out of finite, indivisible units (like Planck-length ticks), then $\frac{L}{W}$ is guaranteed to be a rational number. Irrational numbers turn into useful approximations rather than physical objects, and imaginary numbers serve only as bookkeeping for 2D rotations (echoing physicist Nicolas Gisin's argument against infinite-precision real numbers in nature).
-* **The Exact-Rule View:** Conversely, if the true underlying law of nature is strictly $\frac{L}{W} = \sqrt{3}$, then **every decimal representation of it is wrong**. Base-10 is a lossy, low-pixel display driver built around human fingers. Chasing $\sqrt{3}$ with decimals chops off an infinite tail of precision, whereas the algebraic rule $L^2 = 3W^2$ is tiny, exact, and lossless.
-* **No Perfect Base:** Even an infinite integer base cannot terminate irrational numbers, and switching to an irrational base (like base-$\sqrt{3}$) breaks ordinary whole numbers into infinite strings.
-
----
-
-## 4. Staying in Symbols: Why Mid-Calculation Decimals Lie
-The only way to preserve 100% precision is **lazy evaluation**—keeping math strictly symbolic and only rendering to base-10 at the very last step. Converting to decimals in the middle breaks hidden cancellations and creates illusions:
-
-1. **Nested Radical Collapse:** Evaluating $\sqrt{2 + \sqrt{3}} - \sqrt{2 - \sqrt{3}}$ with decimals gives a messy approximation ($\approx 1.4141$). Squaring it symbolically cancels the $\sqrt{3}$ terms and reveals the exact value: $\sqrt{2}$.
-2. **The Golden Ratio Illusion:** Plugging $\phi \approx 1.618$ into $\phi^{12} + \phi^{-12}$ yields roughly $321.92$. Staying symbolic cancels every $\sqrt{5}$ term, revealing the exact integer **$322$**.
-3. **Catastrophic Cancellation:** In $\sqrt{10^{16} + 1} - 10^8$, standard 64-bit floating-point math rounds $10^{16} + 1$ down to $10^{16}$ and outputs **$0$**, erasing the entire signal. Multiplying symbolically by the conjugate yields $\frac{1}{\sqrt{10^{16} + 1} + 10^8} \approx 5 \times 10^{-9}$.
-4. **The Reverse Lie (Ramanujan's Constant):** A 12-digit calculator renders $e^{\pi\sqrt{163}}$ as the exact integer $262537412640768744$, hiding the fact that it is transcendental and misses the integer by roughly $7.5 \times 10^{-13}$.
-
----
-
-## 5. Collapsing Decimal Operations to Minimize Error
-Every floating-point operation injects rounding dust. Numerical analysis and automated AI rewriters restructure equations to touch decimals as few times as possible:
-
-* **Horner's Method:** Rewriting $ax^4 + bx^3 + cx^2 + dx + e$ as $(((ax + b)x + c)x + d)x + e$ drops the calculation from 10 multiplications down to **4**, cutting out 6 rounding steps.
-* **Delaying Division:** Combining $\frac{a}{b} + \frac{c}{d} + \frac{e}{f}$ into $\frac{adf + cbf + ebd}{bdf}$ replaces three separate division rounding errors with **one** at the very end.
-* **Fused Multiply-Add (FMA):** Hardware-level CPU/GPU instructions compute $a \cdot b + c$ with a single final rounding step instead of two.
-* **Automated & AI Rewriters:** Tools like **Herbie**—and modern AI models paired with symbolic verifiers—automatically search through algebraically equivalent forms of a formula to cancel unstable terms and minimize decimal rounding error.
-
-
----
-
-# FILE: 1-research-click-here-first/mobius-strip-picture-of-physics/shadow-finding.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/shadow-finding.md
-
-# Shadow test: how many different shadows does a Mobius strip cast compared with a circle and a square and a cube?
-
-> **About this page:** An AI chatbot (Claude) ran these computer tests and wrote this page on 25 November 2026. No other person has rerun the tests which means every number on this page is unconfirmed.
-
-## The question being tested
-
-The author of this repository noticed that a Mobius strip seems to cast far more different shadows than a sphere or a cube because a Mobius strip can be turned and tilted into many poses that each look new. The author asked for a comparison of a flat circle and a flat square and a Mobius strip and later asked what happens when each shape is made wavy and what shape the light takes when light shines through the opening in the middle of a Mobius strip.
-
-## How the test worked
-
-A program shone straight light like sunlight on each shape from 2000 directions spread evenly around the shape and drew the shadow for each direction. Every shadow was scaled to the same size. Two shadows counted as the same shadow when one could be turned or mirror flipped to cover the other with a miss of 25 parts in 100 or less. The program then picked shadows one at a time and each pick was the shadow least like every shadow already picked. The count for a shape is the number of picks made before no remaining shadow missed by more than 25 parts in 100.
-
-## Result 1: the Mobius strip cast the most different shadows
-
-| Shape | Different shadows |
-|---|---|
-| Sphere | 1 |
-| Cube | 2 |
-| Lumpy rock with no dents | 5 |
-| Flat circle | 9 |
-| Untwisted loop | 11 |
-| Flat square | 26 |
-| Mobius strip | 37 |
-
-The ranking stayed the same at a stricter setting of 15 parts in 100 and at a looser setting of 35 parts in 100. The Mobius strip count barely moved when the number of light directions was cut in half because the count was 36 with 1000 directions and 37 with 2000 directions.
-
-The cube scored low because every shadow of a cube is a fat block or a fat six-sided shape. The flat square scored high because a tilted square makes long thin slanted shapes that look very different from a square.
-
-![Every different shadow of the Mobius strip](shadow-all-mobius.png)
-
-![Every different shadow of the other shapes](shadow-others.png)
-
-## Result 2: every shadow of a flat shape is one shadow stretched
-
-Every shadow of a flat circle is an oval and every shadow of a flat square is a slanted four-sided shape. Mathematics guarantees both facts because straight light turns a flat shape into a stretched and slanted copy of the same flat shape. A second count therefore stretched every shadow to an even spread before comparing so that stretched copies of one shadow count as one shadow.
-
-| Shape | Different shadows after stretching is removed |
-|---|---|
-| Sphere | 1 |
-| Flat circle | 1 |
-| Flat square | 1 |
-| Cube | 2 |
-| Lumpy rock with no dents | 3 |
-| Untwisted loop | 16 |
-| Mobius strip | 37 |
-
-The Mobius strip kept all 37 shadows because the shadows of a Mobius strip differ in kind and are not stretched copies of one shadow. Some shadows are a thick ring with a round opening and some are a lopsided teardrop with a slit and some are a solid wedge with no opening.
-
-## Result 3: openings and dents
-
-No shadow of the sphere or the flat circle or the flat square or the cube or the lumpy rock had an opening or a dent. Mathematics guarantees the result because a shape with no dents can never cast a dented shadow. About 73 out of 100 shadows of the Mobius strip had an opening and about 61 out of 100 had a dent. About 61 out of 100 shadows of the untwisted loop had an opening and about 50 out of 100 had a dent.
-
-## Result 4: reshaping a flat shape adds no shadows and reshaping a Mobius strip adds many
-
-A pool of 2000 shadows was split between a shape and reshaped copies of the shape.
-
-- A flat circle pooled with a stretched flat circle gave 9 different shadows which is the same as the flat circle alone.
-- A flat square pooled with a stretched flat square gave 26 different shadows which is the same as the flat square alone.
-- An untwisted loop pooled with a stretched loop and a wider loop and a narrower loop gave 39 different shadows where the loop alone gave 11.
-- A Mobius strip pooled with a stretched Mobius strip and a wider Mobius strip and a narrower Mobius strip gave 113 different shadows where the Mobius strip alone gave 37.
-
-A watcher therefore cannot tell a stretched flat circle from a tilted flat circle by shadow while the shadow of a Mobius strip reports changes in the strip itself.
-
-## Result 5: waves helped thin shapes and barely changed the Mobius strip
-
-Each shape was given waves about 15 parts in 100 as tall as the shape is wide.
-
-| Shape | Before waves | After waves | Before with stretching removed | After with stretching removed |
-|---|---|---|---|---|
-| Sphere | 1 | 1 | 1 | 1 |
-| Cube | 2 | 1 | 2 | 1 |
-| Flat circle given a wavy rim like a flower | 9 | 12 | 1 | 1 |
-| Flat circle rippled up and down like a potato chip | 9 | 17 | 1 | 5 |
-| Untwisted loop | 11 | 24 | 16 | 35 |
-| Mobius strip | 37 | 38 | 37 | 29 |
-
-- Waves on a fat shape hid inside the shadow because the shadow of a sphere or a cube is mostly filled area. A much stricter setting of 8 parts in 100 did see the waves on the sphere because the count went from 1 to 7 there.
-- A flat circle with a wavy rim is still flat so the count with stretching removed stayed at 1.
-- Rippling the circle up and down gave the circle depth and the count with stretching removed rose from 1 to 5.
-- The untwisted loop gained the most. A smooth loop looks the same when turned around the middle and five waves broke that sameness.
-- The Mobius strip gained almost nothing. One possible reason is that the half twist had already removed nearly all of the sameness so the waves had little left to break.
-
-The wavy loop passed the wavy Mobius strip on the count with stretching removed. The shadow count could therefore track how little sameness a shape has from different sides more than the count tracks the half twist itself.
-
-![The most different shadows of each wavy shape](shadow-wavy.png)
-
-## Result 6: light through the middle of a Mobius strip
-
-Straight light was shone through the opening in the middle of the Mobius strip and the lit patch on the wall was traced while the strip tilted away from face-on in twelve directions.
-
-- Face-on the lit patch was a slightly egg-shaped round patch that sat off center because one side of the strip lies flat and covers more of the middle than the side that stands on edge.
-- Tilting the strip end over end shrank the lit patch steadily. The patch kept 89 parts in 100 of the face-on area at a tilt of 20 degrees and 62 parts at 40 degrees and 27 parts at 60 degrees and 9 parts at 70 degrees. The patch turned from an egg into a slanted leaf shape with one flat side and then into a thin sliver.
-- Tilting the strip sideways one way made the lit patch grow first. The patch reached 112 parts in 100 of the face-on area at a tilt of 20 degrees and stayed round up to 40 degrees and then turned into a teardrop with one point.
-- Tilting the strip sideways the other way shrank the lit patch at once. The patch kept 76 parts in 100 at a tilt of 20 degrees and turned into a lemon shape with two points.
-- The lit patch closed completely at a tilt between 70 degrees and 80 degrees and the closing tilt depended on the direction of the tilt.
-- The lit patch never had a dent in any of the tested poses because the patch filled 98 parts in 100 or more of a rubber band stretched around the patch.
-- The lit patch gained a sharp point wherever two different stretches of the edge of the strip crossed each other in the view.
-
-An untwisted loop would give the same lit patch for every direction of tilt because an untwisted loop looks the same when turned around the middle. The lit patch of the Mobius strip depended on the direction of the tilt which means the lit patch alone tells a watcher which way the strip is leaning.
-
-![Light through the middle of a Mobius strip as the strip tilts](shadow-light-hole.png)
-
-## Result 7: reading the pose of the strip back from the light
-
-A reverse test took each picture and searched 1200 poses of the Mobius strip for every pose that makes the same picture within a miss of 5 parts in 100. The size and the proportions and the handedness of the strip were treated as known ahead of time.
-
-| Picture used | Poses pinned to within 15 degrees | Poses with a look-alike pose more than 30 degrees away |
-|---|---|---|
-| Lit patch through the middle alone | 37 out of 100 | 53 out of 100 |
-| Whole shadow | 98 out of 100 | 0 out of 100 |
-
-- The lit patch alone is a weak clue because the lit patch is a plain oval or leaf or lemon with no dents and many different poses make nearly the same plain oval.
-- The whole shadow is a strong clue because the outer outline carries the dents and the bulges and the off-center placing of the opening.
-- A blurrier match rule with a miss of 10 parts in 100 dropped the whole shadow from 98 poses pinned down to 56 poses pinned so a fuzzy shadow loses much of the advantage.
-
-The handedness of the half twist cannot be read from one shadow. A left-handed strip turned into the right pose casts exactly the same shadow as a right-handed strip because a shadow flattens everything along the direction of the light. Flipping the strip front to back along the light changes nothing on the wall while the flip turns a right-handed twist into a left-handed twist. The program checked twelve poses and the two shadows overlapped by 9999 parts in 10000 in every checked pose.
-
-One shadow therefore tells a watcher where each part of the strip sits across the wall which means left and right and up and down. One shadow does not tell the watcher which part of the strip is nearer to the light because the mirror-image strip with near and far swapped casts the same shadow. A second shadow from a different known direction settles the handedness because the two mirror candidates stop agreeing once the light moves. Watching the shadow change while the strip turns in a known direction settles the handedness the same way.
-
-## What the results could mean for the ribbon picture
-
-A count of different shadows is a count of messages because a shape with 37 different shadows can tell a watcher which of 37 poses the shape is in from one shadow. A sphere can tell the watcher nothing because every pose gives the same disk. Shapes with many different shadows could therefore have more capacity for carrying information to the surroundings which fits the parts of the main document that compare ribbon structures with proteins because a protein needs a lopsided shape with pockets to tell one partner from another.
-
-Two cautions apply to the idea. A crumpled wad of paper would likely beat the Mobius strip on shadow count and a crumpled wad carries nothing useful so the count measures how many states can be told apart and does not measure whether the states are orderly. The count also measures one frozen shape seen from outside and does not measure what a strip could store inside such as a number of twists or a kind of knot.
-
-One prediction could fail. A knotted band should score above the Mobius strip and a random crumpled strip should score highest of all if shadow count tracks lack of sameness. A knotted band scoring below the plain Mobius strip would be evidence against the idea.
-
-## Limits of the tests
-
-- The program compares shadows by how much the dark areas overlap so two very thin rings or two very thin slivers that differ by a hair get counted as different. The counts for the flat circle and the flat square and the untwisted loop are therefore more generous than a person looking at the pictures would give. The count with stretching removed does not have the weakness for flat shapes because stretching turns every sliver back into a full shape.
-- The exact counts depend on the setting of 25 parts in 100. Counts a few apart such as 37 and 38 are best read as equal.
-- The Mobius strip was the standard smooth textbook shape with a width of 0.8 against a loop radius of 1. A paper Mobius strip settles into a different shape and could give different counts.
-- The light was straight like sunlight. A lamp close to the shape would enlarge the near parts of the shadow and could change the counts.
-- Each wavy shape was tested at one wave height and one number of waves.
-- Shadows were drawn on a grid of 48 by 48 squares for comparing and 160 by 160 squares for finding openings and dents.
-- The reverse test used 1200 poses which sit about 6 degrees apart so the reverse test cannot see look-alike poses closer together than about 6 degrees.
-- No search for published studies of shadow counts was made.
-
-## How to rerun the tests
-
-The programs sit in the folder named shadow-test inside the mobius-strip-calculations folder inside the boring-things folder of this repository. The page named README.md in that folder says what each program does.
-
-
----
-
-# FILE: 1-research-click-here-first/mobius-strip-picture-of-physics/short-descriptions.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/short-descriptions.md
-
-# Short descriptions of the Mobius strip picture of physics: one for any curious reader and one for readers who already know math and physics
-
-> **About this page:** One AI model (Claude) wrote these two descriptions on 10 December 2026 at the request of the author of this repository so the author could explain the Mobius strip idea in a YouTube comment. The first description is for any curious reader and explains why the idea is worth caring about. The second description is for readers who already know math and physics and covers only the deepest physics ideas and the biology ideas. Both describe the main document on the [Mobius strip picture of physics page](README.md) and the findings pages in this folder. Nobody else has rechecked the page yet.
-
-## For any curious reader: why the idea is worth caring about
-
-Most of modern physics is famous for being impossible to picture. Videos tell viewers that an electron has to spin around twice to look the same and that two particles can affect each other across the universe instantly and that most of the universe is invisible matter nobody can find and then the videos admit nobody can imagine any of it. The Mobius strip idea starts from the opposite promise which is that every one of those strange behaviors might have a shape a person can hold in their hands. A Mobius strip is just a strip of paper given one half twist and taped end to end so the strip has only one side and the whole idea asks what happens if space itself is made of strips like that.
-
-The payoff shows up the moment a person makes one. Slide a small paper arrow once around a Mobius strip and the arrow comes back on the opposite face pointing the opposite way and a second lap brings the arrow back to where it started. That simple trick matches the rule that an electron needs two full turns to look the same so a rule physicists call unpicturable becomes something a child can watch happen on a kitchen table. In the same picture an electron could be the twist itself racing around the strip which would explain the fuzzy electron cloud and a left-handed twist and a right-handed twist could cancel the way matter and antimatter cancel. A strip that cannot shrink below a certain size without tearing could explain why electrons never crash into the center of an atom.
-
-The idea matters because one shape tries to explain many mysteries at once instead of needing a separate story for each. Two entangled particles could be the two ends of one ribbon stretched across space so nothing has to travel between them because they were never truly separate. Flat strips of empty space flowing toward crowds of twisted strips could be gravity and stars could be factories that keep bending flat strips into new twisted ones. A black hole could be knots crushed together into one seamless sphere with no edge for light to escape from. When one picture keeps fitting puzzle after puzzle that is usually a sign the picture deserves a closer look even before anyone tests it with lab equipment.
-
-The idea also reaches past physics toward the question of how life began. If knots of twisted space can catch smaller strips and change shape and protect their structure then the line between non-living matter and living things might be a ladder with small steps instead of a cliff. The document walks down that ladder from a human to a lizard to a bacterium to a protein to a knot of ribbon and asks what stays the same at each step which offers a way to imagine how simple survival behaviors could start long before anything was alive.
-
-Nobody should treat any of this as proven because no experiment has yet checked whether space is built from twisted ribbons and the document says so plainly. What makes the idea worth caring about is that anyone can test pieces of it with paper and tape and scissors right now without a degree or a lab. Computer tests in the same folder already found surprising matches such as a left-handed strip and a right-handed strip cancelling just the way positive and negative electric charges cancel. The whole project is free to read and copy in the spare-token-bug-fixes repository on GitHub under the folder named mobius-strip-picture-of-physics so a curious viewer can grab a strip of paper and start checking the ideas tonight.
-
-## For readers who know math and physics: the deepest ideas
-
-The central move is to treat matter as topology rather than as stuff placed inside space. A particle would be a closed ribbon of space-time carrying a half twist which makes the particle a Mobius strip whose twist cannot be removed by any smooth deformation but only by cutting so the twist behaves like a conserved topological charge. Twists on a closed band count in whole numbers which would explain why electric charge comes in discrete steps and twists can only vanish in opposite-handed pairs which would explain why charge is conserved. Computer tests in the project joined strips end to end and found that a left-handed and a right-handed strip cancel into a plain loop while two same-handed strips lock into a full twist which is exactly the addition rule of electric charge. Spin one half falls out of the same geometry because a frame carried along the surface needs two laps to return to itself which gives a physical double cover that anyone can hold in their hands instead of an abstract group property. An electron would then be the twist itself with no width at all since a twist belongs to the whole strip and cannot be localized to a point while the electron cloud would be that twist sliding rapidly around a spinning loop.
-
-The cosmology runs on a phase transition. Flat strips of space would sit in a higher energy state and twisted strips would be a lower energy configuration so every Mobius strip that forms would bend nearby flat strips into new ones which makes matter a catalyst for empty space falling to the lower energy shape. Matter on this reading would not create energy from nothing because the energy that shows up as spin and ripples and outgoing particles would be stored energy that flat space releases as the transition spreads. The first Mobius strip would then be the Big Bang itself as the nucleation event that started the cascade. Stars and planets would be dense nucleation sites and neutrinos would be the cheapest and most common product as light simple strips that carry off the excess. The flat strips could be the Higgs field and gravity could be those flat strips flowing inward toward regions packed with twisted strips which resembles treating gravity as space itself falling inward. Mass would have two sources which are the squeeze of that inflow on loops that cannot merge and the rotational energy of spinning strips and that split echoes the measured fact that most of the mass of a proton comes from internal motion and binding rather than from the Higgs mechanism.
-
-Entanglement and measurement get a geometric reading too. Two entangled particles would be two cross-sections of one continuous ribbon stretched across space so locality holds along the ribbon and the apparent separation is only a matter of viewpoint. One of the computer findings in the project shows that when measurement directions are evenly random in exactly three dimensions the half-angle correlation that quantum mechanics predicts for entangled pairs emerges naturally while the same construction fails in two dimensions and overshoots in four or more dimensions which suggests the dimension count of space may be tied to the form of quantum correlations. Measurement would be a shadow as a projection of the full ribbon onto a lower-dimensional view. In tests a Mobius strip cast 37 distinct shadows that survived removing stretched duplicates while a flat disk or square collapsed to one and a single full shadow pinned the pose of the strip in 98 of 100 trials but could never reveal the handedness of the twist which looks a lot like a measurement fixing some quantities while hiding others.
-
-The deeper structures come from knots. A ribbon with three half twists split down the middle becomes a trefoil knot with no tying which gives a natural route from twist counts to knotted matter. Curves winding a power of two times one way and a power of three times the other always close as a single strand which produces an endless family of distinct knots that could serve as a periodic table of braided structures. Atoms would be braided knots and the proton count would be the length of strip that sets how many twists the knot can hold before tension wins. Radioactive decay would be a loose knot slipping into a simpler one after a well-placed jolt and since slow thermal jostling could not cut a knot while a fast short-range buzz could the picture could explain why heating an atom leaves the half-life unchanged. Unknotted simple loops would fill the dark sector while knots crushed together would fuse into a seamless sphere with no singularity and no edge which is a black hole whose information lives on its surface. Since a Mobius strip is a two-dimensional surface whose twist needs a third dimension a three-dimensional world could be written on two-dimensional pieces which is the ribbon version of the holographic principle.
-
-The biology follows from selection acting on knots before anything was alive. A large knot could carry many pockets each shaped to catch one kind of arriving strip and a strip lodged in one pocket would reshape the other pockets through tension in the band which is the same allosteric logic that lets a protein combine signals and switch functions. Knots that happen to protect their own shape or pull in useful strips or catalyze copies of themselves would outlast knots that do not so selection would favor complexity long before chemistry or cells. The project traces a ladder downward from a human to a lizard to a bacterium to a protein to a non-living ribbon knot asking which survival behaviors keep their shape at every rung. The project then builds a full worked example of a knot that behaves like a courting lizard by feeding on smaller strips and signaling by releasing shaped strips and detecting matching signals with a fitted pocket and steering with a spiral tail and locking onto a complementary partner and pooling energy to build a new structure. If any of that holds then the roots of emotion and the roots of matter could be the same shape. All of it is free to read and copy in the spare-token-bug-fixes repository on GitHub under the folder named mobius-strip-picture-of-physics as untested conjecture that anyone can probe with paper and code.
-
-
----
-
-# FILE: 1-research-click-here-first/mobius-strip-picture-of-physics/smallest-size-finding.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/smallest-size-finding.md
-
-# The smallest paper Mobius strip is 1.732 times as long as wide
-
-November 12 2026
-
-## The question
-
-The main document in this folder says that "a paper strip that is made too short compared with the width of the strip cannot hold the half twist without tearing or passing through the surface of the same strip". The main document then suggests that a particle made of ribbon "could therefore have a smallest possible size". This page asks how short the strip can get and puts a number on the answer.
-
-## The answer from published mathematics
-
-A smooth paper Mobius strip that does not pass through its own surface has to be more than 1.732 times as long as wide. The number 1.732 is the square root of 3. Mathematicians guessed this limit in 1977 and a full proof was published in January 2025 in a mathematics journal named Annals of Mathematics. The proof is here: https://arxiv.org/abs/2308.12641
-
-The same proof shows what the tightest strip looks like. A strip that gets closer and closer to the limit gets closer and closer to a flat triangle with three equal sides and three layers of paper. The tightest Mobius strip is therefore not a round loop.
-
-## What the computer check confirmed
-
-The chatbot did not check the proof because the proof is advanced mathematics. The chatbot checked the flat triangle with a small program because a flat fold can be checked with simple geometry.
-
-- The program took a strip with a width of 1 and a length of 1.732 and folded the strip flat along three slanted creases. Each crease runs from one long edge to the other long edge at 60 degrees and the three creases form a zigzag.
-- The two short ends of the strip landed on exactly the same line with one end flipped (the gap was 0.0). The flipped join is the join that makes a Mobius strip. The unflipped ends missed each other by a full strip width (a gap of 1.0).
-- The folding stretched nothing because the distance between nearby points inside each piece changed by less than one part in a thousand million million.
-- The folded shape is a triangle with three equal sides. The height of the triangle equals the width of the strip and each side is 1.155 times the width of the strip.
-
-## A paper version to try
-
-A person can cut a strip 10 centimeters wide and 17.3 centimeters long. The first crease runs from the bottom left corner up to the top edge at 60 degrees. The second crease runs from that spot on the top edge down to the bottom edge at 60 degrees. The third crease runs from that spot on the bottom edge up to the top right corner. Folding along the three creases in a zigzag stacks the paper into one triangle and the two short ends then meet along one side of the triangle with one end flipped. Taping the two short ends together makes the triangle Mobius strip. The chatbot did not try the fold with real paper.
-
-## What this could mean for the ribbon picture
-
-The smallest size in the main document now has a number. A ribbon that behaves like paper could not be shorter than 1.732 widths which means a ribbon particle with a fixed width could not shrink below a length of 1.732 widths. The tightest ribbon particle could look like a flat three-layer triangle and not like a round loop.
-
-## What stays unproven
-
-- The limit holds for paper which means a sheet that cannot stretch and cannot pass through its own surface. Nobody knows whether a ribbon of space would follow paper rules and a stretchy ribbon could be made shorter.
-- The chatbot checked only the flat triangle and relied on the published proof for the claim that no smooth strip can be shorter.
-- No other person has rerun the program which means the numbers from the program are unconfirmed.
-
-## How to check this page
-
-The program is named smallest_paper_strip.py and sits in the folder boring-things/research-program-files/mobius-strip-calculations in this repository. The program needs only Python with the numpy package.
-
-## Who made this page
-
-> **Who wrote this:** An AI chatbot (Claude) ran the check and wrote this page.
-
-
----
-
-# FILE: 1-research-click-here-first/mobius-strip-picture-of-physics/spin-rate-finding.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/spin-rate-finding.md
-
-# Spin rates: how fast a ribbon loop would need to circulate for each mass
-
-November 15 2026
-
-## The question
-
-The main document in this folder says that mass could have two sources which are the squeeze of the inward-flowing Higgs field and the spinning of the Mobius strips inside a particle or a knot. This page puts rough numbers on the spinning source. The page asks how many laps each second a ribbon would need to make around a loop for the energy of the motion to equal the measured mass of a particle. The page then asks whether a longer strip that holds more energy lets atoms of different sizes share one spin rate.
-
-Every number on this page is a sample calculation and is not a test of the ribbon picture because each calculation starts from assumptions that nobody has checked against an experiment.
-
-## How laps each second relate to the speed of light
-
-Every calculation on this page assumes that the ribbon travels around the loop at the speed of light which is about 300 million meters each second. The distance around the loop times the laps each second therefore always equals the speed of light. The lap counts look enormous because the loops are tiny and not because any part of a ribbon moves faster than light.
-
-Light circles the whole Earth about 7.5 times each second because the Earth is about 40 million meters around. A track the size of the core of a hydrogen atom is about 4 followed by 22 zeros times shorter than the Earth is around so the same light-speed traveler finishes about 4 followed by 22 zeros times more laps in the same second.
-
-A ribbon moving slower than light could not do the job on a small loop because a solid hoop as small as the largest size that collision experiments allow for an electron would need an edge speed about 190000 times the speed of light to carry the measured spin of an electron.
-
-## First calculation: all of the mass from spinning
-
-The first calculation gives the ribbon no energy of its own which means all of the mass has to be the energy of the circulating motion. The loop is round and the ribbon moves at the speed of light and the loop carries the amount of spin that experiments measure for these particles which physicists call one half unit of spin. Those assumptions fix the size of the loop and the lap rate with no free choices left.
-
-The rule that falls out is that a heavier particle needs a smaller loop and a faster lap rate because the lap rate grows in direct proportion to the mass.
-
-- Neutrino with an assumed mass of 0.05 electron volts: radius 2.0 x 10^-6 meters and 2.4 x 10^13 laps each second.
-- Electron: radius 1.9 x 10^-13 meters and 2.5 x 10^20 laps each second.
-- Muon which is a heavier cousin of the electron: radius 9.3 x 10^-16 meters and 5.1 x 10^22 laps each second.
-- Proton treated as one loop: radius 1.1 x 10^-16 meters and 4.5 x 10^23 laps each second.
-- Tau which is the heaviest cousin of the electron: radius 5.6 x 10^-17 meters and 8.6 x 10^23 laps each second.
-- Top quark which is the heaviest known basic particle: radius 5.7 x 10^-19 meters and 8.3 x 10^25 laps each second.
-
-The widest strip that each loop could hold is the distance around the loop divided by 1.732 because the page named smallest-size-finding.md in this folder reports that a paper Mobius strip has to be more than 1.732 times as long as wide. The electron loop could therefore hold a strip up to about 7 x 10^-13 meters wide.
-
-## Where the first calculation meets measured physics
-
-- The two-lap rule lands on a known number. An ant walking along the surface of a Mobius strip needs two laps to return right side up (a whole Mobius strip spun like a top looks the same after one turn so the two laps count travel along the surface and do not count turns of the whole strip) so the full-return rate is half the lap rate. The full-return rate for the electron is 1.24 x 10^20 each second which equals the internal frequency that standard quantum physics assigns to an electron (the mass energy of the electron divided by the quantum constant). The match holds for every mass because the two-lap rule cancels a factor of two in the formula.
-- The proton does not fit inside one loop. The measured radius of a proton is about 8.4 x 10^-16 meters which is 8 times the radius of the single loop. The gap could fit the picture of a proton as a knot of several strips because a bundle of strips takes more room than one loop.
-- The electron loop is far too wide for collision experiments. Collision experiments find no structure inside the electron down to about 10^-18 meters and the electron loop is about 200000 times wider than 10^-18 meters. The ribbon picture would need a reason why collisions see a point when the loop is so wide. The main document now pictures the electron as the half twist and not as the whole loop which could ease the strain because a twist can sit in a short stretch of a wide loop.
-
-## Second calculation: a longer strip that holds more energy
-
-The second calculation gives every stretch of strip a fixed amount of energy which means a longer strip is a heavier strip. The amount used is a measured number from the strong force which is the force that holds the pieces inside a proton together. The stretched strong-force field between the pieces inside a proton stores about 0.91 billion electron volts for every femtometer of length. A femtometer is a millionth of a billionth of a meter. The mass energy of one proton is about 0.94 billion electron volts so the measured number is roughly one proton of mass for every femtometer of strip.
-
-Strip length needed for the core of each atom:
-
-- Hydrogen: about 1 femtometer.
-- Helium: about 4 femtometers.
-- Carbon: about 12 femtometers.
-- Iron: about 57 femtometers.
-- Uranium: about 244 femtometers.
-
-## Three shapes compared
-
-- Shrinking loop with no energy in the strip which is the first calculation: hydrogen needs 4.5 x 10^23 laps each second and uranium needs 1.1 x 10^26 laps each second. Uranium must lap 236 times more often than hydrogen.
-- One big open loop of long strip: hydrogen makes 2.9 x 10^23 laps each second and uranium makes 1.2 x 10^21 laps each second. Uranium laps 236 times less often than hydrogen because the speed is capped at the speed of light and the track is longer.
-- Long strip coiled around a loop the size of the hydrogen loop like rope wound into a coil: every atom from hydrogen to uranium makes 2.9 x 10^23 laps each second because every turn of the coil is the same size. Uranium is then about 234 turns of the same loop.
-
-The coiled shape is the shape that lets atoms of different sizes share one spin rate because the mass rises with the number of turns while the lap rate stays the same.
-
-## Where the second calculation meets measured physics
-
-- The mass of the core of an atom grows in step with the count of protons and neutrons in the core which matches mass growing in step with strip length.
-- The core of every atom has about the same density which fits a fixed amount of strip for each unit of room.
-- A real family of heavy short-lived particles shows spin rising with the square of the mass which is the pattern that one spinning stretched strip produces.
-- Physicists find that the Higgs field supplies only a small part of the mass of a proton while most of the mass of a proton is the energy of the motion and binding of the pieces inside the proton. That measurement fits a picture in which most of the mass of an atom sits in strip energy and motion.
-
-## Where the second calculation strains
-
-- A coil with every turn circulating the same way would give uranium about 234 times the spin of hydrogen. The measured spin of the common forms of carbon and iron and uranium is zero. The coil would therefore need neighboring turns that circulate in opposite directions so the spins cancel in pairs. Measured protons and neutrons do pair up with opposite spins inside the core of an atom.
-- One big open loop fails more strongly. The spin of one big loop grows with the square of the mass and the uranium loop would be about 39 femtometers in radius while the measured core of uranium is about 7.4 femtometers in radius.
-- The electron and the muon and the tau carry the same spin at very different masses. A longer strip alone cannot explain those three particles without the same kind of canceling.
-
-## What stays unproven
-
-- Nobody knows whether a ribbon of space carries energy for each unit of length. The second calculation borrowed the measured number from the strong force and a ribbon of space could have a different number.
-- The calculations did not include the squeeze of the inward-flowing Higgs field which is the other source of mass in the main document. A share of mass from the squeeze makes the loop wider and the lap rate lower by the same share. A proton with half of the mass from spinning needs a loop twice as wide that laps half as often.
-- The way a coil could make neighboring turns circulate in opposite directions is still to be determined.
-- The measured values on this page such as the radius of a proton and the size limit for the electron are standard published values that the chatbot recalled and did not look up for this page.
-- No other person has rerun the programs which means every number from the programs is unconfirmed.
-
-## How to check this page
-
-The two programs are named spin_rate_for_mass.py and longer_strip_model.py and both programs sit in the folder boring-things/research-program-files/mobius-strip-calculations in this repository. Both programs need only Python.
-
-## Who made this page
-
-> **Who wrote this:** An AI chatbot (Claude) ran the calculations and wrote this page.
-
-
----
-
-# FILE: 1-research-click-here-first/mobius-strip-picture-of-physics/stirring-finding.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/stirring-finding.md
-
-# Braids and twisted surfaces and fooled tallies: three more notes that touch the ribbon picture
-
-> **About this page:** One AI model (Claude) wrote this page and the checking program on 22 December 2026 after the author of this repository asked whether [a collection of cryptography and mathematics notes from Anthropic](https://github.com/anthropics/crypto-notes) connects to this folder. The page named [ladder-finding.md](ladder-finding.md) in this folder already covers three other notes from the same collection. The collection describes the notes as rough working ideas and the connections below are this page's own. No other person has reviewed the page yet.
-
-## The short answer:
-
-Three notes speak the language of twisted strips directly.
-
-- [Note 000179](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000179-braid-conjugacy-polynomial-time/README.md) studies braids which means strands that cross over each other and studies stirring motions that fold curves into many parallel threads.
-- [Note 000180](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000180-mapping-class-conjugacy-gi-equivalent/README.md) builds maps of surfaces from twists made by cutting along a circle and turning one side a full turn and gluing the cut back. That cut and turn and glue is the same move the main document says a Mobius strip needs before the half twist can come out.
-- [Note 000194](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000194-wall-d2-counterexample/README.md) shows a test that keeps a running tally and gets fooled when a forward step and a backward step cancel. The twists in the ribbon picture add and cancel the same way.
-
-## A twisted strip is a braid of two strands:
-
-The two long edges of a paper strip are two strands. Each half twist crosses one edge over the other once so a strip with three half twists is a braid of two strands with three crossings. The checking program followed the edges of bands with one to six half twists.
-
-- An odd number of half twists leaves one single edge that goes around the loop twice and winds around the center line as many times as the strip has half twists. With 3 half twists that single edge is a trefoil knot which matches the knot the page named [knots-from-cutting.md](knots-from-cutting.md) found when a strip with 3 half twists splits down the middle.
-- An even number of half twists leaves two separate edges linked through each other half as many times as the strip has half twists. 2 half twists give 1 link and 4 give 2 links and 6 give 3 links.
-
-So every twist count in this folder can be written as a braid word in the language of note 000179. Note 000179 reports a way to decide whether two braids are the same braid seen after a change of starting arrangement and that the time needed grows only like a power of the size. The note also says the power is far too large for practical use. If knotted strip structures in the ribbon picture can be written as braids then the question of whether two knotted particles are the same particle seen from a different angle would have a guaranteed answer.
-
-## Stirring copies a pattern onto every curve:
-
-Note 000179 describes stirring with pegs. A rubber band around two pegs folds into more and more parallel threads as the same stirring repeats and the threads settle toward one direction no matter where the rubber band started.
-
-The checking program ran the simplest stirring of this kind on the surface of a donut shape. Five closed curves started in five different directions. After 6 rounds of stirring every curve pointed within 0.004 degrees of the same direction and each round shrank the leftover angle to about 0.38 of the angle before.
-
-The page named [catalyst-finding.md](catalyst-finding.md) found that one touch from a still Mobius strip copied the twist in 12 of 1200 launches. Stirring copies a direction onto every curve. Here is a possibility for the ribbon picture: a Mobius strip that keeps spinning could stir the same flat strips again and again and the repeating could work as a mold where a single touch could not.
-
-Note 000180 adds a sorting of every map of a surface into three kinds. A map is a rotation in disguise or a stirring that stretches one way and squeezes the other way or a set of tubes that hold smaller pieces inside the tubes. The ribbon picture already holds all three kinds because the strip spins and the strip is pictured as stirring flat strips and the knots inside atoms hold strips inside strips.
-
-## A cut and a turn and a glue:
-
-Note 000180 treats two maps as the same map when a change of viewpoint turns one map into the other and the note rules out mirror images. The main document treats a left-handed twist and a right-handed twist as two different particles which are the electron and the positron. Both rule out the mirror for the same reason because a mirror turns one handedness into the other.
-
-The checking program slid a band one full lap along its own center line.
-
-- On a Mobius strip a spot 0.4 from the center line landed exactly on the mirror spot across the center line. So one lap of sliding flips a Mobius strip across its center line with no cut.
-- On a plain ring the same spot landed exactly back home. A flip across the center line of a plain ring would swap the two edges and no amount of sliding can swap them.
-
-The page named [hidden-spin-finding.md](hidden-spin-finding.md) found a painted spot that returns upside down after 1 lap of a frozen looking strip and right side up after 2 laps. This check gives the same fact in the language of note 000180 because on a Mobius strip the flip and the slide are one motion.
-
-## A tally that cancels can be fooled:
-
-Note 000194 asks whether a shape with more dimensions than the shape needs can be squashed down to two dimensions. A solid ring can be squashed onto a circle and the note uses that example. A Mobius strip can be squashed onto the circle down the middle of the strip too and so can a plain ring. A test that looks only for loops and holes therefore calls a Mobius strip and a plain ring the same shape. The difference shows up for a test that carries a direction around each loop because a direction carried once around a Mobius strip comes back reversed.
-
-The note says even that sharper test gets fooled in two dimensions. The test keeps a tally where a backward use of a rule cancels a forward use. The note builds a circular argument whose tally comes out clean and the test believes the argument. The note's example uses braids of three strands where three steps of an ordinary hair plait pull into four full twists in two opposite pairs that cancel.
-
-The ribbon picture has a tally of the same kind. The page named [twist-joining-finding.md](twist-joining-finding.md) found that a left half twist and a right half twist cancel into a plain loop and the main document reads the twist count as electric charge. A twist tally of zero does not mean a plain loop though. A strip whose center line is tied in a trefoil knot can carry zero net twist and no sliding unties the knot. Here is a possibility for the ribbon picture: a neutral particle such as a neutron could have zero charge on the tally and still hold a knot that the tally never sees. The main document already pictures protons and neutrons as knots so the tally and the knot could be two separate properties of one particle.
-
-## Dials of different sizes:
-
-[Note 000142](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000142-four-sphere-recognition-undecidable/README.md) builds the blocks of the note's construction out of the trefoil knot which is the same knot a strip with 3 half twists splits into. The note also couples a dial of 3 positions with a dial of 5 positions. After 10 clicks the dial of 5 is back home while the dial of 3 has moved one step and after 15 clicks both dials are home together. Note 000180 uses the same reasoning with dials of prime sizes.
-
-The page named [powers-finding.md](powers-finding.md) found that a curve winding a power of 2 times one way and a power of 3 times the other way always closes as one strand. That result rests on the same arithmetic because two counts that share no factor return home together only after the full product of the two counts. The checking program confirmed one strand for windings of 2 and 3 and 4 and 9 and 8 and 27 and found 2 strands for 4 and 6 and 3 strands for 6 and 9 because those pairs share a factor.
-
-## What stays open:
-
-- The notes describe themselves as rough working ideas. The big claims in the notes such as the fast braid method are claims of the notes and this page did not check them.
-- The checks on this page are small calculations on simple shapes. None of the notes mentions physics or Mobius strips as particles.
-- The stirring idea for the ribbon picture is untested. A real test would spin a Mobius strip in the lab on the page named catalyst-finding.md and count new Mobius strips again.
-
-## Where the program sits:
-
-The program twist_notes_checks.py and the printed results sit in the folder boring-things/research-program-files/mobius-strip-calculations.

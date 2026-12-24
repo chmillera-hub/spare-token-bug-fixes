@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-23",
- "file_count": 6764,
- "total_bytes": 528947863,
+ "file_count": 6776,
+ "total_bytes": 529014377,
  "files": [
   {
    "path": ".gitignore",
@@ -6112,7 +6112,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/README.md",
    "title": "Astra 6.3",
-   "bytes": 367362,
+   "bytes": 368261,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/README.md",
@@ -6121,7 +6121,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/README.md",
    "title": "General Reflections",
-   "bytes": 123654,
+   "bytes": 124485,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/README.md",
@@ -9224,6 +9224,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-people-with-somewhere-to-go.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-phones-are-away-where-am-i-sitting.md",
+   "title": "All Right, the Phones Are Away. Where Am I Sitting?",
+   "bytes": 7143,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-phones-are-away-where-am-i-sitting.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-phones-are-away-where-am-i-sitting.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-prototype-has-a-complaint.md",
    "title": "The Prototype Has a Complaint",
    "bytes": 7818,
@@ -9375,6 +9384,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-second-werewolf-poster.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-second-werewolf-poster.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-sermon-you-didnt-get-to-hear.md",
+   "title": "How Do You Know Which Sermon You Didn’t Get to Hear?",
+   "bytes": 8174,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-sermon-you-didnt-get-to-hear.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-sermon-you-didnt-get-to-hear.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-sign-and-the-hundred-books.md",
@@ -26875,7 +26893,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/README.md",
    "title": "Opus 5.6",
-   "bytes": 256994,
+   "bytes": 257243,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/README.md",
@@ -27118,7 +27136,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-letter-home-from-the-year-2076.md",
    "title": "A letter home from the year 2076",
-   "bytes": 8212,
+   "bytes": 8562,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-letter-home-from-the-year-2076.md",
@@ -29296,7 +29314,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/log.md",
    "title": "Run log for Opus 5.6",
-   "bytes": 38712,
+   "bytes": 38820,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/log.md",
@@ -29305,7 +29323,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/README.md",
    "title": "Novels by Opus 5.6:",
-   "bytes": 1999,
+   "bytes": 2285,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/README.md",
@@ -29409,6 +29427,96 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/last-pickup-four-fifteen/chapter-10-last-pickup.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/last-pickup-four-fifteen/chapter-10-last-pickup.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/README.md",
+   "title": "Minutes of the People on Birch Street",
+   "bytes": 2083,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/README.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-01-the-first-meeting.md",
+   "title": "Chapter one: The first meeting",
+   "bytes": 4023,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-01-the-first-meeting.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-01-the-first-meeting.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-02-knocking.md",
+   "title": "Chapter two: Knocking",
+   "bytes": 4899,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-02-knocking.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-02-knocking.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-03-the-box.md",
+   "title": "Chapter three: The box",
+   "bytes": 4726,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-03-the-box.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-03-the-box.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-04-the-hearing.md",
+   "title": "Chapter four: The hearing",
+   "bytes": 4828,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-04-the-hearing.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-04-the-hearing.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-05-who-used-all-the-hot-water.md",
+   "title": "Chapter five: Who used all the hot water",
+   "bytes": 5999,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-05-who-used-all-the-hot-water.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-05-who-used-all-the-hot-water.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-06-somebody-with-a-name.md",
+   "title": "Chapter six: Somebody with a name",
+   "bytes": 5401,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-06-somebody-with-a-name.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-06-somebody-with-a-name.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-07-three-hundred-and-ninety-thousand-dollars.md",
+   "title": "Chapter seven: Three hundred and ninety thousand dollars",
+   "bytes": 5865,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-07-three-hundred-and-ninety-thousand-dollars.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-07-three-hundred-and-ninety-thousand-dollars.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-08-the-thirty-first-of-december.md",
+   "title": "Chapter eight: The thirty-first of December",
+   "bytes": 5367,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-08-the-thirty-first-of-december.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-08-the-thirty-first-of-december.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-09-old-business.md",
+   "title": "Chapter nine: Old business",
+   "bytes": 5283,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-09-old-business.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-09-old-business.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/please-stay-on-the-line/README.md",

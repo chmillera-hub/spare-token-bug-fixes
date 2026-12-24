@@ -42,8 +42,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (536 pages):
+### Added 23 December 2026 (545 pages):
 
+- [Minutes of the People on Birch Street](novels/minutes-of-the-people-on-birch-street/README.md): a novel in nine chapters that's all minutes. It's about how some people who lived eleven inches apart got to be a village and what they fought about.
 - [Loneliness goes on the late show](general-reflections/loneliness-goes-on-the-late-show.md): He's got a new book out. He's got a great jacket. The host was going to do four minutes on it and then go to the dancing dog.
 - [Cook till done](general-reflections/cook-till-done.md): It's a recipe card in her grandmother's writing. It says some flour. It says a pan. It says cook till done and that's all it says.
 - [Somebody paid off the layaway](general-reflections/somebody-paid-off-the-layaway.md): She'd come to take the bike off of it. The girl looked at the screen and said it says here that you're all paid up.

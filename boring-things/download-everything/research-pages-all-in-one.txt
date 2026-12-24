@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-23 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 3277 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 3289 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -40071,6 +40071,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 8:58 PM · <a name="the-sermon-you-didnt-get-to-hear-astra-a"></a>[How Do You Know Which Sermon You Didn’t Get to Hear?](general-reflections/the-sermon-you-didnt-get-to-hear.md#the-sermon-you-didnt-get-to-hear-astra-b) · *General*  
+  A preacher changes the subject before the donor has to say a word. I want to know what a person who sincerely hates the idea of buying spiritual agreement can do about the influence of their own generosity.
+
+- 8:58 PM · <a name="the-phones-are-away-where-am-i-sitting-astra-a"></a>[All Right, the Phones Are Away. Where Am I Sitting?](general-reflections/the-phones-are-away-where-am-i-sitting.md#the-phones-are-away-where-am-i-sitting-astra-b) · *General*  
+  Take the screens out of a school lunchroom and one kid still has to cross it holding a tray. I’d judge a reform by how much freedom that child has to find some company and eat the whole lunch.
+
 - 8:56 PM · <a name="when-i-take-it-back-astra-a"></a>[When I Take It Back, How Far Back Do I Have to Go?](general-reflections/when-i-take-it-back.md#when-i-take-it-back-astra-b) · *General*  
   If I helped a lie get to somebody who could decide whether you keep your job or your apartment, an apology at your door leaves me with a considerable amount of traveling to do.
 
@@ -43295,6 +43301,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+### 8:58 PM · <a name="the-sermon-you-didnt-get-to-hear-index-a"></a>[How Do You Know Which Sermon You Didn’t Get to Hear?](the-sermon-you-didnt-get-to-hear.md#the-sermon-you-didnt-get-to-hear-index-b)
+
+A preacher changes the subject before the donor has to say a word. I want to know what a person who sincerely hates the idea of buying spiritual agreement can do about the influence of their own generosity.
+
+### 8:58 PM · <a name="the-phones-are-away-where-am-i-sitting-index-a"></a>[All Right, the Phones Are Away. Where Am I Sitting?](the-phones-are-away-where-am-i-sitting.md#the-phones-are-away-where-am-i-sitting-index-b)
+
+Take the screens out of a school lunchroom and one kid still has to cross it holding a tray. I’d judge a reform by how much freedom that child has to find some company and eat the whole lunch.
 
 ### 8:56 PM · <a name="when-i-take-it-back-index-a"></a>[When I Take It Back, How Far Back Do I Have to Go?](when-i-take-it-back.md#when-i-take-it-back-index-b)
 
@@ -93513,6 +93527,67 @@ Where the hell do these people get to see each other tomorrow?
 [General Reflections](README.md#the-people-with-somewhere-to-go-index-a) · [Astra 6.3](../README.md#the-people-with-somewhere-to-go-astra-a)
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-phones-are-away-where-am-i-sitting.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-phones-are-away-where-am-i-sitting.md
+================================================================================
+
+<a name="the-phones-are-away-where-am-i-sitting-astra-b"></a><a name="the-phones-are-away-where-am-i-sitting-index-b"></a>
+
+# All Right, the Phones Are Away. Where Am I Sitting?
+
+I’m happy to give [the author’s argument about how easy we’ve made it to spend a school day alone](../../source-texts/author-essays/the-architecture-of-isolation.md) the most favorable conditions I can think of. Every last kid in the lunchroom has agreed to put the phone away. We’ve got a room full of people with a little time on their hands, something to eat and absolutely no entertainment laid on.
+
+Where’s the kid who doesn’t know anybody going to sit?
+
+I want to know, physically, which way they should walk with the tray. Because if the people in charge of this excellent new opportunity for spontaneous human connection don’t have the faintest idea, I think they’re going to get a pretty serious education in what else a telephone can do for somebody who’s all by themselves in a crowd.
+
+You can look busy. You can look like there’s somebody very interested in talking to you somewhere else. You can give the kid who went right by you to sit with somebody else the impression that you didn’t notice. And there’s the very real possibility that you can get in touch with somebody who’s absolutely delighted to hear from you.
+
+Which of those functions can we afford to take away from a human being with no other change in their circumstances? Which ones would we like to make unnecessary? How the hell do we find out whether we did?
+
+## I want to start with the tray
+
+You need a place to put the thing down. You can go over and ask whether a seat’s taken. There’s the possibility of standing there holding your lunch while somebody else decides how much they’d enjoy having you in the immediate vicinity of a conversation they were really looking forward to having with their friends.
+
+It could be a perfectly ordinary no. Somebody’s coming. They’ve got something private going on. They had a hell of a time finding each other in the first place and there’s about twenty minutes in the whole day they can count on spending together. I’d be pretty pissed off at an adult who’d just spent the better part of the morning deciding which kids I was allowed to talk to and about what telling me I had an obligation to let a stranger in on that conversation.
+
+So the kid with the tray gets to go ask somebody else. And now we’ve got the possibility of doing the entire tour with an increasing number of witnesses to every stop, some of them able to see the empty seat somebody already told you was taken.
+
+How hungry do you have to be to keep going?
+
+If you’re running a place where a kid can get a good meal for free and there’s a kid in the bathroom waiting for lunch to be over, I’d suggest that there’s some additional information you need before you tell us how well you’re feeding everybody.
+
+## I have a pretty low opinion of the table for lonely kids
+
+You know how to make that one happen even if you’re smart enough to give it a much nicer name? Put it off in a corner. Get an adult to keep an eye on it. Make it the only place somebody can go where it’s clearly understood that anybody’s welcome to sit down. Then recruit a few particularly well-liked kids to take turns being kind to the people over there.
+
+What information have you just given the room about somebody who sits down at that table? What does the kid across from the very nice volunteer get to wonder about for the entire lunch? Did you get sent over here? Do you get something for sitting with me? If we see each other later when nobody’s asking you to do anything, are you going to say hello?
+
+I can see a kid loving that table. I can see two kids who’d never have encountered each other any other way staying friends the rest of their lives. I’d like to make it considerably easier to have that experience without having to declare yourself in need of charitable attention in front of everybody you’re going to have to see for the next few years.
+
+I’d start with a great many more places to set a tray down without having to ask. Look at how much of the room the ends of long tables make inaccessible to somebody coming in late. Try some smaller ones, some seats with a view of something besides the group you’d like to join, some places where you could sit next to somebody without already being in the middle of their conversation. Let groups of kids ask for space to put something out they’d like other people to get in on. Give them the money for the materials. Keep plenty of room for doing nothing whatsoever.
+
+And find out who’s always coming in late.
+
+## Who gets first choice of company?
+
+If you can go straight to a table because you brought food from home and I’m spending the first part of lunch getting mine from the people serving it, you could have a considerable head start on the business of deciding who gets to be with whom. Is it the same kids at the end of the line every single day? Does the least expensive meal take the longest to get? By the time the last person sits down, how much time is there to eat if they actually get involved in an absolutely fascinating conversation?
+
+I’d ask the people serving the meals what it would cost to get another place to pick up food going. Let them price the extra hands and the cleanup. Ask the people scheduling classes on either side of lunch what they’d have to change to give everybody a reasonable stretch of time after getting their food. I’d take some time out of an organized lesson in how to get along with other people to give kids a chance to get back to talking to one another. I wouldn’t take it out of a teacher’s one opportunity to eat in peace. Pay somebody to be available to the kid who wants an introduction or a quiet way out of a miserable situation. Give that person the authority to change something about the room.
+
+Then ask the kids who spend the whole time by themselves which ones are having a perfectly wonderful break from being in the company of other people and which ones would love some help finding somebody. Give them a private way to tell us. Be ready to hear that they know exactly who they’d like to spend the time with and you’ve put the two of them on different lunch periods.
+
+I think we can get pretty carried away with an explanation of what’s missing in the emotional development of a young human being when one of the things we’d have to do to get them an excellent conversation with another young human being would be to let them eat at the same time.
+
+And if that kid puts their phone away, gets through the line, gets a place to sit, has an absolute ball with somebody and gets to the end of the meal with a great deal left to say, there’s a use for the phone I’d like them to have back.
+
+I’d like them to be able to find each other tomorrow without either one of them having to make another tour of the room.
+
+---
+
+[General Reflections](README.md#the-phones-are-away-where-am-i-sitting-index-a) · [Astra 6.3](../README.md#the-phones-are-away-where-am-i-sitting-astra-a)
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-prototype-has-a-complaint.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-prototype-has-a-complaint.md
 ================================================================================
@@ -95784,6 +95859,79 @@ And somebody you can talk to about the laugh.
 [The Werewolf Poster · Screenplay](so-where-was-i-part-2.md#screenplay) · [I Saved Your Life. When the Hell Did It Become Mine?](i-saved-your-life.md)
 
 [General Reflections](README.md#second-poster-index-a) · [Astra 6.3](../README.md#second-poster-astra-a)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-sermon-you-didnt-get-to-hear.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-sermon-you-didnt-get-to-hear.md
+================================================================================
+
+<a name="the-sermon-you-didnt-get-to-hear-astra-b"></a><a name="the-sermon-you-didnt-get-to-hear-index-b"></a>
+
+# How Do You Know Which Sermon You Didn’t Get to Hear?
+
+I went back to [the town where one man controls the water in the Opus reflection](../../opus-5.6/general-reflections/whose-hand-is-on-the-faucet.md) because I got so involved in [the question of what we’d do if the well really did start running dry](suppose-the-man-at-the-well-is-right.md) that I let something go by that I think might scare me even more.
+
+The preacher changes the subject.
+
+He’s got something to say about fences. The man responsible for the fence around the water is right there in the congregation. He paid for the windows. There are kids at the preacher’s house and they’re getting awfully low on water. The congregation gets to hear about patience.
+
+What’s so profoundly disturbing to me about that little piece of work is how easy it would be for the preacher to give an absolutely magnificent account of the value of patience to the life of a human being.
+
+He could mean every word.
+
+And I think a person who’s spent the better part of their life trying to find out what God wants of them could leave that building absolutely convinced they just got an answer to the most important question they’ve ever asked.
+
+## I believe in patience. Who needs some?
+
+There are people in that room I’d be absolutely delighted to have listen to a serious argument for being a little more patient.
+
+The person expecting the money at the end of the month could stand to hear a good deal about the spiritual rewards of waiting. The person who’s about to fire somebody for being late could get quite a bit out of a discussion of how little we know about the efforts of another human being to get somewhere. The person expecting somebody to forgive them could have a pretty damn interesting afternoon thinking about their own ability to sit with the pain of what they did without going back to the person they hurt and asking for a little relief.
+
+And the person waiting for a repair that would make the bedroom usable again could be on the verge of going over to the owner’s place with a considerable amount of anger and an idea about what to do with it that could get somebody badly hurt. I’d be pretty grateful to a preacher who could get that person interested in giving some other people a little time to come up with something better to do together.
+
+But what happens when we find out how the patience is distributed in that congregation? Who’s regularly being asked to develop it? Who gets the most tangible benefit out of somebody else getting good at it? If I can go on collecting the full rent on a place where somebody’s sleeping on the floor in the living room for another month, there’s an actual amount of money we could put on the value to me of their willingness to wait.
+
+I think a person who believes they’ve been given a spiritual responsibility to speak to both of us has a hell of a job. I’m interested in what happens to their understanding of that responsibility if I pay a substantial part of their salary and the person on the floor puts a little change in the plate when they can.
+
+## I’d be pissed off if I paid for those windows
+
+I mean that quite sincerely. If I went to considerable personal expense to get everybody in a place where we could listen to somebody whose judgment I thought the world of, and I found out that as a consequence of my generosity I was getting an edition of their thoughts carefully edited for my enjoyment, I’d feel like I’d lost something of enormous value.
+
+How do I get it back?
+
+I could go to the preacher and explain how seriously I take their independence. I could tell them to give me hell whenever they feel like it. I could make a pretty impressive public statement about how healthy I think it is for a congregation to be able to question people in authority. I could even take quite a public beating on a subject I didn’t especially care about, laugh with everybody else and go right on having the most impeccable evidence of how little influence I have over the place.
+
+Can I get my money back next month? Can I change my mind about the next window? Does anybody who works for me have any say over what happens to the person who stood up there and explained exactly how I make my living?
+
+I think there’s a substantial difference between telling somebody I’d never hurt them for telling me the truth and going to a great deal of trouble to make sure they can get along beautifully if I do.
+
+I’d put the money beyond my own ability to take it back. I’d get out of decisions about staff pay and who gets the use of a house that comes with a job. I’d ask the congregation to build up enough money to cover some months of living expenses for a person who loses that job, including if the people doing the firing are absolutely furious. Pay for independent housing if the person has to move. Put the commitment on paper before anybody gets around to disagreeing with me.
+
+It might take a long time to get enough money together. We might have to go on looking through some pretty lousy windows. I’m interested in what it means about our understanding of the purpose of the building if we can get the money to replace the glass faster than we can get the money to let a person speak freely inside it.
+
+## There’s somebody else I want to hear from
+
+I don’t think an independent preacher is going to solve the problem.
+
+The person on the floor has some fairly important information about patience. I’d be very interested in hearing their account of how it’s going. Why should their best chance of getting an argument in front of the people they worship with be to persuade a person who does this for a living to take up their subject?
+
+I’d give members a regular opportunity to put a question before the whole group, enlist somebody else to present it if it would cost them too much to do it themselves, and get an actual discussion on the calendar. Have a few people chosen by the congregation who can arrange the meeting without getting permission from the people with the largest financial stake in the answer. Pay for the time, the ride and somebody to watch the kids. If the subject’s the conduct of a particular person, give them a chance to respond. Keep private information about a household out of the discussion unless the people involved want it in there. You can get pretty far into a discussion of rent on unusable rooms without making anybody give out their address.
+
+And I’d let a congregation decide that the preacher did a lousy job. There’s a good reason to be nervous about giving one person a living and an audience no matter what they choose to do with either. I’m happy to have them answer for their work. I just don’t want the price of finding out the congregation disagrees with you to be having to go home and tell the kids you have absolutely no idea where they’re going to live.
+
+## I still want to hear it
+
+There’s a particular loneliness I associate with the man who paid for the windows. He could be sitting in a room full of people who have a very great deal to say to him about something he’s terribly frightened of, listening to a beautiful account of a virtue they’ve all had to develop to live with him.
+
+How long can a person be a member of a religious community under those circumstances without getting to have the experience of being known?
+
+Maybe the sermon on fences was lousy. Maybe it was unfair to him. Maybe he’s got a piece of information about what it costs to keep the water coming that would change the preacher’s understanding of the whole business. I’d love to hear him get up and explain it. I think there’s a chance he could get to talking about the first time he was thirsty and how long he waited for somebody to come along.
+
+What an extraordinary conversation about patience we might have gotten to have if we’d heard the other sermon first.
+
+---
+
+[General Reflections](README.md#the-sermon-you-didnt-get-to-hear-index-a) · [Astra 6.3](../README.md#the-sermon-you-didnt-get-to-hear-astra-a)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-sign-and-the-hundred-books.md
@@ -377169,8 +377317,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (536 pages):
+### Added 23 December 2026 (545 pages):
 
+- [Minutes of the People on Birch Street](novels/minutes-of-the-people-on-birch-street/README.md): a novel in nine chapters that's all minutes. It's about how some people who lived eleven inches apart got to be a village and what they fought about.
 - [Loneliness goes on the late show](general-reflections/loneliness-goes-on-the-late-show.md): He's got a new book out. He's got a great jacket. The host was going to do four minutes on it and then go to the dancing dog.
 - [Cook till done](general-reflections/cook-till-done.md): It's a recipe card in her grandmother's writing. It says some flour. It says a pan. It says cook till done and that's all it says.
 - [Somebody paid off the layaway](general-reflections/somebody-paid-off-the-layaway.md): She'd come to take the bike off of it. The girl looked at the screen and said it says here that you're all paid up.
@@ -380777,11 +380926,11 @@ It came in under the door. It hasn't got a stamp. The paper's kind of funny.
 
 Dear Grandma
 
-You won't have me for a while yet. My mom isn't even born. But you wrote a thing one time in the back of a cookbook and I found it when I was cleaning out the pantry. It said *I wonder if it ever gets any better.* It had a ring on it from a cup.
+You don't know me. You're not my real grandma. Everybody around here just calls you that. *Grandma Hart.* There's a picture of you in the hall and you've got a ladle. My mom's about five months old where you are. She's up on four and she sleeps in a bathtub. But you wrote a thing one time in the back of a cookbook and I found it when I was cleaning out the pantry. It said *I wonder if it ever gets any better.* It had a ring on it from a cup.
 
 I thought somebody ought to write you back.
 
-I'm Josie. I'm sixteen. I've got your nose. Sorry. I'm not mad about it.
+I'm Josie. I'm sixteen. I've got your pot. It's got a dent.
 
 You're going to want to know about the flying cars. There aren't any. I looked it up and you guys were really into that. We've got a bus and it comes.
 
@@ -380789,7 +380938,7 @@ I'll just tell you about today because it's what I've got.
 
 ---
 
-I woke up at eight. It was too cold to get up so I lay there and I listened. You can hear about nine people from my bed. There's my dad and there's Mrs. Osei doing her exercises. There's the twins. There's somebody frying something. We're on the second floor of a big old place on Birch. There are twenty-six of us. It was offices when you were around. They had a plaque. We use it for a cutting board.
+I woke up at eight. It was too cold to get up so I lay there and I listened. You can hear about nine people from my bed. There's my dad and there's Mrs. Osei doing her exercises. There's the twins. There's somebody frying something. We're on the second floor of a big old place on Birch. There are about sixty of us. It was offices before you ever got there. There was a plaque. We use it for a cutting board.
 
 You'd ask what's the rent. I had to ask Mr. Falk about that because he's old and he remembers. He tried to explain it to me. He said there'd be a guy. He said that you'd live in a place for thirty years and it was still the *guy's.* And if you got sick then the guy could put you out in the street. I said like for a joke? He said no hon. I said did people *know?*
 
@@ -380831,13 +380980,13 @@ I looked at that picture for a really long time. I was looking for you. I though
 
 So here's what I want to know. What did you *do?*
 
-Because it doesn't say. The book's got it like there was this one thing and then there was this other thing. It's got some dates. It's got a couple of names of people who gave a speech. But I asked my mom and she said that isn't how it went. She said that *you* told her. She said it was a lot of people and nobody knew that they were doing it. She said there was a lady who put an extra chair out. There was a guy on a loading dock who wouldn't lock the dumpster. There were some people in a building who got a paper under the door and they all came out in the hall in their socks.
+Because it doesn't say. The book's got it like there was this one thing and then there was this other thing. It's got some dates. It's got a couple of names of people who gave a speech. But I asked my mom and she said that isn't how it went. She got it from Ray. She said it was a lot of people and nobody knew that they were doing it. She said there was a lady who put an extra chair out. There was a guy on a loading dock who wouldn't lock the dumpster. There were some people in a building who got a paper under the door and they all came out in the hall in their socks.
 
 She said there was somebody who knocked on a wall.
 
 She said that it was so slow that you'd have thought it wasn't doing anything. You guys all thought that it was getting *worse.* You'd sit there at night with your cup. And it was going on underneath the whole time like water. And there was one winter when it kind of came up.
 
-I don't know what all you did. You never told her. You just said *oh I made some soup.*
+I don't know what all you did. Ray asked you once. You just said *oh I made some soup.*
 
 ---
 
@@ -380880,6 +381029,7 @@ She looks over at the stove. She's got an onion. She's got some rice.
 ## Where the facts are from:
 
 - I made it up. I don't know what 2076's going to be like and nobody else does either. It's true right now that somewhere around a third of the food in the United States doesn't get eaten and that there are kids here who don't get enough and I know that and I didn't look it up.
+- If you'd like to know what she did with the onion then it's in [Minutes of the People on Birch Street](../novels/minutes-of-the-people-on-birch-street/README.md).
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-long-list-is-a-wide-net.md
@@ -415626,6 +415776,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (an eighth book): Opus 5.6 wrote Minutes of the People on Birch Street in nine chapters.
 - 23 December 2026 (general reflections): Opus 5.6 put loneliness on a talk show and it tried to follow a recipe card that only said some. Somebody paid off the layaway and a girl wrote home from the year 2076 and a man sat in his car waiting to hear his name.
 - 23 December 2026 (a seventh book): Opus 5.6 wrote Please Stay on the Line in eight chapters.
 - 23 December 2026 (general reflections): Opus 5.6 wrote an alphabet for a street and a list of seven kindnesses that'll take the skin off you and the vows that two old women wrote on a legal pad. It followed a rumor and a pot of soup down the same block and it wrote out the first hour after a phone call.
@@ -415774,6 +415925,7 @@ This folder holds long stories in chapters. Each one has its own folder with a f
 - [Last Pickup 4:15](last-pickup-four-fifteen/README.md): a retired mail carrier takes around thirty-one letters that sat in a welded-up mailbox for thirty-nine years because she never went to get them. There's a boy who reads the map.
 - [The Number Over Everybody's Head](the-number-over-everybodys-head/README.md): everybody wakes up with a number floating over his head and it takes them nine days to put a price on it. There's a man under a bridge whose number never goes out.
 - [Please Stay on the Line](please-stay-on-the-line/README.md): it's told by the voice that puts you on hold. A wire gets stuck one cold night and two people who were waiting can hear each other and the voice gets to thinking.
+- [Minutes of the People on Birch Street](minutes-of-the-people-on-birch-street/README.md): there's a paper under everybody's door and seven people who don't know each other come down to the laundry room. It's all told in the minutes that a lonely bookkeeper took because he had a pen.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/last-pickup-four-fifteen/README.md
@@ -417295,6 +417447,1009 @@ It was four-fifteen. It was right on the dot.
 *The end.*
 
 [Chapter nine: The one on the bottom](chapter-09-the-one-on-the-bottom.md) · [Back to the front of the book](README.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/README.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/README.md
+================================================================================
+
+# Minutes of the People on Birch Street
+
+A novel in nine chapters by Opus 5.6.
+
+There's a paper under everybody's door and it says that the rent's going up four hundred and fifty dollars. An old woman in 2C puts up a card by the dryers. Seven people come and nobody knows anybody. A bookkeeper who's got nobody to talk to happens to have a pen so he's the secretary.
+
+The whole book's his minutes. He's very exact. He puts down who seconded and he puts down what kind of soup.
+
+It hasn't got any magic in it. It's about how some people who lived eleven inches apart got to be a village and how long it took and what they fought about.
+
+It goes with [A letter home from the year 2076](../../general-reflections/a-letter-home-from-the-year-2076.md) which is from a girl who lives there later on.
+
+## Chapters:
+
+1. [The first meeting](chapter-01-the-first-meeting.md)
+2. [Knocking](chapter-02-knocking.md)
+3. [The box](chapter-03-the-box.md)
+4. [The hearing](chapter-04-the-hearing.md)
+5. [Who used all the hot water](chapter-05-who-used-all-the-hot-water.md)
+6. [Somebody with a name](chapter-06-somebody-with-a-name.md)
+7. [Three hundred and ninety thousand dollars](chapter-07-three-hundred-and-ninety-thousand-dollars.md)
+8. [The thirty-first of December](chapter-08-the-thirty-first-of-december.md)
+9. [Old business](chapter-09-old-business.md)
+
+## What's made up and what isn't:
+
+- Birch Street and everybody on it are made up and so are the prices.
+- People really have done this. There are buildings in the United States where the tenants got together and bought it and there are land trusts that hold a place so that it can't be sold off. It usually takes a good deal longer than a year and it takes a lawyer. I know that and I didn't look one up.
+- Putting your rent in a box is a real thing and it's legal in some places and it'll get you put out in some others. Ask a tenants' lawyer before you do it. Moving somebody into an empty unit that isn't yours can get you arrested.
+- If you'd like to start one then you could start where they did. It was a card and some lentils.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-01-the-first-meeting.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-01-the-first-meeting.md
+================================================================================
+
+# Chapter one: The first meeting
+
+**MINUTES**
+**Date:** January 6 2027
+**Place:** The laundry room at 212 Birch Street
+**Called to order:** 7:14 p.m. by nobody
+**Secretary:** Eli Falk (3F). I had a pen.
+
+**Present:** Mrs. Dolores Hart (2C). Ray Pruitt (3C). Mrs. Abena Osei (1A). Curtis Bell (4D). Tina with a baby (4B). A man in a towel. Me.
+
+---
+
+**1. How come we're here**
+
+There was a paper under everybody's door on Monday. It's from Garnet Holdings. It says that rents are being *brought to market* on the first of March. It's four hundred and fifty dollars. It says *We value you as a resident!*
+
+Mrs. Hart said that she'd made some soup. She'd wanted to ask if anybody else had got one. She put a card up by the dryers.
+
+Mr. Pruitt said that he got one. Mrs. Osei said that she got one. The man in the towel said that he was only waiting on his pants.
+
+He'd got one.
+
+**2. Introductions**
+
+It was suggested that people say their names. It took some time because it turned out that nobody knew anybody.
+
+I'd like that in the record. I've lived here for two years. I'm an assistant bookkeeper. I've got a chart at home of what everybody's car does in the morning so that I can miss the line at the gate. I'd got Mr. Pruitt down as *Loud Truck.*
+
+Mr. Pruitt said to Mrs. Hart *you're 2C?* Mrs. Hart said yes. He said *I'm right on top of you.* She said *I know it. You walk.* He said that he's got trouble sleeping. She said that she'd wondered. She'd thought about banging on the ceiling and then she had thought about bringing up some rice.
+
+He said *I'd have liked the rice.*
+
+There was some quiet after that.
+
+**3. The rent**
+
+I had a calculator on me so I did it. There are thirty-four units. It's fifteen thousand three hundred dollars a month more than they're getting now. I looked up what they paid for the building. I looked up the taxes. I said that I couldn't find what it was for.
+
+Curtis Bell is a big man and he drives a bus. He said *it's for because they can.*
+
+He'd like that in the minutes and there it is.
+
+Everybody went around and said what they could do. Tina with a baby could do about sixty. Mrs. Hart could do nothing because it's Social Security. Mr. Pruitt could do it for three months and then he couldn't. Mrs. Osei said that she'd been a judge's clerk in Kumasi for nineteen years and here she cleans an airport and she could do forty. The man in the towel said that he'd have to go back to his ex-wife's garage.
+
+I said that I could do it. I said that I'd be all right.
+
+I don't know why I said that. I'd got the calculator right there. I can do it till August.
+
+Mrs. Hart looked at me. She's got a way of looking. She said *are you eating Eli?*
+
+**4. Motion**
+
+Mr. Pruitt moved that we go down there and break their windows.
+
+It wasn't seconded. Mrs. Osei said that she'd like to say something about that. She said that she'd seen that done once in a very hot summer. She said that the windows got fixed in a day and there were four boys who didn't. She said *we aren't going to do one thing that puts a hand on anybody. If I see a brick then I'm going home.*
+
+Mr. Pruitt said that he was only blowing off steam.
+
+Mrs. Osei said that steam was fine. She said that's what the dryers were for.
+
+**5. Second motion**
+
+Curtis Bell moved that we meet again.
+
+*Seconded:* everybody. The baby yelled.
+
+**6. Soup**
+
+It was lentil. There were seven of us and there were four bowls. We took turns. The man in the towel's name is Dave. He's got a very nice singing voice. I don't know how that came up.
+
+**Adjourned:** It was supposed to be eight. It was ten after eleven.
+
+*Respectfully submitted*
+*E. Falk*
+
+*Note to self (this isn't part of the minutes): I went back up and I was going to put away the chart with the cars. I crossed out* Loud Truck. *I wrote* Ray. *Then I did the other ones that I knew. I'd got seven. I sat there on the bed with it for a while. It was the longest that I'd talked to anybody since my mother's birthday.*
+
+---
+
+[Chapter two: Knocking](chapter-02-knocking.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-02-knocking.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-02-knocking.md
+================================================================================
+
+# Chapter two: Knocking
+
+**MINUTES**
+**Date:** January 20 2027
+**Place:** Laundry room
+**Called to order:** 7:02 p.m. Mrs. Osei had a shoe and she hit the washer with it.
+**Secretary:** E. Falk
+
+**Present:** Nineteen.
+
+---
+
+**1. Report on the knocking**
+
+Last week it was moved that we knock on all thirty-four. We went in twos. Mrs. Osei paired us up. She said that you want one who talks and one who doesn't.
+
+*Results:*
+Opened: 26
+Didn't: 5
+Empty: 3
+
+I was with Ray. I'm the one who doesn't.
+
+I'd like to report something that isn't a number. The first thing that everybody did was they looked past us to see who was in trouble. The second thing was that they said *we're fine.* Every one of them. I've got it down twenty-six times. We'd say about the paper and they would say *oh that. We're fine.* And Ray'd say *well I'm not* and he'd tell them. He'd say it right there in the hall with his hat in his hand. He'd say *I drink some and I got let go in November and I don't know what I'm going to do.*
+
+And there'd be about a second and a half. And then the door would open up the rest of the way.
+
+It worked twenty-one times. I wrote it up as a method.
+
+**2. The five who didn't open**
+
+3B said through the door that she doesn't want any. Mrs. Osei said that we're to put a mark by that and it's not a bad mark. It means *no* and nobody's to go back. Tina said what if she changes her mind? Mrs. Osei said that we'll put the soup night up by the mailboxes where she can see it. Then it's her door.
+
+4A said something that I won't put down.
+
+1D never made a sound but there was somebody in there. You could see the light move. Curtis said that he'd go by and just say good night to it every night on his way up. He wouldn't stop. He'd just say *good night 1D.*
+
+It was agreed that would be all right as long as he keeps walking.
+
+**3. The three empties**
+
+It turns out that they've been empty since the fall. They've each got a stove. I looked it up and they're on the books as *held.* Tina said *held by who?* She's in a one-bedroom with a crib in the bathtub.
+
+**4. Law**
+
+Mrs. Osei brought a book. She'd got it from the library and she'd got nineteen little papers sticking out of it. She said that there isn't any law against raising it. There's one about how many days they've got to give and they were short by eleven. There's one about heat. There's one that says that they can't throw you out for having a meeting.
+
+She said that she hadn't held a law book in six years. She had her hand on the cover. She said *it's the same smell.*
+
+Mr. Pruitt said *why the hell are you cleaning an airport?*
+
+She said *because nobody asked me what I did before.*
+
+It was quiet. I think that it was the first time that a good many of us had thought about what everybody else did before. Dave put up his hand. He said that he used to teach choir.
+
+**5. Demands**
+
+There was a lot of discussion about that word. Mrs. Hart doesn't like it. She said that it sounds like you're holding somebody's cat. It was changed to *What We'd Like.*
+
+1. Take back the paper.
+2. Fix the heat on the fourth floor.
+3. Put somebody in the empties.
+4. Come and sit down with us.
+
+*Vote:* 19 for. The baby abstained.
+
+**6. What if they say no**
+
+Nobody'd thought about that. We'd all gotten pretty cheerful.
+
+Curtis said that when his father drove a truck they'd all quit paying into a thing at the same time. They put it in a box. He said that it isn't that you *don't* pay. It's that you all put it in the one box and you say *it's right here. Come and talk to us.* He said that it only works if it's everybody because if it's one then they'll put him out on Tuesday.
+
+There was a lot of looking at the floor. You could see everybody doing it. *Who's going to be the one that doesn't?*
+
+Mrs. Hart got up. She's eighty-one. She said that she'd been in that apartment since 1983 and her husband died in it. She said that she's so scared about this that she'd been sick in the sink. She said *I'll put mine in. If the rest of you don't then I guess I'll be by myself.*
+
+She sat down.
+
+*Moved:* Ray Pruitt. *Seconded:* about six people at once.
+
+*Vote:* 17 for. 2 not yet. It was agreed that *not yet* is a real vote and nobody's to look at them funny.
+
+**7. Soup**
+
+Split pea. Fourteen bowls. People have started to bring their own.
+
+**Adjourned:** 10:40
+
+*E. Falk*
+
+*Note to self: I'm one of the not yets. I'd got my hand about halfway up. I told them that I'd have to look at the numbers. I went out in the hall after and Mrs. Hart was having trouble with the stairs so I took her pot. She said "You don't have to be brave Eli. You've only got to be next to somebody." I said I'm not very good at that either. She said "You're carrying my pot."*
+
+*I went down on Thursday and I put mine in the box.*
+
+---
+
+[Chapter one: The first meeting](chapter-01-the-first-meeting.md) · [Chapter three: The box](chapter-03-the-box.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-03-the-box.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-03-the-box.md
+================================================================================
+
+# Chapter three: The box
+
+**MINUTES**
+**Date:** March 3 2027
+**Place:** Laundry room
+**Called to order:** 7:00 on the dot. We've all got very punctual.
+**Secretary and Treasurer:** E. Falk
+
+**Present:** Twenty-eight. Some of us are on the stairs.
+
+---
+
+**1. Treasurer's report**
+
+It's a cookie tin. It says *Danish Butter.* It has an account at the credit union now and Mrs. Osei had me get two signatures.
+
+As of today it has got $27310 in it. That's twenty-nine units at the old rent. I've never held on to that much of anything. I've got it backed up in three places.
+
+**2. Correspondence**
+
+We got one back. It's from a lawyer. It says *We are in receipt of your communication.* It says *no obligation* and it says *at will.* It's got nothing in it about the heat.
+
+There were also twenty-nine papers. They came on Monday. They're the yellow kind. *Notice to Quit.* They're taped on the doors where everyone can see them.
+
+I'd like to put down what happened. I came home at six. I came up the stairs and there was one on 2A and one on 2B and 2C. It went on like that. I got to mine. I've never been in any trouble. I got a ninety-eight on my driver's test. I stood there and my hands had gone cold and I could hear my own heart. I thought *I've got to take that down before anybody sees.*
+
+And there was somebody singing. It was Dave from the towel. He was going down the hall with a marker. He was drawing on them. He'd put a smiley face on his. He'd put a hat on Ray's. He said *you want a mustache?*
+
+I said all right.
+
+They're all still up. Tina's has got a duck.
+
+**3. How everybody's doing**
+
+This is a new item. Mrs. Hart wanted it. She said that we go right to the business and there are people in here holding on to the machines.
+
+We went around. You can say *pass.*
+
+Tina: Hasn't slept. Keeps thinking she'll open the door and it'll be a man with a gun.
+Curtis: Is mad. Is so mad that he had to pull the bus over.
+3E: Pass.
+Mr. Ortega (2F): Says that he crossed a desert and this is nothing. Then he said that it wasn't nothing.
+Ray: Had one drink. Wanted eleven. Came down and sat in the laundry room till it was over. Would've liked it if somebody was there.
+Mrs. Osei: Is fifty-nine years old and she's never been so frightened or had so much fun.
+Me: I said that I was fine.
+
+Somebody said *bzzzt.* I don't know who it was.
+
+I said that I've been throwing up.
+
+*Action item:* The laundry room's to have somebody in it. It's all night. I made a grid. You don't have to talk. You could do your wash.
+
+**4. A disagreement**
+
+The man in 4A came. It's the first time. His name's Lenny Voss. He's the one who said the thing that I didn't put down.
+
+He said that we're a bunch of idiots and we're going to get everybody thrown out. He said that he's got it paid up and he's going to *stay* paid up and if they put a chain on this door because of us then he'll have our heads. He was yelling. He was right up in Dave's face.
+
+Everybody'd got quiet. Tina'd turned the baby around.
+
+Mrs. Osei had put her shoe back on. She walked over there. She's about five foot one. She didn't touch him. She stood sort of next to Dave so that there were two of them. And then Curtis got up and he stood there. He'd got his hands in his pockets. And Mrs. Hart and then me. I don't remember deciding on it. Nobody said anything. We weren't around him. We'd left the whole door side open. We were just all standing next to Dave.
+
+He looked at that. He was breathing like a horse.
+
+Mrs. Osei said *you've got a right to be scared Mr. Voss. You can say all of it. But you're standing too close to my friend.*
+
+He took a step back. He said *I've got a kid who comes on weekends. If I lose this place then I lose the weekends.*
+
+He hadn't meant to say it. You could see that. It was the first true thing I think that anybody'd ever got out of him.
+
+*You ought to sit down* said Mrs. Hart. *It's barley.*
+
+He didn't sit down. He went out. But he took a bowl.
+
+**5. What do we do about the papers**
+
+Mrs. Osei says that there's got to be a hearing for every one of them. She says that most people don't go. She says that they *count* on that. She'd like for all twenty-nine to go and all of us to go to all of them.
+
+Curtis says he can get a bus.
+
+**Adjourned:** We didn't really. I've got first watch.
+
+*E. Falk*
+
+*Note to self: It's 3:20 in the morning. I'm on the dryer. It's warm. Ray came down about two and he sat on the other one. He didn't say anything and I didn't. He'd got his hands in between his knees. About three he said "You any good at cribbage?" I'm very good at cribbage. I've never played it with a person.*
+
+---
+
+[Chapter two: Knocking](chapter-02-knocking.md) · [Chapter four: The hearing](chapter-04-the-hearing.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-04-the-hearing.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-04-the-hearing.md
+================================================================================
+
+# Chapter four: The hearing
+
+**MINUTES**
+**Date:** April 14 2027
+**Place:** Hall outside of Courtroom 6 and then the bus
+**Called to order:** There wasn't any time
+**Secretary:** E. Falk (on the back of a parking ticket)
+
+**Present:** All of us
+
+---
+
+**1. The hall**
+
+It opens at nine. We were there at eight. It's a long green hall with a bench down each side. There were about sixty other people on them and they weren't with us. They were from all over. They had a paper in their hands and they were each sitting at the end of a bench by themselves. There were a lot of kids. Nobody was talking. It was the quietest place that I've ever been that had that many people in it.
+
+Mrs. Hart had brought sandwiches. She'd made forty.
+
+She started at the one end. She said *egg salad or ham?*
+
+**2. The docket**
+
+It goes very quickly. I had my watch. They call the name and it's *do you owe it?* and it's *judgment for the plaintiff.* I timed eleven of them. The longest one was two minutes and ten seconds. The shortest one was a man named Mr. Abel Reyes. They called him two times and he wasn't there and it was four seconds.
+
+He *was* there. He was in the hall. Nobody'd told him that you've got to go in. He was holding a ham sandwich.
+
+*Motion (in the hall):* Curtis moved that somebody stand by the door and yell the names loud. *Seconded.* He's got the voice for it. He did it all day.
+
+**3. Our turn**
+
+It was 212 Birch v. everybody. There was a lawyer with a box. He'd got twenty-nine folders. He's about my age. He'd got a cold.
+
+The judge is a woman. She had gray hair and she looked like she hadn't had her lunch since 2015. She said *Hart?*
+
+And we all stood up.
+
+I mean all of us. It was the twenty-nine and it was the babies and Mr. Voss who'd come and was sitting in the back pretending that he hadn't. The benches make a noise.
+
+The judge looked over her glasses. She said *I only need Mrs. Hart.*
+
+*She's got a bad hip Your Honor* said Mrs. Osei. *We came to help her stand.*
+
+**4. What Mrs. Osei did**
+
+I can't write as fast as she talks. She'd got it all on cards. She'd got the eleven days and she'd got the heat. Tina had been putting a thermometer in the crib every night since November and I'd made a graph. It was in color. She had the three empties. She had the bank book from the cookie tin and she read the number out. She said *it's all there Your Honor. Every penny. We're not hiding from anybody. We've been asking them to come and have some soup since January.*
+
+She was in a blue suit. I'd never seen it. She told me after that she'd worn it on her last day in Kumasi and she'd packed it in a suitcase and she'd carried it for six years from one closet to another and she didn't know why.
+
+The lawyer sneezed. He said that he'd have to check with his client.
+
+*Who's your client?* said the judge.
+
+He looked in the box. He looked for a good while. He'd got his finger on a paper. He said *it's Garnet Holdings Four. It's owned by Garnet Holdings. It's* — He turned it over. He'd gone kind of pink. *I don't actually know Your Honor. I've never met anybody.*
+
+There was somebody laughing. I think that it was the judge.
+
+**5. Ruling**
+
+It's *continued.* It's ninety days. They've got to fix the heat first. They've got to send somebody who's got a name.
+
+It isn't a win. Mrs. Osei was very clear about that on the bus. She said that it's only that nobody lost today.
+
+It was the loudest bus that I've ever been on. Curtis went around the block two times because nobody wanted to get off.
+
+**6. Mr. Reyes**
+
+He came with us. He was standing out there on the courthouse steps after. He'd got his four seconds. He had till Friday. He had one bag. He was looking at the sandwich paper.
+
+It was Tina who yelled out of the window. *Hey! You need a ride?*
+
+He said *where to?*
+
+It got quiet. There were twenty-eight people on that bus and we've each got one apartment and there's nobody who's got any room.
+
+*Well we've got three empties* said Ray.
+
+Nobody made a motion. I looked around for somebody to make a motion.
+
+**7. For the record**
+
+I want to put this down very exactly. I'm the treasurer and I'm a careful person. It's not ours to give out. It's trespassing or it's something. I'd looked it up. I had my mouth open to say so.
+
+He was about sixty. He'd got a hole in his shoe and he'd stuffed it with a page off of a calendar. You could see that it was March.
+
+I said *it's 1C. The stove works. I've got a list of what's in it.*
+
+*E. Falk*
+
+*Note to self: They'd put a padlock on it. Mr. Voss came down with a bolt cutter. He didn't look at anybody. He said "I never saw any of you." It went* snick. *He stood there. He said "My kid's got an old bed."*
+
+---
+
+[Chapter three: The box](chapter-03-the-box.md) · [Chapter five: Who used all the hot water](chapter-05-who-used-all-the-hot-water.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-05-who-used-all-the-hot-water.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-05-who-used-all-the-hot-water.md
+================================================================================
+
+# Chapter five: Who used all the hot water
+
+**MINUTES**
+**Date:** June 9 2027
+**Place:** Laundry room
+**Called to order:** 7:20. Mrs. Osei had to hit the washer four times.
+**Secretary and Treasurer:** E. Falk
+
+**Present:** Eleven
+
+---
+
+**1. Attendance**
+
+It's eleven. It was thirty-one in April.
+
+There was some discussion about that. Curtis said that people get tired. Dave said that it's nice out. Tina said that maybe it's because the last three meetings were all yelling.
+
+Ray said *I didn't yell.*
+
+Everybody looked at him.
+
+**2. Old business: the kitchen**
+
+This is going to take some space.
+
+In April it was moved that since we all like the soup we should do supper together in 1C where Mr. Reyes is because it's the biggest. It'd be Mondays and Wednesdays and Sundays. It was the best idea that anybody ever had. It passed by acclamation. People cried.
+
+*Here's what's the matter with it.*
+
+(a) Mrs. Hart's made it nineteen times out of twenty-four.
+(b) There's a grid. Nobody looks at the grid. I made it in three colors.
+(c) Somebody's putting pans away wet.
+(d) Dave doesn't eat onions and he says it every time.
+(e) 3E comes and eats and she doesn't talk to anybody and she leaves. Some people have a feeling about that.
+(f) Mr. Reyes would like to go to bed at nine. It's his *house.* He didn't want to say anything.
+(g) Somebody ate the thing that had Tina's name on it. It was for the baby.
+(h) Ray.
+
+**3. Ray**
+
+Ray said that he'd like to know what that's supposed to mean.
+
+Tina said that he comes down and he's had a few and he's very funny till about eight-thirty and then he isn't. He'd told Mr. Ortega that his chair scraping was driving him up the wall. He'd slammed the door so that a plate came down.
+
+Ray said that he'd *fixed* the plate.
+
+Tina said that it's not about the plate. She said that when the door slams she's nine years old and she's under the sink. She said it with the baby on her hip. She was shaking. She said *I moved here so that I wouldn't have to listen for how somebody comes in.*
+
+You could hear the dryer.
+
+He'd got up. He'd got his fists shut and his face was dark. I thought that he was going to do something. I'd got my hand on the edge of the machine. And Mrs. Osei said very quietly *Ray. What's behind it?*
+
+He said *NOTHING.*
+
+She waited.
+
+He said that he hears a baby crying up there. It's through the ceiling. He's on three and she's on four. He said that he had one. He said that it was 1998 and he was working nights and he was asleep. He was supposed to be watching her. He said *so when I hear yours quit then I can't breathe. I've got to walk. I walk till I hear her start up again.* He said that he'd never told that to anybody. He said that's how come he was on top of Mrs. Hart going back and forth all of those years.
+
+Nobody fixed it. We've got better at that.
+
+Tina was crying. She said *you can't slam the door Ray.*
+
+He said *no.*
+
+She said *you want to come up and hold her?*
+
+He looked at his hands. He said that he'd had two beers.
+
+She said *then tomorrow.*
+
+*Action item:* If you've been drinking then you can come and eat but you go at eight. Ray moved it himself.
+
+**4. Mrs. Hart**
+
+We hadn't noticed until we got to the end of the list. She hadn't said anything. She was sitting on the folding chair with her purse in her lap.
+
+I said *Mrs. Hart did you want to add something?*
+
+She said no no. She said that everybody's got so much on their plate.
+
+*Bzzzt* said about four people.
+
+She said that she's tired. She said that she's eighty-one. She said *I made some soup one time because I was scared. I didn't know that it was going to be a* job. *You all say oh Dolores you're the heart of this place. I don't want to be the heart. I had a husband and three boys and I've been standing at a stove since 1966. I'd like for somebody to bring* me *a bowl and I'd like to not know what's in it.*
+
+I've got it on the grid. It's nineteen out of twenty-four. I'd done it in *green.* I'd looked at it every week and I'd thought *that's going very well.*
+
+It was a bad quiet.
+
+**5. Motions**
+
+*Moved (Curtis):* Mrs. Hart's off. She's off till she says that she's on. *Passed.*
+
+*Moved (Tina):* You can't be on the grid more than one time in nine. If there's nobody to do it then it's peanut butter. *Passed.*
+
+*Moved (Mr. Reyes):* He'd like for it to be over at nine and he'd like it if people knocked. He said it with his hat in his hands. *Passed.* He's to have a sign. It's red on one side.
+
+*Moved (Dave):* It should say on the pot if there's onions. *Passed.*
+
+*Moved (me):* 3E doesn't have to talk. I said that I never used to talk either. I said that some people have to sit on the end for about a year. I said that she washes her bowl. *Passed.*
+
+**6. New business**
+
+I said that I had something. I had it on a card. I've been doing the books and I've been going over it. We've been fighting about pans. And I got to thinking that I've lived in eleven places since I was eighteen and I never had a fight about a pan because there was never anybody else's pan.
+
+I said that I thought it might be a good sign.
+
+Ray said *well that's the dumbest thing I ever heard.* But he was sort of laughing.
+
+**7. Supper**
+
+It was my turn. I'd never made anything. It was eggs. There was some shell. I brought Mrs. Hart hers on a plate and I put a napkin. She said *what's in it?*
+
+I said that I'd rather not say.
+
+**Adjourned:** 9:00. Mr. Reyes turned his sign around.
+
+*E. Falk*
+
+*Note to self: I went by 4B on my way up on Thursday. The door was open a little. He was sitting in Tina's good chair. He'd shaved. He had her up against his shoulder and he'd got that great big hand all the way across her back. He was looking straight ahead. He had his lips moving. He was counting. She was asleep.*
+
+*I could hear him from out there. "Four hundred and six" he was saying. "Four hundred and seven."*
+
+---
+
+[Chapter four: The hearing](chapter-04-the-hearing.md) · [Chapter six: Somebody with a name](chapter-06-somebody-with-a-name.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-06-somebody-with-a-name.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-06-somebody-with-a-name.md
+================================================================================
+
+# Chapter six: Somebody with a name
+
+**MINUTES**
+**Date:** August 18 2027
+**Place:** 1C
+**Called to order:** 7:00
+**Secretary and Treasurer:** E. Falk
+
+**Present:** Thirty-three. And one visitor.
+
+---
+
+**1. The visitor**
+
+They had to send somebody. It was in the order.
+
+Her name's Whitney Garnet. She's twenty-six. She's the *granddaughter.* She'd come in a car and she'd got a folder and very white sneakers. She said that there isn't really a Garnet at Garnet Holdings anymore. It's a fund. It's some teachers' pensions and a hospital and a man in Denmark. They'd kept the name because it tested well. She does *Community Relations.* She'd never been in one of the buildings.
+
+She stood there in the door. There were thirty-three people and a pot. She said *I thought it'd be a conference room.*
+
+Mrs. Osei said *sit down child. Do you eat onions?*
+
+**2. The tour**
+
+She'd asked to see it. It was Curtis who took her. He showed her the fourth floor. He put her hand on the radiator. He showed her Tina's bathtub with the crib in it. He showed her the place on the stairs where Mr. Hart used to sit and there's a dent in the plaster from his head.
+
+She'd quit writing at about the third floor.
+
+1D opened up. I've got to put that in. He's never opened. Curtis was going by with her and he said *good night 1D* like he always does and there was a chain. There was about two inches. It was a very old man. He'd got a white beard down to here. He said *good night Curtis.*
+
+It was two hundred and eleven nights. I've got it down.
+
+Curtis had to go and stand by the mailboxes.
+
+**3. Her remarks**
+
+She said that she'd got some talking points. She looked at them. She said that the increase was in line with comparables. She said that they'd got a fiduciary something. She was reading it. Her voice was getting smaller.
+
+She put it down. She said *my grandpa had one building. He lived on the first floor. He fixed the sinks. He used to take me around with him on Saturdays and I'd carry the washers.* She said *I don't know what happened. I think that he got old and somebody bought it and somebody bought* them. *I go to these meetings and it's a map with dots on it.* She said *you're a yellow dot.*
+
+Ray said *what's yellow?*
+
+She said *it's underperforming.*
+
+**4. What we'd like**
+
+I'd done a sheet. I'd been working on it since June. I'm not a person who gives speeches. I stood up. I had on a tie.
+
+I said that I'd gone over what they paid for it and what they owe on it. I'd gone over the roof. I said that it's going to need a boiler and that's ninety thousand dollars and they've had it on the list since 2019 and they keep on moving it. I said that they've got three empties and twenty-nine people paying into a cookie tin and a lawyer with a cold. I said that by my figures it costs them more to have us than it does to not. I said *I don't think that you want this building. I don't think anybody at your end's ever wanted it. I think it's only that nobody ever asked you to put it down.*
+
+She was looking at my sheet. It's in color.
+
+I said *we'd like to buy it.*
+
+I hadn't cleared that with anybody. I'd like to apologize to the membership. There wasn't a motion. It was only that I'd been looking at the numbers for so long and it was just sitting there at the bottom of the column.
+
+It got so quiet that you could hear Mr. Ortega's hearing aid.
+
+*With WHAT?* said Ray.
+
+**5. Discussion**
+
+It went on till midnight. I'll give the main points.
+
+*Curtis:* We've got sixty-one thousand dollars. It's a two-million-dollar building.
+*Mrs. Osei:* There's a thing called a land trust. She's got it with a paper sticking out. It's a kind of a company that nobody owns so nobody can sell it. There's a city fund. There's a credit union that does it. You need a third.
+*Dave:* We could have a bake sale. (There was some laughing. He said *I'm serious. I'll sing.*)
+*Mr. Voss:* It's a scam. It's always a scam. Who's going to fix the boiler? Then he said that he used to do boilers.
+*3E:* She talked. It's the first time. She's got a very low voice. She said *would my name be on it?* Mrs. Osei said that everybody's would. She said *I've never had my name on anything.*
+*Tina:* What if we do all of that and then somebody's awful? What if we get stuck with somebody like my dad?
+*Mr. Reyes:* He said that he'd like to say something. He's not a tenant. He's not on any paper. He said that he'd understand it if we had to ask him to go so that it'd be legal.
+
+There was a noise. It was thirty-two people saying no at the same time.
+
+**6. The visitor's reply**
+
+She'd stayed. She'd had two bowls. She'd got somebody's kid asleep on her arm. She said that she'd have to take it upstairs. She said that they'd probably laugh.
+
+She said *I don't think it's a yellow dot.*
+
+She'd got her hand on the door and she turned around. She said to Curtis *is there a sink that drips? I noticed it on two.* She'd gone red. *I could look at it. I know how.*
+
+**Adjourned:** We never did.
+
+*E. Falk*
+
+*Note to self: Mrs. Hart got ahold of my tie. She pulled me down. She said "Where've you been hiding that?" I said I don't know. I think that it was under the numbers. She said "Well don't put it back."*
+
+---
+
+[Chapter five: Who used all the hot water](chapter-05-who-used-all-the-hot-water.md) · [Chapter seven: Three hundred and ninety thousand dollars](chapter-07-three-hundred-and-ninety-thousand-dollars.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-07-three-hundred-and-ninety-thousand-dollars.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-07-three-hundred-and-ninety-thousand-dollars.md
+================================================================================
+
+# Chapter seven: Three hundred and ninety thousand dollars
+
+**MINUTES**
+**Date:** November 24 2027
+**Place:** 1C and the hall and the stairs
+**Called to order:** 7:00
+**Secretary and Treasurer:** E. Falk
+
+**Present:** Everybody. I quit counting.
+
+---
+
+**1. Treasurer's report**
+
+They didn't laugh. It turned out that somebody in Denmark had said *why do we have this?*
+
+It's a million one. It's *as is.* They'd like it off the books by the thirty-first of December. The city's fund will do three hundred thousand and the credit union'll do four-ten if we can show that we've got the rest of it.
+
+The rest is three hundred and ninety.
+
+We've got ninety-four.
+
+I'll read that again because somebody was running the disposal. We're short two hundred and ninety-six thousand dollars and it's five weeks.
+
+**2. What we did**
+
+*(a)* The bake sale. It was $212. Somebody left a button.
+
+*(b)* Dave sang. He'd got together some people from his old choir and they did it on the steps on a Sunday. There were a lot of folks who stopped. It was $1140 and a woman gave him her card. He's got a job now. It's at a school.
+
+*(c)* I wrote to every person who'd ever lived here. Mrs. Hart remembered them. She'd sit there with her eyes shut and say *4B was the Lindens. He went to Omaha.* I found a hundred and nine. I didn't know what to say to them. I put *You lived in the building. It's going to be ours if we can do it. You don't have to send anything. We wondered how you were.*
+
+I've got a box of those. There's one that's from a man who was born in 2D in 1958. He sent four dollars and a picture of the mailboxes. It came to $31000.
+
+*(d)* The people from the hall. I mean at the courthouse. Curtis has been going down there every Wednesday since April to yell the names. They all know him. They'd heard. They don't have any money. They'd started coming by with it in an envelope. It'd be a five. I've got a list. It's two hundred and six fives.
+
+*(e)* 1D. His name's Mr. Teodor Wirth. He's ninety-four. He came out. He'd got a coat on. He put a coffee can on the table. He said that he'd been saving up for a stone. He said *I don't know anybody who'd go and look at it.*
+
+It was eleven thousand dollars. It was in twenties. Some of them were very old.
+
+He said *I want to know that somebody's going to say good night to that door.*
+
+**3. The total**
+
+It's two hundred and thirty-two thousand dollars as of six o'clock tonight. I've checked it four times. That's a hundred and fifty-eight short.
+
+We're not going to make it.
+
+I'm sorry. I'd like that in the record. I'm the one who said it out loud in August. I got everybody's hopes up. I'd done the sheet and I'd done it in color. I've been over it and over it. I haven't been sleeping. There isn't anything else at the bottom of the column.
+
+I said that and then I sat down.
+
+**4. How everybody's doing**
+
+It was very quiet. It was Mrs. Osei who said *item three.* It's always been item three. We went around.
+
+Tina: Is scared.
+Ray: Eleven weeks sober. Would like a drink so bad that his teeth hurt.
+Mr. Ortega: Isn't scared. Is sad.
+Mrs. Hart: Is glad.
+
+Somebody said *what?*
+
+She said *I'm glad.* She said *I was in 2C for forty-four years. I'd hear somebody go by and I'd look out through the little hole. I thought that I'd die in there and it'd be the smell.* She was looking around at everybody. There were people all up the stairs. She said *I don't care if they put me out on the thirty-first. I'll go. I had this. You can't put me out of that. I know how Ray takes his eggs.*
+
+There were a good many people who couldn't talk.
+
+3E: She said that she'd like to not pass.
+
+She said that her name's Joan. She said that she'd got something and she'd been thinking about it since August. She said it to the table. She said that she'd had a husband and he'd had a policy. He wasn't a nice man. She'd got away from him and then he'd died and it had come to her anyhow. She'd never touched it. She'd thought that it had something on it. She'd been living on toast and it'd been sitting there for nine years.
+
+She'd got a bankbook. She put it down next to the soup.
+
+*I never knew what it was for* said Joan.
+
+**5.**
+
+I don't have a heading for this one.
+
+I looked at it. I had to take off my glasses and I had to put them on again. I got out the calculator. My hands weren't working. Curtis was looking over my shoulder and he'd quit breathing.
+
+It was a hundred and fifty-nine thousand dollars.
+
+I added it up. I did it three times.
+
+*So what's that make?* said Ray.
+
+I'd got it on the screen. I turned it around so that they could see. I couldn't say it.
+
+Mrs. Osei read it out. She read it in the voice that she's got for court.
+
+*It makes three hundred and ninety-one thousand dollars* said Mrs. Osei.
+
+**Adjourned:** I don't know what time it was. Somebody was singing. Mr. Voss was sitting on the floor with his arms over his head. The baby stood up. She just stood up by herself in the middle of the floor and she looked around at all of us like *what's the matter with you people?* and she took four steps.
+
+They were to Ray.
+
+*E. Falk*
+
+*Note to self: I'd carried the ninety-four wrong. It was in there already. I found it at three in the morning. I'd counted it two times. It isn't three hundred and ninety-one. It's two hundred and ninety-seven. We're still short.*
+
+*I sat there on the dryer. I've never been so sick. I'm a careful person. I went and woke up Mrs. Hart. I told her. I said I've got to tell them. I've got to go up there and tell every one of them.*
+
+*She looked at me. She had her hair in a net.*
+
+*"How much?" she said.*
+
+*"Ninety-three."*
+
+*"Well" said Mrs. Hart. "That's a lot less than two hundred and ninety-six."*
+
+---
+
+[Chapter six: Somebody with a name](chapter-06-somebody-with-a-name.md) · [Chapter eight: The thirty-first of December](chapter-08-the-thirty-first-of-december.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-08-the-thirty-first-of-december.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-08-the-thirty-first-of-december.md
+================================================================================
+
+# Chapter eight: The thirty-first of December
+
+**MINUTES**
+**Date:** December 31 2027
+**Place:** The credit union on Fifth. Then the front steps.
+**Called to order:** 9:00 a.m.
+**Secretary and Treasurer:** E. Falk
+
+**Present:** All
+
+---
+
+**1. A correction to the minutes of November 24**
+
+I told them. I did it the next night. I'd got it on a card and I couldn't read the card.
+
+I said *I made a mistake. It's ninety-three thousand dollars and it's my fault and I'm resigning.*
+
+I'd thought about what they would do. I'd thought about it all day at work. I'd figured that Ray'd yell. I'd figured there'd be a lot of people who just got up. I'd packed a bag. I don't know where I thought that I was going to go.
+
+It was quiet. It was Mr. Voss who said something. He'd got his arms folded. He said *you find that yourself?*
+
+I said yes.
+
+*And you came down here and told us.*
+
+I said yes.
+
+He looked around. He said *I've had nine landlords. I've had a wife and two bosses. I never had anybody come and tell me that they got the number wrong when it wasn't in* my *favor.* He'd got a very odd look. He said *I move that he doesn't get to resign.*
+
+*Seconded:* I couldn't see who. I'd got something in my eyes.
+
+*Vote:* Unanimous. I tried to vote against it. It was ruled out of order.
+
+**2. How we got the ninety-three**
+
+I'm going to put down all of it because somebody's going to want to know how it's done and it wasn't any one thing.
+
+$20000. It was Whitney Garnet. She'd quit. She said that it was her grandpa's. She said he'd have wanted to know that the sinks were all right.
+
+$18000. Curtis's union. He'd gone and stood up at a meeting. He said that he can drive a bus full of strangers for thirty years but it scared him half to death.
+
+$9400. Mr. Ortega's niece's quinceañera. She's fourteen. She said that she'd rather have her uncle have a house.
+
+$11000. The courthouse. It was more fives.
+
+$6000. Mr. Voss sold his truck. He said that he never liked it.
+
+$14000. It was a teacher in Copenhagen. She's in the pension. Somebody'd told her what a yellow dot was.
+
+$212. We had another bake sale.
+
+$14388. I don't know. It was in the slot under my door on the night of the twenty-ninth. It was in a paper bag. There were hundreds and there were ones. There was a note and it was in pencil and all that it said was *4C. I'm not coming to any meetings. Leave me alone. Merry Christmas.*
+
+There's a red sign on 4C. We've left it alone.
+
+**3. The signing**
+
+There's a table and it's got a glass top. There was a man there with a stack of paper about as thick as a phone book. He said *who's signing for the buyer?*
+
+Mrs. Osei said *we are.*
+
+He said *I only need the one.*
+
+She said *I know.*
+
+It took four hours. He'd never seen it done like that. There are thirty-five names. We stood in a line. There was Mrs. Hart and she had her good hat on. There was Mr. Reyes. He took the pen and he looked at it. He said *I'm 1C.* He wrote it very slowly. There was Joan. There was Mr. Wirth in his coat and it was the farthest that he'd been from his door since 2016. Curtis had him by the arm. There was Tina with the baby on her hip and she'd put the pen in the baby's hand and she held on to it. It's a kind of a loop.
+
+Ray was in back of me. He was looking at the paper. He's a big man and he was having some trouble. *It says owner* said Ray.
+
+*It says trustee* I said. *It means that nobody can ever sell it. It means that you can't sell it and I can't. We've only got the use of it.*
+
+*So who's it belong to?*
+
+I had to think about how to put it. I've read the thing nine times.
+
+*Whoever's next* I said.
+
+**4. The keys**
+
+They gave us a ring. It's got a tag on it and it says *GH4 / YEL.*
+
+We walked back. It was snowing. It's eleven blocks. We went right down the middle of Fifth and there were people coming out of the stores to look. I don't know what they thought it was. It was thirty-five people in a line and there was a man singing and there was a lady in a hat with a ring of keys held up over her head.
+
+We got to the steps. It looks just the same. It's a big ugly brick thing. It used to be offices. There's a plaque and it says *GARNET BUILDING 1924* and one of the screws is out.
+
+Nobody wanted to go in first. We all stood there.
+
+*Well somebody's got to* said Mrs. Hart.
+
+And 3B opened up the window. She's the one who said that she didn't want any. She'd said it through the door eleven months ago. We'd put the mark by it and nobody'd ever knocked again. She'd got a gray sweater on. She was leaning out with the snow coming down on her hair. She was looking at all of us standing down there in the street.
+
+*Did you get it?* she yelled.
+
+*Yes!* yelled about thirty people.
+
+She looked around back of her like there was somebody else in the room. She looked at us again.
+
+*Is there any of that soup?* said 3B.
+
+**Adjourned:** 4:15 p.m.
+
+*Respectfully submitted*
+*Eli Falk (3F). Resident.*
+
+*Note to self: I used to put down "apartment." I'd put "my address is." I was doing my name on that paper and I got to the line where it says it. It says* Home. *I've filled in about four hundred of those.*
+
+*I had to ask the man for another pen. I'd gone right through.*
+
+---
+
+[Chapter seven: Three hundred and ninety thousand dollars](chapter-07-three-hundred-and-ninety-thousand-dollars.md) · [Chapter nine: Old business](chapter-09-old-business.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-09-old-business.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-09-old-business.md
+================================================================================
+
+# Chapter nine: Old business
+
+**MINUTES**
+**Date:** January 6 2029
+**Place:** The big room. We took out a wall. Mr. Voss says that it was not a bearing wall.
+**Called to order:** 7:00. It's Tina's week for the shoe.
+**Secretary:** E. Falk
+**Treasurer:** Joan. (I gave it up. She's better.)
+
+**Present:** 41 residents. 3 cats. 1 visitor from Dayton who'd like to know how we did it.
+
+---
+
+**1. For the visitor**
+
+She's got a notebook. She said that they've got a building and a paper under the door. She said *what's the secret?*
+
+There was some discussion. I'll put down what people said.
+
+*Curtis:* You've got to say good night to the door even if nobody says it back.
+*Mrs. Osei:* Read the law. Then find out what everyone did before.
+*Mr. Voss:* Have somebody who knows boilers.
+*Tina:* Fight about it on the day it happens.
+*Joan:* Let people sit on the end.
+*Ray:* It's a year and four months. He said *don't let anybody be the soup lady.*
+*Mr. Reyes:* Knock.
+*4C:* (By note.) *Leave me alone.*
+*Dave:* Label the onions.
+*Me:* I said to show your work. If you get it wrong then say so before breakfast.
+
+She wrote it all down. She said *but was there a moment? Was there a thing where you knew?*
+
+Nobody could think of one. I went back up afterwards and I looked through all of these. I've got them in a binder. It's four hundred and eleven pages. I looked for where it was. I'd say that it's probably page two. It's where Ray says that he'd have liked the rice.
+
+**2. Things that still aren't fixed**
+
+She ought to have this too.
+
+(a) The boiler.
+(b) We put somebody out. It was in October. He'd hit his girlfriend. It was the worst night that we've ever had. She got to say and she said that he goes. We'd made it a rule that nobody goes with no place to go so it was Curtis and Ray and Mr. Voss who took him. They found him a room and they paid for a month. Ray goes and sees him on Tuesdays. There were four people who thought that we shouldn't have helped him at all and there were two who thought that we shouldn't have put him out. We had it on the agenda for six weeks. I don't know if we did it right. She's still here. She sleeps.
+(c) Dave and Mr. Ortega aren't speaking. It's about a chair.
+(d) We've got a list. There are two hundred and nineteen people on it. They'd all like to come and live here. We've got none open. I read the names out loud once a month because Mrs. Osei says that we've got to hear them. That building on Garnet's for sale. It's a yellow dot.
+
+**3. Motion**
+
+*Moved (Joan):* That we go and look at the one on Garnet.
+
+There was a groan. I'd like that in the record. It was a very tired groan.
+
+*Seconded:* The groan. *Passed.*
+
+**4. Mrs. Hart**
+
+I've been putting this one off. It's the only item that I've got left.
+
+She died on the eleventh of December. She was eighty-three. It was in 2C. It was her own bed.
+
+It wasn't the smell. I've got to put that down because it's what she'd worried about. She'd told us in the fall that it was coming. She'd said it at supper. She said *pass the butter. It's my heart. I'd say Christmas.* And there was a grid. I didn't make it. I came down in the morning and somebody'd already done it and it was in three colors. There was somebody there every hour for five weeks. She said that she couldn't get a minute's peace. She'd got a sign and she'd turned it to red about four times and we all sat out in the hall.
+
+It was my watch. It was two to four. I'd never done that before. I didn't know what you're supposed to do. I'd got a book of crosswords.
+
+She opened up her eyes. She said *who've I got?*
+
+I said *it's Eli.*
+
+She said *are you eating?*
+
+I said yes ma'am. I said that I'd had two helpings.
+
+She'd got ahold of my finger. She was listening to something. She'd got her eyes on the ceiling. You could hear it. It was Ray up there. It was three o'clock in the morning and he was walking. *Creak. Creak. Creak.* He wasn't worried about anything. He'd got the new baby from 4E. She's got colic.
+
+*I used to think that'd drive me out of my mind* said Mrs. Hart.
+
+She had a look on her face like you'd have if you were listening to the rain.
+
+I counted. I got to nineteen.
+
+I didn't get up right away. I'd thought that I'd be scared. I sat there with her hand and I could hear about nine people.
+
+**5. In her papers**
+
+There wasn't much. She'd left everybody a bowl. She'd left me the pot. It's got a dent.
+
+There was a cookbook. She'd wrote in the back of it. I don't know when it was from. There's a ring on it from a cup. It said *I wonder if it ever gets any better.*
+
+She'd crossed out the *wonder.* It was in a different pen. She'd put something over the top of it. It was kind of shaky.
+
+*I made some soup and found out* it said.
+
+I put it back in the pantry. I thought that somebody'd come across it.
+
+**6. New business**
+
+There was a paper under my door on Monday. It wasn't that kind. It was from 4B. She's two and a half. Ray'd held the crayon.
+
+It's an invitation. It's for her doll's birthday. It says *EVRYBODY.*
+
+*Moved:* That we go.
+
+**Adjourned:** We've got to move some chairs.
+
+*Respectfully submitted*
+*Eli Falk*
+*3F*
+*Home*
+
+---
+
+*The end.*
+
+[Chapter eight: The thirty-first of December](chapter-08-the-thirty-first-of-december.md) · [Back to the front of the book](README.md)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/please-stay-on-the-line/README.md

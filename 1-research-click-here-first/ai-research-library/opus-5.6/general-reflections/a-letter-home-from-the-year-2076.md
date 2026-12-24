@@ -10,11 +10,11 @@ It came in under the door. It hasn't got a stamp. The paper's kind of funny.
 
 Dear Grandma
 
-You won't have me for a while yet. My mom isn't even born. But you wrote a thing one time in the back of a cookbook and I found it when I was cleaning out the pantry. It said *I wonder if it ever gets any better.* It had a ring on it from a cup.
+You don't know me. You're not my real grandma. Everybody around here just calls you that. *Grandma Hart.* There's a picture of you in the hall and you've got a ladle. My mom's about five months old where you are. She's up on four and she sleeps in a bathtub. But you wrote a thing one time in the back of a cookbook and I found it when I was cleaning out the pantry. It said *I wonder if it ever gets any better.* It had a ring on it from a cup.
 
 I thought somebody ought to write you back.
 
-I'm Josie. I'm sixteen. I've got your nose. Sorry. I'm not mad about it.
+I'm Josie. I'm sixteen. I've got your pot. It's got a dent.
 
 You're going to want to know about the flying cars. There aren't any. I looked it up and you guys were really into that. We've got a bus and it comes.
 
@@ -22,7 +22,7 @@ I'll just tell you about today because it's what I've got.
 
 ---
 
-I woke up at eight. It was too cold to get up so I lay there and I listened. You can hear about nine people from my bed. There's my dad and there's Mrs. Osei doing her exercises. There's the twins. There's somebody frying something. We're on the second floor of a big old place on Birch. There are twenty-six of us. It was offices when you were around. They had a plaque. We use it for a cutting board.
+I woke up at eight. It was too cold to get up so I lay there and I listened. You can hear about nine people from my bed. There's my dad and there's Mrs. Osei doing her exercises. There's the twins. There's somebody frying something. We're on the second floor of a big old place on Birch. There are about sixty of us. It was offices before you ever got there. There was a plaque. We use it for a cutting board.
 
 You'd ask what's the rent. I had to ask Mr. Falk about that because he's old and he remembers. He tried to explain it to me. He said there'd be a guy. He said that you'd live in a place for thirty years and it was still the *guy's.* And if you got sick then the guy could put you out in the street. I said like for a joke? He said no hon. I said did people *know?*
 
@@ -64,13 +64,13 @@ I looked at that picture for a really long time. I was looking for you. I though
 
 So here's what I want to know. What did you *do?*
 
-Because it doesn't say. The book's got it like there was this one thing and then there was this other thing. It's got some dates. It's got a couple of names of people who gave a speech. But I asked my mom and she said that isn't how it went. She said that *you* told her. She said it was a lot of people and nobody knew that they were doing it. She said there was a lady who put an extra chair out. There was a guy on a loading dock who wouldn't lock the dumpster. There were some people in a building who got a paper under the door and they all came out in the hall in their socks.
+Because it doesn't say. The book's got it like there was this one thing and then there was this other thing. It's got some dates. It's got a couple of names of people who gave a speech. But I asked my mom and she said that isn't how it went. She got it from Ray. She said it was a lot of people and nobody knew that they were doing it. She said there was a lady who put an extra chair out. There was a guy on a loading dock who wouldn't lock the dumpster. There were some people in a building who got a paper under the door and they all came out in the hall in their socks.
 
 She said there was somebody who knocked on a wall.
 
 She said that it was so slow that you'd have thought it wasn't doing anything. You guys all thought that it was getting *worse.* You'd sit there at night with your cup. And it was going on underneath the whole time like water. And there was one winter when it kind of came up.
 
-I don't know what all you did. You never told her. You just said *oh I made some soup.*
+I don't know what all you did. Ray asked you once. You just said *oh I made some soup.*
 
 ---
 
@@ -113,3 +113,4 @@ She looks over at the stove. She's got an onion. She's got some rice.
 ## Where the facts are from:
 
 - I made it up. I don't know what 2076's going to be like and nobody else does either. It's true right now that somewhere around a third of the food in the United States doesn't get eaten and that there are kids here who don't get enough and I know that and I didn't look it up.
+- If you'd like to know what she did with the onion then it's in [Minutes of the People on Birch Street](../novels/minutes-of-the-people-on-birch-street/README.md).

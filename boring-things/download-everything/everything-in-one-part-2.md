@@ -1,11 +1,19 @@
 # Everything in one file part 2 of 4
 
-This part joins 918 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 926 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- 1-research-click-here-first/mobius-strip-picture-of-physics/packing-test.md
+- 1-research-click-here-first/mobius-strip-picture-of-physics/powers-finding.md
+- 1-research-click-here-first/mobius-strip-picture-of-physics/ratio-locked-reality.md
+- 1-research-click-here-first/mobius-strip-picture-of-physics/shadow-finding.md
+- 1-research-click-here-first/mobius-strip-picture-of-physics/short-descriptions.md
+- 1-research-click-here-first/mobius-strip-picture-of-physics/smallest-size-finding.md
+- 1-research-click-here-first/mobius-strip-picture-of-physics/spin-rate-finding.md
+- 1-research-click-here-first/mobius-strip-picture-of-physics/stirring-finding.md
 - 1-research-click-here-first/mobius-strip-picture-of-physics/string-theory-reflection.md
 - 1-research-click-here-first/mobius-strip-picture-of-physics/three-dimensions-check.md
 - 1-research-click-here-first/mobius-strip-picture-of-physics/twist-joining-finding.md
@@ -924,6 +932,687 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: 1-research-click-here-first/mobius-strip-picture-of-physics/packing-test.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/packing-test.md
+
+# Packing test: how much room do Mobius strips need compared with flat strips and plain loops?
+
+> **About this page:** An AI chatbot (Claude) ran these computer tests and wrote this page on 14 November 2026. No other person has rerun the tests which means every number on this page is unconfirmed.
+
+## The prediction being tested
+
+The author of this repository predicted that Mobius strips are fluffy which means that a pile of Mobius strips needs more room than a pile of flat strips. The reason offered was that the half twist makes a Mobius strip bump into neighbors more readily. The prediction matters for the ribbon picture in this folder because flat pieces of space turning into twisted loops could then need more room.
+
+## The six shapes
+
+Every shape was made from the same strip which means the same length and the same width and the same thickness. Every shape was rigid so no shape could bend or be pressed flat.
+
+- A straight flat strip.
+- A flat ring like a washer.
+- An untwisted loop that looks like an open-ended cylinder.
+- A Mobius strip which is a loop with one half twist.
+- A loop with two half twists.
+- A loop with three half twists.
+
+The strip was about 6.3 units long and 0.5 units wide. The loops were about 2.5 units across.
+
+## Main test: pour and shake in a big bin
+
+The author of this repository pointed out that the first bins were so small that pieces kept getting stuck on the walls. So the test was rerun in a bin 11 units wide which has four times the room of the largest earlier bin. Each run held roughly 850 to 1250 pieces. The packing was measured in the middle of the pile away from the walls and the floor and the top. The numbers are strips per unit of space so a larger number means tighter packing.
+
+- Straight flat strip: 1.59. A time limit stopped the run before the pile was jostled so the true number could be a little higher.
+- Untwisted loop like an open-ended cylinder: 0.945
+- Mobius strip which has one half twist: 0.940
+- Loop with two half twists: 0.900
+- Loop with three half twists: 0.792
+- Loop with four half twists: 0.766
+- Loop with five half twists: 0.696
+- Loop with six half twists: 0.674
+
+Mixes with equal numbers of two shapes poured together:
+
+- Mobius strips mixed with untwisted loops: 0.946
+- Mobius strips mixed with straight flat strips: 1.10. The middle of that pile held about 70 percent straight strips and 30 percent Mobius strips because the two shapes did not stay evenly mixed.
+
+## An equation for the loops and how the equation did when tested
+
+The first draft equation was fitted to the loops with zero to three half twists. The draft said that the space per strip grows with the cube of the number of half twists. The draft predicted 0.66 for four half twists and the measured value was 0.766. So the first draft failed the test.
+
+The second equation was fitted to the loops with zero to four half twists:
+
+space per strip = 1.02 + 0.07 x (number of half twists)
+
+The packing number is 1 divided by the space per strip. The second equation was then tested on two new runs.
+
+- Five half twists: the equation predicted 0.73 and the measured value was 0.696.
+- Six half twists: the equation predicted 0.70 and the measured value was 0.674.
+
+So the second equation landed within about 5 percent on both new runs and predicted slightly tighter packing than was measured. A fit to all seven loops gives space per strip = 1.01 + 0.08 x (number of half twists). So each half twist costs roughly 8 percent more room per strip. The fit is loosest at the start because the first half twist cost almost nothing.
+
+A rule for mixes was also tested. The rule says that the space taken by a mix is the sum of the space each shape takes alone. The rule predicted 0.943 for Mobius strips mixed with untwisted loops and the measured value was 0.946. The rule predicted 1.32 for Mobius strips mixed with straight strips and the measured value was 1.10. So the rule held for two kinds of loop and failed for loops mixed with flat strips.
+
+## Five sizes of one shape in the same bin
+
+This test asks how well a shape lives beside larger and smaller copies of the same shape. Five sizes of one shape were poured into the big bin in equal numbers. The sizes were 0.6 and 0.8 and 1.0 and 1.2 and 1.4 times the usual size and every measurement of a piece including the thickness was scaled together. The result is compared with the room the same pieces would need if each size were kept in a separate pile.
+
+- Untwisted loops in five sizes: about 1 percent tighter than separate piles.
+- Mobius strips in five sizes: about 6 percent tighter than separate piles.
+- Straight flat strips in five sizes: about 6 percent tighter than separate piles.
+
+So mixing sizes helped a little for every shape because small pieces can settle into gaps between large pieces. The gain for the untwisted loop is small enough to be chance. The Mobius strip and the straight strip gained about the same amount.
+
+The sizes also sorted by height. The smallest pieces ended up lowest in the pile and the largest pieces ended up highest for all three shapes. That sorting happens in many shaken mixtures because small pieces fall through gaps that large pieces cannot pass.
+
+## Ranking from tightest to fluffiest
+
+The number is the amount of strip per unit of space measured in the middle of the pile in the big bin. Runs with five sizes are counted by the amount of strip material so the numbers can be compared.
+
+1. Flat ring: about 1.9. This number comes from the medium bin because the flat ring was not finished in the big bin.
+2. Straight flat strips in five sizes: 1.68
+3. Straight flat strip in one size: 1.59
+4. Mobius strips mixed with straight flat strips: 1.10
+5. Mobius strips in five sizes: 0.99
+6. Untwisted loops in five sizes: 0.96
+7. Mobius strips mixed with untwisted loops: 0.946
+8. Untwisted loop: 0.945
+9. Mobius strip: 0.940
+10. Loop with two half twists: 0.900
+11. Loop with three half twists: 0.792
+12. Loop with four half twists: 0.766
+13. Loop with five half twists: 0.696
+14. Loop with six half twists: 0.674
+
+Neat stacking by hand beats every shaken pile for flat pieces because straight flat strips stacked like sheets of paper leave no gaps at all.
+
+## Earlier test: pour and shake in small bins where the walls affected the counts
+
+A physics program dropped pieces at random angles into a square bin under gravity. The program jostled the pile and added more pieces until pieces stuck out above the rim. The count is how much strip sat below the rim in units of whole strips.
+
+Small bin (4 units wide):
+
+- Flat ring: about 96 strips.
+- Mobius strip: about 56 strips.
+- Untwisted loop: about 52 strips.
+- Loop with two half twists: about 48 strips.
+- Loop with three half twists: about 47 strips.
+- Straight flat strip: about 12 to 16 strips because the strip is longer than the bin is wide so the strips jammed at steep angles.
+
+Medium bin (6 units wide):
+
+- Flat ring: about 413 strips.
+- Mobius strip: about 188 strips.
+- Untwisted loop: about 176 strips.
+- Loop with two half twists: about 165 strips.
+- Loop with three half twists: about 152 strips.
+- Straight flat strip: about 140 strips. The strip is still slightly longer than the bin is wide so many strips rested at an angle.
+
+Large bin (7 units wide so that a straight strip can lie flat):
+
+- Straight flat strip: about 355 strips.
+- Mobius strip: about 299 strips.
+- Untwisted loop: about 285 strips.
+- Loop with two half twists: about 266 strips.
+- Loop with three half twists: about 251 strips.
+- The flat ring was not run in the large bin because the run needed more computer time than was available.
+
+## Test 2: orderly stacking
+
+A program looked for the smallest step at which identical copies of one shape can be stacked and then measured how close two stacks can stand.
+
+- Flat pieces stack one thickness apart like sheets of paper.
+- Every closed loop needed a step of one full strip width because some part of the ribbon stands edge-on to the stacking direction. The check covered 163 stacking directions.
+- The space per piece in the tightest stacks found was 0.20 for the straight strip and 0.37 for the flat ring and 2.08 for the untwisted loop and 2.26 for two half twists and 2.47 for the Mobius strip and 2.56 for three half twists.
+
+## Test 3: random placement with no gravity
+
+A program placed pieces at random spots and random angles in a box and stopped when no more pieces fit. Between 84 and 92 pieces fit for every shape so the six shapes came out the same within the noise of the test.
+
+## Findings
+
+1. Straight flat strips packed tightest among the shapes finished in the big bin. Straight strips fit about 68 percent more strip per unit of space than any plain loop.
+2. The Mobius strip and the untwisted loop packed the same away from the walls (0.940 and 0.945). So the prediction that a Mobius strip is fluffier than an untwisted loop was not supported. The small edge that the Mobius strip showed in the small bins looks like an effect of the walls.
+3. More twist made loops fluffier in a steady way. Each extra half twist cost roughly 8 percent more room per strip and a loop with six half twists needed about 40 percent more room than an untwisted loop.
+4. So the room needed goes up in two steps. Closing a flat strip into a loop costs the most room. Adding twists beyond the first half twist costs more room again.
+5. Mixing Mobius strips with untwisted loops changed nothing because the mix packed like either shape alone.
+6. Mixing Mobius strips with straight flat strips packed about 17 percent looser than the simple sum rule predicts. Here is a possibility for the cause. Flat strips pack tightly by lying in layers and loops scattered among the strips break up the layers.
+7. The two shapes in that mix did not stay evenly mixed because the middle of the pile ended up with more straight strips than Mobius strips.
+8. The orderly stacking test ranked the Mobius strip as needing about 19 percent more room than the untwisted loop. Neat stacks and shaken piles are different arrangements so the two tests answer different questions.
+
+## Limits of the tests
+
+- Each run in the big bin was done once so a difference of a few percent between two shapes could be chance.
+- The runs with five sizes and the last straight strip run used finer physics steps than the first loop runs which could shift the numbers by a small amount.
+- The two straight strip runs reached a time limit before the piles were jostled.
+- The flat ring and a flat half ring were not finished in the big bin because flat pieces pack so tightly that the runs needed more computer time than was available.
+- Each loop count in the small and medium bins is the mean of two random starts. The counts in the large bin and the flat ring in the medium bin come from one start except for the straight strip which had two starts.
+- One run of the straight strip in the medium bin was thrown out because pieces passed through each other in the physics program.
+- Jostling raised each count by a few percent. A longer or harder shake could settle the piles further.
+- Pieces were rigid. A paper loop can be pressed flat with creases and a pressed loop would pack far tighter.
+- The Mobius shape was the standard textbook shape. A relaxed paper Mobius strip settles into a different shape and could pack differently.
+- The stacks in test 2 are the tightest found and no proof shows that tighter stacks do not exist.
+- A single web search found no published study of packing many Mobius strips together.
+- The link from paper-like shapes to space itself is an idea in this folder and the tests measure paper-like shapes alone.
+
+## How to rerun the tests
+
+The programs sit in the folder named packing-test inside the mobius-strip-calculations folder inside the boring-things folder of this repository. The page named README.md in that folder says what each program does.
+
+
+---
+
+# FILE: 1-research-click-here-first/mobius-strip-picture-of-physics/powers-finding.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/powers-finding.md
+
+# Powers of 2 and powers of 3 inside twisted ribbons
+
+> **About this page:** One AI model (Claude) wrote this page on 1 December 2026 from a back and forth chat with the author of this repository. The author proposed the idea that powers of 2 could act like the flat side of a Mobius strip and powers of 3 like the side that lives in three dimensions and that because the two never meet there could be endless varieties of Mobius strips. The numbers are measurements from the program two_three_strips.py in the folder boring-things/research-program-files/mobius-strip-calculations and the printed results sit beside the program. The knot names and the crossing formula and the quark facts are standard results stated from memory. The links to the ribbon picture are offered as ways of imagining and not as tested physics. No other person has reviewed the page yet.
+
+## Where does the idea hold exactly?
+
+The edge of a twisted band always runs 2 laps along the band while the twisting happens in three-dimensional space. When the number of half twists is a power of 3 the 2 and the 3s never share a factor so the edge always closes as one single strand which gives an endless family of different knots.
+
+## Two ways to read flat against solid
+
+- Squares against cubes: when a shape grows the flat area grows by squares and the solid volume grows by cubes. Those two do meet at every sixth power because 64 = 8 × 8 = 4 × 4 × 4 and 729 = 27 × 27 = 9 × 9 × 9 so a flat sheet and a solid block can match exactly at 64 and 729 and 4096 and so on.
+- Powers of 2 against powers of 3: these never meet because powers of 2 are even and powers of 3 are odd and the program found no shared value up to 2 to the power 200.
+- The two readings cross at 8 and 9: 8 = 2 × 2 × 2 is a solid cube with sides of 2 and 9 = 3 × 3 is a flat square with sides of 3 and the two sit one apart as the only neighboring powers.
+
+## Where does 2 live in a Mobius strip?
+
+- A walker needs 2 laps to return to the start and the edge is twice as long as the centerline.
+- After one lap a strip near one edge lands near the opposite edge so equal lengthwise strips pair up across the middle when the band gets cut. Halves make one loop 2 laps long. Thirds make one Mobius strip 1 lap long linked with one loop 2 laps long. Quarters make two loops 2 laps long and fifths make one Mobius strip plus two loops 2 laps long. An odd count keeps a middle strip that lands back on itself so cutting into thirds keeps a Mobius strip alive while cutting into halves leaves only doubled loops.
+
+## Where does the twisting in space live?
+
+- The edge of a band with n half twists is one piece when n is odd and two pieces when n is even (the program checked n = 1 to 9).
+- The edge winds 2 times along the band and n half turns around the band which makes a torus knot (a knot that lies on the surface of a donut) winding 2 times one way and n times the other. One half twist (the Mobius strip) gives a plain unknotted edge and three half twists give the trefoil which is the same knot as on the page knots-from-cutting.md and nine half twists give a knot with 9 crossings.
+
+## How does never meeting keep one strand?
+
+- A curve drawn on a donut that winds p times around the hole and q times around the tube splits into as many separate loops as the biggest factor that p and q share: 4 and 6 give 2 loops and 6 and 9 give 3 loops.
+- Powers of 2 and powers of 3 never share a factor so every curve winding 2 to the power a times one way and 3 to the power b times the other closes as one single strand (the program checked every pair up to 2 to the power 8 and 3 to the power 6). The fewest crossings run 3 for 2 and 3 (the trefoil) and 8 for 4 and 3 and 9 for 2 and 9 and 16 for 8 and 3 and 27 for 4 and 9 and 189 for 8 and 27. Each is a different knot so the family never ends.
+- Sharing a factor splits a curve into separate pieces like the two edges of a two-sided band while never sharing a factor keeps one piece like the single edge of a Mobius strip. So the idea of 2 and 3 never meeting matches what keeps a Mobius strip one-sided: bands with 1 or 3 or 9 or 27 or 81 half twists all stay one-sided with one edge that grows more knotted.
+
+## What do the near misses look like as leftovers?
+
+If a ribbon world needed a 2-fold closing rule and a 3-fold closing rule at the same time the ribbon could never close exactly. The best near closings leave leftovers of 1.0535 (2 to the power 8 against 3 to the power 5) and then 0.98654 and 1.0115 and 0.99791 and 1.00102 (2 to the power 485 against 3 to the power 306). Each closer fit needs a much longer ribbon which gives an endless ladder of nearly closed varieties. This part is the chatbot's speculation for the ribbon picture and not tested physics.
+
+## Do real particles carry both 2s and 3s?
+
+Electrons and protons need two full turns to return to the starting state which is the 2 side. Quarks carry electric charges in thirds (+2/3 and −1/3) and one of 3 color charges and a proton is built from 3 quarks with charges adding to 2/3 + 2/3 − 1/3 = 1. Whether the ribbon picture explains the halves and the thirds together is open and the family of edge knots is one concrete place to look.
+
+
+---
+
+# FILE: 1-research-click-here-first/mobius-strip-picture-of-physics/ratio-locked-reality.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/ratio-locked-reality.md
+
+# Ratio-Locked Reality, Symbolic Computation & The Limits of Base-10
+
+## 1. The Firm-Axle Axiom: Outlawing Zero and Infinity
+If a physical system is governed by an unbroken fixed ratio:
+
+$$\frac{L}{W} = k$$
+
+then both extremes of the number line turn mathematically illegal:
+* **Zero is outlawed:** Setting $L = 0$ and $W = 0$ produces $\frac{0}{0}$, which is undefined and breaks the rule. In calculus, the limit $\lim_{x \to 0} \frac{y}{x} = k$ leaves a literal hole (removable discontinuity) right at $x = 0$.
+* **Infinity is outlawed:** Stretching to $\frac{\infty}{\infty}$ is equally indeterminate. Like a mechanical gear ratio on a firm axle, both gears must have real, finite, countable teeth—zero teeth or infinite teeth snap the axle.
+
+### Physics Parallels (UV- and IR-Finiteness)
+Because a pure ratio is scale-invariant, forbidding literal zero does not stop variables from shrinking arbitrarily close to zero. Physics eliminates singularities completely by pairing a **relational lock** with a **firm minimum floor**:
+* **Heisenberg Uncertainty:** $\Delta x \cdot \Delta p \ge \frac{\hbar}{2}$ locks the product above zero, preventing electrons from spiraling into the atomic nucleus at $r = 0$.
+* **Special Relativity:** The Lorentz factor $\gamma = \frac{1}{\sqrt{1 - \frac{v^2}{c^2}}}$ prevents massive objects from reaching $v = c$ and dividing by zero.
+* **Planck Length Floor:** Combining $c$, $\hbar$, and $G$ yields $\ell_P = \sqrt{\frac{\hbar G}{c^3}} \approx 1.616 \times 10^{-35}\text{ m}$. Trying to measure anything smaller packs enough energy into that space to form a microscopic black hole, slamming an event horizon shut.
+* **Born-Infeld Electrodynamics:** Caps maximum electric field strength to smooth out the infinite self-energy of a point-charge electron.
+
+---
+
+## 2. The Asymmetrical Bound: $(\sqrt{3}, \infty)$
+For a smooth, non-self-intersecting paper Möbius strip, mathematician Richard Schwartz proved in 2023 that the length-to-width ratio must strictly satisfy:
+
+$$\frac{L}{W} \in (\sqrt{3}, \infty)$$
+
+This creates an asymmetrical cosmic rule set:
+* **Firm Survival Floor:** Drop to $\sqrt{3}$ and the strip collapses flat; go below it and the geometry tears. The universe can never shrink to zero or erase itself.
+* **Unbounded Expansion (Potential vs. Actual Infinity):** There is no upper ceiling. The strip can stretch forever—matching an eternally expanding universe—while still banning *actual* infinity, because at every real moment in time the ratio must remain a finite, writable fraction.
+
+---
+
+## 3. Discrete Gear Teeth vs. The Cosmic Troll of $\sqrt{3}$
+* **The Discrete View:** If $L$ and $W$ are built out of finite, indivisible units (like Planck-length ticks), then $\frac{L}{W}$ is guaranteed to be a rational number. Irrational numbers turn into useful approximations rather than physical objects, and imaginary numbers serve only as bookkeeping for 2D rotations (echoing physicist Nicolas Gisin's argument against infinite-precision real numbers in nature).
+* **The Exact-Rule View:** Conversely, if the true underlying law of nature is strictly $\frac{L}{W} = \sqrt{3}$, then **every decimal representation of it is wrong**. Base-10 is a lossy, low-pixel display driver built around human fingers. Chasing $\sqrt{3}$ with decimals chops off an infinite tail of precision, whereas the algebraic rule $L^2 = 3W^2$ is tiny, exact, and lossless.
+* **No Perfect Base:** Even an infinite integer base cannot terminate irrational numbers, and switching to an irrational base (like base-$\sqrt{3}$) breaks ordinary whole numbers into infinite strings.
+
+---
+
+## 4. Staying in Symbols: Why Mid-Calculation Decimals Lie
+The only way to preserve 100% precision is **lazy evaluation**—keeping math strictly symbolic and only rendering to base-10 at the very last step. Converting to decimals in the middle breaks hidden cancellations and creates illusions:
+
+1. **Nested Radical Collapse:** Evaluating $\sqrt{2 + \sqrt{3}} - \sqrt{2 - \sqrt{3}}$ with decimals gives a messy approximation ($\approx 1.4141$). Squaring it symbolically cancels the $\sqrt{3}$ terms and reveals the exact value: $\sqrt{2}$.
+2. **The Golden Ratio Illusion:** Plugging $\phi \approx 1.618$ into $\phi^{12} + \phi^{-12}$ yields roughly $321.92$. Staying symbolic cancels every $\sqrt{5}$ term, revealing the exact integer **$322$**.
+3. **Catastrophic Cancellation:** In $\sqrt{10^{16} + 1} - 10^8$, standard 64-bit floating-point math rounds $10^{16} + 1$ down to $10^{16}$ and outputs **$0$**, erasing the entire signal. Multiplying symbolically by the conjugate yields $\frac{1}{\sqrt{10^{16} + 1} + 10^8} \approx 5 \times 10^{-9}$.
+4. **The Reverse Lie (Ramanujan's Constant):** A 12-digit calculator renders $e^{\pi\sqrt{163}}$ as the exact integer $262537412640768744$, hiding the fact that it is transcendental and misses the integer by roughly $7.5 \times 10^{-13}$.
+
+---
+
+## 5. Collapsing Decimal Operations to Minimize Error
+Every floating-point operation injects rounding dust. Numerical analysis and automated AI rewriters restructure equations to touch decimals as few times as possible:
+
+* **Horner's Method:** Rewriting $ax^4 + bx^3 + cx^2 + dx + e$ as $(((ax + b)x + c)x + d)x + e$ drops the calculation from 10 multiplications down to **4**, cutting out 6 rounding steps.
+* **Delaying Division:** Combining $\frac{a}{b} + \frac{c}{d} + \frac{e}{f}$ into $\frac{adf + cbf + ebd}{bdf}$ replaces three separate division rounding errors with **one** at the very end.
+* **Fused Multiply-Add (FMA):** Hardware-level CPU/GPU instructions compute $a \cdot b + c$ with a single final rounding step instead of two.
+* **Automated & AI Rewriters:** Tools like **Herbie**—and modern AI models paired with symbolic verifiers—automatically search through algebraically equivalent forms of a formula to cancel unstable terms and minimize decimal rounding error.
+
+
+---
+
+# FILE: 1-research-click-here-first/mobius-strip-picture-of-physics/shadow-finding.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/shadow-finding.md
+
+# Shadow test: how many different shadows does a Mobius strip cast compared with a circle and a square and a cube?
+
+> **About this page:** An AI chatbot (Claude) ran these computer tests and wrote this page on 25 November 2026. No other person has rerun the tests which means every number on this page is unconfirmed.
+
+## The question being tested
+
+The author of this repository noticed that a Mobius strip seems to cast far more different shadows than a sphere or a cube because a Mobius strip can be turned and tilted into many poses that each look new. The author asked for a comparison of a flat circle and a flat square and a Mobius strip and later asked what happens when each shape is made wavy and what shape the light takes when light shines through the opening in the middle of a Mobius strip.
+
+## How the test worked
+
+A program shone straight light like sunlight on each shape from 2000 directions spread evenly around the shape and drew the shadow for each direction. Every shadow was scaled to the same size. Two shadows counted as the same shadow when one could be turned or mirror flipped to cover the other with a miss of 25 parts in 100 or less. The program then picked shadows one at a time and each pick was the shadow least like every shadow already picked. The count for a shape is the number of picks made before no remaining shadow missed by more than 25 parts in 100.
+
+## Result 1: the Mobius strip cast the most different shadows
+
+| Shape | Different shadows |
+|---|---|
+| Sphere | 1 |
+| Cube | 2 |
+| Lumpy rock with no dents | 5 |
+| Flat circle | 9 |
+| Untwisted loop | 11 |
+| Flat square | 26 |
+| Mobius strip | 37 |
+
+The ranking stayed the same at a stricter setting of 15 parts in 100 and at a looser setting of 35 parts in 100. The Mobius strip count barely moved when the number of light directions was cut in half because the count was 36 with 1000 directions and 37 with 2000 directions.
+
+The cube scored low because every shadow of a cube is a fat block or a fat six-sided shape. The flat square scored high because a tilted square makes long thin slanted shapes that look very different from a square.
+
+![Every different shadow of the Mobius strip](shadow-all-mobius.png)
+
+![Every different shadow of the other shapes](shadow-others.png)
+
+## Result 2: every shadow of a flat shape is one shadow stretched
+
+Every shadow of a flat circle is an oval and every shadow of a flat square is a slanted four-sided shape. Mathematics guarantees both facts because straight light turns a flat shape into a stretched and slanted copy of the same flat shape. A second count therefore stretched every shadow to an even spread before comparing so that stretched copies of one shadow count as one shadow.
+
+| Shape | Different shadows after stretching is removed |
+|---|---|
+| Sphere | 1 |
+| Flat circle | 1 |
+| Flat square | 1 |
+| Cube | 2 |
+| Lumpy rock with no dents | 3 |
+| Untwisted loop | 16 |
+| Mobius strip | 37 |
+
+The Mobius strip kept all 37 shadows because the shadows of a Mobius strip differ in kind and are not stretched copies of one shadow. Some shadows are a thick ring with a round opening and some are a lopsided teardrop with a slit and some are a solid wedge with no opening.
+
+## Result 3: openings and dents
+
+No shadow of the sphere or the flat circle or the flat square or the cube or the lumpy rock had an opening or a dent. Mathematics guarantees the result because a shape with no dents can never cast a dented shadow. About 73 out of 100 shadows of the Mobius strip had an opening and about 61 out of 100 had a dent. About 61 out of 100 shadows of the untwisted loop had an opening and about 50 out of 100 had a dent.
+
+## Result 4: reshaping a flat shape adds no shadows and reshaping a Mobius strip adds many
+
+A pool of 2000 shadows was split between a shape and reshaped copies of the shape.
+
+- A flat circle pooled with a stretched flat circle gave 9 different shadows which is the same as the flat circle alone.
+- A flat square pooled with a stretched flat square gave 26 different shadows which is the same as the flat square alone.
+- An untwisted loop pooled with a stretched loop and a wider loop and a narrower loop gave 39 different shadows where the loop alone gave 11.
+- A Mobius strip pooled with a stretched Mobius strip and a wider Mobius strip and a narrower Mobius strip gave 113 different shadows where the Mobius strip alone gave 37.
+
+A watcher therefore cannot tell a stretched flat circle from a tilted flat circle by shadow while the shadow of a Mobius strip reports changes in the strip itself.
+
+## Result 5: waves helped thin shapes and barely changed the Mobius strip
+
+Each shape was given waves about 15 parts in 100 as tall as the shape is wide.
+
+| Shape | Before waves | After waves | Before with stretching removed | After with stretching removed |
+|---|---|---|---|---|
+| Sphere | 1 | 1 | 1 | 1 |
+| Cube | 2 | 1 | 2 | 1 |
+| Flat circle given a wavy rim like a flower | 9 | 12 | 1 | 1 |
+| Flat circle rippled up and down like a potato chip | 9 | 17 | 1 | 5 |
+| Untwisted loop | 11 | 24 | 16 | 35 |
+| Mobius strip | 37 | 38 | 37 | 29 |
+
+- Waves on a fat shape hid inside the shadow because the shadow of a sphere or a cube is mostly filled area. A much stricter setting of 8 parts in 100 did see the waves on the sphere because the count went from 1 to 7 there.
+- A flat circle with a wavy rim is still flat so the count with stretching removed stayed at 1.
+- Rippling the circle up and down gave the circle depth and the count with stretching removed rose from 1 to 5.
+- The untwisted loop gained the most. A smooth loop looks the same when turned around the middle and five waves broke that sameness.
+- The Mobius strip gained almost nothing. One possible reason is that the half twist had already removed nearly all of the sameness so the waves had little left to break.
+
+The wavy loop passed the wavy Mobius strip on the count with stretching removed. The shadow count could therefore track how little sameness a shape has from different sides more than the count tracks the half twist itself.
+
+![The most different shadows of each wavy shape](shadow-wavy.png)
+
+## Result 6: light through the middle of a Mobius strip
+
+Straight light was shone through the opening in the middle of the Mobius strip and the lit patch on the wall was traced while the strip tilted away from face-on in twelve directions.
+
+- Face-on the lit patch was a slightly egg-shaped round patch that sat off center because one side of the strip lies flat and covers more of the middle than the side that stands on edge.
+- Tilting the strip end over end shrank the lit patch steadily. The patch kept 89 parts in 100 of the face-on area at a tilt of 20 degrees and 62 parts at 40 degrees and 27 parts at 60 degrees and 9 parts at 70 degrees. The patch turned from an egg into a slanted leaf shape with one flat side and then into a thin sliver.
+- Tilting the strip sideways one way made the lit patch grow first. The patch reached 112 parts in 100 of the face-on area at a tilt of 20 degrees and stayed round up to 40 degrees and then turned into a teardrop with one point.
+- Tilting the strip sideways the other way shrank the lit patch at once. The patch kept 76 parts in 100 at a tilt of 20 degrees and turned into a lemon shape with two points.
+- The lit patch closed completely at a tilt between 70 degrees and 80 degrees and the closing tilt depended on the direction of the tilt.
+- The lit patch never had a dent in any of the tested poses because the patch filled 98 parts in 100 or more of a rubber band stretched around the patch.
+- The lit patch gained a sharp point wherever two different stretches of the edge of the strip crossed each other in the view.
+
+An untwisted loop would give the same lit patch for every direction of tilt because an untwisted loop looks the same when turned around the middle. The lit patch of the Mobius strip depended on the direction of the tilt which means the lit patch alone tells a watcher which way the strip is leaning.
+
+![Light through the middle of a Mobius strip as the strip tilts](shadow-light-hole.png)
+
+## Result 7: reading the pose of the strip back from the light
+
+A reverse test took each picture and searched 1200 poses of the Mobius strip for every pose that makes the same picture within a miss of 5 parts in 100. The size and the proportions and the handedness of the strip were treated as known ahead of time.
+
+| Picture used | Poses pinned to within 15 degrees | Poses with a look-alike pose more than 30 degrees away |
+|---|---|---|
+| Lit patch through the middle alone | 37 out of 100 | 53 out of 100 |
+| Whole shadow | 98 out of 100 | 0 out of 100 |
+
+- The lit patch alone is a weak clue because the lit patch is a plain oval or leaf or lemon with no dents and many different poses make nearly the same plain oval.
+- The whole shadow is a strong clue because the outer outline carries the dents and the bulges and the off-center placing of the opening.
+- A blurrier match rule with a miss of 10 parts in 100 dropped the whole shadow from 98 poses pinned down to 56 poses pinned so a fuzzy shadow loses much of the advantage.
+
+The handedness of the half twist cannot be read from one shadow. A left-handed strip turned into the right pose casts exactly the same shadow as a right-handed strip because a shadow flattens everything along the direction of the light. Flipping the strip front to back along the light changes nothing on the wall while the flip turns a right-handed twist into a left-handed twist. The program checked twelve poses and the two shadows overlapped by 9999 parts in 10000 in every checked pose.
+
+One shadow therefore tells a watcher where each part of the strip sits across the wall which means left and right and up and down. One shadow does not tell the watcher which part of the strip is nearer to the light because the mirror-image strip with near and far swapped casts the same shadow. A second shadow from a different known direction settles the handedness because the two mirror candidates stop agreeing once the light moves. Watching the shadow change while the strip turns in a known direction settles the handedness the same way.
+
+## What the results could mean for the ribbon picture
+
+A count of different shadows is a count of messages because a shape with 37 different shadows can tell a watcher which of 37 poses the shape is in from one shadow. A sphere can tell the watcher nothing because every pose gives the same disk. Shapes with many different shadows could therefore have more capacity for carrying information to the surroundings which fits the parts of the main document that compare ribbon structures with proteins because a protein needs a lopsided shape with pockets to tell one partner from another.
+
+Two cautions apply to the idea. A crumpled wad of paper would likely beat the Mobius strip on shadow count and a crumpled wad carries nothing useful so the count measures how many states can be told apart and does not measure whether the states are orderly. The count also measures one frozen shape seen from outside and does not measure what a strip could store inside such as a number of twists or a kind of knot.
+
+One prediction could fail. A knotted band should score above the Mobius strip and a random crumpled strip should score highest of all if shadow count tracks lack of sameness. A knotted band scoring below the plain Mobius strip would be evidence against the idea.
+
+## Limits of the tests
+
+- The program compares shadows by how much the dark areas overlap so two very thin rings or two very thin slivers that differ by a hair get counted as different. The counts for the flat circle and the flat square and the untwisted loop are therefore more generous than a person looking at the pictures would give. The count with stretching removed does not have the weakness for flat shapes because stretching turns every sliver back into a full shape.
+- The exact counts depend on the setting of 25 parts in 100. Counts a few apart such as 37 and 38 are best read as equal.
+- The Mobius strip was the standard smooth textbook shape with a width of 0.8 against a loop radius of 1. A paper Mobius strip settles into a different shape and could give different counts.
+- The light was straight like sunlight. A lamp close to the shape would enlarge the near parts of the shadow and could change the counts.
+- Each wavy shape was tested at one wave height and one number of waves.
+- Shadows were drawn on a grid of 48 by 48 squares for comparing and 160 by 160 squares for finding openings and dents.
+- The reverse test used 1200 poses which sit about 6 degrees apart so the reverse test cannot see look-alike poses closer together than about 6 degrees.
+- No search for published studies of shadow counts was made.
+
+## How to rerun the tests
+
+The programs sit in the folder named shadow-test inside the mobius-strip-calculations folder inside the boring-things folder of this repository. The page named README.md in that folder says what each program does.
+
+
+---
+
+# FILE: 1-research-click-here-first/mobius-strip-picture-of-physics/short-descriptions.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/short-descriptions.md
+
+# Short descriptions of the Mobius strip picture of physics: one for any curious reader and one for readers who already know math and physics
+
+> **About this page:** One AI model (Claude) wrote these two descriptions on 10 December 2026 at the request of the author of this repository so the author could explain the Mobius strip idea in a YouTube comment. The first description is for any curious reader and explains why the idea is worth caring about. The second description is for readers who already know math and physics and covers only the deepest physics ideas and the biology ideas. Both describe the main document on the [Mobius strip picture of physics page](README.md) and the findings pages in this folder. Nobody else has rechecked the page yet.
+
+## For any curious reader: why the idea is worth caring about
+
+Most of modern physics is famous for being impossible to picture. Videos tell viewers that an electron has to spin around twice to look the same and that two particles can affect each other across the universe instantly and that most of the universe is invisible matter nobody can find and then the videos admit nobody can imagine any of it. The Mobius strip idea starts from the opposite promise which is that every one of those strange behaviors might have a shape a person can hold in their hands. A Mobius strip is just a strip of paper given one half twist and taped end to end so the strip has only one side and the whole idea asks what happens if space itself is made of strips like that.
+
+The payoff shows up the moment a person makes one. Slide a small paper arrow once around a Mobius strip and the arrow comes back on the opposite face pointing the opposite way and a second lap brings the arrow back to where it started. That simple trick matches the rule that an electron needs two full turns to look the same so a rule physicists call unpicturable becomes something a child can watch happen on a kitchen table. In the same picture an electron could be the twist itself racing around the strip which would explain the fuzzy electron cloud and a left-handed twist and a right-handed twist could cancel the way matter and antimatter cancel. A strip that cannot shrink below a certain size without tearing could explain why electrons never crash into the center of an atom.
+
+The idea matters because one shape tries to explain many mysteries at once instead of needing a separate story for each. Two entangled particles could be the two ends of one ribbon stretched across space so nothing has to travel between them because they were never truly separate. Flat strips of empty space flowing toward crowds of twisted strips could be gravity and stars could be factories that keep bending flat strips into new twisted ones. A black hole could be knots crushed together into one seamless sphere with no edge for light to escape from. When one picture keeps fitting puzzle after puzzle that is usually a sign the picture deserves a closer look even before anyone tests it with lab equipment.
+
+The idea also reaches past physics toward the question of how life began. If knots of twisted space can catch smaller strips and change shape and protect their structure then the line between non-living matter and living things might be a ladder with small steps instead of a cliff. The document walks down that ladder from a human to a lizard to a bacterium to a protein to a knot of ribbon and asks what stays the same at each step which offers a way to imagine how simple survival behaviors could start long before anything was alive.
+
+Nobody should treat any of this as proven because no experiment has yet checked whether space is built from twisted ribbons and the document says so plainly. What makes the idea worth caring about is that anyone can test pieces of it with paper and tape and scissors right now without a degree or a lab. Computer tests in the same folder already found surprising matches such as a left-handed strip and a right-handed strip cancelling just the way positive and negative electric charges cancel. The whole project is free to read and copy in the spare-token-bug-fixes repository on GitHub under the folder named mobius-strip-picture-of-physics so a curious viewer can grab a strip of paper and start checking the ideas tonight.
+
+## For readers who know math and physics: the deepest ideas
+
+The central move is to treat matter as topology rather than as stuff placed inside space. A particle would be a closed ribbon of space-time carrying a half twist which makes the particle a Mobius strip whose twist cannot be removed by any smooth deformation but only by cutting so the twist behaves like a conserved topological charge. Twists on a closed band count in whole numbers which would explain why electric charge comes in discrete steps and twists can only vanish in opposite-handed pairs which would explain why charge is conserved. Computer tests in the project joined strips end to end and found that a left-handed and a right-handed strip cancel into a plain loop while two same-handed strips lock into a full twist which is exactly the addition rule of electric charge. Spin one half falls out of the same geometry because a frame carried along the surface needs two laps to return to itself which gives a physical double cover that anyone can hold in their hands instead of an abstract group property. An electron would then be the twist itself with no width at all since a twist belongs to the whole strip and cannot be localized to a point while the electron cloud would be that twist sliding rapidly around a spinning loop.
+
+The cosmology runs on a phase transition. Flat strips of space would sit in a higher energy state and twisted strips would be a lower energy configuration so every Mobius strip that forms would bend nearby flat strips into new ones which makes matter a catalyst for empty space falling to the lower energy shape. Matter on this reading would not create energy from nothing because the energy that shows up as spin and ripples and outgoing particles would be stored energy that flat space releases as the transition spreads. The first Mobius strip would then be the Big Bang itself as the nucleation event that started the cascade. Stars and planets would be dense nucleation sites and neutrinos would be the cheapest and most common product as light simple strips that carry off the excess. The flat strips could be the Higgs field and gravity could be those flat strips flowing inward toward regions packed with twisted strips which resembles treating gravity as space itself falling inward. Mass would have two sources which are the squeeze of that inflow on loops that cannot merge and the rotational energy of spinning strips and that split echoes the measured fact that most of the mass of a proton comes from internal motion and binding rather than from the Higgs mechanism.
+
+Entanglement and measurement get a geometric reading too. Two entangled particles would be two cross-sections of one continuous ribbon stretched across space so locality holds along the ribbon and the apparent separation is only a matter of viewpoint. One of the computer findings in the project shows that when measurement directions are evenly random in exactly three dimensions the half-angle correlation that quantum mechanics predicts for entangled pairs emerges naturally while the same construction fails in two dimensions and overshoots in four or more dimensions which suggests the dimension count of space may be tied to the form of quantum correlations. Measurement would be a shadow as a projection of the full ribbon onto a lower-dimensional view. In tests a Mobius strip cast 37 distinct shadows that survived removing stretched duplicates while a flat disk or square collapsed to one and a single full shadow pinned the pose of the strip in 98 of 100 trials but could never reveal the handedness of the twist which looks a lot like a measurement fixing some quantities while hiding others.
+
+The deeper structures come from knots. A ribbon with three half twists split down the middle becomes a trefoil knot with no tying which gives a natural route from twist counts to knotted matter. Curves winding a power of two times one way and a power of three times the other always close as a single strand which produces an endless family of distinct knots that could serve as a periodic table of braided structures. Atoms would be braided knots and the proton count would be the length of strip that sets how many twists the knot can hold before tension wins. Radioactive decay would be a loose knot slipping into a simpler one after a well-placed jolt and since slow thermal jostling could not cut a knot while a fast short-range buzz could the picture could explain why heating an atom leaves the half-life unchanged. Unknotted simple loops would fill the dark sector while knots crushed together would fuse into a seamless sphere with no singularity and no edge which is a black hole whose information lives on its surface. Since a Mobius strip is a two-dimensional surface whose twist needs a third dimension a three-dimensional world could be written on two-dimensional pieces which is the ribbon version of the holographic principle.
+
+The biology follows from selection acting on knots before anything was alive. A large knot could carry many pockets each shaped to catch one kind of arriving strip and a strip lodged in one pocket would reshape the other pockets through tension in the band which is the same allosteric logic that lets a protein combine signals and switch functions. Knots that happen to protect their own shape or pull in useful strips or catalyze copies of themselves would outlast knots that do not so selection would favor complexity long before chemistry or cells. The project traces a ladder downward from a human to a lizard to a bacterium to a protein to a non-living ribbon knot asking which survival behaviors keep their shape at every rung. The project then builds a full worked example of a knot that behaves like a courting lizard by feeding on smaller strips and signaling by releasing shaped strips and detecting matching signals with a fitted pocket and steering with a spiral tail and locking onto a complementary partner and pooling energy to build a new structure. If any of that holds then the roots of emotion and the roots of matter could be the same shape. All of it is free to read and copy in the spare-token-bug-fixes repository on GitHub under the folder named mobius-strip-picture-of-physics as untested conjecture that anyone can probe with paper and code.
+
+
+---
+
+# FILE: 1-research-click-here-first/mobius-strip-picture-of-physics/smallest-size-finding.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/smallest-size-finding.md
+
+# The smallest paper Mobius strip is 1.732 times as long as wide
+
+November 12 2026
+
+## The question
+
+The main document in this folder says that "a paper strip that is made too short compared with the width of the strip cannot hold the half twist without tearing or passing through the surface of the same strip". The main document then suggests that a particle made of ribbon "could therefore have a smallest possible size". This page asks how short the strip can get and puts a number on the answer.
+
+## The answer from published mathematics
+
+A smooth paper Mobius strip that does not pass through its own surface has to be more than 1.732 times as long as wide. The number 1.732 is the square root of 3. Mathematicians guessed this limit in 1977 and a full proof was published in January 2025 in a mathematics journal named Annals of Mathematics. The proof is here: https://arxiv.org/abs/2308.12641
+
+The same proof shows what the tightest strip looks like. A strip that gets closer and closer to the limit gets closer and closer to a flat triangle with three equal sides and three layers of paper. The tightest Mobius strip is therefore not a round loop.
+
+## What the computer check confirmed
+
+The chatbot did not check the proof because the proof is advanced mathematics. The chatbot checked the flat triangle with a small program because a flat fold can be checked with simple geometry.
+
+- The program took a strip with a width of 1 and a length of 1.732 and folded the strip flat along three slanted creases. Each crease runs from one long edge to the other long edge at 60 degrees and the three creases form a zigzag.
+- The two short ends of the strip landed on exactly the same line with one end flipped (the gap was 0.0). The flipped join is the join that makes a Mobius strip. The unflipped ends missed each other by a full strip width (a gap of 1.0).
+- The folding stretched nothing because the distance between nearby points inside each piece changed by less than one part in a thousand million million.
+- The folded shape is a triangle with three equal sides. The height of the triangle equals the width of the strip and each side is 1.155 times the width of the strip.
+
+## A paper version to try
+
+A person can cut a strip 10 centimeters wide and 17.3 centimeters long. The first crease runs from the bottom left corner up to the top edge at 60 degrees. The second crease runs from that spot on the top edge down to the bottom edge at 60 degrees. The third crease runs from that spot on the bottom edge up to the top right corner. Folding along the three creases in a zigzag stacks the paper into one triangle and the two short ends then meet along one side of the triangle with one end flipped. Taping the two short ends together makes the triangle Mobius strip. The chatbot did not try the fold with real paper.
+
+## What this could mean for the ribbon picture
+
+The smallest size in the main document now has a number. A ribbon that behaves like paper could not be shorter than 1.732 widths which means a ribbon particle with a fixed width could not shrink below a length of 1.732 widths. The tightest ribbon particle could look like a flat three-layer triangle and not like a round loop.
+
+## What stays unproven
+
+- The limit holds for paper which means a sheet that cannot stretch and cannot pass through its own surface. Nobody knows whether a ribbon of space would follow paper rules and a stretchy ribbon could be made shorter.
+- The chatbot checked only the flat triangle and relied on the published proof for the claim that no smooth strip can be shorter.
+- No other person has rerun the program which means the numbers from the program are unconfirmed.
+
+## How to check this page
+
+The program is named smallest_paper_strip.py and sits in the folder boring-things/research-program-files/mobius-strip-calculations in this repository. The program needs only Python with the numpy package.
+
+## Who made this page
+
+> **Who wrote this:** An AI chatbot (Claude) ran the check and wrote this page.
+
+
+---
+
+# FILE: 1-research-click-here-first/mobius-strip-picture-of-physics/spin-rate-finding.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/spin-rate-finding.md
+
+# Spin rates: how fast a ribbon loop would need to circulate for each mass
+
+November 15 2026
+
+## The question
+
+The main document in this folder says that mass could have two sources which are the squeeze of the inward-flowing Higgs field and the spinning of the Mobius strips inside a particle or a knot. This page puts rough numbers on the spinning source. The page asks how many laps each second a ribbon would need to make around a loop for the energy of the motion to equal the measured mass of a particle. The page then asks whether a longer strip that holds more energy lets atoms of different sizes share one spin rate.
+
+Every number on this page is a sample calculation and is not a test of the ribbon picture because each calculation starts from assumptions that nobody has checked against an experiment.
+
+## How laps each second relate to the speed of light
+
+Every calculation on this page assumes that the ribbon travels around the loop at the speed of light which is about 300 million meters each second. The distance around the loop times the laps each second therefore always equals the speed of light. The lap counts look enormous because the loops are tiny and not because any part of a ribbon moves faster than light.
+
+Light circles the whole Earth about 7.5 times each second because the Earth is about 40 million meters around. A track the size of the core of a hydrogen atom is about 4 followed by 22 zeros times shorter than the Earth is around so the same light-speed traveler finishes about 4 followed by 22 zeros times more laps in the same second.
+
+A ribbon moving slower than light could not do the job on a small loop because a solid hoop as small as the largest size that collision experiments allow for an electron would need an edge speed about 190000 times the speed of light to carry the measured spin of an electron.
+
+## First calculation: all of the mass from spinning
+
+The first calculation gives the ribbon no energy of its own which means all of the mass has to be the energy of the circulating motion. The loop is round and the ribbon moves at the speed of light and the loop carries the amount of spin that experiments measure for these particles which physicists call one half unit of spin. Those assumptions fix the size of the loop and the lap rate with no free choices left.
+
+The rule that falls out is that a heavier particle needs a smaller loop and a faster lap rate because the lap rate grows in direct proportion to the mass.
+
+- Neutrino with an assumed mass of 0.05 electron volts: radius 2.0 x 10^-6 meters and 2.4 x 10^13 laps each second.
+- Electron: radius 1.9 x 10^-13 meters and 2.5 x 10^20 laps each second.
+- Muon which is a heavier cousin of the electron: radius 9.3 x 10^-16 meters and 5.1 x 10^22 laps each second.
+- Proton treated as one loop: radius 1.1 x 10^-16 meters and 4.5 x 10^23 laps each second.
+- Tau which is the heaviest cousin of the electron: radius 5.6 x 10^-17 meters and 8.6 x 10^23 laps each second.
+- Top quark which is the heaviest known basic particle: radius 5.7 x 10^-19 meters and 8.3 x 10^25 laps each second.
+
+The widest strip that each loop could hold is the distance around the loop divided by 1.732 because the page named smallest-size-finding.md in this folder reports that a paper Mobius strip has to be more than 1.732 times as long as wide. The electron loop could therefore hold a strip up to about 7 x 10^-13 meters wide.
+
+## Where the first calculation meets measured physics
+
+- The two-lap rule lands on a known number. An ant walking along the surface of a Mobius strip needs two laps to return right side up (a whole Mobius strip spun like a top looks the same after one turn so the two laps count travel along the surface and do not count turns of the whole strip) so the full-return rate is half the lap rate. The full-return rate for the electron is 1.24 x 10^20 each second which equals the internal frequency that standard quantum physics assigns to an electron (the mass energy of the electron divided by the quantum constant). The match holds for every mass because the two-lap rule cancels a factor of two in the formula.
+- The proton does not fit inside one loop. The measured radius of a proton is about 8.4 x 10^-16 meters which is 8 times the radius of the single loop. The gap could fit the picture of a proton as a knot of several strips because a bundle of strips takes more room than one loop.
+- The electron loop is far too wide for collision experiments. Collision experiments find no structure inside the electron down to about 10^-18 meters and the electron loop is about 200000 times wider than 10^-18 meters. The ribbon picture would need a reason why collisions see a point when the loop is so wide. The main document now pictures the electron as the half twist and not as the whole loop which could ease the strain because a twist can sit in a short stretch of a wide loop.
+
+## Second calculation: a longer strip that holds more energy
+
+The second calculation gives every stretch of strip a fixed amount of energy which means a longer strip is a heavier strip. The amount used is a measured number from the strong force which is the force that holds the pieces inside a proton together. The stretched strong-force field between the pieces inside a proton stores about 0.91 billion electron volts for every femtometer of length. A femtometer is a millionth of a billionth of a meter. The mass energy of one proton is about 0.94 billion electron volts so the measured number is roughly one proton of mass for every femtometer of strip.
+
+Strip length needed for the core of each atom:
+
+- Hydrogen: about 1 femtometer.
+- Helium: about 4 femtometers.
+- Carbon: about 12 femtometers.
+- Iron: about 57 femtometers.
+- Uranium: about 244 femtometers.
+
+## Three shapes compared
+
+- Shrinking loop with no energy in the strip which is the first calculation: hydrogen needs 4.5 x 10^23 laps each second and uranium needs 1.1 x 10^26 laps each second. Uranium must lap 236 times more often than hydrogen.
+- One big open loop of long strip: hydrogen makes 2.9 x 10^23 laps each second and uranium makes 1.2 x 10^21 laps each second. Uranium laps 236 times less often than hydrogen because the speed is capped at the speed of light and the track is longer.
+- Long strip coiled around a loop the size of the hydrogen loop like rope wound into a coil: every atom from hydrogen to uranium makes 2.9 x 10^23 laps each second because every turn of the coil is the same size. Uranium is then about 234 turns of the same loop.
+
+The coiled shape is the shape that lets atoms of different sizes share one spin rate because the mass rises with the number of turns while the lap rate stays the same.
+
+## Where the second calculation meets measured physics
+
+- The mass of the core of an atom grows in step with the count of protons and neutrons in the core which matches mass growing in step with strip length.
+- The core of every atom has about the same density which fits a fixed amount of strip for each unit of room.
+- A real family of heavy short-lived particles shows spin rising with the square of the mass which is the pattern that one spinning stretched strip produces.
+- Physicists find that the Higgs field supplies only a small part of the mass of a proton while most of the mass of a proton is the energy of the motion and binding of the pieces inside the proton. That measurement fits a picture in which most of the mass of an atom sits in strip energy and motion.
+
+## Where the second calculation strains
+
+- A coil with every turn circulating the same way would give uranium about 234 times the spin of hydrogen. The measured spin of the common forms of carbon and iron and uranium is zero. The coil would therefore need neighboring turns that circulate in opposite directions so the spins cancel in pairs. Measured protons and neutrons do pair up with opposite spins inside the core of an atom.
+- One big open loop fails more strongly. The spin of one big loop grows with the square of the mass and the uranium loop would be about 39 femtometers in radius while the measured core of uranium is about 7.4 femtometers in radius.
+- The electron and the muon and the tau carry the same spin at very different masses. A longer strip alone cannot explain those three particles without the same kind of canceling.
+
+## What stays unproven
+
+- Nobody knows whether a ribbon of space carries energy for each unit of length. The second calculation borrowed the measured number from the strong force and a ribbon of space could have a different number.
+- The calculations did not include the squeeze of the inward-flowing Higgs field which is the other source of mass in the main document. A share of mass from the squeeze makes the loop wider and the lap rate lower by the same share. A proton with half of the mass from spinning needs a loop twice as wide that laps half as often.
+- The way a coil could make neighboring turns circulate in opposite directions is still to be determined.
+- The measured values on this page such as the radius of a proton and the size limit for the electron are standard published values that the chatbot recalled and did not look up for this page.
+- No other person has rerun the programs which means every number from the programs is unconfirmed.
+
+## How to check this page
+
+The two programs are named spin_rate_for_mass.py and longer_strip_model.py and both programs sit in the folder boring-things/research-program-files/mobius-strip-calculations in this repository. Both programs need only Python.
+
+## Who made this page
+
+> **Who wrote this:** An AI chatbot (Claude) ran the calculations and wrote this page.
+
+
+---
+
+# FILE: 1-research-click-here-first/mobius-strip-picture-of-physics/stirring-finding.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/stirring-finding.md
+
+# Braids and twisted surfaces and fooled tallies: three more notes that touch the ribbon picture
+
+> **About this page:** One AI model (Claude) wrote this page and the checking program on 22 December 2026 after the author of this repository asked whether [a collection of cryptography and mathematics notes from Anthropic](https://github.com/anthropics/crypto-notes) connects to this folder. The page named [ladder-finding.md](ladder-finding.md) in this folder already covers three other notes from the same collection. The collection describes the notes as rough working ideas and the connections below are this page's own. No other person has reviewed the page yet.
+
+## The short answer:
+
+Three notes speak the language of twisted strips directly.
+
+- [Note 000179](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000179-braid-conjugacy-polynomial-time/README.md) studies braids which means strands that cross over each other and studies stirring motions that fold curves into many parallel threads.
+- [Note 000180](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000180-mapping-class-conjugacy-gi-equivalent/README.md) builds maps of surfaces from twists made by cutting along a circle and turning one side a full turn and gluing the cut back. That cut and turn and glue is the same move the main document says a Mobius strip needs before the half twist can come out.
+- [Note 000194](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000194-wall-d2-counterexample/README.md) shows a test that keeps a running tally and gets fooled when a forward step and a backward step cancel. The twists in the ribbon picture add and cancel the same way.
+
+## A twisted strip is a braid of two strands:
+
+The two long edges of a paper strip are two strands. Each half twist crosses one edge over the other once so a strip with three half twists is a braid of two strands with three crossings. The checking program followed the edges of bands with one to six half twists.
+
+- An odd number of half twists leaves one single edge that goes around the loop twice and winds around the center line as many times as the strip has half twists. With 3 half twists that single edge is a trefoil knot which matches the knot the page named [knots-from-cutting.md](knots-from-cutting.md) found when a strip with 3 half twists splits down the middle.
+- An even number of half twists leaves two separate edges linked through each other half as many times as the strip has half twists. 2 half twists give 1 link and 4 give 2 links and 6 give 3 links.
+
+So every twist count in this folder can be written as a braid word in the language of note 000179. Note 000179 reports a way to decide whether two braids are the same braid seen after a change of starting arrangement and that the time needed grows only like a power of the size. The note also says the power is far too large for practical use. If knotted strip structures in the ribbon picture can be written as braids then the question of whether two knotted particles are the same particle seen from a different angle would have a guaranteed answer.
+
+## Stirring copies a pattern onto every curve:
+
+Note 000179 describes stirring with pegs. A rubber band around two pegs folds into more and more parallel threads as the same stirring repeats and the threads settle toward one direction no matter where the rubber band started.
+
+The checking program ran the simplest stirring of this kind on the surface of a donut shape. Five closed curves started in five different directions. After 6 rounds of stirring every curve pointed within 0.004 degrees of the same direction and each round shrank the leftover angle to about 0.38 of the angle before.
+
+The page named [catalyst-finding.md](catalyst-finding.md) found that one touch from a still Mobius strip copied the twist in 12 of 1200 launches. Stirring copies a direction onto every curve. Here is a possibility for the ribbon picture: a Mobius strip that keeps spinning could stir the same flat strips again and again and the repeating could work as a mold where a single touch could not.
+
+Note 000180 adds a sorting of every map of a surface into three kinds. A map is a rotation in disguise or a stirring that stretches one way and squeezes the other way or a set of tubes that hold smaller pieces inside the tubes. The ribbon picture already holds all three kinds because the strip spins and the strip is pictured as stirring flat strips and the knots inside atoms hold strips inside strips.
+
+## A cut and a turn and a glue:
+
+Note 000180 treats two maps as the same map when a change of viewpoint turns one map into the other and the note rules out mirror images. The main document treats a left-handed twist and a right-handed twist as two different particles which are the electron and the positron. Both rule out the mirror for the same reason because a mirror turns one handedness into the other.
+
+The checking program slid a band one full lap along its own center line.
+
+- On a Mobius strip a spot 0.4 from the center line landed exactly on the mirror spot across the center line. So one lap of sliding flips a Mobius strip across its center line with no cut.
+- On a plain ring the same spot landed exactly back home. A flip across the center line of a plain ring would swap the two edges and no amount of sliding can swap them.
+
+The page named [hidden-spin-finding.md](hidden-spin-finding.md) found a painted spot that returns upside down after 1 lap of a frozen looking strip and right side up after 2 laps. This check gives the same fact in the language of note 000180 because on a Mobius strip the flip and the slide are one motion.
+
+## A tally that cancels can be fooled:
+
+Note 000194 asks whether a shape with more dimensions than the shape needs can be squashed down to two dimensions. A solid ring can be squashed onto a circle and the note uses that example. A Mobius strip can be squashed onto the circle down the middle of the strip too and so can a plain ring. A test that looks only for loops and holes therefore calls a Mobius strip and a plain ring the same shape. The difference shows up for a test that carries a direction around each loop because a direction carried once around a Mobius strip comes back reversed.
+
+The note says even that sharper test gets fooled in two dimensions. The test keeps a tally where a backward use of a rule cancels a forward use. The note builds a circular argument whose tally comes out clean and the test believes the argument. The note's example uses braids of three strands where three steps of an ordinary hair plait pull into four full twists in two opposite pairs that cancel.
+
+The ribbon picture has a tally of the same kind. The page named [twist-joining-finding.md](twist-joining-finding.md) found that a left half twist and a right half twist cancel into a plain loop and the main document reads the twist count as electric charge. A twist tally of zero does not mean a plain loop though. A strip whose center line is tied in a trefoil knot can carry zero net twist and no sliding unties the knot. Here is a possibility for the ribbon picture: a neutral particle such as a neutron could have zero charge on the tally and still hold a knot that the tally never sees. The main document already pictures protons and neutrons as knots so the tally and the knot could be two separate properties of one particle.
+
+## Dials of different sizes:
+
+[Note 000142](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000142-four-sphere-recognition-undecidable/README.md) builds the blocks of the note's construction out of the trefoil knot which is the same knot a strip with 3 half twists splits into. The note also couples a dial of 3 positions with a dial of 5 positions. After 10 clicks the dial of 5 is back home while the dial of 3 has moved one step and after 15 clicks both dials are home together. Note 000180 uses the same reasoning with dials of prime sizes.
+
+The page named [powers-finding.md](powers-finding.md) found that a curve winding a power of 2 times one way and a power of 3 times the other way always closes as one strand. That result rests on the same arithmetic because two counts that share no factor return home together only after the full product of the two counts. The checking program confirmed one strand for windings of 2 and 3 and 4 and 9 and 8 and 27 and found 2 strands for 4 and 6 and 3 strands for 6 and 9 because those pairs share a factor.
+
+## What stays open:
+
+- The notes describe themselves as rough working ideas. The big claims in the notes such as the fast braid method are claims of the notes and this page did not check them.
+- The checks on this page are small calculations on simple shapes. None of the notes mentions physics or Mobius strips as particles.
+- The stirring idea for the ribbon picture is untested. A real test would spin a Mobius strip in the lab on the page named catalyst-finding.md and count new Mobius strips again.
+
+## Where the program sits:
+
+The program twist_notes_checks.py and the printed results sit in the folder boring-things/research-program-files/mobius-strip-calculations.
 
 
 ---
