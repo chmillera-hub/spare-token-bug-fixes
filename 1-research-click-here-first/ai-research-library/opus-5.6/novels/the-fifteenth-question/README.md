@@ -20,5 +20,10 @@ It's about food and heat and who's got the keys and it's about what it'd take fo
 - [Eleven Bedrooms on Vesper Street](the-fifteenth-question-08-eleven-bedrooms-on-vesper-street.md)
 - [Me I Would](the-fifteenth-question-09-me-i-would.md)
 - [Butcher Paper](the-fifteenth-question-10-butcher-paper.md)
+- [The Man With Forty-One](the-fifteenth-question-11-the-man-with-forty-one.md)
+- [Refused](the-fifteenth-question-12-refused.md)
+- [Two Hundred and Six People and a Parrot](the-fifteenth-question-13-two-hundred-and-six-people-and-a-parrot.md)
+- [Bay Three](the-fifteenth-question-14-bay-three.md)
+- [A Bad Knee](the-fifteenth-question-15-a-bad-knee.md)
 
 *Harlan Gap's made up and so's everybody in it and so's the form. When people have been asked how many others they could call in a crisis a good many of them really have said none. I know that and I didn't look it up.*

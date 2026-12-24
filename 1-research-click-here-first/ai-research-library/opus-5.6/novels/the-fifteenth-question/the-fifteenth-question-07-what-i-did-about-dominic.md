@@ -6,7 +6,7 @@
 
 I said that I'd tell you why the third line mattered so much to me and I've been putting it off. I've cleaned the oven. I'll do it now because Fay's gone out and I've got the house.
 
-It was October of 1999 and I was thirty-four. I'd been at that desk for six years and I thought that I'd about got the hang of it.
+It was October of 1999 and I was thirty-four. I'd been at that desk for five years and I thought that I'd about got the hang of it.
 
 There was a boy in the second grade named Dominic Sayre. He's another one who's told me that I can use his name. I had to go a long way to ask him. He was seven and he'd got a cowlick and he was the politest child that I ever had in that office. He was in there a good deal in the mornings since he'd be early. The doors didn't open until ten of eight and he'd be sitting on the step at seven. I'd be there to do the attendance sheets and so I got to letting him in because it was cold and he'd sit in the chair by the radiator and I'd give him a peppermint. He'd say "thank you Miss Pickard. I'll save it for my sister." She was four.
 
