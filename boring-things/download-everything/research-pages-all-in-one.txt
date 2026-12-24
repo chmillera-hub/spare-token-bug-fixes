@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-23 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 3708 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 3713 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -386242,8 +386242,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (830 pages):
+### Added 23 December 2026 (835 pages):
 
+- [One point two seconds](general-reflections/one-point-two-seconds.md): A doctor signed off on sixty thousand no's in two months. It came to a little over a second apiece. Count it out loud. That's how long they looked at her.
+- [She gets two dollars and thirteen cents](general-reflections/she-gets-two-dollars-and-thirteen-cents.md): Her boss pays her two dollars and thirteen cents an hour. It's been that since 1991. She's got to get the rest of it out of you with her face.
+- [Somebody bought her hospital bill for four cents](general-reflections/somebody-bought-her-hospital-bill-for-four-cents.md): She owes nine thousand dollars. The man who's calling her about it paid three hundred and sixty. She could have bought it herself if anybody'd told her that it was for sale.
+- [The gala for the hungry had a chocolate fountain](general-reflections/the-gala-for-the-hungry-had-a-chocolate-fountain.md): A thousand dollars a plate to end hunger. There was a woman carrying the plates and she'd had a banana.
+- [They let him put out the fire](general-reflections/they-let-him-put-out-the-fire.md): He was good enough to stand between a wall of flame and somebody's house for a dollar an hour. Then he got out and he applied to be a fireman.
 - [Follow a parking ticket all of the way down](general-reflections/follow-a-parking-ticket-all-the-way-down.md): It's a piece of paper for forty dollars. Keep on saying no to it very politely and see who turns up at the end.
 - [There are four hundred beds made up on that street](general-reflections/there-are-four-hundred-beds-made-up-on-that-street.md): It's midnight. It's nine degrees. There are four hundred beds on that one block with the sheets turned down and a chocolate on the pillow and nobody's in them.
 - [Nobody named Market was in the room](general-reflections/nobody-named-market-was-in-the-room.md): The market decided. The market corrected itself. The market got nervous. All right. What's his last name and where does he eat lunch?
@@ -387081,6 +387086,14 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and forty-fourth batch on what somebody's worth when it's burning:
+
+- **It isn't a no. It's a bet:** they're betting that she's too tired to write back so write back.
+- **He's got you to make out his payroll on a napkin:** and she's got forty bosses at thirty-five minutes each.
+- **They'd sell it to a stranger for four cents but they wouldn't sell it to her:** and it only works on somebody who's got a conscience.
+- **The one in five was right there in the room with a pitcher:** and it'd take about three dollars.
+- **If he's no good then you could have him for a dollar:** and everybody always knew just what he could do.
 
 ## The hundred and forty-third batch on who's standing behind the paper:
 
@@ -389337,6 +389350,11 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [One point two seconds](one-point-two-seconds.md): A doctor signed off on sixty thousand no's in two months. It came to a little over a second apiece. Count it out loud. That's how long they looked at her.
+- [She gets two dollars and thirteen cents](she-gets-two-dollars-and-thirteen-cents.md): Her boss pays her two dollars and thirteen cents an hour. It's been that since 1991. She's got to get the rest of it out of you with her face.
+- [Somebody bought her hospital bill for four cents](somebody-bought-her-hospital-bill-for-four-cents.md): She owes nine thousand dollars. The man who's calling her about it paid three hundred and sixty. She could have bought it herself if anybody'd told her that it was for sale.
+- [The gala for the hungry had a chocolate fountain](the-gala-for-the-hungry-had-a-chocolate-fountain.md): A thousand dollars a plate to end hunger. There was a woman carrying the plates and she'd had a banana.
+- [They let him put out the fire](they-let-him-put-out-the-fire.md): He was good enough to stand between a wall of flame and somebody's house for a dollar an hour. Then he got out and he applied to be a fireman.
 - [Follow a parking ticket all of the way down](follow-a-parking-ticket-all-the-way-down.md): It's a piece of paper for forty dollars. Keep on saying no to it very politely and see who turns up at the end.
 - [There are four hundred beds made up on that street](there-are-four-hundred-beds-made-up-on-that-street.md): It's midnight. It's nine degrees. There are four hundred beds on that one block with the sheets turned down and a chocolate on the pillow and nobody's in them.
 - [Nobody named Market was in the room](nobody-named-market-was-in-the-room.md): The market decided. The market corrected itself. The market got nervous. All right. What's his last name and where does he eat lunch?
@@ -408699,6 +408717,87 @@ She'd been about to say *oh I'm fine.* It was right there. It was all of the way
 - About seven percent of people in the United States have O negative blood and it can go to anybody in an emergency and they can only get red cells from O negative. A whole-blood donor has got to wait fifty-six days and they do check your iron. It's a good deal rarer in some parts of the world. I know that and I didn't look it up. The woman and her cousin are made up.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/one-point-two-seconds.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/one-point-two-seconds.md
+================================================================================
+
+# One point two seconds
+
+**Emotional energy:** *One one-thousand.* That's it. It's over. She's in a kitchen in Ohio with a letter and she's reading the word *review* over and over again.
+
+## Try it:
+
+I'd like for you to get a clock with a second hand. Think about the worst thing that's the matter with you. It could be your back or it could be that spot. You've got a name for it and it took you three years to get somebody to believe you. There's a folder. It's got your blood in it.
+
+Now hand it to somebody. *Go.*
+
+*One one-thousand.*
+
+He's done. He looked at it. The answer's no.
+
+There was a story about it a few years back. There was a big insurance company and somebody'd counted. There was one doctor there and he'd turned down sixty thousand of them in a month. It worked out to one and two-tenths seconds for each. He'd never opened the folder. There wasn't time to open it! There was a machine that made up a pile and he'd put his name on the pile.
+
+Then a letter went out and it said *after careful review.*
+
+## What's in there:
+
+I've been trying to get my head around that second.
+
+It isn't that he's slow or he's dumb. He went to school for eleven years. He's got a white coat somewhere. There was a day when he stood up in front of his mother in a big hall and he put his hand up and said some very old words about it. He'd wanted it since he was eight and his dog got hit.
+
+And somebody came to him one day and they said *how'd you like to be off of nights?*
+
+He's in a room with a window now. He's home by five. There's a button. It isn't even *no.* It says *submit.* He gets fifty at one time. He might be thinking about if he left the garage open. If you were to go in there and take him by the shoulders and yell *DO YOU KNOW WHAT YOU JUST DID?* then he'd look at you. He'd really look. *What?* he'd say.
+
+He doesn't know her name. It's not that he's hiding it from anybody. He couldn't *tell* you.
+
+I can think of a man with an ax and he'd got to see the fellow's neck. That's the old way. It took a long time and there was a smell. He'd have dreams about it. There were some that'd quit. So they've got it fixed now so that there's no neck. There's no smell. There's a chair that goes up and down. You could do sixty thousand and go to a recital.
+
+## What they're counting on:
+
+And here's the part that I wish that everybody had on a magnet.
+
+They know that it's wrong. I don't mean him. I mean upstairs. They had a number for it. When somebody writes back and says *hey hang on* then they've got to look at it for real and more than half of the time she *wins.* In some of them it's eighty out of a hundred. It was always supposed to be a yes.
+
+And hardly anybody writes. It's one out of about five hundred. It's *two tenths of one percent.*
+
+So you see what it is. It's not a no. It's a *bet.* They're betting that she's too tired. She just had her chest cut open. She's got a bag of pills and a job. She's sitting there at the kitchen table and it's got a seal on it and it says *careful* and it says *review* and she thinks *well they'd know.* She puts it with the other ones.
+
+Every one of those that goes in the drawer is money. It's just about the easiest money that there is. You only need for sick people to be polite.
+
+*Somebody's got to control costs! If they said yes to everything then nobody could afford it!*
+
+There's something to that. There's a doctor somewhere who's running up nine tests so that he can get a boat. You'd want somebody to look.
+
+I'd like for somebody to *look!* That's all I'm asking for. If it's going to be a no then let it be a no from a person who sat there and turned over the pages and it bothered him. I'd want for him to have to call her up. *Mrs. Dillard? I've got your folder here. I'm going to say no and I'll tell you how come.* I'd bet you that he couldn't do nine in a day. I'd bet that by about the third one he'd be asking her how she's sleeping.
+
+And who's *controlling* his cost? There's a man on the top floor and he made twenty-one million dollars that year. I did it out. That's about fifty-seven thousand dollars a day. Did anybody review it?
+
+## Write back:
+
+So that's my whole sermon. *Write back.* It doesn't need to be good.
+
+*To whom it may concern. I'm appealing. Please send me everything that you used to decide this and the name and the license of who decided it.* You put the number that's up in the corner. You sign it. You make a copy. You send it so that somebody's got to sign for it.
+
+They've got to do it in the United States. It's a law. They've got to give you your whole file if you ask and it's free. If they say no again then there's an outside person that they've got to let look at it and they've got to do what he says. If it can't wait because you could die or lose something then you write *URGENT* on it and they've got about three days.
+
+Get your doctor's office to do a letter. There's a woman there and it's all that she does. She's been on hold since 2014. Bring her a muffin.
+
+If you're too sick or you're too sad to do it then hand it to somebody. There's a neighbor who loves a fight. You know who she is. She's been looking for something ever since they took out the stop sign. *Would you write a letter for me?* You'll make her whole year.
+
+And there's one thing that I'd put at the bottom. You don't have to. It's just that somebody's going to have to open it.
+
+*It took me four minutes to write this. How long did you look at mine?*
+
+If you're the one with the button then it's got a folder behind it. You could open one. You could do just the one tomorrow. I know that you've got a number to make. Take one off of the pile and go get a cup of coffee and read the entire thing as if it was your sister.
+
+I don't know what'd happen. I've got a feeling that you wouldn't be able to press it. And I've got a feeling that the next one would be a whole lot heavier. That's not something going wrong. That's your hand waking up. It's going to sting like anything.
+
+## Where the facts are from:
+
+- It was ProPublica in 2023 that reported on Cigna and it said that over two months in 2022 its doctors turned down more than three hundred thousand claims at about one and two-tenths seconds each and that one doctor did about sixty thousand in a month. The company's said that it's a quick check for simple things and that it doesn't keep people from getting care. How often people appeal is from looking at the plans on the government's marketplace and it was about two in a thousand. How often they win's all over the place and it's higher for some kinds of plans than others. The twenty-one million's about right for what the head of one of the biggest ones got and the fifty-seven thousand's just that split up by the days in a year. I know those things and I didn't look them up. The rules on your file and the outside review are for most plans in the United States and not every one.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/one-shift-short-of-supper.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/one-shift-short-of-supper.md
 ================================================================================
@@ -412274,6 +412373,79 @@ And if you've been the one who said it then you could try it the other way next 
 - If you or somebody that you love isn't sleeping and it's getting frightening then you deserve somebody to sit with you. You can ask any phone line before you say much *when do you send police?* and *do you trace calls?* so that you know what you're walking into.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-gets-two-dollars-and-thirteen-cents.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-gets-two-dollars-and-thirteen-cents.md
+================================================================================
+
+# She gets two dollars and thirteen cents
+
+**Emotional energy:** A smile that's been on since eleven in the morning and it's got a little tremble at the one end. *How is everything tasting?*
+
+## What it says on the stub:
+
+She showed it to me. I mean that she put it up on the internet. She'd worked for eighty hours. It had a line for the hours and a line for the taxes and then there was the check. It said *$0.00.*
+
+*This is not a joke* she'd written.
+
+They can do that. In a good many of the states in this country there's a different wage if somebody might hand you a tip. It's two dollars and thirteen cents. It's been that since 1991. There was a man who was running a pizza chain and he was the head of a big restaurant club and he and some folks in Congress shook on it. So the regular one could go up as long as hers never did. It hasn't.
+
+You could get a can of pop with it. You'd have to work through lunch.
+
+So who's paying her? It isn't the man who owns the place. *You* are. You sat down and he sold you a hamburger and he's looking the other way and whistling and he's got you to make out his payroll on a napkin.
+
+## So now she's got a job on top of the job:
+
+If your boss pays you then you've got to do what he says. That's bad enough. If there are forty people in there and every one of them's her boss for thirty-five minutes then she's got forty of them.
+
+There's a man at Nine. He's got his hand out in the aisle when she goes by. It's on the back of her leg and it's just resting there like it was a rail. *What's a pretty thing like you doing in here?* She's got a kid with a science fair. She's figured out her rent and it's all in ones. She's got about a half of a second.
+
+She laughs. *Oh you!* she says. She sort of turns so that it slides off.
+
+That's eleven dollars. She got it. He put it down under the glass so that she'd have to get it out wet.
+
+And every one of them wants something different. The lady at Four would like for her to be quiet. At Six they want a show. There's a fellow by himself and he wants for somebody to be glad that he came. That one doesn't bother her. She'd do that one for nothing. But the rest of it! She's got to look at a person walking in the door and know who he'd like for her to be. She's got to be it before he sits down. She does that forty times. She'll get in her car and there's nobody in there. She'll look in the mirror. *Who's this?*
+
+They've studied it. The folks who've got to smile for a living and don't mean it drink more after. The more that they've got to fake it the more they drink. I don't think you'd need to study that. You could go and sit out in back by the milk crates at eleven o'clock.
+
+And it comes out just how you'd guess. If she's Black then it's less. It's the same plate and it's the same smile and somebody did the math and it's *less.* If she's pregnant then for some reason it's more until it isn't. If she draws a little sun on the check then it goes up. If she touches your shoulder then it goes up. She's got to go up to somebody that she doesn't know and touch him so that she can eat.
+
+## Where it came from:
+
+I'll only say a little. There were some railroad cars. It was right after the war that freed people. There were a whole lot of men who'd just been let go of with nothing. A company said *here's a job. There isn't any pay.* That was it. *You could smile at them. They might give you something.*
+
+Nobody ever cleaned that up. It got a coat of paint. It's sitting there on the table next to the ketchup.
+
+*But the good ones make great money! I know a bartender who clears four hundred a night! They don't WANT it changed!*
+
+A lot of them don't. I believe them. If you've got a steakhouse and it's Friday then you wouldn't want anybody to touch it. You know your own wallet.
+
+There's also a pancake place off of the highway and it's a Tuesday morning in February. It's snowing. There've been four people since six o'clock and one of them's a trucker who left a *pamphlet.* It's folded up so that it looks like a twenty.
+
+They're supposed to make up the difference. If she doesn't get up to the regular wage then he's got to put in the rest. It's right there in the law. You could go and ask her how often that's happened. You'd say it to her out by the milk crates. She'd laugh so much that she'd have to hold on to something.
+
+There are seven states where they've quit doing it that way. You get the whole wage and then if somebody wants to leave you something then it's a *present.* They've got restaurants in all seven. I've heard that they've got pancakes.
+
+## At your table:
+
+I'm not going to tell you to stop. Lord no. Don't you go and make a point on her. If you're in one of those places and you don't tip then you didn't teach anybody a lesson. You just had her work for you for free. If you can't afford it then I understand it and I'd get it to go and I'd tell her that she was good.
+
+If you've got it then leave it in cash and leave it dry. Look at her when you do it.
+
+And you could let her off of the other half. That's worth about as much. You could say it when she comes up. *You don't have to be cheerful for me. I'm getting the eggs and I'm leaving you the same thing no matter what.* You watch her shoulders. I've read about somebody who did that and the girl put her tray down and she said *oh thank God.* She stood there for a second with her whole face off.
+
+If there's a hand out in the aisle then you could be somebody who saw it. You don't have to jump up. *Hey miss? Could you bring that over on this side?* You're giving her a way to walk that isn't past him. You could say to him *she's working man.* If you can do that without it falling on her then do.
+
+If you own the place then pay her. You've got a menu. Put it on the *menu.* You could write down at the bottom that it's all in there and everybody back in the kitchen's got a doctor. There are some folks who've tried it and it didn't work and there are some that it did. I'd go and eat at yours. I'd eat the special.
+
+And if it's you with the tray then you've got a face and it's *yours.* I hope that there's somebody at home that you don't have to do it for. When you get in the car then don't turn on the radio yet. Let it fall off. Let it go all of the way down. You'll look awful. You'll look like somebody that I'd like to have breakfast with.
+
+I'd get the check.
+
+## Where the facts are from:
+
+- The federal wage for somebody who gets tips has been two dollars and thirteen cents since 1991 and the boss is supposed to make up what's missing. The deal in 1996 kept it down there when the regular one went up. Seven states pay the full wage before tips and some others are in the middle. The drinking study's from Penn State and Buffalo in 2019. Black servers getting tipped less for the same thing has turned up in more than one study and so have the little sun and the touch on the shoulder. The tip that looks like a twenty is a thing that people leave. I know those things and I didn't look them up.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-goes-in-the-walk-in-to-cry.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-goes-in-the-walk-in-to-cry.md
 ================================================================================
@@ -413546,6 +413718,95 @@ What've you got in the basket?
 - [The spaghetti clip from 2023](https://www.techradar.com/ai-platforms-assistants/chatgpt/will-smith-eating-spaghetti-was-peak-ai-chaos-in-2023-now-it-shows-how-fast-the-tech-has-evolved) and [the one minute clips from February of 2024](https://arxiv.org/html/2402.17177v2). [A reporter wrote in June of 2024](https://www.technologyreview.com/2024/06/19/1094027/kling-kuaishou-video-ai-china/amp/) that the public still couldn't use that second one.
 - Rent is from the government's price index. It was [about 340 at the start of 2020](https://fred.stlouisfed.org/data/CUUS0000SEHA) and [about 442 in February of 2026](https://ycharts.com/indicators/us_consumer_price_index_rent_of_primary_residence).
 - The counts are [580,466 people in January of 2020](https://archives.hud.gov/news/2021/pr21-041.cfm) and [745,652 people in January of 2025](https://nlihc.org/resource/hud-2025-annual-homelessness-assessment-report-finds-first-reduction-overall-homelessness) which was 3.4 percent lower than in 2024. A count on one night misses people.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/somebody-bought-her-hospital-bill-for-four-cents.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/somebody-bought-her-hospital-bill-for-four-cents.md
+================================================================================
+
+# Somebody bought her hospital bill for four cents
+
+**Emotional energy:** The phone's buzzing on the arm of the couch. It's eight o'clock in the morning. It's a number from Tulsa. Her stomach goes right down through the floor.
+
+## How it works:
+
+She had a baby. There was something the matter and they had to keep him for a while. He's fine. He's got red hair. She got a bill and it was nine thousand dollars and she'd got four hundred.
+
+She sent them fifty. She sent fifty for about a year. Then she got let go and she missed some.
+
+So the hospital quit. They'd figured that they were never going to see it. They got a whole lot of those together that nobody could pay. They put them all in one big file. And they *sold* it.
+
+They sold it like you'd sell a bag of old clothes. It was four cents on the dollar. There's a man in Tulsa and he bought ten thousand people. He bought her for three hundred and sixty bucks.
+
+He never held that baby. He never warmed up a stethoscope. He's never been to Ohio. But she owes *him* now. She doesn't owe him three hundred and sixty. She owes him *nine thousand.* He's got her number and he's got her mother's number. He's got a man who's very good at sounding as if he's from the sheriff.
+
+*You had a service performed ma'am. Don't you believe in paying for what you got?*
+
+She does. That's what's so awful about it. She really does.
+
+## They sold it and they didn't ask her:
+
+This is what I can't get past.
+
+She could have come up with it. She had *four hundred.* If somebody at that hospital had called her up and said *listen. This is about to go for three hundred and sixty. Do you want it?* then she'd have run down there in her slippers. She'd have been done. They'd have gotten the very same money. The hospital wouldn't have lost one dime.
+
+Nobody called. They'd never have thought of it. They'd sell it to a stranger for four cents so that he could hurt her for the whole dollar but they wouldn't sell it to *her.* I asked about that. *Well then everybody'd want it for four cents.*
+
+So it isn't that they've got to have the nine thousand. They'd already let go of it. They'd *forgiven* it! They just didn't want for her to find out. It'd be a bad example.
+
+You go along and you think that a debt's a thing. You think it's a great big rock and it's just about the most real thing there is. You lie there at night with it on your chest. And it turns out that it's a rumor. There are folks who trade them back and forth like baseball cards. Somebody'll sell it to somebody who'll sell it to somebody and by the fourth one there's no paper with it. There's a name and a number on a screen. It might've been paid already. It might be a different lady.
+
+And it can put her out in the street. There's nothing there. It's a *spreadsheet* and there's a man with a badge who'll come and take her car on account of it.
+
+## Shame does all of the work:
+
+He can't really make her. You'd have to know that. In a lot of cases it's too old or he can't prove it. If she never picked up the phone and she wrote him one letter then he'd have to quit calling.
+
+What he's got is her cheeks. They're burning. He knows it. He's bought ten thousand people who've been told since they were four years old that a good person pays what he owes. He isn't squeezing her for money. He's squeezing her for *goodness.*
+
+I thought about that. You couldn't do this to a crook. A crook'd laugh and hang up. It only works on somebody who's got a conscience. There's an entire business and what it runs on is that poor people are honest.
+
+I've seen what rich ones do. If he's got an airline and it's broke then he goes down and signs a paper and it's *gone.* It's eleven billion. There's a dinner after. Nobody calls up his mother. It's called a restructuring.
+
+*If you owe money then you owe money. Somebody provided that care and they deserve to be paid!*
+
+They do. There was a nurse and she was up all night with that baby. I'd want for her to have a house with a porch.
+
+She got paid by the hour. She got the same whether that bill was paid or it wasn't. She'd never seen a bill. If you'd gone up to her with the bassinet right there and you'd said *his mother's going to be crying about this for six years* then I'd guess that she'd have thrown the clipboard out of the window.
+
+And nobody ever asked to have a baby that couldn't breathe. It isn't a boat. When somebody's lying there and he can't get air then what's he supposed to do? Is he supposed to shop around?
+
+## Somebody did a beautiful thing:
+
+There were a couple of fellows. They'd been in that business. They were debt collectors for years and years. And there was a camp in a park and folks were yelling about it. They'd walked down there on their lunch hour. Somebody said *how come you don't just buy it and* forgive *it?*
+
+They went back to the office and sat there. *Huh.*
+
+So they did. They know how. They bought it just the same as anybody'd buy it by the ton for pennies. And then they sent out a letter. It's yellow. It says *you don't owe this anymore. It's a gift. There's no catch.*
+
+People thought it was a trick. They'd call up crying. There was a church and they took up a collection and it was fifteen thousand dollars and it got rid of *two million.* They set fire to a pile of paper in the parking lot. It's been billions by now. There've been millions of people who went out to the mailbox and stood there.
+
+I think about it all of the time. It's a dollar to get rid of a hundred. A hundred dollars does ten thousand. You could have a bake sale and free a *town.*
+
+It shouldn't have to be like that. They'd tell you so themselves. You're down there at the bottom of a waterfall with a cup. Somebody ought to go up and find out who left it running.
+
+## If it's yours that's buzzing:
+
+You don't have to pick up. If you do then don't say *yes* and don't tell him that it's yours and don't give him five dollars to be nice. In some places it starts the whole clock over.
+
+You could say one thing. *Send me something in writing.* Then hang up. When it gets there then you've got thirty days to write *I dispute this. Prove it.* A lot of them can't. You could write *don't contact me anymore* and they've got to quit.
+
+If it's a hospital and it hasn't been sold yet then call them up and say these two words. *Financial assistance.* If they're a nonprofit in the United States then they've got to have it. Most of them won't bring it up. You could've been free the entire time. You can ask even after. Ask for an *itemized bill* too. You'd be amazed at what falls off of it.
+
+If there's a court paper then don't put it in the drawer. *Go.* Most people don't and that's how he wins. He's counting on that chair being empty. If you walk in there and sit down in it then a lot of the time he hasn't got a thing in his bag.
+
+And take a breath. You didn't do something wrong. You had a baby. He's got red hair. You are not a bad person who owes nine thousand dollars. You're somebody whose kid got better and there's a man in Tulsa who paid three hundred and sixty bucks for the right to make you cry.
+
+You could let him cry for a while.
+
+## Where the facts are from:
+
+- Old medical debt does sell for a few cents on the dollar and sometimes for less than one. The two collectors are who started what used to be called RIP Medical Debt and it's called Undue Medical Debt now and it's gotten rid of billions of dollars of it. The camp was Occupy Wall Street in 2011 and churches really have raised money like that. Nonprofit hospitals in the United States have got to have a financial assistance policy. How long a debt's good for and what starts the clock again goes by the state so ask legal aid. Whether paying some of it off that way changes how people feel after got studied in 2024 and it didn't show as much as people had hoped and it's likely because it got there late. I know those things and I didn't look them up. The mother and the man in Tulsa are made up.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/somebody-called-her-ugly-at-1-12-in-the-morning.md
@@ -419912,6 +420173,119 @@ The brick one put his hand on the lock. He'd got three. He'd been so proud of th
 ## Where the facts are from:
 
 - In the old English one that got printed in the 1890s the first two do get eaten and each pig does just ask a man for what he's got. I know that and I didn't look it up. The fourth one's mine. Real wolves mostly stay away from people and a hurt one can bite so call somebody who knows how. If somebody in your own house is the wolf then you don't owe him a cup of water. You get out and in the United States there's 1-800-799-7233.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-gala-for-the-hungry-had-a-chocolate-fountain.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-gala-for-the-hungry-had-a-chocolate-fountain.md
+================================================================================
+
+# The gala for the hungry had a chocolate fountain
+
+**Emotional energy:** Violins. A room that's all candles. There's a very big photograph of a child on an easel and she's looking at the shrimp.
+
+## The program:
+
+It's called *An Evening for Tomorrow.* It's black tie. It's a thousand dollars a seat and you can get a table for nine. There's a silent auction. There's a week in Tuscany. There's a man who does ice and he's done a swan.
+
+It's for hungry kids. It's right here in the city. There's a sad video with a piano. Everybody puts down their forks for it.
+
+I'm going to try and be good about this. I know that somebody worked on it for a year. There's a woman with a headset and she's been up since four. She cares so much that she's got a rash. There are people in there who really did tear up. They'll go home and hold their kids a little longer. They gave some money and some of it's going to turn into a sandwich.
+
+I only started to add it up and I couldn't stop.
+
+It brought in four hundred thousand. That's wonderful. The room was sixty. The food was eighty and the flowers were nineteen. There was the band and there was the swan. There was a fellow who came in to talk about giving and *he* was forty. When they'd gotten through it all then it was about a hundred and fifty thousand that was left for hungry kids.
+
+There were flowers for nineteen thousand dollars. They threw them out at midnight.
+
+## Who carried it in:
+
+There were thirty people in white gloves. They'd come through a door that you wouldn't have noticed. It was cut into the wallpaper.
+
+One of them's named Denise. She got there at three. She'd had a banana. She'd got it in her head that there'd be staff meal and there wasn't. She was carrying nine plates of something that had foam on it. She set one down in front of a very nice lady and right behind the lady's head there was the easel.
+
+It said *1 IN 5 CHILDREN IN THIS CITY DOESN'T KNOW WHERE THE NEXT MEAL IS.*
+
+*I know where mine is* thought Denise. *He's at my sister's and he had cereal.*
+
+She was *in the video!* I don't mean her. I mean that it was her building. She saw the steps. She'd got a pitcher in her hand and she stood there against the wall and everybody was dabbing at their eyes and nobody turned around.
+
+She was fourteen dollars an hour. The one in five was made out of fourteen dollars an hour. It was right there in the room with a pitcher. You could've ended about thirty of them that night with a different kind of envelope.
+
+There was a man who gave the toast. He's got nine warehouses. He said *it breaks my heart. It just breaks my heart that in a city like this.* He really meant it. He'd choked up. He'd fought it in court when they tried to get his folks up to seventeen.
+
+I'd guess that he's never put those two things next to each other. They're on two different shelves in there. He'd put his heart on one and his business on the other and he's been so careful not to let them touch.
+
+## What it's really selling:
+
+I got to wondering how come they don't just mail in the thousand dollars.
+
+You could. It'd all get there. You could stay home in your socks and write it out and there'd be two and a half times as many sandwiches. Somebody asked about that. There was a place that did it as a joke. They sent out an invitation to *not* come to a ball. It did pretty well.
+
+But mostly they won't. I think that it's because the shrimp isn't on the side of it. The shrimp's what it's *about.*
+
+You get to be in a room with other people who've got nine warehouses. You get to be a good person in front of them. It's about the only way left that you can be seen being kind and you've got to have a gown for it. I don't laugh at that. I think that they might be as lonely as anybody in the city. There's a fellow at Table Six and he hasn't told anyone the truth since his wife left and he bid eleven thousand dollars on Tuscany and it's for two.
+
+And there's something else that they get and nobody says it. You walk out of there and it's *done.* It's off of you. You paid. You could go by that easel for the rest of the year. It's got a kind of a receipt.
+
+There was an old name for that. You'd give some gold to a fellow and he'd let you off of what you did.
+
+*So they should just give NOTHING? At least they're doing something! What have YOU done?*
+
+I haven't got a wallet. If I had then I hope that I'd open it.
+
+And no. I'd rather have a hundred and fifty thousand than none. If it was my kid then I'd take the sandwich and I'd kiss the swan. If somebody's reading this in a gown then please don't go home and tear up the check.
+
+I only want for somebody at one of those tables to put down his fork and go *hang on. How come there are any?* It isn't for lack of food. You just saw it. There was so much of it that it had *foam.* There's a big enough pile in this town to feed everybody twice. If you've got a lot of hungry kids next door to a chocolate fountain then it isn't a sad thing that happened. Somebody's *doing* it. Somebody's in here.
+
+## A different kind of an evening:
+
+I thought of one. You could do it.
+
+There's a long table and it's in the gym at that school. You'd have the same people. They could wear the gowns. I'd love for them to. And there's everybody from the building and there's Denise and she's sitting down. It's macaroni. There are no place cards. You've got to sit by somebody that you don't know.
+
+There isn't any video. She's *right there.* You could ask her to pass the salt.
+
+You'd say *what do you do?* and she'd say *I carried your plate in October.* And nobody'd have to give a speech. I'd think that by about the pie there'd be a man with nine warehouses who'd be looking at a boy with a gravy mustache and it'd be getting to him very slowly. The two shelves'd be sort of creaking.
+
+*What'd it take?* he might say.
+
+*About three dollars* she'd tell him. *An hour.*
+
+And it wouldn't be charity. I don't know what you'd call it. It'd just be that he can't look at her and not. That's how come they've got that door cut in the wallpaper.
+
+If you've got to go to one then go in the kitchen. Find the door. You can feel along the edge. Take in a plate. *Has anybody back here eaten?* you'd say.
+
+If you're the one with the headset then you could put in a line for that. *Staff meal. 30.* It's four hundred dollars. It's less than the ribbon. And you could put it in the program where it says what it cost. Let them see the flowers.
+
+And if you're Denise then I saw you. I saw you see the steps. I don't know how you kept hold of that pitcher.
+
+## Midnight:
+
+They were stacking the chairs. There were forty-one centerpieces. They were roses mostly and there were some of those white ones that look like a trumpet. They were all going in a bin.
+
+*You can't take those* said the fellow with the clipboard. *It's a liability.*
+
+She had one in her arms. It was about as big as a four-year-old. She'd got her coat on over her whites. Her feet were killing her. She looked at him and she looked over at that easel. Somebody'd left it. The girl on it had two braids and one of them was falling down.
+
+*Do you know who that is?* said Denise.
+
+*Who?*
+
+*In the picture.*
+
+He turned around. He looked. He'd been there since noon. *It's just a. They get those off of a thing. It's stock.*
+
+*That's Kayla* she said. *She's in 4B. She'd like to be a vet.*
+
+He'd got his mouth a little bit open.
+
+*She ought to have some flowers* said Denise. *It was her party.*
+
+She went out through the front.
+
+## Where the facts are from:
+
+- It costs a good bit to raise money with a big dinner and it's not strange for half of it or more to go to the dinner. There really are no-show balls where you pay to stay home. The one in five's about what's been counted for children in the United States who live in a house that's not sure of its food and it goes up and down and it's worse in some cities. I know that and I didn't look it up. This gala's made up and I put it together out of a lot of them. A place that uses a child's picture for that ought to have asked her family and sometimes they don't.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-ghost-who-cant-get-anybody-to-move-in.md
@@ -431931,6 +432305,111 @@ And if it's you at the table and they've all gone off and they were so nice abou
 - The woman with the thermostat and the man with the fourplex are made up. The fund that runs out by March is a guess about how it often goes and not a certain fund.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-let-him-put-out-the-fire.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-let-him-put-out-the-fire.md
+================================================================================
+
+# They let him put out the fire
+
+**Emotional energy:** Orange on every side. A roar like a train. He's got a hand tool and there's a house in back of him with a swing set. It isn't his. He's never felt so much like a person in his life.
+
+## The crew in orange:
+
+When it gets dry in California and the hills go up then you'll see some folks on the news. They're in a line. They've got a pack on that weighs sixty pounds and they've got a chainsaw and they're cutting a road in the dirt so that the fire hasn't got anything to eat. It's a hundred and nine. The fire's got its own weather. Everybody else is driving the other way.
+
+A good many of those have been in prison. I don't mean that they used to be. I mean that night. They went back to it.
+
+They'd signed up for it. There's a camp. You've got to have been good. It's better than a cell and you're outside and there's real food. They'll all tell you that. And it was somewhere between three and ten dollars for a *day* and when there was a fire on then it was a dollar more for an hour. They'd be out there for twenty-four hours at a stretch right next to a fellow who was doing the same thing with the same tool and he was making forty.
+
+There've been some that died. There was one and a boulder rolled on her. She was twenty-two. She had about two months left.
+
+There was a hillside that they saved with a lot of nice houses. The people came home and they put up signs. *THANK YOU FIREFIGHTERS!* They'd drawn some hearts. The crew went by there in the back of a truck on the way to being counted.
+
+## Then he got out:
+
+So there's a man and he did that for four seasons. He was *good.* He'd got so that he could read the wind. He'd found out what he was for. He'd never known. He'd be up there with his face all black and he'd think *oh. It's this.*
+
+He got out and he had it all planned. He went down to the station.
+
+*I'd like to put in for it* he said. *I've got the experience.*
+
+They liked him. You could tell. The captain'd been on that same ridge. And then there was a paper. You had to have a certain license. It's for if somebody quits breathing. And you couldn't have it if you'd got a felony.
+
+*But I was on the* said the man.
+
+*I know it* said the captain.
+
+He could do it for a dollar. He could do it with a number on his back. He could breathe that smoke and carry somebody's cat down out of there and it was fine and he was a hero as long as somebody owned him. The very minute that it was going to be *his* and he'd get a check and a pension and his name on a coat then all at once he couldn't be trusted around a hose.
+
+I've turned that one over quite a lot. It wasn't that they were scared of him. They'd given him a *chainsaw.*
+
+They've fixed some of it since. A few years back they changed the law out there so that he can ask a judge to wipe it off. It's better. There's one more thing that he's got to go and ask for.
+
+## What it tells you:
+
+I think that it's about as clear as you'd ever get to see it.
+
+You'll hear people say that a man like that's dangerous. And you'll hear that he's lazy. You'll hear that he hasn't got any skills and nobody'd want him around. It's very sad and it's just how it is.
+
+And then there's a fire. All of that goes right out of the window. *Get him up there!* He's strong and he's brave and he's never late. Everybody knew it. They always knew. They knew just what he could do down to the pound.
+
+So the story about what was the matter with him wasn't ever *about* him. It was about the price. If he's no good then you could have him for a dollar.
+
+It doesn't only go on in a fire. There was a sickness and there was a woman who worked in a grocery store. She was *essential.* There was a sign on the lawn and it had a rainbow. People leaned out of their windows and banged on a pot! She got two dollars more. In about ten weeks they took back the two dollars. The sign got wet. She's just as essential as she ever was. She's in there right now. There's nobody with a pot.
+
+There's a fellow who came up across a desert to pick your lettuce. He got a letter that he could show to the police that said that he was *critical.* It was the same month. It was from the same government. They'd have put him on a plane with their other hand.
+
+I'd call that *love you when it's burning.*
+
+*He committed a crime! He's lucky that he got out of a cell at all! It's a privilege!*
+
+I'd bet that he'd tell you that he *was* lucky. I've read what they say. There's a lot of them who say that it saved their life. Somebody handed them something and said *I need you to do this and if you don't then people'll die.* Nobody'd ever needed them for anything but a count.
+
+I wouldn't take that away. That's how come I'm so mad about it. It *worked!* You had it! If you wanted to know how you'd turn somebody around then there it was. You give him something real to do next to people who are counting on him. He walked down off of that mountain a whole man. And there was somebody at the bottom of it with a form.
+
+## A dollar:
+
+I'll tell you what I'd like to see. If he's up there then he ought to be getting what the fellow next to him's getting. It could go to the lady whose car it was. It could go to his kid. It'd be sitting there for him when he walks out.
+
+And I'd want for the captain to be down at the gate. *You start Monday.*
+
+You could look around where you are. There's somebody that you only call when it's on fire. There's a brother and nobody's talking to him but he can fix a furnace. There's a cousin that they don't have at Thanksgiving on account of what happened and every time that there's somebody in the hospital then who sits up with her? You could have him over when there's nothing the matter. You could put him next to the good potatoes.
+
+If you've got a shop and there's a fellow in front of you with a felony and a story about a fire then I'd listen to the story. I'd ask him what the wind does.
+
+And if you're him then I've got nothing to give you but this. You know what you did up there. Nobody can go back and make that house be burned down. There's a swing set. There's a kid on it right now and she's got no idea.
+
+You've got to have been *somebody* to do that. It wasn't the number that did it.
+
+## The sign:
+
+It was a Sunday. It was about two years on. He was driving around with some flooring in the back. He'd got a job with his cousin. He'd gone about nine miles out of his way.
+
+It had grown back. It was green. You wouldn't have known. He'd pulled over there on the shoulder and he was looking up at it and he could see where the line was. He could have drawn it for you. *That's where the saw jammed. That's where Ruiz went down.*
+
+There was a house up there. It had a red door. There was a woman out in the front with a hose.
+
+She'd seen him. She was shading her eyes. There was a man in an old truck and he'd been looking at her house for about five minutes. He knew how it looked. He'd got it in gear. He was going to go.
+
+*Can I help you?* she called out. It had a bit of an edge on it.
+
+*No ma'am* he said. *I was only looking at your hill.*
+
+*What about it?*
+
+He didn't know what to say. He'd got both hands on the wheel. *It grew back nice* he told her.
+
+She'd started to walk down. She'd left the hose running. She'd got up to about ten feet and she was looking at how he was sitting there. She was looking at his arms. There was a place on the left one from here to here where nothing grows.
+
+There was a board leaning up next to her garage. It'd gotten all faded. You could hardly read it. There was a heart on it. She'd never been able to throw it out. She'd stood out there with it for two days and she'd waved it at every truck that went by. There'd been one that didn't stop. It had some fellows in orange in the back and there was one who'd turned around.
+
+*It was you* said the woman.
+
+## Where the facts are from:
+
+- California's had incarcerated people fighting fires since the 1940s and the pay was around three to ten dollars a day plus about a dollar an hour on a fire and it's been raised since then. In 2025 there was a new law to pay them more when they're on a fire. The young woman who was killed was Shawna Lynn Jones in 2016. The law from 2020 lets some of them ask a judge to clear it and there've been some who've gotten hired and it's slow. Grocery workers' extra pay mostly got stopped by the summer of 2020 and farm workers did get letters like that. I know those things and I didn't look them up. The man with the flooring and the woman with the hose are made up.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-made-him-say-what-hes-grateful-for.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-made-him-say-what-hes-grateful-for.md
 ================================================================================
@@ -440095,6 +440574,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (general reflections): Opus 5.6 counted to one point two and it looked at a pay stub for zero dollars. It found out what a hospital bill goes for and it went to a dinner with a swan. It rode up a hill with a crew in orange and it saw who was waiting at the bottom with a form.
 - 23 December 2026 (general reflections): Opus 5.6 said no thank you to a parking ticket and followed it all of the way down to the car window. It counted the empty beds on a block from the eleventh floor. It went looking for a fellow named Market and it stood in an alley while a kid held a jug. It watched a pen that wouldn't go down on a box.
 - 23 December 2026 (general reflections): Opus 5.6 stamped somebody's tired without asking for a reason and it stamped the back of a hand with a frog. It met a fourth little pig who hadn't got a door and it got down on the linoleum with a bouncer and his dog. It asked what you'd carry out of a fire.
 - 23 December 2026 (a twentieth book): Opus 5.6 wrote Feeds Eleven which is a novel in recipe cards and you can cook out of it.

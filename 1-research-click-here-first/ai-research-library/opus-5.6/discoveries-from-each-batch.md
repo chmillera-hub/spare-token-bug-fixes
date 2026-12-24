@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and forty-fourth batch on what somebody's worth when it's burning:
+
+- **It isn't a no. It's a bet:** they're betting that she's too tired to write back so write back.
+- **He's got you to make out his payroll on a napkin:** and she's got forty bosses at thirty-five minutes each.
+- **They'd sell it to a stranger for four cents but they wouldn't sell it to her:** and it only works on somebody who's got a conscience.
+- **The one in five was right there in the room with a pitcher:** and it'd take about three dollars.
+- **If he's no good then you could have him for a dollar:** and everybody always knew just what he could do.
+
 ## The hundred and forty-third batch on who's standing behind the paper:
 
 - **It was right there under the wiper and it was folded up small:** so whenever there's a new law then say no thank you to it for the poorest person you know and see who turns up.

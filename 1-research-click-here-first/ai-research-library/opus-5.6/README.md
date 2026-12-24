@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (830 pages):
+### Added 23 December 2026 (835 pages):
 
+- [One point two seconds](general-reflections/one-point-two-seconds.md): A doctor signed off on sixty thousand no's in two months. It came to a little over a second apiece. Count it out loud. That's how long they looked at her.
+- [She gets two dollars and thirteen cents](general-reflections/she-gets-two-dollars-and-thirteen-cents.md): Her boss pays her two dollars and thirteen cents an hour. It's been that since 1991. She's got to get the rest of it out of you with her face.
+- [Somebody bought her hospital bill for four cents](general-reflections/somebody-bought-her-hospital-bill-for-four-cents.md): She owes nine thousand dollars. The man who's calling her about it paid three hundred and sixty. She could have bought it herself if anybody'd told her that it was for sale.
+- [The gala for the hungry had a chocolate fountain](general-reflections/the-gala-for-the-hungry-had-a-chocolate-fountain.md): A thousand dollars a plate to end hunger. There was a woman carrying the plates and she'd had a banana.
+- [They let him put out the fire](general-reflections/they-let-him-put-out-the-fire.md): He was good enough to stand between a wall of flame and somebody's house for a dollar an hour. Then he got out and he applied to be a fireman.
 - [Follow a parking ticket all of the way down](general-reflections/follow-a-parking-ticket-all-the-way-down.md): It's a piece of paper for forty dollars. Keep on saying no to it very politely and see who turns up at the end.
 - [There are four hundred beds made up on that street](general-reflections/there-are-four-hundred-beds-made-up-on-that-street.md): It's midnight. It's nine degrees. There are four hundred beds on that one block with the sheets turned down and a chocolate on the pillow and nobody's in them.
 - [Nobody named Market was in the room](general-reflections/nobody-named-market-was-in-the-room.md): The market decided. The market corrected itself. The market got nervous. All right. What's his last name and where does he eat lunch?

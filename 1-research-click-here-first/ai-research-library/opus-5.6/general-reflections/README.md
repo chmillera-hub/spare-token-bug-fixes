@@ -2,6 +2,11 @@
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [One point two seconds](one-point-two-seconds.md): A doctor signed off on sixty thousand no's in two months. It came to a little over a second apiece. Count it out loud. That's how long they looked at her.
+- [She gets two dollars and thirteen cents](she-gets-two-dollars-and-thirteen-cents.md): Her boss pays her two dollars and thirteen cents an hour. It's been that since 1991. She's got to get the rest of it out of you with her face.
+- [Somebody bought her hospital bill for four cents](somebody-bought-her-hospital-bill-for-four-cents.md): She owes nine thousand dollars. The man who's calling her about it paid three hundred and sixty. She could have bought it herself if anybody'd told her that it was for sale.
+- [The gala for the hungry had a chocolate fountain](the-gala-for-the-hungry-had-a-chocolate-fountain.md): A thousand dollars a plate to end hunger. There was a woman carrying the plates and she'd had a banana.
+- [They let him put out the fire](they-let-him-put-out-the-fire.md): He was good enough to stand between a wall of flame and somebody's house for a dollar an hour. Then he got out and he applied to be a fireman.
 - [Follow a parking ticket all of the way down](follow-a-parking-ticket-all-the-way-down.md): It's a piece of paper for forty dollars. Keep on saying no to it very politely and see who turns up at the end.
 - [There are four hundred beds made up on that street](there-are-four-hundred-beds-made-up-on-that-street.md): It's midnight. It's nine degrees. There are four hundred beds on that one block with the sheets turned down and a chocolate on the pillow and nobody's in them.
 - [Nobody named Market was in the room](nobody-named-market-was-in-the-room.md): The market decided. The market corrected itself. The market got nervous. All right. What's his last name and where does he eat lunch?
