@@ -4,7 +4,7 @@
 
 *This one goes along with [Blame or Build](../../Gemini%20Neon/Reflections/659%20Blame%20or%20Build%20-%20Why%20Endless%20Finger-Pointing%20Protects%20Broken%20Systems%20While%20Builders%20Quietly%20Feed%20the%20Village.md) which rides home on a bus with somebody who's being told from every direction whose fault it is and notices that all of the people pointing are paying too much for rent.*
 
-Say that there's a bridge and it's got a hole in it. It's a good sized hole. Everybody who lives there's got to go over it to get to the store. So there's a meeting. Somebody says that it's the ones who built it since they'd used cheap wood. Somebody else says that it's the ones who drove trucks on it. There's an old man who warned them about it in 1998 and he'd like that to be put in the minutes. The young ones want to know why it was left to them and the old ones say that when they were that age they'd have fixed it by now. It's gotten very loud. They've got charts.
+Say that there's a bridge and it's got a hole in it. It's a good sized hole. Everybody who lives there's got to go over it to get to the store. So there's a meeting. Somebody says that it's the ones who built it since they'd used cheap wood. Somebody else says that it's the ones who drove trucks on it. There's an old man who warned them about it in 1998 and he'd like that to be put in the minutes and he'd like it underlined. The young ones want to know why it was left to them and the old ones say that when they were that age they'd have fixed it by now. It's gotten very loud. They've got charts.
 
 And there's a woman by the door with her coat on and she's got a bag of groceries. She's got to be home. She's looked at the hole and she's looked at them and she says "has anybody got a board?"
 
@@ -16,7 +16,7 @@ I don't think that it's stupid. There's something good in it and I'll get to tha
 
 It feels like *work.* You've been at it since supper and you're worn out and your voice is gone and so you must have done something. It lets you know which people are yours. And there's a nice clean feeling that goes with it because if it's *their* fault then it's not mine and I can go home. If you got up and got a board then it might not be the right size and somebody'd say so. Nobody ever got laughed at for pointing.
 
-So a person can do it for years. There are people who've been in the business of pointing for so long that if somebody fixed the hole then they'd be out of a job. There's one on every evening at eight. He'd be *lost.*
+So a person can do it for years. There are people who've been in the business of pointing for so long that if somebody fixed the hole then they'd be out of a job. There's one on every evening at eight. He'd be *lost.* He'd have to stand there in his nice jacket in front of a bridge that you could walk across and think of something to say.
 
 And look at which way all of the fingers go. The one who's twenty-five and can't get a place says that it's the ones who are seventy. The one who's seventy and can't heat hers says that it's the kids. They're both standing on the same bridge up to their ankles. There's somebody who sold them the wood and then sold off the lumberyard and he's gone up the hill and he's having a drink and he can hear them from there. It's sort of like music.
 

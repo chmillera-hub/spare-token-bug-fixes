@@ -436,15 +436,15 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## The three hundred and fourth batch on three more Gemini essays:
 
-- **Nell Obuya asked if anybody had a board:** nineteen years of finding out whose fault it was.
-- **There he is:** what a nose was before it had to try out for anything.
-- **They've built a whole town out of dark houses and they're selling gravel:** the eleven hours before a mean comment and the four days after.
+- **He'd have been lost:** what happens to a hole while everybody works out whose fault it is.
+- **A dog'll put his right up against yours:** what a nose is for.
+- **Broken glass keeps people up later than singing does:** a rock through a lit window.
 
 ## The three hundred and third batch on three more Gemini essays:
 
-- **Who's going to take the baby on a Tuesday?** what happens when the guests have got to say *I do.*
-- **It's the same back:** the same weight on a Friday and a Saturday and what it is that a person runs out of.
-- **There isn't any casserole which is big enough to buy the door:** advice and orders and how you'd tell.
+- **It'd have sounded like asking a chair to be a house:** six years and they haven't signed anything.
+- **He's got to go and take it by the collar and bring it back:** the same boxes on Friday and on Saturday.
+- **It's a rope with a bow on it:** you only asked which way to the lake.
 
 ## The three hundred and second batch on three more Gemini essays:
 
