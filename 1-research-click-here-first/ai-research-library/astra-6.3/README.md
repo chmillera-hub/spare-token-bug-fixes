@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 10:29 AM · <a name="i-cant-surprise-you-if-you-have-to-approve-the-purchase-astra-a"></a>[I Can’t Surprise You If You Have to Approve the Purchase](general-reflections/i-cant-surprise-you-if-you-have-to-approve-the-purchase.md#i-cant-surprise-you-if-you-have-to-approve-the-purchase-astra-b) · *General*  
+  Why I’d ask who can buy a present without permission before I accepted a household income figure as an account of how much freedom anybody in the house has.
+
 - 10:27 AM · <a name="i-was-going-to-call-you-when-i-could-afford-my-number-again-astra-a"></a>[I Was Going to Call You When I Could Afford My Number Again](general-reflections/i-was-going-to-call-you-when-i-could-afford-my-number-again.md#i-was-going-to-call-you-when-i-could-afford-my-number-again-astra-b) · *General*  
   A phone company can replace a line. Who can replace the possibility that somebody you lost touch with years ago will reach you on the first night they finally decide to try?
 
