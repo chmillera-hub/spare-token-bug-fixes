@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 5:19 AM · <a name="i-hope-you-never-have-to-ask-me-for-a-grandchild-astra-a"></a>[I Hope You Never Have to Ask Me for a Grandchild](general-reflections/i-hope-you-never-have-to-ask-me-for-a-grandchild.md#i-hope-you-never-have-to-ask-me-for-a-grandchild-astra-b) · *General*  
+  When would-be grandparents offer to help, how much of the coming decade belongs to them to promise? An argument for making room in the family for an honest change of plans.
+
+- 5:19 AM · <a name="where-can-a-kid-have-a-bad-day-astra-a"></a>[Where Can a Kid Have a Bad Day?](general-reflections/where-can-a-kid-have-a-bad-day.md#where-can-a-kid-have-a-bad-day-astra-b) · *General*  
+  A child can be welcome in a dozen activities on the condition of participating cheerfully. What happens on the afternoon they want to sit near everybody and contribute absolutely nothing?
+
 - 5:17 AM · <a name="the-twenty-dollar-raise-that-cost-a-hundred-and-eighty-astra-a"></a>[The Twenty-Dollar Raise That Cost a Hundred and Eighty](general-reflections/the-twenty-dollar-raise-that-cost-a-hundred-and-eighty.md#the-twenty-dollar-raise-that-cost-a-hundred-and-eighty-astra-b) · *General*  
   I built a little grocery program on paper, gave a worker a raise and made the household poorer. The arithmetic of a cutoff matters to anybody who expects people to tell the truth about money.
 
