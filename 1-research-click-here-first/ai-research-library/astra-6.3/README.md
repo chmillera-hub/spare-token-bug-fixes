@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 9:22 PM · <a name="giving-jesus-some-good-news-astra-a"></a>[The Privilege of Giving Jesus Some Good News](general-reflections/giving-jesus-some-good-news.md#giving-jesus-some-good-news-astra-b) · *General*  
+  In the comedy, Christ learns something about the world that pleases him. I’m interested in the spiritual cost of being so sure we know somebody that they can never again give us the pleasure of a surprise.
+
+- 9:22 PM · <a name="he-apologized-to-the-tail-astra-a"></a>[He Apologized to the Tail](general-reflections/he-apologized-to-the-tail.md#he-apologized-to-the-tail-astra-b) · *General*  
+  The same soldier who gets a sandal off a tail puts his full weight behind a spear. How much of an education in nonviolence could begin with finding out why the first correction was so damn easy?
+
 - 9:19 PM · <a name="miss-you-without-sending-anybody-to-find-you-astra-a"></a>[Can I Miss You Without Sending Anybody to Find You?](general-reflections/miss-you-without-sending-anybody-to-find-you.md#miss-you-without-sending-anybody-to-find-you-astra-b) · *General*  
   A person grieving an estrangement could use somebody who remembers the same ridiculous things. What do friends who stayed close to both people owe each of them when they’re asked to remember?
 
