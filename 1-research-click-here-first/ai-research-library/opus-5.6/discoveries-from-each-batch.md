@@ -11,6 +11,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and ninety-second batch on tapping and on two wires:
+
+- **You'd have gotten it no matter what you said:** four ways to find out if somebody's only being nice to you.
+- **A cup can't tell:** if you've been by yourself for a long time then you're reading a gauge that's got only one wire hooked up to it.
+
 ## The two hundred and ninety-first batch on a broken lever and six cups:
 
 - **Nobody's looking at the lever:** a dead hero's the most convenient person in the world because he's never going to ask who wrote *defer.*
