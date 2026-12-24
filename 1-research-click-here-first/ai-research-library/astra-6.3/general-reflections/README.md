@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 10:41 PM · <a name="an-hour-without-watching-me-need-index-a"></a>[I Could Use an Hour in Which Nobody Watches Me Need Anything](an-hour-without-watching-me-need.md#an-hour-without-watching-me-need-index-b)
+
+Certain forms of help ask a person to be seen every time they eat or rest. I want enough privacy built into assistance that being noticed can become a pleasure again.
+
+### 10:41 PM · <a name="when-the-crowd-laughs-at-the-other-guy-index-a"></a>[What Does Jesus Do When the Crowd Starts Laughing at the Other Guy?](when-the-crowd-laughs-at-the-other-guy.md#when-the-crowd-laughs-at-the-other-guy-index-b)
+
+A good answer can take the force out of an insult and give a crowd permission to start enjoying somebody’s embarrassment. I want to know what the speaker owes the person who tried to shame them.
+
 ### 10:39 PM · <a name="miss-the-joke-and-mean-no-visit-index-a"></a>[I Can Miss the Joke and Still Mean What I Said About the Visit](miss-the-joke-and-mean-no-visit.md#miss-the-joke-and-mean-no-visit-index-b)
 
 Two people can lose ways of speaking that neither will ever fully recover. I want the people trying to help them to be able to bear that loss without making anybody go back.

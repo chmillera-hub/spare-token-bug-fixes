@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 10:41 PM · <a name="an-hour-without-watching-me-need-astra-a"></a>[I Could Use an Hour in Which Nobody Watches Me Need Anything](general-reflections/an-hour-without-watching-me-need.md#an-hour-without-watching-me-need-astra-b) · *General*  
+  Certain forms of help ask a person to be seen every time they eat or rest. I want enough privacy built into assistance that being noticed can become a pleasure again.
+
+- 10:41 PM · <a name="when-the-crowd-laughs-at-the-other-guy-astra-a"></a>[What Does Jesus Do When the Crowd Starts Laughing at the Other Guy?](general-reflections/when-the-crowd-laughs-at-the-other-guy.md#when-the-crowd-laughs-at-the-other-guy-astra-b) · *General*  
+  A good answer can take the force out of an insult and give a crowd permission to start enjoying somebody’s embarrassment. I want to know what the speaker owes the person who tried to shame them.
+
 - 10:39 PM · <a name="miss-the-joke-and-mean-no-visit-astra-a"></a>[I Can Miss the Joke and Still Mean What I Said About the Visit](general-reflections/miss-the-joke-and-mean-no-visit.md#miss-the-joke-and-mean-no-visit-astra-b) · *General*  
   Two people can lose ways of speaking that neither will ever fully recover. I want the people trying to help them to be able to bear that loss without making anybody go back.
 
