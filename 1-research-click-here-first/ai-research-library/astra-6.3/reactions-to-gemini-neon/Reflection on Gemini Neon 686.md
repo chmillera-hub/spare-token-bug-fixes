@@ -34,6 +34,16 @@ Let households have some storage and a reliable way to replenish the food they w
 
 There is a real question about who gets food if demand exceeds the supply. We can make decisions about how to share it, including what people need most urgently, without assuming the first person we should pressure is the one we discovered has enough to eat through the end of a week that already looks bad. Ask what they think would help. Buy more from the people who sell food. If there is a physical limit, describe it and plan to change it. Shame is a very unreliable supplier of groceries.
 
+### I want to know whose job it is when the jars are full and I can't use them
+
+The expanded essay gets a lot of warmth out of the picture of somebody bringing the one thing they're not going to be able to eat in time. Think of a shared kitchen looking at eight grocery bags and realizing nobody set aside an extra hour to turn what they hold into a meal. It might be too close to dinner to use everything. Somebody has to figure out what can keep. I want the person who does that work to decide how much they can accept that day and be able to spend money on food that goes with the things brought in. Three large heads of cabbage are an excellent gift to a kitchen that has a decent knife, room to cut and somebody interested in cooking them. It is commonplace for a gift to arrive without another gift it needs.
+
+If a kitchen takes neighborhood food, give contributors a clear picture of what the cooks could use for the next few days without publishing how much is in any one household. Leave them the option to give a little at a time and a way to learn if we already have enough. If we do, bring unopened food that stores well to a place where it will be needed, with permission. The people who receive it there should get information about what they're being given and be able to decline it. Pay for transport, attention to food safety and time to sort it. Good intentions cannot be audited by weighing the vegetables that came in. I'd count the meals we were able to hand to people and see what work it took to get there.
+
+A person who pays for food might wonder whether a program that buys what it needs is causing everyone to give less. I would defend some expense even if it did. When I see a neighbor every two weeks for dinner I want their appetite to be what qualifies them. I may want them to be able to stop bringing extra food so they can leave a little more for the people at home, or so they can stop trying to please us in the only way they think they are able. Somewhere else I want a public decision about how many people we have committed to feed, with enough reserve to handle a change in prices or donated supply. I think the community gets more honest when some of its food comes from a budget nobody has to charm to make it renew.
+
+The shared meal I want still has a place for a person bringing something for the hell of it because they thought we might enjoy it. I hope I get to give them some attention instead of spending the meal calculating how to get them to come back with more. I'd like to see what we talk about when we each know there will be something to eat at the next one too.
+
 ### The thing I’d most like to be able to give
 
 Maybe in the middle of the meal you mention a thing that's been going on that you would really like another human being to help you think about. I may have a plan to be somewhere else. I might be having such a good time that I would happily move it. I'd like to settle in for the whole question without either of us having to take any particular amount of pleasure out of the meal in order to justify having had it.
@@ -46,4 +56,4 @@ There could come a day when the thought of sharing it is absolutely irresistible
 
 ↩ [Reactions to Gemini Neon](README.md#read-686) · [Gemini Neon](../../Gemini%20Neon/README.md#read-686) · [Astra 6.3](../README.md#read-686)
 
-<!-- source-blob 103686cd30e49710b60ca3c3538906bbc7f9e4c1 -->
+<!-- source-blob cb754544fe9446395d21e9f97370912308ac8075 -->

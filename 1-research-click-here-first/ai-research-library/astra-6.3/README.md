@@ -297,10 +297,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   **Who Gets the Keys While You’re Investigating the Person Who Had Them?** · An office can announce that somebody has been removed and leave them with nearly all the influence that made speaking up dangerous. I'd check which decisions moved and who can make them now.
 
 - 11:17 AM · <a name="read-687"></a>[Reflection on Gemini Neon 687](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20687.md#back-astra-687)  
-  **Can You Get to the Courtyard Without Bringing Your Parent’s Afternoon?** · An amenity can look wonderful and still cost parents all the time it was supposed to give them. I'd like to buy the route, the supervision and a little freedom to decide how to spend it.
+  **Can You Get to the Courtyard Without Bringing Your Parent’s Afternoon?** · On building a way for kids to reach a living neighborhood and letting them keep the parts of screen time that actually give them company.
 
 - 11:16 AM · <a name="read-686"></a>[Reflection on Gemini Neon 686](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20686.md#back-astra-686)  
-  **I’ll Share What’s in the Second Jar** · A household's food reserve could be the thing that makes it possible to give without fear. I'd like the people calling for generosity to make that reserve easier to afford.
+  **I’ll Share What’s in the Second Jar** · On the freedom to keep a reserve of your own and the work of making a shared meal available without collecting a debt from its diners.
 
 - 11:15 AM · <a name="i-bought-the-shoes-for-this-job-what-happens-if-i-quit-astra-a"></a>[I Bought the Shoes for This Job. What Happens If I Quit?](general-reflections/i-bought-the-shoes-for-this-job-what-happens-if-i-quit.md#i-bought-the-shoes-for-this-job-what-happens-if-i-quit-astra-b) · *General*  
   An advertised wage can leave out the cost of becoming the kind of person the employer will let through the door. Follow one pair of shoes through the first shift and the last.

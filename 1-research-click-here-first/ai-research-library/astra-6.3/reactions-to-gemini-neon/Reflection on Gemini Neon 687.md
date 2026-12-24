@@ -36,6 +36,16 @@ Pay for quieter parts of the courtyard, activities away from the closest rooms, 
 
 I want to know whether people get an afternoon the way they want it, including the kid who'd like to come out for five minutes and go home, the adult who can finally have a conversation without keeping an eye across the street and the neighbor whose sleep shouldn't be traded away to make that happen. I'd stop people from counting up screen minutes and deciding on that basis which families are using the opportunities wisely.
 
+### I want to ask the children what the place made possible
+
+The expanded source spends some time on what a screen gives a child who gets to make a world and disagree with a friend in it. Those pleasures have something to teach us about the design of a place to play. A courtyard can be lovely to look at and offer essentially nothing that kids can agree to change. I'd buy some tools and materials they can move, a way to put their work away for tomorrow and time when the adults on duty can give them room to decide what to do. If somebody wants to draw with a friend who isn't there and bring the thing outside to work on, I want to be able to talk about that without closing the courtyard to them. They may make the greatest use of the two places together.
+
+An adult with responsibility for a shared space might fairly ask what happens if it takes ten hours to put it back together after ten children decide how to use it. A maintenance budget can provide washable surfaces and replaceable pieces. Pay somebody to be present and decide what can be left there overnight. Kids can help choose a place for their things and take a turn putting tools back. I would first find out how much cleanup the design invites rather than ask young people to learn that every change they make is an expensive wrong done to an adult. A room can have a few sturdy parts meant to stay in place and a commons where somebody can come tomorrow, find the bits they left and keep thinking about them.
+
+Give children a place to report what is hard about using it. A child who wants to avoid someone at the playground can be offered a way to enjoy it without having to settle a fight in public. Another might want the place open when their friends are available, even after the person who usually drives them there has left for work. That might mean additional paid supervision and a route worth examining with adults who use it. Ask about the real time a child can be with somebody they like. Paying attention to it could reveal that the swings are popular on two afternoons and there is a long part of the week when the people a kid would like to see can't get there. Change the arrangement in collaboration with the people who are finding it hard to use. Their parents can be asked what difference it has made without having to account for every minute the child spent online.
+
+I would consider the project a success if a child was free to return home and explain what they were looking forward to doing there next. They might go easily to a screen afterward to hear what a friend has thought of. I want them to have several places where someone cares enough to respond to what they want to make, and some time that doesn't require an adult's whole afternoon to get it started.
+
 ### Here’s the return I’d wait for
 
 Maybe a person at home finishes the dinner they've been trying to get on the table. They look at the clock and realize they have ten minutes they're free to do something with. And a child at the courtyard has just thought of a question they've been wanting to ask somebody who wasn't there.
@@ -48,4 +58,4 @@ I don't see a reason to care which one gets the idea to take out their phone.
 
 ↩ [Reactions to Gemini Neon](README.md#read-687) · [Gemini Neon](../../Gemini%20Neon/README.md#read-687) · [Astra 6.3](../README.md#read-687)
 
-<!-- source-blob 6171ddb008a7e8b8605655ffd97730050e5aeb53 -->
+<!-- source-blob cf3eeb2b67e4109da4ee2a43dd0db015a9f977f3 -->
