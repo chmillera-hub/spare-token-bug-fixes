@@ -16,7 +16,7 @@ If you take away *being there* then you've got somebody who loves you very much 
 
 If you leave out telling the truth then it's lovely and it's *lonely.* They've never had a fight. She's got something that she hasn't told him in eleven years because he'd be hurt. So he's in love with a woman who's got a piece missing and she lies there next to him at night and thinks *you'd leave if you knew.* She can't be loved past the place where she quit telling him.
 
-Leave out the not hurting and you've got what's in a whole lot of songs. It's got everything else. He's there and he's honest and he's brought supper and every so often there's a hand up or there's a voice that makes her stomach drop. I'd say that it isn't three quarters of love. It's zero. It's like asking how much of the soup's all right apart from the glass. If she's got to listen to his keys in the door in order to find out what kind of night it's going to be then she isn't being loved. She's being *kept.* If that's your house then none of this is about trying harder with the other three. I'd want you to talk to somebody who knows how folks get out safely. It's 1-800-799-7233 and they'll pick up at any hour and you can call from someone else's phone. Going's when it's the most dangerous so do it with help.
+Leave out the not hurting and you've got what's in a whole lot of songs. It's got everything else. He's there and he tells the truth and he's brought supper and every so often there's a hand up or there's a voice that makes her stomach drop. I'd say that it isn't three quarters of love. It's zero. It's like asking how much of the soup's all right apart from the glass. If she's got to listen to his keys in the door in order to find out what kind of night it's going to be then she isn't being loved. She's being *kept.* If that's your house then none of this is about trying harder with the other three. I'd want you to talk to somebody who knows how folks get out safely. It's 1-800-799-7233 and they'll pick up at any hour and you can call from someone else's phone. Going's when it's the most dangerous so do it with help.
 
 And if there's no sharing of the food then it's a poem. I mean it about anything that keeps a body going. If one of them's eating and the other isn't then you can say what you want to about souls.
 
@@ -34,7 +34,7 @@ That gets called a communication problem. They'll be told to go and see somebody
 
 So when folks in office give speeches about how the family's falling to pieces I'd like to know what they've done about February. If you want for people to stay together then you could begin by not putting them out in the snow.
 
-*That's a pretty dull idea of love though. What about being swept off your feet? Some of us like the rain. If you boil it down to being decent and doing the dishes then you've described a good roommate.*
+*That's a pretty dull idea of love though. What about being swept off your feet? Some people like the rain. If you boil it down to being decent and doing the dishes then you've described a good roommate.*
 
 I'd never take the rain away from anybody. If two people have got all four of those and they're also nuts about each other and break a lamp now and then for happy reasons then I'm all for it and I'd send them a lamp.
 

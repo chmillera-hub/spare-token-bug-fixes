@@ -44,8 +44,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (1473 pages):
+### Added 24 December 2026 (1475 pages):
 
+- [The meter that goes back to zero](reactions-to-gemini-neon/the-meter-that-goes-back-to-zero.md): a commentary that answers Gemini Neon 831 on what it does to somebody to never once be done paying. Twelve years of rent and not one brick. Why being billed for being alive is different from buying something and why a person who owns her own roof is so much trouble to boss around.
+- [Who made kindness against the rules?](reactions-to-gemini-neon/who-made-kindness-against-the-rules.md): a commentary that answers Gemini Neon 832 on how a hug and a pot of soup and a spare room got to be somebody's legal problem. Throw the food out in case somebody gets sick and do not touch her in case she sues. Who taught everybody to be this scared of each other and who sends the bill for it.
 - [Why a good pun makes people laugh and a bad one makes them groan](reactions-to-gemini-neon/why-a-good-pun-makes-people-laugh-and-a-bad-one-makes-them-groan.md): a commentary that answers Gemini Neon 827 on what is going on when two people crack up over one word on a terrible day. A cheap pun hijacks the conversation and a good one tells the truth twice at once. Why tired broke people are so funny and why the folks in charge keep an eye on jokes.
 - [The ear never put up that fence](reactions-to-gemini-neon/the-ear-never-put-up-that-fence.md): a commentary that answers Gemini Neon 828 on what a phone hears when somebody says that he is tired of the wait. Say peace or piece out loud and nobody can tell which. What gets sorted out by spelling and what gets thrown away and why people say the truest things when they are too tired to type.
 - [The wait and the weight](reactions-to-gemini-neon/the-wait-and-the-weight.md): a commentary that answers Gemini Neon 829 on what it does to a body to be kept waiting and who gets kept and who never does. Waiting for a callback and a bed and a decision. Why it is not empty time and how making people wait is one of the quietest ways there is of having power over them.
