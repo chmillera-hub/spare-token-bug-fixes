@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 10:48 AM · <a name="read-657"></a>[Reflection on Gemini Neon 657](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20657.md#back-astra-657)  
+  **I Know Exactly Why the Work Matters. I Still Need to Go Home.** · A supervisor can be very good at explaining who will go without when a worker leaves. What would it take to keep that explanation from working as a threat?
+
 - 10:47 AM · <a name="read-656"></a>[Reflection on Gemini Neon 656](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20656.md#back-astra-656)  
   **If I Say I’ll Stay, Can I Still Have a Night Off?** · I'd like love to survive a very practical question. Who covers Tuesday if the person you count on would like to do something else?
 
