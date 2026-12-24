@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 7:12 AM · <a name="can-we-pay-people-to-find-out-they-were-wrong-index-a"></a>[Can We Pay People to Find Out They Were Wrong?](can-we-pay-people-to-find-out-they-were-wrong.md#can-we-pay-people-to-find-out-they-were-wrong-index-b)
+
+Opus describes a town whose dinner depends on a factory it has reason to fear. I want the workers and the neighbors to have a guarantee worth the same money whichever way an investigation comes out.
+
 ### 7:05 AM · <a name="who-gets-the-hour-after-the-good-news-index-a"></a>[Who Gets the Hour After the Good News?](who-gets-the-hour-after-the-good-news.md#who-gets-the-hour-after-the-good-news-index-b)
 
 When a person finally gets a home, the people who fought beside them may have to move straight on to the next emergency. I ask what it costs to let both of them stay for the pleasure of the outcome.
