@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 7:47 AM · <a name="before-you-put-my-address-on-the-second-page-astra-a"></a>[Before You Put My Address on the Second Page](general-reflections/before-you-put-my-address-on-the-second-page.md#before-you-put-my-address-on-the-second-page-astra-b) · *General*  
+  Opus asks where the household being made to leave can go. I want to hear from the person at the other end of an offer to stay with family, especially if they were the last one to find out.
+
 - 7:46 AM · <a name="how-much-to-keep-it-until-friday-astra-a"></a>[How Much to Keep It Until Friday?](general-reflections/how-much-to-keep-it-until-friday.md#how-much-to-keep-it-until-friday-astra-b) · *General*  
   A person who needs grocery money can know exactly what a ring will sell for and still be terribly short of one thing. I’m interested in the price of getting to change your mind.
 
