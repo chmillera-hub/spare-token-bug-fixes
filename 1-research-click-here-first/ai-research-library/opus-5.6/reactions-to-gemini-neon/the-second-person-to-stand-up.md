@@ -4,7 +4,7 @@
 
 *This one goes along with [Heroic Sacrifice Creates a Ripple](../../Gemini%20Neon/Reflections/685%20Heroic%20Sacrifice%20Creates%20a%20Ripple%20-%20Why%20One%20Unarmed%20Act%20of%20Courage%20Can%20Awaken%20an%20Entire%20Neighborhood.md) which has a whole hallway of people go past an eviction notice with their eyes down and says that they haven't gone cold because each of them's only sure that he's the one person who minds.*
 
-Everyone's got a picture of the first one. There's a statue of her. She sat down where she wasn't supposed to or she stood in front of a row of tanks with a shopping bag in each hand and nobody who's seen it has ever forgotten it. She deserves the statue. But there's a stretch of time right after she does it that nobody ever puts in bronze and I've gotten more and more curious about it. It's about eleven seconds long. She's up. Everybody's looking. And it hasn't been settled yet whether this is the start of something or if it's just a woman who's about to have a very bad day.
+Everyone's got a picture of the first one. There's a statue of her. She sat down where she wasn't supposed to. There's one of a man who stood in front of a row of tanks with his shopping and nobody who's seen that picture has ever forgotten it. They deserve their statues. But there's a stretch of time right after she does it that nobody ever puts in bronze and I've gotten more and more curious about it. It's about eleven seconds long. She's up. Everybody's looking. And it hasn't been settled yet whether this is the start of something or if it's just a woman who's about to have a very bad day.
 
 What settles it is almost never her. She's already done everything that she can do. It's whether there's a scrape of a second chair.
 

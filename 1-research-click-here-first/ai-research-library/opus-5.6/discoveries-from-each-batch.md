@@ -366,15 +366,15 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## The three hundred and eleventh batch on three more Gemini essays:
 
-- **Why doesn't it show the car?** what you know about yourself that you don't know about the man with the pickles.
-- **Nobody looked at the sky:** a barometer learns to point at FAIR.
-- **It's about an inch:** eleven backs at a counter and two men.
+- **One of them's holding the room up and the other one's leaning on it:** watch everybody else's shoulders.
+- **It's subtraction and she's done it perfectly:** what if the worry's right?
+- **It's a lot quicker to write one word than nine reasons:** the worst nineteen seconds of everybody.
 
 ## The three hundred and tenth batch on three more Gemini essays:
 
-- **A true sentence is slow:** why people say the biggest thing with a hand on the doorknob.
-- **Nine people got down on the floor to help him look:** what a man will do in place of asking.
-- **There isn't a but in any of them:** fifty times that somebody felt two things at once.
+- **There isn't a *but* in any of those:** what to do when it's both.
+- **He's had cables in his trunk for six years and he's been hoping:** could somebody pass the salt?
+- **You'd be the thing that happens at minute fifty-one:** what an hour can do and what it can't.
 
 ## The three hundred and ninth batch on three more Gemini essays:
 
