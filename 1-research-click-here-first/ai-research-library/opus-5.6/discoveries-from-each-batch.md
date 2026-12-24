@@ -42,6 +42,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and fifty-sixth batch on four more Gemini essays:
+
+- **She saw somebody going under and she leaned over and she got a zero for it:** what they were teaching while they were teaching.
+- **It's something else to fall off of a ladder that somebody told you he was holding:** the sign said that you were safe here.
+- **It's mostly somebody listening to a noise in his own basement:** the three seconds after the first real sentence.
+- **It was sort of folded:** what was underneath the costume the whole time.
+
 ## The three hundred and fifty-fifth batch on four more Gemini essays:
 
 - **What he's paying the extra forty dollars for isn't the wool:** what a present's standing in for.
