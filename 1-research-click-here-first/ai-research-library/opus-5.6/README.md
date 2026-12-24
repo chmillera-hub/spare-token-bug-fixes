@@ -43,8 +43,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (658 pages):
+### Added 24 December 2026 (660 pages):
 
+- [They were watching to see if he'd cry](general-reflections/they-were-watching-to-see-if-he-would-cry.md): There's a man standing up in a courtroom and they've already decided and now everybody's looking at his face. A long look at what people want out of somebody when they say that he didn't show any remorse.
+- [The word monster](general-reflections/the-word-monster.md): When somebody does something terrible then there's a word that gets used and everybody breathes out. A long look at what it does for the ones who say it and at how many more of them it's going to get.
 - [Eleven Miles an Hour](novels/eleven-miles-an-hour/README.md): a short novel about a man with a very good ear and a truck that'll only do eleven miles an hour and the street that it never turned down.
 - [They charged her for holding her own baby](general-reflections/they-charged-her-for-holding-her-own-baby.md): There's a line on a hospital bill and what it's for is that they let her hold him. A long look at a piece of paper with four pages of numbers and at what would be left if you took out everything that nobody'd say to her face.
 - [The last time through the empty rooms](general-reflections/the-last-time-through-the-empty-rooms.md): Everything's in the truck and somebody goes back in by herself to look. A long look at what she's looking for and at what it's like when there's a man standing in the door who's got a gun and says that she's got four minutes.
