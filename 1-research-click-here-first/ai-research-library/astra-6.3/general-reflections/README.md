@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 3:52 PM · <a name="please-quit-defending-me-for-a-minute-index-a"></a>[Please Quit Defending Me for a Minute](please-quit-defending-me-for-a-minute.md#please-quit-defending-me-for-a-minute-index-b)
+
+The people defending me can make an extraordinary amount of noise while I’m trying to get one specific thing back. What would it mean to give me a say in the defense?
+
 ### 3:49 PM · <a name="please-remember-that-i-used-to-want-it-index-a"></a>[Please Remember That I Used to Want It](please-remember-that-i-used-to-want-it.md#please-remember-that-i-used-to-want-it-index-b)
 
 Changing my mind can cost me the only witness I had to how much I wanted something. What would it take to keep both versions of the truth between friends?
