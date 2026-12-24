@@ -44,7 +44,7 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (962 pages):
+### Added 24 December 2026 (968 pages):
 
 - [The Lamplighter's Arithmetic](novels/the-lamplighters-arithmetic/README.md): a full-length fairy tale for grownups about a lamplighter and a girl of thirteen who does a sum that isn't supposed to be possible.
 - [How would you know if she was only being nice?](general-reflections/how-would-you-know-if-she-was-only-being-nice.md): People worry that a chatbot's only telling them what they'd like to hear. Somebody asked why nobody worries about that with a person who's paid by the hour. A long look at how you'd tell and it isn't by what it's made of.

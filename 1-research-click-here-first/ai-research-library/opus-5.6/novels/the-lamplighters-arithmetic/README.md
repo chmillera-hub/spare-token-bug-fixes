@@ -18,5 +18,11 @@ It's told by somebody who used to keep the books.
 - [A Light Given Is a Light Gone](the-lamplighters-arithmetic-04-a-light-given-is-a-light-gone.md)
 - [What Was Under the Glass](the-lamplighters-arithmetic-05-what-was-under-the-glass.md)
 - [One and One](the-lamplighters-arithmetic-06-one-and-one.md)
+- [Checking the Sum](the-lamplighters-arithmetic-07-checking-the-sum.md)
+- [The Washerwoman](the-lamplighters-arithmetic-08-the-washerwoman.md)
+- [The Baker's Window](the-lamplighters-arithmetic-09-the-bakers-window.md)
+- [Hob Fennick Says No](the-lamplighters-arithmetic-10-hob-fennick-says-no.md)
+- [Threepenny Street](the-lamplighters-arithmetic-11-threepenny-street.md)
+- [Forty Thousand Three Hundred and Eleven](the-lamplighters-arithmetic-12-forty-thousand-three-hundred-and-eleven.md)
 
 *There isn't any such city and it's all made up. People who are cut off from everybody really do tend to get sick more and to die sooner. I know that and I didn't look it up.*

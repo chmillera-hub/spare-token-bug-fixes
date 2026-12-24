@@ -67,3 +67,5 @@ Pell sat back on her heels. Her nose was running and she'd forgotten to wipe it.
 [Back to What Was Under the Glass](the-lamplighters-arithmetic-05-what-was-under-the-glass.md)
 
 [The front of the book](README.md)
+
+[On to Checking the Sum](the-lamplighters-arithmetic-07-checking-the-sum.md)
