@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 5:32 PM · <a name="read-790"></a>[Reflection on Gemini Neon 790](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20790.md#back-astra-790)  
+  **I Stepped Off. Is Anybody Else Here?** · An empty evening can be the first evidence of how badly somebody wants company. A village worthy of the name has some work to do on its side of the invitation.
+
 - 5:31 PM · <a name="what-would-make-the-next-death-necessary-astra-a"></a>[What Would Make the Next Death Necessary?](general-reflections/what-would-make-the-next-death-necessary.md#what-would-make-the-next-death-necessary-astra-b) · *General*  
   I object to asking the living to prove that earlier deaths meant something by agreeing to more killing. There are demanding ways to honor a sacrifice that leave everybody alive.
 
