@@ -42,6 +42,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and fifty-fourth batch on four more Gemini essays:
+
+- **A picture's like a knock on the door and there's got to be somebody who gets up:** two million people watched it and then it was Friday.
+- **She's sitting in the bath being maintained:** what it does to talk about people as if they were equipment.
+- **It turned off the lights in order to save the walls:** why somebody feels like she's four feet up and a little bit behind.
+- **It got the bread and it got the neighbor too:** what it does to be told that you didn't see it.
+
 ## The three hundred and fifty-third batch on four more Gemini essays:
 
 - **There isn't a number for four o'clock:** five calls on a Friday night and what each one was that afternoon.
