@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 10:40 AM · <a name="we-can-split-it-evenly-after-you-order-index-a"></a>[We Can Split It Evenly After You Order](we-can-split-it-evenly-after-you-order.md#we-can-split-it-evenly-after-you-order-index-b)
+
+How six friends can put a price on the right to object in the last five minutes of dinner, and why a person might spend the whole evening doing arithmetic instead of talking.
+
 ### 10:37 AM · <a name="what-time-did-you-check-the-hot-water-index-a"></a>[What Time Did You Check the Hot Water?](what-time-did-you-check-the-hot-water.md#what-time-did-you-check-the-hot-water-index-b)
 
 A building can pass an inspection at two in the afternoon and fail the last person who needs a shower every morning. How a whole household can end up arguing over a repair.
