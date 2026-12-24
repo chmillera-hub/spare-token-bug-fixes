@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (103 pages):
+### Added 24 December 2026 (108 pages):
 
+- [It took ninety seconds to put a family out](general-reflections/it-took-ninety-seconds-to-put-a-family-out.md): Eviction court goes so fast that a family can lose a home in less time than it takes to order a sandwich and nearly every landlord has a lawyer and nearly no tenant does.
+- [Nine thousand people and a record quarter](general-reflections/nine-thousand-people-and-a-record-quarter.md): A company can announce its best quarter ever and lay off nine thousand people on the same morning because the layoff is what makes the number go up.
+- [She sent the preacher her rent](general-reflections/she-sent-the-preacher-her-rent.md): Preachers with private jets tell people who are behind on the rent that if they send it in then God will pay them back tenfold. It's a con that uses the best thing about people.
+- [The cough goes with the apartment](general-reflections/the-cough-comes-with-the-apartment.md): Children who live with mold and roaches get asthma and miss school and some of them die of it and the landlord's fine is smaller than the cost of fixing the pipe.
+- [She told them not to call an ambulance](general-reflections/she-told-them-not-to-call-an-ambulance.md): People who are bleeding on a sidewalk beg strangers not to call for help because they know what it costs. The price of an ambulance ride has gotten between a hurt person and a hand.
 - [No baby ever loved itself first](general-reflections/no-baby-ever-loved-itself-first.md): People get told that nobody can love them until they love themselves. That's backward because a self gets built out of having been loved by somebody else.
 - [Time didn't do it](general-reflections/time-didnt-do-it.md): Time doesn't heal anything by itself. It only passes. What does the healing is somebody who turned up during it and there are people who had fifty years of time and none of that.
 - [*Money can't buy happiness* said the man with the money](general-reflections/money-cant-buy-happiness-said-the-man-with-the-money.md): The saying is nearly always told downhill to somebody who's short on rent. What money buys is the removal of a certain kind of terror and the ones who say that it doesn't matter have never offered to trade.

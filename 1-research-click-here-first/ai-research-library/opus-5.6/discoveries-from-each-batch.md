@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and sixty-seventh batch on what's standing between people and a hand:
+
+- **It takes longer to order a sandwich:** somebody'll at least ask him what he wants on it.
+- **They're what he's got to sell this month:** nine thousand people went out so that a number could go up.
+- **It's by which way the envelope's going:** that's how a person can tell two churches apart.
+- **The answer had an address:** a doctor asked what a child was sick from.
+- **Somebody reversed the wire:** she was hurt and she was yelling for people to keep help away.
+
 ## The hundred and sixty-sixth batch on sayings that only travel downhill:
 
 - **Somebody goes first:** she thought that you'd hung the moon and all you'd done was spit up on her.

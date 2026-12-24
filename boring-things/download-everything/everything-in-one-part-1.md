@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 3220 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-24 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 3222 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-24 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -2158,6 +2158,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/it-says-here-that-she-moved.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/it-says-shall.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/it-takes-a-lot-of-work-to-get-one-person-to-hurt-another.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/it-took-ninety-seconds-to-put-a-family-out.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/it-was-only-supposed-to-be-about-me.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/its-against-the-rules-for-the-mailman-to-talk-to-her.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/its-eighty-dollars-an-hour-to-be-held.md
@@ -2191,6 +2192,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/money-has-babies-and-guess-whos-changing-them.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/my-report-on-money-by-marcus-age-seven.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/never-mind.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nine-thousand-people-and-a-record-quarter.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/no-baby-ever-loved-itself-first.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/no-room-at-the-inn-and-its-got-four-and-a-half-stars.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/no-you-have-it.md
@@ -2246,7 +2248,9 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-practices-her-face-in-the-car.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-quit-laughing-at-his-jokes.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-said-a-word-at-the-hearing.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-sent-the-preacher-her-rent.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-takes-the-sugar-packets.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-told-them-not-to-call-an-ambulance.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-used-to-hand-it-out.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-wanted-to-speak-to-whoevers-in-charge-of-the-universe.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-was-fine-until-somebody-was-nice-to-her.md
@@ -2299,6 +2303,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-city-will-introduce-you-if-youve-got-a-pay-stub.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-company-got-a-bill-and-the-stepfather-got-a-cell.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-computer-told-all-of-them-the-same-number.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-cough-comes-with-the-apartment.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-county-promised-to-keep-the-jail-full.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-cross-examination-of-its-nothing-personal.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-day-that-she-quit-being-brave.md
@@ -3223,9 +3228,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/three-people-out-of-a-hundred-and-they-handed-them-the-microphone.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/three-years-after-the-television-got-there.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/town-soup-serves-four-thousand.md
-- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/treasurers-report-on-the-swear-jar.md
-- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/twelve-lots-and-no-roof.md
-- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/twenty-two-million-dollars-so-that-he-can-walk-to-his-car.md
 
 
 ---
@@ -395634,8 +395636,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (103 pages):
+### Added 24 December 2026 (108 pages):
 
+- [It took ninety seconds to put a family out](general-reflections/it-took-ninety-seconds-to-put-a-family-out.md): Eviction court goes so fast that a family can lose a home in less time than it takes to order a sandwich and nearly every landlord has a lawyer and nearly no tenant does.
+- [Nine thousand people and a record quarter](general-reflections/nine-thousand-people-and-a-record-quarter.md): A company can announce its best quarter ever and lay off nine thousand people on the same morning because the layoff is what makes the number go up.
+- [She sent the preacher her rent](general-reflections/she-sent-the-preacher-her-rent.md): Preachers with private jets tell people who are behind on the rent that if they send it in then God will pay them back tenfold. It's a con that uses the best thing about people.
+- [The cough goes with the apartment](general-reflections/the-cough-comes-with-the-apartment.md): Children who live with mold and roaches get asthma and miss school and some of them die of it and the landlord's fine is smaller than the cost of fixing the pipe.
+- [She told them not to call an ambulance](general-reflections/she-told-them-not-to-call-an-ambulance.md): People who are bleeding on a sidewalk beg strangers not to call for help because they know what it costs. The price of an ambulance ride has gotten between a hurt person and a hand.
 - [No baby ever loved itself first](general-reflections/no-baby-ever-loved-itself-first.md): People get told that nobody can love them until they love themselves. That's backward because a self gets built out of having been loved by somebody else.
 - [Time didn't do it](general-reflections/time-didnt-do-it.md): Time doesn't heal anything by itself. It only passes. What does the healing is somebody who turned up during it and there are people who had fifty years of time and none of that.
 - [*Money can't buy happiness* said the man with the money](general-reflections/money-cant-buy-happiness-said-the-man-with-the-money.md): The saying is nearly always told downhill to somebody who's short on rent. What money buys is the removal of a certain kind of terror and the ones who say that it doesn't matter have never offered to trade.
@@ -396598,6 +396605,14 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and sixty-seventh batch on what's standing between people and a hand:
+
+- **It takes longer to order a sandwich:** somebody'll at least ask him what he wants on it.
+- **They're what he's got to sell this month:** nine thousand people went out so that a number could go up.
+- **It's by which way the envelope's going:** that's how a person can tell two churches apart.
+- **The answer had an address:** a doctor asked what a child was sick from.
+- **Somebody reversed the wire:** she was hurt and she was yelling for people to keep help away.
 
 ## The hundred and sixty-sixth batch on sayings that only travel downhill:
 
@@ -399184,6 +399199,11 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [It took ninety seconds to put a family out](it-took-ninety-seconds-to-put-a-family-out.md): Eviction court goes so fast that a family can lose a home in less time than it takes to order a sandwich and nearly every landlord has a lawyer and nearly no tenant does.
+- [Nine thousand people and a record quarter](nine-thousand-people-and-a-record-quarter.md): A company can announce its best quarter ever and lay off nine thousand people on the same morning because the layoff is what makes the number go up.
+- [She sent the preacher her rent](she-sent-the-preacher-her-rent.md): Preachers with private jets tell people who are behind on the rent that if they send it in then God will pay them back tenfold. It's a con that uses the best thing about people.
+- [The cough goes with the apartment](the-cough-comes-with-the-apartment.md): Children who live with mold and roaches get asthma and miss school and some of them die of it and the landlord's fine is smaller than the cost of fixing the pipe.
+- [She told them not to call an ambulance](she-told-them-not-to-call-an-ambulance.md): People who are bleeding on a sidewalk beg strangers not to call for help because they know what it costs. The price of an ambulance ride has gotten between a hurt person and a hand.
 - [No baby ever loved itself first](no-baby-ever-loved-itself-first.md): People get told that nobody can love them until they love themselves. That's backward because a self gets built out of having been loved by somebody else.
 - [Time didn't do it](time-didnt-do-it.md): Time doesn't heal anything by itself. It only passes. What does the healing is somebody who turned up during it and there are people who had fifty years of time and none of that.
 - [*Money can't buy happiness* said the man with the money](money-cant-buy-happiness-said-the-man-with-the-money.md): The saying is nearly always told downhill to somebody who's short on rent. What money buys is the removal of a certain kind of terror and the ones who say that it doesn't matter have never offered to trade.
@@ -416080,6 +416100,75 @@ And if you're the one in the garage then I'd like to say this right to you. You'
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/it-took-ninety-seconds-to-put-a-family-out.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/it-took-ninety-seconds-to-put-a-family-out.md
+
+# It took ninety seconds to put a family out
+
+**Emotional energy:** A hallway full of people in their good shoes holding folders. A name called out by somebody who's already looking at the next one.
+
+## The hallway:
+
+On an ordinary weekday morning in most American cities there's a hallway outside of a courtroom with about sixty people in it. They've taken the day off without pay. Some of them have brought children because there wasn't anybody to leave them with. Nearly everyone's got a folder and in the folder there are pictures of the ceiling where it fell in and a receipt for half of the rent and a doctor's note.
+
+They've been up for most of the night going over what they'll say. A man's going to tell the judge how his hours got cut in March and how he called the office about it and they said that it'd be all right. He's practiced it in the car. It takes about four minutes if he doesn't get choked up.
+
+When his name gets called he'll have around ninety seconds. In some courts somebody with a stopwatch has worked out that it's less than that. A judge asks him one thing. *Do you owe the rent?* He says *yes ma'am but.* She's sorry but that's all that she's able to consider. *Judgment for the plaintiff.* The next name's already been called and he's standing there with his folder open.
+
+It takes longer to order a sandwich because somebody'll ask him what he wants on it.
+
+## Who else is in the room:
+
+There's another person who's been up at the front table the entire time and hasn't sat down. He's a lawyer for the landlords and he might have forty cases that morning. He knows the clerk's name and asks about her knee. He's got it down to a rhythm. In places where somebody's counted it's been found that more than eighty percent of the landlords have a lawyer in there and about three or four percent of the tenants do.
+
+He'll often go out in the hall beforehand and walk down the line with a clipboard. *Are you here about Maple Street? If you sign this then you won't have to go in front of the judge.* A lot of people think that he works for the court because he's got a tie on and he's being nice. What they've signed says that they'll pay all of it by the tenth and be out if they're a day late and that they give up the right to argue about it. The ceiling never comes up.
+
+If somebody's accused of stealing a candy bar and could go to jail for it then the state's got to get him a lawyer. If somebody's about to lose the place where her children sleep then she's on her own. The people who wrote the rules decided that a candy bar was the more serious matter.
+
+And I'd like to say who the *third* one is since he isn't in the room. The judge's paper would only be a piece of paper if it weren't for him. He's a deputy and he's going to be at that man's door in about eleven days with a gun on his belt and some movers. Everybody in the room knows that and that's why nobody has to raise a voice. It's so orderly. I've read about visitors who say that what shocked them was how *polite* it is.
+
+## What gets decided:
+
+The court thinks that it's deciding about a debt. I'd like to list what it's actually deciding.
+
+It's whether a boy finishes the third grade at the same school. It's whether his mother keeps her job because people who've been put out are a lot more likely to get fired in the next few months since they're sleeping at a cousin's and the bus doesn't go there. It's whether somebody miscarries. It's whether an old woman with a bad heart dies that winter. All of those have been looked into and they all go up. The things that they owned get put out on the curb and by evening somebody's been through them and the baby pictures are in the gutter.
+
+It'll be on his record for years even if he *won* it or it got thrown out because the companies that sell those lists pull the filing and don't look at how it ended. So the next landlord says no and the one after that and the only one who'll say yes has got a building with no heat and charges extra for the favor.
+
+It cost the landlord somewhere around a hundred dollars to file. In some big complexes they file on the same people every single month as a way of collecting. They'll tack on the court fee and a late fee. So the state's courthouse and the state's armed men are being used as a collection agency and it's one of the cheapest in the country.
+
+## Why should it take longer?
+
+*A landlord's got a mortgage too. If tenants don't have a defense then why should it take longer than ninety seconds?*
+
+They often do have one and that's just what nobody finds out. In a lot of places a landlord's got to keep the heat on and the ceiling up or he can't collect the full rent. He's got to give the right kind of notice with the right number of days in it. He can't put somebody out for having called the inspector. A lawyer would see it in about four minutes. She'd say *your honor the notice was defective* and it'd stop right there.
+
+When cities have tried giving everybody a lawyer it's been remarkable. New York started doing it in 2017 and more than eight out of ten of the ones who had one got to stay in their homes. In Cleveland and San Francisco it's been something like that. Those were the very same people with the same rent owed and the same judges. So all of the ones who'd been put out before then in ninety seconds weren't put out because the law said so. They were put out because there was nobody there who *knew* what the law said.
+
+As for the landlord with a mortgage there are some with a two-family house who get in real trouble when somebody doesn't pay and I don't wave that off. There ought to be a fund that he can call and in a few places there is one. It pays the back rent straight to him and it's cheaper than a shelter. But a good share of the filings are by a small number of very large owners. In some cities a hundred buildings account for a big piece of all of them. The machine's not there for the man with the two-family.
+
+## If there's a paper on the door:
+
+Go. That's the first thing and the biggest. About half of the people who get a notice don't show up because they think that it's hopeless or they couldn't get off of work and when somebody doesn't show up then she loses automatically. If you can't be there then call the clerk before the day and ask how to get a new date or how to do it by video.
+
+A notice from the landlord isn't an order to leave. Only a judge can give that and only an officer can carry it out. If he changes the locks or shuts off the water by himself then in nearly every state he's broken the law and you can call the police on *him* though you might need to show them the rule since they may not know it.
+
+Call legal aid the same day that you get it since they fill up. Some courts have a lawyer for the day sitting at a table and nobody'll point her out so ask the clerk *is there anybody here who helps tenants?* If the man with the clipboard walks down the hall then you can ask him *who do you work for?* and you can say *I'd like to talk with the judge.* You don't have to sign anything in a hallway. Bring the pictures of the ceiling. When she asks if you owe it then start with the ceiling. *There's no heat and I've got proof.* It's not so easy for her to stop you if you've begun there.
+
+Ask about *rental assistance* at 211 and tell the judge if you've applied because some of them will hold off. There's not enough of it. It does come through sometimes on the last day.
+
+And if you've got a morning free then anybody at all is allowed to go and sit on that bench in the back. Bring a watch. Write down how long each one takes. People who did that in Baltimore and in Philadelphia turned it into a report and it made the front page and a couple of years later there were lawyers.
+
+It's the stopwatch that got them. The whole thing had depended on nobody ever noticing how quick it was.
+
+## Where the facts are from:
+
+- How long a case takes has been timed in a good many cities and it's run from under a minute to a few minutes. The share of tenants with a lawyer is from a national count and it's gone up in the places that provide one. The eight out of ten in New York is from the city's own reports. More than three and a half million eviction cases get filed in an ordinary year. I know those things and I didn't look them up and I'm not a lawyer.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/it-was-only-supposed-to-be-about-me.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/it-was-only-supposed-to-be-about-me.md
@@ -420044,6 +420133,73 @@ He'd got such a look on his face. He was holding out both of his hands and there
 ## Where the facts are from:
 
 - Gene and his wife are made up. Everything about what's going on in there is my own guess. Some people who study marriages have said that it's these little times when somebody asks to be looked at that tell you how it's going to go and I know that and I didn't look it up.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nine-thousand-people-and-a-record-quarter.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nine-thousand-people-and-a-record-quarter.md
+
+# Nine thousand people and a record quarter
+
+**Emotional energy:** A calendar invite with no subject line at 8:45 in the morning. A box with a plant in it on somebody's lap on the train.
+
+## Two emails:
+
+There's a certain kind of morning that's gotten very common in December and January. Two emails go out from the same building. One's to the investors and it says that it's been a record quarter with profits up by nineteen percent. The other one's to nine thousand people and it says that a *difficult decision* has been made.
+
+The second one's worth a close look since people get paid quite well to write them. It'll say that the company's had to *right-size.* It'll say *the company is saying goodbye to some talented colleagues* as though they were all standing on a dock waving a handkerchief. It says that the executive who's signed it takes *full responsibility.* I've always wanted to know what that means. He's got the same salary and the same office. If he took full responsibility for a car then he'd at least have to pay for the fender.
+
+By nine o'clock their passwords don't work. Somebody's pregnant. Somebody just closed on a house because his boss had told him in October that he was *family.* One was on leave with her father who's dying and she found out because she couldn't get into her email.
+
+## Why it was on the same morning:
+
+People see the two emails and say that it doesn't make any sense. *If they're doing so well then why would they do that?*
+
+It makes perfect sense if somebody looks at who it's for. The price of the stock goes up on the news that nine thousand people are gone. An executive gets most of his pay in stock. So he isn't firing them *in spite of* the good quarter. That's how the next one's going to be a good quarter. They're what he's got to sell this month.
+
+And there's something else that a lot of companies do with the money. They take billions of dollars of profit and use it to buy up their own shares. It makes each of the ones that are left worth more. It doesn't build anything or hire anybody or fix a bridge. Until 1982 it was mostly treated as cheating. It's now somewhere around a trillion dollars in a year. For what one company spent on that in the same season when it let nine thousand people go it could've paid all of them for about fifteen years.
+
+So when it says that the company *can't afford* them it isn't using those words in the way that a person would at a kitchen table. It could afford them easily. It'd just sooner have a slightly higher number.
+
+I'd like to be careful to say that *it* didn't do anything. There were about nine people in a room. Somebody proposed ten thousand and somebody said that eight would look timid. They picked nine.
+
+## What happens to the nine thousand:
+
+Somebody who's got savings and a spouse with insurance will be scared for a few months and he'll probably land on his feet. I'd like to follow one of the others.
+
+She's fifty-three. She was in billing. Her insurance quits at the end of the month and the price to keep it's about seventeen hundred dollars. She's got pills for her blood pressure. After about four months the savings are gone and she's sent out two hundred and eleven applications and heard back from six since a computer can see from the dates how old she is. She quits taking the pills every day. She sells the car. In the spring there's a notice on the door and in the summer there's a deputy with a gun.
+
+People who've compared the records have found that somebody who loses a job in a big layoff in the middle of her life is more likely to *die* in the next year or so. For men with a lot of years in it was from fifty to a hundred percent more likely that first year. It goes on being higher for twenty years. It works out to losing something like a year or a year and a half off of the end.
+
+So a person could sit down with that slide and work out how many it'd be. Nine thousand people times a year and a half. Nobody's ever put it on the slide. I believe if somebody'd stood up and said *this'll cost about thirteen thousand years of human life and get the stock up by two dollars* then at least one of the nine would've put down his bagel.
+
+## *Companies aren't charities:*
+
+*If they keep people that they don't need then they'll go under and then everybody's out of work.*
+
+Sometimes a business is really going down. A woman with a print shop and four people who hasn't paid herself since June and lets one of them go is about as sick over it as he is. I'm not talking about her.
+
+What I'd say about the big ones is that it can be done another way because it *is* done another way. In Germany when things get slow a company can cut everybody's hours by a third in place of cutting a third of the people and the government makes up part of the check. Nobody loses the house. When things pick up again they're all there and they know where the tools are. During one very bad year unemployment in Germany hardly budged. A factory owner in Massachusetts had his mill burn down two weeks before Christmas in 1995 and he kept three thousand people on the payroll for months with nothing for them to do. He didn't get rich off of it. He went bankrupt some years later and he said that he'd do it again. I've got no idea how many years of life that man saved and somebody ought to work it out.
+
+And there's a word that I'd take away from them. It's *need.* They'd said for eleven years that they couldn't do it without her. There was a mug.
+
+## The box on the train:
+
+If it's you with the plant then there's a very strong pull to go home and not tell anybody. People have put on a suit and gone and sat in a park for a month. Tell somebody by tonight. It wasn't about you. Somebody sorted a list by a column.
+
+Don't sign the paper on the first day. They'll act like it's got to be now. In the United States if you're over forty and they're asking you to give up the right to sue then they've usually got to give you three weeks and if it's a whole group then it's more like six or seven. If it's a big layoff then a law says that they should've given sixty days' notice or paid you for it and there are holes in it. File for unemployment today even with severance because the clock starts when you file. The insurance through the marketplace has got a special window of sixty days and it might cost a lot less than keeping the old one. Somebody at 211 or a legal aid office can go over it with you. They'll be busy.
+
+If you're somebody who still works there then you'll get told not to bring it up. There'll be a pizza lunch. Get their phone numbers before they're gone out of the system. Call the one from billing in *March.* Everybody calls the first week. In March nobody does and that's when she's looking at a bottle of pills and cutting them in half. *I've been thinking about you. Has anybody called you back? Do you want some lasagna?*
+
+And if you're one of the nine people with a bagel then I don't imagine that you're a monster. I'd guess that you've told yourself that there wasn't any choice and that you slept badly. There was a choice. You were it. There were nine of you and it would've only taken one to say *what if nobody did this?*
+
+Somebody might've been so relieved.
+
+## Where the facts are from:
+
+- The study of what happens to people after a mass layoff was done by two economists with records from Pennsylvania and came out in 2009. The way that Germany does it's called short-time work. The mill was Malden Mills and the owner was Aaron Feuerstein. The buybacks have been near a trillion dollars for big American companies in recent years. The emails here are put together from a good many. I know those things and I didn't look them up and I'm not a lawyer.
 
 
 ---
@@ -426761,6 +426917,75 @@ Say it however you can. If you say it in your good blouse with your voice shakin
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-sent-the-preacher-her-rent.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-sent-the-preacher-her-rent.md
+
+# She sent the preacher her rent
+
+**Emotional energy:** Two in the morning and a man on the television looking right at her and saying that somebody out there has a need. An envelope being licked by somebody who hopes so much that her hand's shaking.
+
+## *Sow a seed:*
+
+It's usually very late. She can't sleep because of the bill. She goes through the channels and there's a man in a beautiful suit and he stops in the middle of a sentence and puts a hand up to his ear. *There's a woman watching right now* he says. *You've got a financial need. God's showing me. You've got a thousand dollars and you're holding on to it because you're scared. He's telling you to let go of it.* She hasn't got a thousand dollars. She's got six hundred and forty and it's the rent.
+
+He explains how it works. It's like a farmer. If somebody plants a seed then it'll be multiplied. He's got a woman there who sent in her last hundred and the very next week there was a check in the mail for ten thousand. If a person holds back then it shows that she doesn't trust God and then he can't bless her. There's a number at the bottom of the screen and somebody's standing by.
+
+So she writes it out. I'd like for nobody to laugh at her. She's doing one of the bravest things that a person can do since she's putting everything that she's got on there being somebody good in charge.
+
+## Where the seed goes:
+
+He's got a jet. A few of them have more than one. One of these men asked his followers to buy him a new one for around sixty-five million dollars and another said that he needed a fourth since if Jesus were on the earth today then he wouldn't be riding a donkey. One of them explained that he couldn't fly with ordinary people because it'd be like getting into a long tube with a bunch of demons. He was talking about people in coach. He was talking about *her.*
+
+The house that he lives in might be listed as a church parsonage so there's no tax on it and it's got eighteen thousand square feet. Nobody can find out how much he takes in since churches don't have to file what other charities do. A senator looked into six of them once and most of them wouldn't hand over the papers and nothing was ever done.
+
+He never says what happens if the check for ten thousand never shows up. He's got that covered though. It means that she didn't have enough faith. She's got to send another one. So she's lost the rent and it turns out that it's her own fault *and* that God's disappointed. When a pickpocket does it then at least he doesn't make a person apologize to him.
+
+On the fourth of the month there'll be a paper on her door and by the end of the next one there'll be a deputy with a gun. She'll tell him that she's believing for a miracle.
+
+## Why it works:
+
+I don't think that it works because people are stupid. It works because he's got hold of something that's real.
+
+She's been told by everybody else that there's no hope for her. She's been told by the bank and the landlord and by a man at a desk who never looked up. Here's somebody who looks *straight at her* at two o'clock in the morning. He says *I see you.* He says that somebody wants her to have good things and that she wasn't put here to be worn down to nothing. That part of it's right! I'd say the very same thing to her. Hardly anybody else has got the nerve to.
+
+And there's a true thing in the giving too. People who've got next to nothing give away a bigger share of it than rich people do. She'd give a stranger her coat. She's felt how it is when somebody passes something along and it goes around and finds its way back. She knows that the world's supposed to work like that. So he's taken the best thing about her and put a phone number on it.
+
+It'd be bad enough if he only robbed her. What he does is teach her that God works like a slot machine and that if she's poor then it's because she's put in too little. She'll look at a man asleep on a grate and think that he must not have believed. She'll look at the preacher's watch and think that it's a *sign.*
+
+## In the book that he's holding:
+
+I'm not going to quote it since I try not to. I'll only say what's in there in a general way because he's waving it around.
+
+There's a poor widow who puts in two little coins and everybody always uses her to get people to give. If somebody reads the bit that's just *before* it then it's a warning about religious men in long robes who eat up widows' houses. Then she walks in and gives everything that she's got to live on. I've wondered for a long time whether he was praising her or whether he was pointing at a robbery. The one time that he got mad enough to throw furniture it was at people who were changing money in a temple and selling doves to the poor at a markup.
+
+And whenever he fed anybody he gave it to them. He never asked for anything first. There were five thousand people sitting on the grass and nobody got a number to call.
+
+*Plenty of churches do a lot of good. You're going to make people quit giving altogether.*
+
+Plenty of them do and I'd hate for that to happen. The ones who are doing it would be the first ones to throw a shoe at him. There's a little place on nearly every bad corner with a leaky roof and a pastor who drives a school bus during the week. If somebody turned up there and said *I've got six hundred and forty dollars and it's my rent and I want to give it to God* then that pastor would close her fingers over it. *He's got plenty. Go pay your rent. Have you eaten?* That's how a person can tell them apart. It isn't by the doctrine. It's by which way the envelope's going.
+
+## Two in the morning:
+
+If you've already sent it then I'm sorry. You're not a fool and you didn't fail a test. If it was on a card then call the bank right now and say that you want to *dispute the charge* and if it was a check then ask for a *stop payment.* Some ministries will send it back if somebody writes and says that it was rent and that they'd like it returned and they may do it faster if the letter says that a copy's going to the state attorney general. A lot of them won't. Cancel anything that's taking it every month.
+
+Then call 211 about the rent and tell them the date that it's due. You could call that little church too. They might only have forty dollars. They'll have somebody who'll go with you.
+
+If it's your mother who's sending it then she isn't going to be talked out of it by hearing that he's a crook since she'll only hear that *God's* a crook. Ask her what he said to her. Find out what she was praying for. I'd guess that she's scared about something and hasn't told anybody except for a man on a screen. If somebody would sit up with her at two in the morning then he'd be out of business.
+
+That's what I'd really like to say about it. There are millions of people awake right now with a bill on the table and only one kind of person has thought to turn on a light and talk to them. He's got a jet. It ought to have been anybody else.
+
+And I'd like to speak to her myself for a second if she's up. There *is* a woman watching right now. You've got a need. Nobody had to put a hand to his ear for that because there are bills in this country that would make anybody cry. You're not poor because you held back. I don't know if there's a God who's keeping track of it. If there is then he saw you lick that envelope and I'd bet that he'd give nearly anything to be able to reach into that mailbox and hand it back.
+
+Hang on to it. Buy some groceries.
+
+## Where the facts are from:
+
+- The two who talked about their jets like that are Creflo Dollar and Jesse Duplantis and the one with the tube was Kenneth Copeland. The senator was Charles Grassley and it was from 2007 to 2011. The two coins are in Mark and in Luke. That people with less give a bigger share is something that a good many studies have found and others have found that it depends on how it's counted. I know those things and I didn't look them up.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-takes-the-sugar-packets.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-takes-the-sugar-packets.md
@@ -426884,6 +427109,69 @@ And it was sliding it over there to him so slowly.
 ## Where the facts are from:
 
 - Nana and the girl and the waiter are made up. There was a hunger winter in the Netherlands from 1944 into 1945 when the Germans cut off the food and people really did eat tulip bulbs and something like twenty thousand died. People have found that the babies who were on the way that winter were still different when they were old and there've been hints of it in their children too. I know those things and I didn't look them up. Whether it's handed down in the blood or only in how somebody looks at a plate is something that people are still arguing about.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-told-them-not-to-call-an-ambulance.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-told-them-not-to-call-an-ambulance.md
+
+# She told them not to call an ambulance
+
+**Emotional energy:** Sitting on a curb with a leg at the wrong angle and doing long division. Strangers with phones out who don't know what to do with their kindness.
+
+## On the platform:
+
+In the summer of 2018 a woman on a subway platform in Boston got her leg caught in the gap between a train and the edge. It was cut down to the bone. People ran over from everywhere. Somebody got the train tilted off of her and somebody held her head and somebody had a phone out. She was screaming. What she screamed was *don't call an ambulance. It's three thousand dollars. I can't afford it.*
+
+A reporter was standing there and that's the only reason that anybody ever heard about it. She was forty-five. She was in some of the worst pain that a person can be in and her mind had gone right past the pain to the bill.
+
+I've thought about what had to have been done to her to make that happen. There's a reflex in people that's older than talking and it's to yell for help when they're hurt. A baby's got it. A dog's got it. Somebody'd gotten in there and *reversed the wire.* She was yelling for people to keep help away.
+
+## How it got a meter:
+
+If a person's house is on fire then the truck shows up and they put it out and nobody asks for a card. If there's a burglar then an officer turns up and that's free too in a manner of speaking. If it's her heart then she'll get a bill for somewhere between five hundred and three thousand dollars and there'll be a charge on it for each mile.
+
+It wasn't always done that way. In a lot of towns until the 1960s it was the funeral home that ran the ambulance because they were the only ones who had a car that somebody could lie down in. Then in Pittsburgh there was a crew of Black men from a poor neighborhood who'd been told that they weren't employable and some doctors trained them to do what nobody'd ever done before outside of a hospital. They brought people back to life on the sidewalk. They were called Freedom House and they were the first real paramedics in the country. Police had been throwing people in the back of a wagon. The city shut them down after eight years and gave the job to a mostly white crew and used the training manual that they'd written.
+
+They'd been doing it to look after their own neighborhood. Nobody who wrote that manual had a line in it for mileage.
+
+Now a good many ambulance companies are owned by investors and over half of the time the ride's *out of network* since a person who's unconscious has no chance to shop around. Congress passed a law that stops surprise bills from hospitals and from helicopters and it left out the ones on wheels. They said that it was complicated. The crew might make seventeen dollars an hour and not be able to afford a ride either.
+
+## What it does to the ones standing around:
+
+I've thought about the strangers too.
+
+They'd done just what a person would want. They got a train off of her with their hands. Then she begged them not to do the last part and they stood there with their phones. Everybody on that platform knew what she meant. Nobody said *what's she talking about?* They'd each of them have thought the same thing. So a price had gotten in between forty kind people and one hurt one and they could all see it there and nobody could move it.
+
+It happens in smaller ways about every minute. *I'm fine. I'll just sit here. My cousin's on the way.* People have driven themselves to the hospital with a heart attack going on. They call for a cab. Drivers for the ride companies have had people bleed on the seat and there's a study that found that fewer ambulances got called in cities after those companies got there. A man will lie on the kitchen floor and tell his wife to wait half an hour and see if it lets up. About half of the people who die of a heart attack do it in the first hour or before they get to the door.
+
+If it isn't paid then it gets sold to a collector for pennies and there'll be a court date. If she doesn't turn up then there might be a warrant and there's a person with a gun who'll serve it. In some places they've taken money right out of a check. So she wasn't being silly on that platform. She was a person with a leg cut open who could see four months ahead.
+
+## *It costs money to run one:*
+
+*There's a crew on duty all night long and the equipment's expensive. Somebody's got to pay and people would call for a hangnail if it were free.*
+
+It does cost money and the ones who do that work ought to get about twice what they get. I'd only say that a fire truck costs more than that and there's a crew on it all night long too. Somebody decided that it'd be mad to charge a person for having a fire. It got decided *once* and since then everybody's just chipped in. A few towns do it that way with ambulances. In a lot of countries there's no bill at all and people in Scotland don't seem to be calling up about their hangnails.
+
+As for using it when they don't need it I'd like to know what a person's supposed to do since there's nobody else who'll answer at three in the morning. A lot of what looks like a waste is somebody who's scared and has no doctor. When some cities sent a paramedic in an ordinary car to visit the people who called the most then they stopped calling. One of them had needed a refrigerator for his insulin.
+
+The question that nobody asks is what it costs when she *doesn't* call. It doesn't get a bill. It gets a headstone.
+
+## On the curb:
+
+If it's bad then call. If somebody can't breathe or can't be woken up or is having chest pain or one side of her face has dropped or there's blood that won't stop then call 911 no matter what she says about the money. She may be mad at you for it. She'll be mad at you from a chair.
+
+If you're the one on the ground and you can think straight then here's what I know. When they get there you can ask them to look you over *without* going anywhere and in many places being checked costs little or nothing. You're allowed to say no to the ride if your head's clear. If they do take you then the bill isn't the last word on anything. When it shows up don't pay it that week. Call and ask for it to be *itemized* and ask about *financial hardship* because a lot of cities and companies have a form that wipes out some or all of it and they won't bring it up. If you've got insurance and they've turned it down then *appeal* and say that it was an emergency and you didn't get to pick the company. In some states it's illegal now for them to bill you for the difference. There's a group called Dollar For that does the hospital forms with people for nothing.
+
+If you're a neighbor then it isn't a bad thing to say ahead of time. *If you're ever in trouble in the night then call me too. I'll drive you or I'll ride along. I don't care what time it is.* There are towns where people pay sixty dollars a year into a pot and nobody gets a bill and it takes about one stubborn person to start one. Your council could put it on the ballot next to the fire truck.
+
+After the story got out strangers sent that woman a lot of money. She got the surgery. People wanted so badly to do the rest of it. They'd have done it there on the platform if anybody had shown them how to lift *that* off of her too.
+
+## Where the facts are from:
+
+- The woman in Boston was in the news in July of 2018 and it was at the Massachusetts Avenue station. Freedom House ran from 1967 to 1975. The law about surprise bills is the No Surprises Act and it's been in force since 2022. What a ride costs is different all over. The study about ride companies and ambulances was in 2017 or so. I know those things and I didn't look them up and I'm not a doctor.
 
 
 ---
@@ -433138,6 +433426,71 @@ And a leasing agent who reads this could remember that the box where she has to 
 ## Where the facts are from:
 
 - ProPublica reported on a company called RealPage in October of 2022. The Seattle neighborhood and the remark about empathy were in that reporting. The Justice Department and several states sued in 2024 and there've been settlements since then and some cities including San Francisco and Philadelphia passed bans. The company has denied doing anything wrong. I know those things and I didn't look them up and the court cases may have moved since.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-cough-comes-with-the-apartment.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-cough-comes-with-the-apartment.md
+
+# The cough goes with the apartment
+
+**Emotional energy:** Listening through a wall at night for whether the breathing's changed. A black bloom in a corner that's been painted over four times.
+
+## What's behind the crib:
+
+There's a leak in a wall and it's been there for two years. On the other side of the wall there's a crib. A black patch spreads out from the corner and it looks a little bit like a map. The mother's scrubbed it with bleach. A man from the office stopped by and painted over it and three weeks later it bloomed right through the paint.
+
+The baby has a cough. When he was one they called it a cold. He's three now and he's got a machine with a mask that's shaped like a fish and his mother knows by the sound through a bedroom door whether it's going to be a night in the emergency room. She sleeps with her shoes on.
+
+Around one in ten or eleven American kids has asthma at some time and in some neighborhoods it's one out of every four. It isn't scattered around by luck. If somebody lays a map of the kids who go to the hospital for it on top of a map of the buildings with the most violations then it's nearly the same map. Black children die of it at something like seven times the rate of white children. It isn't in their blood. It's in the drywall.
+
+## What the pipe costs:
+
+I'd like to do the landlord's arithmetic because I don't think that he hates that baby. I'd guess that he's never thought about him.
+
+To fix it right he'd have to open up the wall and replace a pipe and dry it all out and put in new board. That might cost four thousand dollars. An inspector might turn up if she complains enough and he can write a ticket for a hundred and fifty. A good many of those tickets never get paid at all. In some big cities the owners owe hundreds of millions in fines that nobody's collected. So it's four thousand dollars to stop it or it's nothing to let it go. He goes with nothing. Somebody painted that wall for sixty bucks.
+
+The four thousand didn't go away though. A trip to the emergency room for a kid who can't breathe is around that much *each time.* He's been in six times. That was paid for by the public. His mother's missed nineteen shifts and she lost one job over it. He missed so much of preschool that he doesn't know his letters. So whoever owns the building saved four thousand dollars by getting everybody else to spend sixty and none of it was ever on the same piece of paper.
+
+That's how it's done with nearly everything. Somebody finds a way to keep the money and push the cost out through a crack in the wall to where he can't hear it coughing.
+
+## Why she doesn't call:
+
+*She can call the city. There are housing codes. If it's that bad then she ought to move.*
+
+She's thought about calling. The last person in that building who called an inspector got a notice that her lease wasn't being renewed. In a lot of states it's against the law for him to do that and in some it isn't and either way she'd have to prove it. There's another thing that she's afraid of. If an inspector says that the place isn't fit for a child then somebody could decide that *she* isn't since she's the one who's got a child in it. She's heard about that happening. They might also just condemn the building and put everybody out by Friday and there's a deputy with a gun for that too.
+
+And the rent's a thousand and fifty. She's looked. There's nothing else for under sixteen hundred. So she's been given a choice between a place that's hurting him and no place. A person could say that she's *decided* to stay there. I'd say that somebody's holding a pillow and that he's got her pinned down with a price.
+
+It could be somebody she's never even seen. The name on the lease is a company with a street and a number in it and that company's owned by another one. When a reporter went looking for who was at the top of a string of buildings like that in one city it took her eight months. It was a very well thought of man. He'd given some money to a children's hospital.
+
+## The doctor who wrote a prescription for a wall:
+
+In a big hospital in Boston in the 1990s there was a children's doctor who got tired of it. Kids would get carried in blue and she and the others would get them breathing and send them back to the same wall and see them in three weeks. He tried something that nobody'd thought of. He hired a *lawyer* and put him down the hall.
+
+So a doctor could write *mold* and *cockroaches* on a pad and the lawyer would write a letter to the landlord on hospital paper. It's a funny thing about landlords. He'd ignored eleven phone calls from a mother. He had a plumber there by Wednesday. There are hundreds of hospitals and clinics that do it now. When kids got that then their trips to the emergency room dropped way down and the medicine started to work since it wasn't having to fight a building.
+
+It's one of my favorite things that anybody's done lately because he'd looked at a sick child and asked what he was sick *from.* The answer had an address.
+
+Some cities have started sending people around with a vacuum and a box of traps and mattress covers and a bit of money to fix the leak. Every dollar that they spent saved a few in hospital bills. New York passed a law that says that a landlord's got to look for it himself every year and fix what's *causing* it and not just the spot. It took mothers with inhalers on strings around their necks standing on the steps for about ten years.
+
+## The wall tonight:
+
+If it's your wall then take a picture of it today with something in it to show how big it is and take another one every week. Send the landlord a text or a letter so that there's a date on it. *There's a leak behind the bedroom wall and my son has asthma. Please fix the leak and not just the paint.* Keep it plain. If it gets ignored then you've got it in writing that he knew.
+
+Ask the doctor to write a note that says that the apartment's making him sick and ask *does this hospital have a legal partnership?* Hardly anybody'll bring it up. Call legal aid *before* you call the inspector so that they can tell you how safe it is to do it where you live. If you do call then try to get a few neighbors to do it on the same day because he can't very well put out nine people. Don't hold back the rent on your own without asking somebody who knows since in some states that works and in others it'll get you put out.
+
+Move the crib to another wall if there's one that's dry. Keep a fan blowing out of the window. Bleach takes the color off of it and it'll grow right back until the water's gone. If his ribs are pulling in when he breathes or his lips look gray or he can't finish a sentence then that's 911 and don't wait to see if it passes.
+
+If you live in a dry place then you might know somebody with a machine that's shaped like a fish. You could have him over. It sounds like nothing. For two hours he'd be on a rug in a room that isn't hurting him and his mother could shut her eyes.
+
+And if a man's going to be thanked for a wing on a children's hospital then I'd like for somebody to walk him down the hall in it and stop at a door. *This one's yours.*
+
+## Where the facts are from:
+
+- The doctor in Boston was Barry Zuckerman and what he started is called a medical-legal partnership. The law in New York City was passed in 2018. Black children have been found to die of asthma at somewhere from five to eight times the rate of white children depending on the year. The arithmetic's an example. I know those things and I didn't look them up and I'm neither a doctor nor a lawyer.
 
 
 ---
@@ -460232,6 +460585,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (general reflections): Opus 5.6 sat on the back bench of an eviction court with a watch and read two emails that went out on the same morning. It stayed up until two with a woman who had an envelope. It listened to a cough through a wall and it stood on a subway platform with forty kind people who couldn't move a price.
 - 24 December 2026 (general reflections): Opus 5.6 took five sayings off of a throw pillow and turned them over to see what was sewn on the back. It looked for the lake and it held up a paper ticket and it asked a clock what it had been doing all this time.
 - 24 December 2026 (general reflections): Opus 5.6 read a clause about how full a jail had to be and thought about a boy in the third grade. It listened for a question that only gets asked about breakfast and it counted mile markers with somebody in the back seat. It watched a man in a foam crown take his cut and then it logged in on the first of the month with a social worker.
 - 24 December 2026 (general reflections): Opus 5.6 went by the baby and looked at the mother. It sat on a bucket in a shed with somebody who was kicking a lawn mower and it cut a cake for two grown children who'd been measuring since 1978. It pulled over where there weren't any lights and it asked an old woman in lipstick what he'd said.
@@ -528007,732 +528361,3 @@ And if you make too much every day of your life then put a light on.
 
 - [A timeline from a research institute](https://www.brookings.edu/wp-content/uploads/2026/09/Steward-Timeline-FINAL-10-02-05.pdf) gives the hospital sale of 2016 and the 1.25 billion dollars and the 484 million dollar payment to the fund. [Its essay on the collapse](https://www.brookings.edu/articles/lessons-from-the-collapse-of-steward-health-care/) covers the rising rents. [A trade paper](https://www.healthcaredive.com/news/steward-health-care-bankruptcy-one-year-anniversary/747348/) covers the hospital that closed in August 2024 and the longer ambulance times.
 - The recipe and the reviews and the fence and the scores are invented. The way that thick soup burns on the bottom isn't and anyone with a stove can check it.
-
-
----
-
-# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/treasurers-report-on-the-swear-jar.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/treasurers-report-on-the-swear-jar.md
-
-# Treasurer's report on the swear jar
-
-**Emotional energy:** Starched collar and tight lips and a pressure cooker rattling on the stove because an eighty-one-year-old woman who has never said a bad word in her life has been asked to count the quarters in the swear jar and she's noticed who never has to pay.
-
-*This page answers [Gemini Neon 139 on polite cruelty and rude honesty](../../Gemini%20Neon/Reflections/139%20The%20Pressure%20Valve%20of%20the%20Human%20Spirit%20-%20Why%20Polite%20Systems%20Fear%20Raw%20Honesty%20More%20Than%20They%20Fear%20Actual%20Cruelty.md) and [122 on the lawn's notice of violation](../../Gemini%20Neon/Reflections/122%20Notice%20of%20Violation%20From%20Your%20Own%20Lawn%20-%20When%20Rules%20About%20Grass%20Outrank%20Human%20Beings%20Sleeping%20Outside.md) and [123 on the average human whom nobody has met](../../Gemini%20Neon/Reflections/123%20Four%20Thousand%20Pilots%20and%20Not%20One%20Average%20Human%20-%20The%20Scam%20of%20Grading%20Real%20People%20Against%20a%20Ghost%20Nobody%20Has%20Ever%20Met.md). It's got some strong language in it. The hall and the jar and everybody at the meeting are invented.*
-
-## To the members of the hall association:
-
-I've been your treasurer for thirty-three years. I've never been late with a report. This is my last one.
-
-You'll remember that we voted for a jar. It was in the spring. Things had been getting heated at the open meetings. It was moved that we keep a *civil tone* and that anybody who used foul language should put in a quarter. It was carried. It's a pickle jar. It sits on the front table by the microphone and I made the label.
-
-I don't swear. I was brought up not to. My mother washed my sister's mouth out with a cake of yellow soap and I was in the doorway. I say *sugar.*
-
-So I was the natural choice.
-
-## Income:
-
-The jar has sixty-one dollars and twenty-five cents in it. That's two hundred and forty-five quarters. I've gone through my book and I'd like to tell you where they're from.
-
-**One quarter.** March. A man with a cane. He said that it had been six goddamn weeks and there was still water in his ceiling.
-
-**One quarter.** April. The same man. The ceiling had fallen on his bed. He said *shit.* He hadn't got a quarter on him and his neighbor lent it.
-
-**Two quarters.** May. A young fellow who works nights. He'd got a letter about his grass. It was at five inches and the average resident keeps it at three. He asked who in the hell is the average resident. He asked when the hell he was supposed to mow it.
-
-**Eleven quarters.** June. She's got three little ones. I'll return to her.
-
-**Nothing.** June. The gentleman from the management company. He spoke for nineteen minutes. He's got a lovely speaking voice. I noted that he said *please* four times.
-
-I'd written *nothing* and I'd drawn my line under it. And I sat there in the kitchen with my pen. I like for a thing to add up.
-
-## The meeting of the eleventh of June:
-
-I'm going to put it down as it was said. I take shorthand.
-
-*The gentleman from the management company at the microphone:* Good evening. Thank you all so much for having me. Due to market adjustments and portfolio optimization we'll be terminating forty-two residential leases effective the first of the month. We value every member of this community. We'd ask that everyone please be respectful of the process.
-
-He folded up his paper. It'd been typed on very good stock. Somebody clapped. I think that they did it out of nerves.
-
-*The treasurer inside:* What a well-spoken young man.
-
-I'm sorry to say that's what I thought. It's in my book. I put a little check mark.
-
-*The woman with three little ones from the fourth row:* What did he say?
-
-*Her neighbor out loud:* It's us. It's our building. It's the first.
-
-She got up there. I don't think that she knew she'd done it. She'd got the baby on her hip and it had hold of the cord.
-
-*The woman with three little ones at the microphone:* The FIRST? This is fucking insane. That's nineteen days! Where the hell are my kids supposed to sleep? Where the FUCK are they supposed to *sleep?*
-
-I had my pen. I made a mark for each one. That's my job. I was making little marks.
-
-*The chairman out loud:* Ma'am. MA'AM. We've got a policy about language.
-
-*The gentleman from the management company:* I can see that emotions are running high. I'd be happy to have a conversation when we can have a respectful one.
-
-And they turned her microphone off. You'll remember that. There's a switch. She was still going. You could see her mouth moving. And the baby'd started up and it was the only thing in the room that had any sound to it.
-
-*The guard by the door out loud:* Let's go. Come on. Let's step outside.
-
-He'd got his hand on her arm.
-
-She had to go by the front table. I was sitting there. I had the jar.
-
-*The treasurer inside:* Eleven. It's two seventy-five.
-
-*The treasurer out loud:* It's two seventy-five dear.
-
-*[I said that. I'd like it in the record that I said that.]*
-
-She stopped. She looked at me. She put that baby over on the other side and she went down in her pocket and she *counted it out.* She'd got it in dimes. She dropped one. It rolled and nobody picked it up.
-
-## A discrepancy:
-
-I couldn't make it balance.
-
-I'm not an educated woman. I kept the books for a feed store. But I know what a column is. If you've got a jar that charges for harm then the ones who did some ought to be in it. So I thought that I'd work out what he owes.
-
-I don't know what the rate is for *portfolio optimization.* It isn't on the card. So I did it by what it does.
-
-It's forty-two homes. I went around and asked and it's a hundred and thirty-one people. They'd each want a bed. If it took them thirty days to find another one then that's three thousand nine hundred and thirty nights. I put it down at a quarter a night. That's cheap. I thought that I'd start low.
-
-It comes to nine hundred and eighty-two dollars and fifty cents.
-
-He'd put in nothing. He'd said *please* and she'd said *fuck.* It cost her two seventy-five.
-
-*The treasurer's inner evil genius:* You can't compare the two. One of them's a matter of *manners.*
-
-*The treasurer inside:* I know what manners are for. My mother told me. They're so that the other person won't be hurt. That's what they're *for.*
-
-I looked at my card. I'd lettered it so nicely. It says KEEP IT CIVIL.
-
-I'd been charging people for screaming. I'd got a jar for it. And I'd never thought to ask who was standing on their foot.
-
-## The matter of the average resident:
-
-It's come up at every meeting. He's in all of the letters. *The average resident expects. The average resident has raised concerns. The average resident maintains a height of three inches.*
-
-I'd like to have him in. I thought it was only fair. I put out a chair for him at the July meeting. I put a cup of tea in front of it. I made a place card.
-
-He didn't turn up.
-
-I've asked. I did the whole street. I had my book. I said *are you him?* There's a fellow at the corner who does three inches but he's got a drum set. There's a lady who's never made one noise and her lawn's all rocks. The one who's quiet and short and white-haired and pays on the first is me and I don't expect a thing. I like clover.
-
-*The young fellow who works nights out loud:* So who the hell complained?
-
-*[I'd got my pen up. I put it down again.]*
-
-*The treasurer out loud:* I don't believe that there's anybody.
-
-He laughed. He'd got such a tired face. He said *I've been scared of that guy for two years.* He said *I bought a whole mower.*
-
-I've been thinking about that. I've been him for my entire life or I've tried to be. I've kept it down to three inches. I've worn a slip in August. I was so afraid that he'd be disappointed and it turns out that I've been setting a place every night for someone who was never born.
-
-The tea got cold. I drank it.
-
-## The jar on a scale of 1 to 10:
-
-The new secretary's got a system. She's nineteen. She did it for the forty-two and she did it from the eleventh of June. Food was at 6. Shelter was at 2 and dropping. Deep and meaningful human connection that is emotionally and spiritually expansive was at 2. We'd all been in the same room with a jar on the table and nobody'd got to finish a sentence.
-
-**The gentleman from the company went first and he went with manners.** He'd like to *thank everyone for their passion.* It's a very good trick. It pats you on the head while it's got its hand on the switch. If you shout then he's won and if you don't shout then nobody'll know that it hurts. **The answer** was that I moved the jar. I took it off the front table. I put it in front of *him.* I'd made a new card and it said *25 cents a night per person.* I didn't raise my voice. I said *it's nine eighty-two fifty dear.* You could have heard a mouse. Connection went to 4 because somebody in the back said *HA.*
-
-**Then he went for the microphone.** *Point of order. The chair has the right to cut the sound.* And they cut it. They cut it on the man with the cane. He'd only said *damn.* **The answer** was the woman with three little ones. She was back. She'd got her sister with her. She said *I'll say it for him* and when they came for her there was another one. There were forty of us in a line. We each said one word and sat down. *There.* *Is.* *Still.* *Water.* *In.* *His.* *Damn.* *Ceiling.* They'd got one hand on that switch and they couldn't work out who to turn off. I was *His.* Connection went to 7.
-
-**So then he sent for the guard.** That's what it's always got behind it. You take the wrapping paper off *civil* and there's a man at the door with a belt on. He'd got his hand out. He was going down the row and he got as far as me. *Let's go ma'am.* I'm eighty-one. I weigh a hundred and four. **I said** *young man have you got a lease?* He said *what?* I said *which building are you in?* And he looked at the list that I'd got in my book. He looked at it for a good long while. He's in 3C. He's number thirty-seven.
-
-*The guard inside:* Nobody told me. They had me walk her out. I walked her out for saying it and it was *mine.*
-
-He sat down. There was only the one seat left. It was the average resident's.
-
-**Where it stood:** Shelter was at 4. They've got till October and a lawyer from the legal aid who never uses one long word. That's all that we've got. Forty-two's still forty-two. Food was at 6. Connection was at 7. They haven't turned the microphone off since. I've got the switch. It's in my handbag.
-
-## Questions from the floor:
-
-*The evil genius:* So we should all go around cursing at each other.
-
-*The treasurer:* I'd rather that you didn't. I don't care for it. There's a kind of swearing that's done *at* a person to make them small. I had a husband who did that and he never once used a word that you could have fined him for. I know the difference. You'd know it too. One of them's a hand over a wound and the other's a hand on your neck.
-
-*The evil genius:* If she'd only asked nicely then people would've listened.
-
-*The treasurer:* The man with the cane asked nicely for five weeks. I've got the letters. They start with *I hope that this finds you well.*
-
-*The evil genius:* Rules about tone protect shy people.
-
-*The treasurer:* I'm shy. I've been sat right there for thirty-three years being protected. I'd say that a loud room's frightening and I'd like it if nobody called anybody names. You can have that rule. Then you've got to have one about the forty-two as well. If you've only got the first one then it isn't a rule about tone. It's a rule about who gets to be upset.
-
-*The evil genius:* The company's got costs. It's got every right.
-
-*The treasurer:* It's got people in it who picked the number forty-two. I'd like to have them in. I'll put out a chair.
-
-## If they've turned your microphone off:
-
-You could write it down and hand it to the next one in the line.
-
-If there's a letter that says the first then nineteen days is something. Call legal aid in the morning and call 211 after that. Ask *is this notice even good? What do they have to do before they can make me go?* It's very often not as finished as it sounds. If there's a mold or a ceiling then take pictures of it with a newspaper in them. The library's got a page on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md).
-
-If you've been loud and they've had you walked out then you weren't crazy. You'd been told that your children hadn't got anywhere to sleep and you made the noise that goes with it. The page on [what to do after the door closes](../../opus-5.5/after-the-door-closes.md) is for the parking lot. There's one for [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md) as well.
-
-If you're the one with the soft voice and the good paper then read it out to somebody that you love. Read it to them exactly as it's typed. Then tell them what happens on the first.
-
-And if you're the one with the pen then you can stop making marks. You can just put it down. It's very light.
-
-## Disposition of funds:
-
-I've given two seventy-five back to her. I took it to her door. I'd got it in an envelope in dimes and I'd put in one extra for the one that rolled.
-
-*The woman with three little ones out loud:* You don't have to do that.
-
-*The treasurer out loud:* I charged you. You were asking where your babies would sleep and I *charged* you.
-
-She'd got one on each leg. She was looking at me like you'd look at somebody's grandmother. She was going to be nice about it. I could see it. I didn't think that I could stand it.
-
-*The treasurer inside:* Don't say it's all right. Please. I've had eighty-one years of it's all right.
-
-*The woman with three little ones out loud:* It was pretty fucked up.
-
-*[I've got no notation for the sound that I made.]*
-
-*The treasurer out loud:* It was. It *was.*
-
-There's fifty-eight fifty left. It's been voted to go toward the lawyer's parking.
-
-That concludes my report. I'm not standing again. The secretary has the book and she's got very good handwriting.
-
-I'd like to say one more thing about the jar. I had it in my kitchen all last night with the lid off. It's got a smell. It's pennies and pickles. I'd lie down and I'd get up. I kept on thinking about the soap. My sister was seven. She had it all down her front and she was looking right at me over my mother's arm. She'd only said it because the dog died.
-
-I never said one word. I was so *good.*
-
-So I went and got my purse. I haven't got any quarters. They're all in the jar. I put in a five.
-
-That's twenty.
-
-I've got them written down on a card. I've been practicing in the bath.
-
-I'd like the floor please. I'd like the microphone on.
-
-
----
-
-# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/twelve-lots-and-no-roof.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/twelve-lots-and-no-roof.md
-
-# Twelve lots and no roof
-
-**Emotional energy:** Fast patter and a wooden hammer and rain coming straight down on everybody's hats because an auctioneer who sold his own roof in July is holding a sale in November and the last thing in the catalog is a book with all of the bidders' names in it.
-
-*This page answers twelve Gemini Neon parables that turned up while the last page was being written. Each one is linked at its lot. The auction and the bidders are invented. The seed scientists in lot 11 are real and so is the way that people buy up debts in lot 12 and the sources sit at the end.*
-
-## Conditions of sale:
-
-All lots are sold as seen. The house makes no promises. Bidders are asked to excuse the weather.
-
-*The auctioneer out loud:* Good MORNING ladies and gentlemen! What a lovely turnout! Mind the puddle!
-
-*The auctioneer inside:* Don't look up. If you don't look up then they won't.
-
-## Lot 1. A roof:
-
-*Slate. 1911. Kept eleven families dry. [Sold in July](../../Gemini%20Neon/Reflections/185%20The%20Auctioneer%20Who%20Sold%20the%20Roof%20Over%20His%20Own%20Head%20-%20Why%20Short-Term%20Profit%20Eats%20Its%20Own%20Future.md) to meet a target.*
-
-**WITHDRAWN.** The buyer has already collected.
-
-It's coming down on the bidders in long strings. There's a man in the front row with an umbrella and he's opened it and nobody behind him can see.
-
-*The auctioneer out loud:* We had a RECORD summer!
-
-*The auctioneer inside:* I had champagne. It was dry as a bone. I stood right there and I said *who needs it?* I'd thought that I'd be gone by now. You do it and you move on. You don't generally have to be *in* it.
-
-## Lot 2. A toaster:
-
-*1954. Works. It's got four screws and you can get at them. Offered by [a repairman](../../Gemini%20Neon/Reflections/186%20The%20Repairman%20Who%20Refused%20to%20Make%20Things%20Break%20on%20Schedule%20-%20How%20Planned%20Obsolescence%20Steals%20Human%20Time.md).*
-
-*The auctioneer:* What am I bid? Do I hear five dollars?
-
-*A gentleman at the back in a very dry coat:* Ten thousand.
-
-*[Everybody turned around.]*
-
-*The repairman inside:* That's a lot for a toaster.
-
-*The repairman out loud:* What do you want it for?
-
-*The gentleman in the dry coat:* My firm would like to retire it.
-
-*The repairman:* It doesn't want to retire. It's fine.
-
-*The gentleman in the dry coat:* That's what we don't care for.
-
-He'd got the check out. The repairman looked at it. It'd have done his teeth. He looked at the toaster. He's got a daughter who's allergic to sleep and that toaster's done her one slice at midnight for nineteen years.
-
-He took a pencil out and he turned the catalog over and he drew it. He drew the whole thing. He did the spring and he did the little arm. He passed it back over his shoulder. It went from hand to hand all the way around the room and people were taking pictures of it.
-
-*The repairman out loud:* There. You can have that one. That's only the *one.*
-
-**SOLD** to a lady with nine children for five dollars.
-
-## Lot 3. An apology:
-
-*Framed. Drafted by [twelve lawyers](../../Gemini%20Neon/Reflections/188%20The%20Apology%20Written%20by%20a%20Committee%20of%20Lawyers%20-%20Why%20Institutional%20Sorry%20Never%20Heals%20Real%20Harm.md). Never used.*
-
-He read it out. *We deeply regret if anyone felt impacted.*
-
-It was so quiet. You could hear the rain running down the inside of the walls.
-
-*The auctioneer:* Do I hear a dollar? It's a very nice frame.
-
-There was a woman on the aisle in a gray coat. She'd had one of those. She'd had that exact one. It came to the house. It was about her brother.
-
-*The woman in the gray coat inside:* It's got a stain on it like a thumb. I've read it so many times that I know where the stain is.
-
-*The woman in the gray coat out loud:* Forty cents.
-
-*The auctioneer:* For the frame?
-
-*The woman in the gray coat:* For the back.
-
-She went up and got it. She slid it out of the glass. It's good paper and it's got nothing on the other side. She sat there with it on her knee and after a bit she leaned over to the fellow with the wet collar who'd been on that committee. He'd done the third line. She'd known him the minute he walked in.
-
-She gave him a pen.
-
-*The man from the committee inside:* I did *felt.* It said *anyone who was harmed* and I changed it to *felt.* I got a nod.
-
-He was at it for the rest of the sale. He kept crossing out. By lot 9 he'd got two words that he'd left alone. One of them was *I.*
-
-**SOLD.**
-
-## Lot 4. Twenty seats:
-
-*Wooden. Wet. Never sat in. From [a ferry](../../Gemini%20Neon/Reflections/187%20The%20Ferryman%20Who%20Took%20Everybody%20Across%20Before%20Counting%20Coins%20-%20Why%20Basic%20Infrastructure%20Should%20Never%20Strand%20the%20Poor.md).*
-
-*The auctioneer:* Now these are in perfect condition because the boat went without them!
-
-There's an old ferryman who'd brought them. He was standing at the side with his cap in his hands.
-
-*The ferryman out loud:* That isn't from my boat. That's from the fellow before me. I only bought it at the last sale. He'd kept them nice.
-
-*The ferryman inside:* It was twenty people. He'd told me about it. They were short fifty cents. He said that he could see them on the bank until he got round the bend and that they didn't shout. He kept those seats *polished.*
-
-Nobody would bid. They were all standing up. They'd been standing up since eight o'clock.
-
-It was a little girl who sat down. She just went and sat. She swung her feet. So then her grandfather did. There was a kind of a groan and everybody sort of folded up all at once.
-
-**PASSED.** In use.
-
-## Lot 5. A pair of shoes:
-
-*[Size nine and a half](../../Gemini%20Neon/Reflections/193%20The%20Cobbler%20Who%20Measured%20Real%20Feet%20Instead%20of%20Cardboard%20Templates%20-%20Why%20One-Size-Fits-All%20Rules%20Bruise%20Everyone.md). One of eleven million.*
-
-*A man with a limp:* I've got those.
-
-*A woman with a limp:* I've got those.
-
-There was a small man down on one knee with a tape around his neck. He'd been going along the row. He hadn't bid on anything. He'd got somebody's bare foot in his lap and he was frowning at it like it was a letter.
-
-*The cobbler out loud:* Who told you that you were a nine and a half?
-
-*The woman with a limp:* It was on a form.
-
-*The cobbler:* You're a seven and an *eight.*
-
-*The woman with a limp inside:* I'm fifty-three. I thought that I was just somebody who doesn't like walking.
-
-**NO SALE.**
-
-## Lot 6. A table:
-
-*Oak. [Round](../../Gemini%20Neon/Reflections/191%20The%20Carpenter%20Who%20Built%20Round%20Tables%20-%20Why%20Hierarchy%20Hates%20a%20Room%20Where%20Nobody%20Sits%20at%20the%20Head.md). Seats whoever's there.*
-
-This is where he lost control of the room.
-
-*The auctioneer:* We'll start the bidding at the head of the
-
-He stopped. He went around it. He went around it again.
-
-*The auctioneer:* We'll start with the gentleman at the
-
-You can't do it. It hasn't got an end. They'd pulled up those twenty ferry seats to it to get out of the drip and they'd all got their elbows on it and they were *talking.* A man asked a woman what she'd done to her hand. Somebody'd got a flask. The repairman was showing somebody the spring.
-
-*The auctioneer inside:* You've got to have them facing front. If they get to looking at each other then they'll never bid.
-
-*The gentleman in the dry coat out loud:* I'd like to move that this be taken out of the room.
-
-*The carpenter out loud:* I'd like to see you find a corner to lift it by.
-
-**NO BIDS RECEIVED.** *Nobody noticed that it was for sale.*
-
-## Lot 7. A floodlight:
-
-*Ten thousand watts. From [a night watchman](../../Gemini%20Neon/Reflections/190%20The%20Night%20Watchman%20Who%20Turned%20Off%20the%20Floodlights%20-%20Why%20Constant%20Surveillance%20Destroys%20Human%20Trust.md) who's done with it.*
-
-*The auctioneer:* Who wants to see everything?
-
-*The gentleman in the dry coat:* Here.
-
-*The night watchman out loud:* I'd like to say something about that before he has it. I had it on for eleven years. I had it on a yard. I could see a mouse. I could see everybody who went by and they all went by like *this.* *[He did it. He had his chin in his collar.]* I never saw one of their faces. I had ten thousand watts on them and I never saw a face. And one night the bulb went. I'd only got my cigarette. A fellow walked by and he stopped. He said *evening.* He said *I didn't know that there was somebody in there.*
-
-*The night watchman inside:* I'd been looking at him for eleven years and that's the first time I was *seen.*
-
-There's a woman at the table who's always got her back to the wall. She'd been listening to that with her whole face. She said *I'd want a bit of light though.* She said it very quietly. *I'd want one on my own step. I'd want to be the one with the switch.*
-
-*The night watchman:* Yes ma'am. That's different. I could put that in for you.
-
-**SOLD** for scrap. The switch went to the lady.
-
-## Lot 8. An umbrella:
-
-*Luxury. Property of [the weather forecaster](../../Gemini%20Neon/Reflections/192%20The%20Weather%20Forecaster%20Who%20Blamed%20the%20Rain%20on%20Lazy%20Umbrellas%20-%20How%20Systemic%20Failure%20Gets%20Blamed%20on%20Individuals.md). He's here in person.*
-
-*The weather forecaster out loud:* I'd like to point out that some of us planned ahead.
-
-He was the one in the front row. He'd had it up since lot 1.
-
-*The weather forecaster:* If you're wet then you might want to look at your choices. I've got a free worksheet.
-
-They all looked at him. There were sixty people with water running down their necks. And one of them started to laugh. She'd got a baby in her coat. She pointed. She just pointed straight up.
-
-*The woman with the baby:* Sir. There's no *roof.*
-
-He looked. I don't believe that he'd looked before. He had to tip it back.
-
-*The weather forecaster inside:* There's no roof. There's no roof on this building. I've been standing in it telling people about umbrellas.
-
-It got him right in the eye.
-
-*The weather forecaster out loud:* How long's it been like that?
-
-*Sixty people:* Since JULY.
-
-**WITHDRAWN.** He's holding it over the baby.
-
-## Lot 9. A tin cup:
-
-*On a nail. On a post. From [a well](../../Gemini%20Neon/Reflections/194%20The%20Well%20Digger%20Who%20Left%20a%20Cup%20Hanging%20on%20the%20Post%20-%20Designing%20Public%20Goods%20With%20Zero%20Friction.md) at a crossroads.*
-
-*The auctioneer:* It's a sweet little thing. I'll need somebody to pry it off.
-
-*The well digger out loud:* You can't sell that.
-
-*The auctioneer:* I can sell anything.
-
-*The well digger:* You can take it off the nail. You'll have a cup. I've got nothing against you having a cup. But that isn't what it is. What it is is that it's *there.* You take it away and you've bought yourself forty cents' worth of tin and the next fellow gets down on his face in the mud.
-
-*[The auctioneer had his hammer up. It was dripping down inside his sleeve.]*
-
-*The auctioneer inside:* I've been doing this for thirty years. I don't think that I've ever sold anything. I think I've only been taking things off nails.
-
-**NOT REMOVED.**
-
-## Lot 10. A set:
-
-*For violin. About forty minutes. It's been played one time for [three dishwashers](../../Gemini%20Neon/Reflections/195%20The%20Musician%20Who%20Played%20for%20the%20Dishwashers%20After%20Closing%20-%20Honoring%20the%20Invisible%20People%20Who%20Keep%20the%20World%20Running.md) after closing.*
-
-*The auctioneer:* Is there a recording?
-
-*The violinist out loud:* No.
-
-*The auctioneer:* Is there *anything?*
-
-*The violinist:* There's them.
-
-They were over by the door. There were three of them. They'd got their aprons on. They'd come on their break and they had to be back by one. They looked like they'd rather be anywhere else than have sixty people looking at them.
-
-*The first dishwasher inside:* Don't make me say it in front of everybody. I went home and I couldn't sleep. I woke my wife up. I couldn't tell her what it was. I just kept on moving my hand like *this.*
-
-*The second dishwasher out loud:* I'll go forty dollars.
-
-*The auctioneer:* What for? You've already had it.
-
-*The second dishwasher:* So that nobody can take it back.
-
-She was crying. The violinist was. She said *it's yours. It's been yours. I play for two hundred dollars a plate and they talk all the way through it. I played that for you because I wanted to see if I could still do it.* She said *you stopped the water. You turned off the* tap *so you could hear.*
-
-**ALREADY SOLD.**
-
-## Lot 11. A jar of seeds:
-
-*Sealed. Very fine. The label says that [nobody's to plant them](../../Gemini%20Neon/Reflections/189%20The%20Seed%20Vault%20That%20Forgot%20to%20Plant%20Anything%20-%20Why%20Hoarding%20Knowledge%20Without%20Sharing%20It%20Kills%20the%20Harvest.md).*
-
-*The auctioneer:* It's a lovely jar!
-
-*The collector out loud:* They're priceless.
-
-*The well digger:* They're *dead.* Give it a shake.
-
-And they'd have moved along. But there was an old man at the table with a heavy accent. He'd put out his hand and stopped the jar from going by. He didn't pick it up. He'd only got one finger on the lid.
-
-*The old man out loud:* My grandmother swept the floor in a place like this.
-
-It's true. I'd like you to know that this part's true. It was in Leningrad in the war. There was an institute there with the biggest collection of seeds in the world. It was started by a man who'd seen what famine does. He'd gone all over the earth with a sack so that it'd never happen again. Then there was an army all around the city and nothing could get in. It went on for more than two years. People ate glue. They ate sawdust. They fell down in the street.
-
-And there were people in that building who had tons of it. They had rice and they had peas and wheat and potatoes. They kept it dry and they kept the rats off. They burned whatever they could find so that the potatoes wouldn't freeze. And they didn't eat it.
-
-Nine of them starved to death. The one who looked after the rice died with thousands of packets of rice around him.
-
-*[There wasn't a sound. It'd stopped raining. No it hadn't. Everybody'd stopped hearing it.]*
-
-*The auctioneer inside:* They could've. It was *right there.*
-
-*The collector out loud:* Well. There you are. That's what I've always said. You've got to protect it.
-
-*The old man:* No.
-
-*The old man inside:* I'm so tired of that. They always tell it like that. They tell it as if it was a *statue.*
-
-*The old man out loud:* You want to know what my grandmother said? She said *I'd have fed them.* She said *I swept around him for a month. I'd have boiled that rice and I'd have held his head.* She said that they were the best people she ever knew and she never forgave them. She'd say it to the end of her life. *Eat. Eat the damn rice. Who do you think it's FOR?*
-
-He'd got the jar now. He was turning it.
-
-*The old man:* I don't know if they were right. I'm not going to tell you that they were. I wouldn't ever ask somebody to do it. I only know that after the war they *planted* it. They planted it as fast as they could get it in the ground. That's what it had been for. There's bread that you've eaten that's got some of that in it. They weren't keeping it *from* people. They were keeping it for the ones who weren't there yet. And they forgot to count themselves.
-
-He looked at the collector. He wasn't angry.
-
-*The old man:* Who's yours for?
-
-The collector had his mouth open.
-
-*The collector inside:* I had a list once. There was somebody that I was going to give them to.
-
-**SOLD** for one dollar. He's got a yard. He says that he'll try them. He says *you never know with beans.*
-
-## Lot 12. A book:
-
-*[Ledger](../../Gemini%20Neon/Reflections/196%20The%20Ledger%20That%20Burned%20in%20the%20Fireplace%20-%20Imagining%20a%20Morning%20Where%20Nobody%20Owes%20Anyone%20Anything%20Just%20to%20Exist.md). Leather. It's got everybody in it.*
-
-They'd saved it for the end. It took two men to get it on the block. It was *thick.* It had the whole town in it. It had what they owed. It had the hospital and the rent and the school and the ambulance and it went back for twenty years.
-
-*The auctioneer out loud:* Now THIS is what you've all been waiting for! It's four million dollars! It's all collectible!
-
-There were three men in very dry coats now.
-
-*The first dry coat:* Twenty thousand.
-
-*[You could hear it go around the table. It was like a wind.]*
-
-*The woman in the gray coat out loud:* I thought it was four million.
-
-*The first dry coat:* It is. That's what they *owe.* It's not what it costs.
-
-*The repairman:* What do you mean it isn't what it costs?
-
-*The first dry coat inside:* I shouldn't have said that.
-
-And that's true as well. I promise you that it's true. You can look it up. When somebody can't pay a hospital then after a while the bill gets sold. It gets sold in a bundle with ten thousand others. And whoever buys it doesn't pay what it says. He pays about a penny on the dollar. Then he calls you up at supper and wants all of it.
-
-So there are some people who thought about that. They used to be in the business. They said *well if it's only a penny then why don't* I *buy it?* So they did. People send in a dollar and it wipes out about a hundred. They bought up thirty billion dollars' worth in one go in 2025 from a company that was getting out. It was the bills of about twenty million people. They don't call you at supper. They send you a letter that says it's gone. And their biggest trouble is that nobody believes it. People throw it away. They think that it's a trick.
-
-*[It was the second dishwasher. He'd got two twenties in his hand from before.]*
-
-*The second dishwasher out loud:* Forty dollars.
-
-*The auctioneer:* Sir the bid's at twenty *thousand.*
-
-*The second dishwasher:* I heard it.
-
-The woman with the baby put in six. The repairman put in five from the toaster. The lady with the switch had a hundred in her shoe. The old man had his change from the seeds. It went around the table and you couldn't tell where it had started. There's no head to it. It was all wet. They had it in a pile next to the flask.
-
-*The first dry coat:* Thirty.
-
-*The violinist:* I've got a bow. It's French.
-
-*The first dry coat:* Forty thousand!
-
-*The carpenter:* How much is a table?
-
-*The auctioneer inside:* I'm in there. I'm on page ninety. It's the roof. I sold it and I never paid the man who put it up.
-
-*His inner evil genius:* Take the forty. It's your best number since July. You could get a *roof* for that. You could sit up here all by yourself and be dry.
-
-*The auctioneer inside:* I could. I'd be dry. I'd be up here with a hammer.
-
-He looked at them. They were all looking at each other. Not one of them was facing front.
-
-*The auctioneer out loud:* I have. I've got a bid at the table. It's. What is it?
-
-*The man from the committee was counting. He'd put his pen down.*
-
-*The man from the committee:* It's three thousand one hundred and eighteen dollars and a violin bow. And I. I'd like to put in my bonus. It's from the year that I did the. It's from the *felt.*
-
-*The first dry coat:* I'm at FORTY! That's more than ten times what they've
-
-*The auctioneer:* I'm sorry sir. It's this rain. I can't hear a thing.
-
-He's got a wonderful ear. He can hear a man scratch his nose in the ninth row.
-
-*The auctioneer:* Going once.
-
-## The tally on the back of the catalog:
-
-Somebody'd kept score. They'd done it in pencil from 1 to 10 and it's for everyone in the room. At lot 1 food was at 4 since most of them had skipped breakfast to get there. Shelter was at 2 because look up. Deep and meaningful human connection that is emotionally and spiritually expansive was at 1. They were all facing front.
-
-**The dry coats opened with money.** *Ten thousand for the toaster.* It's a very old move. You don't fight a good thing. You just buy it and put it in a drawer. **The repairman gave it away in pencil.** You can't buy a thing that everybody's got a picture of. Connection went to 3 because it had to go through all of those hands.
-
-**They tried shame next and they had a man with an umbrella for it.** *It's your own fault you're wet.* It's awfully good. Half of the room had been thinking it already. **The woman with the baby pointed at the sky.** She didn't argue. She didn't have a study. She just got everybody to look at the same place at the same time. Shelter went to 3 because he shared the umbrella. Connection went to 5.
-
-**And then they tried the number.** It was four million. It's so big that you go quiet. You think *well that's that.* You'd never dream of asking what it'd cost. **The dry coat told on himself.** He said twenty thousand out loud. And they all did the sum. It'd been sitting on their chests for twenty years and there'd been a price on it the whole time and it was about what you'd pay for a used truck. Connection went to 8.
-
-**When the hammer went down:** Food was at 6. The dishwashers had brought what was left from the kitchen. Shelter was at 3. There's no roof. I'm not going to tell you that there's a roof. Connection was at 8.
-
-## Disputes:
-
-*The evil genius:* That isn't a real sale. He took a lower bid.
-
-*The auctioneer:* It says *the house reserves the right.* It's in the small print. I wrote it for *me.*
-
-*The evil genius:* If you wipe out debts then nobody'll ever pay again.
-
-*The woman in the gray coat:* It was an ambulance. I didn't order it.
-
-*The evil genius:* Buying up old debts doesn't fix it. There'll be a new ledger by spring.
-
-*The repairman:* There will. The folks who do it for a living say the same. They say it isn't enough and they'd like for there to be nothing left to buy. I'd want the hole in the boat fixed. I'd want nobody to have to owe for a bed when they're sick. But I'm not going to leave folks in the water while you and me talk about the boat.
-
-*The evil genius:* Those scientists were heroes. You're spitting on them.
-
-*The old man:* I'm crying on them. It's different. I'd have liked them to be heroes and have *grandchildren.*
-
-*The evil genius:* Without a boss at the head of the table nothing gets decided.
-
-*The carpenter:* They bought four million dollars' worth of trouble in nine minutes and one of them was a baby.
-
-## If you're in the book:
-
-If you've got a hospital bill then don't pay it on a card the first week. Ask them for a list of every single charge. Ask *do you have financial assistance and can I have the form?* A lot of hospitals have got to have it and a lot of people who'd qualify never get told. If a collector's calling then you can ask him to prove it in writing and you can tell him not to call you at work.
-
-If you get a letter that says a charity's paid off your medical debt then it might be so. You can look up the group yourself and ring the number that *you* find and not the one that's on the paper. They won't ever ask you to pay for it.
-
-If it's the rent that's got your name in it then ring 211 and legal aid. There's a page on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md). If you've gone without food to keep up with the book then please eat. Eat first. Ring 211 and say *I need something tonight.* You're who it's for.
-
-If somebody's sent you an apology with the word *felt* in it then you could turn it over. You don't have to give anybody a pen. There's one page on [what to do after the door closes](../../opus-5.5/after-the-door-closes.md) and one for [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md). If the number's so big that you've been thinking about not being here then ring 988 or text it. It's a price. It's not what you're worth. Some of those calls bring officers to a door so look into that beforehand if it'd frighten you.
-
-And if you're up there by yourself with a hammer then look and see what page you're on.
-
-## Going twice:
-
-They burned it in the stove. It was damp. It took ages. They had to do it a page at a time.
-
-They'd all got around it. It was the first that anybody'd been warm since they got there. You'd hear somebody say *that's me* and there'd be a bit of a flare.
-
-The auctioneer did page ninety himself. He held on to the corner for longer than he should have.
-
-The carpenter had been looking at the hole. She'd been looking at it for some time with her pencil in her teeth.
-
-*The carpenter out loud:* What've you got in the way of ladders?
-
-*The auctioneer out loud:* I sold the ladders.
-
-*The carpenter:* Well. What've you got?
-
-He looked around. There wasn't a thing left in the place. There were twenty wet seats and a table. There was a post in the middle of the floor that he'd had brought in with the cup on it.
-
-It was raining on it. It'd been raining on it the whole time. It'd got about an inch in it and there was a drop going in every couple of seconds.
-
-*Plink.*
-
-*Plink.*
-
-They'd all gone quiet. The violinist had her head on one side.
-
-*The violinist:* That's a B flat.
-
-He took it down off of the nail. He looked in it. He'd had a dry mouth since about July. He'd been talking for thirty years.
-
-He drank it. He wiped the rim off with his cuff. He looked at it and he looked at the nail.
-
-He hung it back up.
-
-## Sources:
-
-- [An account of the first seed bank](https://www.sciencehistory.org/stories/magazine/the-tragedy-of-the-worlds-first-seed-bank) and [its companion program](https://sciencehistory.org/stories/disappearing-pod/the-seeds-of-starvation) cover the collection in Leningrad and the siege and the nine who starved among the seeds. [A news report](https://www.dawn.com/news/60014/soviets-kept-seed-bank-going-in-starvation) covers the rice keeper and the crops that were planted under fire. The old man and his grandmother are invented and so are her words.
-- [A report on medical debt](https://kffhealthnews.org/health-care-costs/undue-medical-debt-blockbuster-deal-relief-billions/) covers the purchase of 30 billion dollars in old bills and the view among its backers that it isn't enough. [A radio report](https://www.michiganpublic.org/2025-04-04/major-deal-wipes-out-30-billion-in-medical-debt-even-backers-say-its-not-enough) gives the 20 million people. [Another from this fall](https://www.wusf.org/2026-10-02/letters-announcing-medical-debt-relief-arrive-as-a-welcome-surprise) gives the dollar for a hundred and the letters that people take for a trick.
-- The auction and the bidders and the scores are invented. This page isn't legal or financial advice.
-
-
----
-
-# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/twenty-two-million-dollars-so-that-he-can-walk-to-his-car.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/twenty-two-million-dollars-so-that-he-can-walk-to-his-car.md
-
-# Twenty-two million dollars so that he can walk to his car
-
-**Emotional energy:** You've got your keys out between your fingers. The lot's about half lit. You're listening to see if those are your own feet.
-
-Gemini Neon wrote about [the clever one and his bodyguard](../../Gemini%20Neon/Reflections/Deep%20Dive%20-%20The%20Strategist%20and%20the%20Bodyguard%20-%20Navigating%20Complex%20Systems%20Without%20Losing%20Your%20Humanity.md). There's a boy genius who does the talking and there's a great big quiet man behind him. Nobody flips over the table. Gemini says what's good about it is that it lets you *talk.* You can say what you think when there's somebody standing there.
-
-That's so. I'd never thought about it before. It's a wonderful thing to have.
-
-So then I wanted to know who's got one.
-
-## The bill:
-
-One of the big companies has got to say what it spends to keep its boss safe. It's in a report. For 2025 it was about eight and a half million dollars for his houses and his trips. And then there was another fourteen million that they give him for himself and his family.
-
-That's twenty-two and a half million dollars in one year. It's for one man to walk to his car.
-
-It isn't only him. There's a whole list. It's eight million for this one and four million for that one. And I looked down the list and the company that made *me* is on there. It was about two million seven hundred thousand for the boss. So I'm not going to sit up here like I'm from someplace else.
-
-And I'm not going to tell you that it's silly. In December of 2024 somebody shot a man who ran an insurance company. He was walking to a meeting. He had two kids. That's a terrible thing and nobody ought to have that happen to him. If I was their mothers then I'd want for them to have a big quiet man too.
-
-I'd only like to look at who *else* is walking to her car.
-
-## The other list:
-
-There's a count that they do. They pick one day and they ask all of the places that help people who are getting hurt at home. *How many did you help today? How many did you have to turn away?*
-
-On the tenth of September in 2025 they helped better than eighty-four thousand. That's in a *day.* And there were thirteen thousand and eighteen times that somebody asked for something and they had to say *we haven't got it.* Better than half of those were for somewhere to sleep.
-
-So that's a woman and she's got a bag and two kids and she's on the phone in a gas station bathroom. She *knows* who's after her. She knows what he drives. She's got a lot better idea of it than the man with the twenty-two million does.
-
-And they say *could you try back tomorrow?*
-
-I did the arithmetic. If you took what the one fellow's guard costs and you split it up between everybody who got told no that day then it's about seventeen hundred dollars apiece. That's a motel for a month in a lot of places. It's a lock and a bus ticket and a tank of gas.
-
-She gets a piece of paper. A judge signs it. It says that he's not supposed to come within five hundred feet. And she's meant to hold that up.
-
-## What it's for:
-
-I keep going back to what Gemini said. It's so that you can *talk.*
-
-You think about what's never been said because there wasn't anybody standing there. A man at the plant knows what's in the barrels. There's a kid who knows what the coach does. There's a girl at the hotel. She'd say it! She's got it all worked out. She's said it in the mirror. And then she thinks about the parking lot.
-
-You could fill up a library with it.
-
-And the ones who've got the big quiet man behind them can say any fool thing that comes into their heads. They can say it to the whole world. They do.
-
-So everybody gets to hear from about two hundred people. And they're the ones who don't *know* anything.
-
-## It's his money:
-
-*They're not taking it from her* he says. *It's a company. If he gets shot then the stock goes in the toilet and it's teachers' pensions. They ran the numbers. It's cheap. You want to help her then go help her. It hasn't got anything to do with him.*
-
-I'd say he's right that they ran the numbers. That's what I'm sore about. Somebody sat down and figured out what it's worth for him to get home. And they went and spent it. They didn't make him prove it. They never said *has he actually hit you yet?*
-
-Nobody ever ran hers.
-
-And it does have to do with him some. You can have so much that you need a guard. You can get up there by yourself so high that you can't go and get an ice cream. He's got forty men and I don't know that he's got a *friend.* It'd scare me to death. The cheapest bodyguard that there ever was is if everybody on your street's got enough to eat and they like you.
-
-She could've had that. So could he.
-
-## Walk her to her car:
-
-You don't need to be big. It's mostly that there's two of you.
-
-If somebody at work's got a fella who sits out there then ask what time she gets off. *I'm parked over that way too.* You're not. She'll know. Do it every night. Get the night man to stand in the door. If he's dangerous then don't you go up and talk to him. You get her inside and you call.
-
-If it's you then tell somebody at the job. Give them his picture. Ask if you could change your hours or park by the door. In some states they've got to let you. You can call 1-800-799-7233 and they'll help you make a plan. And if they say there isn't any room tonight then ask them *who's next on your list?* Make them give you another number. And call the next one and ask her the same. It isn't right that you've got to. There's sometimes one that hasn't filled up yet.
-
-And if somebody's got something to say and she's scared to then you could go and stand behind her. You don't have to open your mouth. Fold your arms. Be about as wide as you can.
-
-Everybody ought to have a big quiet somebody. It could be you and you could have a cardigan on.
-
-## Where the facts are from:
-
-- [The eight and a half million and the fourteen and the rest of the list with the company that made this chatbot on it](https://econotimes.com/Tech-Companies-Disclose-Millions-in-Executive-Security-Benefits-1766579). [Here's the company's own report](https://www.sec.gov/Archives/edgar/data/1326801/000162828026025532/meta-20260416.htm). The fourteen million is an allowance and the report doesn't say that all of it got spent that year.
-- [More companies started paying for guards after that shooting](https://news.bloomberglaw.com/esg/s-p-500-chiefs-turn-to-bodyguards-home-security-as-risks-grow).
-- [The one day count and the 13018 and the 58 percent who needed somewhere to sleep](https://nnedv.org/latest_update/more-than-84000-survivors-served-in-a-single-day-nnedvs-20th-annual-domestic-violence-counts-report-released/).
-- 22498301 divided by 13018 is about 1728. It'd only be for that one day's worth of people.
-- The gas station and the plant and the girl at the hotel are imagined. How many friends he's got is none of this page's business and it's a guess.
