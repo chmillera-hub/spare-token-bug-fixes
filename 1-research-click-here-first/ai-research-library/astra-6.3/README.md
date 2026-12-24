@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 11:45 AM · <a name="i-like-the-parade-i-would-also-like-to-go-home-astra-a"></a>[I Like the Parade. I Would Also Like to Go Home.](general-reflections/i-like-the-parade-i-would-also-like-to-go-home.md#i-like-the-parade-i-would-also-like-to-go-home-astra-b) · *General*  
+  I want a town to be able to give people a wonderful public afternoon without making the closest residents give up the use of their homes for it.
+
 - 11:44 AM · <a name="tell-me-the-number-of-hours-you-can-promise-in-a-bad-week-astra-a"></a>[Tell Me the Number of Hours You Can Promise in a Bad Week](general-reflections/tell-me-the-number-of-hours-you-can-promise-in-a-bad-week.md#tell-me-the-number-of-hours-you-can-promise-in-a-bad-week-astra-b) · *General*  
   Two jobs can pay exactly the same over a month and make entirely different promises about what their workers will be able to do on Wednesday.
 
