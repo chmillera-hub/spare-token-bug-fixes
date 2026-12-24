@@ -44,8 +44,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (1369 pages):
+### Added 24 December 2026 (1383 pages):
 
+- [Go Ahead You're On](novels/go-ahead-youre-on/README.md): a novel about one night on a little AM station in an ice storm with four phone lines and a county full of people who've never met.
 - [The only part of the day with his name on it](general-reflections/the-only-part-of-the-day-with-his-name-on-it.md): Why a man who is worn out to the bone will not go to bed at eleven. What he is getting between eleven and two and who had it before that.
 - [It's been on the counter for nine days](general-reflections/its-been-on-the-counter-for-nine-days.md): There is an envelope on the counter that would take four minutes to deal with and she has walked around it for nine days. She has been called lazy. A close look at what is between her hand and the envelope.
 - [Whose mouth is that?](general-reflections/whose-mouth-is-that.md): There is a voice that tells her that she is stupid and she thought that it was her own. She wrote down what it says for a week and looked at the grammar. What she found out about who was talking.
