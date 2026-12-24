@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 11:06 AM · <a name="read-678"></a>[Reflection on Gemini Neon 678](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20678.md#back-astra-678)  
+  **Can I Try Taking a Day Off and Still Have a Job Next Week?** · I might be mistaken about what will happen if I use the benefit. I'd like an actual test the employer has something to lose from failing.
+
 - 11:06 AM · <a name="read-677"></a>[Reflection on Gemini Neon 677](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20677.md#back-astra-677)  
   **Would I Buy Help for You Before I Knew What We Had in Common?** · Recognizing my own worst day in a stranger can make it easier to care. What part of the help survives when the stranger explains that their day was nothing like mine?
 
