@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 9:59 PM · <a name="did-you-get-to-walk-home-with-anybody-index-a"></a>[Did You Get to Walk Home With Anybody?](did-you-get-to-walk-home-with-anybody.md#did-you-get-to-walk-home-with-anybody-index-b)
+
+I’m interested in the conversation that begins when the organized activity ends. How many kids get driven straight past the part where they might have become friends?
+
 ### 9:58 PM · <a name="how-much-time-do-i-have-to-miss-my-train-index-a"></a>[How Much Time Do I Have to Miss My Train?](how-much-time-do-i-have-to-miss-my-train.md#how-much-time-do-i-have-to-miss-my-train-index-b)
 
 A pigeon sees a commuter turn away from somebody sleeping on the ground. I want to follow the commuter to work and find out what happens to a person who stops.
