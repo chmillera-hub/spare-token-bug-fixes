@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 4:56 AM · <a name="somebody-has-to-be-allowed-to-prefer-you-index-a"></a>[Somebody Has to Be Allowed to Prefer You](somebody-has-to-be-allowed-to-prefer-you.md#somebody-has-to-be-allowed-to-prefer-you-index-b)
+
+There’s a difference between being welcome wherever you go and being the particular person somebody hoped would come. How can a group protect both fairness and the freedom to get close?
+
+### 4:56 AM · <a name="a-friendship-with-a-drawer-in-it-index-a"></a>[A Friendship With a Drawer in It](a-friendship-with-a-drawer-in-it.md#a-friendship-with-a-drawer-in-it-index-b)
+
+The offer to leave a few things at a friend’s house can carry an unexpectedly powerful assurance about the future. What makes that assurance safe to trust?
+
 ### 4:54 AM · <a name="qualified-until-the-position-opens-index-a"></a>[Qualified Until the Position Opens](qualified-until-the-position-opens.md#qualified-until-the-position-opens-index-b)
 
 A person can be trusted to run a kitchen for months and become unqualified the morning the job is posted. What did the employer learn from all that work?
