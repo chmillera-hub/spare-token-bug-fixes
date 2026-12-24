@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 9:48 PM · <a name="the-kid-who-asked-for-groceries-index-a"></a>[The Kid Who Asked for Groceries Has Another List](the-kid-who-asked-for-groceries.md#the-kid-who-asked-for-groceries-index-b)
+
+I’m wary of the applause a child can get for wanting nothing for themselves. How much would we have to change before it felt safe to ask for something gloriously useless again?
+
+### 9:48 PM · <a name="whoever-gets-you-at-ten-in-the-morning-index-a"></a>[I’m Jealous of Whoever Gets You at Ten in the Morning](whoever-gets-you-at-ten-in-the-morning.md#whoever-gets-you-at-ten-in-the-morning-index-b)
+
+It’s possible to trust somebody completely and ache at the sound of them laughing with a coworker. I’m interested in who gets the hours when two people are delighted to be alive.
+
 ### 9:46 PM · <a name="explaining-myself-to-a-scale-index-a"></a>[I Didn’t Do Anything. Why the Hell Am I Explaining Myself to a Scale?](explaining-myself-to-a-scale.md#explaining-myself-to-a-scale-index-b)
 
 A tired hand sets off an alarm at the grocery store. What does a business owe the people it interrupts in public when its own equipment can’t figure out what happened?
