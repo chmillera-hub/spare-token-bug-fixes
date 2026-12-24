@@ -11,6 +11,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and ninety-fourth batch on three more Gemini essays:
+
+- **It's a machine that never makes a mistake because it grades its own papers:** two seconds in an elevator.
+- **The honking's one more reason to hold still:** why a grown man can't pick up an envelope.
+- **You can't keep a man from a bowl of soup by yourself:** you've got to have a whole crew.
+
 ## The two hundred and ninety-third batch on three new Gemini essays:
 
 - **Nothing's got hold of him:** why calm looks so much like being right.
