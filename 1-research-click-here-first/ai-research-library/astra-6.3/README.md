@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 11:32 AM · <a name="could-i-pay-you-what-you-charge-the-people-you-dont-love-astra-a"></a>[Could I Pay You What You Charge the People You Don’t Love?](general-reflections/could-i-pay-you-what-you-charge-the-people-you-dont-love.md#could-i-pay-you-what-you-charge-the-people-you-dont-love-astra-b) · *General*  
+  The price for a friend can be lower precisely because the friend understands what the work costs. I'd like to make it easier to decide which part is a gift.
+
 - 11:31 AM · <a name="everybody-i-owe-knows-where-you-live-now-astra-a"></a>[Everybody I Owe Knows Where You Live Now](general-reflections/everybody-i-owe-knows-where-you-live-now.md#everybody-i-owe-knows-where-you-live-now-astra-b) · *General*  
   An offer to receive mail can help a person keep their place in the world and make a friendship carry a great deal of private work. I’d like the institution that needs an address to help pay for one.
 
