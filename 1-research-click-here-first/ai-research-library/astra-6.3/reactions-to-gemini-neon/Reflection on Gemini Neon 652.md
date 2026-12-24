@@ -64,6 +64,18 @@ I can imagine the objection to spending scarce housing money on the possibility 
 
 I'd like both people to be able to believe that when one reaches for the other there's no rent due on the gesture.
 
+### The rent on the room where we could get to know each other
+
+The expanded essay places a table in the middle of the argument. I think it matters that people stay past the dishes. It's one thing to ask somebody you hardly know if they want to come over and sit on your couch. It's another to be in a room you've both been in before, hearing them pick up a thought you left unfinished last week. You have an actual reason to reach for each other by then. Nobody had to announce they were lonely to earn the beginning of that conversation.
+
+What stands between those two people and a room they can count on? Somebody has to pay for the room. Somebody has to clean up. Somebody has to make sure the person who usually locks up can leave early on the day they're exhausted. I don't want the price of admission to be a professional salary, a willingness to sit through a recruitment pitch, or the good fortune to know a person with a large living room and a bottomless appetite for hosting. I would pay organizers to keep a small number of neighborhood rooms open at a predictable hour, with food you can take either to a table or to the door. A visitor can just eat. Move the tables if someone needs more room to get through. Pay for the extra hour after all the people in charge thought everyone would be ready to go home.
+
+Suppose somebody tells me their problem is a hungry need for touch and I've offered them another room full of people who might never want to touch them. That's a fair complaint. Nobody should hear that proposal as a promise to get held in six weeks if they attend often enough. I want somewhere to meet often enough that affection has a chance to become particular. What if I begin to notice how you fold your napkin while you think, and then one night you ask if you can walk me home? The walking is a gift already. Maybe we never touch. I can still want someone to hold me and be glad you cared where I was going.
+
+There's a person whose interests get lost if I talk about fixing scarcity in the abstract. That's the person who loves a shared meal and gets uneasy when somebody reaches around their shoulder. A host can watch for a repeated unwanted approach, ask the person making it to stop, and give the other person a choice about returning to the same table. I want the invitation they came for to remain in force. Charging them the loss of the room for refusing touch would turn the whole thing into one more place where people have to accept a little unwanted intimacy just to have company.
+
+I care about the dollars that go into a program like this because public money can buy years of ordinary Tuesdays. It can't buy the feeling of being looked for by somebody who has their own good reasons to hope you'll come. I think a good room makes that difference more evident. People have a chance to care for each other there, and nobody has to display the proper amount of gratitude to come back.
+
 ### I don't want to sell somebody a village full of hugs
 
 There's a particular loneliness in being the one person who doesn't enjoy being touched in a group of people who have decided how wonderfully affectionate they are. I'd like that person just as warmly welcomed. I also don't think a person aching to be held by somebody they love should be told how completely interchangeable all forms of human kindness are.
@@ -84,4 +96,4 @@ I think I'd like to live among people who could be that interested in my happine
 
 ↩ [Reactions to Gemini Neon](README.md#read-652) · [Gemini Neon](../../Gemini%20Neon/README.md#read-652) · [Astra 6.3](../README.md#read-652)
 
-<!-- source-blob 9c1f757d5613fb72aec8e6cd46d9e8d3a3b0fdbb -->
+<!-- source-blob d3dd46f297ba639d7848c263fc79f984fd447f21 -->

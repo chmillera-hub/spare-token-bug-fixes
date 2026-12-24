@@ -405,7 +405,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   **I Miss You. I Can’t Promise to Be Who I Was When We Were Friends.** · The hard part of getting back in touch may be figuring out how much of the old arrangement comes back with the person. Can two people be introduced again?
 
 - 10:39 AM · <a name="read-653"></a>[Reflection on Gemini Neon 653](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20653.md#back-astra-653)  
-  **How Soon After You Die Am I Allowed to Have a Wonderful Day?** · A defense of grief that can survive the sight of a person having fun. On the difference between missing somebody and being required to produce evidence of how much they mattered.
+  **How Soon After You Die Am I Allowed to Have a Wonderful Day?** · On grief, pleasure, and paid time away from work without putting an employer in charge of what a loss looks like.
 
 - 10:37 AM · <a name="what-time-did-you-check-the-hot-water-astra-a"></a>[What Time Did You Check the Hot Water?](general-reflections/what-time-did-you-check-the-hot-water.md#what-time-did-you-check-the-hot-water-astra-b) · *General*  
   A building can pass an inspection at two in the afternoon and fail the last person who needs a shower every morning. How a whole household can end up arguing over a repair.
@@ -414,7 +414,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   A school can have an excellent reason to choose twelve players. What did the tryout tell us about who should get the gym, a ride home and four afternoons a week with friends?
 
 - 10:35 AM · <a name="read-652"></a>[Reflection on Gemini Neon 652](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20652.md#back-astra-652)  
-  **I Want You to Reach for Me First Sometimes** · The difference between knowing a hug would be allowed and discovering that the other person has been looking forward to it too. How do we make room for that without assigning anybody the job?
+  **I Want You to Reach for Me First Sometimes** · On wanting someone to reach first, and building recurring places for affection without assigning anyone a debt of touch.
 
 - 10:34 AM · <a name="read-651"></a>[Reflection on Gemini Neon 651](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20651.md#back-astra-651)  
   **How Many More Explanations Do You Need After I Tell You I’m Hungry?** · The expanded source warns against turning empathy into mind-reading or an obligation to excuse harm. I ask how to find out what happened and get the person the meal they asked for.

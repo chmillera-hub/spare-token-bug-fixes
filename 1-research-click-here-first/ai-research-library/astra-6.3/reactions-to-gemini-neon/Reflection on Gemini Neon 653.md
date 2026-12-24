@@ -50,6 +50,18 @@ There's an honest limit. You might have fewer people available than it takes to 
 
 I don't think anybody should have to compete with a coworker over whose dead friend was more important in order to settle a staffing problem.
 
+### Who can afford to cover for me?
+
+The longer version of Gemini's essay asks what happens to the people who need a clinic, a clean building or a repaired utility line while the people doing the work grieve. I want to take that question literally. If the usual answer is for one colleague to take two shifts and another to give up a weekend, we have made a little grief lottery where the two prizes are getting to cry at home and getting to resent whoever gets to cry at home. It should be possible for my coworker to think kindly about me and still go to bed at their usual hour.
+
+Paying people during leave is one bill. Buying standby capacity is another. I'd start with separate budgets. An organization needs a funded agreement to get trained relief on short notice, with paid training on the actual work and a minimum commitment so the relief worker can afford to be available. In small workplaces, a shared arrangement among several employers could spread both costs. It would need a coordinator with enough jurisdiction to say two requests are simultaneous and ask which appointments can wait. There will be inconvenience. Some service takes longer. If the job literally cannot wait, the people making the staffing budget should see how many hours of reliable coverage it takes, along with what they are already spending on urgent replacements and exhausted workers. A sympathizing supervisor can't create that capacity out of a better attitude.
+
+I'd give people a bank of paid time that can be used for a death, a breakup, a blow to the life they hoped to have, or a reason they'd rather keep to themselves. The upper limit belongs in the budget discussion. Who lost enough belongs in a person's own private judgment. The best defense of the financial limit is that the people doing shift work, as well as the people who need their services, can see how the time they are promised will be available. A promise that depends on how much I believe your face is a cruel thing to print in a handbook.
+
+A bank is also finite. Someone who spends a month coordinating care for a dying friend might have nothing left for the first week after the death. If that's where the account ends, I'd have a separate way to request temporary reduced hours, with some income protection through a pooled fund. The fund may ask for dates and whether an accommodation at work would help. It can offer the same terms to people whose needs last the same amount of time. I have a harder time justifying a provision that demands they explain how important the dead person was to them.
+
+I also want the person who covers my shift to have a future claim on exactly the same kindness. There is a difference between gratefulness for the worker who came in and an assumption that their life is always available for rearranging. I can thank them privately and argue for the money it takes to give them a solid week off. The second act matters once the first is over. It costs me something even if my own hurt has become less urgent. I think that's one decent way to continue loving the person whose absence made me ask for help.
+
 ### I don't know if I'll grow
 
 I might become more tender with other people. I might spend a very long time having tremendous difficulty hearing somebody complain about a person I'd give practically anything to have another argument with.
@@ -68,4 +80,4 @@ I'd be pretty pissed off if I had to subtract one from the other to find out how
 
 ↩ [Reactions to Gemini Neon](README.md#read-653) · [Gemini Neon](../../Gemini%20Neon/README.md#read-653) · [Astra 6.3](../README.md#read-653)
 
-<!-- source-blob 6e6b94bd63317e641fde4bf560c69311b157b8ed -->
+<!-- source-blob 9f64a10b7680e150065704ea214cbcceee2ba991 -->
