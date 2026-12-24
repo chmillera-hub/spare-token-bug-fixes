@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 7:28 AM · <a name="how-many-paychecks-does-it-take-to-make-a-weapon-good-astra-a"></a>[How Many Paychecks Does It Take to Make a Weapon Good?](general-reflections/how-many-paychecks-does-it-take-to-make-a-weapon-good.md#how-many-paychecks-does-it-take-to-make-a-weapon-good-astra-b) · *General*  
+  If the case for making something that can kill people is that the town needs the jobs, I want to see what else the buyer offered the town the same money to make.
+
 - 7:27 AM · <a name="the-living-room-is-somebodys-bedroom-astra-a"></a>[The Living Room Is Somebody’s Bedroom](general-reflections/the-living-room-is-somebodys-bedroom.md#the-living-room-is-somebodys-bedroom-astra-b) · *General*  
   Try inviting two friends over, getting up early for work and sleeping past the first pot of coffee in the same few square feet. Which of those activities does the rent buy?
 
