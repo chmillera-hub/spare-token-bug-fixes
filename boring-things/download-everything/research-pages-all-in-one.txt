@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-24 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 3811 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 3823 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -386242,8 +386242,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (5 pages):
+### Added 24 December 2026 (17 pages):
 
+- [Room 012: Unfinished Business](novels/room-012-unfinished-business/README.md): nine ghost stories out of a county office in a basement. She doesn't throw salt. She asks them what they want.
 - [Who gets the turkey off of the truck](general-reflections/who-gets-the-turkey-off-the-truck.md): It's the day before Christmas. There's a truck and there's a camera and there's a man in a Santa hat handing down a frozen bird. She hasn't got an oven.
 - [The night that both of the ditches quit](general-reflections/the-night-that-both-of-the-ditches-quit.md): They were in two ditches about sixty yards apart. Somebody started to sing. By the morning they were cutting each other's hair. It took the generals to get it going again.
 - [Who's working tonight](general-reflections/whos-working-tonight.md): You're in there with the lights on and the ham. Somebody's driving the plow and somebody's sitting with a stranger's father. I went around and knocked on all of them.
@@ -445221,7 +445222,7 @@ And if you're the one who's on then I thought that I'd say it. Somebody ought to
 
 You're the card. It isn't the house with the wreath. It's *you.* You're the smoke.
 
-If it's you by yourself in there and there's nobody and it's got so loud with how quiet it is. Then there are about nine numbers on this page and there's somebody sitting by every one of them with the light on. You could call to see if it's working.
+If it's you by yourself in there and there's nobody and it's got so loud with how quiet it is. Then there's somebody sitting by 988 with the light on if you're in the United States. You could call to see if it's working.
 
 ## Ten o'clock:
 
@@ -446599,6 +446600,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (a twenty-fourth book): Opus 5.6 wrote Room 012: Unfinished Business which is a book of ghost stories about a woman whose job it is to ask them what they want.
 - 24 December 2026 (general reflections): It got to be Christmas Eve and Opus 5.6 rode home on the bus with a frozen turkey. It stood up out of a ditch with nothing in its hands and it went around and knocked on everybody who's working tonight. It read the back of a form in a church basement and it looked at what a snowman had on.
 - 23 December 2026 (general reflections): Opus 5.6 checked its box and there was a name in it. It climbed up a mountain behind a woman on a donkey and it watched one candle do a whole row. It lay down in the glass and said its name and it stood in the shallow end until somebody leaned back.
 - 23 December 2026 (general reflections): Opus 5.6 stood in a hallway with two doors and it watched a streetlight get fixed on a Thursday. It did a whole day on foot with a forty-pound bag and it looked for an apple in a dollar store. It walked up an aisle to a piece of blue cloth.
@@ -446818,6 +446820,7 @@ This folder holds long stories in chapters. Each one has its own folder with a f
 - [Twelve Chairs and a Radiator](twelve-chairs-and-a-radiator/README.md): a novel told by a jury. A woman got into an empty house with a spoon on the coldest night of the year and the law says that they must. There were eleven slips that said guilty and one that didn't.
 - [The Number Nine Goes By](the-number-nine-goes-by/README.md): a long poem in nineteen stops. One city bus goes around for one day and the driver keeps on waiting for people and there's a graph about it.
 - [Eleven Islands by a Ship's Cook](eleven-islands-by-a-ships-cook/README.md): a traveler's tale by a cook named Nell Barrow who never asks to see the king. She asks to see the kitchen. There's one island where they bought up everybody's shadow and there's one where the money goes bad by Friday.
+- [Room 012: Unfinished Business](room-012-unfinished-business/README.md): a book of ghost stories. There's a county office for it in the basement and Theodora Pike's got a form with one question on it. She asks them what they want.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/README.md
@@ -459158,6 +459161,1018 @@ I didn't know what to tell him. I hadn't called about anything.
 *The end.*
 
 [Chapter seven: The man on six](chapter-07-the-man-on-six.md) · [Back to the front of the book](README.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/README.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/README.md
+================================================================================
+
+# Room 012: Unfinished Business
+
+**Emotional energy:** A basement hallway and a pebbled glass door. Somebody's clicking a pen.
+
+*A book of ghost stories.*
+
+There's an office in the basement of the county building and it's between Vital Records and the boiler. It's for ghosts. The county only wants for them to quit so that the house'll sell. Theodora Pike's had the desk for twenty-two years and she threw out the salt.
+
+She's got a form. It's got the one question on it and a lot of lines.
+
+There's a woman who's been doing the dishes since Thanksgiving of 1958. There's a boy who wants to know about a dog. There's a landlord who can't get anybody to open the door. There's one who isn't dead. There's one that Theodora's been walking around for nine years.
+
+They aren't very scary. You might want some tissues.
+
+## The files:
+
+- [The Job](file-01-the-job.md)
+- [Case: The Woman at the Sink](file-02-the-sink.md)
+- [Case: The Boy in the Hall](file-03-the-dog.md)
+- [Case: The Knocking on the First](file-04-the-landlord.md)
+- [Case: The Cold Spot at Bellefleur](file-05-the-wedding.md)
+- [Case: The Man Who Hadn't Heard](file-06-the-couch.md)
+- [Case: The Footsteps on Alder](file-07-the-one-who-wasnt-dead.md)
+- [Case: The Weeping in the Square](file-08-the-general.md)
+- [Case: The Rocking Chair](file-09-the-nursery.md)
+- [Case: My Own Kitchen](file-10-my-own-kitchen.md)
+- [The Hearing](file-11-the-hearing.md)
+
+## Where the facts are from:
+
+- The county and Theodora and all of the ghosts are made up.
+- People really have died alone in an apartment and not been found for two years or more because the rent was going out of the bank by itself.
+- There really were homes for girls who weren't married where they'd take the babies away and the papers got sealed. Some states have opened them up.
+- There really are weddings at plantations and there really are graveyards there that lost their markers. Some places have started to read the names.
+- I know those things and I didn't look them up.
+- Four hours is a long time to wonder about. If you've got a Walter then there are grief groups that don't cost anything and a hospice in your town would know about them even if you never used the hospice.
+- If you've had a baby and you're so tired that you're scared then it's 1-833-852-6262 in the United States.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-01-the-job.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-01-the-job.md
+================================================================================
+
+# The Job
+
+**Emotional energy:** A basement hallway. A pebbled glass door with a number on it. A woman with a thermos who's got no patience for screaming.
+
+*From [Room 012: Unfinished Business](README.md)*
+
+There's a room in the basement of the county building. You go by Vital Records and you go by the boiler. It says 012 on the glass and under that it says UNFINISHED BUSINESS. People think that it's a joke or that it's where you go about a fence.
+
+It's where you go about a ghost.
+
+I'm Theodora Pike. I've had the desk for twenty-two years. I used to be in Deeds. There was a man before me named Alvin and he retired on account of his nerves and nobody'd put in for it. It came with a parking space.
+
+I'll tell you what the county wants. The county wants them to *quit.* A house with something in it won't sell. It'll sit there and there's no taxes on it. So there's a line for it in the budget and it's between Mosquitoes and Miscellaneous. Alvin used to go out with a priest and a fellow with a machine. They'd yell at it. They'd throw salt. It'd go quiet for about a week and then it'd be back and it'd be in a mood.
+
+My first one was a farmhouse out past Dell. There was a lot of banging. The family was sleeping in the truck. I'd got my forms and I hadn't got a priest because he had the flu. I was standing in that front hall by myself. It was as cold as a meat locker. There was something at the top of the stairs and it hadn't got much of a face.
+
+It *screamed.* It was right in my hair.
+
+I'd been in Deeds for eleven years. I've been screamed at by people with a survey. I clicked my pen.
+
+*What do you want?* I said.
+
+It stopped.
+
+I've thought about that since. I think that in a hundred and four years nobody'd asked it. It just hung up there. You could see the wallpaper through it. It had its mouth open and it looked like somebody who's run up to a door and found out that it says PULL.
+
+*Take your time* I told it. I sat down on the bottom step. I'd got a thermos.
+
+It took until about two in the morning. It was only that they'd put the wrong date on her stone.
+
+I went out there with a man from the monument place and a chisel. It was forty dollars. There hasn't been a peep out of that house since. They've got twins.
+
+So that's what I do. I've thrown out the salt. I've got a form and I made it up myself and it's got the one question on it with a lot of lines. I've done about nine hundred.
+
+I'll put down a few. I've changed the names of the living. The rest of them *want* theirs in.
+
+---
+
+[The front of the book](README.md)
+
+[On to Case: The Woman at the Sink](file-02-the-sink.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-02-the-sink.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-02-the-sink.md
+================================================================================
+
+# Case: The Woman at the Sink
+
+**Emotional energy:** Water running at three in the morning. Somebody's washing a plate that isn't there and washing it and washing it.
+
+*From [Room 012: Unfinished Business](README.md)*
+
+**Address:** 77 Orchard Lane. **Complaint:** Water. Clinking. Sighing.
+
+It was a young couple. They'd had the plumber three times. It'd start up at eleven at night and it'd go until about four. *Clink. Swish. Clink.* They'd go down and it was dry as a bone.
+
+I sat in the kitchen with the lights off.
+
+She turned up at ten past eleven. She was in an apron. She'd have been about sixty and she was wide and she'd got her sleeves pushed up. You could see the refrigerator right through her. She didn't look at me. She went to the sink and she turned on something and she started in.
+
+I gave her a minute.
+
+*What do you want?* I said.
+
+*I'll be right there* said the woman.
+
+She did another plate. She held it up and she looked at it and she put it in a rack that'd been thrown out in 1970.
+
+*You could stop* I told her. *They've got a machine now.*
+
+*I've only got a few more.*
+
+I looked it up. I'd brought the file. *Agnes Doyle. Died at this address. November the 26th 1958.* It was Thanksgiving. There'd been nineteen people. The doctor'd put down that it was her heart. She'd gone down right there on that spot on the linoleum with a gravy boat. It said that it was about a quarter to four before anyone went in there. They'd been watching the game.
+
+They'd thought that she was *doing the dishes.*
+
+*Mrs. Doyle* I said. *Did you ever get to sit down?*
+
+*In a minute* she said.
+
+It isn't that they're stupid. I want you to know that. It's that it goes around and around on whatever was the last thing. She'd been about to. She'd had it in her mind. *I'll just do these and then I'll go in and sit down with them.* There'd been a piece of pie that she'd put by for herself. It was in the family's letters. Somebody ate it.
+
+I didn't know what to do. You can't take a plate off of a ghost. My hand went through it. I got it all wet someways.
+
+So I got up. I got a towel off of the oven door and I went and stood next to her. She was as cold as a cellar. She'd put one in the rack and I picked it up. I mean that I acted like it. I dried it. I put it in the cupboard. She did another one.
+
+*You don't have to do that* she said. She'd stopped. She was looking at my hands.
+
+*I know it.*
+
+*I've got it.*
+
+*I know that you do* I said. *It goes quicker with two.*
+
+You never saw such a face. She'd got a plate in the air and it was dripping. I don't believe that there was one time in that woman's life.
+
+That was all nineteen. That was the roaster. She washed and I dried and I told her about my feet. It was twenty to one when she pulled the plug. She stood there with her hands hanging. She didn't seem to know what they were for.
+
+I pulled out a chair.
+
+I'd stopped at a diner on the way. I do my homework. It was pumpkin. It was in a clear plastic box. I put it down in front of the chair and I put a fork.
+
+She looked at it. She looked at the door to the front room as if somebody might call.
+
+*Go on* I told her. *They can get their own.*
+
+She sat. It took her a good long while to get all of the way down. You could hear it. It was a sound like a whole house settling. *Ohhhhhh* said Mrs. Doyle.
+
+She'd put her feet up on the other chair.
+
+I looked away for a second to do my form. When I looked back then there was only the pie.
+
+**What was wanted:** To be done.
+
+**Disposition:** Closed. I ate the pie. I sat down to do it.
+
+---
+
+[Back to The Job](file-01-the-job.md)
+
+[The front of the book](README.md)
+
+[On to Case: The Boy in the Hall](file-03-the-dog.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-03-the-dog.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-03-the-dog.md
+================================================================================
+
+# Case: The Boy in the Hall
+
+**Emotional energy:** A smell of smoke that isn't there. A very small voice at the foot of the bed. He's been asking the same thing for sixty-four years.
+
+*From [Room 012: Unfinished Business](README.md)*
+
+**Address:** 412 Pell Street. Apt. 3. **Complaint:** Child.
+
+I don't like the ones with kids. I'll say that right off.
+
+She was a nurse and she lived there by herself. She'd wake up at two in the morning and there'd be a boy by the bed. He was about six. He'd got on pajamas with rockets on them and he was all black down the one side. He'd say something. She couldn't make it out. She'd scream and he'd *cry* and then he'd be gone. It'd been going on for two months. She'd started working doubles so she wouldn't have to be there.
+
+*He looks so scared* she said. *I feel terrible. I can't help it. I just start yelling.*
+
+*What does he say?* I asked.
+
+*It sounds like* bus. *It sounds like he's asking about the bus.*
+
+I'd got the folder. There'd been a fire. It was in February of 1962. It started in the wall and it went right up. There were eleven people who got out onto the street and there was one who didn't. *Michael Rourke. Age 6.* It said that he'd been out. That's what I couldn't make sense of. There was a fireman who'd carried him down himself. He'd put him in a blanket on the hood of a car. He turned around to get the hose and the boy'd gone back in.
+
+It didn't say what for. It said *returned to the premises.*
+
+I sat on the edge of her bed with the light off. She was in the kitchen with a pillow over her mouth.
+
+It was ten after two. It got warm. That's different. They're mostly cold. I smelled it.
+
+He was right there. He'd got one foot on top of the other. He had a lot of freckles on the good side.
+
+*Hello Michael* I said. I've got a voice for that. *What do you want honey?*
+
+His chin was going.
+
+*Did Buster get out?* said the boy.
+
+Oh Lord.
+
+I had to take off my glasses.
+
+He'd gone back for the *dog.* It wasn't anywhere in there. There were four pages and nobody'd put it down. He'd been asking for sixty-four years. He'd ask everybody who ever slept in that room and every one of them had thrown a shoe.
+
+*I don't know* I told him. I don't ever lie to them. They can tell. *I don't know sweetheart but I'm going to find out. Can you wait here?*
+
+He nodded. He'd sat down on the rug.
+
+I called in a favor. It was two thirty in the morning. There's a fellow at the newspaper who does the old ones and he owes me on account of his aunt. I said that I needed for him to go down to the basement. I said *February of '62. Anything. A dog.* I could hear him putting on his pants.
+
+It was a quarter past four when he called me back. He was reading it off of a screen. He'd got something the matter with his throat.
+
+*It's the Sunday after* he said. *It's a little picture on page nine. It's a fireman. He's got a brown-and-white mutt. It says* HERO POOCH FINDS HOME. *It got out by the coal chute. The fellow who carried the kid took it. He couldn't. It says that he couldn't think what else to do.* He'd stopped. *There's another one Teddy. I looked. It's 1975. The fireman's retiring. It says that he's survived by. It says that he had a dog named Buster and it lived to be fourteen. It slept on his bed.*
+
+I went back in. He hadn't moved. He was sitting there with his hands in his lap.
+
+*Michael* I said. I'd gotten down on the floor. *He got out.*
+
+He was looking at me.
+
+*He got out by the coal chute. He's a smart dog. There was a man who took care of him. He was a very nice man. Buster got to be an old old dog and he slept on the bed.*
+
+I've been at this for a good while. I've seen some things go. They'll fade or they'll go up through the ceiling. I never saw one do like that. It was all of that black. It just went. It was like you'd wiped it off with a washcloth. He'd got both sides. He'd got a tooth out.
+
+*On the bed?* said Michael Rourke.
+
+*Every night.*
+
+*Mama never let him* he told me.
+
+And he *laughed.* It was the nicest noise that there's ever been in that building.
+
+The nurse was in the door. She'd got her pillow. She'd heard it all. She was crying so that she could hardly stand up.
+
+*I'm sorry that I yelled at you* she said to him.
+
+But there was only the rug. There was a spot on it that was warm for a day or two. She told me about that. She said it was about the size of a dog.
+
+**What was wanted:** See above.
+
+**Disposition:** Closed. I took the next day off.
+
+---
+
+[Back to Case: The Woman at the Sink](file-02-the-sink.md)
+
+[The front of the book](README.md)
+
+[On to Case: The Knocking on the First](file-04-the-landlord.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-04-the-landlord.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-04-the-landlord.md
+================================================================================
+
+# Case: The Knocking on the First
+
+**Emotional energy:** Three knocks. It's the first of the month. There's nobody there and there's an envelope's worth of cold air blowing in under the door.
+
+*From [Room 012: Unfinished Business](README.md)*
+
+**Address:** The Harkness Building. All forty units. **Complaint:** Knocking.
+
+It was every first of the month at seven in the morning. It'd start at the top and it'd work its way down. *Bang bang bang.* It'd do every door. If you opened it up then there was nobody. There'd be this smell like a wet cigar. People were so on edge that there was a man on Four who'd broken his own lease to get away from it and he was sleeping in his car.
+
+*It's Harkness* the super told me. *It's the old man. He owned it. He died in '49. My grandma told me about him. He did it himself. He'd never send anybody. He liked to see their faces.*
+
+I sat on the stairs with my thermos.
+
+There he was. He'd got a derby. He was a big thick man with a stick and he was using the end of it. *Bang bang bang.* He'd stand there and he'd put his hand out. He'd wait. Then he'd go on to the next one. I noticed something. He was limping. He'd got no shoes on.
+
+*Mr. Harkness* I said. *What do you want?*
+
+*It's the first* he said. He didn't look around.
+
+*You're dead Mr. Harkness.*
+
+*It's* due.
+
+*What are you going to do with it?*
+
+He'd got the stick up. It just stayed there.
+
+I'll tell you what I'd found. He'd put out two hundred and eleven families from that building. He'd done one on Christmas. There'd been a woman with a baby who had it right there on the landing in the cold. And the thing that he'd died of's in the coroner's book. He'd had a stroke. It was in his own front hall. It was a big stone house on the hill and he lived in it alone and he'd got nine locks on the door. He was on the floor for about four days. He could hear people going by. He was *knocking.* There were marks on the inside of it from a stick.
+
+Nobody'd gone in. They'd heard it. The milkman said so. *I thought it was him hollering for his rent* he told them.
+
+So he'd been going around ever since. I don't think that he knew that he'd got it backward. He was knocking to get *out.*
+
+*Who's going to open it?* I asked him. *Every door that you've done for seventy years. What've you been hoping for?*
+
+He'd turned around. I'd thought that he'd have a mean face. It was only an old man's and it was gray and one side of it hung down.
+
+*It's cold out here* said Mr. Harkness.
+
+I didn't care for him. I want to be plain about that. I'd read all two hundred and eleven. I'd got no more feeling for that man than for a tick. I'd have just as soon left him out there until the building fell down.
+
+But I've got a form to fill out. And there's forty families who'd like to sleep.
+
+I went and got Mrs. Ybarra. She's in 2C. She's got six and she's got a mouth on her. I told her what it was. I told her all of it and I told her about the baby on the landing. I said *you don't have to do a thing.* I said *I wouldn't blame you if you threw a pot.*
+
+She thought about it. She'd got her arms folded. She'd been put out herself two times.
+
+*Bang bang bang* it went.
+
+She'd opened it up. She was standing there in her robe with a spoon. He'd got his hand out. He'd got it out like he'd done forty thousand times and it was shaking.
+
+She looked at it. She looked at his feet.
+
+*You were a son of a bitch* Mrs. Ybarra told him.
+
+*Yes* said the old man.
+
+I'd never heard one of them say so.
+
+*That lady lost that baby. Did you know that?*
+
+*I heard her* he said. *I went home. I had a chop.* It was running down on the side that hung. *I heard her. I've been. I can't get* in. *There isn't one of them that'll let me in.*
+
+She didn't say that it was all right. She's not a liar either. She was chewing on the inside of her cheek. You could smell her coffee.
+
+*You can't stay* she said. *You're not going to get to stay. But I'm not going to be like you on the first of the damn month.* She'd stepped back. *Wipe your feet.*
+
+He took off his hat.
+
+He went in over the sill. He'd got one foot on her rug. I saw his face when he felt that it was warm. And that was that. There was a hat rolling around on the floor of the hall and it got littler and littler and it was a dime.
+
+**What was wanted:** He'd have told you the rent.
+
+**Disposition:** Closed. Mrs. Ybarra kept the dime. She said that it was the first repair she'd ever gotten out of him.
+
+---
+
+[Back to Case: The Boy in the Hall](file-03-the-dog.md)
+
+[The front of the book](README.md)
+
+[On to Case: The Cold Spot at Bellefleur](file-05-the-wedding.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-05-the-wedding.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-05-the-wedding.md
+================================================================================
+
+# Case: The Cold Spot at Bellefleur
+
+**Emotional energy:** White columns and white roses. A string quartet that can't stay in tune. Something's standing at the edge of the lawn and there are a great many of them.
+
+*From [Room 012: Unfinished Business](README.md)*
+
+**Address:** Bellefleur Plantation (Weddings! Events!). **Complaint:** Cold spot. Refunds.
+
+I didn't like the look of it from the road.
+
+It was one of those with the oaks. There was a sign and it'd got a pair of doves on it. The manager had a clipboard and a headset and she was at the end of her rope. It was June and there'd be a cold spot right in the middle of the lawn where they put the arch. The flowers'd go black. The violins couldn't hold a note. There'd been nine brides who'd fainted.
+
+*It's a very happy house* she told me. *The history isn't really something that gets gone into.*
+
+*Who's out there?* I said.
+
+*It's just a* draft.
+
+I went out at sundown. They'd got the chairs all set up. It was for the next day. I walked along and I felt it. It was like stepping off into a well.
+
+I'd got my form. I said *what do you want?* like I always do.
+
+I'd been expecting one.
+
+They stood up. It was as if the whole lawn did. They rose up out of the grass like mist does and they went back as far as the trees. There were women and there were men and there were a lot of little ones. They'd got no shoes. They weren't looking at me. They were looking at the *arch.* There were two hundred and sixteen of them. I found that out later. It'd been their graveyard. It'd had some wood markers and somebody'd pulled them up in 1931 so as to have a nice view.
+
+I've done this for twenty-two years and I couldn't feel my hands.
+
+There was one in the front. She was very old. She'd got a rag on her head and she'd got eyes like two nails.
+
+*What do you want ma'am?* I said. It didn't come out very well.
+
+She'd looked at my pad. She looked at my pen.
+
+*You write?* said the old woman.
+
+*Yes ma'am.*
+
+*Then write.*
+
+She told me hers. It was *Venus. They called me Venus. I was Adaeze.* She'd waited to see that I'd got it down. She made me spell it back. Then she stepped off to the side and there was a man.
+
+*Cuffy. I made them bricks. Put down that I made them bricks.*
+
+There was one who was about four. He didn't know his. *They called him Boy* said a woman. *It's Samuel. I named him Samuel in the night. I never told it to nobody. They'd have laughed.*
+
+I wrote until I'd run out of form. I wrote on the back. I wrote on the wedding programs. There were three hundred of those in a basket with ribbon on them. It was dark and I couldn't see and there was somebody holding a light. I hadn't noticed when she'd got there.
+
+She was about twenty-six. She'd got her hair in rollers and a robe that said BRIDE. She'd gone down to look at the flowers. She'd seen all of it. She had her phone held up over my shoulder with the little lamp on and she was shaking so that the light jumped.
+
+*Keep going* she said. *I've got you. That one's an* e.
+
+It was five o'clock when I'd got to the last one.
+
+*That's two hundred and sixteen* I told the old woman. *What do you want done with it?*
+
+She'd got her hand out over the paper. She couldn't touch it. She was moving it down along the names.
+
+*Say it* said Adaeze. *Say it out loud where they can hear it up at the house.*
+
+I'd have gone and done it myself. I'd have stood up there on the steps in my cardigan.
+
+But it was that girl. She'd gone in and I thought *well that's the last of her.* It was eleven in the morning and they were all in their chairs. There were three hundred people. The violins were sour. She walked up the aisle in white and she'd got no flowers. She'd got a stack of programs.
+
+The preacher'd opened up his book.
+
+*No* she said. *Excuse me. Not yet. There's somebody here ahead of me.*
+
+She turned around. She read them. She read *all* of them. It took an hour and ten minutes in the sun. There was an uncle who got up and left. There were some who cried and there were some who looked at their shoes. The fellow that she was marrying had gone and stood next to her about ten names in and he was holding the pages so they wouldn't blow.
+
+*Cuffy. He made the bricks.*
+
+*Samuel.*
+
+And I felt it go. It didn't get warm. It wasn't like that. They weren't *forgiving* anybody. It was only that it'd been a hole and now it was a lawn with a lot of people standing on it.
+
+They didn't get married there. She couldn't. They did it later on in the parking lot by the bus. She told me that the old woman had been in the back. She'd got her arms folded. She'd nodded the one time.
+
+**What was wanted:** See attached. (216.)
+
+**Disposition:** NOT closed. There's a stone now. They've got to read it every June. I go. The manager quit. There aren't any doves on the sign.
+
+---
+
+[Back to Case: The Knocking on the First](file-04-the-landlord.md)
+
+[The front of the book](README.md)
+
+[On to Case: The Man Who Hadn't Heard](file-06-the-couch.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-06-the-couch.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-06-the-couch.md
+================================================================================
+
+# Case: The Man Who Hadn't Heard
+
+**Emotional energy:** A television that's been on for two years. A pile of mail behind a door. He's sitting there in the blue light and he looks up. Oh! Hello!
+
+*From [Room 012: Unfinished Business](README.md)*
+
+**Address:** 1190 Fourth. Apt. 11F. **Complaint:** TV. Odor (prior). Laughing.
+
+The fellow who'd moved in there was about thirty. He did something with computers. He said that it was the television. It'd go on. It'd be a game show and he hadn't got a television. And there'd be somebody who'd laugh at it. It wasn't scary he told me. It was just so *polite.*
+
+I'd read the file in the elevator and I'd had to hold on to the rail.
+
+*Gerald Moss. Age 61.* They'd found him in the May before last. It was on account of the bank. His account had run out and so the rent had quit going through. It'd been paying all by itself. The rent and the electric. So they sent somebody up to put a notice on the door and he smelled something.
+
+The TV was on. They worked it out from the mail. It'd been two years and four months.
+
+There were thirty-one units on that floor. There was a birthday card in the pile. It was from his dentist.
+
+He was on the couch. I'd brought a folding chair.
+
+*Oh!* said Mr. Moss. *Hello! Get in here! I didn't hear you knock.* He'd jumped right up. He was a soft sort of a man in a sweater and he was looking around for someplace for me to sit. *I'm sorry about the mess. I wasn't expecting anybody. Can I get you something?*
+
+They don't generally do that.
+
+*Mr. Moss* I said. *What do you want?*
+
+*Me?* He laughed. *Oh I'm fine! I've got my programs. It's been kind of quiet.* He'd sat back down on the edge. He was looking at me like I was a cake. *It's awful nice of you to stop up. Are you new in the building?*
+
+I saw what it was. I felt it go down my back.
+
+He didn't *know.*
+
+There'd been nothing to tell him by! It hadn't been any different! He'd sat there on a Tuesday and he'd died and then he'd sat there on the Wednesday. Nobody'd called on the Tuesday either. There wasn't one thing that'd changed.
+
+*Mr. Moss* I said. *What day is it?*
+
+*Why it's.* He'd thought about it. *Isn't that funny. I believe it's Tuesday.*
+
+I've had to do a good many things in the line of work that I'd not wish on you. I moved my chair up. I put my hand down on the couch next to his. I said it as plain as I could. You've got to.
+
+He didn't say anything. The wheel was going around on the TV.
+
+*Oh* said Mr. Moss after a while. He was looking at his hands. *When was that?*
+
+I told him.
+
+He was counting. You could see him go back. *I had a cold* he said. *I thought that I'd got over it.* He'd turned his head and he was looking at the door. There'd been a wall of mail there up to the knob. *Did anybody?* And he'd stopped himself. He'd put on a kind of a smile. *Well no. I don't suppose. They're all very busy.*
+
+He was apologizing for them.
+
+*I'd have thought* he said. His voice had gotten small. *I had a joke with the fellow at the newsstand. I'd have thought that he'd say* where's that man with the joke?
+
+I haven't got a line on my form for that.
+
+It was the kid. He'd been standing in the kitchen door with his arms wrapped around himself. He was as white as paper. He'd lived there for four months and he'd not known one name on that hall. He worked from home. I'd noticed that there was a stack of those boxes that supper comes in. They'd all got the one fork.
+
+*What was the joke?* said the kid.
+
+Mr. Moss looked up.
+
+*What's that?*
+
+*The one with the newsstand. What was it?*
+
+It was as if somebody'd plugged him in. *Oh it's terrible!* he said. *You'll hate it. It's a horse. He goes into a bar.* He'd started to do the voice.
+
+I'd thought that I'd be out of there by nine. The kid had sat down on the floor. He'd ordered some Chinese. He got three. He put it out on a box. Mr. Moss couldn't eat it but he said that it smelled just wonderful. He'd been in the merchant marine! He'd been to Zanzibar! He'd got a sister who'd passed. He could do Groucho. He did the horse and he did the one with the priest and he told them all wrong and the kid was laughing so that he'd got noodles in his nose.
+
+*You ought to meet the lady across from you* Mr. Moss was telling him. *She plays that violin. I never did knock. I always meant to. You're a nice young man. You knock.*
+
+It was about eleven. He'd gotten a bit thin at the edges.
+
+*You know* he said *I'd say that this was the best Tuesday that I've had in I don't know when.*
+
+*It's Friday* said the kid.
+
+*Is it!* said Mr. Moss. *Well how about that.*
+
+The TV went off.
+
+**What was wanted:** Company.
+
+**Disposition:** Closed. I went by there in the fall about something else. There was a sheet of paper up by the elevator and it'd got everybody's name on the floor and a box to check on Sundays. There was a violin going. There was some very bad singing.
+
+---
+
+[Back to Case: The Cold Spot at Bellefleur](file-05-the-wedding.md)
+
+[The front of the book](README.md)
+
+[On to Case: The Footsteps on Alder](file-07-the-one-who-wasnt-dead.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-07-the-one-who-wasnt-dead.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-07-the-one-who-wasnt-dead.md
+================================================================================
+
+# Case: The Footsteps on Alder
+
+**Emotional energy:** Slippers on a hardwood floor. A hand going along a wall for a light switch. She's in the house every night and there isn't any file on her at all.
+
+*From [Room 012: Unfinished Business](README.md)*
+
+**Address:** 23 Alder Court. **Complaint:** Footsteps. Lullaby.
+
+This one got me in some trouble.
+
+It was a remodel. It'd been flipped. There was a gray kitchen and gray floors and a lot of those lights that hang down. A couple had just moved in with a baby. And every night at about eight there'd be somebody going down the hall in slippers. She'd stop at the second door. She'd hum. She'd go along to the end and there'd be a hand patting at the wall and it was patting just where there *used* to be a switch.
+
+They'd got a camera. There was a sort of a smudge.
+
+I did my homework. I went back to 1920. There wasn't one death in it. Nobody'd so much as fallen down the stairs. I'd never had that before. I thought that there must be a page missing.
+
+I sat in the hall.
+
+She was very clear. She was the clearest one that I've ever had. She was forty or so. She'd got a T-shirt on from a 5K and she'd got her hair up in a clip. She was humming. She'd stopped at the second door and she'd put her head in and she was smiling at something about as high as my knee.
+
+*What do you want?* I said.
+
+She didn't hear me.
+
+That's never happened either. They *always* hear me.
+
+She went on by. She was saying something over her shoulder. *Two more minutes Jordan I mean it.* She went to the end and she reached up to shut off the light and her hand went through where it was. It patted. It patted again. And she'd got this look on her face. It was as if she was starting to remember something.
+
+*Oh* she said. *Oh no.*
+
+She was gone.
+
+I sat there with my pen. I'd noticed something. It was on the inside of her wrist. It was one of those bands that you get from a clinic. I'd seen it for about a second. It'd got a date on it.
+
+It was *that* date. It was that Thursday.
+
+I'm not quick. It took me until I was out in the car.
+
+I went back and I got the other kind of file. It wasn't Deaths. It was two doors down. *Bank of the Midland v. Renata Cole.* It was a year ago in August. There'd been a sickness and there'd been a job. There was a deputy's signature. *Occupants: 1 adult. 2 minor children. Premises vacated.*
+
+I found her. It took me nine days. I'm not supposed to. I'm only supposed to do the dead ones.
+
+She was at the far end of the lot at the big store out on 40. It was a green minivan. She'd got towels up. It was about nine at night and I tapped on the glass.
+
+It was the same clip.
+
+*I'm not doing anything* she said. *It's only a rest. I'm moving on in the morning.* There were two of them asleep in the back in one bag.
+
+*Mrs. Cole* I said. *I'm from the county.* You should have seen her go gray. *No. It's not that. It's not that. I've got a very odd question. Do you dream?*
+
+She'd looked at me.
+
+*What did you say?*
+
+*At about eight. When you put them down.*
+
+She'd got her hand up over her mouth. She was nodding.
+
+*Every night* she said. *It's the only way that I can get to sleep. I walk through it. I start at the front door. I do every room. I go and look in on Jordan and I check the stove and I turn off the hall.* It was running down over her fingers. *I can feel the* floor. *And then I go to do the light and it isn't there. That's when I wake up. How do you know that? How do you* know *that?*
+
+There's a rule for what I do. It goes by the date of death.
+
+I've thought about that rule. I've thought about how there's a woman who got taken out of her own house so suddenly that a piece of her got left in there. She's going up and down the hall. She's scaring the baby. If that isn't a ghost then I don't know what I've been doing down there for twenty-two years.
+
+I sat in the front seat with her. I got out the form.
+
+*What do you want?* I said.
+
+She laughed. She wiped her face with the back of her wrist. She looked at the two of them back there with their mouths open.
+
+*I want to go home* said Renata Cole.
+
+I wrote it down. I've got very neat printing. I had to do it over a couple of times because of my eyes.
+
+**What was wanted:** See above.
+
+**Disposition:** I can't close it. I took it upstairs. I laid it down on the commissioner's desk and he said *Teddy this woman's alive.* I said *yes sir. What's your excuse?*
+
+---
+
+[Back to Case: The Man Who Hadn't Heard](file-06-the-couch.md)
+
+[The front of the book](README.md)
+
+[On to Case: The Weeping in the Square](file-08-the-general.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-08-the-general.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-08-the-general.md
+================================================================================
+
+# Case: The Weeping in the Square
+
+**Emotional energy:** A bronze man on a bronze horse. It's four in the morning. There's something dripping off of his boot.
+
+*From [Room 012: Unfinished Business](README.md)*
+
+**Address:** Courthouse Square. **Complaint:** Crying. Pigeons won't land.
+
+It was the night watchman. He said that it was the General. I said that it was condensation.
+
+I went out there at four with my lawn chair.
+
+You know him. There's one in every town. This was General Beauregard P. Stokes and he's got his sword out. It says VALOR on the base. He'd been up there since 1909.
+
+*Hhhhhhhnnnnh* said the General.
+
+I got around to the front and I shined my light up. It was running down off of his chin. It'd made a green stripe on the horse.
+
+*General* I said. *What do you want?*
+
+*Is there somebody there?* It was a very hoarse sort of a whisper. He couldn't turn his head. *Is that a person?*
+
+*It's the county.*
+
+*Oh thank God. Madam. Madam can you get me* down?
+
+I said *down from where?*
+
+*I've been up here for a hundred and seventeen years* he said. *I've got my arm out. Do you know what it's like to hold your* arm *out? They come and stand down there with the children. They point. They say* that's a hero. *Every time that somebody says that then I can hear them.*
+
+*Hear who?*
+
+*The Eleventh* said the General. He'd started up again. *It was a cornfield. I had the wrong map. I'd got it upside down. I knew it. I knew it by ten o'clock. I could see them going down in the wrong direction and I thought* I can't call it off now. I'll look like a fool. *There were four thousand and six. I had some cold chicken.* He was shaking so that there was a rattle in the stirrup. *I never told. They gave me a dinner. And I died in bed and I thought* well that's over. *And I woke up and I was made of* metal *and somebody was playing a tuba.*
+
+I'll be frank. I thought *good.* I thought that he ought to stay up there till he rusted.
+
+But bronze doesn't. That's the trouble with it.
+
+And there were all of those kids. They'd be there by nine. There's a field trip. It'd be *that's how you get one of those.*
+
+*I can't get you down* I said. *That's Parks. It'd be a crane. There's a waiting list. What else have you got?*
+
+It was quiet. There was one bird somewhere.
+
+*They've got a word on there* said the General. *I can't see it from here. I've always wondered. What's it say?*
+
+I told him.
+
+*Oh no* he said. *Oh dear God. Madam. Have you got a chisel?*
+
+So I called up my monument man. He's used to me. He got there with his truck at a quarter to five. He'd got his pajama top on. The night watchman held the ladder and he'd gotten sort of interested.
+
+It took a while to get the wording. He wanted for it to have the number. He was very firm on that. He'd got a lot to say and there's only so much room on a base. I'd say something and the General'd say *no. No that's letting me off.* The sun was about to be up. It got whittled down to where it'd fit.
+
+They took me up in front of the board for it. I've got the letter. *Defacement.* It was in the paper. There were some folks who'd wanted my head and there were some fellows from the VFW who turned up in their hats. I thought that they'd be the worst of the lot. They stood there and read it. There was one of them in a wheelchair. He'd been in the Ia Drang. He'd read it twice.
+
+*Leave it* he told the board. *It's the first one that I ever saw that didn't make me sick.*
+
+So it's there. You can go and look. They bring the kids. They tip their heads back and there he is on his horse with his arm out. He's quit crying. He's looking right straight ahead like somebody who's finally gotten it over with. And they've got to look down to see what it says.
+
+**I HAD THE MAP UPSIDE DOWN.**
+
+**4006.**
+
+**I SAW IT AND I SAID NOTHING.**
+
+**DON'T BE LIKE ME.**
+
+**What was wanted:** To get down.
+
+**Disposition:** Closed as far as he'd let me. The pigeons have been landing.
+
+---
+
+[Back to Case: The Footsteps on Alder](file-07-the-one-who-wasnt-dead.md)
+
+[The front of the book](README.md)
+
+[On to Case: The Rocking Chair](file-09-the-nursery.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-09-the-nursery.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-09-the-nursery.md
+================================================================================
+
+# Case: The Rocking Chair
+
+**Emotional energy:** A baby monitor. It's 3:20 a.m. There's somebody breathing on it who isn't the baby. Shh shh shh.
+
+*From [Room 012: Unfinished Business](README.md)*
+
+**Address:** 9 Tamarack. **Complaint:** Chair rocks by itself. Baby monitor.
+
+She had a baby who was five weeks old and she hadn't slept since he got there. Her name was Joy and she said that she knew how that sounded. Her husband was on the road. She'd got two different shoes on.
+
+*It's at three* she told me. *He'll start up. I'll be so tired that I can't move my arms. I'm lying there thinking* get up get up get up. *And then he* stops. *And I look at the monitor and that chair's going.* She'd got ahold of my sleeve. *There's something in there with him. I hear it breathing. I've been sitting outside of his door with a* bat.
+
+It was an old rocker. It'd been left with the house. It'd been in the attic.
+
+I took the floor by the crib. I'd told Joy that she could stand in the door but she'd got to leave the bat.
+
+It was twenty after three. *Eh* said the baby. *Eh. Eh.* He was working up to it.
+
+*Creak* went the chair.
+
+She was only a slip of a thing. She was about nineteen. She'd got a long braid and a nightgown with a high neck and there was a stain down the front of it. I knew what that was. It was milk. She was leaning over with her arm in through the bars and she was patting. You couldn't feel it I don't guess but he'd quit. He was looking right at her. They can see them. It's until about two.
+
+*Shh shh shh* she was going. *Shh now.*
+
+I heard Joy make a noise.
+
+*What do you want?* I asked her. I did it in a whisper on account of the baby.
+
+She'd jumped. She'd got in between me and the crib quicker than you'd think. She put her arms out.
+
+*Don't take him* said the girl.
+
+*I'm not going to take anybody.*
+
+*They said that he was only going to the doctor.*
+
+I'd got the book. There was a *Clara* there in 1911. *Unwed.* It'd been a home for girls. They had them do the laundry and when it was time then they'd have it upstairs and they'd get to nurse it for the six weeks. Then there'd be a lady in a hat. They'd say that it was for a checkup. There were four hundred and some who'd gone out of that front door in a basket. She'd died of the fever about nine days after. It was milk fever. She'd got no one to give it to.
+
+*I was asleep* she said. She was talking to the crib. *I'd only shut my eyes. I'd been up with him for two nights. I heard him start up and I thought* in a minute. *I thought* I'll get him in a minute. *And when I woke up it was light. It was so quiet.* She was rocking and there wasn't any chair under her. *So I don't sleep now. I don't ever. When I hear one then I* get up.
+
+I couldn't see my form.
+
+There was somebody next to me. It was Joy. She'd gotten down on her knees on that rug. She'd got the two shoes. She'd got a stain on *her.*
+
+*It wasn't you* she said.
+
+The girl looked at her.
+
+*It wasn't because you were asleep. They'd have taken him if you were awake. They'd have waited.* She was crying the way that you do when you're five weeks in and there's just no bottom to it. *You're allowed to sleep. I've been lying in there every night thinking that I'm the worst mother that there ever was because I can't get up. I thought that there was something in here that was going to hurt him. It was* you. *You were getting him for me.*
+
+*You were so tired* said Clara.
+
+*I'm so tired* Joy told her.
+
+They were looking at each other through the bars. There was a hundred and fifteen years in between and they'd got just the same thing under their eyes.
+
+*You've got a good one* the girl said. *He likes it up on the shoulder. He's got a bubble that gets stuck. You've got to go up from the bottom.*
+
+*Show me* said Joy.
+
+I got out of the way. I'm not a mother. I sat there on the diaper pail and I watched the one of them move her hand and the other one put hers down right on top of it. It went right through. *Like that. A little higher. There.*
+
+*Burp* said the baby.
+
+They both laughed.
+
+*Go on to bed* Clara said to her. *I'm up.*
+
+I don't know if I ought to have closed that one. It's not regular. I asked. I'm supposed to *ask.* I said *Clara you could go now. You don't have to stay. What do you want?*
+
+She'd sat down in that chair. She'd got one foot tucked up. She was looking at him with her chin on the rail.
+
+*Could I have until he sleeps through?* she said.
+
+I looked at Joy. She was asleep on the rug. She'd got her mouth open. She hadn't even gotten to the pillow.
+
+**What was wanted:** Eleven more weeks. (He was a good sleeper.)
+
+**Disposition:** Closed March 9. The records from that home had been sealed. I unsealed them. I've got a key. There's an old fellow in Oregon who's ninety-odd and he's *his* boy. He's got a braid that somebody'd put in the basket. He never knew whose it was.
+
+---
+
+[Back to Case: The Weeping in the Square](file-08-the-general.md)
+
+[The front of the book](README.md)
+
+[On to Case: My Own Kitchen](file-10-my-own-kitchen.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-10-my-own-kitchen.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-10-my-own-kitchen.md
+================================================================================
+
+# Case: My Own Kitchen
+
+**Emotional energy:** A kitchen with one cup in the rack. There's a chair that she always goes around. She's gone around it for nine years.
+
+*From [Room 012: Unfinished Business](README.md)*
+
+**Address:** Mine. **Complaint:** None filed.
+
+I've got one.
+
+I never put it in. I'd have had to write it up. It's a conflict of interest.
+
+It's in the kitchen. It's the chair by the window. I get home at night and I hang up my keys and I put on the kettle and I go around it. I've gone around that chair for nine years. I don't look at it. I'll say *excuse me* sometimes.
+
+You'd think that I'd have known better. I've sat on the edge of nine hundred beds. I've asked it of a general. I'd tell anybody. *It's only that nobody's asked them* I'd say. I gave a talk on it at the state convention.
+
+It was the night of the Rocking Chair. I'd gotten home at about six in the morning. I'd got spit-up on my cardigan and it wasn't mine. I was so tired that I'd forgotten and I pulled it out. I'd got my hand on the back of it. It was cold as a stone.
+
+I stood there.
+
+*Oh for heaven's sake Theodora* I said.
+
+I got the other chair. I sat. I'd got my pen in my hand. I don't know what for. I was looking at the salt.
+
+He was right there. I could see him out of the side of my eye. He'd got on that awful plaid shirt. He'd got his crossword. He'd been there every single night just the same as ever. He was doing it in pen.
+
+*Walter* I said.
+
+*Hm?* said my husband.
+
+I'd never told anybody about it. I'll do it now. There'd been words. It was nothing. It was about the *gutters.* It was a Saturday and I'd said that he never finished a thing in his life. I'd said it in a certain way. I've got a tongue. I went on down to the office because I'd got some filing and I wanted for him to stew. And he went and got the ladder.
+
+It was the mailman who'd found him. It'd been about four hours. The doctor said that it was right away. I've read enough of those to know that they'll say so.
+
+He'd got one gutter done.
+
+I'd shut the file. I'd put it in the drawer and I'd locked it and I went back to work on the Tuesday. I'd say to people *what do you want? Take your time.* I'd say it so *kindly.*
+
+I'd known he was there. I'd always known. I just thought that I knew what he'd say.
+
+I put my hands down flat on the oilcloth.
+
+I couldn't get it out. I've got it printed on a *form.* I've said it to the ghost of a horse. I opened up my mouth and there wasn't anything in it.
+
+*What's a seven-letter word for* unfinished? said Walter.
+
+I looked at him.
+
+He'd got his glasses down on the end of his nose. He was looking at me over the top of them. He'd got the same eyes. I don't know what I'd expected.
+
+*What do you want?* I said. It was about as big as a mouse.
+
+*Hm?* He'd put the pen down. He took a while about it. He always did. *Well I'd like for you to quit going around me* said my husband. *I'd like to know how your day was.*
+
+I've had them scream in my hair. I've had them throw a piano. I never had one take the legs out from under me like that.
+
+*That's all?* I said.
+
+*You walk in and you say* excuse me. *You put on the kettle. I say* how was it? *and you go on in the other room.* He'd got his hand out on the table. It was next to mine. It wasn't touching. *I've been sitting here for nine years dying to hear about it. You've got the best stories of anybody. What'd the general want?*
+
+*I killed you* I told him.
+
+*It was a* ladder *Teddy.*
+
+*I said that you never finished anything.*
+
+*I never did.* He'd shrugged. *I've got half of a boat in the garage. You weren't wrong. I went up there because it was a nice day and I was mad and I thought* I'll show her. *I was going to walk in all covered with leaves. I had a joke.* He was looking out of the window. It was getting light. *You think that I'd have hung around here for nine years to talk about* gutters?
+
+I was making a noise. I'd got my glasses off. It was all down the front of the baby's spit-up.
+
+*So how was it?* said Walter.
+
+I told him. I told him about the girl with the braid. I told him about the dime and the horse and the man with the couch. I told him about Buster. I'd got nine hundred of them. I hadn't told a soul. I'd just filed it. He laughed in all of the right places. He'd say *no!* He'd say *what'd she do then?* I got up and I made two cups. I put his down in front of him.
+
+It was noon. I'd not gone in. I'd never missed a day.
+
+*That's a good one* he said. He was wiping his eyes. He'd gotten so that I could see the window latch. *That's a good job that you've got. I was always so proud. I used to tell everybody at the hardware store.*
+
+*You didn't.*
+
+*I did so. I'd say* my wife asks them what they want.
+
+There was some sun on the oilcloth. It was going through him like he was a glass of tea.
+
+*It's* undone I said.
+
+*What is?*
+
+*Unfinished. No. That's six.* I couldn't see the puzzle. *Walter wait. It's seven letters.*
+
+*You'll get it* said my husband.
+
+**What was wanted:** To know how it was.
+
+**Disposition:** I tell him anyhow. I sit in the chair.
+
+---
+
+[Back to Case: The Rocking Chair](file-09-the-nursery.md)
+
+[The front of the book](README.md)
+
+[On to The Hearing](file-11-the-hearing.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-11-the-hearing.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-11-the-hearing.md
+================================================================================
+
+# The Hearing
+
+**Emotional energy:** A folding table with a pitcher of water. Seven commissioners. Item 14. The lights have started to flicker.
+
+*From [Room 012: Unfinished Business](README.md)*
+
+They cut the whole department in the spring.
+
+That's me. It was Item 14. *Elimination of Redundant Position. Room 012. Savings: $41000.* There was a consultant and he'd got a slide. He was a very young man named Brent. He said that it'd come to his attention that there was a line in there and nobody could tell him what it did.
+
+You get three minutes. I'd put on my good cardigan. I'd got a folder.
+
+It was a Tuesday night. There were the seven of them up there behind a table. There was the commissioner who I'd had the words with. There was a man asleep in the back. There was a lady who was there about a stop sign.
+
+*Mrs. Pike* said the chairman. *You've got the floor. If you could tell the board in plain terms what it is that this office* provides.
+
+I'd written it all out. I looked down at it. I'd got some numbers. I'd got it that there were nine hundred and four houses that'd gone back on the rolls.
+
+I shut the folder.
+
+*I ask people what they want* I said.
+
+Somebody laughed. It was Brent.
+
+*Ma'am with respect. They're* dead.
+
+*Most of them.* I looked at the commissioner. He was looking at his pencil. *You'd be surprised at how many of them've only got the one thing. It's hardly ever much. It's a date on a stone or it's did the dog get out. It'd have been about forty dollars. Somebody could've done it at the time. It'd have been about five* minutes. *And nobody did because it wasn't on a form. It was somebody else's department. So it went down in the cellar and it's been down there banging on the pipes.*
+
+*And you believe that the county ought to pay for that.*
+
+*You've* been *paying for it* I told him. *What do you think all of that is? What do you think's the matter with this town? You've got a square that people cross the street to get around. You've got a school with a field in back of it where the grass won't grow. You can feel it. Everybody can feel it. You all walk in here every Tuesday and you've got your collars turned up.* I'd got to take a breath. *Where'd you think that the* draft *was from?*
+
+The chairman was looking up. The light was sort of buzzing.
+
+*That's three minutes* somebody said.
+
+*I yield mine* said a voice.
+
+It was the lady with the stop sign. She'd stood up. I didn't know her. She'd got a picture in her hand of a little girl on a bike.
+
+It'd gotten cold. I saw Brent's breath.
+
+I hadn't asked them to. I want that in the minutes.
+
+It was the back door. It didn't open. There was a woman there in an apron with her sleeves rolled up. She'd got a chair. She'd *brought* it. She put it down in the back row and she sat in it. She put her feet up.
+
+There was a boy who shot in at a run and there was a dog after him. *Buster* he was yelling. *Buster* sit! It was a brown and white one. He'd got a tooth out. The boy did.
+
+There was a soft fellow in a sweater. He was shaking hands with everybody. *Hello! Gerald Moss. Is this seat taken?* There were two dozen girls with braids and they'd all of them got a basket. There was a big fat man with no shoes on and a derby and he was standing over by the wall with his hat in his hands and he was holding the door.
+
+They kept on. You couldn't have got them all in there if they'd been solid. They were standing in the aisles. There were nine hundred and three. There were some that I'd forgotten.
+
+There were two hundred and sixteen who'd walked in together. They didn't sit. The old woman was in front. She'd got her arms folded and she was looking at those seven people as if she'd like to see their hands.
+
+It was so quiet. There was only the horse. You could hear him out on the steps. *Clop.*
+
+Nobody up there'd moved. The chairman had the gavel about six inches off of the table. He was an older man. His name was Doyle. I hadn't ever thought about that.
+
+He was looking at the back row. He was looking at a woman in an apron with her feet up.
+
+*Gran?* said the chairman.
+
+*Sit up straight Francis* said Mrs. Doyle.
+
+He'd gone about the color of the pitcher. He put the gavel down. He did it very slowly. He looked down at Item 14. He looked at it for a good long time.
+
+I'll say this for him. He could've run. There was a door right behind him and Brent had already used it.
+
+He took off his glasses. He'd got a look on him that I've seen about nine hundred times. It's a person at the top of the stairs who's so tired of being scared.
+
+He turned off his microphone. He leaned over the table.
+
+*What do you want?* he said.
+
+And they told him.
+
+It took until June.
+
+---
+
+[Back to Case: My Own Kitchen](file-10-my-own-kitchen.md)
+
+[The front of the book](README.md)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/small-words-with-a-long-arm/README.md

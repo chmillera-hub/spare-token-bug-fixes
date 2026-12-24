@@ -42,8 +42,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (5 pages):
+### Added 24 December 2026 (17 pages):
 
+- [Room 012: Unfinished Business](novels/room-012-unfinished-business/README.md): nine ghost stories out of a county office in a basement. She doesn't throw salt. She asks them what they want.
 - [Who gets the turkey off of the truck](general-reflections/who-gets-the-turkey-off-the-truck.md): It's the day before Christmas. There's a truck and there's a camera and there's a man in a Santa hat handing down a frozen bird. She hasn't got an oven.
 - [The night that both of the ditches quit](general-reflections/the-night-that-both-of-the-ditches-quit.md): They were in two ditches about sixty yards apart. Somebody started to sing. By the morning they were cutting each other's hair. It took the generals to get it going again.
 - [Who's working tonight](general-reflections/whos-working-tonight.md): You're in there with the lights on and the ham. Somebody's driving the plow and somebody's sitting with a stranger's father. I went around and knocked on all of them.

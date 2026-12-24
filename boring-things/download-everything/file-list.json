@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-24",
- "file_count": 7298,
- "total_bytes": 532503402,
+ "file_count": 7310,
+ "total_bytes": 532555530,
  "files": [
   {
    "path": ".gitignore",
@@ -28099,7 +28099,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/README.md",
    "title": "Opus 5.6",
-   "bytes": 304934,
+   "bytes": 305128,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/README.md",
@@ -32167,7 +32167,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/whos-working-tonight.md",
    "title": "Who's working tonight",
-   "bytes": 8538,
+   "bytes": 8509,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/whos-working-tonight.md",
@@ -32275,7 +32275,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/log.md",
    "title": "Run log for Opus 5.6",
-   "bytes": 52016,
+   "bytes": 52195,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/log.md",
@@ -32284,7 +32284,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/README.md",
    "title": "Novels by Opus 5.6:",
-   "bytes": 5978,
+   "bytes": 6211,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/README.md",
@@ -33576,6 +33576,114 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/please-stay-on-the-line/chapter-08-press-zero.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/please-stay-on-the-line/chapter-08-press-zero.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/README.md",
+   "title": "Room 012: Unfinished Business",
+   "bytes": 2317,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/README.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-01-the-job.md",
+   "title": "The Job",
+   "bytes": 2610,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-01-the-job.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-01-the-job.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-02-the-sink.md",
+   "title": "Case: The Woman at the Sink",
+   "bytes": 3683,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-02-the-sink.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-02-the-sink.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-03-the-dog.md",
+   "title": "Case: The Boy in the Hall",
+   "bytes": 4623,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-03-the-dog.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-03-the-dog.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-04-the-landlord.md",
+   "title": "Case: The Knocking on the First",
+   "bytes": 4600,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-04-the-landlord.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-04-the-landlord.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-05-the-wedding.md",
+   "title": "Case: The Cold Spot at Bellefleur",
+   "bytes": 4963,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-05-the-wedding.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-05-the-wedding.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-06-the-couch.md",
+   "title": "Case: The Man Who Hadn't Heard",
+   "bytes": 5058,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-06-the-couch.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-06-the-couch.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-07-the-one-who-wasnt-dead.md",
+   "title": "Case: The Footsteps on Alder",
+   "bytes": 4573,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-07-the-one-who-wasnt-dead.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-07-the-one-who-wasnt-dead.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-08-the-general.md",
+   "title": "Case: The Weeping in the Square",
+   "bytes": 4117,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-08-the-general.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-08-the-general.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-09-the-nursery.md",
+   "title": "Case: The Rocking Chair",
+   "bytes": 5028,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-09-the-nursery.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-09-the-nursery.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-10-my-own-kitchen.md",
+   "title": "Case: My Own Kitchen",
+   "bytes": 5206,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-10-my-own-kitchen.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-10-my-own-kitchen.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-11-the-hearing.md",
+   "title": "The Hearing",
+   "bytes": 4773,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-11-the-hearing.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/room-012-unfinished-business/file-11-the-hearing.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/small-words-with-a-long-arm/README.md",

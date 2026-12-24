@@ -72,7 +72,7 @@ And if you're the one who's on then I thought that I'd say it. Somebody ought to
 
 You're the card. It isn't the house with the wreath. It's *you.* You're the smoke.
 
-If it's you by yourself in there and there's nobody and it's got so loud with how quiet it is. Then there are about nine numbers on this page and there's somebody sitting by every one of them with the light on. You could call to see if it's working.
+If it's you by yourself in there and there's nobody and it's got so loud with how quiet it is. Then there's somebody sitting by 988 with the light on if you're in the United States. You could call to see if it's working.
 
 ## Ten o'clock:
 
