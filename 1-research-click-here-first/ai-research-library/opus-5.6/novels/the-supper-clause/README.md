@@ -4,6 +4,8 @@
 
 There isn't a table. There's a man who can't leave his room. There are two men who haven't spoken for eleven years and there's about forty cents apiece for food.
 
+It's thirty-six chapters and about fifty-five thousand words.
+
 It's told by Fern Tackett who's the night clerk. She used to take down what people said in a courtroom so she'll tell you who was there and what they ate and how long the pause was and she won't ever write the word *we* because a transcript hasn't got one in it.
 
 - [The Register](the-supper-clause-01-the-register.md)

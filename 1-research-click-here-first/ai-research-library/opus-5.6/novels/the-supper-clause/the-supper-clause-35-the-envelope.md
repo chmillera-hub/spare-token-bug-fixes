@@ -6,7 +6,7 @@
 
 They were there from all over. I don't know who'd told them. There was the guard from the plant and there was the lady from the desk on the second floor with her cardigan. The man with his foot in a towel had two good feet. There was the fellow from the Dry Dock whose hood they'd used. The Lutherans were there in a body. Mr. Dahl had sent a fruit basket. There were a hundred and some sitting down and there were a good many more who stood and it was so warm for October that nobody'd bothered with a coat.
 
-It was Saturday the ninth. It was ten days short of a full moon and you could see it anyway.
+It was Saturday the ninth. The moon was about six days short of being full and it was up already.
 
 And at ten minutes after four there'd been a cab that pulled in and it wasn't Mr. Singh's. He was out by the goose on a ladder with a bulb in his teeth because Denton had got it into his head that the G was going to be lit up that night if it killed somebody. The door had opened and there was a woman in it. She had one suitcase. She was in green and she'd got some gray in her hair. She'd been on three airplanes. She'd stood there in the gravel and she looked at the sign and she looked at the pool. She was trying to find out where the office was.
 
@@ -54,7 +54,7 @@ I'd typed that. My hands had gone right on. It was about four seconds before it 
 
 *"I know that it's a dirty trick"* he read. *"I've gone back and forth on it. I don't like being lied to and I don't expect that you do. But I've been putting rolls on those windowsills since 1966 and I'm eighty-eight years old and I'll tell you what I know. If I'd just given it to you then you'd have had it sold in a week and you'd each have gotten in your car. You'd have had some money for a while. And there's not one of you who'd have ever found out who was on the other side of the wall.*
 
-*"I could've asked you to. I could have put up a sign that said why don't you all have supper sometime. You'd have said that's nice. Nobody's ever going to walk across a parking lot because it'd be good for him. I never did it myself. I had fifty-eight years. I could have knocked on any one of those windows any morning that I liked and said get up and get in here and eat it with me. I'd be standing right there with the pan. And I'd think well they're asleep. They'd think that I was after the rent. I'd go on back in there and I'd eat mine standing up.*
+*"I could've asked you to. I could have put up a sign that said why don't you all have supper sometime. You'd have said that's nice. Nobody's ever going to walk across a parking lot because it'd be good for him. I never did it myself. I had sixty years. I could have knocked on any one of those windows any morning that I liked and said get up and get in here and eat it with me. I'd be standing right there with the pan. And I'd think well they're asleep. They'd think that I was after the rent. I'd go on back in there and I'd eat mine standing up.*
 
 *"So I'd like to tell you that I did it for you but I believe that I did it because I was so mad that I never got to.*
 
@@ -96,7 +96,7 @@ I'd got my hands on the keys. I had the whole of that table in front of me and t
 
 There was a buzz. It was a sort of a sizzle and it was from out by the road. Everybody'd turned around. It was Denton's transformer. It'd been trying to catch since six o'clock. It went blue and then it went out and it went blue again and it held.
 
-It'd been seventeen years. I'd forgotten that it was a different size from the rest of them. It was a great big one. It stood up there against the dark with its curl going around and you could've seen it from the interstate.
+It'd been eighteen years. I'd forgotten that it was a different size from the rest of them. It was a great big one. It stood up there against the dark with its curl going around and you could've seen it from the interstate.
 
 "It says *goose*" said Luz.
 

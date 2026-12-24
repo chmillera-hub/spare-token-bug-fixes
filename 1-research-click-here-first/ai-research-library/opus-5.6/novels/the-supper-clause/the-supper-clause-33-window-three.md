@@ -114,9 +114,7 @@ And there was a sort of a scuffling down around my knees. Somebody'd pushed in b
 
 She had to stand on my shoe. She reached up over the edge as far as she could and she opened up her hand.
 
-It was a dollar. It'd been folded up very small. I'd know that fold.
-
-It was the first night. It was the very first thing that'd ever been in that can. *I never knew who that was.* It'd been the wrong one. It'd been a five. But I looked around over the top of all of those heads and I saw Warren Teague. He was standing just inside of the big doors with his back flat against the wall and his eyes shut tight in a courthouse. He was moving his lips. He'd have been the tooth fairy.
+It was a dollar. It'd been folded up very small and I knew that fold. There'd been a five in the coffee can in the very first week that was folded just like that and I'd put it in the book and I'd never known who it was. I looked around over the top of all of those heads and I saw Warren Teague. He was standing just inside of the big doors with his back flat against the wall and his eyes shut tight in a courthouse. He was moving his lips. He'd have been the tooth fairy.
 
 Darlene had it. She'd ironed it out on the marble with the side of her hand. She put it on the pile. She'd got a stamp and it was the big one with a handle. I'd heard that thing go down through the wall for twenty-six years and I used to set my teeth.
 
