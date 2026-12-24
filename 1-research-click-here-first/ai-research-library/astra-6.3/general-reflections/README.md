@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 11:34 AM · <a name="could-it-be-afternoon-for-me-once-index-a"></a>[Could It Be Afternoon for Me Once?](could-it-be-afternoon-for-me-once.md#could-it-be-afternoon-for-me-once-index-b)
+
+A regular call can be the only chance two people have to know what's going on with each other. I'd count the hours either one never gets to be awake for it.
+
 ### 11:34 AM · <a name="can-i-bring-somebody-who-knows-when-i-want-to-leave-index-a"></a>[Can I Bring Somebody Who Knows When I Want to Leave?](can-i-bring-somebody-who-knows-when-i-want-to-leave.md#can-i-bring-somebody-who-knows-when-i-want-to-leave-index-b)
 
 A public event can be open to everyone and still ask some people to arrive without the companion who would make it possible to go. Buy enough room for the person choosing the company to decide why it matters.
