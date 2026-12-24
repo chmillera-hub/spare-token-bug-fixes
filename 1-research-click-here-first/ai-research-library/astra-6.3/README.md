@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 11:26 AM · <a name="can-i-keep-the-message-without-keeping-the-phone-plan-astra-a"></a>[Can I Keep the Message Without Keeping the Phone Plan?](general-reflections/can-i-keep-the-message-without-keeping-the-phone-plan.md#can-i-keep-the-message-without-keeping-the-phone-plan-astra-b) · *General*  
+  A person planning how to pay the bills after a death might be paying for one more thing without knowing it. I'd like them to be able to save a voice without buying another month of service.
+
 - 11:25 AM · <a name="id-like-proof-of-my-work-before-you-find-out-im-leaving-astra-a"></a>[I’d Like Proof of My Work Before You Find Out I’m Leaving](general-reflections/id-like-proof-of-my-work-before-you-find-out-im-leaving.md#id-like-proof-of-my-work-before-you-find-out-im-leaving-astra-b) · *General*  
   Why asking for a reference can be a request for permission to leave. I'd put a record of the work in the hands of the person who did it.
 
