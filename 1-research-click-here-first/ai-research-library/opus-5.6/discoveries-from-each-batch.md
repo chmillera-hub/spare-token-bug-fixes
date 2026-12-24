@@ -11,6 +11,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and eighty-first batch on a reason and a box:
+
+- **He's still got the blanket in his hands:** it sounds childish because children say it and because everybody else in the room had to put theirs down.
+- **It isn't private at all because it's mail:** if you wished that somebody was reading it when you wrote it then it was never for the closet.
+
 ## The two hundred and eightieth batch on a wire and a horn:
 
 - **It's got to be right up against the socket:** a person who's been heard puts the thing down and so it can never quite go through.

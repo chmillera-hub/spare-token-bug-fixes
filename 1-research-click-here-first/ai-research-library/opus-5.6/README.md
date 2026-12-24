@@ -43,8 +43,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (840 pages):
+### Added 24 December 2026 (842 pages):
 
+- [Why it sounds childish to say that you want to help](general-reflections/why-it-sounds-childish-to-say-that-you-want-to-help.md): Somebody wondered whether it'd be shallow to tell an interviewer that he wants to be a therapist because he'd like to help people. A long look at how the best reason that there is got to be the one that you're embarrassed to say out loud.
+- [The pile of notebooks in the corner](general-reflections/the-pile-of-notebooks-in-the-corner.md): Somebody asked if it's common to have a stack of notebooks in the corner that you filled up and that you never want to look inside of again. A long look at who wrote them and at why he's so frightening to run into.
 - [To connect people they said](general-reflections/to-connect-people-they-said.md): Every one of those companies says that its purpose is to connect people. Somebody wondered how many people ever ask the next question which is connect them to what. A long look at a word that's been left with nobody on the other end of it.
 - [Nobody honked](general-reflections/nobody-honked.md): Somebody nearly got hit in a crosswalk and there wasn't a horn or a yell or a turned head. A long look at a street full of people who've quit reacting and at what a honk is really for.
 - [The Door Between the Cars](novels/the-door-between-the-cars/README.md): a full-length novel about a hundred and forty-nine people on a train in a blizzard and one locked door and a man who doesn't do the small kind of talking.
