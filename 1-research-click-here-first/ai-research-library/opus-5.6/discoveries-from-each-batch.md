@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and ninth batch on things that have got two ends:
+
+- **A ladder isn't heavy:** it's only long and he's got the one him.
+- **A word's a rope with a person on each end:** and every time that anybody loved anybody they made up a whole language with two speakers.
+- **You make it one short:** and they'll tear each other up over nine feet by eighteen and never find out who drew the lot.
+- **It's what didn't get looked at:** that whole pile of money is a little girl in a tutu saying watch.
+- **You've got to turn your back:** and in about a minute you'll hear the fork.
+
 ## The hundred and eighth batch on who's haunting who:
 
 - **It takes two to make a gift:** and if nobody'll put his hand out then all you've got is a lot of people waving money.

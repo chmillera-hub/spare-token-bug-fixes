@@ -2,6 +2,12 @@
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [The lost and found at the bus station of the world](the-lost-and-found-at-the-bus-station-of-the-world.md): There are nine million umbrellas. There's a wedding ring and there's somebody's nerve and there's the last time that he heard his own laugh.
+- [They call it paying attention because it costs something](pay-attention-costs-something.md): They call it paying. He's got about four hours of it a day and somebody's lifting it out of his pocket while he looks at a duck.
+- [She was the only one who remembered the song](she-was-the-only-one-who-remembered-the-song.md): There were nine people left who spoke it and then there was one. She'd been talking to the birds so that she wouldn't get rusty.
+- [Two people in one parking space](two-people-in-one-parking-space.md): She had her blinker on. He got there first. It was going to go one way and then her door wouldn't open.
+- [The long way home with a ladder](the-long-way-home-with-a-ladder.md): He was carrying it by himself and it's sixteen feet long. A ladder's got two ends for a reason.
+- [What the night cook knows about everybody](what-the-night-cook-knows-about-everybody.md): He's got nine stools and a grill. It's two in the morning and he can tell you what's wrong with you by how you want your eggs.
 - [Heaven has got a waiting list now](heaven-has-got-a-waiting-list-now.md): They brought in somebody from Housing to run it. He's got to show proof of residence and he's dead.
 - [The plate went around the other way](the-plate-went-around-the-other-way.md): The usher passed it down the row and it was already full. It said take what you need. Nobody'd touch it.
 - [A day off for people who can't have one](a-day-off-for-people-who-cant-have-one.md): God took one. It says so right at the front. She's worked a hundred and four days in a row and she'd like to know who she sees about that.
