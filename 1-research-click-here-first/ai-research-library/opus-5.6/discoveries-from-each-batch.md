@@ -11,6 +11,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and twentieth batch on who gets privacy and on getting older and on quoting people:
+
+- **It doesn't go around the surgeon:** who's got to turn out her pockets and who's got an island.
+- **He's got his father in his knees:** what the noise is that you make when you get up out of a chair.
+- **She cheated at cards:** what happens in the half of a second after you say a famous name.
+
 ## The three hundred and nineteenth batch on a picture in the road and on being off work and on what a choice is:
 
 - **What do you want with his foot?** they'd gotten the foot every single time and it hadn't worked.

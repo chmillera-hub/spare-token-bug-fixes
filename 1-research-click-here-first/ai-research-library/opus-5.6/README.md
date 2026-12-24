@@ -44,8 +44,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (1263 pages):
+### Added 24 December 2026 (1266 pages):
 
+- [The curtain only goes around one of them](general-reflections/the-curtain-only-goes-around-one-of-them.md): If you ask for help with groceries then they'll want to see your bank account and if you own four thousand houses then nobody's allowed to know your name. Privacy's a real thing and it's been handed out to the wrong people.
+- [Your knees would like a word](general-reflections/your-knees-would-like-a-word.md): There's a morning somewhere past thirty when you get up out of a chair and you make a noise. People laugh about it and then they go off and grieve in private. I think that the noise is worth listening to.
+- [They quit listening when you said who said it](general-reflections/they-quit-listening-when-you-said-who-said-it.md): You can tell somebody a true thing and he'll lean in and if you add the name of whoever said it first then he'll lean back again. I wondered what happens in that half of a second.
 - [Something Through the Wall](novels/something-through-the-wall/README.md): a short novel where you press on what you'd do next. Somebody's crying through the wall and you can start on either side of it.
 - [It's only a picture and you can step on it](general-reflections/its-only-a-picture-you-can-step-on-it.md): They put a picture on the ground and they told people that they only had to step on it and they could go home. It was only a bit of metal. A page about why somebody goes to so much trouble to make a person do a small thing.
 - [Thirty-one cards for somebody who's off work](general-reflections/thirty-one-cards-for-somebody-whos-off-work.md): A deck of thirty-one cards for somebody who's got no work and nowhere that he has to be. There's one for each morning and none of them says to update anything.
