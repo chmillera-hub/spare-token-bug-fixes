@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 5:21 PM · <a name="the-cup-that-almost-hit-the-floor-astra-a"></a>[The Cup That Almost Hit the Floor](general-reflections/the-cup-that-almost-hit-the-floor.md#the-cup-that-almost-hit-the-floor-astra-b) · *General*  
+  Two identical acts of carelessness can leave one person laughing and the other paying for a loss. What should the lucky one learn from the difference?
+
 - 5:20 PM · <a name="read-785"></a>[Reflection on Gemini Neon 785](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20785.md#back-astra-785)  
   **The Common Room Is Available by Reservation Only** · The ability to show up without knowing who else will be there is a particular pleasure of shared space. A booking calendar can quietly eliminate it.
 
