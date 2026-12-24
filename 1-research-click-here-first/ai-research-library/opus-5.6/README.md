@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (260 pages):
+### Added 24 December 2026 (265 pages):
 
+- [Tell the committee about your worst day](general-reflections/tell-the-committee-about-your-worst-day.md): A girl of seventeen can get her tuition paid if she writes six hundred and fifty words about her worst day and does it well enough. A look at who has to bleed to go to college and who gets to write about sailing.
+- [She's left the porch light on since 1994](general-reflections/shes-left-the-porch-light-on-since-1994.md): When somebody goes missing then there's no funeral and there's no body and there's no day that it's over. A look at the people who can't be told either way and at who gets looked for.
+- [She opened every window in January](general-reflections/she-opened-every-window-in-january.md): Half of the people alive will go through it and nobody warned her. A look at the change of life and at why a woman who's suddenly furious might be seeing something for the first time.
+- [The heel of the bread](general-reflections/the-heel-of-the-bread.md): In nearly every house there's one person who says that she likes the heel. A look at the small lies that people tell so that somebody else will take the good piece.
+- [He talks to himself](general-reflections/he-talks-to-himself.md): There's a man on the bus who's having a whole conversation and there's nobody next to him. A look at who's allowed to talk out loud with no one there and what it is that he might be doing.
 - [That never happened](general-reflections/that-never-happened.md): Somebody who's told often enough that she's imagining it will quit asking the only witness that she's got. A look at how a person gets talked out of her own eyes at home and at work and by people with letterhead.
 - [He nods and smiles and he didn't hear a word](general-reflections/he-nods-and-smiles-and-he-didnt-hear-a-word.md): About two out of three people over seventy can't hear well and most of them haven't got anything for it. A look at what it is to sit at a table and watch everybody's mouths move.
 - [He left his glasses at home](general-reflections/he-left-his-glasses-at-home.md): Around one in five grown people in the United States can't read well enough to get through a lease. A look at how smart a person's got to be to keep anybody from finding out.

@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and eighty-third batch on what people do so that somebody else won't have to know:
+
+- **Nobody who's paying the full price has to undress:** the other kid gets to write about sailing.
+- **She's got one foot on each side of the door:** it's as sane as anybody could be about a thing like that.
+- **The cup was always on the counter:** she might only be getting it now at full price.
+- **This one goes the other way:** it's a lie where the one who tells it pays for it.
+- **He hasn't got a receipt for it:** if he'd had something in his ear then nobody would've looked up.
+
 ## The hundred and eighty-second batch on what somebody's been keeping to himself:
 
 - **He's after the part of you that noticed:** it isn't lying. It's getting somebody to fire her only witness.
