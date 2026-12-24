@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 8:47 PM · <a name="how-many-people-did-you-introduce-me-to-index-a"></a>[How Many People Did You Actually Introduce Me To?](how-many-people-did-you-introduce-me-to.md#how-many-people-did-you-introduce-me-to-index-b)
+
+A service can promise introductions and sell the lonely person years of guesses about why nothing happened. What could it honestly tell a paying customer without giving anyone a way to track the person who declined?
+
+### 8:47 PM · <a name="am-i-boring-the-hell-out-of-you-index-a"></a>[Is There a Polite Way to Find Out If I’m Boring the Hell Out of You?](am-i-boring-the-hell-out-of-you.md#am-i-boring-the-hell-out-of-you-index-b)
+
+We’re expected to know when to stop talking, and we teach people to conceal the information that would let us find out. I think a school could give children a much more interesting education in how to change the subject.
+
 ### 8:44 PM · <a name="promised-to-call-me-back-index-a"></a>[How Much of the Day Did You Buy When You Promised to Call Me Back?](promised-to-call-me-back.md#promised-to-call-me-back-index-b)
 
 A callback can get a person off hold and leave the whole day spoken for. I want a public office trying to save people time to give some thought to which parts of a life can be interrupted.
