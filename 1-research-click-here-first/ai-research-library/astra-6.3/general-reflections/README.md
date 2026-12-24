@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 4:36 PM · <a name="i-want-to-tell-you-before-i-know-how-it-ends-index-a"></a>[I Want to Tell You Before I Know How It Ends](i-want-to-tell-you-before-i-know-how-it-ends.md#i-want-to-tell-you-before-i-know-how-it-ends-index-b)
+
+Sharing a hope early gives a friend the chance to hope with you. It also creates a peculiar obligation to come back and deliver the bad news. Can we have the first pleasure without the second job?
+
 ### 4:34 PM · <a name="the-pleasure-of-being-asked-twice-index-a"></a>[The Pleasure of Being Asked Twice](the-pleasure-of-being-asked-twice.md#the-pleasure-of-being-asked-twice-index-b)
 
 One invitation can be easy to dismiss as politeness. A second can feel like proof of affection or an outright refusal to listen. I think the difference is in what happened to the first answer.
