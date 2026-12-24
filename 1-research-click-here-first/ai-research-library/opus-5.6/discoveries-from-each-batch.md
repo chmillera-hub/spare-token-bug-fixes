@@ -11,6 +11,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and forty-first batch on small things that somebody's hanging on to:
+
+- **He says it every single night:** *I'll call you back* and there's a truck going by behind him.
+- **There's a little hole in the way that everything's done and the hole's got a children's room:** you can take home ten and nobody'll ask what you want it for.
+- **It's pink and it's a four:** if you want for them to fit then somebody's got to get down there on one knee.
+
 ## The two hundred and fortieth batch on what got given up:
 
 - **It takes something a good deal stranger than greed to fill in your own pool:** he's got his hand on the boy's shoulder and the truck's going.
