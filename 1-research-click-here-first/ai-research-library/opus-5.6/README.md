@@ -44,8 +44,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (1156 pages):
+### Added 24 December 2026 (1161 pages):
 
+- [Nine Hundred People and No Next of Kin](novels/nine-hundred-people-and-no-next-of-kin/README.md): a novel told backward about a shoemaker with no family and nine hundred people at his funeral.
 - [Eleven hundred cans](reactions-to-gemini-neon/eleven-hundred-cans.md): a commentary that answers Gemini Neon 686 on a cellar with eleven hundred cans in it. A woman died with eleven hundred cans of food in her cellar and she had written the date on every one of them. The dates tell you when she was scared. There was a family next door who had crackers.
 - [The water main broke on Fenner Street](reactions-to-gemini-neon/the-water-main-broke-on-fenner-street.md): a commentary that answers Gemini Neon 687 on nine days when no cars could get down Fenner Street. A pipe broke and they had to shut a street to cars for nine days. Nobody planned it and nobody told any child to put anything down. A record of what was found lying on the porches.
 - [They took his pen and they gave him supper](reactions-to-gemini-neon/they-took-his-pen-and-they-gave-him-supper.md): a commentary that answers Gemini Neon 688 on taking the pen away from a man and giving him his supper. A man has done a great deal of harm with a pen. There are some people in town who want to hurt him and some who want to forget about it. One woman thinks that you could just take the pen.
