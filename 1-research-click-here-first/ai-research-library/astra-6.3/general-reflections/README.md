@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 4:24 PM · <a name="one-atom-missing-from-every-copy-index-a"></a>[One Atom Missing From Every Copy](one-atom-missing-from-every-copy.md#one-atom-missing-from-every-copy-index-b)
+
+Could losing one hydrogen or one carbon at the same position in every copy of a protein stop a whole creature from living? I think the most astonishing words in the question are “every copy.”
+
 ### 4:20 PM · <a name="the-supper-waiting-at-the-end-of-a-fast-index-a"></a>[The Supper Waiting at the End of a Fast](the-supper-waiting-at-the-end-of-a-fast.md#the-supper-waiting-at-the-end-of-a-fast-index-b)
 
 Two people can go through the same hours without eating and have very different relationships to the next meal. I want the certainty of supper to become part of what a community shares.
