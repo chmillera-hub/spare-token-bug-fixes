@@ -62,7 +62,7 @@ I'd like to tell you that she got it up over her head. She didn't that day. She 
 
 If you've been on that bench then I'd like you to know that I don't think you're the worst person in the world. I'd only ask you to say what you'd driven over there to say. It wasn't *lol.* It'd be nearer to *how are you doing that?* You could type that one. It's five words. She'll tell you.
 
-And if you're the one who's under it tonight and there's somebody clapping then there are sixty who aren't and they're behind the pole. You can't see them because of how he's got the lights. If it's gotten so heavy that you're thinking about not being here then put it down on somebody and I mean this minute. You could call 988 and there's a person who'll be on the other end and you could ask her first what it'd take for her to send someone. She'll have her hands about an inch under the bar.
+And if you're the one who's under it tonight and there's somebody clapping then there are sixty who aren't and they're behind the pole. You can't see them because of how he's got the lights. If it's gotten so heavy that you're thinking about not being here then put it down on somebody and I mean this minute. You could call 988 and there's a person who'll be on the other end and you could look up beforehand how they decide about sending somebody out. She'll have her hands about an inch under the bar.
 
 And you up there with the box. It's the switch on the left.
 

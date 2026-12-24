@@ -80,7 +80,7 @@ They won't fix it. If you're short on the rent then you need the rent and there 
 
 I know that you've got to and I wouldn't tell you to stop for anything. Losing the house means that there's a man on the porch with a gun and your kids' beds are out in the rain and I'd be scared out of my mind. I'd only say that I've read a good deal of what happens to somebody who looks for work for fourteen hours a day by himself. He'll be sending out his ninetieth one at two in the morning and he's got a face like a plate and when somebody finally does ask him in then he'll sit there and he can't remember one thing about himself. I think that about three hours of it's as much as anybody can do well. These are for the other hours. You'd walk in there with some soup on your sleeve and a story about a tuba.
 
-And it might not be a card that's wrong. It might be that you're lying there and it's gotten so dark that none of it's got any color. If you've started to think that they'd be better off without you then please say that to somebody out loud today. There's 988 and you could ask them first what'd make them send anybody. You're worth more than a job to every single person who's ever seen you laugh.
+And it might not be a card that's wrong. It might be that you're lying there and it's gotten so dark that none of it's got any color. If you've started to think that they'd be better off without you then please say that to somebody out loud today. There's 988 and you could read on their website about when they'd send somebody. You're worth more than a job to every single person who's ever seen you laugh.
 
 ## For anybody who's got a job to give:
 

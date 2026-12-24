@@ -54,7 +54,7 @@ Get somebody to do it with you because a person who's frightened can hold about 
 
 If you're the one with the sheets then I'd love for you to have a second drawer. Ask about the tank before you ask about the thought. Put the number for the rent fund on the back of the thing about breathing. When there isn't any help to be had then write *that* down in the chart where it says diagnosis. *She's four dollars and thirty-five cents an hour short.* If enough of you did that then somebody's going to have to code for it.
 
-If what the needle's saying tonight is that there's no way through and that you'd be better off gone then I'd want for you to treat that part as the bit that's been written in by somebody else. It'll feel exactly as true as the forty-six dollars and it isn't on the same dial. Say both of them out loud to a person. There's 988 and you can ask before you begin what makes them send people out.
+If what the needle's saying tonight is that there's no way through and that you'd be better off gone then I'd want for you to treat that part as the bit that's been written in by somebody else. It'll feel exactly as true as the forty-six dollars and it isn't on the same dial. Say both of them out loud to a person. There's 988 and you could read on their website about when they'd send somebody.
 
 I hope that she tears it in half. I hope she writes across the back of it *I'd like four hundred dollars and somebody to sit with me* and hands it in. There's no box on there to score that. It might be the most balanced thought that anybody's had in the building all week.
 

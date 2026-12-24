@@ -42,7 +42,7 @@ When a real one goes by it's worth treating it like the last one of the night. S
 
 If she's the one with the soup then it's fine to post it and it might be worth carrying a bowl of it to one door as well since she can't tell which of the two will be faster. "I finally got this right and I haven't got anybody to tell" is a sentence that'll get a person let in nearly anywhere.
 
-A night can go badly wrong at ten past one. If she's been looking for a long time and there wasn't any gold and she's begun to think that there's none anywhere then she should stop looking and tell somebody that sentence out loud. 988 answers at that hour and she can ask first what'd make them send anybody.
+A night can go badly wrong at ten past one. If she's been looking for a long time and there wasn't any gold and she's begun to think that there's none anywhere then she should stop looking and tell somebody that sentence out loud. 988 answers at that hour and she could read about when they send somebody out before calling so that nothing's a surprise.
 
 And the people who build it could make the gray box bigger. They could count how many folks wrote back to each other and not how many minutes went by. They could show her the neighbors. Everybody in that building knows how because they know exactly how to do the reverse.
 

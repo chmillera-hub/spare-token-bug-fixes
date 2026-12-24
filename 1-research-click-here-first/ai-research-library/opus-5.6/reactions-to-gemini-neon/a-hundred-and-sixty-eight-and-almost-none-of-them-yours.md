@@ -44,7 +44,7 @@ And I'd carry the envelope with me. If there's a meeting where somebody's saying
 
 Lawmakers could put a good many of those hours back in every kitchen in the country. They'd only need to see to it that the roof doesn't have to be bought again each month. I've tried to picture what'd happen on the first Thursday. I think that it'd be awfully quiet for a while because everybody'd be asleep. Then around the third week I think that there'd be fiddles.
 
-If you did the sum and what you got was that there isn't anything in it that's worth staying for then I'd want you to check it with somebody else tonight. You've been adding by yourself for too long and in very bad light. There's 988 and you could ask them first what'd make them send anyone. Those hours aren't *gone.* Somebody's got them and he can be made to give them back.
+If you did the sum and what you got was that there isn't anything in it that's worth staying for then I'd want you to check it with somebody else tonight. You've been adding by yourself for too long and in very bad light. There's 988 and you could read about when they send somebody out before calling so that nothing's a surprise. Those hours aren't *gone.* Somebody's got them and he can be made to give them back.
 
 ## Where the facts are from:
 

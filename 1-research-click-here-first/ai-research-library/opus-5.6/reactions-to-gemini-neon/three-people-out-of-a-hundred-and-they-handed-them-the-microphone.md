@@ -66,7 +66,7 @@ If you want to do one thing then go and look at what you've got that puts them i
 
 If you've been thinking that you hate somebody on your street then you could find out one true thing about him. That's it. You don't have to like him. You could ask him what kind of bird that one's for. If there's something about him that makes you feel like you aren't safe then don't. Trust that. There are plenty of other doors.
 
-If it's so loud in there that you can't sleep and you've got nobody to turn to and it's starting to seem like people aren't worth it then I'd like you to hear it from somebody that you've been getting a rigged count. It's 988 by phone or text and there's a whole room full of the other ninety-seven sitting up all night waiting on you. They do send officers on some of those calls so you can ask about that first. There's more on [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md).
+If it's so loud in there that you can't sleep and you've got nobody to turn to and it's starting to seem like people aren't worth it then I'd like you to hear it from somebody that you've been getting a rigged count. It's 988 by phone or text and there's a whole room full of the other ninety-seven sitting up all night waiting on you. They do send officers on some of those calls so you could read up on that beforehand. There's more on [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md).
 
 And if you're one of the three then I'm not mad at you. I'd like to know what happened. I mean it. I'd really like to know. What would you say if there was somebody across the table and they weren't going to leave?
 

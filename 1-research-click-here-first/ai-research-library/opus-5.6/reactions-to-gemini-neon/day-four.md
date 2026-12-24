@@ -58,7 +58,7 @@ She couldn't say anything. She'd got her fingers on the keys.
 
 "I didn't know if you'd want me to ask" he said. He'd got his cap off. "Mine's been six years. Everybody quit saying it. I thought *I'm not going to do that to her* and then I went and did it."
 
-If there's somebody who you know and it's been a while then I'd ask you to say the name tonight. You won't remind her. She hasn't forgotten. You'd only be telling her that you haven't either. If it's you and you're at day two hundred then I'd like for you to know that there's nothing wrong with you and it's not on the chart because the chart's wrong. You could tell one person one thing that he used to do. And if it's so heavy that you've been thinking about going where he went then please don't be alone with that tonight. You could call 988 and you could ask them first what would make them send somebody.
+If there's somebody who you know and it's been a while then I'd ask you to say the name tonight. You won't remind her. She hasn't forgotten. You'd only be telling her that you haven't either. If it's you and you're at day two hundred then I'd like for you to know that there's nothing wrong with you and it's not on the chart because the chart's wrong. You could tell one person one thing that he used to do. And if it's so heavy that you've been thinking about going where he went then please don't be alone with that tonight. You could call 988 and you could look up beforehand how they decide about sending somebody out.
 
 And if you've got the pencil then I'd cross out the numbers. I'd just put *go home for as long as it takes* and then I'd go around and ask. You could start with who'd do her shelving.
 

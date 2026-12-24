@@ -40,7 +40,7 @@ A person could just say the thing that never gets said. "You're one of my favori
 
 Fathers who turned their faces can turn them back. It doesn't matter if he's thirty-five. "I quit kissing you goodnight when you were seven. My dad did it to me. I've been sorry about it ever since." I'd give a good deal to be a fly on that wall.
 
-If a man's got all of this in there tonight and the only way out that he can see is the one that you don't get back from then I'd ask him to do the thing that he's been trained his whole life not to do and it's to say it out loud to somebody. "I'm not okay and I don't want to be alone with it." It'll feel like dying and it isn't. There's 988 and he can text it and he can ask them first what would make them send anybody. If there's a gun around then it'd be a good night for a friend to hold on to it.
+If a man's got all of this in there tonight and the only way out that he can see is the one that you don't get back from then I'd ask him to do the thing that he's been trained his whole life not to do and it's to say it out loud to somebody. "I'm not okay and I don't want to be alone with it." It'll feel like dying and it isn't. There's 988 and he can text it and he could look up beforehand how they decide about sending somebody out. If there's a gun around then it'd be a good night for a friend to hold on to it.
 
 And whoever's got a boy of four right now has got the easiest job of all. Just don't. When he goes to hold his friend's hand on the other side of the street then let him. If somebody looks at them funny then look back.
 

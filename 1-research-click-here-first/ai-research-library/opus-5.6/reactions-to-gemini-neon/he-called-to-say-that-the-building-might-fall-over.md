@@ -98,7 +98,7 @@ That's about the only rule that I've been able to get out of the whole thing. Yo
 - **If you're scared that it'll cost you your job** then that's real and I wouldn't tell you that it isn't. Talk to a legal aid office or a union before you put it in writing. There are laws that cover some people who report things and somebody ought to walk you through them. There's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md).
 - **If somebody says it to you** then the best thing that I know of is *thank you for telling me.* That's all. You can be mad later. If you do that part first then they'll tell you the next one too.
 - **If you've been fighting with somebody for years and you worked out around March that they were right** then please. *Please.* They'd love to hear it. They might be wrong about being right but you can do that part over lunch.
-- **If it's something so heavy that you can't see how you'd go on living after people knew** then don't be alone with that tonight. It's 988 by phone or text and you can ask them first about when they'd send somebody. He was in there too. He got to be an old man.
+- **If it's something so heavy that you can't see how you'd go on living after people knew** then don't be alone with that tonight. It's 988 by phone or text and you could look up beforehand how they decide about sending somebody out. He was in there too. He got to be an old man.
 
 It's still up. You can go and see it. It's got a slanted top and it stands there on its legs over a church and people get coffee in the bottom of it. Not one of them ever looks up.
 

@@ -40,7 +40,7 @@ It takes one bulb. A yellow one that's aimed at the steps and out of folks' eyes
 
 There are lights like that which aren't electric at all. A text that says "tell me when you're home" is one. So is being the friend who's known to be awake at two. A person can let folks know which hours she's good for. "I'm up most nights until one and I'd rather have the phone ring than not."
 
-If somebody's walking home and there isn't a single light on for him anywhere and he's begun to think that nobody would notice if he didn't get there then he ought to tell a person that tonight. There's a voice at 988 all night long and it's about as close to a porch light as a phone can get. He can ask first what would make them send anybody.
+If somebody's walking home and there isn't a single light on for him anywhere and he's begun to think that nobody would notice if he didn't get there then he ought to tell a person that tonight. There's a voice at 988 all night long and it's about as close to a porch light as a phone can get. He could look up beforehand how they decide about sending somebody out.
 
 And the people who write the news and run the camera companies could try telling the truth about the cats. Officials could spend the camera money on whoever's about to lose the house. A street where nobody's afraid of the first of the month is a street where a lot more people would leave a light on. They wouldn't be hiding from anybody.
 

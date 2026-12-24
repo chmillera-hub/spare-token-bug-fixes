@@ -88,7 +88,7 @@ And I'd bet you anything that if I handed you one right now then you'd be up hal
 - **If you gave one back once** then you could tell somebody. I know that it feels like bragging. But they think that nobody does that. You'd be giving them *data.*
 - **If you're about to say** ***people are awful*** then you could put a name in there and see if it still works. *Doris is awful.* Is she?
 - **If somebody in charge tells you what folks would do if they weren't being watched** then you could ask him what *he'd* do.
-- **If you've got no reason to trust anybody tonight and you mean it** and you're so tired of it that you don't want to be here then I'd like for you to hand your wallet to one more person. It's 988 by phone or text. They do send officers on some calls so you can ask about that first or you could wake somebody up. You could wake up Doris. I think that she'd write.
+- **If you've got no reason to trust anybody tonight and you mean it** and you're so tired of it that you don't want to be here then I'd like for you to hand your wallet to one more person. It's 988 by phone or text. They do send officers on some calls so you could read up on that beforehand or you could wake somebody up. You could wake up Doris. I think that she'd write.
 
 I keep picturing one of them. There's a woman in a post office somewhere and it's nearly closing. She's got a stranger's key in her hand. She doesn't know that anybody's counting. She thinks that it's just a key and that there's somebody standing on a step right now going through all of his pockets.
 

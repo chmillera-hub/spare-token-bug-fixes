@@ -40,7 +40,7 @@ And ask it backward. They always ask the nurse how she's going to pay for it. I'
 
 If you know somebody who's in there then write to him. I don't think that people know what a letter does in a place like that. It doesn't have to be about anything. "It rained. The dog got into the trash. I was thinking about you." It's proof that he's still on the outside in somebody's head.
 
-If the four months is *yours* and you're the one who's waiting on that clinic then I'm not going to tell you to hang in there. Call them back and ask to be on the list for when somebody cancels and ask if there's a walk-in day. Ask 211 who else there is. If it gets to where you can't wait then 988's tonight and you could ask them right off what'd make them send anyone and then say how bad it is. You shouldn't be having to do any of this. There was money.
+If the four months is *yours* and you're the one who's waiting on that clinic then I'm not going to tell you to hang in there. Call them back and ask to be on the list for when somebody cancels and ask if there's a walk-in day. Ask 211 who else there is. If it gets to where you can't wait then 988's tonight and you could look up beforehand how they decide about sending somebody out and then say how bad it is. You shouldn't be having to do any of this. There was money.
 
 I keep thinking about that counselor and I'd like for her to be the one who does the budget. I'd only give her the one night and a pot of coffee. She's got a list already. It's got names on it.
 

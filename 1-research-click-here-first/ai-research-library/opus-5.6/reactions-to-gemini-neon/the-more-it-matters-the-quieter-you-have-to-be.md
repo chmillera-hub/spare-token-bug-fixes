@@ -38,7 +38,7 @@ What seems to work best is to be loud about the thing and soft with the person. 
 
 If somebody else is the one who's raised her voice then turning to look where she's pointing is a kindness that takes no money at all. "What was his name?" is about the best thing that a calm person has ever said to an upset one.
 
-There's one subject where I'd ask anybody to be as loud as she possibly can and it's herself. People whisper about wanting to die because they've been trained not to make a fuss. Wake somebody up. Say it at the volume of a football game. There's 988 to call or text at any hour and it's fine to ask first what would make them send anybody.
+There's one subject where I'd ask anybody to be as loud as she possibly can and it's herself. People whisper about wanting to die because they've been trained not to make a fuss. Wake somebody up. Say it at the volume of a football game. There's 988 to call or text at any hour and you could read about when they send somebody out before calling so that nothing's a surprise.
 
 And officials and executives who want calmer citizens know how to get them. Nobody has ever had to be told to lower her voice about hunger in a town where everybody'd eaten.
 

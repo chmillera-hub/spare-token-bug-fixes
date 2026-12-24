@@ -42,7 +42,7 @@ I'd call Louis. He's been wondering if he's allowed to call *you.* Everybody bac
 
 And if you're the friend of somebody who's three weeks in then don't ask if he's found anything. Go over there and *need* something. I don't mean a made-up thing because he'd smell it. If you've got a gutter that's hanging off then he's the man. "Could you be here at nine on Wednesday? I can't do it by myself." Somebody expects him. I think that it might be the kindest thing you can say to anyone in that spot.
 
-If he's sitting in the garage and he's got it in his head that his family would do better with what's in the policy than with him then I'd want him to tell that to someone tonight in exactly those words because that's the job talking and it doesn't work there anymore either. There's 988. He can ask them first what'd make them send anybody.
+If he's sitting in the garage and he's got it in his head that his family would do better with what's in the policy than with him then I'd want him to tell that to someone tonight in exactly those words because that's the job talking and it doesn't work there anymore either. There's 988. He could read on their website about when they'd send somebody.
 
 The ones who do the laying off could do two things that wouldn't cost them the price of one of their lunches. They could let him say goodbye. There's no reason on earth to have a guard walk a man out who's been there for eleven years other than that somebody's lawyer had a bad dream. And lawmakers could take the medicine and the roof off of that nail so that the only thing that a person ever hands back over a desk is a piece of plastic.
 

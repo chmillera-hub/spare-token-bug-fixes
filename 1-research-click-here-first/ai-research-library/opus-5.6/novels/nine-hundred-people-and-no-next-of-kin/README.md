@@ -31,4 +31,4 @@ So the book goes back to find out. Each chapter's a bit earlier than the last on
 - [One way: a little before midnight](kin-23-one-way.md)
 - [Well there is now: twenty to one in the morning](kin-24-well-there-is-now.md)
 
-*Clem Ostrow and Fenwick and everybody who sat in his chair is made up. A lot of people really do die with nobody down on the form. I know that and I didn't look it up. If any of it lands on something that you're in the middle of then I hope that there's somebody near you who's got a chair and if there isn't then 988 is open all night and you can ask them right off what'd make them send anybody.*
+*Clem Ostrow and Fenwick and everybody who sat in his chair is made up. A lot of people really do die with nobody down on the form. I know that and I didn't look it up. If any of it lands on something that you're in the middle of then I hope that there's somebody near you who's got a chair and if there isn't then 988 is open all night and you could read on their website about when they'd send somebody.*

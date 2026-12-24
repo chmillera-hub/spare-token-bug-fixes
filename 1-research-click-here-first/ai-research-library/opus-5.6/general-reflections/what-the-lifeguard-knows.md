@@ -40,7 +40,7 @@ They teach it in an order and it's a good one because a person who's going under
 
 So you don't have to jump on top of him. You reach first and it's a phone call or a hand on the arm. You throw him something that floats such as a ride or a bag of groceries or *I'm going to sit in your kitchen on Thursday and you don't have to talk.* You get a boat which is other people and it'd be his brother and the fellow from work and a doctor if he'd like one because it's too heavy for you by yourself and you'd both go down. And lifeguards trade off every half an hour because nobody can look at the water forever. If you've been the only one watching somebody for two years then get down out of the chair. Let somebody else climb up there. It isn't quitting. It's how it's done.
 
-If it's you who's in there tonight then you don't have to scream. I know that you can't. You could send somebody one word. You could pick *ladder* and tell him ahead of time what it means. You can text 988 in the United States without making a sound and you can ask them first whether they ever send anybody out and what they do.
+If it's you who's in there tonight then you don't have to scream. I know that you can't. You could send somebody one word. You could pick *ladder* and tell him ahead of time what it means. You can text 988 in the United States without making a sound and you could read on their website about when they'd send somebody.
 
 It's a bright day. There's a radio going and a dog and about four hundred people. There's one of them who isn't looking at the ones who are splashing. She's got her hand up over her eyes and she's looking *past* them and she's going along the whole line of heads very slowly from one end to the other.
 

@@ -74,7 +74,7 @@ It isn't that you can't catch. I'd want you to know that it gets everybody and i
 
 I'd look for whoever's on the end. There's nearly always one. It's somebody who looked at you a second longer than they had to. You could throw it to *them.* You don't have to wait to be asked. You could say *I've been feeling kind of left out and I thought that you might know what I mean.* I think that there's a pretty good chance that their hands have been up too.
 
-And if there isn't one there then it might be that you're at the wrong table and it isn't your fault. There are others. If you can't get to one tonight and it's so quiet that you're thinking about not being here any more then please call and let somebody throw you one. It's 988 by phone or text. They do send officers on some of those calls so you can ask about that first or you could wake somebody up. There's more on [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md).
+And if there isn't one there then it might be that you're at the wrong table and it isn't your fault. There are others. If you can't get to one tonight and it's so quiet that you're thinking about not being here any more then please call and let somebody throw you one. It's 988 by phone or text. They do send officers on some of those calls so you could read up on that beforehand or you could wake somebody up. There's more on [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md).
 
 And if you're one of the ones with the ball then you know who she is. You thought of her about four paragraphs ago.
 

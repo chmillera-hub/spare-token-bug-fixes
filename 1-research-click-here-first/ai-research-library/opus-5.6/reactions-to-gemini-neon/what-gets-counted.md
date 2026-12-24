@@ -44,7 +44,7 @@ I'd make it a rule as well that the number can't go up because somebody got hurt
 
 Until there's one of those on the news a person could keep a small one on the refrigerator. It'd just have three lines. Who did I look at today? What did I make better for somebody? Was there a minute that I'd keep? On the day with the baby she'd fill up the page. If there's a string of days with nothing on any of the three then it isn't that she's failing and I'd say that something's got hold of all of her hours and it'd be worth finding out who.
 
-If the only score that she can see is that she's costing people more than she's bringing in then I'd want for her to tell somebody that thought tonight. It's the most dangerous one that a scoreboard ever put into anybody's head. People aren't a cost. There's 988 if there's nobody to say it to and she can ask first what'd make them send someone.
+If the only score that she can see is that she's costing people more than she's bringing in then I'd want for her to tell somebody that thought tonight. It's the most dangerous one that a scoreboard ever put into anybody's head. People aren't a cost. There's 988 if there's nobody to say it to and she could read on their website about when they'd send somebody.
 
 And anyone who's in charge of a number at work could try asking what somebody would do if he wanted to make it go up and didn't care who got hurt. That's what's going to happen sooner or later so it'd be better to find out now. If the answer's ugly then it's the wrong number. Somebody made it up on an ordinary Tuesday and somebody could make up another.
 

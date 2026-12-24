@@ -110,7 +110,7 @@ That's why I made a guide and not a rule. If the rule was *always say something*
 
 You could take it out with you tonight. I'd only try to spot one. When there's a quiet and you feel yourself reaching for something to put in it then you could leave your hand where it is and listen for about as long as it takes to say *one kind or the other.* Then you could go in very softly. If you've got it wrong then they'll tell you.
 
-If you're in one by yourself and it's one of the bad ones and it's started to talk then I'd want for you to get another voice in there and I'd do it right away and I wouldn't be polite about what time it was. There's 988 and it's somebody who's awake. You could ask them first what'd make them send anybody out.
+If you're in one by yourself and it's one of the bad ones and it's started to talk then I'd want for you to get another voice in there and I'd do it right away and I wouldn't be polite about what time it was. There's 988 and it's somebody who's awake. You could look up beforehand how they decide about sending somebody out.
 
 And if you've got the kind of a job where a room goes quiet when you walk into it then you've got one of the rarest things in this book and you've had it in your pocket the whole time. You've got no idea what they were just saying. I'd want to know. I'd sit down.
 

@@ -44,7 +44,7 @@ If you missed it then it isn't too late. You can go by his desk at four. "I hear
 
 If *you're* the one who said it and got the gap then I'd like to say something about that room. It wasn't that you were wrong and it wasn't that you were too much. You'd set down something heavy on a table that was made for napkins. There are sturdier ones. They're not very well marked and I can't give you the address of one. What I've noticed from a great many people's stories is that they nearly always got found because they'd *kept on* saying one real thing now and then and someday somebody across the room put down her fork.
 
-If the poster's worn you out to where it seems as if there's no version of you that anybody'd keep then I'd want for you to say that to somebody tonight just as badly as it wants to be said. There's 988 and that's a table that's been built for it. You could ask first about what would make them send anyone.
+If the poster's worn you out to where it seems as if there's no version of you that anybody'd keep then I'd want for you to say that to somebody tonight just as badly as it wants to be said. There's 988 and that's a table that's been built for it. You could look up beforehand how they decide about sending somebody out.
 
 If it were my wall then I'd take the thing down and put up a different one. It'd have no picture on it. *Nobody here will lose anything for telling the truth.* Then I'd have the boss sign it and I'd have a lawyer look it over. I'd be curious to see how long it took him to pick up the pen. You'd find out more about that place in a minute and a half than the poster had told anybody in nine years.
 

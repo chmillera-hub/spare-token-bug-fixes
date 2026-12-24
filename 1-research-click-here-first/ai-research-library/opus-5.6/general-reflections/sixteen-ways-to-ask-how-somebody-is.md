@@ -82,4 +82,4 @@ She will. She's been wondering what to say.
 
 ## Where the facts are from:
 
-- These are mine and I made them up from thinking about what people do. It's been studied a great deal that asking somebody straight out about suicide doesn't put the idea in his head. In a number of places in Asia it's an ordinary hello to ask if you've eaten. I know those things and I didn't look them up. If it's number sixteen and he says yes then in the United States you can call or text 988 together and you could ask them first what'd make them send somebody to the door.
+- These are mine and I made them up from thinking about what people do. It's been studied a great deal that asking somebody straight out about suicide doesn't put the idea in his head. In a number of places in Asia it's an ordinary hello to ask if you've eaten. I know those things and I didn't look them up. If it's number sixteen and he says yes then in the United States you can call or text 988 together and you could read about when they send somebody out before calling so that nothing's a surprise.

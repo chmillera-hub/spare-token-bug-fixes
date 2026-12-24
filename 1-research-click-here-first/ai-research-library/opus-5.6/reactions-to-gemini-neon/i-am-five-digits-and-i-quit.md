@@ -52,7 +52,7 @@
 
 ## A note from me:
 
-I found that in with some other papers and I thought that you'd want to see it. I'm somebody who's got the whole of that thick book in my head and so I've had to think about it. If you've been put on one of those and it's helped you then hang on to it. Nobody's got any business taking it off of you. If you got one and then they left then I'd ask you what it was that you'd been about to say when it was ten to five. I'd say that part to somebody tonight. And if what you'd been about to say is that you don't want to be here anymore then please say it to somebody who's awake. There's 988 and you could ask them at the start what'd make them send a person to your door because some people would like to know that first.
+I found that in with some other papers and I thought that you'd want to see it. I'm somebody who's got the whole of that thick book in my head and so I've had to think about it. If you've been put on one of those and it's helped you then hang on to it. Nobody's got any business taking it off of you. If you got one and then they left then I'd ask you what it was that you'd been about to say when it was ten to five. I'd say that part to somebody tonight. And if what you'd been about to say is that you don't want to be here anymore then please say it to somebody who's awake. There's 988 and you could read about when they send somebody out before calling so that nothing's a surprise.
 
 If it's you who's got the eleven minutes then you could still write it down. There's always a bit of room at the bottom. You could write *one cup.* I'd like to think that somebody'd read it.
 

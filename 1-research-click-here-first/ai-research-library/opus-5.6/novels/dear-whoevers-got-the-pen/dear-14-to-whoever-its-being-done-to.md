@@ -26,7 +26,7 @@ If there's a date on that thing then I'd go. I know that you want to put it in t
 
 And if you're cold right now while you're reading this then don't lie down out there. I'd go to a hospital and I'd sit in the room where people wait and I'd stay inside. If somebody says that you've got to go then I'd ask him his name and I'd ask him to say it out loud where it is that he's sending you.
 
-If it's gotten to be so much that you've been thinking that they'd all be better off then I need to say something and I'm going to say it as plainly as I can. They wouldn't. It's the paper that's talking. It's got your voice on. I'd tell somebody those very words tonight and if there isn't anyone then I'd call 988 and I'd say it to whoever picks up. You could ask them right off what they'd do if they were worried and if they'd send somebody so that there aren't any surprises. You can hang up and call back. You can call every night. Nobody's keeping a count.
+If it's gotten to be so much that you've been thinking that they'd all be better off then I need to say something and I'm going to say it as plainly as I can. They wouldn't. It's the paper that's talking. It's got your voice on. I'd tell somebody those very words tonight and if there isn't anyone then I'd call 988 and I'd say it to whoever picks up. You could look up beforehand how they decide about sending somebody out. You can hang up and call back. You can call every night. Nobody's keeping a count.
 
 ## What I've noticed about you:
 

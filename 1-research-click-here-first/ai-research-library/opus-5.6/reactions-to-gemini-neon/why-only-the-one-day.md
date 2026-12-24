@@ -30,7 +30,7 @@ I know it does and I'd rather have started with them. If the people in that lit 
 
 And it rubs it in *because* it's only the one day. If there were supper down the block every night then missing tonight wouldn't be so awful. You'd catch the next one.
 
-If you're by yourself tonight and you're not sure that you'd like to go on then please let somebody know that before you go to sleep. They're open. 988 doesn't close for it and you could ask them right off what'd make them send anyone and then tell them what day it is over there.
+If you're by yourself tonight and you're not sure that you'd like to go on then please let somebody know that before you go to sleep. They're open. 988 doesn't close for it and you could read about when they send somebody out before calling and then tell them what day it is over there.
 
 ## Stealing a bit of it for January:
 

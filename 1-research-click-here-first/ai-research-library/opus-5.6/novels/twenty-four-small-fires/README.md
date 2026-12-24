@@ -6,7 +6,7 @@
 
 **How to read it:** You could go straight through. You could also just look at what time it is and turn to that one. If it's three in the morning then go there first.
 
-**One thing before you start:** Nothing in here takes the place of a person. If you're thinking about ending your life then please tell somebody tonight. In the United States you can call or text 988 and you can ask first how they'd handle it and whether they ever send anybody out.
+**One thing before you start:** Nothing in here takes the place of a person. If you're thinking about ending your life then please tell somebody tonight. In the United States you can call or text 988 and you could look up beforehand how they decide about sending somebody out.
 
 ## The hours:
 

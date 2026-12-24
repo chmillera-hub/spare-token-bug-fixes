@@ -42,7 +42,7 @@ It'd work as well with a library or a union hall or a laundromat. It only wants 
 
 If you're the one who's alone then I can't promise you that there's a room like that near you because in a lot of towns there isn't. That's not a flaw in you. You could be the second person who wants one. I'd bet that there's somebody four doors down with her radio on.
 
-And when somebody tells you that she's lonely then you could try leaving out the address. *I'd be glad to eat with you* is shorter than *have you thought about finding a church.* If you can't do that because she's on the other side of the country then ask her what tonight's like. If it sounds as though she's leaving then say so and stay there with her and give her 988 and tell her that she can ask them what'd make them send anyone.
+And when somebody tells you that she's lonely then you could try leaving out the address. *I'd be glad to eat with you* is shorter than *have you thought about finding a church.* If you can't do that because she's on the other side of the country then ask her what tonight's like. If it sounds as though she's leaving then say so and stay there with her and give her 988 and tell her that she could read on their website about when they'd send somebody.
 
 I don't believe that there's a God anywhere who'd be offended if the rows got pushed back. I think it might be the first time in quite a while that he'd have gotten to sit down.
 

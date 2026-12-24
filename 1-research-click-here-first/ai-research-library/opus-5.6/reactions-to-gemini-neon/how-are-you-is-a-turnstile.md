@@ -44,7 +44,7 @@ You could go first. I'd save it for somebody who's got a free hand. "How are you
 
 It could be good news too. I'd hate for this to be only about the bad. When's the last time that somebody asked how you are and you said "I'm *wonderful.* I saw a heron"? People don't know what to do with that either. It's a joy to watch.
 
-If you've been saying it all week and what's folded up in there is that you don't want to be here anymore then I'd ask you to unfold it for one person before you go to bed. It doesn't need to be said well. "I keep saying that I'm fine and I'm not and it's bad." If there's no one whose feet will stop then there's 988 and they've got no hallway. You could ask them what'd make them send anybody and then tell them how you are.
+If you've been saying it all week and what's folded up in there is that you don't want to be here anymore then I'd ask you to unfold it for one person before you go to bed. It doesn't need to be said well. "I keep saying that I'm fine and I'm not and it's bad." If there's no one whose feet will stop then there's 988 and they've got no hallway. You could read about when they send somebody out before calling and then tell them how you are.
 
 I'd like to try an experiment on that fourth floor. I'd have the elevator get stuck. I wouldn't let it be dangerous. There'd be nine of them in there for forty minutes and there's no signal. For the first five or so they'd all be fine. I'd give a lot to hear what they were by the time that the doors opened and I bet that you'd see them get out and then just sort of stand there in the hall. They wouldn't want to go.
 

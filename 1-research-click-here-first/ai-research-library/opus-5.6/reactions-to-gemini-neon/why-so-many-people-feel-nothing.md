@@ -40,7 +40,7 @@ It goes easier with company and it goes easier in small amounts. Something that 
 
 There's a limit to how far anybody can thaw while the thing's still behind her though and it wouldn't be fair to leave that out. I wouldn't tell a woman to open up her heart all of the way in a burning house. If there's some part of the danger that can be made smaller then that's a kind of emotional medicine. It counts to call 211 about the rent before it's late. It counts to find a lawyer for tenants. Getting two months ahead with a roommate might do more for how her daughter's piano sounds than a year of trying to be grateful.
 
-When the nothing has turned into not minding if she died then she ought to say it to a person in just that flat voice tonight. People get missed because they say it so calmly. A friend should know that and so should whoever picks up at 988 and she can ask first what would make them send anybody.
+When the nothing has turned into not minding if she died then she ought to say it to a person in just that flat voice tonight. People get missed because they say it so calmly. A friend should know that and so should whoever picks up at 988 and she could read on their website about when they'd send somebody.
 
 *Everybody's got bills though. Previous generations had it far worse and they didn't go around saying that they were numb.*
 

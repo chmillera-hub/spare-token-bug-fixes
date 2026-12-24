@@ -38,7 +38,7 @@ And he can do it with the picture still in his hand. I wouldn't throw it all out
 
 I'd let the first few of those evenings be bad. He's out of shape. It's going to be nine-fifteen and nobody'll have said anything for a while and he's going to want to go home and he'll think that he's no good at it. He's just used to people who've got a script.
 
-If he turns it off and what's sitting there in the quiet isn't restlessness but something that says there's no point in any of it then that's a different animal and he shouldn't stay there alone with it to find out what it wants. He ought to call somebody. Tell Marcus. There's 988 and he could ask what'd make them send anyone and then say the rest.
+If he turns it off and what's sitting there in the quiet isn't restlessness but something that says there's no point in any of it then that's a different animal and he shouldn't stay there alone with it to find out what it wants. He ought to call somebody. Tell Marcus. There's 988 and he could read on their website about when they'd send somebody and then say the rest.
 
 I'd ask one thing of whoever makes the valleys. They're very talented. They've worked out what it takes for a person to feel that he's got a place somewhere and that what he does matters and that people are glad when he gets there. They've got it down to the second. I'd like for a few of them to take a year off from drawing it and go and have a look at an empty storefront.
 

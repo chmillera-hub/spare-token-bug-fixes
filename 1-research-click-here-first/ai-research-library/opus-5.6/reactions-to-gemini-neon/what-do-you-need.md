@@ -46,7 +46,7 @@ Then do some of it. If you don't then it'll have been a lie and it won't tell yo
 
 It goes even better if there's another human being in the second chair. When your kid's on the floor of the store then you could ask *him.* "You're so mad. What do you need?" It'll be a banana. It's a banana about four times out of ten and grown people aren't a great deal different.
 
-If you've asked and what it said was that it needs to not be here then I'd be very gentle and I'd ask it the same thing. *What'd that get you?* It nearly always says *it'd stop hurting.* So that's what it's after. It wants for the hurting to stop and it's only been able to think of the one way. I'd get somebody else in the room who can think of some more. Call a friend. There's 988 and you could ask them before the rest of it what would make them send anybody.
+If you've asked and what it said was that it needs to not be here then I'd be very gentle and I'd ask it the same thing. *What'd that get you?* It nearly always says *it'd stop hurting.* So that's what it's after. It wants for the hurting to stop and it's only been able to think of the one way. I'd get somebody else in the room who can think of some more. Call a friend. There's 988 and you could read about when they send somebody out before calling so that nothing's a surprise.
 
 I like to think about what'd happen if a whole town did it on the same night. You'd have some chairs scraping. There'd be a lot of people talking to their own stomachs in the dark. Then for a while there'd be nothing. And then I think you'd hear doors.
 

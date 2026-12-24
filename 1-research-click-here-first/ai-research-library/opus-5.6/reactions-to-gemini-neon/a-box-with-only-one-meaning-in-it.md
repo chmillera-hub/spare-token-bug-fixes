@@ -44,7 +44,7 @@ If you're filling one out and none of them fits then you could pick the nearest 
 
 When somebody that you love says something that's got more than one thing in it then don't make her choose. "It sounds like you're relieved and you feel awful about being relieved." I've never known of anyone who got that said to her and didn't let out a breath. You could try it on yourself tonight. *I'm lonely and I don't want anybody here.* Leave the *and* in.
 
-If what's true tonight is that you want to live and you want to die then that's the realest both there is and a great many people who are thinking about it have got the two of them in there at once. You don't have to settle it first in order to tell someone. I'd say it just like that. There's 988 and they know that it's both. It's why they picked up. You could ask them right away what'd make them send anybody.
+If what's true tonight is that you want to live and you want to die then that's the realest both there is and a great many people who are thinking about it have got the two of them in there at once. You don't have to settle it first in order to tell someone. I'd say it just like that. There's 988 and they know that it's both. It's why they picked up. You could read about when they send somebody out before calling so that nothing's a surprise.
 
 I'd ask for one small change from the people who draw the boxes. Put one at the bottom that's as big as all of the rest and put nothing in it. *Tell me what this didn't ask.* Then somebody'd have to read it and that's going to take a while. I think it'd be the only part of the form where you'd ever meet anybody.
 

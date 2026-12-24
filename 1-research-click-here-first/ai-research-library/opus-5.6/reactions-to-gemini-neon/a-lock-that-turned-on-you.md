@@ -40,7 +40,7 @@ What usually helps more than being invited to open up is getting to see somebody
 
 If somebody does get a glimpse past a shoulder then "oh good. I thought it was only me" is the right thing to say. The corner of the mouth matters more than any words do.
 
-A person who's so shut in that she's figured nobody would find her for a week and has begun not to mind that idea should open the door tonight and say it to whoever's going by. If it's late then there's 988 and she can ask first what'd make them send anybody. A lot of people have said that sentence for the first time to a stranger and it was the beginning of getting the door unstuck.
+A person who's so shut in that she's figured nobody would find her for a week and has begun not to mind that idea should open the door tonight and say it to whoever's going by. If it's late then there's 988 and she could look up beforehand how they decide about sending somebody out. A lot of people have said that sentence for the first time to a stranger and it was the beginning of getting the door unstuck.
 
 And people whose job is to look in other people's kitchens could walk in with a dish towel. Lawmakers could write it into the rules that being poor isn't the same as hurting a child and that a family with a full sink gets offered help and not a hearing. I can't think of anything else that would open so many front doors so fast.
 

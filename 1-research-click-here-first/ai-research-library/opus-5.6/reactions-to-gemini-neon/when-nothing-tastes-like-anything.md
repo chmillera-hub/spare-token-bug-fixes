@@ -40,7 +40,7 @@ So a person could leave out some small things. Food that takes a while. Somethin
 
 She could go down a bit at a time too. If it's nine hundred clips then it could be five hundred and a phone call. It's easier to let go of one thing when there's something in the other hand. And I'd tell somebody that she's doing it. "I'm going to be awful to be around until about Sunday. Would you sit with me anyhow?"
 
-If what's under the itch when it finally gets quiet is that she doesn't want to be alive then that isn't something to sit through by herself for the sake of an experiment. Turn a light on and call a person. There's 988 and she can ask them first what'd make them send anybody. The flat part lies about how long it's going to last.
+If what's under the itch when it finally gets quiet is that she doesn't want to be alive then that isn't something to sit through by herself for the sake of an experiment. Turn a light on and call a person. There's 988 and she could read on their website about when they'd send somebody. The flat part lies about how long it's going to last.
 
 People who make the matches won't quit on their own. Lawmakers could tell them to stop making it so that a child can't put it down and they could give folks back a day a week. If somebody handed a whole town a free afternoon with a long table and no signal then there'd be a lot of grumbling for about the first hour. Along about the second one somebody would say "what's in this?" and it'd be a tomato.
 

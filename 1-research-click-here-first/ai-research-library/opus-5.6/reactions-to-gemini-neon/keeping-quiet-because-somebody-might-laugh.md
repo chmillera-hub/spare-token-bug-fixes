@@ -34,7 +34,7 @@ I'd split that in two. Holding back a sentence because the sentence would hurt s
 
 ## What helps:
 
-Saying a heavy thought to one safe person first helps because a sentence that's been said out loud once is a lot easier to say twice. Picking a small true sentence helps because "I hate that they throw that food out" doesn't need any statistics to defend it. Backing up somebody else who's just gone out on the limb helps most of all because a second voice within the first few seconds is what decides whether the room thinks she's odd or thinks she's right. If somebody's silence is about wanting to die then that's the one to break tonight with a friend or with 988 and it's fine to ask the counselor at the start what would make them send anybody.
+Saying a heavy thought to one safe person first helps because a sentence that's been said out loud once is a lot easier to say twice. Picking a small true sentence helps because "I hate that they throw that food out" doesn't need any statistics to defend it. Backing up somebody else who's just gone out on the limb helps most of all because a second voice within the first few seconds is what decides whether the room thinks she's odd or thinks she's right. If somebody's silence is about wanting to die then that's the one to break tonight with a friend or with 988 and you could read on their website about when they'd send somebody.
 
 And people who run things could stop calling silence agreement. A manager or a council member who truly wants to know what people think would have to make speaking free first which means nobody loses a paycheck or a home over an opinion. Until then a quiet room only proves that people know what talking costs.
 

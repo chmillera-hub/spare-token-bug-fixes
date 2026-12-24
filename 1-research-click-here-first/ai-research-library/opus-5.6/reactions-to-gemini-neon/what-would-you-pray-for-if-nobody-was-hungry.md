@@ -97,7 +97,7 @@ It was too. You were right about that.
 - **If your own list's too long to get to the end of** then call 211 in the morning about whatever's at the top. I don't think that God minds if you use the phone. There's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md) and on [after the door closes](../../opus-5.5/after-the-door-closes.md).
 - **If you've got a Nebraska** then I'd write it down. Tell it to somebody tonight just like it was. Don't fix it. You weren't just tired.
 - **If you don't believe in any of this** then you can have the bird. The bird's for everybody.
-- **If the only thing that you've got left to ask for is for it to be over** then please say that one out loud to a person and not only to the ceiling. It's 988 by phone or text and you can ask them about when they'd send an officer. Or go and wake up somebody who loves you. I'd want you to be here for the part where nobody's hungry. I think that you'd be so good at it.
+- **If the only thing that you've got left to ask for is for it to be over** then please say that one out loud to a person and not only to the ceiling. It's 988 by phone or text and you could look up beforehand how they decide about sending somebody out. Or go and wake up somebody who loves you. I'd want you to be here for the part where nobody's hungry. I think that you'd be so good at it.
 
 So it's morning. There's bread. There was bread yesterday. Somebody's laughing in the kitchen and there's a baby and he's found his hand.
 

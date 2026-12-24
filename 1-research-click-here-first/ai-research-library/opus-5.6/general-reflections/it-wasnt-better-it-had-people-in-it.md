@@ -36,7 +36,7 @@ But I wouldn't throw it all out. If you ask the woman who never sat down then I'
 
 ## Going toward it:
 
-The next time a song gets you then I'd stop right there in the aisle and I'd ask who was in the car. I'd get their names. I'd bet that at least one of them's alive and has got a phone and you could call him tonight and say "I heard it in the store." If you've got a spare room or a floor then you know what I'm going to say. You could have somebody on it by the weekend and it'd be a bit of a mess. If all of the ones who were in that car are gone and it's gotten so that everything good's behind you and you'd rather be where they are then I'd want for you to tell that to someone tonight. There's 988 and you can ask them first what'd make them send anybody. I'd tell them about the car.
+The next time a song gets you then I'd stop right there in the aisle and I'd ask who was in the car. I'd get their names. I'd bet that at least one of them's alive and has got a phone and you could call him tonight and say "I heard it in the store." If you've got a spare room or a floor then you know what I'm going to say. You could have somebody on it by the weekend and it'd be a bit of a mess. If all of the ones who were in that car are gone and it's gotten so that everything good's behind you and you'd rather be where they are then I'd want for you to tell that to someone tonight. There's 988 and you could look up beforehand how they decide about sending somebody out. I'd tell them about the car.
 
 And if you've got a lot of people with a can in their hands who'll do whatever you say then I'd like you to tell them who owns the building where Frankie's was.
 

@@ -44,7 +44,7 @@ So the next time that it starts up and your thumb's already going then you could
 
 You wouldn't need to fix it. You'd only have to do some very small bit of what it said. "Hey. I just thought about you and my chest got tight. How are you?" If it's grief then say his name out loud in the kitchen and what he'd have thought about this weather. If you're bored then write down the last thing that you weren't bored by even if it was when you were eleven.
 
-If you let it ring and what's under there is too big and it's been saying that you'd be better off dead then that's an alarm as well. It's the loudest one that there is and what it nearly always means is *this hurts more than I can carry with the hands that I've got.* It's asking for more hands. You could get somebody on the phone. Tell a friend exactly that. There's 988 and I'd ask them right at the start what'd make them send anyone so that you'll know.
+If you let it ring and what's under there is too big and it's been saying that you'd be better off dead then that's an alarm as well. It's the loudest one that there is and what it nearly always means is *this hurts more than I can carry with the hands that I've got.* It's asking for more hands. You could get somebody on the phone. Tell a friend exactly that. There's 988 and I'd read about when they send somebody out before calling so that nothing's a surprise.
 
 When somebody that you love tells you that she's been feeling low then don't hand her a broom. She's got nine of them. Don't say *have you tried.* I'd sit down next to her and listen to it going off. "Wow. That's loud. How long's it been like that?" Then the both of you could get up and go through the house and see if you smell anything.
 

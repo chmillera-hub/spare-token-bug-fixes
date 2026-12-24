@@ -36,7 +36,7 @@ And "somebody else will do it" is worth turning around. If it takes a threat to 
 
 Telling one person what really happened today without softening it helps more than being told that it isn't her fault. "A man asked me for his wife's shot and I said no and she can't hold up her head." It wants to be heard and it doesn't want to be excused. A lot of jobs also have an inch of give in them somewhere. It might be which form she mentions or the words that she tells him to put in the appeal or how long she stays on the line. Most people never appeal a denial and a good share of the ones who do will win so the sentence "please appeal this" could be worth nine thousand dollars to somebody. She could also find out who else in the office sits in the car because there's always somebody and lunch with that person is worth a year of pamphlets.
 
-If it's gotten to where she thinks that a person like her doesn't deserve to be alive then I'd want her to say that to somebody tonight. The ones who feel it that sharply are the last people that this world can spare. There's 988 and she can ask at the start what'd make them send anybody.
+If it's gotten to where she thinks that a person like her doesn't deserve to be alive then I'd want her to say that to somebody tonight. The ones who feel it that sharply are the last people that this world can spare. There's 988 and she could read on their website about when they'd send somebody.
 
 Anybody who's on the receiving end of the phone call could be furious and still aim it. "I know you didn't make this rule. Who did? Would you write down that I said it's wrong?" The worker will very often lower her voice and tell him something useful.
 

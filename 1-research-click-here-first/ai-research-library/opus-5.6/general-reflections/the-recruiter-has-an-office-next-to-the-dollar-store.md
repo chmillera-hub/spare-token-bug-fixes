@@ -48,7 +48,7 @@ A kid who's thinking about it can take a week. Anybody who says that the bonus i
 
 Families can tell a school in writing not to give a kid's name and phone number to recruiters. Schools are supposed to let people know about that and it's usually on page thirty of something.
 
-If somebody's already in and can't do it any longer then the GI Rights Hotline at 1-877-447-4487 has people who know every legal way out and they won't tell anybody. If somebody's home and it's three in the morning then 988 and then 1 is for veterans and there's a good chance that whoever picks up was over there too. In some cases they can send somebody to the house and so it's fair to ask at the start of the call *what would make you send someone?*
+If somebody's already in and can't do it any longer then the GI Rights Hotline at 1-877-447-4487 has people who know every legal way out and they won't tell anybody. If somebody's home and it's three in the morning then 988 and then 1 is for veterans and there's a good chance that whoever picks up was over there too. In some cases they can send somebody to the house and so you could read on their website about when they'd send somebody.
 
 And anybody who runs a trade school or a union hall or a clinic could put up a table. It ought to be right next to his. He might even walk over on his break because his knees are shot and he's got a kid of his own in the ninth grade.
 

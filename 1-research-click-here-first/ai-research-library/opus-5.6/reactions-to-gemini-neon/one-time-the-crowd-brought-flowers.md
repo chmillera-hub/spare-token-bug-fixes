@@ -74,7 +74,7 @@ Before you send on that video then try to think of her in the car after. That's 
 
 And if you're the one who's in there right now and it's your name and it's everywhere and you can't make it stop then I want to tell you something about that hour. It *is* an hour. I know that it doesn't feel like it. They're going to go home. Turn the thing off and give it to somebody and let them look at it for you. Save it all if there are threats. Some sites have to take a thing down if you ask and there are people who'll help you do it. If they've got at your job then there's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md).
 
-If you can't see how you'd ever walk down the street again and you've been thinking that you'd rather not be here then please don't be by yourself with it tonight. Call *one* person who knew you before. If there isn't one then it's 988 by phone or text and they can hear about it from you and not from the video. They do send officers on some of those calls and you can ask about it.
+If you can't see how you'd ever walk down the street again and you've been thinking that you'd rather not be here then please don't be by yourself with it tonight. Call *one* person who knew you before. If there isn't one then it's 988 by phone or text and they can hear about it from you and not from the video. They do send officers on some of those calls and you could read up on that beforehand.
 
 There were people in that crowd who'd never met him. They heard what was going to happen and they went out and picked something.
 

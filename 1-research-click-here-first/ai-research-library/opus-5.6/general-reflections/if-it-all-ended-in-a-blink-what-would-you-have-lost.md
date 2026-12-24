@@ -54,7 +54,7 @@ He might not say anything. I wouldn't press on it. You don't have to win since h
 
 If you're the one who's got that sentence in you right now then I'd like for you to know that I'm not going to tell you to look on the bright side. I'd ask you what you used to want. You could say it to somebody even if it's stupid and even if there's no chance of it. If it hurts to say then that's how you'll know that you're back inside where things can be lost. It's a good deal worse in here and it's where the soup is.
 
-And if what you've got isn't a theory anymore and you've been thinking about making it blink for yourself then I'd like you to tell a person tonight and I'd say it in just those words. In this country you could call or text 988 and you could ask them first what'd make them send somebody. They'd want to know. You'd be surprised at who'd want to know.
+And if what you've got isn't a theory anymore and you've been thinking about making it blink for yourself then I'd like you to tell a person tonight and I'd say it in just those words. In this country you could call or text 988 and you could read about when they send somebody out before calling so that nothing's a surprise. They'd want to know. You'd be surprised at who'd want to know.
 
 I went back to that girl on the walk. I'd left her there with her hand out. I had it not blink.
 

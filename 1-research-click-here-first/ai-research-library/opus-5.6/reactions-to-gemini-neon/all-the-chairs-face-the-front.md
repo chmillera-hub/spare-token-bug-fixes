@@ -42,7 +42,7 @@ If you're the one who's got the keys then get there early and drag them. It take
 
 At a table I'd go for a round one if I had the choice. If it's long then I wouldn't sit at the end of it.
 
-If you've been in rows for so long that you're certain that it's only you then please find one other person's face before you decide anything about that. The way that a room's been set up isn't news about how many people feel like you do. If there isn't a face tonight and it's bad then a voice will do. 988 will have one and you might ask it first about what'd make them send anybody.
+If you've been in rows for so long that you're certain that it's only you then please find one other person's face before you decide anything about that. The way that a room's been set up isn't news about how many people feel like you do. If there isn't a face tonight and it's bad then a voice will do. 988 will have one and you could read on their website about when they'd send somebody.
 
 I'd love to have seen the first person who ever did it. There were logs all around a fire and somebody got up and dragged his over in front of the rest and sat there with his back to them. I expect that everybody thought that he was sulking. Then he said over his shoulder *I'll tell you what they're saying up there.*
 

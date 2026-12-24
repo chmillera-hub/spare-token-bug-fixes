@@ -50,7 +50,7 @@ And you could do *none* of those. You could lie on the floor and look at the cei
 
 ## Seven o'clock:
 
-If it's gotten to be the kind of dark where you're thinking about not being here anymore then I'd like for you to say that to a person tonight and to say it in just those words. It might be somebody who you know. If there's nobody then there's 988 in this country and you can call it or text it and it's got people on it today. I'd ask them right at the start what'd make them send somebody to the door because then you'll know and you won't have to be wondering about it while you're talking. And if there's something in the house that you've been looking at then I'd get it further away from you. You could give it to the neighbor in a bag and just say "hold on to this for me."
+If it's gotten to be the kind of dark where you're thinking about not being here anymore then I'd like for you to say that to a person tonight and to say it in just those words. It might be somebody who you know. If there's nobody then there's 988 in this country and you can call it or text it and it's got people on it today. I'd read about when they send somebody out before calling so that nothing's a surprise. And if there's something in the house that you've been looking at then I'd get it further away from you. You could give it to the neighbor in a bag and just say "hold on to this for me."
 
 You're not a bother. There's a woman with a headset who signed up for the twenty-fifth on *purpose.* I'd bet that she's got her own reasons.
 

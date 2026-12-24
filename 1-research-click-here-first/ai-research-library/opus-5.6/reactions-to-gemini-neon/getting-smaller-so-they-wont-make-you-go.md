@@ -46,7 +46,7 @@ With the ones who've got a hand on the door I'd be a lot more careful and I'd ne
 
 There's somebody in your own house who might've been pulling in her elbows. You'd be the last one to hear about it. You could ask but she'll say that everything's fine. I'd do it another way. Next time that she *does* say what she wants then be so glad of it that she can see it from across the room. "You hate the lake? You've hated it for *eleven years?* Oh thank God. Tell me everything."
 
-If you've made yourself so small by now that going out altogether looks like it'd only be one more step then please don't take it for being considerate. I think that's the leopard talking. Tell somebody the full sized version of what's going on tonight and let it be too loud. There's 988 and you could ask them before anything else what'd make them send someone. You're not taking up somebody's line.
+If you've made yourself so small by now that going out altogether looks like it'd only be one more step then please don't take it for being considerate. I think that's the leopard talking. Tell somebody the full sized version of what's going on tonight and let it be too loud. There's 988 and you could read about when they send somebody out before calling so that nothing's a surprise. You're not taking up somebody's line.
 
 I'd like to have been at that table. I wouldn't have been any better than the rest of them. I'd have looked around too. I only think that if anybody in the world had said right then "wait. Does *anyone* think that's funny?" then there'd have been about two seconds of nothing. Then somebody would've breathed out and I bet you could've heard the chairs creak from everybody sitting up.
 

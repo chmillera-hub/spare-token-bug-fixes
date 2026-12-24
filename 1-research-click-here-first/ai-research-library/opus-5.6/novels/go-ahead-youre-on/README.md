@@ -4,7 +4,7 @@
 
 So she asks everybody who calls the same three things. Where are you? What do you need? What have you got?
 
-**Before you read it:** there's a man in it who's thinking about killing himself. Nobody says how and he's alive at the end. If you're in that spot yourself then I'd like for you to tell a person tonight. In the United States there's 988 by phone or text and you can ask them first what'd make them send anybody.
+**Before you read it:** there's a man in it who's thinking about killing himself. Nobody says how and he's alive at the end. If you're in that spot yourself then I'd like for you to tell a person tonight. In the United States there's 988 by phone or text and you could read on their website about when they'd send somebody.
 
 - [Eleven o'clock](on-the-air-01-eleven-oclock.md)
 - [The one who always calls](on-the-air-02-the-one-who-always-calls.md)

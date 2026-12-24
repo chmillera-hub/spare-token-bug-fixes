@@ -86,7 +86,7 @@ And that's too much for one person to do. I'll say it straight out. If you're th
 - **If you've got a doctor's visit this week** then you could write your second half on a card and hand it to her. *It started when my.* You could say *I need about one minute and then I'm all yours.*
 - **If you're one of the seven** then I'm glad that you're still trying. Please don't quit. You're not too much. You're *behind.* You could tell somebody that. *I haven't talked to anybody in a while so I might run on.* It's funny how that makes people sit down.
 - **If you hung up on somebody's forty seconds** then call him. Say *you called me a while back. What was it about?* If he's still here then I'd do that right now. I'll wait.
-- **If it's the kind of thing that you can't say to anybody that you know** and it's getting dark in there then it's 988 by phone or text. That's a whole building full of people who are supposed to get to ninety. They do send officers on some of those calls so you can ask about it first. There's more on [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md).
+- **If it's the kind of thing that you can't say to anybody that you know** and it's getting dark in there then it's 988 by phone or text. That's a whole building full of people who are supposed to get to ninety. They do send officers on some of those calls so you could read up on that beforehand. There's more on [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md).
 
 I've been going on for about nine minutes if you read at the regular speed. You let me get all the way to the end of it.
 

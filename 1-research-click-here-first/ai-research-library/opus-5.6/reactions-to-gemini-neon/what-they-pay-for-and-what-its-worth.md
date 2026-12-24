@@ -44,7 +44,7 @@ The next time that you're somewhere and there's a person in a vest then I'd try 
 
 If somebody asks what you do then you could say what it's *for.* "I keep about forty old people from being lonely before eight in the morning." It's truer than what's on the badge.
 
-If you've been doing that second sum for so long that it's gotten you to thinking that folks would be better off with your life insurance than with you then I'd want for somebody to grab you by the sleeve. It's one of the worst lies that money's ever told anybody. Please say it to a person tonight in just those words. There's 988 and you could ask first about what makes them send somebody. No child on earth has ever wanted the check.
+If you've been doing that second sum for so long that it's gotten you to thinking that folks would be better off with your life insurance than with you then I'd want for somebody to grab you by the sleeve. It's one of the worst lies that money's ever told anybody. Please say it to a person tonight in just those words. There's 988 and you could read on their website about when they'd send somebody. No child on earth has ever wanted the check.
 
 As for people who set the wages I'd have them do one thing. They ought to say it to her face. I don't mean in an envelope. They'd sit down across from her and say "I've got you at thirteen because I know that you can't leave." Let them get that sentence out of their mouths. I'd bet that some of them would get as far as *because.*
 

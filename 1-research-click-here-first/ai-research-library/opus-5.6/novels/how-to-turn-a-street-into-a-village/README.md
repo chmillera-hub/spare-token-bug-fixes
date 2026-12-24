@@ -6,7 +6,7 @@
 
 **What it won't do:** It won't tell you that being nice to each other can take the place of a home that nobody can be put out of. That's what November's for. It also won't tell you to make small talk.
 
-**One thing before you start:** If you're so lonely that you're thinking about not being here any longer then don't wait for January. Tell somebody tonight. In the United States you can call or text 988 and you can ask first whether they ever send anybody out and what happens then.
+**One thing before you start:** If you're so lonely that you're thinking about not being here any longer then don't wait for January. Tell somebody tonight. In the United States you can call or text 988 and you could read about when they send somebody out before calling so that nothing's a surprise.
 
 ## The months:
 

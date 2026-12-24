@@ -42,7 +42,7 @@ You could also look around at who's in there with you. There'll be thirty people
 
 A person who's got somebody waiting on *her* could go and let him off. I'd do it tonight. If somebody's been wondering for three weeks if you're mad at him then call. "I haven't got an answer yet and I didn't want you to be sitting there" takes nearly all of it off. You don't need to have the thing. You've only got to tell him where he is in the line.
 
-If what you've been waiting for is to feel any different and it's been so long that you're thinking of not waiting any longer then I'd want for somebody to pick up one end of that tonight. It doesn't mean that you're weak. It means that it's *heavy.* There's 988 and somebody'll get on the line. I'd ask them first what'd make them send anybody.
+If what you've been waiting for is to feel any different and it's been so long that you're thinking of not waiting any longer then I'd want for somebody to pick up one end of that tonight. It doesn't mean that you're weak. It means that it's *heavy.* There's 988 and somebody'll get on the line. I'd look up beforehand how they decide about sending somebody out.
 
 And I'd like to try something out on the ones who run those offices. Whoever's in charge has to sit in the chairs. He'd take a number and he couldn't say who he was and he'd have to stay until it's called and he can't look at his phone. If he went one time a month then I don't think that it'd be six months before there was a window with nobody at it.
 

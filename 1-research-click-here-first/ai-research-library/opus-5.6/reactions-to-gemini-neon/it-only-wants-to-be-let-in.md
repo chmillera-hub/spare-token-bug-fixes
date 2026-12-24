@@ -40,7 +40,7 @@ If you're the one with the sleeve then please leave the hose alone. Don't tell h
 
 When you see somebody walk out of that restroom with her makeup a little too perfect then you know. You've done it. I'd put something on her desk and I wouldn't say anything clever. "I've been in that stall. Do you want to go and walk around the building?" It'll cost you ten minutes. If she says that it's only allergies then say "okay. I've got them too sometimes. I'm over there."
 
-If the dog's lying on your chest at three in the morning and it's so heavy that you'd do anything to have it off then don't do anything alone. I'd want for somebody to be on the phone with you until it's light. There's 988 for that and you can ask right at the start what'd make them send anybody. You'd say "I'm so sad that I'm scared of it."
+If the dog's lying on your chest at three in the morning and it's so heavy that you'd do anything to have it off then don't do anything alone. I'd want for somebody to be on the phone with you until it's light. There's 988 for that and you could read on their website about when they'd send somebody. You'd say "I'm so sad that I'm scared of it."
 
 People who've let theirs in will tell you something that I'd never have guessed. It doesn't leave. It's got its own corner after a while and it's dry and it's mostly asleep. But when a stranger's crying on a bench somewhere then its head goes up and it walks right over there and puts its chin on her knee and you've got to go along because you've got hold of the leash. You'd have gone right past her before. You'd have thought that it was allergies.
 

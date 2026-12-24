@@ -42,7 +42,7 @@ A person could try asking one tonight with nothing hidden in it at all. Pick som
 
 When somebody gets handed a verdict with a question mark on it then she doesn't have to unpack her whole life to answer. "It sounds like you've already made up your mind" can be said very softly. So can "is there an answer to that which you'd accept?" She gets to put the question down.
 
-And if the one that's asking *what's wrong with you* is her own head and it's been getting louder then it's worth finding out what a real question sounds like from another person tonight. A friend might ask one. The folks at 988 will and it's fine to ask *them* one first which is what would make them send anybody.
+And if the one that's asking *what's wrong with you* is her own head and it's been getting louder then it's worth finding out what a real question sounds like from another person tonight. A friend might ask one. The folks at 988 will and you could read about when they send somebody out before calling so that nothing's a surprise.
 
 People who write the forms could sit down and fill one out by hand as if it were the worst week of their lives. Anywhere that they can't fit the truth on the line is a place to start cutting.
 

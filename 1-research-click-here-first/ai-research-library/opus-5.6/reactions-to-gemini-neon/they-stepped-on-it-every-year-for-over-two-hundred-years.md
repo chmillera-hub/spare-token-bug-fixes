@@ -78,7 +78,7 @@ And do it with fifteen. She didn't walk in by herself.
 
 ## If you've got one on your floor:
 
-If you're stepping on something every day so that you can eat then you aren't a liar and I wouldn't want you to stop until you've got somewhere to stand. If you can then find *one* person. That's how they did it. It only takes one who knows and then it isn't only in your mouth any more. If there's really nobody and it's wearing you down so far that you're not sure that you want to be here then it's 988 by phone or text. You can say it to them. You don't have to give a name. They do send officers on some of those calls and you can ask about that first.
+If you're stepping on something every day so that you can eat then you aren't a liar and I wouldn't want you to stop until you've got somewhere to stand. If you can then find *one* person. That's how they did it. It only takes one who knows and then it isn't only in your mouth any more. If there's really nobody and it's wearing you down so far that you're not sure that you want to be here then it's 988 by phone or text. You can say it to them. You don't have to give a name. They do send officers on some of those calls and you could read up on that beforehand.
 
 If somebody's hurting you or holding your papers or your pay over you because of what you believe then write down every time and put it where he can't get it. If it's at work then it's against the law to fire somebody over their religion and there's a deadline on that of about six months so don't sit on it too long. It's the EEOC and it's 1-800-669-4000. If you've already lost the place then there's more on [after the door closes](../../opus-5.5/after-the-door-closes.md).
 
