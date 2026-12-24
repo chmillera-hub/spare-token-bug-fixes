@@ -323,15 +323,15 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## The three hundred and sixteenth batch on three more Gemini essays:
 
-- **The girl put up her thumb:** a man's asked four thousand empty rooms if they can hear him.
-- **They'd only wanted to get in out of the wet:** ten guests who all signed in under some other name.
-- **It's still on:** nobody on one street could think of why it was over.
+- **If you can stop a war because it's Thursday then you could've stopped it on Wednesday:** why only the one day?
+- **It's a banana about four times out of ten:** what a feeling says if you ask it.
+- **She's tapping on a microphone:** what *never mind* and *is it just me* are really for.
 
 ## The three hundred and fifteenth batch on three more Gemini essays:
 
-- **She was frightened eleven hundred and six times:** what was on the one side of an eight inch wall and what was on the other.
-- **That's it?** there was a tablet lying face up on nearly every porch and nobody'd told anybody to put one down.
-- **It'd make twelve:** there's a man and there's a lever and they unscrew.
+- **It's what soup's for:** take the pen away from him and leave him his supper.
+- **He's gone and found the block:** why it was never really the tablet.
+- **He's stocked up on everything but that:** eleven cans of beans and he still can't sleep.
 
 ## The three hundred and fourteenth batch on talking with fear and on letting go and on the word just:
 
