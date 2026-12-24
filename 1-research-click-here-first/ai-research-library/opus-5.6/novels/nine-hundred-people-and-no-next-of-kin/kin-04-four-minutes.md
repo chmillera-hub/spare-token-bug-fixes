@@ -71,3 +71,5 @@ She'd kept the transfer. It was in her coat. In June when she read about the sig
 [Back to The sandwich: the last week of it](kin-03-the-sandwich.md)
 
 [The front of the book](README.md)
+
+[On to The dog who sat on the chair: two years before](kin-05-the-dog.md)

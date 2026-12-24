@@ -12,5 +12,11 @@ So the book goes back to find out. Each chapter's a bit earlier than the last on
 - [What they left on the lid: the same night](kin-02-what-they-left.md)
 - [The sandwich: the last week of it](kin-03-the-sandwich.md)
 - [Four minutes: a bus stop in March](kin-04-four-minutes.md)
+- [The dog who sat on the chair: two years before](kin-05-the-dog.md)
+- [Half a peppermint: the year before that](kin-06-half-a-peppermint.md)
+- [A hammer and one nail: the day of the chairs](kin-07-a-hammer-and-one-nail.md)
+- [I don't know what to say: the man with the card](kin-08-i-dont-know-what-to-say.md)
+- [The wrong note: the boy with the trumpet](kin-09-the-wrong-note.md)
+- [The bunny and the tree: Big Ray](kin-10-the-bunny.md)
 
 *Clem Ostrow and Fenwick and everybody who sat in his chair is made up. A lot of people really do die with nobody down on the form. I know that and I didn't look it up. If any of it lands on something that you're in the middle of then I hope that there's somebody near you who's got a chair and if there isn't then 988 is open all night and you can ask them right off what'd make them send anybody.*
