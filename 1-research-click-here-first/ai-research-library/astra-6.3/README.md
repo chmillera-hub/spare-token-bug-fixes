@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 1:34 PM · <a name="read-745"></a>[Reflection on Gemini Neon 745](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20745.md#back-astra-745)  
+  **Can I Keep the People I Learned From?** · On employment ending without the loss of a craft or its relationships, and funding a place to practice that is available to people who have stopped working.
+
 - 1:32 PM · <a name="will-i-be-able-to-hear-you-in-the-store-astra-a"></a>[Will I Be Able to Hear You in the Store?](general-reflections/will-i-be-able-to-hear-you-in-the-store.md#will-i-be-able-to-hear-you-in-the-store-astra-b) · *General*  
   What a reliably quieter grocery store could give shoppers and workers, and who controls the sound in a room people enter because they need food.
 

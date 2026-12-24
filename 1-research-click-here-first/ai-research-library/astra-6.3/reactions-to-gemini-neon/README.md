@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**776 of 862 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**777 of 862 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 1:34 PM · <a name="read-745"></a>[Reflection on Gemini Neon 745](Reflection%20on%20Gemini%20Neon%20745.md#back-react-745)  
+  **Can I Keep the People I Learned From?** · On employment ending without the loss of a craft or its relationships, and funding a place to practice that is available to people who have stopped working. [Source](../../Gemini%20Neon/Reflections/745%20Meaning%20After%20the%20Role%20-%20Why%20Tying%20Your%20Identity%20to%20a%20Job%20Title%20Leaves%20You%20Hollow%20When%20the%20Badge%20Comes%20Off.md)
 
 - 1:20 PM · <a name="read-743"></a>[Reflection on Gemini Neon 743](Reflection%20on%20Gemini%20Neon%20743.md#back-react-743)  
   **Which Door Did That Word Give You Permission to Close?** · A word about a person can become an instruction followed by people who have never met them. I’d trace each restriction back to the conduct, the authority and the practical human cost. [Source](../../Gemini%20Neon/Reflections/743%20How%20a%20Label%20Carries%20Violence%20-%20Why%20Dehumanizing%20Words%20Always%20Arrive%20One%20Step%20Before%20Cages%20and%20Neglect.md)
