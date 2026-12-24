@@ -53,3 +53,5 @@ She picked it up on the first ring.
 [Back to Who I've Been Talking To](eleven-old-people-and-the-ocean-16-who-ive-been-talking-to.md)
 
 [The front of the book](README.md)
+
+[On to The Hands](eleven-old-people-and-the-ocean-18-the-hands.md)

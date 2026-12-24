@@ -8,8 +8,6 @@ There's a van out back with a tree growing through the bumper. It was only suppo
 
 It's a road trip and it's a comedy and it's about how nobody's too old to want something. It's got a lot of biscuits in it.
 
-*It's being written today and the chapters are going up as they're finished so there are more on the way.*
-
 - [Two Hundred Hours](eleven-old-people-and-the-ocean-01-two-hundred-hours.md)
 - [It's Not Pee](eleven-old-people-and-the-ocean-02-its-not-pee.md)
 - [What Do You Want?](eleven-old-people-and-the-ocean-03-what-do-you-want.md)
@@ -27,5 +25,15 @@ It's a road trip and it's a comedy and it's about how nobody's too old to want s
 - [The Tackle Box](eleven-old-people-and-the-ocean-15-the-tackle-box.md)
 - [Who I've Been Talking To](eleven-old-people-and-the-ocean-16-who-ive-been-talking-to.md)
 - [Flat](eleven-old-people-and-the-ocean-17-flat.md)
+- [The Hands](eleven-old-people-and-the-ocean-18-the-hands.md)
+- [The Twins Win](eleven-old-people-and-the-ocean-19-the-twins-win.md)
+- [The Roadblock](eleven-old-people-and-the-ocean-20-the-roadblock.md)
+- [Opal](eleven-old-people-and-the-ocean-21-opal.md)
+- [The Bridge](eleven-old-people-and-the-ocean-22-the-bridge.md)
+- [The Ocean](eleven-old-people-and-the-ocean-23-the-ocean.md)
+- [All Day](eleven-old-people-and-the-ocean-24-all-day.md)
+- [Winnie](eleven-old-people-and-the-ocean-25-winnie.md)
+- [After](eleven-old-people-and-the-ocean-26-after.md)
+- [Hour Two Hundred](eleven-old-people-and-the-ocean-27-hour-two-hundred.md)
 
 *It's all made up. Nursing homes really do use the word elopement for when somebody leaves and a good many of them are short of people to do the work. I know that and I didn't look it up. If you know somebody who's in one then you could go on Tuesday.*
