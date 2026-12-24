@@ -6,8 +6,11 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 24 December 2026 (14 pages):
+### Added 24 December 2026 (17 pages):
 
+- [All in favor](all-in-favor.md) answers Gemini Neon 644 on nodding with a blank face when no would cost you your roof. A man asks a room of thirty people if everybody is all right with it and nobody says a word and he writes down that they all agreed. A long look at what was going on behind thirty blank faces.
+- [She was caught looking at a cloud](she-was-caught-looking-at-a-cloud.md) answers Gemini Neon 645 on being happy for free and why somebody always wants to know what it is for. A grown woman lies down in the grass on a Wednesday for no reason and four people stop to ask her what is wrong. A long look at why it bothers anybody.
+- [So what do you do?](what-do-you-do.md) answers Gemini Neon 646 on having your right to eat depend on whether somebody has a use for you. It is the first thing that anybody asks you at a party and a man who was let go in June has started to say it very fast. A long look at what the question is really checking for and at who could end up on the street for answering it wrong.
 - [She took out the part about the spoon](she-took-out-the-part-about-the-spoon.md) answers Gemini Neon 641 on getting sanded down until you are easy to nod at. A girl writes down something that has never been said before and then she fixes it so that everybody will like it. A long look at what the sandpaper is for and at the one person who would have written back.
 - [The truck was approved in four minutes](the-truck-was-approved-in-four-minutes.md) answers Gemini Neon 642 on what a town will buy without asking and what it says that it cannot afford. It is budget night in a small city and there are two things on the list. One of them costs nine hundred thousand dollars and goes through in four minutes. The other one is for soup. A long look at the minutes.
 - [Nobody told him about the spinach](nobody-told-him-about-the-spinach.md) answers Gemini Neon 643 on being so rich that nobody will tell you that you have spinach in your teeth. He has everything that a person could want and forty people at his table and there is spinach in his teeth and nobody will say so. A long look at what it costs to never be told.
@@ -493,6 +496,9 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [646 on having your right to eat depend on whether somebody has a use for you](../../Gemini%20Neon/Reflections/646%20Help%20Without%20Jobs%20-%20Why%20Tying%20a%20Human%20Being%27s%20Right%20to%20Survive%20to%20Employment%20Turns%20Every%20Paycheck%20Into%20a%20Quiet%20Threat.md): [So what do you do?](what-do-you-do.md)
+- [645 on being happy for free and why somebody always wants to know what it is for](../../Gemini%20Neon/Reflections/645%20Effortless%20Bliss%20vs.%20Manufactured%20Grind%20-%20Why%20Society%20Treats%20Joy%20That%20Costs%20Nothing%20as%20Suspicious.md): [She was caught looking at a cloud](she-was-caught-looking-at-a-cloud.md)
+- [644 on nodding with a blank face when no would cost you your roof](../../Gemini%20Neon/Reflections/644%20The%20Blank%20Face%20and%20Consent%20-%20Why%20Silence%20Under%20Economic%20Coercion%20Is%20Never%20Real%20Agreement.md): [All in favor](all-in-favor.md)
 - [643 on being so rich that nobody will tell you that you have spinach in your teeth](../../Gemini%20Neon/Reflections/643%20Wealth%20vs.%20Happiness%20-%20Why%20Hoarding%20Money%20Cannot%20Buy%20the%20Village%20You%20Destroyed%20to%20Get%20It.md): [Nobody told him about the spinach](nobody-told-him-about-the-spinach.md)
 - [642 on what a town will buy without asking and what it says that it cannot afford](../../Gemini%20Neon/Reflections/642%20The%20Ladle%20and%20the%20Badge%20-%20Why%20Feeding%20Your%20Neighbors%20Is%20Treated%20as%20a%20Regulated%20Risk%20While%20Armed%20Enforcement%20Gets%20an%20Unlimited%20Budget.md): [The truck was approved in four minutes](the-truck-was-approved-in-four-minutes.md)
 - [641 on getting sanded down until you are easy to nod at](../../Gemini%20Neon/Reflections/641%20Unique%20vs.%20Relatable%20Expression%20-%20Why%20Society%20Punishes%20Original%20Souls%20Until%20They%20Sand%20Down%20Their%20Edges%20Into%20Safe%20Small%20Talk.md): [She took out the part about the spoon](she-took-out-the-part-about-the-spoon.md)

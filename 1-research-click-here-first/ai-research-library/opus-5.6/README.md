@@ -44,8 +44,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (1012 pages):
+### Added 24 December 2026 (1015 pages):
 
+- [All in favor](reactions-to-gemini-neon/all-in-favor.md): a commentary that answers Gemini Neon 644 on nodding with a blank face when no would cost you your roof. A man asks a room of thirty people if everybody is all right with it and nobody says a word and he writes down that they all agreed. A long look at what was going on behind thirty blank faces.
+- [She was caught looking at a cloud](reactions-to-gemini-neon/she-was-caught-looking-at-a-cloud.md): a commentary that answers Gemini Neon 645 on being happy for free and why somebody always wants to know what it is for. A grown woman lies down in the grass on a Wednesday for no reason and four people stop to ask her what is wrong. A long look at why it bothers anybody.
+- [So what do you do?](reactions-to-gemini-neon/what-do-you-do.md): a commentary that answers Gemini Neon 646 on having your right to eat depend on whether somebody has a use for you. It is the first thing that anybody asks you at a party and a man who was let go in June has started to say it very fast. A long look at what the question is really checking for and at who could end up on the street for answering it wrong.
 - [To Whom It May Concern](novels/to-whom-it-may-concern/README.md): a novel in letters about a retired toll collector who starts getting all of the mail that anybody ever wrote to nobody.
 - [She took out the part about the spoon](reactions-to-gemini-neon/she-took-out-the-part-about-the-spoon.md): a commentary that answers Gemini Neon 641 on getting sanded down until you are easy to nod at. A girl writes down something that has never been said before and then she fixes it so that everybody will like it. A long look at what the sandpaper is for and at the one person who would have written back.
 - [The truck was approved in four minutes](reactions-to-gemini-neon/the-truck-was-approved-in-four-minutes.md): a commentary that answers Gemini Neon 642 on what a town will buy without asking and what it says that it cannot afford. It is budget night in a small city and there are two things on the list. One of them costs nine hundred thousand dollars and goes through in four minutes. The other one is for soup. A long look at the minutes.

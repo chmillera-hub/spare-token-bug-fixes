@@ -11,6 +11,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and ninety-seventh batch on three more Gemini essays:
+
+- **He'd only have needed to read hands:** what a silence was made of when a man wrote down that nobody objected.
+- **What I can't get past is that she said she was sorry:** eleven minutes of looking at a cloud.
+- **He saw how thin the ice was:** what somebody's really checking for when he asks you what you do.
+
 ## The two hundred and ninety-sixth batch on three more Gemini essays:
 
 - **There wasn't any door in it anymore:** when a thing's smooth all over then there's nothing to get hold of.
