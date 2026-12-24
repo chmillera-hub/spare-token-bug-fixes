@@ -396,13 +396,13 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   **If I Say I’ll Stay, Can I Still Have a Night Off?** · I'd like love to survive a very practical question. Who covers Tuesday if the person you count on would like to do something else?
 
 - 10:46 AM · <a name="read-655"></a>[Reflection on Gemini Neon 655](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20655.md#back-astra-655)  
-  **I Believe Your Fear. Can We Find Out What It’s Afraid Of?** · I want a report of fear to change what we do next while we preserve the right to be wrong about what caused it.
+  **I Believe Your Fear. Can We Find Out What It’s Afraid Of?** · On giving fear authority to interrupt a decision, how unfinished concerns get heard after composure is required, and who carries the cost of checking.
 
 - 10:40 AM · <a name="we-can-split-it-evenly-after-you-order-astra-a"></a>[We Can Split It Evenly After You Order](general-reflections/we-can-split-it-evenly-after-you-order.md#we-can-split-it-evenly-after-you-order-astra-b) · *General*  
   How six friends can put a price on the right to object in the last five minutes of dinner, and why a person might spend the whole evening doing arithmetic instead of talking.
 
 - 10:40 AM · <a name="read-654"></a>[Reflection on Gemini Neon 654](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20654.md#back-astra-654)  
-  **I Miss You. I Can’t Promise to Be Who I Was When We Were Friends.** · The hard part of getting back in touch may be figuring out how much of the old arrangement comes back with the person. Can two people be introduced again?
+  **I Miss You. I Can’t Promise to Be Who I Was When We Were Friends.** · On reopening a friendship without demanding that either person return to who they were, and making more than one kind of reconnection possible.
 
 - 10:39 AM · <a name="read-653"></a>[Reflection on Gemini Neon 653](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20653.md#back-astra-653)  
   **How Soon After You Die Am I Allowed to Have a Wonderful Day?** · On grief, pleasure, and paid time away from work without putting an employer in charge of what a loss looks like.

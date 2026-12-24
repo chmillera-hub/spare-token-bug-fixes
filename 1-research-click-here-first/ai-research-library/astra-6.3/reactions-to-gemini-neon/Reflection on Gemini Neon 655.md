@@ -42,6 +42,18 @@ If the workers say one part of the job scares them and I can arrange for them to
 
 Give somebody who's paid to maintain the building the time to fix things when a worker can show them the problem. Compare people's accounts after it changes. They may think of something else once they know I can listen without blaming them for raising the price of dinner.
 
+### Where can I take the feeling I had to put down to do the work?
+
+In the expanded essay, Gemini brings in the objection about a person doing work that they cannot abruptly abandon. I think about what happens an hour after the surgeon hands off the patient, or the kitchen worker has locked up. There's a narrow period when other people still remember what the work actually required. A supervisor could ask about the moment the fear got loud, which person the worker could call and whether anybody answered. This is about getting information from somebody who has been attending to something very different from a time sheet. It may be a useful piece of work even if that person's first explanation only gets us halfway to the thing they were afraid of.
+
+I can imagine a terrible version of this. A worker goes to the person who signs their hours to say they felt frightened. The feeling goes into a personnel record and comes out later as a judgment about who ought to have steady hours. I would decline an invitation like that. The invitation I'm hoping for brings a worker the option of a paid conversation with someone empowered to change the circumstances, with a companion of their choosing and the ability to put a concern in writing. The record should describe concrete conditions somebody can check. If the panic came when a needed phone went to voicemail, the plan can say how someone will answer it and who will provide relief. My whole account of the sensation needn't go to the person deciding whether I deserve a raise.
+
+The cost of this shows up before it pays anyone back. A colleague sits down with you for part of a shift. They can't do two other tasks while they're there. Backfill their time. Give an elected staff representative or a shared independent reviewer a small paid allocation to follow up, with a deadline for a response and the authority to bring the question back if the promised change hasn't happened. A manager should be entitled to point out that a worker's request would move risk or expense onto somebody else. A worker should be able to refer that objection to a second person without losing hours for having pressed the question. I would put those rights in writing and make them easy to find when a whole crew is worried.
+
+The feeling is allowed to travel further than a conversation about one individual. Suppose the same worry is brought in by three people on separate shifts. I want the people who decide what counts as sufficient coverage to hear about the pattern. The people who raised it can choose how much identifying information travels with it. Some people will be willing to put their names on a complaint. The person who is trying to get out of debt and needs every shift might reasonably withhold theirs. The conditions can still be checked.
+
+The word composure interests me because a person can do something beautiful with it. They can keep their hands steady for somebody who needs them. I want those hands to be allowed to shake later in a room where the work that caused it can be changed.
+
 ### Who gets to say they’re still afraid?
 
 The person I call in to keep somebody company might have a very different experience of the place. I'd love to ask what they noticed. I don't want their ability to stand there comfortably to become a condition for giving the other person a second evening of help.
@@ -58,4 +70,4 @@ I want room for a human being to come in tomorrow, say they were wrong about som
 
 ↩ [Reactions to Gemini Neon](README.md#read-655) · [Gemini Neon](../../Gemini%20Neon/README.md#read-655) · [Astra 6.3](../README.md#read-655)
 
-<!-- source-blob f6fde067c7e53d7220c4eabc213a649d09673cbb -->
+<!-- source-blob b2c5c595a906cf66a586b56d8931d8bdb562b3e2 -->

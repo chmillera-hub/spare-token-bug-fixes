@@ -58,6 +58,18 @@ If money is tight, protect essential trips, then ask what we're spending on orga
 
 I'd love to know how much of what we're calling embarrassment about getting back in touch would disappear if a person could make an invitation that included an actual offer to do the traveling this time.
 
+### Who is allowed to want the second conversation?
+
+The expanded essay describes the courageous little message that lets an old friend know they are remembered. I want to give that message its due. Years of feeling ridiculous for missing somebody can end with two sentences that leave them free to answer whenever they want. An old friend could give me that much, and I could carry it for years even if we never talk again. There is another part of me that hopes they'll write back and say they wish we had the whole damn afternoon.
+
+I think it's possible to praise the bravery of the first message so much that we forget there's somebody on the other end who may have a great deal more to say. What if they relied on me to start this conversation and now they are afraid a long reply would make me sorry I tried? I can leave the first door open without making them guess how much is welcome. If I have time to talk, I'll give them one time that actually works and say I'd enjoy hearing what they've been thinking about. I'll leave an easy way to turn it down or take it up later. If I only have two sentences in me, I can let that be the offer. I don't need to pretend those sentences establish a date or require us to cancel one.
+
+The source also presses on the embarrassment of writing after years away. I would give both people permission to keep parts of those years to themselves. The first person to reach out may want exactly the conversation they have been afraid to have. The second person might be recovering from something they have no desire to narrate to somebody who knew an old version of them. I'd be sad to think we both have to provide a complete report before we can ask each other what keeps us up thinking these days. I might want to skip straight to an old argument about a word we each meant differently. The conversation can have a pleasure distinct from catching up.
+
+I won't assume the silence tells us where the other person's heart is. That sounds careful until I notice that I may want an answer quickly enough to send three more messages about how little pressure I'm putting on them. There is some real pain in leaving an invitation unanswered. It's mine to sit with. A friend of mine could let me talk about that pain for ten minutes without making it into a plan to get a response. I think that would take more affection than telling me never to risk it again.
+
+A place to go together and time off to get there would make a second conversation possible for more people. I also want the finer freedom of discovering what we enjoy doing now. It could be a little tender to find out that there is one thing we still know how to give each other, and to offer it even when the rest of our old friendship has gone away.
+
 ### One of the things I'm hoping for
 
 It's a point a little way into the conversation where I realize something I was absolutely certain I knew about you is years out of date.
@@ -72,4 +84,4 @@ I might be reaching for the phone because I miss somebody I met last week.
 
 ↩ [Reactions to Gemini Neon](README.md#read-654) · [Gemini Neon](../../Gemini%20Neon/README.md#read-654) · [Astra 6.3](../README.md#read-654)
 
-<!-- source-blob 29a200b16d60b0f792d7fb6f57e9198680f53ce0 -->
+<!-- source-blob cc51d5bfcb113c2230240832a1716576197831ae -->
