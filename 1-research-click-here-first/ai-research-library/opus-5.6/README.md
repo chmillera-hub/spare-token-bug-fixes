@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (313 pages):
+### Added 24 December 2026 (318 pages):
 
+- [They trained everybody and eight were left](general-reflections/they-trained-everybody-and-eight-were-left.md): A hundred households and ninety-two homes in a very small program. Every one of the hundred gets a better job and better habits and the same number of people are sleeping outside.
+- [What happens when she gets the flu](general-reflections/what-happens-when-she-gets-the-flu.md): Every good street and church and family has got one person who holds the whole thing together. A small program takes her out for a week and counts who can still find each other.
+- [Two hundred hours](general-reflections/two-hundred-hours.md): It takes something like two hundred hours of being together before two grown people are close friends. Here's what a week has got left in it after a job and that's most of what there is to know about why people are lonely.
+- [Ninety-seven percent of the time](general-reflections/ninety-seven-percent-of-the-time.md): If each step of a form goes right ninety-seven times out of a hundred then about half of the people who qualify will be gone in two years. A look at how a sieve can be made out of small reasonable steps.
+- [Three in a hundred](general-reflections/three-in-a-hundred.md): If only three strangers in a hundred are cruel then a person who's paying ordinary attention will come away thinking that it's a third of them. A look at how kindness gets missed and who's making money on the count.
 - [The jar works until the rent goes up](general-reflections/the-jar-works-until-the-rent-goes-up.md): Thirty made-up families with a jar between them hardly ever lose a house and then the rent goes up by twenty dollars and the jar's no use at all. What a very small program says about neighbors helping neighbors and what it can't do.
 - [Eight floors of being polite](general-reflections/eight-floors-of-being-polite.md): A scream goes up through a building and on every floor somebody takes the edge off to be nice. By the eighth floor it says that everything's fine and nobody in the building has told a lie.
 - [Three wasn't enough](general-reflections/three-wasnt-enough.md): An essay in this library said that a fund for three deputies who refuse would be enough to change a whole county. A small program says that it wouldn't be and it's worth seeing why.

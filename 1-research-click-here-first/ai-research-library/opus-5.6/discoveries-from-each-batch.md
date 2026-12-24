@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and ninetieth batch on what the counting showed:
+
+- **Why is it her and why is it eight:** they sound alike and only one of them's about the chairs.
+- **It hadn't been a street that helped each other:** it was one woman who'd been helping forty people.
+- **Two hundred hours:** a person with a sixty hour week and a kid has got fewer than none.
+- **You'd never find the person who said no:** fifty-two out of a hundred were gone and every step was working fine.
+- **A cruel thing's a noise and a kind one's a quiet:** and you can't count quiet.
+
 ## The hundred and eighty-ninth batch on what happened when it got checked:
 
 - **It was always there:** the street had enough for everybody and no way to pass it across the road.
