@@ -4,6 +4,13 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The two hundred and sixth batch on a story where he lives:
+
+- **The sun's never once needed a security guard:** if a thing's got to happen then nobody has to be held back from stopping it.
+- **They put the stranger in a headlock:** out of everybody on the hill they picked the one who was helping.
+- **That's giving an awful lot of credit to the mallet:** if he wins no matter what then he wins on the day when nobody gets to swing it.
+- **One story's for the grave and one's for Tuesday:** the first says that you're loved even when nobody got there and the second says get there.
+
 ## The two hundred and fifth batch from the spiritual pages:
 
 - **He loved you and he told you that it was Jesus:** he'd had about two seconds and it was the only word that size.
