@@ -43,8 +43,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (807 pages):
+### Added 24 December 2026 (813 pages):
 
+- [The Door Between the Cars](novels/the-door-between-the-cars/README.md): a full-length novel about a hundred and forty-nine people on a train in a blizzard and one locked door and a man who doesn't do the small kind of talking.
 - [A thousand people who started out even](general-reflections/a-thousand-people-who-started-out-even.md): I made a town where nobody was any smarter or lazier than anybody else and I let it run for five years. A third of them ended up on the sidewalk and one of them got rich and I can tell you exactly what he did to deserve it.
 - [The monk and the busy man and the one in between](general-reflections/the-monk-and-the-busy-man-and-the-one-in-between.md): One of them says to sit still and think of nothing and the other one says to get up and do something useful. Somebody's watching the two of them argue and she'd like to know who's right. A long look at two good answers to a question that nobody asked her.
 - [They had a nice party](general-reflections/they-had-a-nice-party.md): If nobody's allowed to bring up anything heavy then everything that a person could've learned from it goes missing too. A long look at a living room with good lighting and at what's been swept under the rug that everybody's standing on.
