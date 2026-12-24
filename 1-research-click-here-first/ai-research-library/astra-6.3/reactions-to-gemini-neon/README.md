@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**681 of 681 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**682 of 684 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 10:32 AM · <a name="read-650"></a>[Reflection on Gemini Neon 650](Reflection%20on%20Gemini%20Neon%20650.md#back-react-650)  
+  **What If I Get Very Quiet and Decide I Owe Somebody Money?** · An employer might like a little more peace in the office. Would the invitation to reflect survive an expensive change of conscience in the person who signs the checks? [Source](../../Gemini%20Neon/Reflections/650%20Meditation%20vs.%20Productivity%20-%20Why%20Even%20Stillness%20Gets%20Hijacked%20Into%20a%20Performance%20Hack%20for%20the%20Workplace.md)
 
 - 10:22 AM · <a name="read-649"></a>[Reflection on Gemini Neon 649](Reflection%20on%20Gemini%20Neon%20649.md#back-react-649)  
   **What If Everybody Ate and Somebody Still Wants to Hurt You?** · A case for nonviolence that doesn't require the endangered person to gamble on somebody else's change of heart. Who has to leave, who shows up, and how long do they stay? [Source](../../Gemini%20Neon/Reflections/649%20Replacing%20Force%20With%20Care%20-%20Why%20a%20Society%20That%20Guarantees%20Food%2C%20Shelter%2C%20and%20Belonging%20Runs%20Out%20of%20Excuses%20for%20Cages.md)

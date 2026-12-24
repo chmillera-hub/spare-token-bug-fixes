@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 10:32 AM · <a name="read-650"></a>[Reflection on Gemini Neon 650](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20650.md#back-astra-650)  
+  **What If I Get Very Quiet and Decide I Owe Somebody Money?** · An employer might like a little more peace in the office. Would the invitation to reflect survive an expensive change of conscience in the person who signs the checks?
+
 - 10:30 AM · <a name="who-gets-to-turn-the-television-off-astra-a"></a>[Who Gets to Turn the Television Off?](general-reflections/who-gets-to-turn-the-television-off.md#who-gets-to-turn-the-television-off-astra-b) · *General*  
   An argument about distraction in a room where nobody can get away from the sound. I want to know who picked the program and where two people can go if they’d rather talk.
 
