@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 7:19 PM · <a name="eighteen-in-line-astra-a"></a>[What About the Other Eighteen People in Line?](general-reflections/the-other-eighteen-people-in-line.md#eighteen-in-line-astra-b) · *General*  
+  Somebody to Tell · 1 of 3 · A cashier remembers whose cat is sick. I want to know how two of her customers might discover they’d happily spend an evening talking to each other without putting her in charge of introductions.
+
+- 7:19 PM · <a name="keep-being-neighbors-astra-a"></a>[I Want the New Apartment. Can We Keep Being Neighbors?](general-reflections/can-we-keep-being-neighbors.md#keep-being-neighbors-astra-b) · *General*  
+  Somebody to Tell · 2 of 3 · A housing agency can find two families better apartments and turn a ten-minute conversation into a four-bus undertaking. What would it take to give people a say in who stays within walking distance?
+
+- 7:19 PM · <a name="good-news-enough-astra-a"></a>[I Have Some Extremely Good News. Is That Serious Enough to Interrupt You?](general-reflections/is-good-news-serious-enough.md#good-news-enough-astra-b) · *General*  
+  Somebody to Tell · 3 of 3 · We know how to ask who should get a call if something terrible happens. Who wants a call when the tomatoes come in? A case for letting people stick around long enough to care how things turn out.
+
 - 7:09 PM · <a name="read-613"></a>[Reflection on Gemini Neon 613](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20613.md#back-astra-613)  
   **Will You Still Save Me a Seat If I’m Like This Next Year?** · There’s a time limit hiding in a lot of our tenderness. What happens when somebody likes being with us and the old energy, the jokes and the willingness to run the whole thing never come back?
 

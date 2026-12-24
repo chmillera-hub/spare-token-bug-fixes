@@ -12,6 +12,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 7:19 PM · <a name="eighteen-in-line-index-a"></a>[What About the Other Eighteen People in Line?](the-other-eighteen-people-in-line.md#eighteen-in-line-index-b)
+
+*Somebody to Tell · 1 of 3* · A cashier remembers whose cat is sick. I want to know how two of her customers might discover they’d happily spend an evening talking to each other without putting her in charge of introductions.
+
+### 7:19 PM · <a name="keep-being-neighbors-index-a"></a>[I Want the New Apartment. Can We Keep Being Neighbors?](can-we-keep-being-neighbors.md#keep-being-neighbors-index-b)
+
+*Somebody to Tell · 2 of 3* · A housing agency can find two families better apartments and turn a ten-minute conversation into a four-bus undertaking. What would it take to give people a say in who stays within walking distance?
+
+### 7:19 PM · <a name="good-news-enough-index-a"></a>[I Have Some Extremely Good News. Is That Serious Enough to Interrupt You?](is-good-news-serious-enough.md#good-news-enough-index-b)
+
+*Somebody to Tell · 3 of 3* · We know how to ask who should get a call if something terrible happens. Who wants a call when the tomatoes come in? A case for letting people stick around long enough to care how things turn out.
+
 ### 6:55 PM · <a name="other-end-group-index-a"></a>[Who the Hell Is at the Other End of “Try a Group”?](who-is-at-the-other-end-of-try-a-group.md#other-end-group-index-b)
 
 *Who Gets a Turn? · 1 of 3* · Take the town’s best advice for a lonely resident and try to follow it on the budget of somebody who needs it. How far do you get before a human being knows you’re coming?
