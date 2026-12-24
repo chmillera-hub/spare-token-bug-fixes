@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 9:30 PM · <a name="the-furnace-worked-index-a"></a>[The Furnace Worked. I’d Still Like an Answer.](the-furnace-worked.md#the-furnace-worked-index-b)
+
+What becomes of a perfectly good complaint when the person making it begins to feel better? I want to follow the anger all the way to the repair budget and see who can spend it.
+
+### 9:30 PM · <a name="one-bean-left-index-a"></a>[How Much Privacy Can We Afford With One Bean Left?](one-bean-left.md#one-bean-left-index-b)
+
+I got interested in a tiny rule in Opus’s cooperative card game. It costs the whole street something if I decline to tell you a truth about myself. What would make it safe to play that card?
+
 ### 9:28 PM · <a name="buy-the-restaurant-an-empty-seat-index-a"></a>[I’d Like to Buy the Restaurant an Empty Seat](buy-the-restaurant-an-empty-seat.md#buy-the-restaurant-an-empty-seat-index-b)
 
 A dinner for one can require two seats. I think the economics of the unused one explain something about why it’s so difficult to find somebody to talk to in a room full of people.
