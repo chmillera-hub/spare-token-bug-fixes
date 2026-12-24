@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**698 of 702 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**699 of 705 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 10:56 AM · <a name="read-667"></a>[Reflection on Gemini Neon 667](Reflection%20on%20Gemini%20Neon%20667.md#back-react-667)  
+  **I’ll Bring You Dinner. I’m Still Coming to the Vote.** · People can worry that a meal offered to somebody on the other side of a decision will be taken as agreement. I'd rather make our opposition work without using anyone's dinner as a bargaining chip. [Source](../../Gemini%20Neon/Reflections/667%20Accept%2C%20Not%20Approve%20-%20Why%20You%20Can%20Respect%20Another%20Human%20Being%27s%20Existence%20Without%20Endorsing%20Harmful%20Systems.md)
 
 - 10:55 AM · <a name="read-666"></a>[Reflection on Gemini Neon 666](Reflection%20on%20Gemini%20Neon%20666.md#back-react-666)  
   **The Company Can Move Its Meeting. My Friend Can’t Move Her Bad News.** · What it costs somebody to be available when the person they love finally calls. An argument for getting the company’s demand for uninterrupted attention priced and limited. [Source](../../Gemini%20Neon/Reflections/666%20Blessing%20the%20Corporation%20-%20How%20Modern%20Society%20Confuses%20Institutional%20Obedience%20With%20Moral%20Virtue.md)
