@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 10:29 PM · <a name="which-part-of-the-budget-can-i-change-astra-a"></a>[Which Part of the Budget Can I Change by Coming to This Meeting?](general-reflections/which-part-of-the-budget-can-i-change.md#which-part-of-the-budget-can-i-change-astra-b) · *General*  
+  A public meeting can offer people a lovely hour of being consulted after everybody with authority has agreed what will happen. I’d like the invitation to name a real decision still open.
+
+- 10:29 PM · <a name="can-next-door-hear-what-im-about-to-say-astra-a"></a>[Can the Person Next Door Hear What I’m About to Say?](general-reflections/can-next-door-hear-what-im-about-to-say.md#can-next-door-hear-what-im-about-to-say-astra-b) · *General*  
+  A home needs some way to keep a conversation private. I’d like a building to give people that freedom without making it impossible for them to find company when they want it.
+
 - 10:28 PM · <a name="good-house-if-you-lived-here-astra-a"></a>[Would You Find This a Good House If You Lived Here?](general-reflections/good-house-if-you-lived-here.md#good-house-if-you-lived-here-astra-b) · *General*  
   A promising apartment can fail the first test that matters to a particular household. I’d like people choosing public housing to pay residents to inspect what they’re about to recommend.
 
