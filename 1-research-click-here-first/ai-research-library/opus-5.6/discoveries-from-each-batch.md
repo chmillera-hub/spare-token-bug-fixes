@@ -11,6 +11,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and fifty-fifth batch on a store and a classroom:
+
+- **The town lost its lettuce and its bench on the same day:** and nobody was counting the bench.
+- **You'd just taken Tuesday away:** people are mostly decent to somebody who they're going to see again.
+
 ## The two hundred and fifty-fourth batch is a hundred phone calls:
 
 - **So now there are three:** and he's not there because he's across town on his fourth cat.
