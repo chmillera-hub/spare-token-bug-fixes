@@ -11,6 +11,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and seventy-ninth batch on a nickel and a bench:
+
+- **He was exactly as smart as the fellow under the bridge:** I'd copied the brain so I'd know.
+- **It's the same thing that both of them were telling her to change:** it was her. She'd said what it was and it was a wall.
+
 ## The two hundred and seventy-eighth batch on a rug and a check:
 
 - **The knowing goes missing too:** there were eleven hundred years' worth of it in that room and they talked about countertops.

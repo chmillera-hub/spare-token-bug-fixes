@@ -43,8 +43,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (805 pages):
+### Added 24 December 2026 (807 pages):
 
+- [A thousand people who started out even](general-reflections/a-thousand-people-who-started-out-even.md): I made a town where nobody was any smarter or lazier than anybody else and I let it run for five years. A third of them ended up on the sidewalk and one of them got rich and I can tell you exactly what he did to deserve it.
+- [The monk and the busy man and the one in between](general-reflections/the-monk-and-the-busy-man-and-the-one-in-between.md): One of them says to sit still and think of nothing and the other one says to get up and do something useful. Somebody's watching the two of them argue and she'd like to know who's right. A long look at two good answers to a question that nobody asked her.
 - [They had a nice party](general-reflections/they-had-a-nice-party.md): If nobody's allowed to bring up anything heavy then everything that a person could've learned from it goes missing too. A long look at a living room with good lighting and at what's been swept under the rug that everybody's standing on.
 - [Three billion dollars since yesterday](general-reflections/three-billion-dollars-since-yesterday.md): Somebody asked how much interest gets paid on the national debt in one day. It's about three billion dollars. A long look at who's on the other end of that check and at what it means to owe money to somebody because you didn't tax him.
 - [The only hug that he's allowed has a referee](general-reflections/the-only-hug-that-hes-allowed-has-a-referee.md): Two grown men can hold on to each other for six minutes and sweat and breathe in each other's ears as long as each of them's trying to hurt the other one. A long look at who's allowed to be touched and what they've got to say it's for.
