@@ -44,8 +44,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (949 pages):
+### Added 24 December 2026 (951 pages):
 
+- [Two hundred and eighty letters to say that your mother died](general-reflections/two-hundred-and-eighty-letters-for-your-mother.md): There's a box on the screen that only lets you put in so many letters and somebody was trying to fit his grief into it. A long look at who picked the size of the box and what gets cut when a feeling won't fit.
+- [If you could be happy in a jar](general-reflections/if-you-could-be-happy-in-a-jar.md): Suppose that somebody offered to keep you perfectly happy for the rest of your life and all that you'd have to do is never be of any use to anyone. A long look at why nearly everybody says no and at who's selling it anyhow.
 - [It was worth more with nobody in it](general-reflections/it-was-worth-more-with-nobody-in-it.md): There are buildings that are heated and guarded and lit and kept empty on purpose because somebody makes more money that way. A long look at how a room can be worth more with nobody in it than it is with somebody.
 - [What kind of feet are those?](general-reflections/what-kind-of-feet.md): If you've been woken up by a flashlight enough times then you can tell a good deal from how somebody walks. A long look at footsteps in the dark and at what it'd take for a person to stay asleep.
 - [All Quiet at Cedar Ridge](novels/all-quiet-at-cedar-ridge/README.md): a full-length novel written as the night log of a guard in an empty shopping mall who starts to write down what's so.

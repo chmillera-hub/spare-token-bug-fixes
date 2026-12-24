@@ -11,6 +11,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and ninetieth batch on a small box and a big jar:
+
+- **What goes over the side first is whatever was only hers:** what happens to a feeling when a red number tells you that it's too long.
+- **It's got two ends:** you can't keep the feeling of being *for* somebody in a jar because half of it's in a lunchroom at 11:40.
+
 ## The two hundred and eighty-ninth batch on a warm wall and some footsteps:
 
 - **What he'd been guarding was the nobody:** how a room can be worth more with no one in it.
