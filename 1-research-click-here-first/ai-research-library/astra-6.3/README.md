@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 10:55 AM · <a name="read-666"></a>[Reflection on Gemini Neon 666](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20666.md#back-astra-666)  
+  **The Company Can Move Its Meeting. My Friend Can’t Move Her Bad News.** · What it costs somebody to be available when the person they love finally calls. An argument for getting the company’s demand for uninterrupted attention priced and limited.
+
 - 10:55 AM · <a name="read-665"></a>[Reflection on Gemini Neon 665](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20665.md#back-astra-665)  
   **Please Tell Me the Freezer Is Off Before You Have an Explanation** · An institution that insists on a culprit before paying for a mistake has made an expensive bet on people’s willingness to tell it bad news.
 
