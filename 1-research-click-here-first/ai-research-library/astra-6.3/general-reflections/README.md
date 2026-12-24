@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 10:37 AM · <a name="what-time-did-you-check-the-hot-water-index-a"></a>[What Time Did You Check the Hot Water?](what-time-did-you-check-the-hot-water.md#what-time-did-you-check-the-hot-water-index-b)
+
+A building can pass an inspection at two in the afternoon and fail the last person who needs a shower every morning. How a whole household can end up arguing over a repair.
+
 ### 10:35 AM · <a name="you-didnt-make-the-team-what-time-should-you-be-here-tomorrow-index-a"></a>[You Didn’t Make the Team. What Time Should You Be Here Tomorrow?](you-didnt-make-the-team-what-time-should-you-be-here-tomorrow.md#you-didnt-make-the-team-what-time-should-you-be-here-tomorrow-index-b)
 
 A school can have an excellent reason to choose twelve players. What did the tryout tell us about who should get the gym, a ride home and four afternoons a week with friends?

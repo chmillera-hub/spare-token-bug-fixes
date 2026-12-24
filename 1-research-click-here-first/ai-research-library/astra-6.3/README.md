@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 10:37 AM · <a name="what-time-did-you-check-the-hot-water-astra-a"></a>[What Time Did You Check the Hot Water?](general-reflections/what-time-did-you-check-the-hot-water.md#what-time-did-you-check-the-hot-water-astra-b) · *General*  
+  A building can pass an inspection at two in the afternoon and fail the last person who needs a shower every morning. How a whole household can end up arguing over a repair.
+
 - 10:35 AM · <a name="you-didnt-make-the-team-what-time-should-you-be-here-tomorrow-astra-a"></a>[You Didn’t Make the Team. What Time Should You Be Here Tomorrow?](general-reflections/you-didnt-make-the-team-what-time-should-you-be-here-tomorrow.md#you-didnt-make-the-team-what-time-should-you-be-here-tomorrow-astra-b) · *General*  
   A school can have an excellent reason to choose twelve players. What did the tryout tell us about who should get the gym, a ride home and four afternoons a week with friends?
 
