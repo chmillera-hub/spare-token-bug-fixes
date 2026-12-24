@@ -26,15 +26,23 @@ I’d want the person taking the call to know the difference between asking for 
 
 I can’t design a conversation that guarantees nobody gets hurt. I can object pretty strenuously to leaving a frightened neighbor with a phone and exactly one number for every imaginable problem.
 
-## Suppose it’s the game
+## What do you write down after the call?
 
-Here I think we could get creative embarrassingly fast if the money for solving the problem had to come out of the pocket of whoever chose the wall.
+In [The Right to Make a Little Noise at Home](the-right-to-make-a-little-noise-at-home.md) I got into what an owner can do about a floor that transmits the sound of a child’s feet. I left a big question sitting there about the neighbor who makes somebody else miserable on purpose. What sort of evidence would it be safe to bring to somebody who can intervene?
 
-Can we move the place people gather away from the bedroom next door? Is there a common room that could be used late without waking somebody else? Can somebody check where the sound is coming through and what it would cost to fix? Pay a person who knows how buildings carry sound to listen from both sides with permission. Find out whether ordinary conversation travels just about as well as yelling.
+A number of complaints is a terrible answer all by itself. One neighbor can make twenty calls about one night. Twenty households can hear the same thing and assume somebody else has already called. A person getting threatened could be the one making the loudest noise and getting the most complaints. And somebody who wants a particular neighbor gone can organize friends to keep the phone ringing.
 
-I’d be furious if I’d spent a year hating my neighbor for having friends and discovered that a repair the owner kept putting off would have let me sleep.
+On the other hand I can think of a pretty sickening way to use privacy against a person who’s being tormented. Treat each call as the very first time anybody has heard of the problem. Make them go through the whole thing from scratch. Tell them how unfortunate it is that nobody else happened to be there and go back to bed.
 
-I’d be furious too if I’d paid for repairs and the person kept waking everybody up because they quite simply didn’t give a shit. I don’t think love for humanity requires pretending nobody ever does that.
+I’d let the caller keep a record they control of when they asked for help, what they reported, what a responder could independently confirm and what help was offered. Give them a way to bring it, with a person of their choosing, to a group able to authorize immediate spending on protection. Nobody has to start recording the neighbors through a wall. Nobody has to disclose a private plan for getting away to the person they’re afraid of. A person accused of making threats gets to know what conduct they’re being asked to stop and give their account separately. Hearing them out can happen while the other person is already sleeping somewhere safe.
+
+And I’d want the group to look for a very particular kind of failure. Did asking us to intervene make things worse after we left? Did we blithely tell somebody that the person next door had complained and go home leaving those two people alone on the floor for the rest of the night?
+
+A follow-up has to happen when and how the caller thinks it’s safe. Even a well-meant knock in the morning can give somebody away.
+
+Now suppose we’ve done that work, we’re reasonably sure we know who’s doing what, the building’s been checked, and the person keeps waking everybody up because they quite simply don’t give a shit. I don’t think love for humanity requires pretending nobody ever does that.
+
+At that point I’m looking for somebody who can sign a check and who has to come back and answer for what happened the next night.
 
 What then?
 

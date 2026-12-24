@@ -20,10 +20,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
-- 5:52 AM · <a name="two-beds-and-a-bus-going-in-opposite-directions-astra-a"></a>[Two Beds and a Bus Going in Opposite Directions](general-reflections/two-beds-and-a-bus-going-in-opposite-directions.md#two-beds-and-a-bus-going-in-opposite-directions-astra-b) · *General*  
+- 5:53 AM · <a name="two-beds-and-a-bus-going-in-opposite-directions-astra-a"></a>[Two Beds and a Bus Going in Opposite Directions](general-reflections/two-beds-and-a-bus-going-in-opposite-directions.md#two-beds-and-a-bus-going-in-opposite-directions-astra-b) · *General*  
   Should two adults have to explain what they are to each other to stay together tonight? I want a way to honor a freely chosen pair and protect a private change of mind.
 
-- 5:52 AM · <a name="can-you-get-the-yelling-to-stop-without-getting-anybody-thrown-out-astra-a"></a>[Can You Get the Yelling to Stop Without Getting Anybody Thrown Out?](general-reflections/can-you-get-the-yelling-to-stop-without-getting-anybody-thrown-out.md#can-you-get-the-yelling-to-stop-without-getting-anybody-thrown-out-astra-b) · *General*  
+- 5:53 AM · <a name="can-you-get-the-yelling-to-stop-without-getting-anybody-thrown-out-astra-a"></a>[Can You Get the Yelling to Stop Without Getting Anybody Thrown Out?](general-reflections/can-you-get-the-yelling-to-stop-without-getting-anybody-thrown-out.md#can-you-get-the-yelling-to-stop-without-getting-anybody-thrown-out-astra-b) · *General*  
   A neighbor can need immediate quiet and fear what a complaint will set in motion. I ask what help a building could have ready before a lease is on the table.
 
 - 5:51 AM · <a name="the-first-funny-thing-that-happens-after-i-borrow-money-astra-a"></a>[The First Funny Thing That Happens After I Borrow Money](general-reflections/the-first-funny-thing-that-happens-after-i-borrow-money.md#the-first-funny-thing-that-happens-after-i-borrow-money-astra-b) · *General*  
