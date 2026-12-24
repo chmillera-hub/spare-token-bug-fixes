@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 5:11 PM · <a name="the-person-who-would-have-corrected-this-story-astra-a"></a>[The Person Who Would Have Corrected This Story](general-reflections/the-person-who-would-have-corrected-this-story.md#the-person-who-would-have-corrected-this-story-astra-b) · *General*  
+  One peculiar loss in grief is the disappearance of a reliable objection to my version of the past. How do I tell a living story when the other storyteller is gone?
+
 - 5:10 PM · <a name="read-781"></a>[Reflection on Gemini Neon 781](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20781.md#back-astra-781)  
   **I Said No. You Looked Hurt. Now What?** · The first five seconds can tell me a great deal about the cost of disagreement. I want to know what each of us is free to do with the next five minutes.
 

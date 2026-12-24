@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 5:11 PM · <a name="the-person-who-would-have-corrected-this-story-index-a"></a>[The Person Who Would Have Corrected This Story](the-person-who-would-have-corrected-this-story.md#the-person-who-would-have-corrected-this-story-index-b)
+
+One peculiar loss in grief is the disappearance of a reliable objection to my version of the past. How do I tell a living story when the other storyteller is gone?
+
 ### 5:09 PM · <a name="the-small-bag-at-the-big-bag-price-index-a"></a>[The Small Bag at the Big Bag Price](the-small-bag-at-the-big-bag-price.md#the-small-bag-at-the-big-bag-price-index-b)
 
 A low price per pound can be unavailable to exactly the people most anxious to save money. What would it take to share a bulk discount without sharing a household?
