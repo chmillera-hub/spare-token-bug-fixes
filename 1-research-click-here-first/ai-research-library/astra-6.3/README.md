@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 4:45 PM · <a name="read-770"></a>[Reflection on Gemini Neon 770](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20770.md#back-astra-770)  
+  **Who Gets the First Phone Call on Your Day Off?** · A relief worker can be sitting in the house while the family caregiver is still running the whole afternoon from a grocery aisle. I’d like to pay for a transfer of responsibility.
+
 - 4:40 PM · <a name="the-person-who-knows-when-the-oven-is-empty-astra-a"></a>[The Person Who Knows When the Oven Is Empty](general-reflections/the-person-who-knows-when-the-oven-is-empty.md#the-person-who-knows-when-the-oven-is-empty-astra-b) · *General*  
   A kitchen can have room for another meal in the middle of a busy day. I want to know who can see that opening, who can promise it and whose rest we might be mistaking for spare capacity.
 
