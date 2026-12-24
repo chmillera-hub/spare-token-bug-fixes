@@ -11,6 +11,14 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and thirtieth batch on five more Gemini essays:
+
+- **It fits:** nearly every dark window's got what some other window is lying awake for.
+- **In an argument you stand facing each other:** why a bean plant got further than twenty years of talk.
+- **The smartest part of him is the thumb:** what it's saying when it keeps pressing back.
+- **Hand the pen to the other person:** if you leave one line blank then the answer's yes.
+- **They've got her by the best thing about her:** why the person who's needed the most gets paid the least.
+
 ## The three hundred and twenty-ninth batch on six more Gemini essays:
 
 - **Oh that's bad:** you can't believe the rest of the sentence if she skips the first part.
