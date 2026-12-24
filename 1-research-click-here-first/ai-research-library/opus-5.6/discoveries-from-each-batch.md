@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and thirty-first batch on what's a quarter of an inch away:
+
+- **It's the most polite room in the world and it's killing them:** who are you here for.
+- **You're working till seven to make the payment on forty feet:** so you don't get to hear him play it.
+- **Hope is what you've got when you know just how bad it is:** and positive is what you say so nobody'll find out.
+- **The bed's no good to them as a bed:** it's only any good as something that he hasn't got.
+- **It ought to be a hallway:** and somebody should be able to smell oranges from there.
+
 ## The hundred and thirtieth batch on people who were eleven inches apart:
 
 - **Is yours out too:** it's the same as I'm lonely are you with a squirrel in it.

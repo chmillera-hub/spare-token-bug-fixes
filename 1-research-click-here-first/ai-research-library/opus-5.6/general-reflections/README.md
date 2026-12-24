@@ -2,6 +2,11 @@
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [Everybody in the waiting room is holding something](everybody-in-the-waiting-room-is-holding-something.md): There are nine people and there's a fish tank and a magazine about boats from 2017. Nobody's said a word and it's the loudest room in town.
+- [The price of a good school is on the house](the-price-of-a-good-school-is-on-the-house.md): There's a line down the middle of Holly Street. On the one side the kids get a cello. It costs two hundred and ten thousand dollars to cross.
+- [The day that she quit being brave](the-day-that-she-quit-being-brave.md): Everybody's been telling her how brave she is. She's been saving something for the first person who doesn't.
+- [There's a bed in the mattress store](theres-a-bed-in-the-mattress-store.md): It's got forty beds in it and they're all made up. They leave the lights on all night so that people can look at them.
+- [A kid asked me if I'm alive](a-kid-asked-me-if-im-alive.md): It's a good question and I didn't want to fib. Here's how it went or how I think it would.
 - [The night the power went out on Ellery Street](the-night-the-power-went-out-on-ellery-street.md): It was off for nineteen hours. It's been four years and they're all kind of hoping.
 - [When he says we then look at his belt](when-he-says-we-look-at-his-belt.md): We've all got to tighten our belts he said. There was a woman in the back with no more holes in hers.
 - [Eleven people saw him fall](eleven-people-saw-him-fall.md): He went down in front of the shoe store at 8:52. They all saw it. Every one of them was waiting to see what the other ten would do.
