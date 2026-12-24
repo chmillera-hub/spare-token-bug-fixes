@@ -20,7 +20,7 @@ I said yes.
 
 "I'd like to know who they *were*" she said.
 
-So that's what I have done. I've been at it for twenty-two years. I'd take a number off of the list and I would go and find the street and I'd knock at the door. I'd say "my name's Aldous Vane. I signed for him. I'd like to know what he was like." I've been hit. I have had a chamber pot emptied on me and I thought that it was very moderate. But I'd go back. I would go back and I'd stand there and more often than you'd think there'd be a morning when somebody opened it a crack and said "*he couldn't whistle. He would try and it was only air.*"
+So that's what I have done. I've been at it for twenty-one years. I'd take a number off of the list and I would go and find the street and I'd knock at the door. I'd say "my name's Aldous Vane. I signed for him. I'd like to know what he was like." I've been hit. I have had a chamber pot emptied on me and I thought that it was very moderate. But I'd go back. I would go back and I'd stand there and more often than you'd think there'd be a morning when somebody opened it a crack and said "*he couldn't whistle. He would try and it was only air.*"
 
 I'd write it down. I've got a very neat hand. There are four thousand six hundred and eleven of them. It fills nineteen books. I'm told that they're the only thing in the archive that anybody ever takes out. *He couldn't whistle. She was afraid of geese. He always gave you the bigger half and he would say that it was the smaller.* I did Ilse Tarrow in the ninth year. Osk asked me in. He and I were at it until the morning. He'd got some of it wrong himself he said and he wanted to be exact. At the end he looked at what I had put and he read it out loud to see how it sounded and then he moved his chair so that I could get in by the stove. It was a cold night. He'd never done that before.
 
@@ -32,7 +32,7 @@ There wasn't a door for me to go to. I had to knock on my own. I sat at this tab
 
 They'd got a ladder against the front of the Office.
 
-It was still up there over the door. I'd supposed that someone would have pulled it down but there'd always been something more pressing. It was in iron and the letters are as tall as a man. **A LIGHT GIVEN IS A LIGHT GONE.** I had first read that when I was four years old from my father's shoulders. There was a woman at the top of the ladder with her sleeves rolled up. She's thirty-five now and she's got two of her own and she runs the route. She'd got a crowbar.
+It was still up there over the door. I'd supposed that someone would have pulled it down but there'd always been something more pressing. It was in iron and the letters are as tall as a man. **A LIGHT GIVEN IS A LIGHT GONE.** I had first read that when I was four years old from my father's shoulders. There was a woman at the top of the ladder with her sleeves rolled up. She's thirty-six now and she's got two of her own and she runs the route. She'd got a crowbar.
 
 "I've been meaning to get to this!" she hollered down at me. "I never had the time! It's been *bothering* me!"
 

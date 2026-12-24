@@ -18,7 +18,7 @@ And in the morning everyone was hungry.
 
 That's what I should like to tell you about because it's where the songs stop. It's a fine thing to have your heart alight. I recommend it. But eleven thousand people had woken up at the top of a hill in their stocking feet and it had been a very long time since most of them had wanted anything and they wanted all of it at once. There weren't any ovens lit in the upper rings since the ones who lit them had been gray. There wasn't a fire laid or a floor swept. The Deputy for Mills was seen on Ninth Street trying to work out how one boils an egg.
 
-They sent for me. I had supposed that they would. There was a crowd of them in the round room at the black table and there was mud on the carpet. Some of the people from the Still House wanted me put in the thirty-first bell. They'd every right to. I said so. I said that I had it coming and I'd have gone quite willingly because I thought that I should like to sit somewhere and be quiet.
+They sent for me. I had supposed that they would. There was a crowd of them in the round room at the black table and there was mud on the carpet. Some of the people from the Still House wanted me put in the thirty-first bell. They'd every right to. I said so. I said that I had earned it and I'd have gone quite willingly because I thought that I should like to sit somewhere and be quiet.
 
 "No" said Osk Tarrow.
 
