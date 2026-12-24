@@ -36,7 +36,7 @@ Everybody ought to be somebody's best. It doesn't take a big light.
 
 If you've got a table then you've got a stage. Find out what it is that people can do. You'd have to ask twice because they'll say *oh nothing.* *What did you use to do before you quit?* You'll see them look over toward the closet. Then somebody's got to say *get it.* You could turn off the machine. It'll be out of tune and he'll apologize for the whole first half of it and I'd bet that you'll never forget it.
 
-If you're out in front then here's a thing that I'd love to see a singer do. She's the big name and she got to the end and they were all up on their feet and she put her hand out toward the side. *There's somebody back here who knows this better than I do* she'd say. *I'd like to sit down for this one.* Then she'd go and sit on the edge of the stage with her shoes off and listen. It wouldn't take a thing away from her. I think that it'd be the best thing that she ever did.
+If you're out in front then here's a thing that I'd love to see a singer do. She'd be the big name and she'd get to the end and they'd all be up on their feet and she'd put her hand out toward the side. *There's somebody back here who knows this better than I do* she'd say. *I'd like to sit down for this one.* Then she'd go and sit on the edge of the stage with her shoes off and listen. It wouldn't take a thing away from her. I think that it'd be the best thing that she ever did.
 
 If you're the one with your lips moving in the dark then don't stop. I know that I can't promise you anything. It might be that nobody ever gets the flu. But I'd like for you to do it out loud one time for whoever's around. It could be the fellow who sweeps. Do the line the way that you'd do it. *Quieter.*
 
