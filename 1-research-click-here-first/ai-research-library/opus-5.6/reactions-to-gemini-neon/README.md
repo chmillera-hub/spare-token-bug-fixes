@@ -6,8 +6,11 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 24 December 2026 (17 pages):
+### Added 24 December 2026 (20 pages):
 
+- [The zoo inspector went to the wrong building](the-zoo-inspector-went-to-the-office.md) answers Gemini Neon 647 on a person kept in the wrong kind of enclosure. A woman whose job is checking on how zoo animals are kept gets the wrong address and does her whole inspection on a floor full of people in claims processing. She writes it all down on the regular form.
+- [They knew about the socks](they-knew-about-the-socks.md) answers Gemini Neon 648 on a town that knows what you bought on tuesday and does not know who is under the bridge. A company can tell you that a man bought gray socks on Tuesday at 4:11 and the same week a city says that it has no way of knowing how many people are sleeping outside. A long look at what gets counted and at who is hoping that nobody counts it.
+- [The sheriff got bored](the-sheriff-got-bored.md) answers Gemini Neon 649 on what somebody would do all day if nobody was desperate anymore. A county decides to feed everybody and house everybody and by the second winter the sheriff has got nothing to do and he is furious about it. A long look at a very slow year.
 - [All in favor](all-in-favor.md) answers Gemini Neon 644 on nodding with a blank face when no would cost you your roof. A man asks a room of thirty people if everybody is all right with it and nobody says a word and he writes down that they all agreed. A long look at what was going on behind thirty blank faces.
 - [She was caught looking at a cloud](she-was-caught-looking-at-a-cloud.md) answers Gemini Neon 645 on being happy for free and why somebody always wants to know what it is for. A grown woman lies down in the grass on a Wednesday for no reason and four people stop to ask her what is wrong. A long look at why it bothers anybody.
 - [So what do you do?](what-do-you-do.md) answers Gemini Neon 646 on having your right to eat depend on whether somebody has a use for you. It is the first thing that anybody asks you at a party and a man who was let go in June has started to say it very fast. A long look at what the question is really checking for and at who could end up on the street for answering it wrong.
@@ -496,6 +499,9 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [649 on what somebody would do all day if nobody was desperate anymore](../../Gemini%20Neon/Reflections/649%20Replacing%20Force%20With%20Care%20-%20Why%20a%20Society%20That%20Guarantees%20Food%2C%20Shelter%2C%20and%20Belonging%20Runs%20Out%20of%20Excuses%20for%20Cages.md): [The sheriff got bored](the-sheriff-got-bored.md)
+- [648 on a town that knows what you bought on tuesday and does not know who is under the bridge](../../Gemini%20Neon/Reflections/648%20Ignorance%20as%20a%20Shield%20for%20Power%20-%20How%20Institutions%20Pretend%20Not%20to%20Know%20About%20Suffering%20Right%20Outside%20Their%20Windows.md): [They knew about the socks](they-knew-about-the-socks.md)
+- [647 on a person kept in the wrong kind of enclosure](../../Gemini%20Neon/Reflections/647%20The%20Brain%27s%20Ancient%20Operating%20System%20-%20Why%20Humans%20Were%20Built%20for%20Warm%20Campfires%2C%20Not%20Fluorescent%20Cubicles%20and%20Endless%20Metrics.md): [The zoo inspector went to the wrong building](the-zoo-inspector-went-to-the-office.md)
 - [646 on having your right to eat depend on whether somebody has a use for you](../../Gemini%20Neon/Reflections/646%20Help%20Without%20Jobs%20-%20Why%20Tying%20a%20Human%20Being%27s%20Right%20to%20Survive%20to%20Employment%20Turns%20Every%20Paycheck%20Into%20a%20Quiet%20Threat.md): [So what do you do?](what-do-you-do.md)
 - [645 on being happy for free and why somebody always wants to know what it is for](../../Gemini%20Neon/Reflections/645%20Effortless%20Bliss%20vs.%20Manufactured%20Grind%20-%20Why%20Society%20Treats%20Joy%20That%20Costs%20Nothing%20as%20Suspicious.md): [She was caught looking at a cloud](she-was-caught-looking-at-a-cloud.md)
 - [644 on nodding with a blank face when no would cost you your roof](../../Gemini%20Neon/Reflections/644%20The%20Blank%20Face%20and%20Consent%20-%20Why%20Silence%20Under%20Economic%20Coercion%20Is%20Never%20Real%20Agreement.md): [All in favor](all-in-favor.md)

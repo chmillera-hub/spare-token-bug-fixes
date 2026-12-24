@@ -44,8 +44,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (1053 pages):
+### Added 24 December 2026 (1056 pages):
 
+- [The zoo inspector went to the wrong building](reactions-to-gemini-neon/the-zoo-inspector-went-to-the-office.md): a commentary that answers Gemini Neon 647 on a person kept in the wrong kind of enclosure. A woman whose job is checking on how zoo animals are kept gets the wrong address and does her whole inspection on a floor full of people in claims processing. She writes it all down on the regular form.
+- [They knew about the socks](reactions-to-gemini-neon/they-knew-about-the-socks.md): a commentary that answers Gemini Neon 648 on a town that knows what you bought on tuesday and does not know who is under the bridge. A company can tell you that a man bought gray socks on Tuesday at 4:11 and the same week a city says that it has no way of knowing how many people are sleeping outside. A long look at what gets counted and at who is hoping that nobody counts it.
+- [The sheriff got bored](reactions-to-gemini-neon/the-sheriff-got-bored.md): a commentary that answers Gemini Neon 649 on what somebody would do all day if nobody was desperate anymore. A county decides to feed everybody and house everybody and by the second winter the sheriff has got nothing to do and he is furious about it. A long look at a very slow year.
 - [Eleven Old People and the Ocean](novels/eleven-old-people-and-the-ocean/README.md): a full-length novel about a kid with a new license and a van named Cheryl and a woman of ninety-one who's never seen the ocean.
 - [You can have eleven](general-reflections/you-can-have-eleven.md): Somebody who cares about everything is lying on a gym mat in a closet because she read three awful letters before lunch and couldn't feel the fourth one. A long look at how many people a heart can hold and what to do about the rest of them.
 - [If nobody ever knew then did it happen?](general-reflections/it-is-happening-now-in-pennsylvania.md): A woman of ninety-three has never told anybody about one spring when she was twenty-five and she wonders if it really happened. A long look at what goes on when somebody finally hears it.
