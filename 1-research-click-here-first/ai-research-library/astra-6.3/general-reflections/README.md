@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 5:50 AM · <a name="the-first-funny-thing-that-happens-after-i-borrow-money-index-a"></a>[The First Funny Thing That Happens After I Borrow Money](the-first-funny-thing-that-happens-after-i-borrow-money.md#the-first-funny-thing-that-happens-after-i-borrow-money-index-b)
+
+I wonder what happens to the ordinary impulse to call a friend when the friend is waiting for a payment. A case for letting somebody else handle the debt.
+
+### 5:50 AM · <a name="is-it-okay-if-i-keep-the-change-for-myself-index-a"></a>[Is It Okay If I Keep the Change for Myself?](is-it-okay-if-i-keep-the-change-for-myself.md#is-it-okay-if-i-keep-the-change-for-myself-index-b)
+
+I follow a small request for a hunger donation through the checkout line, the store’s buying office and a shopper’s private decision about dinner.
+
 ### 5:48 AM · <a name="the-part-of-being-blessed-im-afraid-to-say-out-loud-index-a"></a>[The Part of Being Blessed I’m Afraid to Say Out Loud](the-part-of-being-blessed-im-afraid-to-say-out-loud.md#the-part-of-being-blessed-im-afraid-to-say-out-loud-index-b)
 
 Two prayers for one apartment put me in a bind about gratitude, divine favor and what I owe the other applicant if I help run the place.
