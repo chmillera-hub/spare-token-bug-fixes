@@ -250,10 +250,8 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## The three hundred and twenty-fifth batch on four more Gemini essays:
 
-- **They only let her put it down:** where a thing goes after you've been told that you were heard.
-- **Ask me again:** six people passing the peas and what was on its way up underneath of it.
-- **I brought you what I said:** how a burst pipe turned into excellent by the ninth floor.
-- **It goes in between you and the other mice:** what the cushion's for.
+- **Everything that gets to her's been up nine flights of stairs:** why the top's the last to know.
+- **The softness isn't there to be nice to you. It's to keep you from waking up:** the fern on the rent.
 
 ## The three hundred and twenty-fourth batch on four more Gemini essays:
 
@@ -264,16 +262,20 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## The three hundred and twenty-third batch on four more Gemini essays:
 
-- **It's like asking a lighthouse how many ships it's caught:** what an empty chair does for everybody who's in the other ones.
-- **There's one missing:** a man who's proud of never being surprised.
-- **It's got a smell:** why nobody can hear the word lunch and not have a body.
-- **He's not vicious:** what you do about a raccoon and what people do about each other.
+- **He's standing there up to the neck in it telling you that it's dry:** what the cynic did on his way to work.
+- **When there's an empty chair then the family's still open:** nobody saved you a seat.
+- **It'd be over by the first commercial:** what a six-year-old would ask at the debate.
+- **He'll be out. That's what people leave off:** the man who broke in.
 
 ## The three hundred and twenty-second batch on three more Gemini essays:
 
-- **They had it put aside for later:** about $4000 worth of asking and $671000 worth of no.
-- **It just stays:** why you can't tell a body to relax when what's under it is due on the first.
-- **Thirty people each leaving a message on the same answering machine:** a janitor's back goes out and the chairs end up in a circle.
+- **All it did was to put him on a shelf and shake him:** what about the man who broke in?
+- **She doesn't get to eat until they've finished:** what happens to a big argument when somebody asks about lunch.
+- **A cynic's somebody who was so hopeful once that it nearly killed him:** people are selfish he said while he held the door.
+- **It lets the company go to whoever needs it the least:** nobody saved you a seat.
+- **One problem with sixty people:** all the chairs face the front.
+- **It's in his arm:** what it does to a house when the heat's a subscription.
+- **I'd want to know how they found it:** what a town's got the money for.
 
 ## The three hundred and twenty-first batch on three more Gemini essays:
 

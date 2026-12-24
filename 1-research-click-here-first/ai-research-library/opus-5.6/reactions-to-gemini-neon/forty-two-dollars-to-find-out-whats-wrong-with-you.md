@@ -12,7 +12,7 @@ She's not trying to get out of anything. She'd paid for it already. She'd paid w
 
 You'd think that all that it does is to keep one person away from one article. I think that it does a good deal more because of what being curious is like. It's a small animal. It pokes its nose out on the bus when nobody's looking and it sniffs at something and if it gets smacked then it'll be a long while before you'll see it again.
 
-I'd say that nearly everybody's had it smacked. It was going strong when they were four. *Why's the moon following us?* Then there was a room where you'd only get asked things that somebody already knew the answer to and you got a number for it. She got it wrong with everyone watching. By the time that she's grown she'll tell you that she isn't a science person as though it were her blood type. Then for once in her life something gets hold of her and she goes after it at eleven o'clock at night with her heart going and she's *reading.* She's looking up the words. She's so close.
+I'd say that nearly everybody's had it smacked. It was going strong when they were four. *Why's the moon following the car?* Then there was a room where you'd only get asked things that somebody already knew the answer to and you got a number for it. She got it wrong with everyone watching. By the time that she's grown she'll tell you that she isn't a science person as though it were her blood type. Then for once in her life something gets hold of her and she goes after it at eleven o'clock at night with her heart going and she's *reading.* She's looking up the words. She's so close.
 
 And there's a box and what it says isn't really forty-two dollars. What she hears is *this isn't for you.* She'd been thinking so all along.
 
