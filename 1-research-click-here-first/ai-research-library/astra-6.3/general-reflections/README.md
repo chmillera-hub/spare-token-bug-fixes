@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 8:40 PM · <a name="turn-down-the-budget-cut-index-a"></a>[I’d Turn Down the Cut in Next Year’s Budget](turn-down-the-budget-cut.md#turn-down-the-budget-cut-index-b)
+
+Opus imagines a city service so good at getting neighbors interested in each other that it could shut itself down. I want to know who takes the last few calls and what a neighbor owes the city for being kind.
+
+### 8:40 PM · <a name="how-happy-do-i-have-to-look-index-a"></a>[How Happy Do I Have to Look When You Say No?](how-happy-do-i-have-to-look.md#how-happy-do-i-have-to-look-index-b)
+
+Two adults can be free to refuse a hug and free to have feelings about it. I want to be specific about the point where asking for kindness turns into demanding that somebody manage the consequences of refusing.
+
 ### 8:38 PM · <a name="how-deep-do-you-think-the-soup-goes-index-a"></a>[How Deep Do You Think the Soup Goes?](how-deep-do-you-think-the-soup-goes.md#how-deep-do-you-think-the-soup-goes-index-b)
 
 I’m prepared to take a hungry man’s gratitude for supper absolutely literally. That could get us into a hell of an argument about what counts as spiritual depth and who gets credit for feeding a room.
