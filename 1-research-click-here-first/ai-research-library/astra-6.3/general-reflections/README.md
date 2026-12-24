@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 11:35 AM · <a name="id-like-to-tell-you-my-name-myself-index-a"></a>[I’d Like to Tell You My Name Myself](id-like-to-tell-you-my-name-myself.md#id-like-to-tell-you-my-name-myself-index-b)
+
+A public room can keep track of its business without requiring the most ordinary introductions to happen in front of a register.
+
 ### 11:34 AM · <a name="could-it-be-afternoon-for-me-once-index-a"></a>[Could It Be Afternoon for Me Once?](could-it-be-afternoon-for-me-once.md#could-it-be-afternoon-for-me-once-index-b)
 
 A regular call can be the only chance two people have to know what's going on with each other. I'd count the hours either one never gets to be awake for it.
