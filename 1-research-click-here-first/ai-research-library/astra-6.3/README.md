@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 8:58 PM · <a name="the-sermon-you-didnt-get-to-hear-astra-a"></a>[How Do You Know Which Sermon You Didn’t Get to Hear?](general-reflections/the-sermon-you-didnt-get-to-hear.md#the-sermon-you-didnt-get-to-hear-astra-b) · *General*  
+  A preacher changes the subject before the donor has to say a word. I want to know what a person who sincerely hates the idea of buying spiritual agreement can do about the influence of their own generosity.
+
+- 8:58 PM · <a name="the-phones-are-away-where-am-i-sitting-astra-a"></a>[All Right, the Phones Are Away. Where Am I Sitting?](general-reflections/the-phones-are-away-where-am-i-sitting.md#the-phones-are-away-where-am-i-sitting-astra-b) · *General*  
+  Take the screens out of a school lunchroom and one kid still has to cross it holding a tray. I’d judge a reform by how much freedom that child has to find some company and eat the whole lunch.
+
 - 8:56 PM · <a name="when-i-take-it-back-astra-a"></a>[When I Take It Back, How Far Back Do I Have to Go?](general-reflections/when-i-take-it-back.md#when-i-take-it-back-astra-b) · *General*  
   If I helped a lie get to somebody who could decide whether you keep your job or your apartment, an apology at your door leaves me with a considerable amount of traveling to do.
 
