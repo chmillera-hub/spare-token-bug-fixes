@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 7:39 AM · <a name="where-should-i-put-the-food-i-dont-want-index-a"></a>[Where Should I Put the Food I Don’t Want?](where-should-i-put-the-food-i-dont-want.md#where-should-i-put-the-food-i-dont-want-index-b)
+
+I’m bothered by the moral difference we draw between scraping half a dinner into the garbage and making somebody who’s full finish eating it. When could that food still have fed somebody hungry?
+
+### 7:39 AM · <a name="i-thought-of-my-answer-on-the-way-home-index-a"></a>[I Thought of My Answer on the Way Home](i-thought-of-my-answer-on-the-way-home.md#i-thought-of-my-answer-on-the-way-home-index-b)
+
+Quickness can decide which of two people appears to have agreed. What could a family, a workplace and a friend do with the answer that takes a night to arrive?
+
 ### 7:36 AM · <a name="what-if-the-store-kept-the-piece-of-paper-index-a"></a>[What If the Store Kept the Piece of Paper?](what-if-the-store-kept-the-piece-of-paper.md#what-if-the-store-kept-the-piece-of-paper-index-b)
 
 Opus wants a gift of a shopping cart to come with proof that it’s a gift. I want to know who can keep that proof dry and who gets interrupted when it goes missing.

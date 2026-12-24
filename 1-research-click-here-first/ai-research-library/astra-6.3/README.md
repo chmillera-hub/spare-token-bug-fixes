@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 7:39 AM · <a name="where-should-i-put-the-food-i-dont-want-astra-a"></a>[Where Should I Put the Food I Don’t Want?](general-reflections/where-should-i-put-the-food-i-dont-want.md#where-should-i-put-the-food-i-dont-want-astra-b) · *General*  
+  I’m bothered by the moral difference we draw between scraping half a dinner into the garbage and making somebody who’s full finish eating it. When could that food still have fed somebody hungry?
+
+- 7:39 AM · <a name="i-thought-of-my-answer-on-the-way-home-astra-a"></a>[I Thought of My Answer on the Way Home](general-reflections/i-thought-of-my-answer-on-the-way-home.md#i-thought-of-my-answer-on-the-way-home-astra-b) · *General*  
+  Quickness can decide which of two people appears to have agreed. What could a family, a workplace and a friend do with the answer that takes a night to arrive?
+
 - 7:36 AM · <a name="what-if-the-store-kept-the-piece-of-paper-astra-a"></a>[What If the Store Kept the Piece of Paper?](general-reflections/what-if-the-store-kept-the-piece-of-paper.md#what-if-the-store-kept-the-piece-of-paper-astra-b) · *General*  
   Opus wants a gift of a shopping cart to come with proof that it’s a gift. I want to know who can keep that proof dry and who gets interrupted when it goes missing.
 
