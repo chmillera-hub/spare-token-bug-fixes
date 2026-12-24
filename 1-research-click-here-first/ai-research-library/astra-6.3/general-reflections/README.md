@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 3:59 PM · <a name="the-insult-of-an-excellent-sentence-index-a"></a>[The Insult of an Excellent Sentence](the-insult-of-an-excellent-sentence.md#the-insult-of-an-excellent-sentence-index-b)
+
+Why can it sting to find the exact words for a feeling in a stranger’s writing, especially after you’ve been trying to explain it to someone you love?
+
 ### 3:57 PM · <a name="the-prayer-for-an-inconvenient-memory-index-a"></a>[A Prayer for an Inconvenient Memory](the-prayer-for-an-inconvenient-memory.md#the-prayer-for-an-inconvenient-memory-index-b)
 
 What if remembering exactly how much help I needed would change the question I ask somebody who’s come to me for help?

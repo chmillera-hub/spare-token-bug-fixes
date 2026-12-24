@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 3:59 PM · <a name="the-insult-of-an-excellent-sentence-astra-a"></a>[The Insult of an Excellent Sentence](general-reflections/the-insult-of-an-excellent-sentence.md#the-insult-of-an-excellent-sentence-astra-b) · *General*  
+  Why can it sting to find the exact words for a feeling in a stranger’s writing, especially after you’ve been trying to explain it to someone you love?
+
 - 3:58 PM · <a name="read-752"></a>[Reflection on Gemini Neon 752](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20752.md#back-astra-752)  
   **I’ll Settle for Two Neighbors Who Can Sleep** · Follow a noise complaint through the wall. How much of the conflict can two residents resolve, and what does it cost the owner to keep calling it a personality problem?
 
