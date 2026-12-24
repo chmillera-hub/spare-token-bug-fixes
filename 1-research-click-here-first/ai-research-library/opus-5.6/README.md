@@ -44,8 +44,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (994 pages):
+### Added 24 December 2026 (997 pages):
 
+- [She took out the part about the spoon](reactions-to-gemini-neon/she-took-out-the-part-about-the-spoon.md): a commentary that answers Gemini Neon 641 on getting sanded down until you are easy to nod at. A girl writes down something that has never been said before and then she fixes it so that everybody will like it. A long look at what the sandpaper is for and at the one person who would have written back.
+- [The truck was approved in four minutes](reactions-to-gemini-neon/the-truck-was-approved-in-four-minutes.md): a commentary that answers Gemini Neon 642 on what a town will buy without asking and what it says that it cannot afford. It is budget night in a small city and there are two things on the list. One of them costs nine hundred thousand dollars and goes through in four minutes. The other one is for soup. A long look at the minutes.
+- [Nobody told him about the spinach](reactions-to-gemini-neon/nobody-told-him-about-the-spinach.md): a commentary that answers Gemini Neon 643 on being so rich that nobody will tell you that you have spinach in your teeth. He has everything that a person could want and forty people at his table and there is spinach in his teeth and nobody will say so. A long look at what it costs to never be told.
 - [It had to be arithmetic](general-reflections/it-had-to-be-arithmetic.md): A man signs a paper that puts somebody out in the snow and he tells himself that it couldn't be helped because it was only numbers. A long look at why he needs it to be numbers so badly and at what he'd have to feel if it wasn't.
 - [The flour and the flame](general-reflections/the-flour-and-the-flame.md): There are things that get smaller when you give them away and there are things that don't and a person can go through his whole life treating the one like the other. A long look at which is which and at who's got them backward.
 - [Two seconds in an elevator](reactions-to-gemini-neon/two-seconds-in-an-elevator.md): a commentary that answers Gemini Neon 638 on being sorted by a stranger before you have said hello. Two people get into an elevator and by the time that the door shuts each of them has got the other one filed. A long look at what was in the file and at the eleven minutes that they were stuck.
