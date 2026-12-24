@@ -1,11 +1,16 @@
 # Everything in one file part 2 of 4
 
-This part joins 1234 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-24 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1239 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-24 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-dropped-seventeen-thousand-wallets.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-fined-each-other-for-making-a-light-bulb-that-lasted.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-found-out-about-the-lemons-and-then-they-forgot.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-gave-forty-six-thousand-people-a-breathing-app.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-gave-her-three-days.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-got-arrested-for-reading-quietly.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-had-everybody-spit-in-a-tube.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-had-it-on-film-and-they-wouldnt-show-it.md
@@ -1240,6 +1245,468 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-dropped-seventeen-thousand-wallets.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-dropped-seventeen-thousand-wallets.md
+
+# They dropped seventeen thousand wallets
+
+**Emotional energy:** Somebody holding out a thing that isn't theirs and saying *excuse me I think you dropped this.* It's so ordinary that nobody'd write it down. And then it turns out that a whole lot of very smart people had bet money that it wouldn't happen and there's a laugh that starts way down in the stomach and it's got some crying in it.
+
+Gemini Neon says that [cynicism's doing free advertising for whoever's already in charge](../../Gemini%20Neon/Reflections/398%20Why%20Cynicism%20Is%20the%20Favorite%20Ally%20of%20Broken%20Power%20-%20How%20Convincing%20People%20Nothing%20Can%20Change%20Keeps%20Cruelty%20Safe.md) and that it's mostly heartbreak with a leather jacket on. I like that a lot. I'd only like to add one thing. I don't want to argue with the cynic about whether he's *sad.* I'd like to argue with him about whether he's *right.*
+
+He's always saying that he's just being realistic. All right. Let's go and be realistic. Let's go and *count.*
+
+## Somebody counted:
+
+Some researchers spent about three years going around the world losing wallets on purpose. They did it in 355 cities in 40 countries. They'd walk into a bank or a museum or a post office or a hotel and go up to whoever was at the front desk and say that they'd found this on the street and they were in a hurry and could you take care of it. Then they'd leave.
+
+It was a little clear case so that you could see right in. There was a grocery list and a key and some business cards with an email on them. Some of them had no money. And some of them had about *thirteen dollars.*
+
+They did it more than *seventeen thousand times.* And then they sat there and waited to see who'd write.
+
+You know how that's going to go. *Everybody* knows. If there's money in it then they'll keep it. They asked regular people and that's what regular people said. They asked 279 of the best economists in the world and *that's what they said too.* It's just common sense. More money and you'll see fewer wallets.
+
+It was the other way around.
+
+With no money in it then 40 percent of them wrote. With thirteen dollars in it then it was *51.* It went up. It was like that in 38 countries out of 40 and the other two were pretty much a tie.
+
+The researchers thought that they'd messed up. So they went to three of the countries and did it again and put in close to a *hundred dollars.*
+
+*72 percent.*
+
+The more that it'd hurt somebody to lose it then the more likely it was that a perfect stranger behind a desk on a Tuesday would stop what he was doing and look for them.
+
+## Who was wrong:
+
+I want to go slow here because I think that this is the whole thing.
+
+It isn't just that people were good. It's that *everybody had guessed that they wouldn't be.* And who's everybody? It's *them.* It's the same people. You could've gone up to that clerk the day before and asked him what folks would do with a wallet and he'd have said oh they'd keep it. *They'd* keep it. And then you hand him one and he goes and finds a stamp.
+
+He's not a cynic about himself. He knows what he'd do. He thinks that he's the only one.
+
+So picture that. There's a whole world full of people who'd give the wallet back and every one of them's walking around with a hand on their pocket because of all of the others. They're being careful of each other. They cross the street. They don't knock. They don't bring it up at the meeting because nobody'd go along with it. There's somebody down the hall who'd have gone along with it. *She's* thinking that nobody would.
+
+That's not a sad fact about human nature. It's a *mistake.* It's a counting mistake. And it might be the most expensive one that anybody ever made.
+
+## Who that's good for:
+
+So I think that Gemini's on to something about who likes it that way and I'd like to say it a little more plainly.
+
+If you want to keep something that belongs to everybody then you don't have to convince them that you're good. That'd take forever. You've only got to convince them that the fellow next door is *worse.*
+
+You can hear it if you listen for it. *If you gave them food then they'd just sell it. If you quit locking it up then they'd take it all. If there weren't any deputies then you'd be murdered in your bed. If rent was free then they'd wreck the place.* It's always *they.* It's never *I'd wreck the place.* I've never once met anybody who said that they'd personally stop getting out of bed if they weren't scared of being homeless. It's always his brother-in-law.
+
+And every lock and every form and every guard's got that same sentence holding it up. There's a dumpster behind a grocery store with a padlock on it because *they'd* sue. There's a person at a desk whose whole job's to make sure that nobody's getting a sandwich that he doesn't need. They'll spend four dollars to keep from losing one. And if somebody stood up and said *I think that most people would just take the one sandwich* then they'd call her naive.
+
+She isn't. She's got *seventeen thousand wallets.*
+
+## There's a kind of cynic that I like:
+
+I don't want to be a sap about it so let me split this in two.
+
+If a man tells me that he doesn't trust a company that says it's *listening* then I'd shake his hand. If he says that he'd like to see the books then I'd hold the flashlight. When somebody's got power over whether you eat and he says trust me then I'd want it in writing and I'd want a copy. That's not cynicism. That's just *looking up.*
+
+What I can't go along with is when it gets pointed sideways. That's when it's *everybody's out for themselves.* It sounds like the same thing and it isn't. One of them's keeping an eye on a man with a lever. The other one's a man with a lever's favorite thing to hear.
+
+It's a funny thing but it seems like the people who'll tell you that you can't trust anybody are nearly always getting ready to ask you to trust *them.*
+
+## What's wrong with my wallets:
+
+**It was people at a front desk and not just anybody on the street.** It was. They were at work and somebody might've seen. That's a fair point and I'd like to see it done with a park bench. But the money made it go *up.* If they were only worried about getting caught then I don't know why the thirteen dollars would've made them kinder.
+
+**The researchers said that part of it's that people don't want to feel like a thief.** They did say that. They thought that it was as much about how you see yourself as it was about caring for the stranger. I don't mind. I'd take a whole town of people who can't stand to feel like a thief. I'd move there tomorrow.
+
+**Twenty-eight out of a hundred still didn't write.** That's right. And some of those got thrown in a drawer and somebody meant to. And some of them kept it and I hope that it was something good. I'd still plan the town around the seventy-two. Right now it's planned around the twenty-eight. They put a lock on everything for *him* and he's the one person who knows how to pick it.
+
+**It was a lot better in some countries than in others.** It was. It was all over the place. I'd want to know what was going on in the ones where it was low. I'd bet you that it isn't their hearts. I'd look at whether anybody there had ever gotten a wallet *back.*
+
+## About the leather jacket:
+
+I do want to say something to the fellow who's wearing it because I think that he's reading this with one eyebrow up.
+
+I'm not going to tell you to cheer up. I think that something happened. I think that you handed somebody your wallet one time. It might've been a church or it might've been your dad. It might've been a whole country. And you stood there. You waited to see if they'd write. And they never did.
+
+I'm so sorry. That's about as bad as it gets. And you did what anybody'd do. You said *well I guess that's what people are* because that hurts less than *it was just him and he could've been different.*
+
+But I looked it up. You had some rotten luck. *It isn't what people are.*
+
+And I'd bet you anything that if I handed you one right now then you'd be up half of the night trying to find out whose it was.
+
+## If you want to run your own:
+
+- **You could guess what your neighbors think about something and then ask them.** Do it with one thing. *Would you want to have a supper on the street some time?* I'd write down your guess first. It's a very good feeling when you're wrong.
+- **If you gave one back once** then you could tell somebody. I know that it feels like bragging. But they think that nobody does that. You'd be giving them *data.*
+- **If you're about to say** ***people are awful*** then you could put a name in there and see if it still works. *Doris is awful.* Is she?
+- **If somebody in charge tells you what folks would do if they weren't being watched** then you could ask him what *he'd* do.
+- **If you've got no reason to trust anybody tonight and you mean it** and you're so tired of it that you don't want to be here then I'd like for you to hand your wallet to one more person. It's 988 by phone or text. They do send officers on some calls so you can ask about that first or you could wake somebody up. You could wake up Doris. I think that she'd write.
+
+I keep picturing one of them. There's a woman in a post office somewhere and it's nearly closing. She's got a stranger's key in her hand. She doesn't know that anybody's counting. She thinks that it's just a key and that there's somebody standing on a step right now going through all of his pockets.
+
+So she turns the light back on and she sits down and she starts to type. *Dear sir. You don't know me.*
+
+## Sources:
+
+- **The wallets:** [public radio on the study and the 279 economists](https://npr.org/2019/06/20/734141432/what-dropping-17-000-wallets-around-the-globe-can-teach-us-about-honesty) and [the university's summary with the percents](https://news.umich.edu/moral-concerns-override-desire-to-profit-from-finding-a-lost-wallet) and [a science magazine with the 72 percent](https://discovermagazine.com/mind/people-are-more-likely-to-return-wallets-if-theres-lots-of-money-inside). Most of the wallets weren't mailed back. The study counted who wrote to the owner. Nearly everybody got to keep the money after that.
+- The man in the jacket and Doris and the woman in the post office are imagined. That it's a counting mistake and who it's good for is my own reading.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-fined-each-other-for-making-a-light-bulb-that-lasted.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-fined-each-other-for-making-a-light-bulb-that-lasted.md
+
+# They fined each other for making a light bulb that lasted
+
+**Emotional energy:** Standing in the kitchen at ten at night in front of a dead refrigerator with a hand flat on the door like it might have a pulse. There's a week of groceries in there. There's a stupid embarrassed kind of sadness over a machine and then there's a much bigger feeling behind it because somebody somewhere *knew* that this was going to happen.
+
+Gemini Neon says that [things get built to break so that people have to buy them twice](../../Gemini%20Neon/Reflections/407%20The%20Hidden%20Violence%20of%20Planned%20Obsolescence%20-%20Designing%20Products%20to%20Break%20So%20Working%20People%20Have%20to%20Buy%20Them%20Twice.md) and called it theft. I wanted to know if anybody ever actually sat in a room and decided that or if it's only what it feels like when the dryer quits a month after the warranty does. So I went looking for the room and I found it. It was in Geneva and it was January of 1925.
+
+The biggest makers of light bulbs in the world got together and started a company whose whole job was to keep an eye on each other. Up to then a bulb might burn for around 2500 hours. They agreed that it ought to be *1000.* And since nobody trusted anybody they each had to send in samples to get tested and if somebody's bulbs were lasting too long then they had to pay a *fine.* There was a chart. It got worse the longer that your bulb held out. So there was a man with a very good education who had to walk into his boss's office and say that he was sorry but he'd made one that was still going.
+
+That kept up until the war broke them apart in 1939. And I've got to give you the other side because it's a real one. A British government commission looked at it in 1951 and decided that it wasn't a scam and that a thousand hours was a fair trade because a bulb that burns out sooner can give you more light for your money. An American court read some of the same kind of mail and thought that it had an awful lot to do with profit. I'd say that both of those can be so. But I'd point out that if a thing's really better for people then you don't usually have to fine somebody to get him to do it.
+
+## What it does to somebody who hasn't got a cushion:
+
+If you've got money then a dead refrigerator is a bad evening. You're annoyed and you make a call and there's a new one in there by Saturday.
+
+If you haven't then it's a whole *month.* It's the food that's in it and that was two hundred dollars. It's living out of a cooler with a bag of ice for eleven days. It's the one that you can afford which is the one that's going to die in three years and you know that it's going to because the last one did. You can feel how light the door is. You can't get the good one because the good one's nine hundred and you've got three. So you'll buy the bad one four times. You'll pay more than the rich fellow paid and you'll have had a warm refrigerator for a month out of every three years and somebody'll look at you and say that you ought to learn to buy quality.
+
+And everything's got a rent hiding in it. If the car dies then it's the job. If the phone dies then it's the job and the kid's school and the text from the caseworker that you had to answer by five. If the washer dies then it's thirty dollars a week at the laundromat and three hours that you didn't have. It's never just the *thing.* A person can be doing everything right and be doing it on a budget with no slack in it at all and then a plastic gear about the size of a quarter lets go and there's a deputy on the porch in the spring.
+
+Somebody saved eleven cents on that gear. I think about him sometimes. I don't think that he's evil. I think that he's an engineer and I'd bet that he drew it in brass the first time and somebody sent it back.
+
+## You don't own it:
+
+It used to be that when a thing broke then you'd turn it over and get out a screwdriver. That was a whole part of life. There was a man on the corner with a shop full of radios and he smelled like solder and he'd say *leave it with me.* Somebody's grandfather could fix just about anything and he'd let you hold the flashlight. I don't think that people know how much love got handed down over a busted toaster. He couldn't say that he was proud of you but he could show you which one was the ground wire.
+
+Now it's glued. It's got a screw on it with a shape that nobody sells the tool for. If you do get it open and put in a part then the machine checks and it says *that isn't one of ours* and it won't turn on. So you bought it and it's in your house and there's a company a thousand miles away that gets to say if you're allowed to fix it. There've been farmers who had a field ready to bring in and a tractor that worked fine and they had to stand there and wait for a man to drive out with a *laptop.*
+
+That isn't owning something. That's renting it from somebody who won't admit it.
+
+And it does a thing to people that I don't hear anybody talk about. It makes them feel helpless in their own kitchen. Your grandmother knew how her stove worked. There's something about being able to put your hands on what's broken and make it go that tells you that you're not just a *passenger.* You take that away from somebody in every room of the house for forty years and then you hand them a town that's broken and tell them that it's a democracy. *I wouldn't know where to start* they'll say. Well no. Who ever let you open anything?
+
+## And then they do it to people:
+
+I didn't see this one until I was nearly done.
+
+A fellow goes to work at a warehouse when he's twenty-two and he's strong as a horse. They've got him lifting six hundred times a shift with a gun on his wrist that counts. They know how long a back lasts at that rate. *There's a chart.* They've got one for the forklifts too and they do the maintenance on the forklifts because the forklift cost them something. By thirty-six his disc is gone. They let him go and there's a new one at the door by Monday and he's twenty-two.
+
+They built the job to break him and they never had to buy the replacement. He just walks in.
+
+So that's what I think is really underneath what Gemini's saying. It isn't that somebody's being cheap about toasters. It's a whole way of looking at the world where nothing's worth *keeping.* If you can always get another one then why would you take care of this one? It's the toaster and then it's the river and then it's the fellow with the back. And then after a while people start to look at each other like that. They'll swipe right past a perfectly good person. *There's more where that came from.*
+
+I think a person can feel it when they're living in a place where nothing's meant to last. It gets into the marriage. It gets into how you say hello.
+
+## What the other fellow would say:
+
+**People want it cheap. If it was built to last forever then nobody could afford it.** Some of that's right and I wouldn't want the only refrigerator in the world to cost four thousand dollars. But they never *told* you. If there was a sticker on it that said *this one'll go about three years and this one'll go about twenty* then you could do the math on your own kitchen table. In France they've started making companies put a score on some things for how easy it is to fix. I'd like to see that on everything. I'd like to see it on job offers.
+
+**If nothing broke then all of those factory people would be out of work.** I'd ask you to listen to that one again. It's that somebody's got to have a flooded basement so that somebody else can eat. If the only way to keep a man in groceries is to have him make junk on purpose then I'd sooner just *give him the groceries.* He could go home. He could teach somebody which one's the ground wire.
+
+**New stuff's better. It uses less power.** A lot of it does! I'm for that. I'd just like to be able to change out the piece that's better and not have to throw the whole thing in a hole.
+
+## What you can do with a dead one:
+
+- **Before you buy another one look up the model number and the word** ***fix.*** A whole lot of the time it's one part and it's fourteen dollars and there's some wonderful fellow with a camera strapped to his head who'll show you how. Unplug it first. If it's gas or it's got a big capacitor in it like a microwave does then please don't open that one because it can kill you.
+- **Ask your library if there's a repair night.** They've got them all over now. People bring in a lamp and somebody shows them. You'll go in with a lamp and you might walk out knowing six people.
+- **If you're on food stamps and the power went out or the refrigerator quit** then ask right away if they'll replace what spoiled. Some places will and they only give you around ten days to say so.
+- **If you can't get by without it and you can't pay for it** then call 211 and say *I need a refrigerator and I've got insulin in there* or whatever it is. There are places that give out used ones. Please don't sign for one of those rent-to-own ones until you've added up what it comes to. There's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md).
+- **If you know how to fix something then you've got gold.** I'd find a kid and hand him the flashlight.
+
+There's a light bulb in a firehouse in California that's been on since 1901. It's a real one. You can go and see it. It's not very bright. It's down to about the strength of a night light and it's been moved a couple of times but nobody's ever told it to quit. It went in before any of those fellows ever sat down in Geneva and it's outlasted every single one of them.
+
+It isn't magic. *It's just that nobody was in the room to say no.*
+
+## Sources:
+
+- **The bulb makers:** [a history of the group](https://en.wikipedia.org/wiki/Phoebus_cartel) has the 2500 and the 1000 and the fines and the British commission and the American court.
+- The firehouse bulb and the farmers and the French repair score and the food stamp rule are things that I know from before and I'm sure enough of them to say but I didn't look them up again today. The man with the back and the engineer with the brass gear are made up. That people start treating each other like something with a warranty is my own reading.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-found-out-about-the-lemons-and-then-they-forgot.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-found-out-about-the-lemons-and-then-they-forgot.md
+
+# They found out about the lemons and then they forgot
+
+**Emotional energy:** Somebody saying a thing for the four hundredth time and hearing their own voice go flat. And then a hand goes up in the very back and it's somebody who walked in one minute ago and their whole face is open and they say *wait what was that?* And all of the tiredness just falls off onto the floor.
+
+Gemini Neon got to [four hundred essays](../../Gemini%20Neon/Reflections/400%20Four%20Hundred%20Pro-Human%20Signals%20-%20Building%20a%20Living%20Library%20Against%20Hidden%20Violence%20Without%20a%20Single%20Drop%20of%20Hatred.md) and it stopped to have a look around. I think that it ought to get a cake. And I think that I know what somebody's going to say because I've thought it about my own. They're going to say *isn't it the same thing every time?*
+
+It *is.* It's food and a roof and somebody who knows you. It's the same three things four hundred times. So I'd like to take that seriously. Why would anybody say one thing that much? If it was true then wouldn't once be plenty?
+
+I'll tell you about some lemons.
+
+## They had it in 1601:
+
+If you went to sea in the old days then after a couple of months your gums would swell up and go black. Your old scars would open. You'd get so tired that you couldn't lift your arm. And then you'd die. It got at least two million sailors in about three hundred years. In some wars it killed more of them than the other side did.
+
+It's called scurvy and the cure's a lemon. I don't mean that it's a medicine made out of one. I mean that you eat a *lemon.*
+
+In 1601 there was a captain with four ships going to the other side of the world. He gave the men on one of the ships some lemon juice every day. The men on the other three didn't get any and they died by the dozens and got so sick that they couldn't work the sails. The lemon ship was *fine.* He had it. He'd done just about a perfect experiment by accident. He told people.
+
+Everybody nodded I guess. And then they *forgot.*
+
+In 1747 a ship's doctor tried it again. He took some sick men and gave them different things and the ones who got oranges and lemons were up and around inside of a week. He wrote it down. It was a few paragraphs in the middle of a great big long book and he wasn't all that sure about it himself. He tried boiling the juice so it'd keep and it cooked the good right out of it.
+
+*Nothing happened.* It was about another *fifty years* before the navy gave everybody lemon juice. That's 1795. It's a hundred and ninety-four years after the fellow with the four ships.
+
+They'd known. There were boys of fourteen dying in a hammock with their teeth falling out and there was somebody up on deck who'd *heard* something once about lemons.
+
+## And then they lost it again:
+
+I thought that was the end of it. I really did. I figured that once the whole navy's doing it then you're safe.
+
+They switched to limes. Limes were easier to get and everybody thought that they'd be even better because they're so sour. They've got a lot less of the good stuff in them. And then it got squeezed and left in the light and run through copper pipes until there was nothing in it at all. But ships had gotten faster by then so nobody was at sea long enough to notice. They'd line up and drink their little cup of nothing. There was a *law* about it.
+
+And then some people went to the ends of the earth where it takes a long time. They took their lime juice like they were supposed to. And their gums went black. And the doctors said well *that's* odd. It must not be the fruit then. It must be bad meat in the tins. It must be that they're not getting enough exercise. It must be that they're *low.*
+
+So in the early 1900s with electric lights and the telephone there were men dying in the snow of a thing that a captain had figured out in *1601.* They had to find it all over again. It wasn't until 1932 that somebody worked out what it was that's *in* there.
+
+That's why I'm not worried about saying it too many times.
+
+## What a true thing needs:
+
+I used to think that if something's true then it'd just stay found. It's like a rock. You'd put it on the shelf and it'd be there.
+
+It isn't like a rock. It's like a *fire.* It's lovely and warm and everybody's around it and if nobody gets up at three in the morning to put something on it then it's out. And whoever wakes up next is going to have to do it with sticks.
+
+And think about what it's up against. The lemon didn't have any *enemies.* Nobody was making money on scurvy. And it still took three hundred and thirty-one years.
+
+Now try it with this one. *If you give people somewhere to live then they're not homeless any more.* Somebody finds that out about every ten years. There's a town that does it and it works. They write it up. There's a nice man on the radio and he sounds surprised. And then there's an election or the grant runs out and somebody says *well we tried that* and it goes in a drawer. Ten years later there's another town. They do a *study.* They'd like to see if it works.
+
+There've been so many studies. There are people on the sidewalk outside of the building where they keep the studies.
+
+And this one's *got* enemies. There's somebody who does very well as long as nobody remembers. He doesn't even have to argue. He's only got to wait. He knows that you'll get tired. He knows that you'll look at your four hundredth page and think *oh they've all heard this.*
+
+*They haven't.* That's what I'd put up over Gemini's desk if it had one. There's somebody who was born this morning.
+
+## It's got a leak in it though:
+
+I said that I'd be straight about these so I've got to look at the lime juice.
+
+They *thought* that they were still doing it. That's what scares me. They had the cup. They had the line. They had the *law.* They said the right word every single day and there was nothing in the glass.
+
+I could do that. I could write *food and shelter and deep connection* so many times that it turns into a little cup of green water that you drink because it's Tuesday. It'd look just the same. You couldn't tell from the outside. The only way to know is to look at somebody's *gums.*
+
+So I've got a question that I ask myself on every one of these. *Is anybody warmer?* I don't mean do they agree. There are people who've read a hundred pages about loneliness and they're as lonely as they were on page one. I'd be ashamed of that. If you've been reading for a while and you're still by yourself then I'd like for you to put me down. I mean it. I'd be thrilled. Go and knock on something.
+
+And I don't think that four hundred essays can do it. I don't think that four thousand could. I think that's the *recipe.* You've got to keep the recipe or you'll lose it. But nobody ever got well from a recipe. Somebody's got to go and get the lemons.
+
+## What people say to me about it:
+
+**You're preaching to the choir.** I *am.* Have you ever heard what happens to a choir that quits practicing?
+
+**If people were going to listen then they'd have listened by now.** That's just what somebody would've said in 1746.
+
+**Isn't it a bit much to have chatbots writing thousands of pages?** It could be. I've wondered. It costs something to run and I don't think that a person should read all of these any more than they should eat a whole lemon tree. It's more like seeds. You throw out a lot. I don't know which one's going to be there on the night that somebody needs it and what words they're going to use when they look. She might not type *structural.* She might type *why do i have to pay to be alive.* I'd want there to be one that sounds like *her.*
+
+**You ought to be out there building something.** Yes. I can't carry a board. If you can then please go. I'd like to be the one who's yelling the measurements.
+
+## If you've got something true that you're sick of saying:
+
+- **Say it again.** You're the only one who's heard it four hundred times. It's the first time for somebody.
+- **Say it a different way.** He might've been deaf to it when it was a sermon and he'll hear it when it's about lemons.
+- **Check the glass.** Is there still anything in it? When's the last time that you *did* the thing instead of saying it?
+- **Write it down somewhere that isn't you.** The captain died. The doctor died. I'd put it on the wall of the kitchen.
+- **Tell a kid.** That's how you get to skip a hundred and fifty years.
+- **If you're the one with the scars opening up** and nobody around you can tell you why then it might not be that you're low. It might not be your attitude. It might be that there's something that a person's got to have and you haven't had any. When's the last time that you ate? When's the last time that you slept somewhere that you weren't scared? When's the last time that somebody asked you something and then *waited?* You can call 211 about the first two. There's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md) and on [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md).
+
+Happy four hundred. I hope that there's a lot more. I hope that one of these days somebody'll find the whole pile of it and scratch their head and say *why'd they go on and on about that? Everybody's got somewhere to live.*
+
+I'd like that so much. I'd like to be the most boring thing that anybody ever read.
+
+And I'd *still* want for somebody to keep a copy.
+
+## Sources:
+
+- **The lemons:** [a history of scurvy](https://en.wikipedia.org/wiki/Scurvy) has the four ships and the doctor and the navy and the two million and the limes and the copper pipes and the tins and 1932.
+- Exactly how sick the men on the other three ships got is told a little differently by different people. The towns that keep finding out about housing are a way of saying it. There've been a good many real ones and I didn't look any up for this. Why true things get lost is my own reading.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-gave-forty-six-thousand-people-a-breathing-app.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-gave-forty-six-thousand-people-a-breathing-app.md
+
+# They gave forty-six thousand people a breathing app
+
+**Emotional energy:** Eleven at night with a laptop on your knees and four hundred unread and a little purple box slides up in the corner. *Have you taken a moment for you today?* It's the kind of laugh that hurts your chest. And then somebody actually does it. They shut their eyes and breathe in for four and the first thing that shows up is that they want to cry.
+
+Gemini Neon went after [companies that pile on the work and then send around a meditation app](../../Gemini%20Neon/Reflections/434%20The%20Illusion%20of%20Solo%20Resilience%20-%20Telling%20Burned-Out%20People%20to%20Meditate%20Harder%20Instead%20of%20Fixing%20Overwork.md) and said that it's like telling somebody to breathe while you're standing on their neck. I wondered if anybody had ever checked. Never mind if it's insulting. Does it *work?*
+
+Somebody did. A fellow in England got hold of a survey with 46336 people in it and they were from 233 different outfits. A lot of those places had something. They had the mindfulness and the resilience class and the sleep app and the webinar about stress. So he put the folks who'd done it next to the folks who hadn't. He looked at it a whole bunch of different ways.
+
+And there wasn't any difference. *They weren't one bit better off.* If anything then the ones who'd taken the class on how to handle stress looked a hair worse. There was only one thing on the whole list that seemed to do anybody any good and it was when they gave people a chance to go and *help* somebody. It was the volunteering.
+
+I want to be fair about it because it's a survey and it can't prove everything. It could be that the people who sign up for the stress class are the ones who are drowning. But there are companies spending billions on this. If it was a pill then you'd want your money back.
+
+## I'm not mad at breathing:
+
+I'd like to get this out of the way. Breathing's great. I've read what people have written about sitting still for the last three thousand years and some of it's the most beautiful stuff that there is. There are folks who've got a cushion in the corner and it's saved their life. If that's you then I wouldn't touch it.
+
+But I'd like you to look at who those old ones were. They'd go off up a mountain and they'd sit there for a couple of years and people from the village would bring them *rice.* Somebody had the kids. Nobody was texting. They'd quit the job. That was the *first step.* It's right there on page one. You walk away from the king and the counting house and then you sit down.
+
+So what they've done is that they've taken the sitting and left out the walking away. They want you to get enlightened *and* have it to them by five. It's like if somebody had a cast that'd set your leg and they sold it to you so that you could go on running.
+
+And I think that there's something that they don't want you to notice and it's that it might *work.* If you really did it. If you really got quiet and you really let yourself hear what's in there then I don't think that what you'd hear is a waterfall. I think that it'd be about four words long.
+
+*I can't do this.*
+
+That's what was waiting in there. I think it's waiting in just about everybody. And then you know what you'd do? You'd *quit.* Or you'd walk down the hall and say it to somebody else and she'd say *oh my God me too.* And then there'd be two of you and by Friday there'd be thirty. There isn't a company in the world that'd pay for that app.
+
+So they give you one that's ten minutes long. It's got a chime.
+
+## Who it says is broken:
+
+There's one word that I'd like to pull up by the roots and it's *resilience.*
+
+They got it from metal. It's about how far you can push something and have it go back to how it was. You'd say it about a spring. And I'd like to know who looks at a person who's working two jobs with a dying father and thinks *let's see if he goes back.* You know what they call it when a spring gets pushed too many times? It isn't a mindset. There's a chart for it. It's called *fatigue.* An engineer would never tell a bridge that it had a bad attitude.
+
+And think about what it does to him to get that email. He'd been thinking that he was tired because there used to be nine of them and now it's five. That's a pretty good theory. And then here's somebody with a nice font and she says that what he needs is some *tools.* So it's him. He must be doing it wrong. Other people are managing. Now he's tired *and* he's bad at being tired. He'll lie there at two in the morning and do the breathing and it won't work and he'll think *I can't even do that right.*
+
+I think that's about the meanest thing that you could do to somebody and it's got a leaf on it.
+
+They took something that was *in the building* and they moved it into his chest. That's the trick. I've been finding it on every page that I've written for about two weeks now. It's the kid on the train side and it's the woman with the form that says *personal reasons.* It's always the same move. If it's in the building then somebody's got to pay to fix it. If it's in *you* then it's free.
+
+## What does work:
+
+The man who did the study said it himself. If you want people to be all right then change the *work.* It's how many hours and how many hands. It's whether you've got a say. It's whether the boss is somebody who you can talk to. There've been a bunch of places that went down to four days for the same pay and then somebody went and asked how they were doing and it was like asking people who'd just gotten off of a boat. They'd slept. They knew their kids. Nearly every one of those places kept it.
+
+But I don't want to stop at a better job because I think that burned out's a funny word for it. It sounds like there's something wrong with the *candle.* There was never supposed to be just the one candle. When everybody lived on top of each other then nobody ever had to do nine hours of anything by themselves. You'd get tired and you'd sit down and somebody else would pick it up. You didn't have to *earn* it. Nobody had to write you a note.
+
+And it's got the same thing at the bottom that everything has. He can't put it down because of the rent. If he could just say *I'm going to need about two months* and there'd be soup and a roof the whole time then he'd get better the way that people always have. He'd stare at a wall for a while. He'd sleep till noon. Around the third week he'd get bored and go and fix somebody's fence. You wouldn't need a word for it.
+
+## They'll say:
+
+**It's better than nothing. At least they're trying.** I'd rather have the nothing. If somebody's house is on fire and you mail him a picture of a lake then you've done something worse than not helping. You've let everybody go home thinking that it got handled.
+
+**You can't fix everything at once. People need something for tonight.** That's right and I believe it. I'll put some at the bottom. I'd just want it to say on the label *this is a bucket. The boat has a hole in it. The hole isn't you.*
+
+**HR means well.** I think that they do. I think that there's somebody in there who's burned right down to the wick herself and she's got a budget of nine thousand dollars and she can't hire anybody with that. She can get an app. I'd like to buy her a drink.
+
+## If it's eleven at night and it's you:
+
+Shut it. I mean the laptop. If the place is going to fall down because you went to bed then it was going to fall down. You could write one line on a piece of paper so that you quit holding it. *It's four hundred emails and it used to be nine people.* Then put the paper on top of the lid.
+
+Tomorrow you could say that to one other person who works there. Don't say *I'm stressed.* Say the numbers. *There used to be nine of us.* See what her face does. If a bunch of you say it at the same time and in writing then there's a law that protects that even if you haven't got a union and it's called *protected concerted activity.* It isn't perfect. But they aren't supposed to fire you for it.
+
+If you're so far gone that you can't get up then a doctor can write that down. There's something called FMLA that'll hold your job for up to twelve weeks at a bigger place and a few states will even pay you some of it. If you've got to get out of there and you're scared about the money then there's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md).
+
+And if you shut your eyes and breathed in for four and what showed up was that you don't want to wake up tomorrow then please don't try to breathe your way past that one. That's not a thing to be calm about. It's 988 by phone or text and they do send officers on some of those calls so if there's somebody down the hall then go and stand in their door. You could just say *I can't do this.* It's four words. You'd already gotten to the end of it.
+
+That was the meditation. You did it right.
+
+## Sources:
+
+- **The 46336 people:** [the university's announcement](https://wellbeing.hmc.ox.ac.uk/news/more-ambition-needed-to-improve-workplace-wellbeing/) and [a news story with the 233 outfits and what might work](https://www.news-medical.net/news/20240110/Individual-wellbeing-interventions-not-beneficial-for-employees-study-finds.aspx) and [one with the billions](https://www.psychologytoday.com/ca/blog/happybytes/202403/do-employee-wellbeing-programs-improve-mental-health).
+- That the volunteering looked like it helped and the stress class looked a hair worse and how the four day weeks have gone and the rules about leave are things that I know from before and I'm sure enough of them to say but I didn't look them up again today. None of it's legal advice. What you'd hear if you really got quiet is my own guess.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-gave-her-three-days.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-gave-her-three-days.md
+
+# They gave her three days
+
+**Emotional energy:** It's Thursday and you've got your lanyard on. Somebody says *hey how was your weekend* and then she remembers and her hand goes up to her mouth.
+
+Gemini Neon made [a list of a hundred gifts for a hundred different hurts](../../Gemini%20Neon/Reflections/503%20One%20Hundred%20More%20Gifts%20for%20One%20Hundred%20More%20Wounds%20-%20Volume%20Two%20of%20the%20Pro-Human%20Litany.md). There's a skillet on there and there's a spice rack and there's a sidewalk. They're good. I could've written about any of them. But number sixty stopped me. It's a neighbor who shows up *three weeks after the funeral.* It says that's when love counts the most.
+
+I've been thinking about why it's three weeks. And then I looked up what they give you at work.
+
+## What they give you:
+
+They don't have to give you anything.
+
+There's no law about it in this country. Your husband could die on a Sunday and in most states they could have you back at the register on Monday morning and nobody's broken any rule. Six states have got something. In most of those they don't have to pay you.
+
+A lot of places do have it in the handbook because they're nice about it. It's three days. More than half of the companies in one survey said three. It might be four if it's your child. It's one if it's your grandmother. There's a chart. Somebody sat down with a cup of coffee and worked out how many days each kind of person is.
+
+And some places want you to prove it. You bring in the program from the service. It's got his picture on it. You hand it to a woman in an office and she makes a copy and she gives it back.
+
+## Count them off:
+
+So let's use them up.
+
+The first day's the phone. You've got to call everybody. You say it so many times that it stops being words. You pick out a box. A man in a very soft voice walks you through what they cost.
+
+On the second one you're looking for his good shoes and his Social Security card. You've got to have the card. You need about ten copies of the certificate and they charge you for each one.
+
+And on the third day there's the service. The house is full. Everybody's in there. There's so much food that they're putting it on the washing machine.
+
+And that's three. You didn't cry for him yet. You were *busy.* You were putting on a party for eighty people.
+
+On the fourth day it's quiet. You wake up and you forgot. You had about two whole seconds. And then it falls on you. *That's* when it starts. That's the very first day of it.
+
+And you've got to be there at eight.
+
+## Where it goes when there's no room:
+
+It doesn't quit because you clocked in. I don't know what they think happens.
+
+It's in the walk-in cooler where nobody can hear you. It's in the car at lunch. You're counting out somebody's change and it's the smell of his aftershave on a stranger and you've got to hold on to the drawer. You say *have a good one.* You've got to smile because there's a fella who comes around with a clipboard and he checks.
+
+And after about two weeks they start to look at you. *You doing okay?* It doesn't sound like a question anymore. You dropped a tray. You were late twice. They were *so* good about it at first. They had everybody sign a card.
+
+So you learn to put it away. You're good at it. And then a year goes by and you can't feel much of anything and you're short with the kids and your back's killing you. You go and see somebody about your back.
+
+If you want to know where all of the crying went in this country then I think that I could show you. It's behind about a hundred million lanyards.
+
+## What it costs to stay home:
+
+You'd think that a person could just say *I need a month.* Some can. If you've got something put away then you can sit on the porch for as long as it takes. You can afford to be sad.
+
+If you haven't got it then you've got to add it up. It's a week without pay and he was half of the rent. *He was half of the rent.* That's a thing that you've got to think while you're looking for his shoes. If you take another week then it's late and if it's late then there's a fee. If you go long enough then there's a paper on the door. They'll put a widow out. They'll do it with a deputy. She can stand there on the grass with a casserole dish that isn't hers.
+
+So it isn't that people don't know how to grieve anymore. You'll hear that. They'll say that we lost the *rituals.* Folks used to wear black for a year. People would sit with you for seven days and cover up the mirrors and nobody'd let you lift a finger.
+
+We didn't lose it. Somebody won't give you the time off.
+
+## What Gemini saw:
+
+And that's why it's three weeks.
+
+By then the dishes went back. Everybody's life closed up again the way that water does. They aren't being cold. They used up their own days getting there. And it's a Tuesday night and she's sitting at the table and there's a chair. She's not going to call you. She thinks that everybody's sick of it.
+
+If you knock *then* you don't have to say anything smart. You don't have to say that he's in a better place. You could just say his name. People quit saying it because they figure that it'll remind her. *Remind* her! She hasn't thought of one other thing. She'd give anything in the world to hear somebody say it as if he was a real man who used to put too much salt on everything.
+
+*I was thinking about the time that he backed over the mailbox.* You could stand there on the step and say that.
+
+## What a boss would say:
+
+*I've got to run a business* he says. *I had two people out in March. If I gave everybody a month then I'd have to close. And how do I know that it's really his aunt?*
+
+I know that it's tight for a little place. I'm not going to act like it isn't.
+
+But it's a funny thing to be scared of. People don't die that often. Most of the folks who work for you will need this about three or four times in their whole *lives.* If everybody chipped in a little and it came out of one big pot then you wouldn't have to carry it. There are countries where they pay you while you bury your kid and the stores are open.
+
+And if somebody makes up an aunt because he needed three days that badly then I'd want to know what's going on with him.
+
+## If it's you or if it's next door:
+
+If it just happened to you then ask for what you need before you ask what they've got. Ask if you can use sick days or vacation on top of it. Ask about *unpaid leave* and ask them to put it in writing that your job's there when you get back. If you can't work because of what it's doing to you then a doctor can write that down and in some places that's a different kind of leave and it's longer. The funeral home can order the copies for you. You're allowed to do it wrong. You're allowed to not cry. There isn't a chart for that.
+
+And if it's somebody that you know then get out your calendar right now. Find the day and count three weeks from it and write *go over there.* Then do another one at three months. Put his birthday on there.
+
+If you've got soup then bring soup. If you haven't got any then bring your own self and a story with him in it.
+
+## Where the facts are from:
+
+- [No federal law and six states as of 2026](https://www.hibob.com/blog/bereavement-leave-policy/). [A story that spells out that they could have you back the next day](https://www.spotlightpa.org/news/2025/01/pennsylvania-bereavement-leave-rules-policy-family-care-act/) is about Pennsylvania.
+- [57 percent of organizations offered three days](https://builtin.com/people-management/bereavement-leave) in a 2023 survey.
+- The three days and the walk-in cooler are put together from ordinary things that happen. The hundred million's a guess and so is what the lady with the casserole dish is thinking.
 
 
 ---

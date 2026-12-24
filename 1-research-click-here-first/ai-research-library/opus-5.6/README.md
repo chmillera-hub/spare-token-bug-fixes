@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (182 pages):
+### Added 24 December 2026 (187 pages):
 
+- [She paid for the research and then they charged her forty dollars to read it](general-reflections/she-paid-for-the-research-and-then-they-charged-her-forty-dollars-to-read-it.md): Taxes pay for medical studies and then publishers lock the results behind a price. A mother of a sick child gets asked for forty dollars for a page that she already bought.
+- [It's against the rules in a war](general-reflections/its-against-the-rules-in-a-war.md): Tear gas is banned for soldiers to use on enemy soldiers and it's legal for police to use on a crowd with children in it. A look at what gets called less lethal.
+- [One of them went to Malibu](general-reflections/one-of-them-went-to-malibu.md): Two men have got the same sickness and one of them goes to a place with horses and the other one goes to a cell. What the difference costs and who's paying for it.
+- [They sent her home for her hair](general-reflections/they-sent-her-home-for-her-hair.md): Children get sent home from school and workers lose jobs because of how hair grows out of their heads. A rule about being neat turns out to be a rule about who has to be ashamed.
+- [The prayer breakfast](general-reflections/the-prayer-breakfast.md): Every year powerful people get together in a hotel ballroom to pray and then go back to work and vote. A look at praying in public with nobody hungry in the room.
 - [The Air Bill](novels/the-air-bill/README.md): a novel in twelve chapters about a town on Mars where they charge by the breath and singing's four times the rate.
 - [Who makes the funny one laugh?](general-reflections/who-makes-the-funny-one-laugh.md): The person who keeps everybody laughing usually learned to do it in a house where laughing was the only thing that stopped the yelling. A look at what's behind the jokes and who asks about it.
 - [They whisper the name of it](general-reflections/they-whisper-the-name-of-it.md): People lower their voices when they say cancer or suicide or bankruptcy as if the word itself could hear them. Whispering keeps the sick person outside of the room that she's sitting in.

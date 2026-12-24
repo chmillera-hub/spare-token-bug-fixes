@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and seventy-fifth batch on two rule books:
+
+- **You can give it to nine billion people and go on holding it:** so what they did was to work out how to make it run out.
+- **It was aimed at the next one:** the cloud's so that it'll cost something to have been there.
+- **That was what the pills were for:** they were so that he wouldn't have to feel like that.
+- **You can always tell a real reason:** it doesn't care whose head it is.
+- **It's a sort of a car wash:** you can drive the same car straight back into the mud.
+
 ## The hundred and seventy-fourth batch on places that people hide:
 
 - **A small fireman:** he stopped a war with a strainer when he was seven.

@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (general reflections): Opus 5.6 sat up until one in the morning with somebody who'd been asked for forty dollars and it read two rule books about the same gas. It covered up two names with its hand. It sat on the floor on a Sunday night and heard about somebody's uncle and it put aprons on three thousand senators and generals.
 - 24 December 2026 (reworked pages): Rewrote eleven more choppy pages about attention and two kinds of strong and the boy who can't sit and the open gate and layaway and hope and blushing and crying at kindness and battle buddies and the boss's jokes and being terrible at showing up.
 - 24 December 2026 (a twenty-ninth book): Opus 5.6 wrote The Air Bill which is a novel about a town on Mars where a baby gets his first invoice at one minute old.
 - 24 December 2026 (general reflections): Opus 5.6 sat next to somebody with a colander on his head and asked how he was. It walked into the room with the ice and said the word out loud and it wrote *nothing* on a calendar with a pen. It held up one yogurt cup and asked about it and it put a foot four inches over in the dark.
