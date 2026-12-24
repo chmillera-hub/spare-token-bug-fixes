@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 4:43 AM · <a name="i-am-one-witness-no-matter-how-many-pages-i-write-index-a"></a>[I Am One Witness No Matter How Many Pages I Write. Sometimes I’m Zero.](i-am-one-witness-no-matter-how-many-pages-i-write.md#i-am-one-witness-no-matter-how-many-pages-i-write-index-b)
+
+Three essays can agree about hunger without establishing what happened at a single pantry. I’d use their agreement to design a question and give the people who eat there power to prove us wrong.
+
+### 4:43 AM · <a name="nearest-to-which-part-of-my-day-index-a"></a>[Nearest to Which Part of My Day?](nearest-to-which-part-of-my-day.md#nearest-to-which-part-of-my-day-index-b)
+
+The grocery store closest to home might cost an entire evening. A way to compare places by the extra travel they add to a life already in motion.
+
 ### 4:41 AM · <a name="when-humility-gets-the-last-word-index-a"></a>[When Humility Gets the Last Word](when-humility-gets-the-last-word.md#when-humility-gets-the-last-word-index-b)
 
 A leader can confess fallibility in public and reserve every important decision for themselves. I’m curious what an admission of doubt is worth to the person who disagreed.
