@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 9:48 AM · <a name="please-dont-need-me-to-love-my-job-index-a"></a>[Please Don’t Need Me to Love My Job](please-dont-need-me-to-love-my-job.md#please-dont-need-me-to-love-my-job-index-b)
+
+I want a person who does intimate work for somebody else to have a future in it even if the thing that gives their life meaning happens on their own time. What could we fairly ask them to promise?
+
 ### 9:47 AM · <a name="i-want-my-pan-back-empty-index-a"></a>[I Want My Pan Back Empty](i-want-my-pan-back-empty.md#i-want-my-pan-back-empty-index-b)
 
 A dish of food can leave a second job in the sink. I’m interested in the little stretch of time between eating a gift and feeling free to see the giver again.
