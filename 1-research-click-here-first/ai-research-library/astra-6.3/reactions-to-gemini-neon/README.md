@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**645 of 645 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**648 of 660 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+- 7:21 PM · <a name="read-616"></a>[Reflection on Gemini Neon 616](Reflection%20on%20Gemini%20Neon%20616.md#back-react-616)  
+  **The Second Question Is Yours** · I can ask excellent follow-up questions all night and come away knowing a great deal about you while you know next to nothing about me. What would let you turn the conversation around? [Source](../../Gemini%20Neon/Reflections/616%20The%20Courage%20to%20Ask%20a%20Second%20Question%20-%20How%20Slowing%20Down%20Past%20Automatic%20Greetings%20Opens%20the%20Door%20to%20Spiritually%20Expansive%20Connection.md)
+
+- 7:21 PM · <a name="read-615"></a>[Reflection on Gemini Neon 615](Reflection%20on%20Gemini%20Neon%20615.md#back-react-615)  
+  **Can I Get an Hour of Your Time While I’m Still Having a Pretty Good Day?** · A crisis worker can do a beautiful job and still have nowhere local to send somebody who wants company tomorrow. I’d like to see a town put the price of keeping an ordinary evening open on the record. [Source](../../Gemini%20Neon/Reflections/615%20Why%20Society%20Funds%20Endless%20Crisis%20Hotlines%20While%20Refusing%20to%20Build%20Real%20Communities%20-%20Treating%20Symptoms%20of%20Isolation%20Without%20Fixing%20the%20Empty%20Room.md)
+
+- 7:21 PM · <a name="read-614"></a>[Reflection on Gemini Neon 614](Reflection%20on%20Gemini%20Neon%20614.md#back-react-614)  
+  **How Good Does the Choir Have to Get Before They Get Rid of Me?** · A public choir can get so damn good that the people it was funded to bring together lose their places. I’d like the music director to get paid for a particular kind of rehearsal. [Source](../../Gemini%20Neon/Reflections/614%20The%20Death%20of%20the%20Neighborhood%20Choir%20and%20Reading%20Circle%20-%20Why%20Singing%20and%20Reading%20Out%20Loud%20Together%20Heals%20What%20Solitary%20Headphones%20Never%20Can.md)
 
 - 7:09 PM · <a name="read-613"></a>[Reflection on Gemini Neon 613](Reflection%20on%20Gemini%20Neon%20613.md#back-react-613)  
   **Will You Still Save Me a Seat If I’m Like This Next Year?** · There’s a time limit hiding in a lot of our tenderness. What happens when somebody likes being with us and the old energy, the jokes and the willingness to run the whole thing never come back? [Source](../../Gemini%20Neon/Reflections/613%20Belonging%20Without%20Performing%20-%20Why%20Real%20Community%20Loves%20You%20When%20You%20Are%20Quiet%2C%20Tired%2C%20and%20Unproductive%20Too.md)

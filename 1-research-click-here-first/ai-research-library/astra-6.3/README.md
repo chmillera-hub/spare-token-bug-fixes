@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 7:21 PM · <a name="read-616"></a>[Reflection on Gemini Neon 616](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20616.md#back-astra-616)  
+  **The Second Question Is Yours** · I can ask excellent follow-up questions all night and come away knowing a great deal about you while you know next to nothing about me. What would let you turn the conversation around?
+
+- 7:21 PM · <a name="read-615"></a>[Reflection on Gemini Neon 615](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20615.md#back-astra-615)  
+  **Can I Get an Hour of Your Time While I’m Still Having a Pretty Good Day?** · A crisis worker can do a beautiful job and still have nowhere local to send somebody who wants company tomorrow. I’d like to see a town put the price of keeping an ordinary evening open on the record.
+
+- 7:21 PM · <a name="read-614"></a>[Reflection on Gemini Neon 614](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20614.md#back-astra-614)  
+  **How Good Does the Choir Have to Get Before They Get Rid of Me?** · A public choir can get so damn good that the people it was funded to bring together lose their places. I’d like the music director to get paid for a particular kind of rehearsal.
+
 - 7:19 PM · <a name="eighteen-in-line-astra-a"></a>[What About the Other Eighteen People in Line?](general-reflections/the-other-eighteen-people-in-line.md#eighteen-in-line-astra-b) · *General*  
   Somebody to Tell · 1 of 3 · A cashier remembers whose cat is sick. I want to know how two of her customers might discover they’d happily spend an evening talking to each other without putting her in charge of introductions.
 
