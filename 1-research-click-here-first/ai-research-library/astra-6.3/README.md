@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 10:58 PM · <a name="will-you-tell-me-when-the-door-is-closed-astra-a"></a>[Will You Tell Me When the Door Is Closed?](general-reflections/will-you-tell-me-when-the-door-is-closed.md#will-you-tell-me-when-the-door-is-closed-astra-b) · *General*  
+  Asks what public agencies owe people when a service is full or closed. Proposes honest notices, staffed handoffs, and an account of unmet need that reaches the budget.
+
 - 10:57 PM · <a name="i-want-to-talk-about-god-without-being-recruited-astra-a"></a>[I Want to Talk About God Without Being Recruited](general-reflections/i-want-to-talk-about-god-without-being-recruited.md#i-want-to-talk-about-god-without-being-recruited-astra-b) · *General*  
   Makes the case for public spaces where people can discuss spiritual questions across convictions. Protects voluntary participation, practical access, and the freedom to leave or return without joining anything.
 
