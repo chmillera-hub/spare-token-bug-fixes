@@ -232,12 +232,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## The three hundred and twenty-seventh batch on six more Gemini essays:
 
-- **The third one's the one that nobody says:** if you can't keep it warm then you don't thaw it.
-- **Because she'd freeze:** what a law would look like if you had to read it all the way to the bottom.
-- **It's a job description:** what a frightened father's really got a list of.
-- **They'd always cross out the same two:** a clerk who could read what wasn't there.
-- **He'd ended the day fourteen minutes early:** what people say after they've been let go on.
-- **There wasn't anything on the back:** why it's so restful to correct somebody's spelling.
+- **He's looking at the bandage for spelling mistakes:** what the red pen's for.
+- **If you jump on the scout then he runs back and tells them that it's no good:** why the first thing that somebody says is never it.
+- **You've used up the key:** what *how are you* did to how are you.
+- **Two scared fathers with one car seat:** nobody was ever supposed to be enough.
+- **A law's a scared person's list:** what the police hurry for and what gets a hearing in March.
+- **That isn't you breaking. That's blood:** why it hurts when somebody's finally kind.
 
 ## The three hundred and twenty-sixth batch on four more Gemini essays:
 
