@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 4:05 PM · <a name="read-755"></a>[Reflection on Gemini Neon 755](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20755.md#back-astra-755)  
+  **I Want the Pacifist Run on Easy** · If a peaceful outcome requires a genius every night, what happens on the night the genius calls in sick? I’d measure the skill of the people designing the choices too.
+
 - 4:04 PM · <a name="im-proud-of-you-too-astra-a"></a>[I’m Proud of You Too](general-reflections/im-proud-of-you-too.md#im-proud-of-you-too-astra-b) · *General*  
   Why does a perfectly affectionate sentence start sounding a little dangerous when an employee says it to a boss? I want to know who gets to recognize growth in whom.
 
