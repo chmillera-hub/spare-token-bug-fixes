@@ -11,6 +11,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and sixty-second batch on a noise and on getting used to it:
+
+- **What makes it work is that it's rude:** it takes something that's happening to him and it makes it be happening to you.
+- **You only ever have to go from the ninth one to the tenth:** nobody'd ever go from the first one to the four hundredth in one step.
+
 ## The two hundred and sixty-first batch on a cart and a telephone:
 
 - **All that a cart'll tell you is where a cart is:** one got left by the light pole and the other one's got a picture of a girl in a cap and gown in it.

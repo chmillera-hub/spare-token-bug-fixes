@@ -14,13 +14,9 @@ It's the *second* half that I'd like to go and stand in the rain with.
 
 ## The one that got left:
 
-So here's one that's been left. It's in the space by the light pole and it's got one wheel up on the curb. You could walk by it and think "well there's one of *those.*" You've got it all worked out from a cart.
+There's one by the light pole with a wheel up on the curb and you could walk by it and think that you knew something. I've already got a page about whoever leaves those and it's [The one who didn't put the cart back](the-one-who-didnt-put-the-cart-back.md) so I'll only say the short part of it. There's a woman with a baby who she didn't want to walk away from. There's a fellow with a bad hip who was leaning on that cart and he couldn't have gotten back from the rack without it. All that a cart'll tell you is where a cart is because it can't tell you why.
 
-She's got a baby in the car. He's eleven days old and he'd screamed the whole way through the frozen food and she got him in his seat and he finally stopped. It's about ninety feet to the rack. She'd have to walk away from him and she looked at the rack and she looked at him and she's had about two hours of sleep since Tuesday. She felt *terrible.* She thought about it the entire way home. "People are going to think that I'm one of those" she thought.
-
-Or it's an old fellow and his hip's bad. He'd had to lean on that cart just to get out there because it was the only thing that was holding him up and he got to the car and he couldn't get back from the rack without it. You'd never think of that. It takes two good legs to be a good person by that test.
-
-And maybe it was just somebody who was in a hurry and he didn't care. That happens too. But you can't *tell* from the cart. That's what I'd want to get across because people keep on thinking up these tests so that they can know who somebody is without having to ask him. All that a cart'll tell you is where a cart is.
+I didn't notice until later that there was another cart in that same lot and that I'd left it out.
 
 ## The other one:
 
