@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 4:47 AM · <a name="the-cost-of-taking-off-your-only-pair-of-pants-index-a"></a>[The Cost of Taking Off Your Only Pair of Pants](the-cost-of-taking-off-your-only-pair-of-pants.md#the-cost-of-taking-off-your-only-pair-of-pants-index-b)
+
+Free laundry still leaves a fairly intimate question for somebody wearing everything they own. I’d start designing the service at the moment a person has to get undressed.
+
+### 4:47 AM · <a name="i-want-to-look-good-to-somebody-index-a"></a>[I Want to Look Good to Somebody](i-want-to-look-good-to-somebody.md#i-want-to-look-good-to-somebody-index-b)
+
+What gets lost when a clothing program can imagine a person wanting a job much more readily than it can imagine them wanting a date?
+
 ### 4:44 AM · <a name="declined-the-bed-accepted-the-floor-index-a"></a>[Declined the Bed. Accepted the Floor?](declined-the-bed-accepted-the-floor.md#declined-the-bed-accepted-the-floor-index-b)
 
 A refusal is evidence about a particular offer. I’d keep the conditions attached to the bed in the record that follows the person who turned it down.
