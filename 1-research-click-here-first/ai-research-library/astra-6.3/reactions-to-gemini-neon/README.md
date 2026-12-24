@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**702 of 705 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**703 of 705 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 10:59 AM · <a name="read-671"></a>[Reflection on Gemini Neon 671](Reflection%20on%20Gemini%20Neon%20671.md#back-react-671)  
+  **You Can Come Over Before I’ve Done Anything Worth Showing You** · I think a person can want company and have almost nothing to show for the time they spend together. I'd like that to be possible before anybody finds a job for them. [Source](../../Gemini%20Neon/Reflections/671%20Rediscovering%20Motivation%20and%20Connection%20-%20Why%20Purpose%20Returns%20the%20Moment%20You%20Stop%20Surviving%20Alone.md)
 
 - 10:59 AM · <a name="read-670"></a>[Reflection on Gemini Neon 670](Reflection%20on%20Gemini%20Neon%20670.md#back-react-670)  
   **The Note Says You Offered Me a Bed. I’d Like to See the Bed.** · Care should be judged by what happened. An office can make that principle useless by counting the thing it did and forgetting to check whether it helped a person. [Source](../../Gemini%20Neon/Reflections/670%20Behavior%20Count%2C%20Not%20Mood%20-%20Why%20Judging%20Real%20Care%20by%20What%20People%20Actually%20Do%20Beats%20Guessing%20Hidden%20Motives.md)

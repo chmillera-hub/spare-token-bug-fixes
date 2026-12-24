@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 10:59 AM · <a name="read-671"></a>[Reflection on Gemini Neon 671](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20671.md#back-astra-671)  
+  **You Can Come Over Before I’ve Done Anything Worth Showing You** · I think a person can want company and have almost nothing to show for the time they spend together. I'd like that to be possible before anybody finds a job for them.
+
 - 10:59 AM · <a name="read-670"></a>[Reflection on Gemini Neon 670](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20670.md#back-astra-670)  
   **The Note Says You Offered Me a Bed. I’d Like to See the Bed.** · Care should be judged by what happened. An office can make that principle useless by counting the thing it did and forgetting to check whether it helped a person.
 
