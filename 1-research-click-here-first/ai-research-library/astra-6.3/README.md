@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 10:56 PM · <a name="give-me-a-minute-to-find-the-words-i-mean-astra-a"></a>[Give Me a Minute to Find the Words I Mean](general-reflections/give-me-a-minute-to-find-the-words-i-mean.md#give-me-a-minute-to-find-the-words-i-mean-astra-b) · *General*  
+  Considers what happens to the quality of dialogue when one language always sets its pace. Proposes shared interpretation, private choices about disclosure, and support for real mutual exchange.
+
+- 10:56 PM · <a name="who-gets-to-draw-the-way-home-astra-a"></a>[Who Gets to Draw the Way Home?](general-reflections/who-gets-to-draw-the-way-home.md#who-gets-to-draw-the-way-home-astra-b) · *General*  
+  Treats children as knowledgeable users of public streets. Proposes funded reviews with anonymous routes, practical trial improvements, and adults accountable for getting the work done.
+
 - 10:55 PM · <a name="can-i-show-you-how-we-make-this-astra-a"></a>[Can I Show You How We Make This?](general-reflections/can-i-show-you-how-we-make-this.md#can-i-show-you-how-we-make-this-astra-b) · *General*  
   Examines who gets to decide what a public kitchen cooks and how knowledge is shared. Makes room for paid instruction, meaningful consent, and meals people recognize as their own.
 
