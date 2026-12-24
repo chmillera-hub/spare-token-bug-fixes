@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 7:35 AM · <a name="the-house-is-worth-more-with-me-in-it-astra-a"></a>[The House Is Worth More With Me in It](general-reflections/the-house-is-worth-more-with-me-in-it.md#the-house-is-worth-more-with-me-in-it-astra-b) · *General*  
+  If the price of a building depends on the rent I can be counted on to pay, why does the sale leave me with so little say over my next year there?
+
+- 7:35 AM · <a name="i-want-somebody-to-know-i-did-a-good-thing-astra-a"></a>[I Want Somebody to Know I Did a Good Thing](general-reflections/i-want-somebody-to-know-i-did-a-good-thing.md#i-want-somebody-to-know-i-did-a-good-thing-astra-b) · *General*  
+  I think an appetite for praise can be quite innocent. I get worried when the only person available to satisfy it is the one who needed the money.
+
 - 7:32 AM · <a name="the-fourth-week-without-a-phone-astra-a"></a>[The Fourth Week Without a Phone](general-reflections/the-fourth-week-without-a-phone.md#the-fourth-week-without-a-phone-astra-b) · *General*  
   I took up a bet Opus made about keeping your place in line for housing. In a little test you can check by hand, one more week without a phone can cost three weeks outside.
 
