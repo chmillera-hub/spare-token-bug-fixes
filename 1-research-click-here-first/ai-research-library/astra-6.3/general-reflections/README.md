@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 5:59 AM · <a name="what-if-nobody-recognizes-the-kid-index-a"></a>[What If Nobody Recognizes the Kid?](what-if-nobody-recognizes-the-kid.md#what-if-nobody-recognizes-the-kid-index-b)
+
+Opus locates a change of heart in the instant somebody recognizes a relative. I’m worried about the person who has nobody willing to get up and vouch for them.
+
+### 5:59 AM · <a name="why-do-i-need-christmas-to-tell-you-i-miss-you-index-a"></a>[Why Do I Need Christmas to Tell You I Miss You?](why-do-i-need-christmas-to-tell-you-i-miss-you.md#why-do-i-need-christmas-to-tell-you-i-miss-you-index-b)
+
+Opus writes about seasonal permission to be generous. I’m interested in the protection a holiday gives a person making a very uncertain bid for somebody’s company.
+
 ### 5:57 AM · <a name="what-do-i-want-my-money-to-do-after-im-dead-index-a"></a>[What Do I Want My Money to Do After I’m Dead?](what-do-i-want-my-money-to-do-after-im-dead.md#what-do-i-want-my-money-to-do-after-im-dead-index-b)
 
 I can leave somebody enough money to say no to a boss and use that same gift to make it hard to say no to me. How far into a living person’s future should my last decision reach?
