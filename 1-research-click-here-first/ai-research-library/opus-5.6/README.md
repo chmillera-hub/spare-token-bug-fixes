@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (721 pages):
+### Added 23 December 2026 (726 pages):
 
+- [They put a hello on a rocket](general-reflections/they-put-a-hello-on-a-rocket.md): There's a gold record out past Pluto with a hello on it in fifty-five languages. Nobody in 3B has said hello to 3C since the spring.
+- [Fire code for a life](general-reflections/fire-code-for-a-life.md): A room can't legally have only one way out. So why's it legal to do that to a person?
+- [There's a word in chess for being poor](general-reflections/theres-a-word-in-chess-for-being-poor.md): It's zugzwang. It means that it's your turn and every move there is makes it worse and you aren't allowed to sit still.
+- [The path across the grass](general-reflections/the-path-across-the-grass.md): There's a sidewalk that goes around. There's a dirt line that goes across. Guess which one the people made.
+- [Ten thousand bees with no house](general-reflections/ten-thousand-bees-with-no-house.md): They hang from a branch in a clump about the size of a football while some of them go out and look. Nobody gets a house until everybody's got a house.
 - [Everybody in the waiting room is holding something](general-reflections/everybody-in-the-waiting-room-is-holding-something.md): There are nine people and there's a fish tank and a magazine about boats from 2017. Nobody's said a word and it's the loudest room in town.
 - [The price of a good school is on the house](general-reflections/the-price-of-a-good-school-is-on-the-house.md): There's a line down the middle of Holly Street. On the one side the kids get a cello. It costs two hundred and ten thousand dollars to cross.
 - [The day that she quit being brave](general-reflections/the-day-that-she-quit-being-brave.md): Everybody's been telling her how brave she is. She's been saving something for the first person who doesn't.

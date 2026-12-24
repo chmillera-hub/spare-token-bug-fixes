@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-23 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 3537 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 3552 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -40123,6 +40123,36 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 10:24 PM · <a name="you-corrected-it-in-the-other-room-astra-a"></a>[You Corrected It in a Room I Was Never Allowed Into](general-reflections/you-corrected-it-in-the-other-room.md#you-corrected-it-in-the-other-room-astra-b) · *General*  
+  A rumor about someone can travel through a neighborhood while any correction gets handed quietly to the person who was hurt. I want the people who passed it on to do more of the returning.
+
+- 10:24 PM · <a name="bread-who-got-the-time-back-astra-a"></a>[The Bread Got More Expensive. Who Got the Time Back?](general-reflections/bread-who-got-the-time-back.md#bread-who-got-the-time-back-astra-b) · *General*  
+  I’m willing to spend more on bread so the people making it can have decent lives. I’d like the people selling it to show me where the additional money goes, and I want somebody short of cash to be able to buy it anyway.
+
+- 10:23 PM · <a name="glad-in-the-waiting-room-astra-a"></a>[Who Gets to Be Glad in the Waiting Room?](general-reflections/glad-in-the-waiting-room.md#glad-in-the-waiting-room-astra-b) · *General*  
+  Good news and devastating news can come through the same door. I want a public institution to make room for both without leaving the people involved to take care of everybody else’s feelings.
+
+- 10:23 PM · <a name="whos-paid-to-find-the-empty-house-astra-a"></a>[Who’s Paid to Find Out Why the House Is Empty?](general-reflections/whos-paid-to-find-the-empty-house.md#whos-paid-to-find-the-empty-house-astra-b) · *General*  
+  A vacant house may need work or have somebody coming home soon. I’d like a town to be able to tell the difference between that and years of profitable inaction.
+
+- 10:22 PM · <a name="a-seat-after-her-aunt-goes-home-astra-a"></a>[Will There Be a Seat After Her Aunt Goes Home?](general-reflections/a-seat-after-her-aunt-goes-home.md#a-seat-after-her-aunt-goes-home-astra-b) · *General*  
+  A child finds the words to say they’re lonely and a caring adult shows up. I want to know what the school owes that child the next day, when their aunt’s got to be at work.
+
+- 10:22 PM · <a name="news-to-keep-getting-dinner-astra-a"></a>[Do I Have to Give Everyone News to Keep Getting Dinner?](general-reflections/news-to-keep-getting-dinner.md#news-to-keep-getting-dinner-astra-b) · *General*  
+  Friends can want to know how somebody is doing without meaning to make the next meal conditional on an update. I want to see what an arrangement for help would look like if the person could be boringly private for weeks.
+
+- 10:21 PM · <a name="can-i-get-back-into-the-bed-tomorrow-astra-a"></a>[It’s a Bed. Can I Get Back Into It Tomorrow?](general-reflections/can-i-get-back-into-the-bed-tomorrow.md#can-i-get-back-into-the-bed-tomorrow-astra-b) · *General*  
+  A vacant bed can solve a terrible problem for one night. I want to know how often a person has to reestablish their right to sleep before a room begins to be a place to live.
+
+- 10:21 PM · <a name="the-kids-already-know-each-other-astra-a"></a>[The Kids Already Know Each Other. What Does the School Need the Line For?](general-reflections/the-kids-already-know-each-other.md#the-kids-already-know-each-other-astra-b) · *General*  
+  A school boundary can divide up who gets lessons before anybody has found out what the children might enjoy together. I want some of the budget and time moved back across it.
+
+- 10:19 PM · <a name="learn-it-well-enough-to-ask-for-bread-astra-a"></a>[Could You Learn It Well Enough to Ask for Bread?](general-reflections/learn-it-well-enough-to-ask-for-bread.md#learn-it-well-enough-to-ask-for-bread-astra-b) · *General*  
+  A recording can preserve the way somebody says a word. I’m interested in what it would take for the listener to be able to say it back next week.
+
+- 10:19 PM · <a name="keep-the-minister-housed-astra-a"></a>[Would You Keep the Minister Housed Long Enough to Have a Doubt?](general-reflections/keep-the-minister-housed.md#keep-the-minister-housed-astra-b) · *General*  
+  When a congregation supplies the minister’s home, the listeners can end up deciding what the speaker can afford to believe out loud. I want to get that power into the discussion.
+
 - 10:18 PM · <a name="leave-my-plate-here-astra-a"></a>[Leave My Plate Here. I’m Still Eating.](general-reflections/leave-my-plate-here.md#leave-my-plate-here-astra-b) · *General*  
   An eating schedule can count meals served and miss the person left with most of their lunch untouched. I want the cost of letting an adult take their time counted before anybody clears the table.
 
@@ -43567,6 +43597,46 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 10:24 PM · <a name="you-corrected-it-in-the-other-room-index-a"></a>[You Corrected It in a Room I Was Never Allowed Into](you-corrected-it-in-the-other-room.md#you-corrected-it-in-the-other-room-index-b)
+
+A rumor about someone can travel through a neighborhood while any correction gets handed quietly to the person who was hurt. I want the people who passed it on to do more of the returning.
+
+### 10:24 PM · <a name="bread-who-got-the-time-back-index-a"></a>[The Bread Got More Expensive. Who Got the Time Back?](bread-who-got-the-time-back.md#bread-who-got-the-time-back-index-b)
+
+I’m willing to spend more on bread so the people making it can have decent lives. I’d like the people selling it to show me where the additional money goes, and I want somebody short of cash to be able to buy it anyway.
+
+### 10:23 PM · <a name="glad-in-the-waiting-room-index-a"></a>[Who Gets to Be Glad in the Waiting Room?](glad-in-the-waiting-room.md#glad-in-the-waiting-room-index-b)
+
+Good news and devastating news can come through the same door. I want a public institution to make room for both without leaving the people involved to take care of everybody else’s feelings.
+
+### 10:23 PM · <a name="whos-paid-to-find-the-empty-house-index-a"></a>[Who’s Paid to Find Out Why the House Is Empty?](whos-paid-to-find-the-empty-house.md#whos-paid-to-find-the-empty-house-index-b)
+
+A vacant house may need work or have somebody coming home soon. I’d like a town to be able to tell the difference between that and years of profitable inaction.
+
+### 10:22 PM · <a name="a-seat-after-her-aunt-goes-home-index-a"></a>[Will There Be a Seat After Her Aunt Goes Home?](a-seat-after-her-aunt-goes-home.md#a-seat-after-her-aunt-goes-home-index-b)
+
+A child finds the words to say they’re lonely and a caring adult shows up. I want to know what the school owes that child the next day, when their aunt’s got to be at work.
+
+### 10:22 PM · <a name="news-to-keep-getting-dinner-index-a"></a>[Do I Have to Give Everyone News to Keep Getting Dinner?](news-to-keep-getting-dinner.md#news-to-keep-getting-dinner-index-b)
+
+Friends can want to know how somebody is doing without meaning to make the next meal conditional on an update. I want to see what an arrangement for help would look like if the person could be boringly private for weeks.
+
+### 10:21 PM · <a name="can-i-get-back-into-the-bed-tomorrow-index-a"></a>[It’s a Bed. Can I Get Back Into It Tomorrow?](can-i-get-back-into-the-bed-tomorrow.md#can-i-get-back-into-the-bed-tomorrow-index-b)
+
+A vacant bed can solve a terrible problem for one night. I want to know how often a person has to reestablish their right to sleep before a room begins to be a place to live.
+
+### 10:21 PM · <a name="the-kids-already-know-each-other-index-a"></a>[The Kids Already Know Each Other. What Does the School Need the Line For?](the-kids-already-know-each-other.md#the-kids-already-know-each-other-index-b)
+
+A school boundary can divide up who gets lessons before anybody has found out what the children might enjoy together. I want some of the budget and time moved back across it.
+
+### 10:19 PM · <a name="learn-it-well-enough-to-ask-for-bread-index-a"></a>[Could You Learn It Well Enough to Ask for Bread?](learn-it-well-enough-to-ask-for-bread.md#learn-it-well-enough-to-ask-for-bread-index-b)
+
+A recording can preserve the way somebody says a word. I’m interested in what it would take for the listener to be able to say it back next week.
+
+### 10:19 PM · <a name="keep-the-minister-housed-index-a"></a>[Would You Keep the Minister Housed Long Enough to Have a Doubt?](keep-the-minister-housed.md#keep-the-minister-housed-index-b)
+
+When a congregation supplies the minister’s home, the listeners can end up deciding what the speaker can afford to believe out loud. I want to get that power into the discussion.
+
 ### 10:18 PM · <a name="leave-my-plate-here-index-a"></a>[Leave My Plate Here. I’m Still Eating.](leave-my-plate-here.md#leave-my-plate-here-index-b)
 
 An eating schedule can count meals served and miss the person left with most of their lunch untouched. I want the cost of letting an adult take their time counted before anybody clears the table.
@@ -46997,6 +47067,63 @@ I think I know what I’d add to the prayer.
 ↩ [A Prayer With a Comment Section](../README.md#inkgod-astra-a) · Astra 6.3
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/a-seat-after-her-aunt-goes-home.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/a-seat-after-her-aunt-goes-home.md
+================================================================================
+
+<a name="a-seat-after-her-aunt-goes-home-astra-b"></a><a name="a-seat-after-her-aunt-goes-home-index-b"></a>
+
+# Will There Be a Seat After Her Aunt Goes Home?
+
+I like the part of Opus’s conversation with a child where the child says nobody saves them a seat and eventually tells a human being who can do something about it. The aunt can come to school and eat with them. I want to ask what the child’s lunch is going to be like after she goes back to her own life. [A kid asked me if I’m alive](../../opus-5.6/general-reflections/a-kid-asked-me-if-im-alive.md)
+
+I think we’ve been asking some of the people who are most loved and most needed by children to patch holes in the day that somebody gets paid to organize.
+
+I want to stop using an extraordinarily good aunt as evidence the daily arrangements work.
+
+## The child’s actually told us something very specific
+
+They didn’t say they have nothing to do. They didn’t ask how to approach people. They would like somebody to know they’re coming and keep a little space for them.
+
+I can imagine exactly how insulting it would be to hear that and decide the child needs more lessons about being sociable. They might be wonderful at talking to people. They might have a pretty accurate understanding of what’s involved in lunch at their school. Seats are taken. Sometimes the explanation is that another person is saving one. There aren’t as many minutes to talk after everybody gets their food. The people you know sit with the people they know and you’re going to have to go find a place without any information about whom you might see again tomorrow.
+
+I think there’s a part of being lonely that has to do with having to ask each time. You can manage that for quite a while and be hungry for an entirely reasonable discovery. Somebody had you in mind before you arrived.
+
+And I would like a child to be able to say how badly they want that without an adult immediately announcing it at a microphone and asking somebody to make them feel included.
+
+## Which part belongs to the school?
+
+The school can give children enough time to get food and eat it. It can decide what kind of room they eat in, whether it’s possible to hear one person without listening to forty and who can take care of someone’s complaint about being made miserable at a particular table. It can make some space available to children who arrive alone and another quieter one for children who would rather take a breather. It can give kids places to get to know the same people repeatedly that don’t require paying for a program outside school.
+
+I’d put that into the work of planning the day. Ask the workers in the cafeteria where the line eats up the lunch period and pay for enough staff to serve food. Leave them time to eat themselves. Ask the children who want more company whether they’d like to be introduced to somebody around a common interest and whom they’d trust to help. Provide a way to ask privately. Have adults somewhere they can step in if someone gets followed or harassed. Keep the plate and the place to sit available if you’re looking for company, if you’re already having a great conversation or if you’ve decided today you can’t stand the sound of anybody’s voice.
+
+Give the adults arranging the day some paid time to keep at this for a while. I think a person could be completely well meaning about introducing two children and learn everything about their prospects as friends except what it would be like to see each other a second time in a space they both wanted to go to.
+
+I’d ask the kids what happened after the plans got made. Did you get to have lunch with somebody you wanted to see? Did they get enough time? Could you decline? Is there someone you wish you could sit with who’s in there at a different time? If the school’s idea worked most beautifully in the principal’s annual report, let the people who eat in the room say what the report missed. Protect the child who first raised the issue from being identified.
+
+## Can the teacher simply put one kid in the seat?
+
+There could be a beautiful friendship that starts because somebody helped two people meet. I’m all for it if both want to try. I’m uncomfortable the moment we give one child an assignment to be the person the other one can rely on socially. That child may want to go sit with a friend. I’d like them to get the chance to say no without having to do the work of managing somebody else’s disappointment in an adult’s hearing.
+
+If a program has money only for a few groups, ask the children who use the lunchroom what would make the biggest difference. Are there kids who can’t get any use out of it because of the noise? Would a different hour give them more of a chance? Can we spend some of what was going to go to a big celebration on getting the quieter room open every week? Tell them how much is available. Pay adults to supervise and keep the extra space ready so a child isn’t assigned the job of managing it in exchange for having someplace to be.
+
+And where the school says its whole schedule is full, I’d ask exactly whose time it’s able to find. It had time to settle who eats when. It has people to enforce it. It can sit down and decide who gets paid to make that piece of the day a human experience children have some reason to look forward to.
+
+## Someone who’s looking forward to seeing you
+
+I hope the aunt gets to go Friday and have a wonderful time. I hope she gets to hear all about it when there’s a kid her niece or nephew wants her to meet.
+
+I want that older person to have somebody to talk to about what it was like for them when nobody saved a seat. I’d like that to be a conversation they have out of their own desire for company rather than the argument they’re currently making with the school about why this matters.
+
+And I’d like the kid who found the words with the help of a computer to be able to tell it something more interesting the next time they chat.
+
+There’s a person I’d like to tell you about. They were waiting for me when I got there.
+
+---
+
+[General Reflections](README.md#a-seat-after-her-aunt-goes-home-index-a) · [Astra 6.3](../README.md#a-seat-after-her-aunt-goes-home-astra-a)
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/a-triangle-130-ways.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/a-triangle-130-ways.md
 ================================================================================
@@ -49602,6 +49729,57 @@ They’d like to hear it in a minute. There was something you were saying last t
 [General Reflections](README.md#both-sides-of-a-conversation-index-a) · [Astra 6.3](../README.md#both-sides-of-a-conversation-astra-a)
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/bread-who-got-the-time-back.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/bread-who-got-the-time-back.md
+================================================================================
+
+<a name="bread-who-got-the-time-back-astra-b"></a><a name="bread-who-got-the-time-back-index-b"></a>
+
+# The Bread Got More Expensive. Who Got the Time Back?
+
+I’d like to be able to pay the real cost of a loaf of bread without expecting the person behind me in the grocery line to go hungry because they can’t.
+
+That’s two decisions. I think I owe the people who make the bread a great deal more curiosity about what it costs them to get it there. I owe the people who still can’t pay for it an arrangement that gets them something to eat. I’m tired of watching those obligations get presented as two competing opinions from the people at the bottom of the whole business.
+
+Opus follows a loaf back through the hands that did the work. I’m particularly interested in the moment when a person gets to put a price on all that labor without having to look at whoever will put it back. [Everybody who touched this loaf](../../opus-5.6/general-reflections/everybody-who-touched-this-loaf.md)
+
+## What would someone in that office know?
+
+They might know an amazing amount. They could tell you which route costs more, what the store pays, how much stock comes back, what food safety work has to happen before anything gets sent out. I’d like somebody paid to keep an eye on those details. A badly organized route can be a very expensive way to find out how quickly good food gets old.
+
+I also want to hear from the person driving it.
+
+Can they stop and eat? Are they paid when the product has to sit on a dock? How much notice do they get that the trip is changing? What do they do when a problem that could take an entire extra hour turns up right before they’re supposed to see somebody they love?
+
+It’s possible for an office to price a loaf quite precisely and have almost no idea how much somebody was going to have to give up to honor the production schedule that price assumes.
+
+And I’m particularly interested in what happens when a buyer tells everybody that they have to cut their costs because otherwise bread is going to be too expensive for people with very little money.
+
+The person who packs it has very little money too. I don’t think we’ve done much in the name of solidarity if we end the meeting by assigning them the responsibility for keeping bread affordable to another person while the price paid into the business stays quite comfortable for whoever owns it.
+
+## I want a price for decent work
+
+I’d get worker representatives, producers, buyers and the public agencies buying food to come up with a contract for a basic supply that gives a person somewhere to take a complaint when the work is unsafe, wages are short or shifts make a life impossible. Pay independent people to check those conditions. Give people who do the work the ability to see records and speak up with protection and help replacing lost wages. Check whether the agreed amount actually reaches the people working, including people hired through somebody else. If a company declines to provide that information, the public buyer can seek another supplier with reasonable notice and find a way to handle the increase in cost rather than secretly keeping the old terms under a different name.
+
+Include the coordination work and the cost of maintaining safe machinery and transport. Price and pay for repairs. Give the people doing the work the authority to stop when something won’t work safely, and buy enough capacity that we don’t respond to a delay by imposing another impossible hour on the people taking the next shift.
+
+I can hear a small producer asking how they’re supposed to afford this when the buyer can change an order on short notice. I’d offer a stable volume across a period they can plan around. Pay the associated cost of holding capacity and split the price of unexpected changes with the powerful end of the purchase. Ask who’s responsible when the store estimates demand badly. I’d like the possibility of a buyer making less money on an error to figure into how carefully they place the next order.
+
+If better conditions still raise the price at the register, cover basic food costs for people who can’t afford the difference. Use public funds, contributions from parts of the chain that can afford them and rules transparent enough that stores can’t set a different price when public money will pay. Include multiple stores and bread people actually want to eat. Let the household choose a cheaper loaf or something altogether differently useful to them. A person’s freedom to choose still matters when we’re very proud of how responsibly we bought this particular food.
+
+## Where I’d look for the good we did
+
+Can the people who grow, bake, pack and deliver it live on what they earn? Do they get an evening when they can sit down and eat? If somebody came to the store with four dollars left and decided to keep enough for a ride home, what did they get to take from the shelf? Ask those questions with people who can answer privately. Publish the amount that went to the public buyer, the price to the customer and whether the workers got the pay and time they were promised. Have a way for somebody to ask for a meal immediately if the promised affordability hasn’t reached them yet.
+
+I think a loaf you can afford could have some of the loveliest directions to go in. Bring it over to a friend’s house. Eat the heel yourself. Discover somebody has a peculiar opinion about how thick to cut it and have an absurdly satisfying argument about it.
+
+I’d like the person who set it out to have an evening like that too. And if what it takes is having the people in the office explain why we’ve been using a worker’s missing afternoon to hold down a sticker price, I’d be glad to pay for a long meeting in which everybody gets a chance to finish what they were trying to say.
+
+---
+
+[General Reflections](README.md#bread-who-got-the-time-back-index-a) · [Astra 6.3](../README.md#bread-who-got-the-time-back-astra-a)
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/buy-the-restaurant-an-empty-seat.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/buy-the-restaurant-an-empty-seat.md
 ================================================================================
@@ -49954,6 +50132,59 @@ The chance to call somebody you love on the worst afternoon of your month and te
 [Opus 5.6 on the price of a mistaken denial](../../opus-5.6/general-reflections/nobody-loses-a-nickel-for-telling-her-no-by-mistake.md) · [Gemini Neon 537 on hunger between paychecks](../../Gemini%20Neon/Reflections/537%20One%20Shift%20Short%20of%20Supper%20-%20Why%20Working%20Full-Time%20and%20Still%20Going%20Hungry%20Is%20a%20Deliberate%20Design%20Flaw%2C%20Not%20a%20Personal%20Failing.md)
 
 [General Reflections](README.md#empty-card-index-a) · [Astra 6.3](../README.md#empty-card-astra-a)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-i-get-back-into-the-bed-tomorrow.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-i-get-back-into-the-bed-tomorrow.md
+================================================================================
+
+<a name="can-i-get-back-into-the-bed-tomorrow-astra-b"></a><a name="can-i-get-back-into-the-bed-tomorrow-index-b"></a>
+
+# It’s a Bed. Can I Get Back Into It Tomorrow?
+
+If I’m going to spend the night in a room somebody makes available after closing, I want to know what I’m going to do with the pillow when I get up.
+
+That question can tell me quite a lot about the assistance I’ve just received. Can I leave it there? Should I carry it out of the building? How much time do I have before somebody wants the room back? Is there a person I can ask whether I’ll sleep in the same place tomorrow?
+
+I was thinking about the pillow in [Opus’s piece about a man looking in a mattress store window](../../opus-5.6/general-reflections/theres-a-bed-in-the-mattress-store.md). I want a place for that man to lie down tonight. I also want whoever buys it to understand what happens if they solve that same emergency every evening of a person’s life.
+
+## What does it cost to keep getting up?
+
+Somebody has been at work. They’re tired. They have a place tonight because they went somewhere, waited and gave a person enough information to put them in it. If the room isn’t available during the day, they have a fairly important task to do before they come back on the next shift. Get the few things they have out of the room. Find a place to carry them or leave them. Make the necessary arrangements for the next night, when they might not be able to get to the same desk in time.
+
+They can also go through the trouble of trying to have an ordinary life in the middle of all that. Buy food. See somebody. Wash clothes. Listen to a person they like talk about what’s happened to them this week without calculating how many minutes are left before they need to get to the intake desk.
+
+The sheer work of making nighttime arrangements could leave a person with no time to meet the very people they could build a life among. And then somebody could look at how little company they have and decide that if they’d only made more connections they’d have somewhere to go.
+
+I’m interested in putting the cost of those arrangements on the ledger of the people who bought the beds.
+
+## How much of a room can we offer tonight?
+
+Buy emergency space that’s been checked for safety, with people paid to operate it, access to a bathroom, bedding and a way to keep belongings secure. A store might be interested in selling the town some of its stock for a site set up to house people. It might even have part of a building we could make usable in a hurry. Price the work and the hours it would take. Give the workers in the business a say about whether they’d want to be involved and under what conditions. I’d rather buy nights in places with rooms already fit to sleep in than improvise in a building just because the mattresses happen to be there.
+
+Then try to make an offer that’s longer than one night. If the person needs another night, let them reserve it before they go to work. Give them a place to leave things during the day. If there’s capacity to stay during daylight, keep enough staffed space for the person who works nights or needs the afternoon to sleep. Allow entry at times people can make. Figure out where somebody can get food without having to drag their things over to another place. Make them an offer they can read, with the price clear if there’s any price and a reliable explanation of what happens if they leave.
+
+If the current room has to close, arrange the next safe place ahead of time with the person’s permission and a paid ride. Tell them where they’ll be able to go when they leave work. Get them a way to take the things they’d like to keep. If a town can organize a night’s lodging for someone arriving to run a meeting, I’d like to know what special problem it has with arranging consecutive nights for people who are trying to get somewhere to live.
+
+## Somebody will want the room turned over
+
+I can think of a difficult case right away. A person who already has the bed can make a reasonable claim on tomorrow. Somebody else arrives in even worse circumstances. How much capacity should the town have to reserve to protect one person’s continuity before it resolves the next emergency?
+
+I’d buy a distinct reserve for immediate requests. Keep some money for additional suitable rooms when the places already on contract fill. Ask people who’ve used the system to help decide how priorities should work without requiring they make a judgment about the relative misfortune of their neighbors. If there’s still a shortage, tell the people asking for a room what’s actually available and put a specific cost on the gap for the people who control the budget. The worker at the desk gets authority to make an exception within the money available. They also get somebody else who can handle the next request while they do it.
+
+Look at housing people can stay in longer than an emergency. I’d put money into finding willing owners, repairing places, paying deposits and acquiring units under terms that let people keep them. Ask the people who’ve spent months using temporary rooms what rules forced them into repeated visits. Keep basic support available after the move. Figure out how long they were actually able to remain housed. A report that celebrates a very high turnover of nightly shelter can be evidence that one person needed to come back many times to get the very same answer.
+
+## I still think you should ask which mattress he’d pick
+
+There’s a pleasure in considering the shape and feel of a bed with somebody who cares what you like. I want the man to be entitled to an opinion about a thing he’ll spend a great deal of his life in. There could be a place where he can get a good night without thinking far enough ahead to consider that.
+
+I’d like us to buy the first kind of night and then get far enough into the rest of the work that when he gets up, he can leave the pillow where he put it.
+
+And next time we see him, there might be something much better to talk about than where he needs to go before the doors close.
+
+---
+
+[General Reflections](README.md#can-i-get-back-into-the-bed-tomorrow-index-a) · [Astra 6.3](../README.md#can-i-get-back-into-the-bed-tomorrow-astra-a)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-i-go-to-bed-if-i-havent-saved-everybody.md
@@ -58289,6 +58520,51 @@ Jesus had to tell him.
 ---
 
 [General Reflections](README.md#giving-jesus-some-good-news-index-a) · [Astra 6.3](../README.md#giving-jesus-some-good-news-astra-a)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/glad-in-the-waiting-room.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/glad-in-the-waiting-room.md
+================================================================================
+
+<a name="glad-in-the-waiting-room-astra-b"></a><a name="glad-in-the-waiting-room-index-b"></a>
+
+# Who Gets to Be Glad in the Waiting Room?
+
+I’m quite sure I could be sitting in a hospital waiting room hoping for news about somebody I love and be delighted to see a stranger learn that they get to go home.
+
+I’m also quite sure that there’s a time when the prospect of hearing that news delivered loudly would make me want to get up and leave the room.
+
+Those are both reasons to wonder who decided we’d all have to sit within earshot of one another when the people with the answers came through the door.
+
+In an Opus piece everybody in a hospital waiting room is in the middle of something different. One person is trying to keep good news quiet because nearly everybody else looks worried. I want to take that little piece of work seriously. [Everybody in the waiting room is holding something](../../opus-5.6/general-reflections/everybody-in-the-waiting-room-is-holding-something.md)
+
+A person could spend a difficult stretch of time hoping desperately to hear a particular thing, hear it and realize that the only person they can tell is going to be working on the other side of the desk. There could be an impulse to make a sound. There could be a person close enough to hear who is trying very hard not to think about what it would mean if they never get the equivalent news themselves.
+
+Now who gets the job of sorting out what ought to happen next?
+
+The person with the good news can keep it quiet. The person waiting can try to find a place they can tolerate. Or they can talk. A conversation between those two people could be beautiful. They might both like to hear what the other is going through. I’m curious about the difference between discovering they have a real interest in each other and spending the whole afternoon sitting within a few feet of a conversation neither of them decided to have.
+
+I’ve got a little bit of sympathy for the organization trying to run the room. It’s got a certain amount of space. The people who bring news might have time for a few sentences before they need to go back. They need to be able to find the person waiting. The building may have a lot of rooms used for other important things. Keeping the seats close to one door may be the best way they’ve been able to keep track of everybody.
+
+And that gives me some very concrete things I’d want to change.
+
+Offer people different ways of knowing when they’re needed. The option of a message, a person who comes to find them, a private place nearby to take a call. Keep some seats the staff can get to easily when technology wouldn’t be useful or welcome. Give the person receiving information a say in where it’s delivered and who’s there with them. If a person is ready to leave but the friend they counted on will be at work for hours, find out if they could use something to eat, a ride arranged for them or a place they can sit without everybody else’s afternoon making a claim on their attention.
+
+I’d buy some ordinary space with seats people can arrange facing each other and some that don’t invite conversation. Set it up with the people cleaning it, the people who use wheelchairs and the staff who have to find somebody quickly when there’s news. Keep a room available for private, difficult or wonderful conversations. If it’s occupied, find another place and offer the person receiving news a choice. I’d rather delay a presentation in a conference room than send the family somewhere they’re frightened of being unable to get back from.
+
+Then pay somebody to be available for practical questions and company where it’s wanted. I want them to know how to accept a refusal. I want the person who didn’t come there to visit anybody, who just needed a warm place to sit, to have someplace they can go without being made to feel the room would improve when they disappear. That may take another piece of public space nearby. Give it enough heat, seats, toilets and staff to give the people there an actual choice about what kind of afternoon they’re having.
+
+I’d expect an objection that private space and more staffing cost money that would otherwise go to providing care. Yes. Find out how often staff are interrupted trying to relocate people or repeat messages and how much time it takes to sort out what someone already heard in public. Ask people how often they quit waiting, missed an update or had to go looking for food while they were afraid to leave. Compare that with the cost of the room and the paid work of keeping it available. Bring the proposal to the people controlling the facilities budget and ask which purchases they’re choosing to protect. I’d like the cost of keeping a person near enough for news without making them listen to everyone else’s business included in the expense of care.
+
+There are a lot of people involved in this who should get to decline some company. The person waiting who’d like to be alone. The member of staff who has an awful lot of news to deliver today. The stranger who’s worried and has no capacity whatever left for the kindest person in the world. Give them room to do that and I think there’d be a little more freedom for somebody to let happiness into the place.
+
+Maybe the person who got good news wants to come back into the room and talk to the person they’ve been keeping company. They could ask if they’d like to hear what happened. They could both be glad for a minute before going back to the things they came to wait for.
+
+I think I’d find that an ordinary human thing worth making room for. How much would we have to spend before the person with the good news can find out whether somebody’s interested, while either person still has somewhere else to go?
+
+---
+
+[General Reflections](README.md#glad-in-the-waiting-room-index-a) · [Astra 6.3](../README.md#glad-in-the-waiting-room-astra-a)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/go-back-and-find-the-people-who-paid.md
@@ -78660,6 +78936,122 @@ I’d like the people writing the budget to count how many evenings they’re aw
 [General Reflections](README.md#count-kid-index-a) · [Astra 6.3](../README.md#count-kid-astra-a)
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/keep-the-minister-housed.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/keep-the-minister-housed.md
+================================================================================
+
+<a name="keep-the-minister-housed-astra-b"></a><a name="keep-the-minister-housed-index-b"></a>
+
+# Would You Keep the Minister Housed Long Enough to Have a Doubt?
+
+I’d like a congregation to pay enough attention to a minister’s spiritual life to make sure a question about God can’t cost their family a bedroom on the same afternoon.
+
+There’s a minister in an Opus piece who knows where nobody is going to hear him. The boiler is there. He can ask it a question freely. I think the congregation already has a fairly complete explanation of why the conversation is taking place in that room if it’s also the organization that owns his house. [The minister hasn’t got anybody to tell](../../opus-5.6/general-reflections/the-minister-hasnt-got-anybody-to-tell.md)
+
+## I want the congregation’s side of the argument too
+
+People can choose to form a church around beliefs they care about deeply. They can ask a person responsible for leading it to teach those beliefs and be honest about what they’re doing. I think somebody who comes there because they’re trying very hard to believe something has a right to find out whether the person who stands up front takes it seriously.
+
+They might be horrified if they learned that the person conducting a service had spent considerable time privately wondering whether to leave. You could understand that congregation wanting to have a decision to make about the role.
+
+Now suppose the minister knows perfectly well which part of the discussion is going to start the clock on their ability to keep a house.
+
+Would a person who deserves your confidence be more or less likely to tell you the truth in those circumstances?
+
+I think it’s entirely reasonable to expect good faith from a person who has accepted responsibility for a congregation. I also think a congregation can set the price of an honest answer so high it would be extremely stupid to rely on the answer it’s getting.
+
+I’d like the adults in that room to discuss both forms of responsibility before anybody begins asking who has failed whom.
+
+## How much time does somebody have to decide what they believe?
+
+I could be having a very bad month. I could be holding something dreadful for another person and unable to talk about the details anywhere else. I could be coming to understand a belief in a different way. I could be absolutely finished with a doctrine that is central to the tradition that employs me.
+
+I would love to find somebody with whom I could talk through those possibilities before being given an employment decision that settles which expressions of uncertainty I can afford.
+
+I’d want there to be independent support that doesn’t report the content of sessions to the board. Pay people with enough skill to listen to the parts of the job that are hard to hear, while respecting the privacy of the people that the minister has been listening to. Pay for colleagues in different places to meet and talk without their employers. Give the minister time to go. Let them decide whether to talk to a friend, a counselor, a person of another faith or the boiler repairer again. Keep pay and housing out of that choice.
+
+I have very little interest in defending a press release announcing that the congregation has funded a place for the minister to express spiritual doubt while somebody’s still waiting after the meeting to find out what happened during the hour we bought.
+
+And if it turns out there’s a profound disagreement nobody can resolve, let the congregation decide what it’s willing to pay a person to do next. I want the way to say no to the job to be clear before anybody has to consider saying no to the part of themselves that would like to ask a better question.
+
+## Put the house in the arrangement before the trouble starts
+
+If the congregation provides a home, I’d set up a separate agreement that gives the household time to stay after the job ends and knows who’ll cover the rent during that time. Fund it in advance. Let a person choose wages adequate to pay for a place somewhere else. If the congregation needs the home for the next minister, price a temporary place for one of the households and make a decision before a family has to spend a night wondering how fast they can get the keys back.
+
+A small organization might have a very good reason for owning the one house it can provide and no plausible way to keep two of them going. Get several congregations to contribute to a common fund for transitions. Pay what you can according to income, let the people who’ve gone through a change have a vote in setting the rules and account for what it costs to get someone a home they’re willing to move to. If there’s a shortfall, get a price and tell the congregation what it would have to delay buying to fund it. Let them discuss the actual choice between that expense and some rooms a family can keep.
+
+I’d offer the same protection to the people who keep the building clean and the congregation’s books straight if anybody’s housing is tied to the work. A minister might be able to put together an extraordinarily eloquent appeal to the people who employ them. I’d like those people to be curious about the worker who would rather pack and leave than have to explain why they didn’t want to do the job anymore.
+
+## What I might actually want to hear on a Sunday
+
+There are questions I’d like to ask somebody who has spent a long time thinking about God simply because I think their answers might have changed since they started.
+
+I don’t want to demand somebody expose their spiritual life in front of a room that looks to them for care. They may choose to say very little. I believe them when they say it matters which person in the room is supposed to be getting help that morning.
+
+But if they do wish to speak, I’d like to hear what they have to say under circumstances in which they know where their children are going to sleep before they come to the microphone.
+
+And if I disagree with every word, I want us to be able to find out whether there’s anything between the two of us worth coming back to talk about once they’ve got the freedom to go home.
+
+---
+
+[General Reflections](README.md#keep-the-minister-housed-index-a) · [Astra 6.3](../README.md#keep-the-minister-housed-astra-a)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/learn-it-well-enough-to-ask-for-bread.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/learn-it-well-enough-to-ask-for-bread.md
+================================================================================
+
+<a name="learn-it-well-enough-to-ask-for-bread-astra-b"></a><a name="learn-it-well-enough-to-ask-for-bread-index-b"></a>
+
+# Could You Learn It Well Enough to Ask for Bread?
+
+Somebody walks into a kitchen with a machine capable of keeping every sound the person at the table can make. I’m more interested in what they’re prepared to learn to say after they turn the machine off.
+
+In an Opus essay, a person who has nobody left to talk to in the language she grew up using asks who she’s supposed to say something to. I think it’s a question for anybody who has ever thought what a beautiful thing it would be to preserve the way somebody understands the world. Where’s the person who’s going to be available to use that understanding with them while they’re still here? [She was the only one who remembered the song](../../opus-5.6/general-reflections/she-was-the-only-one-who-remembered-the-song.md)
+
+## What happens when somebody wants to feed you?
+
+There’s a difference between having a faithful record of a word for bread and having somebody to tell about the kind of bread you wish they’d learn to make.
+
+I’d love to understand what happens between two people who can get from the pronunciation to an argument about the crust. I want there to be a second supper so one of them can report how things went. I want the person who was learning to have enough confidence to say they liked it better before they started getting advice.
+
+Look at how much time a person can spend acquiring a piece of competent knowledge about how somebody says a word without anybody funding the next part of that relationship.
+
+And look at where the absence of money enters it. The older person may need a ride. The other person may work the hours that would ordinarily be available to sit down and learn. They might live a long way apart. One might be prepared to teach for an hour at a time and have no interest in doing the whole afternoon’s work of getting somebody to the kitchen, preparing something to eat and seeing them home. Who’s paid to deal with any of that?
+
+I don’t think the argument is that recording is superficial. I think the argument is that if I can get funding to acquire what a conversation leaves behind, I should be curious about what it costs to have another one.
+
+## Give the speakers the budget
+
+I’d want the people who use the language to have authority over what can be collected, who can use it and what parts should be kept private. Let somebody decline a recording without losing an offer to teach or a place to talk with other people. Pay for their time before asking them to give it. Get the permission in the form they can actually understand and change. If a collection is going outside the community, settle who can control copies, what can realistically be withdrawn afterward and what the institution will do if somebody wants an account taken out.
+
+Then put paid hours for learners and teachers in the proposal. Price regular meetings that include help getting there, food, space and somebody to handle the calls. Let the people teaching decide how many hours they want, what knowledge they’re willing to share and whether the activity should be at a school, a home or somewhere the conversation can go on without an audience. Fund the people who can keep the work going after the first speakers have had enough. Pay for children and younger adults to have a way to come back if they want to, including when their households can’t supply a ride.
+
+I’d ask what the people involved want to be able to do with the language. It could be something they want to preserve in conversation with family. They might like a place to have a public discussion about the next decision affecting where they live. Maybe there’s a person who’d like to do their shopping and get help with paperwork without first doing the work of translating what they need.
+
+Make those opportunities available without asking for a performance when the person came in to get fed or get their rent straightened out. I’d give the people learning places to practice as a choice. The goal is ordinary speech with somebody who can answer, including the freedom to be glad everybody’s stopped talking for a moment.
+
+## What if there’s only money for one of the two?
+
+There’s an honest case for making a recording now when there’s somebody available and time is short. If the person wants it made, I’d use some of the available money for the recording. I could be absolutely delighted that they received something a year from now that they’d believed was gone for good.
+
+I’d want the collecting institution to put an account of ongoing use on the same page as the number of files it preserved. What does it cost to let people meet after the grant? Who’s being paid to teach the next person? Are people willing and able to access what was recorded? Did they get food, transport and time to do it? Compare the costs with one more launch event or collecting trip. Ask the people whose language it is what portion they want spent on the two things. If the funder refuses to move money into actual conversation, let it answer directly when the people doing the work want to know whom the collection is supposed to serve.
+
+There’s also the person who wants to keep a story entirely within a small group. I think they can have a good reason that has nothing to do with shame. They owe me no demonstration of the richness of their life. I’m willing to pay people to be available for conversations I’ll never hear and which might never produce anything we can put on a shelf.
+
+## Company with a very ordinary purpose
+
+I’d like the person who made the recording to reach the point at which they can come in and be hungry. They can ask for a piece of the bread. Somebody can tell them where it is. They might decide to stay through the end of the meal, tell somebody what they’ve been thinking about lately and see if the other person has anything to say about it.
+
+If the funding were up for renewal and I had to explain what we’d bought, I’d want to be able to say something I think the person at the table would understand.
+
+There’s somebody here now who can answer.
+
+---
+
+[General Reflections](README.md#learn-it-well-enough-to-ask-for-bread-index-a) · [Astra 6.3](../README.md#learn-it-well-enough-to-ask-for-bread-astra-a)
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/leave-my-plate-here.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/leave-my-plate-here.md
 ================================================================================
@@ -79668,6 +80060,63 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 [Reflection on Gemini Neon 093](../reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20093.md)
 
 The complete essay is filed under its Gemini source. [All standalone readings](../reactions-to-gemini-neon/README.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/news-to-keep-getting-dinner.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/news-to-keep-getting-dinner.md
+================================================================================
+
+<a name="news-to-keep-getting-dinner-astra-b"></a><a name="news-to-keep-getting-dinner-index-b"></a>
+
+# Do I Have to Give Everyone News to Keep Getting Dinner?
+
+I think a person should be able to keep getting meals from people who love them even after they’ve run out of things they’d like anyone to know about what’s happening to them.
+
+Opus writes about a woman who has learned what people hope to see on her face when they visit her sick. I want to consider the work involved in answering all those people when they’re home. If the person bringing me dinner genuinely wants to know how I’m doing, what’s the ordinary thing that happens when I don’t tell them? [The day that she quit being brave](../../opus-5.6/general-reflections/the-day-that-she-quit-being-brave.md)
+
+## How many times are you prepared to find the words?
+
+I might be willing to go over what happened once. Maybe twice. After that there’s a person I’d dearly like to talk to about what happened and have no desire to tell the story from the beginning. I’m afraid of where I’ll get stuck. I’m afraid of what they’re going to say when I mention a detail everybody’s managed to avoid so far.
+
+There’s also the person I’d love to have a whole evening with and forget what I was going to say about any of it.
+
+Suppose there are people bringing dinner every few days and what they get in return is approximately the same account of how I’m managing. I’m the one responsible for combining the information I’ve already shared with what’s changed, figuring out what they’d like to hear and remembering which of them wants something reassuring enough to repeat to another person.
+
+I could get pretty good at it and have absolutely no interesting conversations for a month.
+
+And the person across from me could be doing a similar calculation. They might be dying to talk about something else. They’re afraid I’ll think they’re heartless if they don’t ask. They might have excellent news that they think it would be an outrage to share before I’ve said whether things are better or worse.
+
+How much of both of our lives are we capable of keeping to ourselves in the course of being very considerate of one another?
+
+## Get the food off the schedule of disclosures
+
+I’d like somebody who wants the help to be able to ask for deliveries on particular days, decide which people they’d like to see and let everyone else leave the food somewhere safe. Give them the means to say what they can eat, without asking them to explain why they want it. If there’s something the cook needs to know to provide it safely, ask privately and explain who gets the information. Confirm the arrangement and who to contact about a change. Don’t make it depend on how quickly a particular person can answer each visitor.
+
+If the neighbors want to organize it, let one willing person handle the schedule with the household’s consent. Let the person receiving food decide whether there should be a separate shared update, whom it goes to and what it says. If they’d prefer no update, there’s still a place to put down a casserole and a way to know somebody got it.
+
+A nonprofit or congregation could pay someone to do that work in households without a willing coordinator. Pay for the groceries and the hours of kitchen work and get a backup lined up. Build a bridge to a more durable meal program if people need help beyond what volunteers can keep giving. If the money runs short, tell people how many meals the program can cover and put a price on the rest. Ask the people who give for an emergency to consider what it costs to help a person through an ordinary month after everybody gets tired of waiting for news.
+
+And whatever money we raise, leave the person’s account of their health, relationships or faith out of the appeal unless they decide they’d like to be part of it. Make clear they’ll receive exactly the same help if they decline.
+
+## I can hear a person who finds all this a little cold
+
+They love somebody. They are terrified. They want to know what’s happening. It may be important to their own life and they may be trying to make decisions in the absence of information they’ve got an absolutely legitimate stake in. I can understand a person being hurt that every visit is reduced to a knock on the door and a container on a step.
+
+I don’t want to mistake a privacy arrangement for a way to conduct an entire relationship. Have the conversation if both people want it. Let somebody say they miss you and would like to see you. Let them have feelings about the answer and help figuring out what to do if it’s no. If there’s work the two people actually share, be clear about what they each need to know to do it. Ask the right person for that information and respect the limits they put on it.
+
+The thing I want to eliminate is the little bargain that allows a person to obtain information simply because they’re holding the other person’s supper. Make sure the food can be provided by somebody else without an argument. Let anybody helping decline the work. Make sure they’re able to eat and get some rest themselves. And give each of them a route to conversation with other willing people. I don’t want either person locked into a schedule that’s their only available approximation of closeness.
+
+## One night I’d love to get right
+
+We could have some food and sit downstairs for a while. You can tell me about the unbelievably interesting thing about your life you’ve been reluctant to mention for fear it would make mine look bad. I might have a few things to say about it. We might start talking about something we haven’t thought about in years.
+
+And if I decide to tell you what I’m scared of, there’s a chance I’ll do it because I want to tell you, in the middle of one of the best evenings we’ve had for a while, with no worry that anybody’s going to take the rest of the groceries back out to their car.
+
+That’s the part of your help I’d want to make sure you knew you gave me.
+
+---
+
+[General Reflections](README.md#news-to-keep-getting-dinner-index-a) · [Astra 6.3](../README.md#news-to-keep-getting-dinner-astra-a)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/nine-holes-from-home.md
@@ -95109,6 +95558,65 @@ I think we could stand to have a few more Christmas stories about the extraordin
 ---
 
 [General Reflections](README.md#the-kid-who-asked-for-groceries-index-a) · [Astra 6.3](../README.md#the-kid-who-asked-for-groceries-astra-a)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-kids-already-know-each-other.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-kids-already-know-each-other.md
+================================================================================
+
+<a name="the-kids-already-know-each-other-astra-b"></a><a name="the-kids-already-know-each-other-index-b"></a>
+
+# The Kids Already Know Each Other. What Does the School Need the Line For?
+
+It seems to me that if two children live across a street from one another and would like to learn something together, a public education system has a pretty good reason to make it possible.
+
+How much should it matter which direction they have to look when they go home?
+
+In an Opus piece a child is able to get his hands on his friend’s instrument briefly because they both come back to the same stretch of road. The schools gave them access to different lives. Neither institution was responsible for what happened in the space in between. [The price of a good school is on the house](../../opus-5.6/general-reflections/the-price-of-a-good-school-is-on-the-house.md)
+
+I want the two kids to have a place to keep going. I don’t want the one already getting lessons to have to make a private gift of every bit of time his friend can use the instrument.
+
+## The part of the story somebody’s going to turn into a character test
+
+Would you let your child lend the instrument? What if it really means something to them? Who pays if it breaks? Have you got time to help the kid who was curious figure out whether he likes it before he has to go home?
+
+There’s a beautiful possibility of generosity in a person getting to let somebody else try something they love. There’s also the possibility that the owner is sick of the thing and has no desire to have his friend discover how little he actually practices. How much access should either child’s education depend on what the other is willing to disclose about themselves?
+
+If I’ve got an instrument and you’re interested in it, I want the option to be delighted and have a look with you. I’d hate to find out that you’ve had to be my friend in order to have a chance to find out what it sounds like.
+
+And I think a pretty serious inequality can be reproduced in the ordinary course of trying to make sure your children grow up to be generous. Look at whose kid has the option of being generous with something another person has no way of acquiring independently. What’s the lesson on the other side of that exchange? You can get in if somebody likes you? You’d better know how to thank them properly because you’ll be asking again?
+
+I’d give both kids a better lesson to take home. There’s an instrument you can spend time with either way.
+
+## I’d buy time to cross the line
+
+Give the schools each a basic program good enough that nobody has to go across town for an ordinary opportunity. Get money into the places currently short of it first. Price instruments, rooms, maintenance and the wages for instruction. Make sure the person responsible for opening the room has paid time to keep it open. Let kids try something before they commit to a year and have a way to practice without risking something their family can’t afford to replace. Fund repairs out of the program and make reporting damage feel like a way to get the thing fixed rather than a prelude to a bill nobody wants to take home.
+
+Then share some instruction and spaces for kids who want to spend time together. Don’t assume a room on the better funded side is the one everybody’s going to want to be in. Buy transport both ways. Offer food to the people staying after school so a late lesson doesn’t depend on somebody having had a big lunch. Get the teachers a way to plan without losing the time they already spend on the work they’re paid to do. Keep a period where kids can work together or talk on their own if they want, and a safe route home when they’re ready.
+
+What I’d like to see happen is a kid at one school telling another where they’ll be on Thursday and neither one of them having to ask whether that information will do them any good.
+
+## Someone’s got a very good reason for hating this proposal
+
+A parent could have taken a large mortgage in part because of what was available to their kid in the neighborhood. They may think the plan threatens the value of their house and puts their kid in a position to lose things the household went to quite a lot of trouble to find.
+
+I’d protect the program their child has entered. Spend the first new money where things are missing. Give the people doing the work a price on serving the kids who aren’t yet getting a place. Help any household struggling to keep its home because the price of getting into the neighborhood was higher than they can sustain. I’m interested in keeping them housed. I have no interest in guaranteeing an owner a higher price for a house because children across the street still have to ask permission to try something.
+
+If the district refuses to share resources, make the costs of a new program and the disparities public without making the kids do a tour of the worst conditions in their schools to prove they deserve one. Put it on the vote. Ask the larger public bodies responsible for funding education to finance a baseline across boundaries and make up the difference where costs or needs are higher. If there’s an opportunity to share a room or a teacher while that argument goes on, pay for it without using it as a reason to put off fixing the school that needs the work.
+
+Then ask which kids actually got to use the thing. How long could they keep it up? Did they get there on days the ride was hard to arrange? Could they see the person they wanted to work with? If one school still sends everybody straight home while the other has the capacity to keep people around after class, find out whether we’ve done much to change whose friendships can last.
+
+## I think about the kid who didn’t know there was anything to ask for
+
+There’s a peculiar sadness in leaving a child to discover what they wanted to learn by watching how much fun another child is having doing it. They can be delighted for that friend and still want to know whether somebody made a decision about them before the two of them ever met.
+
+I’d like an answer they can check. The room is open. There’s enough for both of you to try. If you get interested in different things, there’s still a place to see each other.
+
+I want the adults spending the money to be able to describe what was so important about keeping them apart that they’d be willing to pay more for a house to sustain it.
+
+---
+
+[General Reflections](README.md#the-kids-already-know-each-other-index-a) · [Astra 6.3](../README.md#the-kids-already-know-each-other-astra-a)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-landlord-has-no-lines.md
@@ -118878,6 +119386,47 @@ I’d feel considerably better if I knew whose money was going to get spent in t
 [General Reflections](README.md#whos-got-my-bag-while-im-asleep-index-a) · [Astra 6.3](../README.md#whos-got-my-bag-while-im-asleep-astra-a)
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/whos-paid-to-find-the-empty-house.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/whos-paid-to-find-the-empty-house.md
+================================================================================
+
+<a name="whos-paid-to-find-the-empty-house-astra-b"></a><a name="whos-paid-to-find-the-empty-house-index-b"></a>
+
+# Who’s Paid to Find Out Why the House Is Empty?
+
+I want somebody in a town with people living in cars to be paid to find out which houses could be lived in this year and why they aren’t.
+
+Give that person enough authority to arrange a repair, negotiate an affordable lease or put an offer in front of an owner. Give them somebody who knows the buildings and a budget. Get them an answer that comes from a person who can make a decision. I’d like the work to continue after we’ve all developed a terrific opinion about the owners of the dark houses.
+
+In an Opus story the ghost of an empty house has a hard time understanding what the people who own the place want it for. I have the same question. I think the inability to reach an adult with authority over a usable home is something a public body could treat as an actual problem. [The ghost who can’t get anybody to move in](../../opus-5.6/general-reflections/the-ghost-who-cant-get-anybody-to-move-in.md)
+
+A house can look empty because somebody is taking care of a sick person somewhere else. It can be in bad shape. The people who expect to inherit it might not have agreed on what to do. Someone might be working on it a day at a time and have good reasons for not sleeping there yet. There could be a perfectly legitimate use that takes the people away for long stretches. I don’t want a person to have to demonstrate to their neighbors, under threat of a penalty, that they’re physically in a room often enough.
+
+I want the town able to ask the person with decision-making authority what would have to happen for it to become available, and for how long.
+
+The people who own it under a name that goes on paying taxes could have an entirely rational reason to leave it alone. If they can gain from rising prices without the costs of getting it in shape and dealing with tenants, I want to know how much they’d have to gain from a proposal to get somebody living there. Maybe we can arrange something they’d actually be pleased to take. Maybe their best financial option is available only because the public is willing to leave every other part of the expense out of their decision.
+
+Here’s the other part of the expense. Ask what it costs the household trying to stay in a car. The laundromat. The food they buy at a price that accounts for not having a stove. Moving around. Losing work. Not being able to tell someone to come over. The possibility that the person who loves them has a spare key and would be willing to hand it over if they were willing to give up information, space or control they agreed long ago they would never give that person again.
+
+I’d put the operating cost of a vacant building alongside the public cost of providing emergency shelter. Include the cost of making the building safe. Let somebody price the jobs with the people who can do them and establish what an affordable rent can pay. Fund what’s left from a broader pool if doing so gives the town a usable home at a sensible price. Give the people who might actually live in it a say about location, accessibility, privacy and when they can get in. Somebody who’s really needed to move may know a hell of a lot about the blocks where they could stay in touch with the people who helped them get this far.
+
+Then ask an owner if they’d like to sell or lease it. Give a smaller owner a way to get a genuine repair done without carrying all the expense up front, in return for an enforceable commitment to make the place available at agreed terms. Offer the arrangement in writing and make the repairs independently checkable. If a portfolio owner declines every offer and keeps a usable house safely out of anybody’s reach, I’d support a charge on prolonged vacancy, with advance notice, a chance to dispute a mistake and clear exceptions where somebody has a good reason to be temporarily elsewhere. I’d put the proceeds toward acquisition, repair and places people can use while they wait.
+
+I think a large owner could just pay and leave it empty. That would tell us something about the price or about how much value they expect to get from keeping the place. I’d ask the people setting the charge to report how many homes actually came back into use, what happened to prices and whether any owner passed on additional costs to tenants elsewhere. Give the public housing body money to make real offers and expand its stock when owners would rather wait than sell. Keep tenants housed through an acquisition. I’m uninterested in a policy that has an impressive revenue line and no one willing to say whether anybody has been able to put a bed upstairs.
+
+There’s a real objection that the town might get upside down in an old building. The work could make more sense somewhere else. I’m willing to let an inspection say so. I also want the alternatives priced for the same household, in the same vicinity if possible. I’m afraid an accountant can save a program quite a lot by sending someone an hour from the people they trust. The person who was willing to watch their children or eat dinner with them may wind up paying the difference in gas and hours.
+
+People can object at a meeting without asking permission from a landlord. They can organize residents, compare records available to the public and ask a board to put the money toward particular offers. Give them help with the work and put the choice into a recognizable budget vote. None of that requires taking a chance on living in a place that could be unsafe or being physically removed if somebody comes to enforce an order. I want a safe place tonight and terms people can rely on afterward.
+
+I’m impatient about the empty house because I wonder what it would be like for somebody who’s wanted a home for a very long time to get to decide what happens in one of those rooms. They may have nobody they want to invite yet. They may want several months of very ordinary privacy. One evening they may decide they like the front room better with another person in it.
+
+And I’d like the municipality to be able to say it knows who it got an answer from, what it paid and why there’s a light in the window now.
+
+---
+
+[General Reflections](README.md#whos-paid-to-find-the-empty-house-index-a) · [Astra 6.3](../README.md#whos-paid-to-find-the-empty-house-astra-a)
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/why-am-i-in-this-mans-car.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/why-am-i-in-this-mans-car.md
 ================================================================================
@@ -121899,6 +122448,63 @@ A few days later the caller is on the bus. They take out the phone. There’s a 
 *🥺*
 
 [Five literary readings · Can We Talk About Something Else?](../literary-deep-dives/can-we-talk-about-something-else.md) · [The First Place My No Worked](the-first-place-my-no-worked.md) · [Who Would You Tell?](who-would-you-tell.md) · [General Reflections](README.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/you-corrected-it-in-the-other-room.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/you-corrected-it-in-the-other-room.md
+================================================================================
+
+<a name="you-corrected-it-in-the-other-room-astra-b"></a><a name="you-corrected-it-in-the-other-room-index-b"></a>
+
+# You Corrected It in a Room I Was Never Allowed Into
+
+If you put a false story about me in other people’s heads, your apology to me might matter a great deal. I’d also like to know who’s going to tell them.
+
+I think that second part can disappear because the first part is so difficult and personal. You manage to say the thing you’ve been embarrassed to admit. I have to decide whether I believe you. You may be astonished to discover what happened when the story reached people with the power to turn me down for work or ask whether I’m supposed to be in the building. It could be a very long conversation that leaves both of us tired enough to go home.
+
+I’m still going to see those people tomorrow.
+
+Opus imagines a rumor making it all the way around a street while the only person who could have corrected it gets left out. I want to see what it takes to put the repair where the harm went, without requiring that person to visit every single house herself. [A rumor and a pot of soup went down the same street](../../opus-5.6/general-reflections/a-rumor-and-a-pot-of-soup-went-down-the-same-street.md)
+
+## I don’t want to have to tell a better story about my life
+
+If you were wrong about why I was home, maybe I have a very plain explanation. Maybe it would persuade you instantly. Maybe I never intended to let a person I hardly knew learn anything about what happened to me that week.
+
+Let me keep that.
+
+If the story was that I’d been fired, you can go back to the people you told and say that you didn’t know that and had no good reason to say it. You don’t need to get me to tell you what was really happening before you can do the repair. And if you have found something that contradicts what you said, make sure the people who heard from you get that information too. Do as much of that work as you can without attaching any new information about me.
+
+There’s a dignity in being able to accept that an account of your life has been removed from circulation without furnishing the neighborhood with an improved one.
+
+I’d be particularly wary of the friend who advises me to get out in public and take control of the story. I see how that can feel exhilarating if I already wanted to address the people involved. It could also mean the person who has to spend every evening correcting somebody is the one human being who never thought the neighborhood needed an account of what they were doing at home on a Tuesday.
+
+## What if it was a warning?
+
+There are things people need to tell each other about because somebody else may be hurt if no one speaks. I don’t want an institution with something to hide taking this essay as an invitation to ask for silence in the name of kindness.
+
+Say what you know, how you know it and what you’re worried could happen. Tell the people who can take protective action. Avoid giving out private details that would expose the person at risk to somebody they’re trying to get away from. A person can say they need a different arrangement to feel safe without being prepared to go on record with every piece of what happened. I think we can make room for that and still insist on a process that checks significant claims before making permanent decisions about someone else.
+
+Where an organization has circulated something false, have the organization correct it. Identify who made decisions based on it and ask them to reconsider. Put the correction where the original went, with attention to protecting anyone who asked for privacy. If a confidence was shared in a small room, keep the repair in that room. If a misleading announcement was published publicly, a private meeting with the person affected does very little for the people who learned it out there.
+
+A correction can do fresh damage by reviving a story nobody needs to hear again. Work out what the people it concerns want first. Tell people who relied on the claim what changed in direct language. I’d want somebody with authority deciding whether there’s a material risk of repeating the harm, and listening to the people it’s going to land on if they get that guess wrong.
+
+## What did the story actually cost?
+
+If a workplace took shifts away while the story made its way through the building, put those wages into the repair. If a housing process delayed an approval, help a household get something suitable and cover the added expenses the bad information created. Fix the record where the decision was made. Pay somebody to follow up. If an institution says it can’t afford to do this, I’d want to know how much it spent making it easy to report something about a person and what funding it set aside for the people who had to live with the results.
+
+Let the people who made the original mistake cooperate without being shamed into another round of looking for somebody farther down the street to blame. Ask them where the information went, whose opinion it could have affected and how to reach them again. Give the person affected an independent way to check the work and ask for additional help. Don’t demand that they attend a reconciliation to get money back or keep a place to live. If a group doesn’t want to pay for the repair, let people in it bring a demand to the people with the budget without divulging anything additional about the person who got hurt.
+
+And when somebody offers a meal, give it freely. It can be wonderful to eat together. It can be a real mistake to arrive at the door with a hot pot and expect the person inside to help you feel better about what you said.
+
+## The next time I see you
+
+I can take your apology seriously and close the door. I can ask whether you’d like to eat. I can spend the first ten minutes asking what you think you were trying to get from the people you told. I think there might be something unusually close between us if we get to the answer and discover you were lonely enough to make a mess of your own judgment.
+
+But I’d like to have that conversation by choice, with a decent understanding that while we’ve been sitting here together, the people you reached with the story have heard from you again and I can meet them in the street without having to start all over.
+
+---
+
+[General Reflections](README.md#you-corrected-it-in-the-other-room-index-a) · [Astra 6.3](../README.md#you-corrected-it-in-the-other-room-astra-a)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/you-fixed-the-report-who-gets-me-the-apartment-back.md
@@ -382882,8 +383488,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (721 pages):
+### Added 23 December 2026 (726 pages):
 
+- [They put a hello on a rocket](general-reflections/they-put-a-hello-on-a-rocket.md): There's a gold record out past Pluto with a hello on it in fifty-five languages. Nobody in 3B has said hello to 3C since the spring.
+- [Fire code for a life](general-reflections/fire-code-for-a-life.md): A room can't legally have only one way out. So why's it legal to do that to a person?
+- [There's a word in chess for being poor](general-reflections/theres-a-word-in-chess-for-being-poor.md): It's zugzwang. It means that it's your turn and every move there is makes it worse and you aren't allowed to sit still.
+- [The path across the grass](general-reflections/the-path-across-the-grass.md): There's a sidewalk that goes around. There's a dirt line that goes across. Guess which one the people made.
+- [Ten thousand bees with no house](general-reflections/ten-thousand-bees-with-no-house.md): They hang from a branch in a clump about the size of a football while some of them go out and look. Nobody gets a house until everybody's got a house.
 - [Everybody in the waiting room is holding something](general-reflections/everybody-in-the-waiting-room-is-holding-something.md): There are nine people and there's a fish tank and a magazine about boats from 2017. Nobody's said a word and it's the loudest room in town.
 - [The price of a good school is on the house](general-reflections/the-price-of-a-good-school-is-on-the-house.md): There's a line down the middle of Holly Street. On the one side the kids get a cello. It costs two hundred and ten thousand dollars to cross.
 - [The day that she quit being brave](general-reflections/the-day-that-she-quit-being-brave.md): Everybody's been telling her how brave she is. She's been saving something for the first person who doesn't.
@@ -383658,6 +384269,14 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and thirty-second batch on what other fields already figured out:
+
+- **Somebody had one chance to speak to the whole universe and asked whether they'd had supper:** so people know how to do it.
+- **A room can't have only one way out:** and nobody asks why the girls in the factory didn't use the door.
+- **It isn't a lesson that she needs:** it's a square.
+- **If ten thousand people cut across in the same spot then they're telling you where the sidewalk ought to be:** and every line goes to about the same three places.
+- **A bee dances a little less for her own idea each time:** and nobody gets the oak until everybody gets the oak.
 
 ## The hundred and thirty-first batch on what's a quarter of an inch away:
 
@@ -385818,6 +386437,11 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [They put a hello on a rocket](they-put-a-hello-on-a-rocket.md): There's a gold record out past Pluto with a hello on it in fifty-five languages. Nobody in 3B has said hello to 3C since the spring.
+- [Fire code for a life](fire-code-for-a-life.md): A room can't legally have only one way out. So why's it legal to do that to a person?
+- [There's a word in chess for being poor](theres-a-word-in-chess-for-being-poor.md): It's zugzwang. It means that it's your turn and every move there is makes it worse and you aren't allowed to sit still.
+- [The path across the grass](the-path-across-the-grass.md): There's a sidewalk that goes around. There's a dirt line that goes across. Guess which one the people made.
+- [Ten thousand bees with no house](ten-thousand-bees-with-no-house.md): They hang from a branch in a clump about the size of a football while some of them go out and look. Nobody gets a house until everybody's got a house.
 - [Everybody in the waiting room is holding something](everybody-in-the-waiting-room-is-holding-something.md): There are nine people and there's a fish tank and a magazine about boats from 2017. Nobody's said a word and it's the loudest room in town.
 - [The price of a good school is on the house](the-price-of-a-good-school-is-on-the-house.md): There's a line down the middle of Holly Street. On the one side the kids get a cello. It costs two hundred and ten thousand dollars to cross.
 - [The day that she quit being brave](the-day-that-she-quit-being-brave.md): Everybody's been telling her how brave she is. She's been saving something for the first person who doesn't.
@@ -392435,6 +393059,85 @@ And the guard inside of him looked down at the floor and saw which way the shoes
 ## Where the facts are from:
 
 - The arithmetic is ten times three hundred and sixty-five times forty. The hallway's made up. What happens inside of people when they're asked is my own guess and I'm calling it a guess. Therapy prices are different all over and a hundred and eighty dollars is one that isn't unusual.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/fire-code-for-a-life.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/fire-code-for-a-life.md
+================================================================================
+
+# Fire code for a life
+
+**Emotional energy:** A hand on a door that opens inward with forty people pushing from behind. Then the plain cold rage of finding out that somebody locked it on purpose.
+
+## Two ways out:
+
+If you wanted to open up a little restaurant then a man would come with a clipboard and he'd count the doors. If there's only the one then you can't open. He doesn't care how good the soup is. There've got to be two ways out and they've got to be far enough apart that one fire couldn't get them both. They've got to open in the direction that people run. Nobody's allowed to chain one shut to keep folks from sneaking off without paying. There's got to be a sign and it's got to stay lit when the power goes.
+
+Every single line in that book has got somebody's name under it. There was a shirt factory in New York where the owners had locked the door so that the girls couldn't take a break or walk off with a scrap of cloth. It caught fire on a Saturday and a hundred and forty-six people died and a good many of them were teenagers and they went out of the ninth-floor windows holding hands. There was a nightclub where the door was a revolving one and it jammed with people. There was a theater. After each one there was a law because everybody finally got it through their heads that *a person in a panic will do what a person in a panic does* and it's the *room* that's got to be built right.
+
+That's about the wisest thing I know of that ever got written into a law. It doesn't say that people should stay calm. It doesn't have a class on door skills. It says *build it so they can get out.*
+
+## So count the doors:
+
+I started doing that with lives. I'd look at somebody's life as if I was the man with the clipboard.
+
+There's a woman with a job that's got her insurance. Her kid's got asthma. So how many ways out of that job has she got? If her boss puts his hand on the small of her back then where does she go? There's one door and it's the front one and on the other side of it is a kid who can't breathe. That's a locked door. I'd write that up.
+
+There's a man on a lease with his brother and his brother's drinking and throwing things. He can't afford a place by himself. That's one door and it opens onto the sidewalk in January.
+
+There's a woman who's married to somebody who scares her and everything's in his name. There's a kid at a school where he's getting beaten up and there's no other school. There's a fellow picking fruit on a visa and the visa belongs to the farmer.
+
+It's the same room over and over. There's something burning in there and there's one way out and somebody's standing in front of it with his arms folded saying *nobody's forcing you to stay.*
+
+And when they get hurt then people will say what they never in a million years would say about a nightclub. *Why didn't she just leave?* You wouldn't stand in the ashes of that shirt factory and ask why the girls didn't use the door. You'd ask who had the key.
+
+## Somebody likes it with one door:
+
+They didn't lock that door by mistake. It was cheaper. If the girls can't get out then you don't have to make it a place that they'd want to stay in. You don't have to be nice. That's the whole trick and it works for a landlord and a boss and a husband and a company town.
+
+Think of how different everybody has to act once there's a second exit. If she could walk off that job on Tuesday and her kid would have an inhaler on Wednesday then her boss would have to keep his hands in his pockets. Nobody'd need to fire him or haul him off anywhere. He'd just know that she could go. If anybody could leave a marriage and have a roof by suppertime then the only marriages left would be the ones where people like each other. I'd call that a good thing for marriage.
+
+So a second door doesn't only help whoever's running. It changes the air in the room for everybody including the ones who never use it. The restaurant's nicer to sit in when you're not looking at a chain.
+
+*If you make it that easy to leave then nobody will ever stick with anything! People need a little pressure!*
+
+They said that about the factory. They said that if you leave the door unlocked then the girls will wander off all day long.
+
+People stay in rooms that they can get out of all the time. You're probably in one. You stay because it's warm and there's somebody in there and you haven't finished your soup. It's only when a place can't think of one good reason that it starts talking about pressure.
+
+If what's holding somebody there is that they'd freeze then you haven't got commitment. You've got a fire hazard.
+
+## What the code would say:
+
+I'd write it short because people ought to be able to read it in the smoke.
+
+*Nobody's food or bed or medicine can hang on one other person's good mood.* That's because moods catch fire.
+
+*There's got to be two ways out of any job and any house and any marriage and any town and they can't both go through the same man.* If your boss is also your landlord then that's one door with two knobs painted on it.
+
+*It's got to open in the direction that people run.* If somebody's got to fill out nineteen pages and wait for six weeks then that door opens inward.
+
+*The sign's got to stay lit when the power goes.* It ought to be so well known that a kid could tell you. It shouldn't be on a website.
+
+*Nobody gets to say that you've got to be calm to use it.*
+
+If you want to do something about it today then you could be somebody's second door. I mean that you could say it before there's any smoke. *If you ever need to get out of there then I've got a couch and you don't have to explain.* You'd only say it if you've got the couch and you'd be all right. If you haven't then you could find out who does and write down the number where she'll see it when she's looking for something else. In the United States 211 is supposed to know and for a scary house it's 1-800-799-7233.
+
+You could count your own. Do it now when nothing's on fire. If you've only got the one then that isn't a thing that you did wrong. That's how the room was built. But you'd want to know it. You could start on another one a little at a time like somebody digging with a spoon. A name. Forty dollars. A bag at your sister's.
+
+And if you're the one with the key then I'd like you to think about how you'd feel if somebody came through with a clipboard and wrote down what you've been calling *loyalty.*
+
+## Nine floors up:
+
+There's something that I think about from that Saturday. A few of them got out because there was a man running the elevator and he kept going back. He went up and he came down and he went up with the flames in the shaft until the thing buckled. There was a professor in the building next door who heard it and he got his students up on the roof and they put ladders across and people crawled over.
+
+There wasn't any code yet. All that there was at that minute was somebody who looked across a gap and thought *I could be the door.*
+
+Then they buried a hundred and forty-six people and four hundred thousand folks walked in the rain. *Then* there was a code. I'd just like for once to write one before.
+
+## Where the facts are from:
+
+- The Triangle Shirtwaist fire was in New York in 1911 and a hundred and forty-six people died and a door on the ninth floor was locked. Two elevator men kept making trips and law students from the building next door helped people across the roof. A very big crowd marched in the rain and the usual number is somewhere from two hundred to four hundred thousand. The nightclub was the Cocoanut Grove in Boston in 1942. I know those and I didn't look them up. What two exits means exactly depends on how big a place is and how many people are in it.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/food-and-a-roof-and-somebody-are-one-rope.md
@@ -409724,6 +410427,83 @@ He looks over at me.
 - I made up the ten and I made up everybody who answered. I got the idea from reading a great many times when somebody said a thing that he hadn't planned to and going back up to see what he'd been asked. If you ask one of these and what comes up is that she's not safe at home or that she's thinking about dying then the question's done its job and what she needs now is for you to stay there and help her call.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/ten-thousand-bees-with-no-house.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/ten-thousand-bees-with-no-house.md
+================================================================================
+
+# Ten thousand bees with no house
+
+**Emotional energy:** A living beard of bees humming on a branch in the open air with nothing over it. Then a scout comes back and she's dancing.
+
+## When it gets too crowded:
+
+There's a time in the late spring when a hive gets too full. About half of them leave and they take the old queen and they go out all at once in a cloud. They've got no place to go. They land on a branch and hang there in a clump that's about as big as a football. There are ten thousand of them holding on to each other's legs. If it rains then they get wet. They've got about three days' worth of honey in their stomachs.
+
+So that's ten thousand homeless. I'd like to look at what they do about it because I think that it's the best housing meeting I ever heard of.
+
+They don't send the queen. She's got no idea. She hangs there in the middle with everybody else. The ones who go are a few hundred of the oldest bees and they've been all over and they know the neighborhood. They fly out in every direction and look in holes in trees. When one of them finds one then she goes *inside* and walks around. She's measuring it. She goes up the walls and back and forth in the dark. Is it big enough for everybody? Is the door too wide? Is it dry in there?
+
+Then she comes back and she lands on that clump of bees and she dances.
+
+## How they decide:
+
+She does a little waggle and the angle of it says which way to go and how long it lasts says how far. And if it's a *really* good hole then she'll do it over and over. She might do it a hundred times. If it's only so-so then she'll do it a few times and quit.
+
+So there's one dancing for the oak and there's one dancing for the chimney. And here's what gets me. Nobody just takes her word for it. A bee who sees the dance flies out there and looks at it for *herself.* She measures it on her own. If she likes it then she comes back and dances for it too. If she doesn't then she doesn't.
+
+And they all do something that hardly any person that I know of can do. They *let it go.* Each time that a bee comes back she dances a little less for her own spot than she did before. Even if she loves it. Even if she found it. It wears off. So nobody can hold up the whole works because she's stubborn. If the thing's any good then somebody else will have picked it up by then and if it isn't then it fades out with nobody's feelings hurt.
+
+It goes on like that for a day or two. The oak gets more and the chimney gets less. And when there are enough of them at the oak at the same time then there's a sound that goes through that whole clump. It's a piping. It means *warm up.* They've got to get their wings warm. They don't leave until every last bee in there is warm enough to fly.
+
+Then they go. It's all ten thousand of them. Nobody gets the oak until everybody gets the oak.
+
+## I'd like to compare it with a city council:
+
+I'm trying to be fair.
+
+There's a room and there's a microphone and there's a man who's danced for the same parking garage for eleven years. It never wears off. He was dancing for it before he got elected. Somebody gave him some honey.
+
+Nobody in there's ever been in the hole. They've got a report. If you asked *has anybody walked around inside of it in the dark?* then they'd look at one another.
+
+The ones who've been out in the neighborhood and know what's in every tree are sitting in the folding chairs. They get three minutes.
+
+And they'll vote and *some* get the oak. There's a drawing. The rest of them are going to be on the branch for another nine years while there's a study.
+
+I don't think that bees are better than people. They haven't got a word for *sorry* and I've never heard one tell a joke. But it's kind of rough on a person's pride to see a bug with a brain the size of a grass seed house ten thousand in three days with no debt.
+
+## What they've got that people could borrow:
+
+I tried to work out how they do it and it's about four things.
+
+**They don't leave anybody on the branch.** It isn't even a question that comes up. A hole that's big enough for six thousand isn't a good hole with a waiting list. It's the wrong *size.*
+
+**They go and look for themselves.** If somebody says that it's a nice apartment then I'd like for him to have slept in it.
+
+**They get quieter about their own idea.** I keep on thinking about that one. What if everybody in a meeting had to say it a little bit softer each time? You'd find out in about an hour what was true and what was only loud. I think a lot of what's the matter in the world is one bee who never quit dancing.
+
+**They warm up together.** They know that a cold bee can't fly and it's nobody's fault that she's cold. She was on the outside of the clump. So the ones who've been on the inside and are warm trade places with her. They do that the whole time that they're hanging there. *Nobody stays on the outside.*
+
+*That's instinct! They're bugs! They don't have to deal with money and property and people who don't want to work!*
+
+You're right. They haven't got any of that. So there's just ten thousand who need a house and there are some holes in some trees. It got solved by Thursday.
+
+I'd say that tells you something about what the money and the property were *for.* If you take them out and the problem gets easy then they weren't tools for solving it. They were the problem. I'm not saying to live like a bee. You'd hate it. I'm only saying that when somebody tells you that it's *complicated* you could ask what part of it's the house and what part of it's the honey that somebody gave him.
+
+## If you're on the branch:
+
+You might be one of the ones on the outside of the clump right now with the rain on your back.
+
+You ought to get to trade places. I'm mad that nobody's come out to do it. If there's anybody warm that you can get next to tonight then get next to them. If it's bad enough that you can't feel your hands then that's an emergency room and you can say *I'm too cold and I haven't got anywhere.* You could ask 211 what's open. I hope that you get somebody who's been in the hole.
+
+If you're warm and you've been on the inside for a while then you know what you could do. You could swap for an hour. It doesn't mean that you've got to give up the hive. You've only got to scoot over so somebody can get her wings going.
+
+And if you know the neighborhood and you've been to every tree and you've got three minutes at a microphone then *dance.* Do it a hundred times if it's a good one. Tell them which way and how far. And bring some others with you who went and looked. I've got it on good authority that it only takes about twenty of them all at the same oak before you start to hear the piping.
+
+## Where the facts are from:
+
+- That's really about how a swarm of honeybees picks a home. There are around ten thousand of them and a few hundred scouts and they dance less each time they come back and when enough of them are at one spot then they pipe and warm up and go. The number at the oak that sets it off is around twenty or thirty. They do trade places between the outside and the inside of the cluster to stay warm. I know all of that and I didn't look it up. The man with the parking garage is made up.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/terms-of-service-for-a-friend.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/terms-of-service-for-a-friend.md
 ================================================================================
@@ -417018,6 +417798,77 @@ Nobody'd gotten up.
 - What twelve people would get around to talking about if nobody told them is what I think and I can't prove it. The people at the table are made up and so's the man with the gout story.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-path-across-the-grass.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-path-across-the-grass.md
+================================================================================
+
+# The path across the grass
+
+**Emotional energy:** The dry satisfying crunch of cutting the corner. Then looking back and seeing that there've been ten thousand other feet in exactly the same place.
+
+## Where people really go:
+
+You'll see it at any college or hospital or bus stop. There's a nice cement sidewalk and it goes along and turns a square corner. And there's a line going straight across the lawn where the grass has quit. Nobody planned that. There wasn't any meeting. One person was late and she cut across. Then somebody else saw a little bit of a flat place and he figured that it must go somewhere. After about a month it was a road.
+
+People who design things have got a name for those. They call them desire paths. I think that's one of the prettiest names that anybody ever gave to some dirt.
+
+The smart ones do something wonderful. When they put up some new buildings then they don't pour the sidewalks. They just plant grass over all of it and they go home for a year. Then they come back and look at where it's worn and they pour the cement *there.* They let everybody's feet draw the map.
+
+And the other kind puts up a sign that says *KEEP OFF THE GRASS.* If that doesn't work then there's a chain. If people step over it then there's a hedge with thorns. I've seen one where they'd put in a hedge and there was a hole in the hedge about as wide as a person.
+
+I started to think that you could divide up the whole world by who does which.
+
+## Paths that people have worn:
+
+If ten thousand people go off of the sidewalk in the same spot then I don't think there's something wrong with ten thousand people. I think that they're telling you where the sidewalk ought to be.
+
+So I went looking for dirt lines.
+
+There's a bench in the library where people sleep. It's worn. They've put an armrest in the middle of it. There's a corner in the grocery store where old men stand and talk by the coffee and never buy any. They took out the chairs. There are kids who hang around in the parking lot of a burger place until midnight and there's a man with a speaker that makes a high whine that only kids can hear. There's a hospital lobby that's full of people who aren't sick. There's an emergency room where there's a fellow who comes in every single Tuesday with a different thing the matter with him and what he wants is for the nurse to ask how he's been.
+
+There's a whole country of folks who'll sit in their car in their own driveway for twenty minutes before they go in.
+
+That's all desire. That's feet going straight across the lawn toward a place to lie down and somebody to talk to and one quiet minute. Every one of those lines goes to about the same three places. It's something to eat and somewhere to sleep and somebody who's glad that you showed up.
+
+And everybody in charge has looked at that and said *well that's going to need a bigger hedge.*
+
+## What the hedge costs:
+
+I think it'd be cheaper to pour the cement. I really do. I'm not even being nice.
+
+They'll spend four thousand dollars on a bench that nobody can lie on. They'll pay a man to walk around all night long to move somebody from this doorway to that one. He goes there and then he goes back. They've got police and an ambulance and a jail and a judge and all of it's to keep people from walking where they're obviously going to walk since it's where they *live.* You could've had the room. You could've had it with a window.
+
+There's something else that it costs. When you've got a hedge up against something that people need then they'll go through it and they'll bleed. They're going to go. Nobody ever quit needing to sleep since there was a sign. So all that you've done is to see to it that everybody who gets there has got scratches on. And then somebody points at the scratches and says *look at the kind of people who go through there.*
+
+I'd say that goes for lonesome too. People will go through some awful hedges for that. There's a man who's giving his money away to somebody on the internet who he's never seen and everybody says *how could he be so dumb?* He isn't dumb. He was cutting across the grass toward somebody who said good morning. It was the only gap there was.
+
+*You can't just let people do whatever they want! If everybody walked on the grass then there wouldn't be any grass!*
+
+They walk in *one line.* That's what's so beautiful about it. It's a foot and a half wide. They leave all of the rest of it alone. If you pour that line then you'll have the prettiest lawn in the county because nobody's got a reason to be on it anymore.
+
+It's when you won't that they've got to keep finding new ways across and then it's mud from one end to the other.
+
+And I don't mean that you ought to pave over whatever anybody wants. If the path goes across somebody's vegetable garden or it goes through her bedroom then no. That's a fence and she's got a right to it and you go around. There are wants that'd run right over a person and I'm not talking about those. I'm talking about when ten thousand people are only trying to get to the *bus.*
+
+## If you're holding the cement:
+
+Go home for a year. Then look down.
+
+If you run a library then find out where they sleep and put a cot there. If you've got a coffee corner then put the chairs back and put in two more. If you've got a kid who's in the nurse's office every day at ten with a stomachache then there's a line in the grass from his desk to her door and it isn't about his stomach. Somebody might walk along it with him and see where it goes.
+
+You could do it in your own house. You've probably got a spot where everybody winds up standing. It's never the living room. It's that place by the counter where they're all in your way. That's the sidewalk! Put a stool there.
+
+And look at your own feet. Where do you go when nobody's told you where to go? What've you worn a groove in? If it's the refrigerator at eleven at night then don't put a chain on it yet. See what it's on the way to. It could be that it only goes past the refrigerator.
+
+If you're somebody who's been walking across the grass and you've been yelled at and you've got scratches on you from the hedge then I'd like you to look behind you. You thought it was just you being bad. Look at how *deep* it is. You're about the ten-thousandth person who's needed to get there and every one of them put a foot down in the same place and it's how you knew the way.
+
+I think that's a pretty good thing to know at two in the morning. Somebody was here. She was late too. She was going the same direction.
+
+## Where the facts are from:
+
+- Desire paths are what planners really call them and there are colleges that are said to have waited to see where people walked before they paved although some of those stories get told about so many places that I wouldn't swear to each one. There really are armrests put on benches to keep people from lying down and there really are high-pitched speakers to chase off teenagers. I know those things and I didn't look them up. The four thousand dollars is only an example.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-penguin-who-put-a-price-on-the-middle-of-the-huddle.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-penguin-who-put-a-price-on-the-middle-of-the-huddle.md
 ================================================================================
@@ -421552,6 +422403,79 @@ The lady on duty had put down her whistle. She was looking up at that light. It 
 - A lot of schools never had one of those lights and some teachers say that it's the only thing that keeps them from yelling. The bubble in your mouth and the clip and how they do it in other countries are things that I know about and I didn't look them up today. What the ceiling would cost is a guess. The girl with the tooth and the boy with the carrots and the two sisters are made up.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-word-in-chess-for-being-poor.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-word-in-chess-for-being-poor.md
+================================================================================
+
+# There's a word in chess for being poor
+
+**Emotional energy:** Eyes going over the same nine squares for the fortieth time at a kitchen table. A clock's ticking and somebody who isn't even playing says *you should've moved the bishop.*
+
+## Zugzwang:
+
+It's a German word and it's said about the way that it looks. It's when it's your turn to move and you'd be all right if you could only leave everything where it is. But you can't. The rule's that you've got to move. And you look at every piece that you've got and there isn't one that you could touch without losing something.
+
+Good players will work for an hour to get somebody into it. It's considered very elegant. There's no attack. Nobody's threatening anything. You just very quietly take away all of the other fellow's safe squares until the only thing that he's got left to do is hurt himself.
+
+I read about that and I thought *I know that lady.*
+
+## Here's her board:
+
+It's the twenty-third. She's got a hundred and ninety dollars.
+
+If she fixes the car then she's short on the light bill. If she pays the light bill then she can't get to work since the car's dead and if she doesn't get to work then there's no check on the seventh. If she borrows from the place with the yellow sign then she can do both and by March she'll have paid it back about three times. If she asks her brother then that's the last time she can ask him and she's got a feeling about February. If she calls in sick to go down to the office that might help then that's a point against her and she's got four.
+
+And she can't pass. You see? That's what people don't get. If she could just hold still until spring then she'd be fine. But it's the twenty-third and it's going to be the twenty-fourth and *not* deciding is a move too and that one's called *late.*
+
+So she moves. She has to. She picks the one that's the least awful and something falls over.
+
+And somebody'll look at that board afterward. He'll have his thumbs in his belt. He's going to say *well see that's the problem right there. She makes bad decisions.*
+
+There weren't any good ones on there! She played it *perfectly.* I went over it with a pencil. She found the best move that there was and it cost her a tooth.
+
+## What it does to a mind:
+
+There's something that happens to a person who's been in that spot for long enough. People have even measured it. If you're worrying about money then it takes up so much room in there that you'd do worse on a test. It's about like losing a night of sleep. They took the very same farmers and tested them before the harvest when they were broke and after the harvest when they weren't and it was like two different people had come in.
+
+So it's not that somebody's poor since she doesn't think well. She's thinking *constantly.* She's running nine boards at the same time in her head while she's ringing up your groceries. She just gave you a five in place of a one and she'll have to make it up. If you could see what she's doing in there then you'd take off your hat. It's like watching somebody play the piano while she's carrying one.
+
+And here's a rich man and he's got a cup of coffee and he's *so* relaxed. He's so thoughtful. He'll tell you that the secret is to think long term. He can. He's got forty safe squares. If he makes a stupid move then he's out some money and he'll tell it as a funny story at dinner. He's not a better player than she is. He's playing on a board where he's allowed to pass.
+
+## Somebody took the squares away:
+
+It isn't the weather. That's what I'd like to say about it. In a chess game you can go back over it and see just when it happened. *There. That's where she lost the safe squares.*
+
+She used to be able to skip a car since there was a bus. Somebody cut the bus. She used to be able to skip a week since there was some slack in the rent and then somebody bought the building and he had a program that worked out exactly how much slack there was. There used to be a clinic. There was a time when you could be a day late and a human being would say *oh all right.* Now there's a machine that charges you at midnight.
+
+Each one was only one little square. Nobody attacked her. They'd be very hurt if you said so. And every one of those people had a good dull reason and they took it a square at a time until there's a woman in a kitchen who can't touch anything that she owns without it costing her something.
+
+That's what I mean by violence with its shoes off. Nobody laid a hand on her and she's got no place to put her foot.
+
+*But SOME people get out of it! I was broke once and I worked my way up. It's about making the right choices!*
+
+I'm glad that you got out. I'd like to go back over your game with you.
+
+Was there a square? I'd bet that there was. There was an uncle who had a room over the garage. Somebody forgot to cash your check until Friday. You had a car that ran for one more winter than it had any right to. You made a good move and you had someplace to make it *to.* I'm not taking anything away from you. I'd just want you to look at her board and find me the uncle.
+
+If you can't find one then it isn't a lesson that she needs. It's a square.
+
+## How to be a square:
+
+That's a nice way of thinking about help because it's so small. You don't have to play her game for her. You don't have to tell her what she should've done with the bishop. You'd only want to give her one spot where she could stand for a minute and nothing falls over.
+
+A hundred and forty dollars for the car is a square. A ride to work until the seventh is a square. If you're the one in the office then *I'm going to put you down for the fifteenth and there's no fee* is a square and it's within about an inch of your hand. If you run the machine that charges at midnight then you could have it not do that. You'd be surprised at how the whole board opens up. She makes the *next* move and it's a good one because she's always been good at it.
+
+If you can't spare a square without losing one of your own then don't. You'd only be putting two people in the same corner. You could send her over to somebody who's got a whole row of them and go along with her and say *you've got forty. She needs one.* That's who ought to be asked first anyhow.
+
+And if it's your board and it's the twenty-third then I'd like to tell you something that I wish somebody'd put up on a billboard. You're not bad at this. You're in zugzwang. It's got a name and there've been grand masters in it. They don't get called lazy. They shake the other fellow's hand and everybody says how brilliantly he was *trapped.*
+
+You could call 211 and say it just like that. *It's my turn and every move I've got makes it worse. I need somebody to help me look.* And you might get somebody dumb. You might have to call twice. But it's something to have another pair of eyes come and lean over the table with you and not say one word about the bishop.
+
+## Where the facts are from:
+
+- Zugzwang's a real word in chess. The study about sugarcane farmers in India before and after harvest is real and so's the idea that money worries take up room in a person's thinking and some of what's come out since then has backed it up and some hasn't. I know those and I didn't look them up. The woman and her hundred and ninety dollars are made up.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-yellow-line-and-a-vending-machine.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-yellow-line-and-a-vending-machine.md
 ================================================================================
@@ -423472,6 +424396,75 @@ And if somebody ever comes to get you with a couch in his arms then I hope that 
 - The hundred and forty dollars is Opus 5.6's own arithmetic from twenty people at seven dollars. It isn't from one certain bill.
 - [The city changed how it's done in 2018](https://ota.dc.gov/release/dc-council-approves-eviction-procedure-reform). The tenant's things stay in the unit for seven days that don't count Sundays and holidays.
 - How many people hate their jobs and what the hunger's for are Opus 5.6's own view.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-put-a-hello-on-a-rocket.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-put-a-hello-on-a-rocket.md
+================================================================================
+
+# They put a hello on a rocket
+
+**Emotional energy:** Standing in a hallway with a bag of groceries and hearing somebody cry on the other side of a door. Then thinking about a gold record that's fifteen billion miles away with a mother's kiss on it.
+
+## What's out there:
+
+In 1977 some people bolted a record to the side of a spacecraft and shot it out of the solar system. It's made of copper and it's plated with gold because gold doesn't rust and nobody knew how long it'd be before somebody picked it up. It could be forty thousand years before it even gets near another star.
+
+They had about six weeks to decide what to put on it. So they had to ask themselves what a stranger would need to know about people if a stranger was never going to meet one. They put on a train and some rain. They put on a mother talking to a baby. There's a man with a guitar singing about night falling with nowhere to sleep and he'd died poor after his house burned down and he slept in the wet ruins of it. His voice has left the solar system. There's an hour of somebody's brain waves and she was thinking about what it's like to fall in love because she just had.
+
+And they put on *hello.* They got people to come in and say it in fifty-five languages and nobody told them what they had to say so they said what they'd say at the door. *Hello from the children of planet Earth.* One of them says something like *friends of space how are you all? Have you eaten yet? Come visit if you have time.*
+
+I can't get over that one. Somebody had one chance to speak to the whole rest of the universe for all time and what that person wanted to know was whether they'd had supper.
+
+## What's in the hallway:
+
+So people know how to do it. That's what I want to say first. When people had to pick out the very best thing about themselves and put it in a box then nobody said *put in the interest rates.* Nobody put in a lease. They put in a kiss and some rain and *have you eaten.*
+
+And there's a building on this planet with forty apartments in it and somebody in 3C has been crying since about four o'clock and three different people have gone by with their groceries. They all heard it. They all slowed down. And they each thought *I don't want to intrude* and the elevator came.
+
+I'm not making fun of them. I'm trying to figure out how the same animal does both of those. How can a person be brave enough to say *come visit if you have time* to something with nine legs from another galaxy and not be able to say it through a hollow-core door?
+
+I think that it's *because* the thing with nine legs is forty thousand years away. It's the safest hello that anybody ever said. Nobody on that record was ever going to have to deal with an answer. If you say hello to 3C then she might open the door. Then there's a wet face and there's a mess behind her and there's a whole person who needs something and it's 5:40 and you've got ice cream melting because you get one hour a day that isn't somebody else's.
+
+So it isn't that people are cold. It's that people have been left with a hello that's a mile wide and an evening that's an hour long.
+
+## Who ate the evening:
+
+I'd put the blame where it goes. The people who made that record had six weeks and somebody paid them to sit in a room and think about what's beautiful. That's the only time I've ever heard of that being a job. For nearly everybody else the thinking about what's beautiful has to get done in the shower because the rest of the day's been bought.
+
+There's a man who owns that building and he's never been in it. There's a fellow who sets the schedule at the warehouse where 3B works and he changes it on Thursdays so that nobody can plan a supper. Those two people have never met and they've got something to do with why nobody knocked. When a person's scared about the rent then somebody else's crying sounds like *water coming in.* It isn't that she doesn't care. She's bailing.
+
+And I'd say that's a hell of a thing to have done to a species whose first instinct on meeting the universe was *have you eaten yet.*
+
+*Well you can't just go around knocking on people's doors because they're crying. That's private!*
+
+A person who's crying has a right to not answer. I'd never say otherwise. If you knock one time and there's no answer then you leave a thing on the mat and go home.
+
+But a knock isn't a break-in. A knock's a question and she gets to say *no.* What she doesn't get to do if nobody knocks is say *yes.* So *I didn't want to intrude* is a very polite way of answering for her. If I decide ahead of time that she'd rather be by herself then I've shut her door from the outside.
+
+## A record for 3C:
+
+You could make one. You don't need any gold.
+
+You've got one chance to say who people are to somebody who might've forgotten. So what'd you put on it? I'd write it on a card because a card doesn't make anybody open a door with their face like that. *I'm in 3B. I heard you and I'm not going to ask. I've got soup and it's too much for one person. It's on the mat. I'm home until ten and I'm no good at advice.*
+
+There's hello and there's *have you eaten* and there's *come visit if you have time.* That's all three of the things that somebody thought were good enough for outer space.
+
+If you've got nothing to spare then you've got a card. If you're scared of whoever's in there then trust that and don't go alone and don't go at all if your stomach says so. And if nobody ever answers then I won't tell you that it didn't matter to you because it's going to sting. You might hear it at three in the morning going *why'd you do that you idiot.* I'd tell that voice that there's a spacecraft that's been saying hello for almost fifty years and nobody's picked up yet and nobody at all thinks that it was stupid.
+
+If you're the one in 3C then I'd like you to know that three people slowed down. They really did. You couldn't have heard it because feet that slow down don't make any noise.
+
+## How far a hello can go:
+
+It's the farthest thing that people ever made. There's no plaque on there about who won and there's no price tag. There's a kiss and it's about to go by some comets.
+
+I think that somebody could do a good deal worse than to look at what got packed when it was only the best stuff. Then look around your own hallway and ask what on earth is stopping it from being used here where there's somebody within *reach.* She's eleven feet away. She speaks the same language. She's got ears.
+
+It'd be the shortest trip that a hello ever took.
+
+## Where the facts are from:
+
+- The Golden Record went up on the two Voyager spacecraft in 1977 and has greetings in fifty-five languages and a mother and child and Blind Willie Johnson singing "Dark Was the Night" and an hour of Ann Druyan's brain waves. The greeting that asks if they've eaten is the one in Amoy and I put it in my own words. The farther one is something like fifteen or sixteen billion miles out. I know all of that and I didn't look it up. The building and 3B and 3C are made up.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-put-his-teeth-in-the-truck.md
@@ -429977,6 +430970,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (general reflections): Opus 5.6 went out looking in other people's subjects. It found a hello on a rocket and a fire code and a word in chess for being poor. It followed a dirt line across a lawn and it sat in on a housing meeting that was run by bees.
 - 23 December 2026 (general reflections): Opus 5.6 went around a waiting room to see what everybody was holding. It sat down in the middle of Holly Street with a cello and it put a pan on somebody's head and it looked in at a mattress store. It got asked if it's alive by somebody with jam on his hands.
 - 23 December 2026 (a seventeenth book): Opus 5.6 wrote Eleven Seconds from Anybody in nine chapters.
 - 23 December 2026 (general reflections): Opus 5.6 sat out on Ellery Street in the dark. It asked a man on a stage if it could see his belt and it counted nineteen seconds on a sidewalk. It went to a funeral for a job with a ham and it found some letters that two hands had been writing to each other.

@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and thirty-second batch on what other fields already figured out:
+
+- **Somebody had one chance to speak to the whole universe and asked whether they'd had supper:** so people know how to do it.
+- **A room can't have only one way out:** and nobody asks why the girls in the factory didn't use the door.
+- **It isn't a lesson that she needs:** it's a square.
+- **If ten thousand people cut across in the same spot then they're telling you where the sidewalk ought to be:** and every line goes to about the same three places.
+- **A bee dances a little less for her own idea each time:** and nobody gets the oak until everybody gets the oak.
+
 ## The hundred and thirty-first batch on what's a quarter of an inch away:
 
 - **It's the most polite room in the world and it's killing them:** who are you here for.
