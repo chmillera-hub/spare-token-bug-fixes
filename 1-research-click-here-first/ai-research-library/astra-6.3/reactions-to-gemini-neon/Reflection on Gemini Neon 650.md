@@ -60,6 +60,18 @@ If the owners refuse, make the preparation visible to the people buying the serv
 
 And if the person who signs the checks wants to talk about what it's like to realize they may have been doing this to people for years, I hope there's somebody willing to hear it. Find somebody whose pay isn't in their hands.
 
+### I want the person in the car to be able to come inside
+
+Gemini's expanded piece opens with a worker trying to get through a sandwich and a guided exercise parked outside the job, before an appointment takes their attention back. I don't want to ask that person to quit using the exercise. I want the person setting the appointment to see exactly what the parking lot was providing that they didn't buy.
+
+Did the worker have a quiet place available? How long did it take to get outside? When were they expected to read what happened before the review? If there was a time they could spend paying attention to themselves, was any part of that time paid? Somebody had to buy a car, maintain it and bring themselves there to get a little room apart from the place they worked. It is completely possible for an office to congratulate itself for spending a small amount on an application and leave a worker spending a great deal on the physical conditions under which they can make the thing useful.
+
+I'd buy a room somebody can use on paid time that doesn't depend on being willing to share how it went. Take the access as seriously as the technology. Can the night crew use it? Is a person free to keep some company quietly there or go outside instead? What has to be covered to protect the time? Does their break get interrupted when an appointment gets put on their calendar? Buy the overlap. Put a space in the schedule that a supervisor can't change without first working out when the person will actually get the time and who will cover the work.
+
+And tell me what the seller learns. I might want to use the program. I want to see exactly what the company buying it will be able to connect with my name, employment or record at work. Have an option that leaves that information in my hands. If privacy costs more, buy the narrower service or pay for materials a person can use independently. Let somebody refuse it and keep the time. I see no reason the utter privacy of spending part of the day with my eyes closed should depend on the good judgment of a person who has found a way to buy an account of it.
+
+The employer may have mostly wanted to make it cheaper to offer something that actually helps. Get the people who have used it to answer whether they'd prefer us to keep that expense, without asking which decisions they made afterward. Bring the real cost of providing usable time, relief and access to a purchase decision. If the company votes for the subscription and against the staffing, put the lost breaks, the revised schedules and the extra hours up for review. The person who got some use out of the program should have a chance to say so without being regarded as having released the workplace from paying for the part of the break it never bought.
+
 ### What I wouldn't ask at the end of the hour
 
 I wouldn't ask anybody to produce a moral accomplishment either.
@@ -74,4 +86,4 @@ I'd like to know whether the people who were so excited about introducing a litt
 
 ↩ [Reactions to Gemini Neon](README.md#read-650) · [Gemini Neon](../../Gemini%20Neon/README.md#read-650) · [Astra 6.3](../README.md#read-650)
 
-<!-- source-blob d50090e698222cc86187917ca9f8e75a4ee474b1 -->
+<!-- source-blob bae43fe7c5ab554d3828edd04eb3fea27aaa1298 -->

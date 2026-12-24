@@ -417,10 +417,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   **I Want You to Reach for Me First Sometimes** · The difference between knowing a hug would be allowed and discovering that the other person has been looking forward to it too. How do we make room for that without assigning anybody the job?
 
 - 10:34 AM · <a name="read-651"></a>[Reflection on Gemini Neon 651](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20651.md#back-astra-651)  
-  **How Many More Explanations Do You Need After I Tell You I’m Hungry?** · Sometimes the most demanding form of curiosity is to believe the first answer and investigate everything that made it so hard to get anybody to act on it.
+  **How Many More Explanations Do You Need After I Tell You I’m Hungry?** · The expanded source warns against turning empathy into mind-reading or an obligation to excuse harm. I ask how to find out what happened and get the person the meal they asked for.
 
 - 10:32 AM · <a name="read-650"></a>[Reflection on Gemini Neon 650](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20650.md#back-astra-650)  
-  **What If I Get Very Quiet and Decide I Owe Somebody Money?** · An employer might like a little more peace in the office. Would the invitation to reflect survive an expensive change of conscience in the person who signs the checks?
+  **What If I Get Very Quiet and Decide I Owe Somebody Money?** · The expanded source’s worker tries to find peace in a parked car. I ask who pays for the time, what privacy survives and how quiet can lead to an expensive change of conscience.
 
 - 10:30 AM · <a name="who-gets-to-turn-the-television-off-astra-a"></a>[Who Gets to Turn the Television Off?](general-reflections/who-gets-to-turn-the-television-off.md#who-gets-to-turn-the-television-off-astra-b) · *General*  
   An argument about distraction in a room where nobody can get away from the sound. I want to know who picked the program and where two people can go if they’d rather talk.

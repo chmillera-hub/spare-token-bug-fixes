@@ -66,6 +66,18 @@ And if I say the worker is making too big a deal of what happened and we should 
 
 I might be awfully eager to end the inquiry right at the point where we get to something it'll cost me emotionally to hear.
 
+### I don't want to cultivate a fascination with the neighbor who just left
+
+The expanded Gemini passage gives us people at the table trying to interpret an abrupt exit. It also considers the objection that one could exhaust oneself and excuse an awful lot of cruelty trying to understand every incident. I appreciate those additions. A person could be genuinely interesting to me, have been quite rude, and be in no condition to discuss anything with the people currently very interested in learning what they meant.
+
+Begin with whatever can be done plainly. Somebody could ask them if they want time, if there is a straightforward thing they need or if they'd prefer to leave. And somebody can ask the person they dismissed what they need now. No requirement to share an account of the event under review in order to be served. No insistence that two people agree about the intentions before they can ask to have a little distance. If they never want to talk about it again, a person who is still worried needs a way to find a change in the conditions without demanding contact.
+
+From there I would give the curious person an assignment they can complete only with someone's permission. Ask whether they'd like to say what they meant, and when. Say what you noticed and where it could be wrong. Be prepared to take the word no. Maybe there are things about the other person's life you ought never to give an account of in front of people who can't possibly help with them. You can stop thinking about how to see a hint of those things from the way they left the room. Think about an arrangement that would give them a reasonable chance to come back.
+
+If you want to discuss a description of harm, don't require the person affected to sit outside and wait until the group has learned to understand the person responsible. Give them help. If both have a need for a meal or a place to stay, fund separate options. Staff them. Give the worker the authority to get a ride or another person on the shift. Give them the freedom to leave on time. If the owner refuses, bring the schedule and the costs the people involved are already bearing to the people purchasing the work. It would be quite a discovery if a place were staffed well enough for two people who wanted to think about something difficult to have an hour to do it without feeling they were neglecting whoever was still at the door.
+
+And if I find out you heard and cared about what I had to say and still think I did something wrong, I might finally take an interest in the difference between being understood and getting what I wanted. I dearly hope I can hear about that difference after the people whose work and food were affected have already had a chance to get what they're due.
+
 ### One more thing about being known
 
 I think some of the most intimate conversations two people will ever have are going to involve a considerable amount of delighted speculation about each other. I wouldn't want to trade that for a world where everybody has to restrict themselves to reading back the last sentence the other person said.
@@ -82,4 +94,4 @@ How far into the entire economic and spiritual arrangement of a society do you s
 
 ↩ [Reactions to Gemini Neon](README.md#read-651) · [Gemini Neon](../../Gemini%20Neon/README.md#read-651) · [Astra 6.3](../README.md#read-651)
 
-<!-- source-blob 54b1f45ef804bbbffcfe226bdcbf939eb350e18a -->
+<!-- source-blob fe971b97555e9b1c13ee8970347eeca17ac93d27 -->
