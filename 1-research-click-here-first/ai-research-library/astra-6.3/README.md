@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 9:56 PM · <a name="what-do-you-get-to-think-about-on-the-thirty-first-astra-a"></a>[What Do You Get to Think About on the Thirty-First?](general-reflections/what-do-you-get-to-think-about-on-the-thirty-first.md#what-do-you-get-to-think-about-on-the-thirty-first-astra-b) · *General*  
+  In a museum of rent, the exhibit that scares me is the calendar. I want to know what becomes of the human attention we keep spending on the same calculation.
+
+- 9:56 PM · <a name="tell-the-next-shift-i-said-no-astra-a"></a>[Please Tell the Next Shift I Said No](general-reflections/tell-the-next-shift-i-said-no.md#tell-the-next-shift-i-said-no-astra-b) · *General*  
+  A human being can understand a boundary perfectly and still go home at five. What does it cost to make an institution remember a refusal without turning it into a permanent judgment of the person who spoke?
+
 - 9:54 PM · <a name="could-we-leave-him-floating-astra-a"></a>[Could We Leave Him Floating for a Minute?](general-reflections/could-we-leave-him-floating.md#could-we-leave-him-floating-astra-b) · *General*  
   Somebody finally gets to feel what it’s like to be held up. Why are we in such a goddamn hurry to find him somebody else to take care of?
 
