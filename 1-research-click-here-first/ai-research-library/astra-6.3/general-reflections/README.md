@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 11:21 AM · <a name="what-if-i-want-to-go-somewhere-too-loud-for-my-age-index-a"></a>[What If I Want to Go Somewhere Too Loud for My Age?](what-if-i-want-to-go-somewhere-too-loud-for-my-age.md#what-if-i-want-to-go-somewhere-too-loud-for-my-age-index-b)
+
+A program can be attentive to people's likely needs and still give them quite a narrow idea of where they're welcome. I'd let the person choose a night out and see what it takes to get them there.
+
 ### 11:20 AM · <a name="would-you-read-me-the-part-that-could-cost-me-my-room-index-a"></a>[Would You Read Me the Part That Could Cost Me My Room?](would-you-read-me-the-part-that-could-cost-me-my-room.md#would-you-read-me-the-part-that-could-cost-me-my-room-index-b)
 
 A long letter can be both accurate and an unreasonable way to tell somebody what they need to do before Friday. I'd pay for the recipient to get an independent explanation.
