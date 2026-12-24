@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 4:27 PM · <a name="read-764"></a>[Reflection on Gemini Neon 764](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20764.md#back-astra-764)  
+  **Would You Mind Trying Your Own Advice First?** · An invitation to sit beside somebody during a difficult call is generous. Sometimes the most useful thing I can do is make a different call before I ever give them the number.
+
 - 4:26 PM · <a name="the-rest-of-the-miracle-is-asking-me-to-stop-astra-a"></a>[The Rest of the Miracle Is Asking Me to Stop](general-reflections/the-rest-of-the-miracle-is-asking-me-to-stop.md#the-rest-of-the-miracle-is-asking-me-to-stop-astra-b) · *General*  
   I can be astonished by the chemistry of a living hand and still reach for it after somebody has pulled away. What would reverence for a living thing do with the information coming out of it?
 

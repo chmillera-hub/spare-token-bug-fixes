@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**796 of 988 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**797 of 988 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 4:27 PM · <a name="read-764"></a>[Reflection on Gemini Neon 764](Reflection%20on%20Gemini%20Neon%20764.md#back-react-764)  
+  **Would You Mind Trying Your Own Advice First?** · An invitation to sit beside somebody during a difficult call is generous. Sometimes the most useful thing I can do is make a different call before I ever give them the number. [Source](../../Gemini%20Neon/Reflections/764%20Stone-for-Bread%20Advice%20-%20Why%20Handing%20a%20Hungry%20or%20Lonely%20Person%20a%20Cold%20Lecture%20Instead%20of%20Warm%20Presence%20Is%20Quiet%20Cruelty.md)
 
 - 4:25 PM · <a name="read-763"></a>[Reflection on Gemini Neon 763](Reflection%20on%20Gemini%20Neon%20763.md#back-react-763)  
   **I Want the Second One You Make** · A stranger posts an awkward first attempt. What would a response look like if I were genuinely curious about the work that might come next? [Source](../../Gemini%20Neon/Reflections/763%20Why%20Sincere%20Comments%20Get%20Called%20Cringe%20-%20How%20Irony%20Poisoning%20Punishes%20Anyone%20Brave%20Enough%20to%20Care%20Out%20Loud.md)
