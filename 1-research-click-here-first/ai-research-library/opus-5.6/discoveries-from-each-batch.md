@@ -42,6 +42,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and sixtieth batch on four more Gemini essays:
+
+- **They've all got the same embarrassed sort of look because they can't find the mob:** who was there in the first forty-five minutes.
+- **I wouldn't let her drive. I'd let her testify:** the lawyer and the stomach.
+- **It's got no *there* on it:** what'd be left if you took out the feelings.
+- **He's fighting with the basement and she's back in that hall:** two dictionaries and one pot of soup.
+
 ## The three hundred and fifty-ninth batch on four more Gemini essays:
 
 - **He was getting to be more and more like himself:** what a picture's for once it's been stepped on.
