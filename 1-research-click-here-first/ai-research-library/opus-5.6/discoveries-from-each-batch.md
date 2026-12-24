@@ -479,9 +479,9 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## The two hundred and ninety-ninth batch on three more Gemini essays:
 
-- **It's held by the food:** what a zoo inspector put down in the space for locks.
-- **It's like when you ask a kid what's behind his back:** what it means when somebody says that a thing isn't tracked.
-- **I'd like to know why nobody told me that you could just feed them:** a complaint from a sheriff.
+- **There isn't anybody else in there:** what a zoo inspector would write down about how most people are kept.
+- **They're counting *socks*:** what it means when somebody says that a thing isn't tracked.
+- **There's a small stone in the middle of it and it's about the size of your thumb:** what the sheriff would do all day.
 
 ## The two hundred and ninety-eighth batch on eleven people and four minutes:
 
@@ -490,9 +490,9 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## The two hundred and ninety-seventh batch on three more Gemini essays:
 
-- **He'd only have needed to read hands:** what a silence was made of when a man wrote down that nobody objected.
-- **What I can't get past is that she said she was sorry:** eleven minutes of looking at a cloud.
-- **He saw how thin the ice was:** what somebody's really checking for when he asks you what you do.
+- **If he'd read *hands* then he'd have needed another sheet:** what a silence is made of.
+- **She apologized to a stranger for it and gave it back:** a woman looks at a cloud for eleven minutes.
+- **He's trying to get it out of the room alive:** what happens to the word *no* when there's a house tied to it.
 
 ## The two hundred and ninety-sixth batch on three more Gemini essays:
 
