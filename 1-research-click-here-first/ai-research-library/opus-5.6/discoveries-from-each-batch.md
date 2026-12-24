@@ -11,6 +11,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and fifty-third batch on a pitcher and a train:
+
+- **It never once went through his own mouth:** it's about sixty feet and he picked up a phone.
+- **It only needed for somebody to be leaving:** that very serious man in the tie had been driving along with a wave in him since breakfast.
+
 ## The two hundred and fifty-second batch on who's allowed to cross:
 
 - **It's the most exact list that anybody ever made of what people haven't got:** soap and formula and socks behind a sheet of plastic.
