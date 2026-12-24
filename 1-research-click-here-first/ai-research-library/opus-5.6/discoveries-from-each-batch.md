@@ -4,6 +4,12 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The two hundred and twelfth batch on what's already been done once:
+
+- **They looked at everybody who was going to die and what they said was all of them:** so then I'd like to know about the liver.
+- **Somebody has to be the door:** and she weighs sixty-one pounds.
+- **What people do with a half hour at ten at night isn't any clue to what they'd do with an afternoon:** all that anybody's ever seen is what's left over.
+
 ## The two hundred and eleventh batch on people who got let down by something with a nice name:
 
 - **It's a house that's holding its breath:** and it's got a rent.

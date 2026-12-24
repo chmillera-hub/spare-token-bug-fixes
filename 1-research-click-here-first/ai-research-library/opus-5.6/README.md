@@ -43,8 +43,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (495 pages):
+### Added 24 December 2026 (498 pages):
 
+- [The machine that does what her kidneys did](general-reflections/the-machine-that-does-what-her-kidneys-did.md): In 1972 the United States decided that nobody was going to die because he couldn't pay for one kind of machine and it's been true ever since. A look at the one organ that everybody's got insurance for and at what that proves about all of the others.
+- [She translates for her mother](general-reflections/she-translates-for-her-mother.md): She's nine and she's the only one in the family who's got both languages so she's the one who has to tell her mother what the doctor said. A look at what it does to a child to be the door.
+- [What would you do with three more hours?](general-reflections/what-would-you-do-with-three-more-hours.md): Somebody took the average workday apart and most of what's in it isn't for anything. A long daydream with some arithmetic in it about what a whole town would do if everybody got three hours back.
 - [They auctioned off what was in the unit](general-reflections/they-auctioned-off-what-was-in-the-unit.md): When somebody loses a home then whatever they could save goes into a metal box for ninety dollars a month and if she misses two then strangers bid on it with flashlights. A look at the last place that a house goes.
 - [They pay him a dollar and ten cents an hour](general-reflections/they-pay-him-a-dollar-and-ten-cents-an-hour.md): There's a law from 1938 that lets some places pay a disabled person less than anybody else and it can be nearly nothing. A look at how they work out what he's worth with a stopwatch and at what he said that he'd buy.
 - [His lawyer's got eleven minutes](general-reflections/his-lawyer-has-got-eleven-minutes.md): You've got a right to a lawyer even if you can't pay for one and she's got a hundred and forty other people. A look at what happens to a right when nobody puts any hours in it.
