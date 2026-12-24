@@ -42,6 +42,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and eighty-fourth batch on eight more Gemini essays:
+
+- **You don't have to buy the rest of the song in order to have the sun rise:** for anybody whose throat shut at the third verse.
+- **She got it. It was a quarter past ten:** what nobody wrote down.
+- **It's got to have onions in it:** why unpaid tests look all right until somebody's cooking.
+- **Has anybody tried pizza?** what to ask the next time that something's complicated.
+- ***Wet:*** a sign to hang on a string after somebody's learned something.
+- **Can you finish the sentence?** when to ring the bell and when to just sit over there.
+- **You've been handing her ten of the same plank:** what a good question's telling you.
+- **Being alone's the second worst thing in it:** what a million grandmothers think.
+
 ## The three hundred and eighty-third batch on eight more Gemini essays:
 
 - **How many of them left with it broken?** one number that nobody's made to count.
