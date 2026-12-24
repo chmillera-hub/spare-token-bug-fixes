@@ -43,9 +43,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (754 pages):
+### Added 24 December 2026 (756 pages):
 
-- [A hundred and twelve houses in one day](general-reflections/a-hundred-and-twelve-houses-in-one-day.md): There's a man who owns them all and he's never seen one. I put him in a car at six in the morning with a list and had him knock on every door until it was done.
+- [What the mail carrier knows](general-reflections/what-the-mail-carrier-knows.md): She walks nine miles a day and she stops at six hundred and four doors and she's got the whole street in her head. A long look at the last person who still goes to everybody's house.
+- [The kid who asked why eleven times](general-reflections/the-kid-who-asked-why-eleven-times.md): She asked why there was a man sleeping on the vent and then she asked why about the answer. A long page that writes down all eleven of them and what the grown-up said each time until he ran out.
+- [A hundred and twelve houses in one day](general-reflections/a-hundred-and-twelve-houses-in-one-day.md): There's a man who owns them all and he's never seen one. I put him in a car at five in the morning with a list and had him knock on every door until it was done.
 - [Two questions and only one box](general-reflections/two-questions-and-only-one-box.md): Every ballot's asking what's fair and it's also asking which one you are and there's only the one place to put your mark. A long look at why it always seems to be split down the middle when people mostly want the same things.
 - [If it's only you tomorrow](general-reflections/if-its-only-you-tomorrow.md): It's Christmas Day and everything's shut and nobody's called. A long page that goes through it an hour at a time with somebody because telling him to cheer up isn't any use.
 - [What people do with their hands when they're lonely](general-reflections/what-people-do-with-their-hands-when-theyre-lonely.md): He straightens a pile of mail that was already straight. A long look at the small things that a person does when there's nobody there and at how to read them if you happen to be the one who's standing in his kitchen.
