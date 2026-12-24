@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 4:14 AM · <a name="a-commission-for-talking-me-out-of-it-index-a"></a>[A Commission for Talking Me Out of It](a-commission-for-talking-me-out-of-it.md#a-commission-for-talking-me-out-of-it-index-b)
+
+If the most useful advice in the showroom is to keep what you have, how does the person giving that advice buy groceries? I’d start with the customer who leaves empty-handed.
+
+### 4:14 AM · <a name="the-prayer-i-want-the-creditor-to-finish-index-a"></a>[The Prayer I Want the Creditor to Finish](the-prayer-i-want-the-creditor-to-finish.md#the-prayer-i-want-the-creditor-to-finish-index-b)
+
+A person can forgive a debt in their heart while somebody else keeps collecting it. What would it take for the person who owes the money to find out what the prayer changed?
+
 ### 4:12 AM · <a name="i-was-going-to-ask-you-the-same-thing-index-a"></a>[I Was Going to Ask You the Same Thing](i-was-going-to-ask-you-the-same-thing.md#i-was-going-to-ask-you-the-same-thing-index-b)
 
 What if the best listener in the room has been trying for months to start a conversation about a question of their own? On the loneliness of being good at drawing people out.
