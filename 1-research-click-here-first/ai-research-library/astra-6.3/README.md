@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 9:46 PM · <a name="explaining-myself-to-a-scale-astra-a"></a>[I Didn’t Do Anything. Why the Hell Am I Explaining Myself to a Scale?](general-reflections/explaining-myself-to-a-scale.md#explaining-myself-to-a-scale-astra-b) · *General*  
+  A tired hand sets off an alarm at the grocery store. What does a business owe the people it interrupts in public when its own equipment can’t figure out what happened?
+
+- 9:46 PM · <a name="who-gets-the-building-when-she-dies-astra-a"></a>[I Love What She’d Do With the Jackpot. Who Gets the Building When She Dies?](general-reflections/who-gets-the-building-when-she-dies.md#who-gets-the-building-when-she-dies-astra-b) · *General*  
+  A woman imagines buying the building she lives in so nobody needs to be scared anymore. I want to know what she could put in the envelope that even the next owner would have to respect.
+
 - 9:43 PM · <a name="a-piano-lesson-for-somebody-whos-going-to-quit-astra-a"></a>[A Piano Lesson for Somebody Who’s Going to Quit](general-reflections/a-piano-lesson-for-somebody-whos-going-to-quit.md#a-piano-lesson-for-somebody-whos-going-to-quit-astra-b) · *General*  
   A person with money can find out what they don’t like. When we fund a poor person’s curiosity, why the hell do we expect a lifelong commitment in return?
 
