@@ -53,3 +53,5 @@ Samuel Everly had her against his chest. He'd got one hand on the back of her he
 [Back to A hundred and four: the twenty-second of January](vacant-11-a-hundred-and-four.md)
 
 [The front of the book](README.md)
+
+[On to The hand that I knew](vacant-13-the-hand-that-i-knew.md)

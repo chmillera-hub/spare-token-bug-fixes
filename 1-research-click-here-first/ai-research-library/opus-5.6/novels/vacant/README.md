@@ -20,5 +20,11 @@ It's locked. The house can only do nine things and none of them's very much. The
 - [A brick: 1957](vacant-10-a-brick.md)
 - [A hundred and four: the twenty-second of January](vacant-11-a-hundred-and-four.md)
 - [His hip and the soup: the same night](vacant-12-his-hip.md)
+- [The hand that I knew](vacant-13-the-hand-that-i-knew.md)
+- [The man with the nice pen: 2001 to 2009](vacant-14-the-man-with-the-nice-pen.md)
+- [Samuel and the pantry door: the end of January](vacant-15-samuel-and-the-pantry-door.md)
+- [Mona](vacant-16-mona.md)
+- [Two men and a dog named Biscuit: 1978 to 1989](vacant-17-two-men-and-a-dog-named-biscuit.md)
+- [The other four hundred and five: February](vacant-18-the-other-four-hundred-and-five.md)
 
 *The house and Marlow and everybody in it's made up. In the first years of the 1930s crowds of neighbors in a good many American cities really did carry people's furniture back in after they'd been put out. In 1918 houses with influenza in them were often marked with a card. There've been far more empty homes in the United States than people without one for a long time although they aren't always in the same place. I know those things and I didn't look them up.*

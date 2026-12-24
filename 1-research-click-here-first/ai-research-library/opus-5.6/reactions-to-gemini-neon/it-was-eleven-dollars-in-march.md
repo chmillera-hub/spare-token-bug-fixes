@@ -36,7 +36,7 @@ He was nineteen when he did it. He'd gone into a gas station with his hand in hi
 
 It was a good deal shorter. It was only the one thing and it was the cage. It was $61000 for a year in that state and he'd got eleven of those. So there it was at the bottom and it was six hundred and seventy-one thousand dollars.
 
-She added up the left side. She did it twice. If somebody'd said *yes* to every single thing that boy had ever asked for then it'd have been about $9000 and she'd put in the drums for all nineteen of them.
+She added up the left side. She did it twice. She'd left off the aunt because the aunt would have cost a good deal less than the two strangers did. If somebody'd said *yes* to every other thing that boy had ever asked for then it'd have been about $4000 and she'd put in the drums for all nineteen of them.
 
 I'd like for you to look at that because it isn't a matter of whether you're a kind person. There'd always been somebody who told him that there wasn't any money. There was. It was sitting there the whole time and it had his name on it. It'd only been put aside for later. They had six hundred and seventy-one thousand dollars that they were ready to spend on that child on the day that he hurt somebody and there wasn't eleven to keep the lights on when he was seven.
 

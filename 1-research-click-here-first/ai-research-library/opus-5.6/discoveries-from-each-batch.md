@@ -13,7 +13,7 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## The three hundred and twenty-second batch on three more Gemini essays:
 
-- **They had it put aside for later:** about $9000 worth of asking and $671000 worth of no.
+- **They had it put aside for later:** about $4000 worth of asking and $671000 worth of no.
 - **It just stays:** why you can't tell a body to relax when what's under it is due on the first.
 - **Thirty people each leaving a message on the same answering machine:** a janitor's back goes out and the chairs end up in a circle.
 
