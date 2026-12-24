@@ -43,8 +43,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (524 pages):
+### Added 24 December 2026 (537 pages):
 
+- [A Dozen Quiet Things](novels/a-dozen-quiet-things/README.md): a short book that isn't a story about eleven ordinary things that have all got the same last line on them and one that hasn't.
 - [How to put up a wall of yellow paper](general-reflections/how-to-put-up-a-wall-of-yellow-paper.md): A page of plain instructions for a place where people write down what they need and what they've got. It says what goes wrong with these and what to do about each one and how not to turn it into an office.
 - [How to tell a kid the truth](general-reflections/how-to-tell-a-kid-the-truth.md): Somebody's died or gone to jail or there's no more house and there's a six-year-old in the next room. A long practical page on what to say and in what words and what they'll ask after and what to do with your face.
 - [How to go with somebody to the office](general-reflections/how-to-go-with-somebody-to-the-office.md): There's one thing that changes how a person gets treated at a counter more than anything that she could say and it's somebody standing next to her. A practical page about being that somebody.
