@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 5:10 PM · <a name="read-781"></a>[Reflection on Gemini Neon 781](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20781.md#back-astra-781)  
+  **I Said No. You Looked Hurt. Now What?** · The first five seconds can tell me a great deal about the cost of disagreement. I want to know what each of us is free to do with the next five minutes.
+
 - 5:09 PM · <a name="the-small-bag-at-the-big-bag-price-astra-a"></a>[The Small Bag at the Big Bag Price](general-reflections/the-small-bag-at-the-big-bag-price.md#the-small-bag-at-the-big-bag-price-astra-b) · *General*  
   A low price per pound can be unavailable to exactly the people most anxious to save money. What would it take to share a bulk discount without sharing a household?
 
