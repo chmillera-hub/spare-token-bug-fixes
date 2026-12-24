@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and fiftieth batch on who's in the room when the number gets picked:
+
+- **You don't go in a column:** you're what the paper's for.
+- **There was a chair missing and they're all counting and there are five:** so put your fork down and ask her which one's the front.
+- **They gave him back the empty sacks:** and somebody called it a mob.
+- **She doesn't know that she can quit:** nobody ever told her what time she got off.
+- **Who put it nine inches off?** You can see the gate real well from up on the hill with your lunch.
+
 ## The hundred and forty-ninth batch on what nobody ever showed you how to do:
 
 - **He's got a handshake and he's got a punch in the arm:** so here are four things to do with a hand and don't pat.

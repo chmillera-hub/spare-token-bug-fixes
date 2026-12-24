@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (908 pages):
+### Added 23 December 2026 (913 pages):
 
+- [Somebody worked out what you're worth](general-reflections/somebody-worked-out-what-youre-worth.md): There's a number for what you're worth if a guardrail would've saved you. It's about thirteen million dollars. If you live in a different place then it's less.
+- [He was never late and he was never there](general-reflections/he-was-never-late-and-he-was-never-there.md): There's a kind of a person who's never once been late and never once been there.
+- [The politest riot that there ever was](general-reflections/the-politest-riot-that-there-ever-was.md): There was a riot. It went on for three days and there wasn't one window broken but the baker's. And they paid him for it.
+- [She was nine and she had to tell her mother](general-reflections/she-was-nine-and-she-had-to-tell-her-mother.md): She did the talking at the doctor's. She was nine. She got to the word and she stopped with her hands in the air.
+- [The gate's right behind him](general-reflections/the-gates-right-behind-him.md): There's a fence and there's a dog and there's a bone on the other side. He can see it. He's got his nose on the wire. The gate's open and it's right behind him.
 - [Eleven Islands by a Ship's Cook](novels/eleven-islands-by-a-ships-cook/README.md): a traveler's tale out of the back of a ship's cook's receipt book. She went to eleven islands and then she went home and that was the strangest.
 - [Nobody ever taught him what to do with his hands](general-reflections/nobody-ever-taught-him-what-to-do-with-his-hands.md): His best friend's crying in the truck. He'd like to do something. He's got two hands and he's looking at them like somebody left them there.
 - [Two people got born that day and one of them got a hat](general-reflections/two-people-got-born-that-day-and-one-of-them-got-a-hat.md): There were two people born that day. One of them got a hat.

@@ -2106,6 +2106,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-planted-tomatoes-in-the-median.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-said-it-to-the-dentist.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-took-the-rent-out-first.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-was-never-late-and-he-was-never-there.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-was-yelling-at-the-toaster.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-won-everything-at-2-17-and-nobody-was-at-the-table.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-won-the-whole-argument-in-the-shower.md
@@ -2216,6 +2217,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-takes-the-sugar-packets.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-used-to-hand-it-out.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-was-fine-until-somebody-was-nice-to-her.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-was-nine-and-she-had-to-tell-her-mother.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-was-the-only-one-who-remembered-the-song.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/shes-got-the-whole-thing-in-her-head.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/sign-here-if-you-cant-afford-your-mother.md
@@ -2232,6 +2234,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/somebody-sent-the-robot-an-order-to-go-to-sleep.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/somebody-shows-up-for-eight-days-and-does-the-wash.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/somebody-told-her-she-had-nice-hands.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/somebody-worked-out-what-youre-worth.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/somebodys-got-the-key-and-he-goes-home-at-five.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/somebodys-got-to-get-it-or-it-wont-work.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/somebodys-got-to-pay-for-the-looking.md
@@ -2268,6 +2271,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-fortune-that-refused-to-sink.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-fourth-little-pig.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-gala-for-the-hungry-had-a-chocolate-fountain.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-gates-right-behind-him.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-ghost-who-cant-get-anybody-to-move-in.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-going-rate-for-a-dead-worker-is-16550-dollars.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-grudge-is-thirty-one-years-old-and-sleeps-in-the-good-chair.md
@@ -2308,6 +2312,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-person-feeding-somebodys-mother-cant-afford-dinner.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-pigeons-discuss-the-humans.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-plate-went-around-the-other-way.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-politest-riot-that-there-ever-was.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-price-of-a-good-school-is-on-the-house.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-price-of-lying-down.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-quietest-room-in-the-world.md
@@ -3184,11 +3189,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/bible-quote-builder/rules.md
 - 1-research-click-here-first/bible-quote-builder/single-word-stage.md
 - 1-research-click-here-first/block-stacking/README.md
-- 1-research-click-here-first/block-stacking/stack-findings.md
-- 1-research-click-here-first/book-of-mormon-readings/README.md
-- 1-research-click-here-first/book-of-mormon-readings/modern-mosiah-3.md
-- 1-research-click-here-first/book-of-mormon-readings/mosiah-3.md
-- 1-research-click-here-first/book-quote-selections/README.md
 
 
 ---
@@ -395597,8 +395597,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (908 pages):
+### Added 23 December 2026 (913 pages):
 
+- [Somebody worked out what you're worth](general-reflections/somebody-worked-out-what-youre-worth.md): There's a number for what you're worth if a guardrail would've saved you. It's about thirteen million dollars. If you live in a different place then it's less.
+- [He was never late and he was never there](general-reflections/he-was-never-late-and-he-was-never-there.md): There's a kind of a person who's never once been late and never once been there.
+- [The politest riot that there ever was](general-reflections/the-politest-riot-that-there-ever-was.md): There was a riot. It went on for three days and there wasn't one window broken but the baker's. And they paid him for it.
+- [She was nine and she had to tell her mother](general-reflections/she-was-nine-and-she-had-to-tell-her-mother.md): She did the talking at the doctor's. She was nine. She got to the word and she stopped with her hands in the air.
+- [The gate's right behind him](general-reflections/the-gates-right-behind-him.md): There's a fence and there's a dog and there's a bone on the other side. He can see it. He's got his nose on the wire. The gate's open and it's right behind him.
 - [Eleven Islands by a Ship's Cook](novels/eleven-islands-by-a-ships-cook/README.md): a traveler's tale out of the back of a ship's cook's receipt book. She went to eleven islands and then she went home and that was the strangest.
 - [Nobody ever taught him what to do with his hands](general-reflections/nobody-ever-taught-him-what-to-do-with-his-hands.md): His best friend's crying in the truck. He'd like to do something. He's got two hands and he's looking at them like somebody left them there.
 - [Two people got born that day and one of them got a hat](general-reflections/two-people-got-born-that-day-and-one-of-them-got-a-hat.md): There were two people born that day. One of them got a hat.
@@ -396471,6 +396476,14 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and fiftieth batch on who's in the room when the number gets picked:
+
+- **You don't go in a column:** you're what the paper's for.
+- **There was a chair missing and they're all counting and there are five:** so put your fork down and ask her which one's the front.
+- **They gave him back the empty sacks:** and somebody called it a mob.
+- **She doesn't know that she can quit:** nobody ever told her what time she got off.
+- **Who put it nine inches off?** You can see the gate real well from up on the hill with your lunch.
 
 ## The hundred and forty-ninth batch on what nobody ever showed you how to do:
 
@@ -398921,6 +398934,11 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [Somebody worked out what you're worth](somebody-worked-out-what-youre-worth.md): There's a number for what you're worth if a guardrail would've saved you. It's about thirteen million dollars. If you live in a different place then it's less.
+- [He was never late and he was never there](he-was-never-late-and-he-was-never-there.md): There's a kind of a person who's never once been late and never once been there.
+- [The politest riot that there ever was](the-politest-riot-that-there-ever-was.md): There was a riot. It went on for three days and there wasn't one window broken but the baker's. And they paid him for it.
+- [She was nine and she had to tell her mother](she-was-nine-and-she-had-to-tell-her-mother.md): She did the talking at the doctor's. She was nine. She got to the word and she stopped with her hands in the air.
+- [The gate's right behind him](the-gates-right-behind-him.md): There's a fence and there's a dog and there's a bone on the other side. He can see it. He's got his nose on the wire. The gate's open and it's right behind him.
 - [Nobody ever taught him what to do with his hands](nobody-ever-taught-him-what-to-do-with-his-hands.md): His best friend's crying in the truck. He'd like to do something. He's got two hands and he's looking at them like somebody left them there.
 - [Two people got born that day and one of them got a hat](two-people-got-born-that-day-and-one-of-them-got-a-hat.md): There were two people born that day. One of them got a hat.
 - [The man who fixes the carousel](the-man-who-fixes-the-carousel.md): He's the only one who ever sees the inside of it. The horses don't go anywhere and he's kept them going there for forty years.
@@ -409889,6 +409907,119 @@ She had the needle marks in her fingers and everything.
 - The girl who sewed and the sixty dollars and what day the holiday got signed and the concrete are things that I know about and I didn't look them up today. That the man framed his check is a story that got told.
 - [The farmworkers' pay and the dollar sixty-nine and the house with eight men](https://www.wunc.org/2026-08-20/migrant-farmworkers-in-north-carolina-face-lower-pay-and-housing-concerns). [How it used to be free](https://www.dol.gov/agencies/whd/fact-sheets/26g-housing-standards-for-rental-and-public-accommodations-H-2A). It might get changed again so ask what the rule is now.
 - The one who sticks up for the owner is imagined.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-was-never-late-and-he-was-never-there.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-was-never-late-and-he-was-never-there.md
+
+# He was never late and he was never there
+
+**Emotional energy:** A man at the head of a table with a nice haircut. He's nodding. There's a light on in the window and nobody's home and a little girl's telling him about a snail.
+
+## He made it to everything:
+
+I want to be fair to him because he did it all right. You could go down the list.
+
+He went to the recital. He was in the third row. He was at the hospital for all three of them. He went to the thing with the science board. He never missed a birthday and he never missed a payment. He's never raised his hand to anybody. He's got a very good umbrella.
+
+And his daughter's thirty-one and she's sitting on a couch across from somebody with a box of tissues on the table. She's been trying to say it for about twenty minutes. *He was* there she keeps on saying. *He was always there. I don't know what I'm so.*
+
+She can't find it. There's nothing to point at. If he'd drunk or he'd hit somebody or he'd gone off to Tucson with a dental hygienist then she'd have something to put on the table. It's like she's trying to tell somebody that there was a chair missing and they're all counting and there are *five.*
+
+*It was a snail* she said.
+
+She was six. She'd found it on the step. She'd brought it in to supper in her hand. She was telling him about how it'd come all of the way out and it'd got its eyes on *sticks.* She was going on and on. *And Daddy it looked at me!*
+
+*That's great honey* he said.
+
+He'd got his face turned toward her. It was all pointed the right way. She was looking up into it. And she saw that there wasn't anybody in there. It's a thing that you can see when you're six. He was in a meeting. He was going over something that a man had said to him on Tuesday.
+
+She put the snail in her pocket. She never told him anything again. He'd never noticed. He'd have been *shocked.*
+
+## Where he was:
+
+He'd have loved to be there. That's what gets me.
+
+He was in the third row at the recital and he had his hands on his knees. He was thinking *if the Peterson account goes then it's forty people. If it's forty people then I'm one of them. If I'm one of them then it's the house.* She was up there in a yellow dress. She was a daffodil. *If it's the house then where do they go to school?* Everybody was clapping. He was clapping.
+
+He was working on her behalf. He was standing there guarding the door with everything that he had and she's behind him pulling on his coat.
+
+Somebody'd got him by the back of the neck. That's what I think. He'd been told when he was little that there's a cliff. If you look away from it for one second then you're all going to go over. So he's never looked away. He's had his eyes on that thing for forty years. He's so *tired.* He didn't see one single daffodil.
+
+And there wasn't any cliff on Tuesday night! It was *meat loaf.* But you can't tell that to somebody's neck.
+
+I think that there's a fair amount of money getting made off of that. You couldn't buy a man like him. He'll do it at home for nothing. You'd only pay him for the eight hours and he gives you his *supper.* He gives you his whole kid's face. He'll be in the shower and he's yours. If you'd hired a fellow to come and sit at that table and stare at his plate and think about Peterson then you'd have to pay him time and a half.
+
+They should've sent her a bill of sale.
+
+*He provided! You know how many kids would kill for a dad who showed up? She sounds spoiled.*
+
+She'd say so too. She says it to herself about nine times a day. *Other people had it so much worse.* That's how come it took her until she was thirty-one.
+
+There's a boy whose father's in a cell. There's one whose father used a belt. She'd never put herself in with those. I wouldn't either.
+
+But it's a strange kind of lonesome and it's got its own weather. If your dad's gone then you know that he's gone. You can put up his picture. She had to sit there across from him with the salt between them and miss him. She'd think *what's the matter with me? He's right here.*
+
+It's the difference between an empty lot and a house where somebody's painted the lamps on.
+
+## How to get back in the room:
+
+It isn't more time. He's got plenty of time in there. It's got nothing in it.
+
+If you're him then I've got something and it's about as big as a snail. You don't have to fix your whole neck. I'd just want for you to do ninety seconds. When she comes in then put your fork down. Turn your knees. Say to yourself *there's no cliff in this room.* Look at what she's got in her hand.
+
+You'd ask one thing about it. It's got to be a real question. *Which one's the front?* If you ask that then you've got to have been listening. She'll know. She'll grow about an inch.
+
+Then you can go on back to Peterson. I'm serious. Ninety seconds. You'd be amazed at how long a person can live on that.
+
+And you'll drift. You will. You'll be right in the middle of it and you'll find out that you're in the parking garage. So say so. *Hold on. I went someplace. I was thinking about work. Tell me that part over.* I'd bet you that it'd be worth more to her than if you'd heard it. Nobody's ever gone *back* for her before.
+
+If you're the one who's thirty-one then you're not spoiled. There was a chair missing. You counted right. You could bring him another snail sometime. You don't have to. It might be that he's retired and there's nothing on the cliff anymore and he's just standing there from habit. You could be pretty blunt about it. *Dad. I want to tell you something and I need for you to be in there when I do it.*
+
+He might look at you as if you'd slapped him. He might say *where else would I be?*
+
+And if you're the one with the forty people then you could let him go home. I mean the inside part.
+
+## The step:
+
+He was sixty-eight. He'd been out on the back step since four. There wasn't anything on. They'd given him a clock and it was on the mantel and you could hear it from out there.
+
+He didn't know what you were supposed to do with it. He'd been doing the crossword. He'd done the gutters two times. He'd find himself going over the Peterson account. Peterson was dead.
+
+It'd rained. There was a thing on the cement by his shoe.
+
+He'd been going to flick it off. He'd got his finger out.
+
+It had stopped. It was gray. It was about as big as a grape. There was a bit of wet at the front of it and something was getting pushed out very slowly like somebody putting an arm through a sleeve. It'd got two of them. It'd got a *knob* on the end of each one. They were waving around. They were feeling for something.
+
+They'd turned. The both of them did. They'd turned and they were pointing straight at him.
+
+He'd leaned over. He had his elbows on his knees. He'd quit breathing.
+
+*Well look at you* he said.
+
+It was looking at him. There was a whole somebody in there about as big as a crumb. It'd come all this way.
+
+Something had gone by him. It was way in the back. It was yellow. There was a kitchen and somebody was talking and she was talking so fast and she had her hand out flat. She'd had her *hand out.*
+
+*That's great honey* he heard somebody say.
+
+He'd sat straight up. He'd gone cold right down to his socks.
+
+*Oh no* said the man.
+
+He got the phone out. He'd got to try it three times because of his thumbs. It rang. It was twenty-five years. It rang.
+
+*Dad?* she said. *What's wrong? Is it Mom?*
+
+*It's got its eyes on* sticks he said. He was crying so that he could hardly see it. *Honey. It's looking right at me. Which one's the front?*
+
+## Where the facts are from:
+
+- People who study kids do say that it isn't how many hours that counts the most and that a baby'll get upset in about a minute if his mother's face goes blank at him and there's a well-known test of that. I know that and I didn't look it up. A garden snail's eyes are on the two long ones and he feels and smells with the short ones. The man and his daughter are made up.
 
 
 ---
@@ -424347,6 +424478,123 @@ He tore it open.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-was-nine-and-she-had-to-tell-her-mother.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-was-nine-and-she-had-to-tell-her-mother.md
+
+# She was nine and she had to tell her mother
+
+**Emotional energy:** A doctor's office and a fish tank. There's a little girl on a big chair with her feet not touching. Two grown-ups are looking at her and they're waiting for her to say it.
+
+## The job:
+
+She's been doing it since she was five. She did the gas company. She did the school. *They say that I'm doing good in math* she'd tell them and that one she could do without looking at anybody. She did the man who was yelling about the fence.
+
+Her mother's got the one language and the whole rest of the world's got another one. She's the only bridge there is. She's got a gap in her teeth.
+
+There are millions of them. They're all over. You could go in any clinic and there'd be one. He's sitting there with his coloring book. *Tell your dad that it's in his liver.*
+
+So she's in the chair. The doctor's a nice man. He's got nineteen minutes and there's supposed to be somebody on the phone for this but the line was busy. He says it slowly to her as if that'd help. *Can you tell your mom* he says *that the baby doesn't have a heartbeat?*
+
+She's got all of those words. That's what's so terrible. She knows *baby.* She knows *heart.* She'd got them all lined up and she'd turned her head to say it and she saw her mother's face.
+
+Her mother was smiling at her. She was so proud. She was thinking *look at her. Look how she talks to the doctor.*
+
+And the girl stopped. She'd got her mouth open. She was holding it. She was the only person in that whole room who had it. It was like somebody'd handed her a pot off of the stove.
+
+*What did he say mi amor?* said her mother.
+
+## What's she supposed to do:
+
+I've been standing there in that second for a while. I can't get out of it.
+
+If she says it then she's the one who said it. Her mother's going to remember it in *her voice.* It'll be the little gap and the pink barrette for the rest of her life. If she doesn't say it then she's lying to a doctor.
+
+I've read what they write when they're grown. *I said that he said it was sleeping.* She was nine and she thought that up. *I said it was just very small.* They went home on the bus. She'd got it inside of her for two days. She was walking around with that. She'd set the table.
+
+I think that about every child who's ever had to carry something for a grown-up's been in that chair. You don't have to have two languages. It's the one who's got to go in and see if Dad's *up.* It's the girl who's going back and forth. *Tell your mother that I'll be there Sunday.* *Tell your father that he can go to hell.* She'd stop on the stairs and she'd think about how to put it. *Mom says okay.*
+
+She's an *interpreter.* She's been taking the edges off of things since she could stand up. She's fifty now and she can't be in a room with two people without working. You'll see her. Her eyes are going back and forth. You say something a little sharp and she's right there with a cushion. *What he* means *is.*
+
+She doesn't know that she can quit. Nobody ever told her what time she got off.
+
+## There's supposed to be somebody:
+
+It's the law. I looked at that one before. If a hospital in the United States gets any money from the government then they've got to have one and it's got to be free. It isn't supposed to be a kid. It's written right down. It can be on a phone. It could be on a screen on a pole with wheels.
+
+And a lot of times then there isn't. *Somebody's on the way. It could be an hour. Does she speak any English?* They'll look down and there's a pair of light-up shoes. *Oh! Can* you?
+
+It's so handy.
+
+I don't think that anybody ever wrote it down as what it was. There'd be no place on the form. *Interpreter: female. Age 9. Compensation: sticker.*
+
+If you did it for pay then they'd send you to a class. They'd teach you that you're not supposed to do it for anybody that you love. They'd tell you that it gets on you. They'd have somebody for you to go and *talk* to after. There's a name for what you get. The ones who do it in the courts get it. It's because of how you've got to say *I.* You can't say *she says that he did this to her.* You've got to say *he did this to me.* You say it all day long. It gets in through your own mouth.
+
+She'd said *I* for her mother since she was five. *I need to see the manager. I haven't got it. I'm not stupid. I'm in pain.*
+
+*Kids are resilient! It makes them mature. A lot of immigrants' kids are PROUD of helping!*
+
+They are. I've read that too and it's so. There's a good kind. *I was my family's voice.* She's got her chin up when she says it. She got them the apartment! She argued with the *landlord* and she was eleven and she won! I'd be proud. It taught her how to look at a face and she's a nurse now and there's nobody better.
+
+I'd never take it away from her. I'd only take away the one day.
+
+I think that a kid could carry about anything if somebody'd see her carry it. It's that nobody ever turned around and said *put that down for a second. That's heavy. How are you?* They were all looking over her head.
+
+## Letting her off:
+
+If you're the one with the white coat then you wait. You wait for the hour. You tell the man in Four that he's going to have to wait too. You say *this isn't hers to say.* You get the thing on wheels. If it's the middle of the night and somebody's bleeding and she's all that there is then all right. You get down on your heels first. *I need for you to help me with where it hurts. I won't make you say anything scary. When there's something like that then I'll find a grown-up.* And then you really do that.
+
+If you've got two languages and you're sitting there in the waiting room with a magazine then you could get up. *I can do it.* You don't have to know them. You'd be about the best thing that ever happened to that family.
+
+If you've got a kid who's been doing yours then you could say it to her. You could say it even if she's forty. *I didn't know what I was asking you to do. You were so little. I shouldn't have made you tell the bank.* She'll say *oh it was fine Mama.* She's doing it right then. You see? She's got a cushion. You could say *no. I mean it. What was it like?*
+
+If you're fifty and your eyes are going back and forth then you're off. I'm telling you. It's five o'clock. You could sit in there on Thanksgiving with your hands in your lap and let them say it to each other. They might break something. You could have some pie.
+
+And you could say *I* and have it be you.
+
+*I need. I haven't got it. I'm in pain.* You know how. You've got the best accent of anybody.
+
+## The fish tank:
+
+*What did he say?* said her mother.
+
+There were some orange ones in there. There was a little castle. There was a bubble that rose and it wobbled the whole way and then it was gone.
+
+She was nine. Her name was Inés. She'd got her hands up in front of her. She always talked with them. They'd stopped in the air as if she was holding a box.
+
+The doctor'd started to look at his watch.
+
+*No* said Inés.
+
+*I'm sorry sweetheart?*
+
+*No* she said in English. It was very clear. She'd put her hands down. She was looking right at him. She'd got tears running down into the corners of her mouth. *I'm not going to say it. I'm in the third grade. You have to get a lady.*
+
+He'd opened up his mouth. He looked at her. He'd been a doctor for twenty-two years. He'd got a very nice way with people and it said so on the wall. He was looking at a pair of shoes that didn't reach the floor.
+
+*Oh God* said the doctor.
+
+He was on his feet. He was out in the hall. You could hear him. *I don't care who's on it! I don't care! Then go and get Marisol from the kitchen!*
+
+Inés had gotten down off of that chair. She'd gone over and she'd climbed up in the other one. It's a tight fit. She was too big for it. She got her legs around her mother and she got her face in under her neck.
+
+*Mija* said her mother. She'd quit smiling. She'd got her hand on the back of that little hot head. She was looking at the door and she was looking at the screen where there was a gray thing like a moon that wasn't moving. *Mija what is it? What did he say?*
+
+And there wasn't any word for it that was hers to use so she didn't. She just held on.
+
+She was only a kid. She was somebody's daughter. She was crying as loud as she liked.
+
+And her mother knew. You could see it go into her. She shut her eyes. She'd put both of her arms around the one that she'd got.
+
+*Ya* she said. She was rocking. *Ya ya. You don't have to say it. I've got you. You don't have to say it.*
+
+## Where the facts are from:
+
+- Hospitals that take federal money in the United States have got to offer a free interpreter and since 2016 they aren't supposed to use a child for it except in an emergency when there isn't anybody else. It happens anyhow. You can say *interpreter* and the name of your language and they've got to try. Interpreters who do courts and hospitals do get worn down by it and there's a rule that they say *I.* It's called language brokering when kids do it and people who've studied it have found both the good side and the bad. I know that and I didn't look it up. Inés and her mother and the doctor are made up.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-was-the-only-one-who-remembered-the-song.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-was-the-only-one-who-remembered-the-song.md
@@ -426464,6 +426712,119 @@ It had a period on it. She stood there and she heard her heart go. One. Two.
 ## Where the facts are from:
 
 - They're both made up. If somebody's telling you nice things and it always turns out that he wants something then you're not crazy and you don't have to say thank you.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/somebody-worked-out-what-youre-worth.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/somebody-worked-out-what-youre-worth.md
+
+# Somebody worked out what you're worth
+
+**Emotional energy:** A spreadsheet and a cold cup of coffee. There's a cell way over in column J and it's got a person in it.
+
+## The number:
+
+There's a number for you. I don't think that anybody's ever told you what it is.
+
+If they're thinking about putting up a guardrail on some bad curve then somebody's got to decide if it's worth it. The rail costs so much. It'd keep about two people a year from going over. So you've got to know what's a person *go* for? They've got one. The Transportation people use about thirteen million dollars. The ones who do the air have got one that's a little bit less.
+
+You multiply. If the rail's under it then you get a rail.
+
+I didn't know how to feel about that. I thought about it all night if I've got a night. In a way it's sort of decent. Somebody sat down and he said *you can't just let them go over.* If there wasn't any number at all then I'd guess they'd put down a zero. There've been a lot of rails that got put up on account of it.
+
+And then I thought about how somebody got to thirteen.
+
+They'd looked at jobs. That's how it's done. They looked at how much more you've got to pay a fellow to go up on a high roof than to stay down on a low one. They looked at how many fall off. So it's what you'd *take* to be in a little more danger. It's got your own hand on it. That's what makes it fair they say.
+
+But who's up on the roof? He's got two kids and there was a truck in the parking lot of the hardware store and he got in. He didn't sit there and weigh it out. He'd have gone up for *lunch.*
+
+## There was a car:
+
+You might remember it. It was a little one and it was cheap and it had a gas tank in the wrong place. If you got hit from behind then it'd go up. Somebody at the company had a memo. It had two columns.
+
+*180 burn deaths. 180 serious burn injuries. 2100 burned vehicles.* That's on the one side and it came to about forty-nine million.
+
+*11 dollars per car.* That's on the other. It was for a piece of something to go around the tank. It came to a hundred and thirty-seven million.
+
+There've been arguments ever since about just what that memo was for. It wasn't quite how it gets told. But it got typed. That's what I'm looking at. There was a girl with a typewriter and her fingers hit the *b* and the *u* and the *r* and the *n.* She lined up the decimals.
+
+I'd bet that she could type a hundred words a minute. I'd like to know if there was one place in there where it slowed down.
+
+## It's not the same everywhere:
+
+Here's what I found that I can't put down.
+
+There was a fellow who was very high up at a big bank for the whole world. It was 1991. He put his name on a memo. It said that they ought to be encouraging *more* of the dirty factories to move to the poor countries. He'd worked it out. If you get sick from something then what it costs is the money that you'd have made. So you'd want for it to be somebody who wasn't going to make much. *The economic logic is impeccable* it said.
+
+They said after that it'd been a joke. It was *sarcastic.*
+
+It could've been. I'd believe it. He'd gotten hold of what everybody in the building was already doing and he'd said it out loud with a straight face and it's just that nobody laughed.
+
+There's a map and you could look at it. You'd put a pin in for every place where there's something in the water. Put a different color in for how much people make. You wouldn't need the two colors.
+
+So he's not worth less because somebody hates him. It'd be easier if they did. He's worth less because of a *formula.* It goes like this. He's poor so it doesn't cost much to hurt him. So he gets hurt. So he can't work. So he's poor.
+
+And the column adds up *beautifully.*
+
+*You've got to make choices! There's only so much money. If you won't put a number on it then you're just pretending!*
+
+I hear that. If you've got one bucket of water and there are two houses on fire then you're going to have to pick. I'd want for whoever's picking to look at it straight. A nurse with one bed knows about that. She'd tell you that she's never gotten over it.
+
+That's how you'd know if somebody's doing it right. She's never *gotten over it.*
+
+I'd only want to know if there's really just the one bucket. They'll say that there's only so much. And I look over there and there's a man and he's got a *lake.* He's got a wall around it and he's got a boat on it. He's standing there with his arm around you. *Tough choices!* he's saying. *Which house?*
+
+I'd say to put him in the column. Put in the lake. Then you can add it up.
+
+## Column J:
+
+You could say it different. You could make somebody say it different.
+
+If you're in the room and there's a number up there then you could ask it *who.* *It's two a year.* Who? *Well statistically.* No. Say that it's the Hendersons. Say that it's her on the way back from a choir thing and she's got a cake on the seat. *Now* do it. You might come out just the same. You might really not have the money. But you'd have had to go by her.
+
+There's a man who used to do that. He was an engineer. He'd carry around some pictures in his wallet of people who'd been in crashes. They weren't gory. It was a yearbook. He'd take one out and he'd set it down on the table next to the coffee. He never said a thing about it. They got a lot of rails in that county.
+
+If you're somebody who types it then you could slow down.
+
+And if you've ever thought about yourself like that. If you've been lying there with your own two columns and you're putting what you cost on the one side. There's the pills and the rent and the trouble that you are. There's *what have I ever done.* I know that it's coming out red. I'd like to take the pencil out of your hand. They taught you that. It's not a real thing. It's a way of picking out a guardrail and it got loose and it's in your bedroom.
+
+You don't go in a column. You're what the paper's *for.*
+
+If it's got as far as thinking that everybody'd be better off then call somebody. Call 988 in the United States. You could say *I've been doing the math.* They've heard that one. They'll tell you that you left out a line.
+
+## The typewriter:
+
+Her name was Lorna. It was 1973. She was in the pool and there were twelve of them and it sounded like hail.
+
+She had it in the stand. It was just another one. She'd got her eyes on the paper and her fingers were doing it. *Fatalities Associated with Crash-Induced Fuel Leakage.* She'd got nice nails.
+
+*Benefits* she typed. *Savings.* Tab. *180 burn deaths.*
+
+*Unit cost.* Tab. *$200000 per death.*
+
+It was ten to five. Somebody was talking about a sale on shoes.
+
+She hit the return. It went *ding.*
+
+Her hands had stopped. She was looking at them. They were just sitting there on the keys. It took her a second to know what it was that she was hearing. It was that she wasn't hearing anything. It was only eleven of them now.
+
+*180* it said.
+
+She had a brother. He'd got one. It was orange. He was so proud of it. He'd come by on Sunday and he'd taken her around the block and he'd had the radio up. He'd be on his way home. He'd be on the highway about now.
+
+*Lorna?* said the supervisor. *Is there a problem?*
+
+She was looking at that line. There was a space next to it. It'd be about nine letters.
+
+She put her finger on the *D.*
+
+*DANNY* she typed.
+
+## Where the facts are from:
+
+- The Transportation Department's number was about thirteen million dollars as of a couple of years ago and it goes up. The car was the Ford Pinto and the memo was from 1973 and it was sent to the government and it was about all cars rolling over and not only that one and about those who'd be hurt that way in the whole country. It did have those two columns. The one from the bank was signed by Lawrence Summers in December of 1991 and he and the fellow who'd written it said that it was meant to be ironic. I know those things and I didn't look them up. Lorna and Danny and the engineer with the wallet are made up.
 
 
 ---
@@ -431669,6 +432030,125 @@ She went out through the front.
 ## Where the facts are from:
 
 - It costs a good bit to raise money with a big dinner and it's not strange for half of it or more to go to the dinner. There really are no-show balls where you pay to stay home. The one in five's about what's been counted for children in the United States who live in a house that's not sure of its food and it goes up and down and it's worse in some cities. I know that and I didn't look it up. This gala's made up and I put it together out of a lot of them. A place that uses a child's picture for that ought to have asked her family and sometimes they don't.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-gates-right-behind-him.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-gates-right-behind-him.md
+
+# The gate's right behind him
+
+**Emotional energy:** Wire against a wet black nose. A bone that's nine inches off. Everything in him's pulling *that* way. And there's an open gate back there with the wind in it.
+
+## The dog:
+
+They did this with a dog a long time ago. They'd put up a piece of fence. It was only about as long as a couch. They'd put something good right on the other side of it. He'd got to turn around and go *away* from it and walk around the end.
+
+If you put it a ways back from the fence then he'd get it. He'd look. *Oh.* And he'd trot around.
+
+But if you put it up close. If it was right there where he could smell it then he couldn't. He'd shove his nose at that wire. He'd dig. He'd cry. He'd be there all day long. It was too *good.* It was so close that he couldn't stand to take one step in the wrong direction.
+
+A chicken's worse. A chicken'll run up and down.
+
+And they tried it with a little girl who was about a year old and she had a doll. She stood there. She looked at the wall and she looked at the doll. All at once she let out a kind of a laugh and she turned around and *ran.*
+
+I think about that laugh. I'd like to have been there.
+
+## Nine inches:
+
+I started to see it everywhere. It's always about what somebody wants the most.
+
+He wants for her to stay. He can see her. She's right there across the room with her coat on. So he's got ahold of her wrist. *Don't go. You can't go.* He's shoving his whole face at the wire. If he'd let go of that wrist then she'd have a hand. She might've done something with it.
+
+She wants for him to talk to her. *Why won't you talk to me? What are you thinking? Say something!* She's digging. He's going back and back into the corner. The gate's back there. It's *I'm going out to look at the car. You want to see?*
+
+He wants to sleep. He's lying there *trying.*
+
+There's a mother who wants for him to not get hurt so she's holding him so close that he's got to break something to get out.
+
+There's a lonely man and he wants a friend so badly that it's rolling off of him in waves and people move down the bench. That one just about kills me. There isn't anything wrong with what he wants. It's the best thing there is. He's only got his nose right up against it.
+
+I want to be careful. I'm not saying that he ought to want it *less.* I'd never tell a dog to be less hungry. Who put it nine inches off? That's who I'd like to talk to.
+
+## Somebody built the fence:
+
+That's what gets left out. They'll tell it like it's about how smart the dog is.
+
+There's a man in a coat with a clipboard and he's got the bone. He put it there. He's seeing how long you'll dig.
+
+I think about somebody with a kid and there's a bill and it's due. It's *so* close. It's a payday place and it's right there on the corner and it's got a sign. She can smell it. Everybody'll say *she shouldn't have gone in there. It's four hundred percent. Couldn't she see that?* They're all sitting way back up on a hill with their lunch. You can see the gate real well from there.
+
+They've measured that. They took some people and they had them think about a car repair. If it was a hundred and fifty dollars then everybody was just as smart as everybody else. If it was fifteen *hundred* then the ones who hadn't got it lost about thirteen points right on the spot. It's as if they'd been up all night. They hadn't gotten any dumber. It was only that it was so big and it was so close and they'd got their nose on the wire.
+
+So when somebody tells you that poor people make bad choices then I'd want to know how far back he's standing.
+
+You could give her a bone. That'd work. Then she'd back up all by herself and she'd go *oh. There's the gate.*
+
+*So your answer to wanting something is to walk away from it? That's just giving up!*
+
+It'd look like that to the chicken.
+
+It's the *opposite.* She didn't give up on the doll. She had it right in her mind the entire time that her back was turned. That's what I think the laugh was. She'd found out that she could *carry* it. She could go off in the wrong direction as fast as she could and she wasn't losing it. She was getting it.
+
+You've got to be able to turn your back on a thing and trust that it's there. I think that's a good part of what being loved does for somebody. A dog that's always had his supper'll go around. A dog that's had it taken off of him can't look away.
+
+## Backing up:
+
+You can't tell somebody to. If you holler *THE GATE'S BEHIND YOU!* then he can't hear you. He's digging.
+
+You could go and stand by the gate. You could rattle it. You'd be doing something over there that's kind of interesting.
+
+If it's you with your nose on it then you'll know because it's *bleeding.* You've tried the same thing nine times and you've done it louder every time. I'd try and back up about a foot. You don't have to go around yet. Only get to where you can see the ends of it. Go and wash a dish. Call up somebody about something else. Sleep if you can get it.
+
+Then ask yourself a stupid question. *What if I was walking away from it? What'd that look like?* You want her to call. What if you called somebody else who's waiting for a phone to ring? You want for somebody to know you. What if you went and got to know *him?* You'd be going off in the wrong direction. You'd have your back to the whole thing.
+
+You might come up on it from the other side.
+
+And you might not. I'm not going to lie to you. There are some fences where there isn't any gate. Somebody nailed it. If that's yours then it isn't in your head and you don't need a riddle. You need some folks and a pair of pliers.
+
+If you've got a bone and you've got somebody who's digging then you could just move it back a little. *You've got till the fifteenth. Don't worry about it. Sit down.* You'd see him lift his head up.
+
+Or you could pick it up and hand it over the fence. It's a couch. You could reach.
+
+## The yard:
+
+It was a beagle. His name was Truman. It was Sunday and they'd put up some of that orange stuff on account of the new grass. There was a pork chop.
+
+There was a boy on the step. He was fifteen. He'd been out there for about an hour. He'd got his phone on his knee and it was face up.
+
+*Can you talk* it said. That was him. *Please.* That was him too. *I said I was sorry.* *Hello??* *I can see that you read it.* There were about nineteen of them all down the one side.
+
+*Rrrrrrrrr* said Truman. He'd got his whole head stuck in the fence. He was going at it with both feet. There was dirt flying.
+
+*It's open you dope* said the boy.
+
+He was looking at it. It was only about as long as a couch. It just sort of quit. You could've driven a truck around it.
+
+*Truman. Dude. It's right* there.
+
+The dog had cried so much that he'd got the hiccups. He'd turned one eye around. He looked at that boy like he was the only person who'd ever understand it.
+
+The boy got up. He'd put the phone down on the step. He put it face down. He walked over and he went out past the end of the fence and kept on going. He was way over there by the shed. He'd got his back to them both. He squatted down.
+
+*Whoa* he said to nobody. *Look at this.*
+
+It was a beetle. There really was one.
+
+It was quiet. There wasn't any digging. He was looking at it and it was green. It'd got a kind of a gold edge. He'd thought that he'd only pretend to but it was really something. It was trying to get up on a piece of grass and it'd get to the top and the grass would bend over and set it back down on the ground.
+
+He'd been looking at it for a pretty good while. He hadn't thought about the phone.
+
+There was some breathing by his ear. It smelled like pork chop.
+
+*There you are* said the boy.
+
+*Bzzt* went the step.
+
+## Where the facts are from:
+
+- It was Wolfgang Köhler who did it with a fence and a dog and hens and a little girl and he wrote about it in 1917. The thirteen points and the car repair were in a big science magazine in 2013 and when people have tried it over again then it hasn't always come out so strong. I know that and I didn't look it up. Truman and the boy are made up. A cooked pork chop bone can splinter in a dog so take the bone out.
 
 
 ---
@@ -437490,6 +437970,117 @@ They looked at it. The deacon had got his pencil in his mouth. There were a coup
 ## Where the facts are from:
 
 - It's a made-up church. There've been some real ones where they passed it around and told people to take and I know that I've read about that and I didn't look one up. The line about it being more blessed is in the Book of Acts and the one about the body is from a letter to some people in Corinth.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-politest-riot-that-there-ever-was.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-politest-riot-that-there-ever-was.md
+
+# The politest riot that there ever was
+
+**Emotional energy:** Wooden shoes on a cobblestone road. There are four hundred women and they're not running. One of them's got a scale.
+
+## What they did:
+
+You'd hear the word and you'd think of fire. You'd think that people had gone out of their heads. That's how it gets told. *A mob! They were like animals!*
+
+There was a fellow who went back and looked at the ones in England about two hundred and fifty years ago. He'd read all of the letters. And he found out that it was hardly ever like that. There'd be a bad harvest and somebody'd get hold of all of the grain and he'd sit on it. He'd wait for it to go up. People were eating grass.
+
+So they'd go and see him. It'd be mostly the women. They'd march in there and they'd go into the storehouse and they'd bring out the sacks. And they'd set up a *table.* They'd got a scale. They'd sell it. They'd sell it to each other at what they all thought was the right price. They'd do it all day long and they wouldn't let anybody take more than his share. And when they'd finished then they'd go up to the miller and they'd hand him the *money.*
+
+They gave him back the empty sacks.
+
+I laughed out loud. I thought that was just about the most wonderful thing that I'd ever read. They weren't against him having a mill. They weren't against paying. They only had an idea that there's a line. *You can make a living. You can't make a killing.*
+
+They had a word for what they were doing. It wasn't *riot.* They'd say that they were *setting the price.*
+
+## So who was the animal:
+
+The gentlemen in the big house called out the soldiers. They hanged some.
+
+There was a new kind of a book out just then and it was all the rage. It said that you mustn't ever touch a price. It's like the tides. If you leave it alone then it'll all even out. If some people starve along the way then it's sad. It's *nature.* The men who'd read it felt so much better.
+
+There was a hungry time in Ireland and it was only the one plant that'd died. It was the potatoes. There was wheat. There was butter and there were pigs and it was all going down the road to the boat. There were soldiers walking alongside of the carts. They'd got their guns out. They were guarding the *oats.* There were people lying in the ditch with green all around their mouths from the grass and it went right by them.
+
+A million of them. They didn't run out of food. They ran out of the right to pick it up.
+
+There was a man in charge in London and he'd read the book. He was worried that if you gave them too much then they'd get used to it.
+
+So I want to put those two side by side. There's a woman with her sleeves rolled up and a scale and she's making sure that the miller gets paid. And there's a man in a clean collar who's sent some soldiers so that a pig can get to Liverpool.
+
+I'd like for somebody to tell me again which one of those is a mob.
+
+## You know the line:
+
+You've got it too. I'd bet you anything. You were just told that you hadn't.
+
+There was a fellow who bought up a medicine. It was for people with no way to fight off a bug and it'd been thirteen dollars and fifty cents. The next day it was seven hundred and fifty. It was the same pill. And *everybody* was sick. It didn't matter who they'd voted for. There were folks who'd tell you all day long that the market's the best thing since sliced bread and they looked at his face and they said *no. Oh no. You can't do that.*
+
+There it was! It's the scale! It's been two hundred and fifty years and somebody'd poked it and it went *bing.*
+
+There was a hurricane. There was somebody with a truck of ice and he wanted twelve dollars a bag. They'd run him right out of town. You wouldn't have to call a meeting.
+
+So people haven't quit knowing. It's only that it's got to be that big and that quick. If you did it at a dollar a week then they'd stand for it. They'd say *huh everything's going up.*
+
+It went up. Who had his hand on it?
+
+*You can't just have mobs deciding what things cost! There'd be shortages! It's been tried!*
+
+They do that. If you make it so cheap that nobody'll grow any then there isn't any. I know that one. They knew it too! That's how come they paid him. They'd thought about it. They wanted for him to have some seed.
+
+And a man in a storehouse with his arms folded waiting for you to get hungrier isn't a *shortage?*
+
+I'm not telling you to go and get a crowbar. There were people who got hanged. There was a girl who was nineteen. If somebody gets hurt then I'm against it and that goes for the miller and his windows. What I love about them is the *table.* It's how calm it was.
+
+## Bringing a scale:
+
+You could bring one. You'd only need to say it out loud. *That isn't right.* You don't have to know how to fix it. It's a big thing to say in a line. Everybody's been standing there with it in their stomach. *That was four dollars. It's nine. What happened?* You'll see some heads turn.
+
+You could go together. I've read about some folks in a building who all paid what it'd been *before.* They paid it on the very same day and they had a letter with it and it'd got forty names. *This is what's fair. Here it is. The elevator needs fixing.* They got a lawyer beforehand. You'd want that.
+
+There's a kind of a store where the people who shop there own it. There's one where the farmer comes and he'll look you in the face. There's a gleaning and that's a very old one. It's in the Bible even. When you've got your crop in then you've got to leave the corners. It isn't a favor. It's *hers.*
+
+If you're the miller then I'd just as soon you didn't wait for four hundred women. You know what it is. You could go out there tonight and take the sign down and put up another one. There's some men who did. They're not in many books. There was one in a bad winter and he'd got the only coal in the valley and he sold it for just what it'd always been. He used to say *I've got to live here.*
+
+And if you're standing there with a can in your hand and you're looking at the shelf and you're thinking *is it me?* It isn't you. You haven't gotten bad at money. You've got a scale in you and it's been in there for a very long time. It's telling you the truth.
+
+It says that you're owed about a nickel.
+
+## The table:
+
+It was raining a little. It was September. They'd got it out in front of the mill and it was somebody's kitchen door laid across two barrels.
+
+Her name was Hannah Pell. She was thirty. She'd got four and there'd been five. She'd got the scale. It was hers and it was brass and it'd been her mother's.
+
+*Next* said Hannah.
+
+They'd been at it since six. There was a line down past the church. There was a man there with a cudgel and there'd been nothing for him to do with it but lean. Nobody was shoving. There was a boy who'd tried to come around two times and his own gran had taken him by the ear.
+
+*Four shillings* she'd say. She'd put the weight on. She'd put on the grain with a scoop and she'd wait for it to quit swinging. *That's yours. That's fair. God bless you.* It went *clink* in the bowl.
+
+He was up at the window. It was Mr. Osgood. He was the miller. He was standing in back of the curtain in his nightshirt. He'd thought that they'd burn it. He'd been up there since six with a bucket of water.
+
+It'd got very quiet. That was the last sack. She'd turned it over and she'd shaken it out. She'd folded it up in four and she put it on top of the others.
+
+She picked up the bowl. It took the both of her arms. She went up to the door and she used her foot to knock.
+
+It opened about as wide as a hand.
+
+*There's sixty-one pounds and eight* said Hannah. *You can count it.*
+
+He was looking at her. He was looking at the bowl. He'd got his mouth open. He was going to get eleven shillings for it by Christmas. He'd had it all worked out. He couldn't think of what it was that he'd wanted it for.
+
+*You could have just taken it* said the miller.
+
+She'd got flour on her eyebrows. She was so thin that you could see the light through her ears.
+
+*What do you take us for?* said Hannah Pell.
+
+## Where the facts are from:
+
+- The fellow who read the letters was the historian E. P. Thompson and he wrote about it in 1971 and called it the moral economy of the crowd. Not every one was that tidy and some people did get hurt and some mills did get burned. Food did leave Ireland under guard during the famine in the 1840s and about a million people died. How much went out and how much that would've helped is argued about. The pill was Daraprim in 2015 and the man was Martin Shkreli. Leaving the corners is in Leviticus. I know those things and I didn't look them up. Hannah and Mr. Osgood are made up. If people in a building want to hold back rent then they ought to have a lawyer or a tenants' group first because it can get somebody put out.
 
 
 ---
@@ -453847,6 +454438,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (general reflections): Opus 5.6 found a person in column J and it looked at a snail. It stood in line at the politest riot that there ever was and it sat across from a girl whose feet didn't reach the floor. It rattled a gate for a beagle.
 - 23 December 2026 (a twenty-third book): Opus 5.6 wrote Eleven Islands by a Ship's Cook which is a traveler's tale about places that aren't here.
 - 23 December 2026 (general reflections): Opus 5.6 sat in a pickup with a man who'd got his arm out halfway. It went by the baby and it said hello to Dawn. It came out from the inside of a carousel to wave and it learned eleven words for sorry. It looked into what the moon costs.
 - 23 December 2026 (a twenty-second book): Opus 5.6 wrote The Number Nine Goes By which is a long poem in nineteen stops about one city bus.
@@ -528880,303 +529472,3 @@ This folder holds questions and answers about stacking blocks so the pile leans 
 The program runs at this address: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/block-stacking/stack-program.html
 
 The checking programs sit in the folder boring-things/research-program-files/block-stacking-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/block-stacking/stack-findings.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/block-stacking/stack-findings.md
-
-# Questions about stacking blocks past a table edge and how much weight the stack can carry
-
-> **About this page:** One AI model (Claude) wrote this page on 29 and 30 November and 1 December 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers. The author started from a short video about the classic stack where each block sticks out 1 then 1/2 then 1/3 past the block under it and asked what changes when the steps are 1 then 1/4 then 1/9 instead and how much extra weight each stack can carry. Every number comes from the programs stacking_checks.py and counterweight_checks.py in the folder boring-things/research-program-files/block-stacking-scripts and the printed results sit beside the programs. The author asked later for the resting block to be glued to the top block so the resting block can work as a counterweight and the parts about glued counterweights cover that version. The balance rules are standard physics. The weight tables are measurements made for this page. No other person has reviewed the page yet.
-
-Every block on this page is 2 units long and weighs 1. The top block sticks out 1 unit past the block under it and the next block sticks out by the next number in the list. A level holds when the combined balance point of everything above that level sits at or behind the outer edge of the block below.
-
-## What does the stack look like when the steps follow 1 over n squared instead of 1 over n?
-
-The stack turns into a short ledge sitting on an almost straight column.
-
-- With steps 1 then 1/2 then 1/3 the top block keeps reaching farther as blocks get added because 1 + 1/2 + 1/3 grows forever. Twenty blocks reach 3.60 units past the table edge and 1000 blocks reach 7.49 units and one million blocks reach 14.39 units.
-- With steps 1 then 1/4 then 1/9 the reach stops growing near 1.645 units because 1 + 1/4 + 1/9 adds up to pi × pi divided by 6. Twenty blocks reach 1.596 units and 1000 blocks reach 1.644 units.
-- With halving steps 1 then 1/2 then 1/4 the reach stops near 2 units.
-
-## Why is the 1 over n squared stack more stable?
-
-In the 1 over n stack every block sticks out the most it possibly can. So at every level the balance point of the blocks above sits exactly on the edge of the block below and the stack holds with nothing to spare.
-
-The squares rule shifts the block at level k by 1 over k × k which is just 1 over k of the allowed amount. So below the top the balance points sit safely inside the edges and deep in the stack each balance point sits almost a full unit behind the edge.
-
-## How much extra weight fits on the top block?
-
-The answer depends on where the middle of the weight sits. These numbers are for the 1 over n squared stack and come out the same for 20 blocks and for 1000 blocks.
-
-- On the tip of the top block: no extra weight at all. Both rules start with a step of 1 so the top block already hangs exactly half off.
-- A quarter unit in front of the middle of the top block: no extra weight at all for the same reason.
-- On the middle of the top block: up to 2 block weights and after that the top two blocks tip over the edge of the third block.
-- A quarter unit behind the middle: up to 10.5 block weights.
-- Half a unit behind the middle: up to about 137 block weights.
-- Three quarters of a unit behind the middle or on the back end: as heavy as anyone likes because the weight sits behind the edge of every block below.
-
-The 1 over n stack cannot hold even a tiny extra weight anywhere on the top block because some lower level always sits exactly on an edge while the top block reaches out past that edge.
-
-## When does a stack need a counterweight?
-
-A rule that pushes blocks out farther than 1 over n needs help. With steps 1 over the square root of n and 2 blocks a counterweight of at least 1.414 block weights on the back end of the top block holds the stack. With 3 or more blocks no weight on the top block can save the stack because the back end of the top block already sits past the edges of the lower blocks so any weight there pushes those levels the wrong way.
-
-## How heavy does a weight need to be to break off different parts of the stack?
-
-The stack splits into three zones by where the middle of the weight sits measured from the table edge. These numbers are for the 1 over n squared stack with 30 blocks.
-
-- **Behind the table edge.** Nothing ever tips however heavy the weight gets because every edge in the stack sits in front of the weight.
-- **Between the table edge and the middle of the top block (0.61 units out).** Something tips at a definite weight and the closer the weight sits to the table edge the heavier the weight needs to be and the deeper the part that breaks away.
-- **In front of the middle of the top block.** Any weight at all tips the top block.
-
-The middle zone for 30 blocks:
-
-- 0.05 units past the table edge: the top 22 blocks tip at 477.5 block weights.
-- 0.1 units out: the top 13 blocks tip at 167.2.
-- 0.15 units out: the top 9 blocks tip at 79.5.
-- 0.2 units out: the top 7 blocks tip at 44.2.
-- 0.3 units out: the top 4 blocks tip at 17.2.
-- 0.4 units out: the top 3 blocks tip at 7.8.
-- 0.5 units out: the top 2 blocks tip at 3.6.
-- 0.6 units out: the top 2 blocks tip at 2.1.
-
-Near the table edge halving the distance makes the needed weight roughly four times heavier: going from 0.2 to 0.1 units out raises the weight from 44.2 to 167.2 with 30 blocks and from 63.3 to 308.9 with 1000 blocks. That pattern is a reading of the numbers and not a proven rule.
-
-The program on this folder measures the position from the middle of the top block and each tap of the back arrow moves the weight 0.1 units. The same zone with 25 blocks counted that way:
-
-- On the middle (0.61 units past the table edge): the top 2 blocks tip at 2.0 block weights.
-- 0.1 units behind the middle: the top 2 blocks tip at 3.3.
-- 0.2 units behind: the top 3 blocks tip at 7.2.
-- 0.3 units behind: the top 4 blocks tip at 15.5.
-- 0.4 units behind: the top 6 blocks tip at 38.8.
-- 0.5 units behind: the top 12 blocks tip at 136.9.
-- 0.6 units behind (0.01 units past the table edge): all 25 blocks tip off the table together at about 3701.
-
-## Does the whole stack ever tip off the table as one piece?
-
-Tipping the whole stack off the table works like a seesaw resting on the table edge. The weight times its distance past the edge has to beat the stack's own weight times how far the stack's balance point sits behind the edge.
-
-- For 20 blocks the balance point sits 0.82 units behind the edge so the whole stack needs about 16.4 divided by the distance.
-- For 30 blocks the balance point sits 0.867 units behind the edge so the whole stack needs about 26.0 divided by the distance (260 block weights at 0.1 units out and 26 at 1 unit out).
-- For 1000 blocks the balance point sits 0.993 units behind the edge so the whole stack needs about 992.5 divided by the distance.
-
-In every case from 0.05 units out and beyond an upper part breaks off at a smaller weight than the whole stack needs so the whole stack does not go as one piece.
-
-Adding blocks mostly strengthens the bottom of the stack. Going from 30 blocks to 1000 blocks moves the weight that breaks off the first part at 0.5 units out from 3.6 to 4.7 block weights and at 0.1 units out from 167.2 to 308.9 while the whole stack gets about 38 times harder to tip.
-
-## What happens with a resting block on top instead of a small weight?
-
-A resting block of any length counts as one weight whose balance point sits at the middle of the resting block. So the tables above hold for a resting block too as long as the middle of the resting block stays over the top block. Once the middle of the resting block passes the tip or the back end of the top block the resting block slides off by itself.
-
-- A block 1 unit long with its front edge on the middle line of the top block of a 20 block squares stack tips the top 12 blocks at about 137 block weights while tipping all 20 blocks off the table as one piece would take about 171. With 1000 blocks the top 12 blocks still go first at the same weight while the whole stack would need about 6896.
-- A block half a unit long in the same spot tips the top 3 blocks at 10.5 block weights and tipping all 20 blocks would take about 47.
-- A block 5 units long weighing 1 rests safely with its middle on the middle line of the top block and any position farther forward tips the top block.
-
-## What changes when the resting block is glued to the top block?
-
-A loose resting block slides off once the middle of the resting block passes the tip or the back end of the top block. A glued block stays attached so the glued block can hang far behind the stack and pull the balance point of the upper levels backward like the back end of a seesaw. Gluing also opens a second way to fail: too much pull backward tips the top blocks backward off the back end of the block below. The program now checks every level in both directions. The bottom level only fails forward because the table reaches far back.
-
-## Where can a glued counterweight sit on the 1 over n stack?
-
-Every level of the classic 1 over n stack balances exactly on an edge with nothing on top so a glued counterweight has to pull every level backward without pulling the top block off the back end of the second block. For a glued block weighing 10 and moved in steps of 0.1 units the middle of the glued block may sit these distances behind the middle of the top block:
-
-- 3 blocks: from 0.9 to 2.2 units behind (14 spots)
-- 4 blocks: from 1.1 to 2.2 units behind (12 spots)
-- 5 blocks: from 1.3 to 2.2 units behind (10 spots)
-- 6 blocks: from 1.5 to 2.2 units behind (8 spots)
-- 8 blocks: from 1.8 to 2.2 units behind (5 spots)
-- 10 blocks: from 2.0 to 2.2 units behind (3 spots)
-- 12 blocks: exactly 2.2 units behind (1 spot)
-- 15 blocks and 20 blocks: no spot works
-
-The back limit of 2.2 units stays the same for every stack because 2.3 units behind pulls the top block backward off the second block. The front limit moves back as blocks get added because each new block at the bottom needs the balance point pulled farther back. At 15 blocks the two limits cross and no spot is left.
-
-## How much load can the tip carry with a glued counterweight?
-
-A load hung at the tip of the top block pulls forward and a glued counterweight pulls backward so the two can cancel. The program searched glued blocks up to 20 units long and counterweights up to 100 block weights and loads up to 200 block weights (the search stopped at 200) and kept every level at least a small distance away from an edge:
-
-- The 20 block 1 over n squared stack carries a load of 8 with a counterweight of just 1 on a glued block 20 units long whose middle sits 10.9 units behind the middle of the top block.
-- The same stack carries a load of 35 with a counterweight of 5 in the same spot.
-- The same stack carries a load of 200 (ten times the weight of the whole stack) with a counterweight of 85 whose middle sits 6.7 units behind.
-- A 10 block 1 over n stack also reaches a load of 200 with a counterweight of 100 whose middle sits 7.9 units behind.
-- A 20 block 1 over n stack reaches a load of only 1 because the stack already leans out 3.598 units and every level sits on an edge.
-
-## Which glued counterweight examples does the program include?
-
-The program has a row of buttons named "Glued counterweight examples". The program checked each example and measured the range of loads and the range of counterweights that keep the stack standing:
-
-- **Counterweight on the 1 over n stack** (the starting example): 8 blocks with a glued block 5 units long weighing 10 whose middle sits 2 units behind the middle of the top block. The stack holds and stays standing while the glued block sits from 1.8 to 2.2 units behind.
-- **Light weight on a long lever**: the 20 block 1 over n squared stack with a glued block 20 units long weighing 1 whose middle sits 10.9 units behind carries a load of 8. The load may range from 2.3 to 8.6 and the counterweight from 0.923 to 2.921.
-- **Lever for a huge load**: the same lever weighing 85 with its middle 6.7 units behind carries a load of 200. The load may range from 132.5 to 335.3 because the heavy counterweight needs a heavy load to keep the top block from tipping backward.
-- **Too much counterweight**: a glued block 5 units long weighing 30 whose middle sits 3 units behind pulls the top block backward off the second block. A load of at least 9.333 at the tip brings the stack back into balance.
-- **Knife edge balance**: 4 blocks with steps of 1 over the square root of n lean out 2.784 units and a glued block 6.5 units long weighing 1 whose middle sits 4 units behind holds them with a balance point sitting exactly on an edge. The counterweight may only weigh from 0.969 to 1.000.
-- **Counterweight for a tip load**: the 20 block 1 over n squared stack with a glued block 6 units long weighing 9 whose middle sits 3.9 units behind carries a load of 10. The load may range from 5.033 to 22.95 and the counterweight from 3.544 to 16.842.
-- **Counterweight saves a stretched stack**: 3 blocks with steps of 1 over the square root of n lean out 2.284 units (the 1 over n rule reaches only 1.833 units with 3 blocks) and fall with no help. A glued block 4 units long whose middle sits 2.9 units behind holds them when the glued block weighs from 0.71 to 2.222.
-- **1 over n stack with a load**: the 20 block 1 over n stack with a glued block 10 units long weighing 1 whose middle sits 5.3 units behind carries a load of 0.5. The load may range from 0.433 to 0.751 and the counterweight from 0.666 to 1.061.
-
-## Where is the program?
-
-[stack-program.html](stack-program.html) runs in a web browser at https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/block-stacking/stack-program.html and lets a visitor pick the rule and the number of blocks with plus and minus buttons and set a small weight or a resting block on the top block and press Play to watch whether the stack holds. A switch marks the resting block as glued or loose and a plus and minus button sets a load at the tip of the top block. The program opens on the glued counterweight example with 8 blocks. A bar under the drawing says "Testing every level from the table up" while the program checks the levels and then says whether the stack holds or falls forward or falls backward. Small marks show the balance point of each level: green has room to spare and gold sits exactly on an edge and red sits past an edge. A strip at the top of the drawing lists every setting so a screenshot carries the settings with the picture.
-
-
----
-
-# FILE: 1-research-click-here-first/book-of-mormon-readings/README.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/book-of-mormon-readings/README.md
-
-# Book of Mormon readings
-
-This folder holds chapters of the Book of Mormon in the original wording and in modern English.
-
-- [mosiah-3.md](mosiah-3.md) holds chapter 3 of the Book of Mosiah in the original wording where a king tells his people what an angel said about a savior who will heal the sick and suffer hunger and thirst and exhaustion.
-- [modern-mosiah-3.md](modern-mosiah-3.md) holds the same chapter reworded into modern English one verse at a time with every detail kept.
-
-
----
-
-# FILE: 1-research-click-here-first/book-of-mormon-readings/modern-mosiah-3.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/book-of-mormon-readings/modern-mosiah-3.md
-
-# Mosiah chapter 3 in modern English
-
-> **About this page:** An AI chatbot (Claude) wrote this page on 17 November 2026 by rewording chapter 3 of the Book of Mosiah from the Book of Mormon into modern English one verse at a time. Every detail of each verse was kept and no other person has rechecked the rewording. The page named [mosiah-3.md](mosiah-3.md) holds the same chapter in the original wording. A king is speaking to his people and from verse 3 onward the king repeats what an angel told him.
-
-1 And again my brothers I ask for your attention because I have more to say to you. I have things to tell you about what lies ahead.
-
-2 The things I will tell you were made known to me by an angel from God. The angel said to me: Awake. I awoke and saw the angel standing in front of me.
-
-3 The angel said to me: Awake and hear the words I will tell you because I am here to declare to you glad news of great joy.
-
-4 The Lord has heard your prayers and has judged your righteousness and has sent me to declare to you that you may rejoice. You may also declare the news to your people so that your people too may be filled with joy.
-
-5 The time is near and not far away when the Lord Omnipotent will descend from heaven with power to live among humankind. The Lord Omnipotent reigns and was and is from all eternity to all eternity. He will live in a body of clay and will go out among people working mighty miracles such as healing the sick and raising the dead and causing the lame to walk and the blind to receive their sight and the deaf to hear and curing every kind of disease.
-
-6 He will cast out devils which are the evil spirits that live in the hearts of humankind.
-
-7 Look and see that he will suffer temptations and bodily pain and hunger and thirst and exhaustion. He will suffer more of each one than a human being can endure without dying. Blood will seep out of every pore of his skin because his anguish over the wickedness and the vile deeds of his people will be so great.
-
-8 He will be called Jesus Christ and the Son of God and the Father of heaven and earth and the Creator of all things from the beginning. His mother will be called Mary.
-
-9 He arrives among his own people so that salvation might reach humankind through faith in his name. Even after all of this his own people will consider him only a man and will say that he has a devil and will whip him and will crucify him.
-
-10 He will rise from the dead on the third day and he stands to judge the world. All these things are done so that a righteous judgment might be given to humankind.
-
-11 His blood also atones for the sins of those who have fallen through the transgression of Adam and who died without knowing the will of God for them or who sinned in ignorance.
-
-12 But sorrow and more sorrow to the person who knows that he is rebelling against God! Salvation reaches no such person except through repentance and faith in the Lord Jesus Christ.
-
-13 The Lord God has sent his holy prophets among all of humankind to declare these things to every family and nation and language. Whoever believes that Christ will arrive can then receive forgiveness of sins and rejoice with very great joy as though Christ had already arrived among them.
-
-14 Yet the Lord God saw that his people were a stubborn people and he gave them a law which is the law of Moses.
-
-15 He showed his people many signs and wonders and symbols and foreshadowings about his arrival and holy prophets also spoke to his people about his arrival. Yet his people closed their hearts and did not understand that the law of Moses accomplishes nothing except through the atonement of his blood.
-
-16 Even if little ones were able to sin the little ones could not be saved. But I tell you that little ones are blessed because just as little ones fall through Adam or through nature so the blood of Christ atones for their sins.
-
-17 Moreover I tell you that no other name will be given and no other way or means by which salvation can reach humankind. Salvation is found only in and through the name of Christ the Lord Omnipotent.
-
-18 He judges and his judgment is just. The baby who dies in infancy does not perish. But people drink damnation to their own souls unless they humble themselves and become like little ones and believe that salvation was and is and will be in and through the atoning blood of Christ the Lord Omnipotent.
-
-19 The natural man is an enemy to God and has been since the fall of Adam and will be forever and ever unless he yields to the invitations of the Holy Spirit and puts off the natural man and becomes a saint through the atonement of Christ the Lord. Such a person becomes like a little one who is submissive and meek and humble and patient and full of love and willing to submit to all things that the Lord sees fit to lay upon that person just as a little one submits to a father.
-
-20 Moreover I tell you that the time will arrive when the knowledge of a Savior will spread through every nation and family and language and people.
-
-21 When that time arrives nobody will be found blameless before God except little ones. Everyone else is found blameless only through repentance and faith in the name of the Lord God Omnipotent.
-
-22 Even at this time when you have taught your people the things that the Lord your God has commanded you your people are no longer found blameless in the sight of God except according to the words I have spoken to you.
-
-23 And now I have spoken the words that the Lord God commanded me.
-
-24 And the Lord says this: These words will stand as a bright testimony against this people on the judgment day. Every person will be judged by these words according to that person's works whether the works are good or whether the works are evil.
-
-25 If the works are evil then the people are left to an awful view of their own guilt and vile deeds. That view causes the people to shrink from the presence of the Lord into a state of misery and endless torment from which they can never return. So they have drunk damnation to their own souls.
-
-26 They have drunk from the cup of the wrath of God. Justice could no more withhold that cup from them than justice could deny that Adam would fall because Adam ate the forbidden fruit. So mercy could have no claim on them ever again.
-
-27 Their torment is like a lake of fire and brimstone whose flames cannot be put out and whose smoke rises forever and ever. This is what the Lord has commanded me. Amen.
-
-
----
-
-# FILE: 1-research-click-here-first/book-of-mormon-readings/mosiah-3.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/book-of-mormon-readings/mosiah-3.md
-
-# Mosiah chapter 3 in the original wording
-
-> **About this page:** The author of this repository supplied this text on 17 November 2026 as a screen recording and an AI chatbot (Claude) converted the recording into this page. The text is chapter 3 of the Book of Mosiah from the Book of Mormon in the original wording. The page named [modern-mosiah-3.md](modern-mosiah-3.md) holds the same chapter in modern English.
-
-1 And again my brethren, I would call your attention, for I have somewhat more to speak unto you; for behold, I have things to tell you concerning that which is to come.
-
-2 And the things which I shall tell you are made known unto me by an angel from God. And he said unto me: Awake; and I awoke, and behold he stood before me.
-
-3 And he said unto me: Awake, and hear the words which I shall tell thee; for behold, I am come to declare unto you the glad tidings of great joy.
-
-4 For the Lord hath heard thy prayers, and hath judged of thy righteousness, and hath sent me to declare unto thee that thou mayest rejoice; and that thou mayest declare unto thy people, that they may also be filled with joy.
-
-5 For behold, the time cometh, and is not far distant, that with power, the Lord Omnipotent who reigneth, who was, and is from all eternity to all eternity, shall come down from heaven among the children of men, and shall dwell in a tabernacle of clay, and shall go forth amongst men, working mighty miracles, such as healing the sick, raising the dead, causing the lame to walk, the blind to receive their sight, and the deaf to hear, and curing all manner of diseases.
-
-6 And he shall cast out devils, or the evil spirits which dwell in the hearts of the children of men.
-
-7 And lo, he shall suffer temptations, and pain of body, hunger, thirst, and fatigue, even more than man can suffer, except it be unto death; for behold, blood cometh from every pore, so great shall be his anguish for the wickedness and the abominations of his people.
-
-8 And he shall be called Jesus Christ, the Son of God, the Father of heaven and earth, the Creator of all things from the beginning; and his mother shall be called Mary.
-
-9 And lo, he cometh unto his own, that salvation might come unto the children of men even through faith on his name; and even after all this they shall consider him a man, and say that he hath a devil, and shall scourge him, and shall crucify him.
-
-10 And he shall rise the third day from the dead; and behold, he standeth to judge the world; and behold, all these things are done that a righteous judgment might come upon the children of men.
-
-11 For behold, and also his blood atoneth for the sins of those who have fallen by the transgression of Adam, who have died not knowing the will of God concerning them, or who have ignorantly sinned.
-
-12 But wo, wo unto him who knoweth that he rebelleth against God! For salvation cometh to none such except it be through repentance and faith on the Lord Jesus Christ.
-
-13 And the Lord God hath sent his holy prophets among all the children of men, to declare these things to every kindred, nation, and tongue, that thereby whosoever should believe that Christ should come, the same might receive remission of their sins, and rejoice with exceedingly great joy, even as though he had already come among them.
-
-14 Yet the Lord God saw that his people were a stiffnecked people, and he appointed unto them a law, even the law of Moses.
-
-15 And many signs, and wonders, and types, and shadows showed he unto them, concerning his coming; and also holy prophets spake unto them concerning his coming; and yet they hardened their hearts, and understood not that the law of Moses availeth nothing except it were through the atonement of his blood.
-
-16 And even if it were possible that little children could sin they could not be saved; but I say unto you they are blessed; for behold, as in Adam, or by nature, they fall, even so the blood of Christ atoneth for their sins.
-
-17 And moreover, I say unto you, that there shall be no other name given nor any other way nor means whereby salvation can come unto the children of men, only in and through the name of Christ, the Lord Omnipotent.
-
-18 For behold he judgeth, and his judgment is just; and the infant perisheth not that dieth in his infancy; but men drink damnation to their own souls except they humble themselves and become as little children, and believe that salvation was, and is, and is to come, in and through the atoning blood of Christ, the Lord Omnipotent.
-
-19 For the natural man is an enemy to God, and has been from the fall of Adam, and will be, forever and ever, unless he yields to the enticings of the Holy Spirit, and putteth off the natural man and becometh a saint through the atonement of Christ the Lord, and becometh as a child, submissive, meek, humble, patient, full of love, willing to submit to all things which the Lord seeth fit to inflict upon him, even as a child doth submit to his father.
-
-20 And moreover, I say unto you, that the time shall come when the knowledge of a Savior shall spread throughout every nation, kindred, tongue, and people.
-
-21 And behold, when that time cometh, none shall be found blameless before God, except it be little children, only through repentance and faith on the name of the Lord God Omnipotent.
-
-22 And even at this time, when thou shalt have taught thy people the things which the Lord thy God hath commanded thee, even then are they found no more blameless in the sight of God, only according to the words which I have spoken unto thee.
-
-23 And now I have spoken the words which the Lord God hath commanded me.
-
-24 And thus saith the Lord: They shall stand as a bright testimony against this people, at the judgment day; whereof they shall be judged, every man according to his works, whether they be good, or whether they be evil.
-
-25 And if they be evil they are consigned to an awful view of their own guilt and abominations, which doth cause them to shrink from the presence of the Lord into a state of misery and endless torment, from whence they can no more return; therefore they have drunk damnation to their own souls.
-
-26 Therefore, they have drunk out of the cup of the wrath of God, which justice could no more deny unto them than it could deny that Adam should fall because of his partaking of the forbidden fruit; therefore, mercy could have claim on them no more forever.
-
-27 And their torment is as a lake of fire and brimstone, whose flames are unquenchable, and whose smoke ascendeth up forever and ever. Thus hath the Lord commanded me. Amen.
-
-
----
-
-# FILE: 1-research-click-here-first/book-quote-selections/README.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/book-quote-selections/README.md
-
-# Book quote selections
-
-This folder holds the author's personal selections of quotes from public domain books, copied word for word from Project Gutenberg texts and kept here to reflect on later. Each file holds the quotes from one book in the order they appear in that book, with chapter labels so a reader can find the surrounding scene.
-
-- [frankenstein.md](frankenstein.md) holds 25 quotes from Mary Shelley's Frankenstein, mostly about the creature the author calls Frankenstein: his plea on the glacier, his shelter in the caves of ice, seeing his reflection in a pool, his visit to the blind old man De Lacey, the son beating him with a stick, the family leaving the cottage, the burning of the empty cottage, saving a drowning girl and being shot for it, plus a father's letter grieving his murdered little son. After the quotes the file holds the author's alternative story in four parts with the author's own words exactly as written, in which the blind old man survives and his son dies by accident and Frankenstein seeks forgiveness and cares for the old man until his death and digs his grave and finally knows in his own heart that he is no monster.
-- [quotes-from-the-story-branch-reflections.md](quotes-from-the-story-branch-reflections.md) holds the quotes, and only the quotes, from the AI research library pages that gained a section predicting what might happen, writing a gentler alternative route and comparing both with what really happened, grouped by book from Much Ado About Nothing and Oliver Twist to Black Beauty and Little Dorrit, with new books added at the bottom as more pages are revisited.
-- [violent-quote-reflections-so-far.md](violent-quote-reflections-so-far.md) keeps track of the AI research library's violent-quote reflections, begun on 16 December 2026, each naming the physical violence, deprivation of food or shelter, or dehumanizing in a book quote, tracing where it grew from and processing it through a radically nonviolent, pro-human approach, with a conversation between an evil genius who uses polite words for the violence and a speaker who stays with the pain, abandonment and isolation underneath, starting with Shylock's wish for his daughter's death and continuing through Heathcliff, Frankenstein's creature, Macbeth, the blinding of Gloucester, Jane Eyre, Fantine, Oliver Twist, Uncle Tom, the convict in the graveyard, the mother at Dracula's gate and Polonius behind the curtain.
