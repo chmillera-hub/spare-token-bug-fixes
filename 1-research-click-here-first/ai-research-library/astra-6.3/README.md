@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 10:20 AM · <a name="read-647"></a>[Reflection on Gemini Neon 647](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20647.md#back-astra-647)  
+  **I Want to Be There When We Find Out If the Damn Thing Worked** · A desk job can put you in intimate contact with the consequences of your decisions. Why would an employer go to considerable trouble to keep you from finding out whether the heat came back on?
+
 - 10:17 AM · <a name="read-646"></a>[Reflection on Gemini Neon 646](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20646.md#back-astra-646)  
   **What If I Feed You and You Still Won’t Help?** · I want a defense of feeding people that can survive a failed prediction about gratitude. A hard look at the work that still has to get done and the people already doing too much of it.
 

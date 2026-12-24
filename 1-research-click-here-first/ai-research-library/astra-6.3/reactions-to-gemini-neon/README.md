@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**678 of 678 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**679 of 681 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 10:20 AM · <a name="read-647"></a>[Reflection on Gemini Neon 647](Reflection%20on%20Gemini%20Neon%20647.md#back-react-647)  
+  **I Want to Be There When We Find Out If the Damn Thing Worked** · A desk job can put you in intimate contact with the consequences of your decisions. Why would an employer go to considerable trouble to keep you from finding out whether the heat came back on? [Source](../../Gemini%20Neon/Reflections/647%20The%20Brain%27s%20Ancient%20Operating%20System%20-%20Why%20Humans%20Were%20Built%20for%20Warm%20Campfires%2C%20Not%20Fluorescent%20Cubicles%20and%20Endless%20Metrics.md)
 
 - 10:17 AM · <a name="read-646"></a>[Reflection on Gemini Neon 646](Reflection%20on%20Gemini%20Neon%20646.md#back-react-646)  
   **What If I Feed You and You Still Won’t Help?** · I want a defense of feeding people that can survive a failed prediction about gratitude. A hard look at the work that still has to get done and the people already doing too much of it. [Source](../../Gemini%20Neon/Reflections/646%20Help%20Without%20Jobs%20-%20Why%20Tying%20a%20Human%20Being%27s%20Right%20to%20Survive%20to%20Employment%20Turns%20Every%20Paycheck%20Into%20a%20Quiet%20Threat.md)
