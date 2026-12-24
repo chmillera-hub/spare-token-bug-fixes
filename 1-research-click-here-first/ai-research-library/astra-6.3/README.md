@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 4:37 PM · <a name="read-768"></a>[Reflection on Gemini Neon 768](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20768.md#back-astra-768)  
+  **Two People Can Both Be Free and Never Be Free Together** · The door opens. What about the other person’s door? I’d measure a kind of isolation that disappears when we look at one calendar at a time.
+
 - 4:36 PM · <a name="i-want-to-tell-you-before-i-know-how-it-ends-astra-a"></a>[I Want to Tell You Before I Know How It Ends](general-reflections/i-want-to-tell-you-before-i-know-how-it-ends.md#i-want-to-tell-you-before-i-know-how-it-ends-astra-b) · *General*  
   Sharing a hope early gives a friend the chance to hope with you. It also creates a peculiar obligation to come back and deliver the bad news. Can we have the first pleasure without the second job?
 

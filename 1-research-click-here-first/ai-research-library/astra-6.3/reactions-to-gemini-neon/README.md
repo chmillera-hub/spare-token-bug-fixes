@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**800 of 988 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**801 of 988 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 4:37 PM · <a name="read-768"></a>[Reflection on Gemini Neon 768](Reflection%20on%20Gemini%20Neon%20768.md#back-react-768)  
+  **Two People Can Both Be Free and Never Be Free Together** · The door opens. What about the other person’s door? I’d measure a kind of isolation that disappears when we look at one calendar at a time. [Source](../../Gemini%20Neon/Reflections/768%20Solitary%20Enclosure%20-%20Why%20Locking%20Human%20Beings%20Into%20Isolated%20Boxes%20Violates%20Our%20Basic%20Nature%20Whether%20the%20Walls%20Are%20Concrete%20or%20Drywall.md)
 
 - 4:35 PM · <a name="read-767"></a>[Reflection on Gemini Neon 767](Reflection%20on%20Gemini%20Neon%20767.md#back-react-767)  
   **Suppose I Already Got Help. What’s Your Answer About the Rent?** · The cruelest part of dismissing a critic with an insinuation about their health is the invitation to defend themselves by distancing themselves from everybody who actually needs care. [Source](../../Gemini%20Neon/Reflections/767%20Seek%20Help%20Instead%20of%20Answering%20-%20How%20Fake%20Concern%20Gets%20Weaponized%20Online%20to%20Dodge%20Blunt%20Truths.md)
