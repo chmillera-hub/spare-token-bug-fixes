@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (825 pages):
+### Added 23 December 2026 (830 pages):
 
+- [Follow a parking ticket all of the way down](general-reflections/follow-a-parking-ticket-all-the-way-down.md): It's a piece of paper for forty dollars. Keep on saying no to it very politely and see who turns up at the end.
+- [There are four hundred beds made up on that street](general-reflections/there-are-four-hundred-beds-made-up-on-that-street.md): It's midnight. It's nine degrees. There are four hundred beds on that one block with the sheets turned down and a chocolate on the pillow and nobody's in them.
+- [Nobody named Market was in the room](general-reflections/nobody-named-market-was-in-the-room.md): The market decided. The market corrected itself. The market got nervous. All right. What's his last name and where does he eat lunch?
+- [They poured bleach on the bagels](general-reflections/they-poured-bleach-on-the-bagels.md): It's ten at night and the store's throwing out nine bags of good bread. Then somebody comes out with a jug.
+- [He's been paying for it since he was nineteen](general-reflections/hes-been-paying-for-it-since-he-was-nineteen.md): He did the time. They gave him his shoes back and said that he'd paid his debt. Then he went to rent a room.
 - [Who gets to be tired](general-reflections/who-gets-to-be-tired.md): There are some people who'll say it and a chair shows up. There are some people who'll say it and somebody asks them what they've got to be tired about.
 - [The hand stamp](general-reflections/the-hand-stamp.md): You could go out and you could come back in. All they had to do was look at the back of your hand. When did anybody last get one?
 - [The fourth little pig](general-reflections/the-fourth-little-pig.md): There was one who hadn't got any straw or sticks or bricks. Nobody put her in the book. She knew the wolf's mother.

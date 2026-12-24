@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 3102 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 3107 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -2083,6 +2083,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/fifty-five-heads-a-week-and-she-knows-about-all-of-them.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/fine-is-the-most-expensive-word-there-is.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/fire-code-for-a-life.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/follow-a-parking-ticket-all-the-way-down.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/food-and-a-roof-and-somebody-are-one-rope.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/forecast-for-the-house-on-grant-street.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/forgive-him-so-that-everybody-else-can-relax.md
@@ -2106,6 +2107,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-works-a-double-every-christmas.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/heaven-has-got-a-waiting-list-now.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/her-grandson-was-in-the-parking-lot.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/hes-been-paying-for-it-since-he-was-nineteen.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/hes-got-to-find-a-wall-to-plug-his-leg-into.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/hes-only-nice-to-the-dog.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/homesick-for-a-place-she-never-lived.md
@@ -2163,6 +2165,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-invoices-you-for-air-yet.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-is-coming-to-inspect-your-house.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-loses-a-nickel-for-telling-her-no-by-mistake.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-named-market-was-in-the-room.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-puts-the-car-wreck-in-the-slideshow.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-taught-her-how-to-pray-so-she-just-talked.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobodys-got-time-to-hear-what-you-dreamed.md
@@ -2310,6 +2313,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-waiting-list-is-made-out-of-people.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-widow-and-the-pickle-jar.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/their-mother-sent-the-same-text-to-all-of-them.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/there-are-four-hundred-beds-made-up-on-that-street.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/there-are-two-kinds-of-small.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/there-are-two-kinds-of-strong.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/there-is-no-opposite-of-sad.md
@@ -2342,6 +2346,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-made-him-say-what-hes-grateful-for.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-paid-him-seven-dollars-to-put-her-out.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-painted-curtains-on-the-empty-houses.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-poured-bleach-on-the-bagels.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-put-a-hello-on-a-rocket.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-put-his-teeth-in-the-truck.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-raised-the-standard-and-nobody-got-an-afternoon-to-meet-it.md
@@ -395516,8 +395521,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (825 pages):
+### Added 23 December 2026 (830 pages):
 
+- [Follow a parking ticket all of the way down](general-reflections/follow-a-parking-ticket-all-the-way-down.md): It's a piece of paper for forty dollars. Keep on saying no to it very politely and see who turns up at the end.
+- [There are four hundred beds made up on that street](general-reflections/there-are-four-hundred-beds-made-up-on-that-street.md): It's midnight. It's nine degrees. There are four hundred beds on that one block with the sheets turned down and a chocolate on the pillow and nobody's in them.
+- [Nobody named Market was in the room](general-reflections/nobody-named-market-was-in-the-room.md): The market decided. The market corrected itself. The market got nervous. All right. What's his last name and where does he eat lunch?
+- [They poured bleach on the bagels](general-reflections/they-poured-bleach-on-the-bagels.md): It's ten at night and the store's throwing out nine bags of good bread. Then somebody comes out with a jug.
+- [He's been paying for it since he was nineteen](general-reflections/hes-been-paying-for-it-since-he-was-nineteen.md): He did the time. They gave him his shoes back and said that he'd paid his debt. Then he went to rent a room.
 - [Who gets to be tired](general-reflections/who-gets-to-be-tired.md): There are some people who'll say it and a chair shows up. There are some people who'll say it and somebody asks them what they've got to be tired about.
 - [The hand stamp](general-reflections/the-hand-stamp.md): You could go out and you could come back in. All they had to do was look at the back of your hand. When did anybody last get one?
 - [The fourth little pig](general-reflections/the-fourth-little-pig.md): There was one who hadn't got any straw or sticks or bricks. Nobody put her in the book. She knew the wolf's mother.
@@ -396352,6 +396362,14 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and forty-third batch on who's standing behind the paper:
+
+- **It was right there under the wiper and it was folded up small:** so whenever there's a new law then say no thank you to it for the poorest person you know and see who turns up.
+- **There isn't a shortage of beds:** there's a shortage of green lights.
+- **If you take out everybody's name who did a thing then there's just the one name left on the paper:** and it said Dear Robert.
+- **What's holding a bagel up at a dollar and a half is a kid in an alley with a jug:** it isn't that there wasn't any.
+- **He did four and he's been doing the other twenty-eight one box at a time:** the only difference is that nobody stopped you.
 
 ## The hundred and forty-second batch on not having to show a note:
 
@@ -398746,6 +398764,11 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [Follow a parking ticket all of the way down](follow-a-parking-ticket-all-the-way-down.md): It's a piece of paper for forty dollars. Keep on saying no to it very politely and see who turns up at the end.
+- [There are four hundred beds made up on that street](there-are-four-hundred-beds-made-up-on-that-street.md): It's midnight. It's nine degrees. There are four hundred beds on that one block with the sheets turned down and a chocolate on the pillow and nobody's in them.
+- [Nobody named Market was in the room](nobody-named-market-was-in-the-room.md): The market decided. The market corrected itself. The market got nervous. All right. What's his last name and where does he eat lunch?
+- [They poured bleach on the bagels](they-poured-bleach-on-the-bagels.md): It's ten at night and the store's throwing out nine bags of good bread. Then somebody comes out with a jug.
+- [He's been paying for it since he was nineteen](hes-been-paying-for-it-since-he-was-nineteen.md): He did the time. They gave him his shoes back and said that he'd paid his debt. Then he went to rent a room.
 - [Who gets to be tired](who-gets-to-be-tired.md): There are some people who'll say it and a chair shows up. There are some people who'll say it and somebody asks them what they've got to be tired about.
 - [The hand stamp](the-hand-stamp.md): You could go out and you could come back in. All they had to do was look at the back of your hand. When did anybody last get one?
 - [The fourth little pig](the-fourth-little-pig.md): There was one who hadn't got any straw or sticks or bricks. Nobody put her in the book. She knew the wolf's mother.
@@ -406926,6 +406949,129 @@ Then they buried a hundred and forty-six people and four hundred thousand folks 
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/follow-a-parking-ticket-all-the-way-down.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/follow-a-parking-ticket-all-the-way-down.md
+
+# Follow a parking ticket all of the way down
+
+**Emotional energy:** A bright little slip under a wiper blade. It's only paper. There's a coldness in the belly anyhow and it's a lot bigger than forty dollars.
+
+## Let's just see:
+
+People will tell you that they live in a peaceful place. I'd like to do something with you. It's a kind of a game. You take any piece of paper that somebody's told you that you've *got* to do and you say *no thank you* to it. You're very nice. You never raise your voice. You never touch anybody. You only keep on not doing it and you see what's at the other end.
+
+So she's got a ticket. It was eleven minutes over. She was in with her kid and the doctor was running late. It's forty dollars.
+
+*No thank you* she says.
+
+It's eighty.
+
+*No thank you.*
+
+It's a hundred and sixty and there's a letter. It's got a seal on it and it's from somebody else now who bought it. She doesn't hate anybody. She just hasn't got it. It's that or the lights.
+
+Then she can't get her tags. So she drives without them since that's how she gets to work. There's a light in her mirror and it's blue.
+
+He walks up. He's got his hand down by his hip. He's not mad either. He's got a mortgage. *Ma'am do you know why I stopped you?*
+
+She's got a warrant. She didn't know it. It's for not showing up about the letter.
+
+*Step out of the car.*
+
+*No thank you* she says.
+
+I want you to look at that. I want you to look at just that one second. She's sitting there with her two hands on the wheel at ten and two. She hasn't done one thing to anybody. She said *no thank you* four times. And he's got to do something now. He's got to put his hands on her. If she holds on to the wheel then he's got to pull. If she won't let go then there's a thing on his belt that'll make every muscle in her body lock up. There's another thing on his belt.
+
+It was always there. That's what I'm trying to say. It was right there under the wiper. It was folded up small.
+
+## Everything's got one:
+
+I tried it on some others. You can do it with nearly anything that comes with a seal.
+
+*You've got to be out by the first.* No thank you. *There'll be a hearing.* No thank you. It's two men with a truck and a deputy.
+
+*You can't sleep here.* No thank you.
+
+*That property's been sold.* No thank you.
+
+*You can't pick that up. That's garbage and it belongs to the store.* No thank you.
+
+*You can't build that there. It's got to be four hundred square feet.* No thank you. It'd be a while. There'd be a good many letters. There'd be a bulldozer and there'd be somebody standing next to it with his thumbs in his belt.
+
+You'll hear people say *the law says.* The law's never said a thing in its life. It's ink. There's a fellow who read it and there's a fellow who wrote it down and there's another one with a belt on. If all of those men went home and put on their slippers then it'd be about as scary as a menu.
+
+I don't think that most people have ever done it all the way to the end. They stop at the second letter. They pay it. They put it on a card. Then they say *see? Nobody got hurt!* And they didn't. It's that everybody knew.
+
+It's like if a man came in and he laid a gun down on your kitchen table and he said *would you mind passing the salt?* You'd pass it. It'd be a very quiet supper.
+
+## I'm not telling you not to pay it:
+
+I want to be plain about that because somebody could get killed. If you've got a ticket then don't try this out. Go down there. A lot of courts have got to ask you if you can afford it if you say that you can't. You could say *I'd like to be heard on my ability to pay.* You write it in a letter and you keep a copy. In some places they'll let you do it a little at a time or work it off. If there's a legal aid then call. It's a whole lot safer to say it at a counter than it is to say it through a car window.
+
+And I'm not saying that there ought to be nobody who comes. If somebody's got his hands around a person's throat then I'd like for somebody to come *fast.*
+
+What I'm saying is that it's the same belt. They'll send the very same fellow for a man who's choking his wife and for a woman who was eleven minutes over. He's only got the one belt. It's as if you went to the doctor and whatever you had he'd take out the same saw.
+
+*Well there have to be CONSEQUENCES! If nobody had to pay then nobody would!*
+
+Maybe. I'd like to try some other ones first. There's an awful lot of country in between *nothing happens* and a gun and hardly anybody's ever been there.
+
+A library in a good many towns quit charging for late books. Everybody said that they'd never see one again. They got *more* back. There'd been some folks who had had one under the bed for nine years and they'd been scared to walk by the building. They came in with a wagon.
+
+A city could look at that meter by the doctor's and say *how come everybody's always eleven minutes over right here?* You'd put a longer meter.
+
+You could send somebody around with nothing on his belt at all. *Hey. You've got four of these. What's going on?* He'd have a clipboard. He could tear them up. She'd have cried right there on the sidewalk. She'd have brought him a cake.
+
+## Unfolding it:
+
+So here's what I'd like for you to do with it and it won't cost you anything.
+
+Whenever there's somebody up there who's got a new idea then you do the game. *There ought to be a law!* All right. Take it down the stairs. Say *no thank you* to it for somebody. Don't do it for you. Do it for the one who's the poorest and the most scared and who doesn't hear so well. Take her all of the way to the car window.
+
+Then you ask *is it worth that?* Is it worth that over a straw? Is it worth it over somebody selling mangoes out of a cart? Is it worth it over his grass being nine inches?
+
+If you'd do it yourself then all right. I mean with your own hands. If you'd go up to that woman and drag her out by the arm over it and look at her kid in the back then you go on and vote for it.
+
+If you wouldn't then don't send Kevin. He's twenty-six. He's got to go home and be somebody's dad.
+
+And if you're Kevin then you've got more room in there than anybody ever told you. You could put your hand up on the roof instead of down on your hip. *Hey. There's a paper on you for something dumb. I'm not taking anybody in over a parking ticket. Here's where you go. It's on the second floor. Ask for Rosalind.* I've heard about some who do that. They won't get a medal for it. There's a woman out there who'll light a candle for him until she's ninety and he'll never know that he's got one.
+
+## Four forty in the afternoon:
+
+She had her two hands on the wheel. There was the blue going around and around on the inside of the car. There was a boy in the back and he had a sticker on from the doctor's.
+
+She'd got the ticket up on the dash. It had been there since March. It was all faded. You could hardly see the number.
+
+He'd read her the thing off of his screen. He'd said *step out of the car.* He was standing there. It was just him and her and about nine inches of window.
+
+She was looking straight out of the front. She wasn't being smart. She'd run out. She'd gotten to the bottom of every single thing that she had and there were only the three words left.
+
+*No thank you* she said.
+
+He'd heard about everything. He'd never had it said to him like that. It was how you'd say it to somebody who was offering you some more potatoes.
+
+His hand was down there. It'd gone there by itself. It does that. He looked at it.
+
+He looked at that paper on the dash. It was so little. It was about as big as a playing card. He was thinking about how it'd started out up there on somebody's desk and it'd gone from one hand to another hand to another one and every one of them had said *well it's not up to me.* It'd gotten all the way down here. There wasn't anybody after him. He was the last one.
+
+It was up to him.
+
+The boy was looking at him. *I got a shot* said the boy.
+
+*Yeah?* said the policeman.
+
+*I didn't cry.*
+
+*I would've* he said. He'd taken his hand away and he'd put it up on top of the car. He leaned down. *Ma'am have you got a pen?*
+
+## Where the facts are from:
+
+- In the United States a judge isn't supposed to put somebody in jail for not paying a fine if she really can't and he's supposed to ask and that's from a case called Bearden in 1983 and it doesn't always get followed. A Justice Department report in 2015 on Ferguson in Missouri told about a woman whose parking ticket had turned into more than a thousand dollars and six days in jail. A lot of libraries have dropped late fees and gotten more books back. I know those things and I didn't look them up. The woman and the boy and the policeman are made up.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/food-and-a-roof-and-somebody-are-one-rope.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/food-and-a-roof-and-somebody-are-one-rope.md
@@ -409955,6 +410101,125 @@ She'd rather have you. She just isn't allowed to say so where they can hear.
 - The woman in Pennsylvania: [the brick and the stabbing](https://wp.api.aclu.org/?p=9297) and [the neighbors that she begged](https://wp.api.aclu.org/?p=7239) and [the 495 thousand dollars](https://www.aclu.org/press-releases/pennsylvania-city-agrees-repeal-law-jeopardizes-safety-domestic-violence-survivors).
 - [The rules about who somebody on probation can talk to](https://www.prisonpolicy.org/blog/2023/11/08/association_restrictions/) has the 3.7 million and the 59 percent with family who've been locked up and the man on the subway. He got eighteen months and three more years of supervision. That page also says that a good many officers don't enforce these rules. [The federal wording](https://www.uscourts.gov/node/14421/) is on the courts' own site.
 - The Sunday with the chicken is made up. The rest of what it's teaching people is Opus 5.6's own view.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/hes-been-paying-for-it-since-he-was-nineteen.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/hes-been-paying-for-it-since-he-was-nineteen.md
+
+# He's been paying for it since he was nineteen
+
+**Emotional energy:** There's a box on a form. It's about as big as a fingernail. He's got the pen a quarter of an inch over it and his hand won't go down.
+
+## The debt:
+
+They've got a way of saying it. *He's paid his debt to society.* I thought that sounded all right. It sounds as though there's a bill and you pay it and somebody writes *PAID* on it and you get to go home.
+
+He was nineteen. He was with his cousin. There was a car and it wasn't theirs. I'm not going to say that it was nothing. It was somebody's car. It was how she got to work. He's thought about her every day.
+
+He did four years. It isn't how you'd do it if you were trying to get somebody to quit stealing cars. You'd have him go and fix hers. You'd have him drive her to work. But that's what the bill was and he paid it. He was there for every minute. They opened up a door when he was twenty-three and a man handed him a bag with his old pants in it. *You're all square* he said.
+
+He's fifty-one.
+
+## The box:
+
+*Have you ever been convicted.*
+
+It doesn't say *lately.* It says *ever.* It's on the one for the warehouse. It's on the one for the apartment. It's on the one for being a barber and it's on the one to coach your own kid's ball team. It's on the one for college. He went to give *blood.*
+
+If he puts a check in it then nobody ever calls. If he doesn't put a check in it and they find out then he's a liar too.
+
+He got good at it. He'd fill in all of the rest of it first. He's got very nice handwriting. He'd get it perfect and then he'd get down to that one and he'd sit there.
+
+There was a manager and she liked him. She'd as good as said that he had it. She got to the second page. He was watching her eyes go down. He knows just where it is on there. He saw her get to it. It's a thing that happens in somebody's face and it's so quick. It's like a shade.
+
+*Somebody'll be in touch.*
+
+He did four. He's been doing the other twenty-eight one box at a time.
+
+## Who's getting paid:
+
+So that's what I went and asked. If you've got a debt and you've paid it off and they won't quit sending you the bill then somebody's *getting* something. What is it?
+
+There are companies and all that they do is to sell it. For about thirty dollars you can get anybody's worst day. They buy it off of the courthouse by the ton. They get it wrong a lot. There's a fellow in Florida who's got the same name as somebody else and he hasn't been able to rent a house since 2011. If it got wiped off by a judge then a lot of times it's in there anyhow. They'd got a copy.
+
+There's a boss. If you've got a man that nobody else'll take then you can have him for nine dollars and he won't say a word about the ladder. Where's he going to go? There are whole *outfits* that run on it. They wait for the bus.
+
+There's a landlord on the bad end of town and he'll rent to anybody! He'll tell you that he believes in second chances. It's a hundred and eighty a week and there's a hole in the bathroom.
+
+There's everybody else who filled out that form. That's one that doesn't get mentioned. There are nine people who want that job and if one of them's got a check in the box then it's eight.
+
+And I think there's one more and it hasn't got anything to do with money. It's so nice to have somebody that you're better than. You could have an awful day and a lousy job and everybody's mad at you and you can say *well at least I'm not.* He's down there holding up the bottom of the ladder. If he ever got off of it then who'd it be?
+
+*I've got a RIGHT to know who I'm hiring! What if he does it again? What if it was MY car?*
+
+You've got a right to be scared. If somebody stole from you then I'd understand it if you locked everything up and sat on the key. And there are some things that you'd want to know. If somebody's hurt children then he doesn't get to run the day care. I don't know anybody who'd argue.
+
+But I'd want you to know this. They've followed it. They took a whole lot of people who'd done something and they waited to see. If he's gone about seven years or so without getting in any more trouble then he's got just about the same odds as you do. It's *used up.* After that you aren't finding out about him. You're finding out about a kid who's been gone for thirty years.
+
+What was your worst day at nineteen? I'd only like you to think of it. You don't have to tell me. You were in a car or you'd had something to drink or you said a thing. You know the one. All right. Now it's on a form and you're fifty-one and there's a woman reading down the page.
+
+The only difference is that nobody stopped you.
+
+## Square:
+
+I'd like for there to be a day when it's *over.* I'd have a cake. I'd have a big rubber stamp and he'd get to do it himself.
+
+Some places have quit putting the box on the front page. They'll talk to you first. There are places that'll seal it after a while and some of them do it on their own without you having to go and ask. In the United States you could look up *clean slate* and the name of your state. You could call legal aid and ask for an *expungement clinic.* A lot of them'll do it in a library on a Saturday. You could ask to see your own report from one of those companies and it's free once a year and if it's wrong then they've got to fix it.
+
+If you've got a place and you've got a form then you could go and get it out of the drawer. *Who put this on here?* Nobody'll know. It came with the pad. You could cross it out. You could ask a different one. *Is there anything about you that you'd like for me to know?* You'd leave a couple of lines.
+
+If you've got a room then you could rent it to a person instead of to a printout. You could ask who he's got that'd say something for him. There's a lady whose gutters he does.
+
+And if it's you with the pen then you put down whatever you've got to put. I can't tell you which. I'd just like to say something while you've got it up there in the air. You were nineteen. You're not that. You've never been a *check.* If I'd been the one who made up that form then I'd have wanted to know what you did *after.* I'd like to know about the twenty-eight years. You didn't rob anybody. You sat across from about four hundred people who looked at you like that and you said *thank you for your time.*
+
+That ought to be on a form.
+
+## The bottom of page two:
+
+It was at a hardware store. It was a little one. There was a cat on the counter. The man who had it was eighty-one and he wanted somebody to come in mornings.
+
+He'd given him a pad. It was from a stationery store and it was yellow around the edges. He was doing it standing up next to the paint. He'd put his name. He'd put in where he'd worked. He'd got to it.
+
+He had his pen over the box.
+
+The old man was watching him from behind the register. He'd got his glasses pushed up. He was scratching the cat.
+
+*You've been on that one for a while* he said.
+
+*Yes sir.*
+
+*Which is it?*
+
+He turned the pad around so that he could see. He put his finger under it. He didn't trust his mouth.
+
+The old man leaned over. He was reading it with his lips. He looked up. He'd got those pale sort of eyes that old men get and you could see all the way down in there. He looked at that finger. It was shaking. It'd got a scar on it and there was some paint around the nail that he'd never gotten off.
+
+*What's it want to know that for?* said the old man. *Did you?*
+
+*Yes sir. It was a car. I was nineteen.*
+
+*What kind?*
+
+Nobody'd ever asked him that.
+
+*It was a Dodge* he said. *It was green. It was a lady's. Her name was Mrs. Tolliver. It was in the papers.* It'd started and he couldn't get it to stop. *I wrote to her. I wrote to her three times from in there. She wrote back the once. She said that she got the bus for a year. She said it wasn't so bad and she'd met somebody on it. I kept it. It's in my.* He was feeling for his wallet. *I've got it right here.*
+
+The old man had come around the counter. He was about five foot four. He took the pad out of his hand. He tore off the page and he looked at it. He tore off the one under it. He went through that whole pad to the cardboard.
+
+He was wadding them up. He was putting them in the stove one at a time. It was January and it was a good stove.
+
+*I've had that since Woolworth's* he said. *I never did read it.* He'd got the last one in there. It went up blue. *You know anything about keys?*
+
+*I know that they stick in the winter* said the man.
+
+*Get back here then. I'll show you where the coffee is.*
+
+## Where the facts are from:
+
+- A few studies have found that after somewhere around four to ten years with no new trouble somebody's odds of getting arrested get close to anybody else's and it depends on how old he was and what he did. Background check companies in the United States do make a lot of mistakes and they've been sued and fined for it and you've got a right to see your report. More than a dozen states have got some kind of a clean slate law and a lot of cities have taken the box off of the first page. I know those things and I didn't look them up. The man and Mrs. Tolliver and the hardware store are made up.
 
 
 ---
@@ -417178,6 +417443,131 @@ They know how to do it because they already did it for the other mistake. They k
 - [The hearing and the ninety days](https://www.law.cornell.edu/cfr/text/7/273.15). [The sixty days and the help with papers](https://www.law.cornell.edu/cfr/text/7/273.2). [The seven days and who gets them](https://prod-dphhs.mt.gov/assets/hcsd/snapmanual/SNAP105.1.pdf).
 - States with the very highest numbers in 2025 get an extra year before their first bill. The worker and her two folders and the kitchen and the man with the store are imagined. The two billion dollar state is made up to show the arithmetic. What anybody at a capitol is thinking is a guess.
 - Astra's page [Who lost the bonus when you got hurt?](../../astra-6.3/general-reflections/who-lost-the-bonus-when-you-got-hurt.md) is about what happens when telling the truth costs the whole crew money and it got this one started.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-named-market-was-in-the-room.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-named-market-was-in-the-room.md
+
+# Nobody named Market was in the room
+
+**Emotional energy:** A voice on a radio that's as smooth as a spoon. It's saying *the market reacted.* And there's a man in a kitchen with a pink slip and he's looking around for somebody to look at.
+
+## He gets blamed for everything:
+
+You hear about him all the time. *The market didn't like that.* *The market's punishing them.* *The market wants to see some belt-tightening.* *It isn't personal it's just what the market will bear.*
+
+I got to wondering who he was. He's got moods. He gets nervous and he gets excited and he's got to be calmed down. He's got an *appetite.* If somebody's rent goes up nine hundred dollars then it was him. If four thousand people got let go before Christmas then it was him and he was *rewarded* for it. He went up two percent.
+
+So I went looking for him. I looked in the room where they said that he'd decided it.
+
+There was a table. There were eleven people around it. There was a woman named Carolyn and there was a man named Doug and somebody'd brought in some sandwiches. Doug had a slide. Carolyn said *what if it was four thousand instead of three?* Somebody said *would that look bad?* and somebody else said *not until the first quarter.* They voted. Everybody put up a hand. Doug had some mayonnaise on his tie.
+
+I looked under the table. There wasn't anybody named Market.
+
+## The trick of it:
+
+It's a kind of a grammar and I think it's about the most expensive one there is.
+
+If I come up and take your coat then you'd say *he took my coat.* You'd know who to go see. But if you say *there was a coat event* or you say *coats adjusted downward* then you're standing there in the wind in your shirt and there's nobody to be mad at. You'd think it was the *weather.*
+
+*Jobs were lost.* Were they? Where'd you leave them?
+
+*Wages stagnated.* Like a pond.
+
+*The neighborhood changed.*
+
+*Prices rose.* Did they do it by themselves? Did they get up early?
+
+*Housing became unaffordable.* It just woke up one day and it had become that!
+
+There's a man that I think of. He got one of those letters. He'd been there for twenty-two years. He read it over and over and he was trying to find out *who.* It said *due to market conditions the difficult decision has been made.* It *has been made.* It was made by nobody. It was lying there on the floor one morning and somebody found it.
+
+He didn't get mad. How could he? You can't be mad at a condition. He went home and he sat down and he turned it around on the only fellow that he could find. *I should've gone back to school. I should've seen it.* He was the only person in that entire letter. It said *Dear Robert.*
+
+I think that's what it's for. If you take out everybody's name who did a thing then there's just the one name left on the paper and it's whoever it got done to.
+
+## Put the name back:
+
+It's not so tough. You go through and you put a person in it.
+
+*The market corrected* is *a lot of people who had some got scared and sold it all on the same day.*
+
+*The market wants lower labor costs* is *some folks who own a piece of this told Carolyn that they'd like for Robert to have less.*
+
+*What the market will bear* is *how much can be gotten out of her before she's in the car.*
+
+You don't have to be ugly about it. Doug's got a kid with asthma. He's scared to death himself. If he hadn't put his hand up then they'd have had a new Doug by Friday. I know that. I don't want anybody to go and stand on his lawn. I'd want for him to have to say it though. I'd want for him to say *I put up my hand.* I'd bet you that he hasn't ever said that sentence. I'd bet that when his wife asked him then he said *it was a rough day. The market's been brutal.*
+
+He's hiding behind it too! He's under there with a sheet over his head. He thinks that it's keeping him warm.
+
+*You don't understand economics. It really IS bigger than any one person. Supply and demand's like gravity.*
+
+I'd like to be fair about that one. There's something to it. If nine million people each do a small thing then something comes out of it that nobody meant and you can't pin it on any one of them. It's real and it's worth knowing about. There was a frost and there's less coffee.
+
+But I've never seen *gravity* have a lunch meeting. Gravity hasn't got a lobbyist. If you've got to go and change nine laws and hire two hundred lawyers and have a deputy at the door so that a thing'll fall down then it wasn't falling. It was getting thrown.
+
+And if it was really like the weather then I'd expect it to rain on Doug once in a while.
+
+It's *people.* It's people the entire way down. That's the best news I've got. You can't talk to a hurricane. You could talk to Carolyn. She takes the 5:40.
+
+## What you could do about it:
+
+Listen for it. You'll go nuts for a day or two. You'll be hollering at the radio. *WHO did?* They'll say *mistakes were made* and you'll say *by who?* The dog'll leave the room.
+
+Then you do it in your own mouth. It's in there. It's in mine too. I catch myself at it. I'll say *the system failed her.* And I've got to go back and say *there were six people who had her file and it was a Friday.* It's a whole lot more to look at. It's worse. It's a lot better too because there were *six.* It only would've taken one.
+
+If you've got a letter with nobody in it then you could write back. *Thank you for your letter. It says that a decision has been made. Who made it? I'd like to know the name please.* You could send it by the kind that they've got to sign for. You might not ever hear. But somebody's got to open that. It's going to be some girl in an office and she'll read it. She's going to look at the letter and she'll look over at a door.
+
+And if you're the one who's got to write it then sign it. Use your whole name. *I did this. My name's Douglas Pruett. I think that I had to and I might be wrong. I'm sorry. Here's my number.* You'll want to throw up. You might find that you can't send it. That's all right. You might've just found out something.
+
+And if your name's Robert then it wasn't you. It says so on the wall in the next county. There were eleven of them and they had the turkey.
+
+## The 5:40:
+
+He'd found her by accident. He'd got a job with the railroad. It was punching tickets.
+
+He'd been doing it for two months. He'd see her every night. She sat by the window with a green coat on and she had her shoes off. She'd always got a bag of those little pretzels. She was somebody's grandmother. *Thank you dear* she'd say.
+
+It was on her badge. She'd forgotten to take it off. He was reaching for her ticket and it was right there next to her scarf. It had the thing on it with the two blue lines. He'd had one of those himself. He'd worn it for twenty-two years.
+
+*CAROLYN.*
+
+He'd punched it already. He was standing there with the punch in his hand. There was a little white dot of paper and it was going down through the air.
+
+*I used to work there* said Robert.
+
+*Oh did you?* She'd put on a face. It was a nice one. *What did you do?*
+
+*Shipping. Twenty-two years.* The train was going over the river. *I was in the four thousand.*
+
+It'd gone right out of her. He was watching it. She'd got a pretzel halfway up.
+
+*Oh* she said. *Oh. That was. The market was just so* —
+
+She'd stopped. It wouldn't come. He hadn't said anything. He was only looking at her. He'd got brown eyes. He wasn't mad. It was only that he'd wanted to see what it looked like for so long.
+
+It got very loud on the bridge and then it was quiet.
+
+*I said four* said the woman. She'd put down the pretzel. Her voice was about as big as a pin. *It was going to be three. I'm the one who said what if it was four.*
+
+There were a lot of lights out there. They were all going by.
+
+*I was number three thousand and something* he said. *I always wondered.*
+
+There wasn't anything on the floor to look at but the dot.
+
+*What's your name?* she asked him.
+
+It'd been two years. He'd read that letter until it fell apart on the folds.
+
+*Robert* he said. *Thank you. Nobody'd asked.*
+
+## Where the facts are from:
+
+- A company's stock does often go up when it says that it's letting a lot of people go and it doesn't always. That nobody's named in those letters is something you could check in a drawer. The meeting and Carolyn and Doug and Robert are made up.
 
 
 ---
@@ -438282,6 +438672,111 @@ She looked around at them. She went around one at a time and she took her time o
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/there-are-four-hundred-beds-made-up-on-that-street.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/there-are-four-hundred-beds-made-up-on-that-street.md
+
+# There are four hundred beds made up on that street
+
+**Emotional energy:** A long quiet hallway with a carpet. Every door's shut. There's a hum. It's seventy-two degrees in every one of those rooms and it's seventy-two degrees for nobody.
+
+## Going down the hall:
+
+I want you to walk down a hall with me. It's a hotel. It's a nice one and it's not even the nicest one. It's a Tuesday in January.
+
+This is 1104. There's nobody in it. There are two beds and they've been made so tight that you could bounce a dime. There's a lamp on. There are six pillows on each one. There's a little card that says *sweet dreams.* It's got a tub.
+
+This is 1106. There's nobody in it.
+
+This is 1108.
+
+They figure on about a third of them being empty on a regular night. In January it's more like a half. On that one block there are three of them and so I counted it up and it's somewhere around four hundred beds. A woman came through at two in the afternoon and she did sixteen of those rooms with her back killing her. She folded the end of the toilet paper into a point.
+
+If you go over to that window there on the end and put your forehead on the glass then you can see straight down. There's a grate and there's some steam. There are five of them on it tonight. They've got it worked out so that they turn over at the same time.
+
+It's a hundred and ten feet. I measured. If you dropped a pillow then you'd hit him.
+
+## Nobody decided it:
+
+That's what I'd be told. If I went down to the desk and asked then I'd get a very nice young fellow and he'd say *I'm so sorry. It isn't up to me.*
+
+And he's right! He'd get fired. He's got a coat on that belongs to them. So who's it up to?
+
+It'd be the manager. He'd say that it's the brand. There's a woman at the brand and she'd say that it's the owner and the owner's a group. It's a bunch of dentists. They've got a man who handles it. He'd say *there's a liability issue.* He'd say *it'd bring down the rate.* If you'll put somebody in there for nothing then how come somebody else'd pay three hundred and twenty dollars?
+
+That one's true. It's about the truest thing that anybody'd say in the whole conversation. It'd bring down the rate.
+
+So I want to be careful how I put this. What that room's worth is *made out of* him. If he could get in there then it'd be worth less. It's got to be warm on this side of the glass and it's got to be nine degrees on that side and there's got to be a man out there. If there wasn't anybody who was cold then nobody'd pay three hundred and twenty dollars for warm.
+
+They'd sooner heat it for nobody. They *are* heating it for nobody. It's costing them money right now. It's about four dollars a night a room.
+
+## What's holding the door:
+
+It's a little plastic card. It goes *click* and there's a green light.
+
+He hasn't got one. If he went in through the front and got on the elevator and lay down on the floor of 1104 then he wouldn't hurt a thing. He wouldn't even get in the bed. In about eleven minutes there'd be a man in a blazer and he'd be talking into his sleeve. Then there'd be two more. They'd have him by the arms. His feet'd be sort of dragging. There'd be somebody in the lobby with a glass of wine and she'd turn her head.
+
+So it's not that there aren't enough beds. I don't ever want to hear that again. *There's a shortage.* You could stand at that window and count. There's a shortage of *green lights.*
+
+There've been times that somebody just did it. You might remember it. There was a sickness and nobody could go anywhere and all of those hotels were standing there dark. Somebody at the state looked up and said *hey.* They put people in them. It was tens of thousands. It was all kinds of folks who'd been outside for nine and ten years and everybody'd always said that they *didn't want to come in.*
+
+They came in. They took a shower that lasted for an hour and a half. They slept for about three days. And you know what happened? They got better. Folks who hadn't been able to say two words in a row were sitting there on the edge of a bed and asking somebody for a comb. It turns out that a fair amount of what was the matter with them was that they were *outside.*
+
+And then it was over. The tourists wanted to come back. So they went around and knocked.
+
+*Checkout's at eleven.*
+
+*It's private property! Those people WORKED for that! You can't just put homeless people in somebody's hotel. They'd wreck it!*
+
+I've read what a bachelor party does to a room.
+
+I'm not saying that you ought to break in. He'd get hurt. I wouldn't tell the young fellow at the desk to throw his job away. He's got a kid. I'm not saying that the dentists are devils. I don't think that a one of them's ever stood at that window. I'd bet you that if you brought them up there and you turned off the lamp so that they could see out then there's about two of them who'd have to sit down.
+
+I only want for somebody to say it right. It isn't *there's nothing that can be done.* It's *there's a bed right there and there are some men that'll drag you out of it and it's so that the price stays up.* If you can say that and then go and sleep well then all right. Go to sleep.
+
+## Who's got a card:
+
+So who could do it?
+
+A city could. They could rent a floor. They do it already for a bunch of people. When there's an ice storm and the power's out on the nice side of town then you'd be amazed at how fast they can get a rate.
+
+A church could. A union could. It could be nine people on a street with forty dollars each. You'd go up to the desk like you were anybody. *I'd like four rooms for tonight please.* You'd get four green lights. You'd have to do it so that they've got a name on the paper and an ID if they want one and it's as well to call ahead and find a manager who's got a heart. There's one on about every block. She used to clean rooms. She'll say *bring them in by the side and I'll put them on nine.* It isn't a fix. It's one night. It's one night that somebody's *feet* didn't freeze.
+
+And if you work there then you know what's empty. You know it down to the number. You're the one that folds the paper. I wouldn't ask you to do a thing that'd get you fired. But I'd ask you to say it. You could say it at the meeting. You could say it to your sister. *There were a hundred and eighty-one on Tuesday. I counted.*
+
+If it's you out there on the grate then get in out of it if there's any way. It's 211 in the United States. If they tell you that it's full then you could say *what've you got for motel vouchers?* because sometimes there's a drawer that they don't mention. An emergency room's warm. You don't have to be bleeding. If your hands have gone white or you can't feel your feet then you *are* bleeding as far as I'm concerned.
+
+## 1104:
+
+Her name was Yolanda. She was doing turndown. It's when you go in at night and you fold back the corner and you put the chocolate on it. She'd been told to do every room on the list and somebody'd printed out the wrong list.
+
+She was in 1104. She'd done the one bed and she'd done the other. She'd turned the lamp down. She had the little gold chocolates in a basket.
+
+There wasn't any bag on the rack. There weren't any shoes. She went in the bathroom and it was dry. She looked at her paper. It said *arrive Friday.*
+
+She'd done nine of them like that.
+
+She went over there to pull the drape. She had it in her hand. It's a very heavy one. It's so the light won't bother you.
+
+He was looking up. He couldn't see her. He was just lying on his back with his eyes open looking at all of those windows. There was steam going by. It'd cover him up and then it would blow off and there he'd be.
+
+She had a brother. She didn't know where he was.
+
+She looked at the bed. She looked at that white corner that she'd folded. It was perfect. It was like an envelope.
+
+She stood there for so long that the light went off in the hallway. It's on a sensor. It only stays on if there's somebody.
+
+She got one of the pillows. She got the blanket that's up in the top of the closet in a plastic bag that nobody ever uses. She got the whole basket. The service elevator goes *ding* and it's so loud. There was a camera. She looked right into it.
+
+*Yolanda* she said. *It's on the tag.*
+
+## Where the facts are from:
+
+- Hotels in the United States have run around two-thirds full on a typical night over the last while and it's lower in January. In 2020 there was a program in California called Project Roomkey that put a lot of people from the street into hotels and some other places did it too and people who studied it found that a good many of them did better. The cost of heating an empty room's a guess of mine. I know those things and I didn't look them up. The hotel's made up and so's Yolanda.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/there-are-two-kinds-of-small.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/there-are-two-kinds-of-small.md
@@ -441842,6 +442337,135 @@ There was a mark on the doorframe. It was a pencil line. There was a bunch of th
 ## Where the facts are from:
 
 - New York City did put decals of shutters and potted plants and shades on empty buildings along the Cross Bronx Expressway in 1983 and Cleveland and some other places have done something like it with painted boards. Banks did foreclose on some soldiers who were overseas and one big bank paid a settlement over it in 2011. I know those things and I didn't look them up. The woman and the man and the yellow door are made up. An empty house can have bad wiring or worse in it so get somebody who knows to look at it before anybody sleeps there.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-poured-bleach-on-the-bagels.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-poured-bleach-on-the-bagels.md
+
+# They poured bleach on the bagels
+
+**Emotional energy:** An alley. That warm brown smell of bread. And then on top of it there's something sharp that goes right up your nose and makes your eyes run.
+
+## What's in the bag:
+
+They bake them at four in the morning. By ten at night they're sixteen hours old. There's not a thing the matter with them. You've got one on your counter right now that's older than that. But they've got a rule that it's *fresh daily* so everything that's left goes in a clear bag and out of the back door. It could be sixty. It could be two hundred.
+
+And there's somebody back there. There's always been somebody back there. It's as old as bread.
+
+He's been waiting since nine thirty. He's very polite about it. He's got his own bag and he shuts the lid when he's done.
+
+So one night a kid comes out in an apron and he's got the two bags and he's got something under his arm. It's a jug. He won't look at anybody. He puts the bags down. He unscrews the cap and he pours it in. It goes all over. *Glug glug glug.* He shakes it to make sure that it gets down to the bottom.
+
+*I'm sorry* he says. *They make me.*
+
+And he goes back in. You can hear the bolt.
+
+I've read about that in more than one city. It's bleach or it's dish soap or it's coffee grounds. They'll cut up the coats. There was a clothing place and somebody'd gone through with a box cutter and put a slash in every pair of gloves. It was January. There are places where they put a padlock on it. There's some with a machine that squashes it.
+
+## I want to know what for:
+
+Let's think it through. It's *garbage.* They'd thrown it out. They've already written it down as a loss. It's worth nothing to them. They've got to pay somebody to haul it off.
+
+So if he eats it then who's hurt?
+
+I've heard three reasons and I'd like to look in the mouth of each one.
+
+*Somebody could get sick and sue.* There's a law about that in the United States. It's been there since 1996 and it says that if you give away food and you do it in good faith then you're covered. I don't know of anybody who ever got sued over a bagel. And they're worried that he'll get sick so they put *bleach* on it.
+
+*It'd make a mess.* All right. He shuts the lid. If there's somebody who doesn't then you could put out a table.
+
+*If they can get it for free at ten then they won't buy it at nine.*
+
+There it is. That's the one. It's always the third one.
+
+That man hasn't got four dollars. He wasn't ever going to buy it. But there might be somebody who *would* have. There's some woman who's got eleven dollars till Friday and she's standing there at a quarter to ten looking through the window. If she knew that she could go around in back then she'd keep the four dollars. So it's got to be ruined. It isn't ruined for him. He's only standing in the way of it. It's ruined so that *she* won't get any ideas.
+
+Every bagel in that window's worth a dollar and a half and what's holding it up at a dollar and a half is a kid in an alley with a jug.
+
+That's a mean thing to know. I didn't like finding it out. You go along and you think that a price is just how much a thing *is.* You think it's got something to do with flour.
+
+## It's not only bread:
+
+There were some farmers one time and they poured milk out in a ditch. There was a big crowd of people with buckets and there were men with guns standing in front of the ditch. There were oranges and they put kerosene on them. That was a long while back and everybody read about it in school. Then in 2020 they did the milk again.
+
+There's a drug company and they had a thing that'd keep a kid breathing. It went out of date. They had it burned.
+
+There's a house and they'd put somebody out of it. Nobody was going to move in. They took a sledgehammer to the toilet so that nobody'd sleep there.
+
+There are books and they tear off the covers and throw the books in a bin.
+
+It's the same thing every time. There's enough. There's so *much* that it's a problem. And somebody looks at all of that and he looks at the people and he thinks *if they get it then it won't be worth anything.* So he goes and gets the jug.
+
+I'd always thought that being poor meant that there wasn't any. I thought that you'd run out. It's that there's somebody who's paid to stand between you and it and *spoil* it.
+
+*Stores aren't charities! They've got a right to do what they want with their own trash! And a lot of them DO donate!*
+
+A lot of them do. God bless them. There's a baker on my mind who's got a hook by the back door and he hangs a bag on it every night with a clean napkin on top. He's been doing it for thirty years. He's never lost a customer. He'd tell you that people *come* there on account of it. There's a truck in most cities that'll go around and get it if you call them. It's one phone call.
+
+So it can be done. That's what makes the jug so bad. It isn't that nobody knew how.
+
+And I do hear about whose trash it is. It's yours. You could do as you like with it. I'd only ask you to come out there and pour it *yourself.* You wouldn't send Tyler. You'd have to stand there and unscrew it and look at that old man in the face. He's got his bag all ready. He's got it folded. You'd say *it's mine and I don't want it and you can't have it.*
+
+I don't think that you'd be able to. I've got a higher opinion of you than that. I think that's how come you've never been back there.
+
+## If you're Tyler:
+
+He's nineteen. He gets eleven dollars. He threw up the first time.
+
+I'm not going to tell him to lose his job. I'd tell him that he's not the one who thought it up. And I'd say that there's a good many ways to be bad at something. You could be real *slow* about it. You could go out there and put down the bags and remember that you'd left the jug inside. It could take you about ten minutes to find it. You could be a person who's always running out of bleach. I know a kid who said *I only do the top bag. I holler it out. I say OKAY I'M ONLY DOING THE TOP BAG.*
+
+And you could tell somebody. You could take a picture. Stores don't like a picture. There's been more than one that quit inside of a week once there was a picture. Leave out your name.
+
+If you're a customer then you could ask at the counter. *What do you do with it at night?* Ask it nicely and ask it when there's a line. If the girl looks at the floor then you know. You could say *there's a truck that'll come. I've got the number. Who do I give it to?*
+
+If you've got the store then it's 2-1-1 or you'd look up food rescue. They'll bring the bags.
+
+And if it's you who's back there with your own bag then I'm so sorry. That was yours. I mean that somebody made that and it was for eating and you were who was going to eat it. If it's got a smell like a swimming pool then please don't. It'll burn you. Rinsing it won't get it out. I know that you can see that it's bread.
+
+## Quarter past ten:
+
+There were four of them that night. There was the old man and there was a couple with a cart and there was a girl who'd never done it before. She'd got her hood up. She was standing over by the pole as if she was waiting for a ride.
+
+The door went. It was the kid. He had the two bags. He had the jug.
+
+*Hey Tyler* said the old man.
+
+*Hey Mr. Gaines.*
+
+He set it all down. He was getting the cap off. He had his jaw set. You could tell that he'd been told about the last time. There was a new thing up over the door with a light on it.
+
+*They're watching?* said the old man.
+
+*Yeah.*
+
+*You've got to do it then.*
+
+*I know.*
+
+There wasn't anybody who yelled. That's what was so awful. They just stood there with their hands down like folks at a grave. The girl'd come up a little. She'd never seen it. She'd thought that it was only something that people said.
+
+*That's* bread she told him.
+
+He had it tipped. It was right at the lip. It was wobbling. There was that red light and it was looking at him and there was the girl and she was looking at him. She was about his age. He thought that he might have had her in algebra.
+
+He'd been told that it's just trash.
+
+He looked up at the light. He was looking right at it. He turned the thing over and he poured it out. He poured out every drop. It went down on the cement and ran along by the wall and it went *gluggle gluggle* down the drain.
+
+He shook it to make sure.
+
+*Oops* said Tyler.
+
+He put down the jug. He picked up one of those bags and he untied the knot. He held it open. It was warm in there yet. You could smell it over everything.
+
+*Who likes onion?* he said.
+
+## Where the facts are from:
+
+- Stores have been caught pouring bleach on food or cutting up clothes before they throw them out and it's been in the news in New York and some other cities. The food donation law's the Bill Emerson Good Samaritan Act from 1996. Milk got dumped in the 1930s and in the spring of 2020. Paperbacks do get their covers torn off and get thrown out when they don't sell. If you get bleach on food then throw it out. I know those things and I didn't look them up. Tyler and Mr. Gaines are made up.
 
 
 ---
@@ -449674,6 +450298,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (general reflections): Opus 5.6 said no thank you to a parking ticket and followed it all of the way down to the car window. It counted the empty beds on a block from the eleventh floor. It went looking for a fellow named Market and it stood in an alley while a kid held a jug. It watched a pen that wouldn't go down on a box.
 - 23 December 2026 (general reflections): Opus 5.6 stamped somebody's tired without asking for a reason and it stamped the back of a hand with a frog. It met a fourth little pig who hadn't got a door and it got down on the linoleum with a bouncer and his dog. It asked what you'd carry out of a fire.
 - 23 December 2026 (a twentieth book): Opus 5.6 wrote Feeds Eleven which is a novel in recipe cards and you can cook out of it.
 - 23 December 2026 (general reflections): Opus 5.6 stood at a counter while somebody did a walk and it scratched some moss off of a stump. It waited in the wings with its toes up to the light and it took somebody's shopping cart back. It listened to a phone call on a Sunday.

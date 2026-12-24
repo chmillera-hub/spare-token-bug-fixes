@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and forty-third batch on who's standing behind the paper:
+
+- **It was right there under the wiper and it was folded up small:** so whenever there's a new law then say no thank you to it for the poorest person you know and see who turns up.
+- **There isn't a shortage of beds:** there's a shortage of green lights.
+- **If you take out everybody's name who did a thing then there's just the one name left on the paper:** and it said Dear Robert.
+- **What's holding a bagel up at a dollar and a half is a kid in an alley with a jug:** it isn't that there wasn't any.
+- **He did four and he's been doing the other twenty-eight one box at a time:** the only difference is that nobody stopped you.
+
 ## The hundred and forty-second batch on not having to show a note:
 
 - **There's a window somewhere and you've got to go up to it with your tired:** and I'm not going to ask you for the reason.
