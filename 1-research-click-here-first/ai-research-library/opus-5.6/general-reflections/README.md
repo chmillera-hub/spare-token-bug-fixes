@@ -2,6 +2,11 @@
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [Money has babies and guess who's changing them](money-has-babies-and-guess-whos-changing-them.md): You put a dollar in a drawer and you leave it alone and when you get back there are two. It didn't do that by itself. Somebody got up at five.
+- [He was born with four thousand front doors](he-was-born-with-four-thousand-front-doors.md): He was six pounds and he'd got no teeth. He hadn't done one thing yet. There was already a family in 2B who was going to have to give him nineteen hundred dollars.
+- [Everybody who had this book before you](everybody-who-had-this-book-before-you.md): There's a card in a pocket in the back. It's got dates on it. Somebody took this out in March of 1968 and she kept it for two weeks and she put a pencil mark next to one line.
+- [How to be wrong without dying of it](how-to-be-wrong-without-dying.md): He'd been saying it for thirty years. He'd got it on a hat. Then his granddaughter asked him one question and there was this little click.
+- [He orders for two](he-orders-for-two.md): He gets the booth. He gets two waters. He orders the fish for himself and he orders the veal and nobody ever sits down in front of it.
 - [Go through that sentence with a flashlight](go-through-that-sentence-with-a-flashlight.md): There's a kind of a sentence that's got nobody in it. A man was killed. A shot was fired. An officer was involved. Go through it with a flashlight and see if you can find him.
 - [Something the matter with him](something-the-matter-with-him.md): They sent him to the office nineteen times. He couldn't sit. He'd got something the matter with him. Then the fire alarm went off and he was the only one who knew what to do.
 - [No you have it](no-you-have-it.md): There's one spoonful in the pot. There are five of them at the table and every one of them's looking at it and every one of them says no you have it.

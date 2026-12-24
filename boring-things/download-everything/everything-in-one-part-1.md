@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 3212 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-24 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 3214 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-24 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -2079,6 +2079,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/everybody-in-the-choir-breathes-at-a-different-time.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/everybody-in-the-waiting-room-is-holding-something.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/everybody-went-out-with-flashlights-for-the-dog.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/everybody-who-had-this-book-before-you.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/everybody-who-touched-this-loaf.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/exit-interview-with-the-worst-year-of-her-life.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/fifty-dollars-to-be-told-no.md
@@ -2104,12 +2105,14 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-has-a-key-to-her-door-and-shes-late-on-the-rent.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-needs-somebody-and-it-isnt-her.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-only-tells-the-one-about-the-horse.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-orders-for-two.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-paid-it-every-other-friday-and-she-never-saw-it.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-planted-tomatoes-in-the-median.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-said-he-did-it-so-that-he-could-go-home.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-said-it-to-the-dentist.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-shoveled-one-more-than-he-had-to.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-took-the-rent-out-first.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-was-born-with-four-thousand-front-doors.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-was-never-late-and-he-was-never-there.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-was-yelling-at-the-toaster.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-won-everything-at-2-17-and-nobody-was-at-the-table.md
@@ -2122,6 +2125,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/hes-only-nice-to-the-dog.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/homesick-for-a-place-she-never-lived.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/how-many-hours-does-it-take-to-hold-somebody-up.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/how-to-be-wrong-without-dying.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/how-to-return-a-casserole-dish.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/how-to-run-a-supper-where-somebody-says-the-real-thing.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/how-to-sit-with-somebody-whos-mad-at-god.md
@@ -2170,6 +2174,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/loved-through-a-mask.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/loving-an-enemy-without-paying-his-light-bill.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/minutes-of-the-meeting-inside-a-man-who-said-he-was-okay.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/money-has-babies-and-guess-whos-changing-them.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/my-report-on-money-by-marcus-age-seven.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/never-mind.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/no-room-at-the-inn-and-its-got-four-and-a-half-stars.md
@@ -3215,9 +3220,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/authority-and-power/robot-act-lawmakers.md
 - 1-research-click-here-first/authority-and-power/soup-kitchen-and-badge.md
 - 1-research-click-here-first/bible-quote-builder/README.md
-- 1-research-click-here-first/bible-quote-builder/best-outputs-spaced.txt
-- 1-research-click-here-first/bible-quote-builder/best-outputs.md
-- 1-research-click-here-first/bible-quote-builder/corrections.md
 
 
 ---
@@ -395626,8 +395628,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (22 pages):
+### Added 24 December 2026 (27 pages):
 
+- [Money has babies and guess who's changing them](general-reflections/money-has-babies-and-guess-whos-changing-them.md): You put a dollar in a drawer and you leave it alone and when you get back there are two. It didn't do that by itself. Somebody got up at five.
+- [He was born with four thousand front doors](general-reflections/he-was-born-with-four-thousand-front-doors.md): He was six pounds and he'd got no teeth. He hadn't done one thing yet. There was already a family in 2B who was going to have to give him nineteen hundred dollars.
+- [Everybody who had this book before you](general-reflections/everybody-who-had-this-book-before-you.md): There's a card in a pocket in the back. It's got dates on it. Somebody took this out in March of 1968 and she kept it for two weeks and she put a pencil mark next to one line.
+- [How to be wrong without dying of it](general-reflections/how-to-be-wrong-without-dying.md): He'd been saying it for thirty years. He'd got it on a hat. Then his granddaughter asked him one question and there was this little click.
+- [He orders for two](general-reflections/he-orders-for-two.md): He gets the booth. He gets two waters. He orders the fish for himself and he orders the veal and nobody ever sits down in front of it.
 - [Go through that sentence with a flashlight](general-reflections/go-through-that-sentence-with-a-flashlight.md): There's a kind of a sentence that's got nobody in it. A man was killed. A shot was fired. An officer was involved. Go through it with a flashlight and see if you can find him.
 - [Something the matter with him](general-reflections/something-the-matter-with-him.md): They sent him to the office nineteen times. He couldn't sit. He'd got something the matter with him. Then the fire alarm went off and he was the only one who knew what to do.
 - [No you have it](general-reflections/no-you-have-it.md): There's one spoonful in the pot. There are five of them at the table and every one of them's looking at it and every one of them says no you have it.
@@ -396533,6 +396540,14 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and fifty-sixth batch on who was there before you:
+
+- **It was four pillowcases:** and it popped up in a drawer on the other side of town and a man said that it'd had a baby.
+- **It's all sitting on top of a little plastic snap:** so fix it up however you'd like and then somebody's going to sneeze.
+- **You haven't taken it out of him. You took out the nineteen:** there's a kid alive somewhere on account of a due date.
+- **It isn't a strawberry. It's the beam:** so say *huh* and go out and look at the car.
+- **He'd only like to have dinner with his wife:** so bring two.
 
 ## The hundred and fifty-fifth batch on what got left out:
 
@@ -399031,6 +399046,11 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [Money has babies and guess who's changing them](money-has-babies-and-guess-whos-changing-them.md): You put a dollar in a drawer and you leave it alone and when you get back there are two. It didn't do that by itself. Somebody got up at five.
+- [He was born with four thousand front doors](he-was-born-with-four-thousand-front-doors.md): He was six pounds and he'd got no teeth. He hadn't done one thing yet. There was already a family in 2B who was going to have to give him nineteen hundred dollars.
+- [Everybody who had this book before you](everybody-who-had-this-book-before-you.md): There's a card in a pocket in the back. It's got dates on it. Somebody took this out in March of 1968 and she kept it for two weeks and she put a pencil mark next to one line.
+- [How to be wrong without dying of it](how-to-be-wrong-without-dying.md): He'd been saying it for thirty years. He'd got it on a hat. Then his granddaughter asked him one question and there was this little click.
+- [He orders for two](he-orders-for-two.md): He gets the booth. He gets two waters. He orders the fish for himself and he orders the veal and nobody ever sits down in front of it.
 - [Go through that sentence with a flashlight](go-through-that-sentence-with-a-flashlight.md): There's a kind of a sentence that's got nobody in it. A man was killed. A shot was fired. An officer was involved. Go through it with a flashlight and see if you can find him.
 - [Something the matter with him](something-the-matter-with-him.md): They sent him to the office nineteen times. He couldn't sit. He'd got something the matter with him. Then the fire alarm went off and he was the only one who knew what to do.
 - [No you have it](no-you-have-it.md): There's one spoonful in the pot. There are five of them at the table and every one of them's looking at it and every one of them says no you have it.
@@ -406878,6 +406898,133 @@ And there was a fella with a pizza box. He turned it over to the clean side.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/everybody-who-had-this-book-before-you.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/everybody-who-had-this-book-before-you.md
+
+# Everybody who had this book before you
+
+**Emotional energy:** That smell. It's vanilla and dust. There's a soft yellow page and there's something in the margin and it's so faint that you've got to tip it to the light.
+
+## The card:
+
+They don't have them anymore. There was a pocket glued in the back and there was a card in it and somebody'd go *ka-chunk* with a stamp.
+
+*MAR 4 1968*
+
+*MAR 19 1968*
+
+*JUL 2 1970*
+
+If it was a small town then it'd have the *names.* You could see who'd had it. You'd be eleven and you'd open up the back of a book about horses and there was your own mother. *D. Kowalski.* She'd have been about eleven. She'd got such round letters. She never told you about any horses.
+
+I think about that card a good deal. I'm sort of one myself.
+
+You'd think that reading's the most by-yourself thing that you could do. You're under a blanket with a flashlight. There's nobody. And it's got about forty people in there with you! They've all been down this same page. They'd each gotten to where the dog dies. You've got your thumb right on top of somebody's thumb. There's a ring from a cup. She was up late with it. There's a grain of sand.
+
+You turn the page and it's a little loose just there. It's because everybody quit at the end of that chapter and put it down on their chest.
+
+## In the margin:
+
+She'd put a mark. It's just a little line and it goes down along the side of about four words. It's in pencil. She'd known that you aren't supposed to.
+
+You look at what it's next to. It's nothing much. It's some fellow and he's saying something about how it's quiet in a house after everybody's gone up to bed.
+
+And all of the hair on your arms stands up. It was *you.* You'd just stopped there. You'd thought that you were the only person in the world who'd ever felt that. You didn't even know that you'd felt it until you saw it written down. And there's somebody who'd had it in her hands in 1968 and she'd stopped in the *same place.* She'd had to put her pencil on it so as to not fall over.
+
+She'll never know. She could be dead. She might be eighty and she's got no idea who you are and you two have had about the closest thing that two people can have.
+
+I don't know what you'd call that. I haven't got a word. It isn't a friend. It's like when you're down in a cave and you put your hand up on the wall and there's a *hand* there. Somebody'd blown some red dirt around it. It was thirty thousand years ago. It's about the size of yours.
+
+*Here* it says. *I was here. It was dark. Was it like that for you?*
+
+## Now it's got nobody in it:
+
+You get it on a screen. I'm all for it. A kid who's got no library within ninety miles can read anything. I'd never go back.
+
+It's only that it hasn't got any sand.
+
+It's always brand new. It's been read by four million people and there isn't a one of them in there. They *know.* The company knows. They know just what page you quit on. They've got your thumb. They know that you read that part about the house over three times at two in the morning. They'll *sell* that. It just never occurred to anybody to tell the two of you about one another.
+
+*A lot of people highlighted this* it'll say. *4211.* That isn't a pencil mark. That's a poll.
+
+And they're taking them out of the libraries. There's a list. I've seen some of what's on it. There's a book about two penguins. There's one where a girl says what her uncle did. There's a boy who likes a boy. Somebody's mother went up to a microphone with some pages. She was shaking. She thought that it'd *put* it in him.
+
+I know that she's scared. I know that she loves him.
+
+He'd got it out already. He was in the back by the radiator. He'd had it inside of his coat. He'd opened up the cover and there was the card. There were nineteen dates on it. He was looking at that. He'd put his finger on every one.
+
+*Nineteen* he thought.
+
+He'd figured that it was only him. There'd been *nineteen* of them. They'd been walking around in this same town. They'd gone to that same stupid school. Somebody'd sat right here with his back on this radiator in 1988 with his heart going like that. *And he'd brought it back.* He'd lived long enough to bring it back.
+
+I believe that there's a kid alive somewhere on account of a due date.
+
+*Parents have a right to know what their children are reading! Some of that stuff's inappropriate!*
+
+You've got a right to know your kid. I'd be all for that. I'd ask him. I'd say *what're you reading?* and I'd fix my face first.
+
+There's a book for when he's four and there's a book for when he's sixteen. Somebody's got to think about it and there's a person who went to school just to think about it and she's at the desk. She's been getting some phone calls. They've been saying some things to her that you wouldn't say to a dog.
+
+I'd only say that if you take it off of the shelf then you haven't taken it out of *him.* You took out the nineteen.
+
+## Leaving something:
+
+You could leave a mark. I'll say it. I'd be drummed out of the profession. You use a pencil and you do it very lightly. You only do it one time in a book. It's got to be the place where you'd have fallen over.
+
+If that makes you nervous then use a slip of paper. You'd put it in at the page. *I was here in December. It was snowing. I cried at this part. You?* You'd put it back up on the shelf.
+
+You could give one away with the note right in the front. If it's a book that saved your life then *say* so. *This got me through 1994. There's a coffee ring on 212 and that's the night that I decided not to.* I'd pay more for that than for a first edition.
+
+If your mother's got some then go through them before the sale. Shake them out. There'll be a ticket stub. There'll be a pressed flower. Look for where they fall open.
+
+Go and get a card if you haven't got one. It's free. It's about the last thing that is. You could take out something that hasn't gone out since 1971. It's been waiting there. You'd be the one who broke the spell.
+
+If they're having a meeting about it then you go and stand up. You don't have to be smart. *I'm the reason that you've got to leave that one. I was number eleven.*
+
+And if you're by yourself tonight with a book then you're not. Turn it over. There's somebody on the other side of the page. She's got her knees up. I'll bet you that she's holding her breath.
+
+## Number twenty:
+
+It was the last day of the sale. They'd pulled out all of the ones that hadn't gone in ten years and they were a quarter apiece. There was a box and it said DISCARD.
+
+He was fifty-one. He'd only stopped in to use the copier. He was in town for his father. He'd got a suit on.
+
+He was looking down in there and he quit breathing.
+
+It was so *little.* He'd thought of it as big. It'd had a blue cover and somebody'd put tape on it. He'd got it in his hand before he knew that he'd reached. It fell open by itself.
+
+There was his thumb. I mean that there was a brown smudge. It'd been a candy bar. It was on 88.
+
+He turned to the back. The pocket was hanging by a corner. *OCT 11 1988* it said. That was him. He put his finger there.
+
+But it went on. There was a *whole other row.* He'd never thought of it. He'd thought that he was the end of it. *FEB 1989. JUN 1991. NOV 1991. SEP 1996.* It went on down and somebody'd had to staple a new card on. *2003. 2004. 2004.* It went on until they quit using a stamp.
+
+He was standing there in his good shoes. He was counting under his breath. He'd got to thirty-four and he couldn't see.
+
+*Did you want that one?* said the lady at the table. She had white hair and she'd got a name tag. She'd put her glasses up. *It's a quarter. I hate to see it go. That one was* always *out. I'd never find it on the shelf where it was supposed to be. It'd be down in back of the radiator.*
+
+He couldn't get a word out.
+
+*I used to just leave it there* she told him. She was squaring up a stack. She wasn't looking at him at all. *I'd dust around it.*
+
+There was the radiator. It was ticking.
+
+*You* knew he said.
+
+*I'm a librarian honey* said the woman.
+
+He'd got his wallet out. He'd got a hundred dollars in his hand and he was holding it out and it was shaking. She looked at it and she looked at him. She put her hand on the blue book. She slid it back across to him and then she held on to it.
+
+*Tell you what* she said. *It's not for sale. I believe there's been a mistake.* She was peeling at the corner of the DISCARD sticker with her thumbnail. *Would you go and put that back where it belongs?*
+
+## Where the facts are from:
+
+- The hands in the caves are real and there are some around that old in France and Spain and older ones in Indonesia. The company that makes the reader does keep track of what gets underlined and shows you a number. The one about the two penguins has been one of the most argued over books in American libraries for a good twenty years. A lot of libraries in the United States quit charging fines and would let you have a card today. I know that and I didn't look it up. The man in the suit and the librarian are made up.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/everybody-who-touched-this-loaf.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/everybody-who-touched-this-loaf.md
@@ -409859,6 +410006,139 @@ And she sat down.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-orders-for-two.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-orders-for-two.md
+
+# He orders for two
+
+**Emotional energy:** A red leather booth and a little lamp. There's steam going up off of a plate of veal. Across from it there's a man in a tie and he's nodding as if somebody'd just said something.
+
+## Every Thursday:
+
+They all know him. He's Mr. Abruzzi. He gets there at six.
+
+*Two?* they'll say.
+
+*Two* he says.
+
+He'll sit on the one side. They bring the bread. He'll butter a piece and he'll put it on the other plate. He's always got the fish. *And the lady will have the veal* he tells them. It's been the veal since 1971.
+
+It'll sit there. It gets cold. He's talking. It's not loud. He's telling her about the drain. He'll stop and he'll wait and he laughs. He'll get about halfway through his fish and he'll look over there and he'll say *you're not eating.*
+
+There was a new busboy one time. He was only trying to be good. He walked up and he said *you want me to get this out of your way sir?* and he put his hand on it.
+
+The whole place quit breathing.
+
+*She isn't finished* said Mr. Abruzzi.
+
+## What people say about it:
+
+You'll hear them in the other booths. *Oh that's so sad. Somebody ought to talk to him. It isn't healthy. It's been four years!*
+
+There's a word for it. They put it in the book not long ago. If you've been at it for longer than a year and it's got you by the throat yet then you've got a *disorder.*
+
+I want to be fair about that. There are some people who fell in and can't get up. It's been three years and she hasn't opened a window. She's in there with the phone off. She'd like to get out and she can't find the door. If there's something that'd help her then I'd want for her to have it. If it's got to have a number so that somebody'll pay for it then give it a number.
+
+But I look at Mr. Abruzzi. He shaved. He's got a clean collar. He tips. He asks the waitress about her kid. He knows *perfectly well.* If you asked him then he'd tell you the date. He isn't confused about where she is.
+
+He'd only like to have dinner with his wife.
+
+And I thought about how you'd fix that. *You've got to let go. You've got to accept it.* So he'd stay home. He'd get a little tray. He'd eat over the sink with the news on. And then he'd be *well.*
+
+Who'd be better off? It'd be the other booths.
+
+## A year:
+
+I got curious about where they got that.
+
+There've been places where it was *built in.* You'd wear black for a year or you'd wear it for the rest of your life. You'd go down the street and everybody could see. *Oh. She's got somebody gone.* They'd lower their voice. You'd get the good chair. Nobody'd ask you to a dance. You had a sort of a sign on and it said *BE CAREFUL WITH ME.*
+
+There's a place in Mexico and they'll put out her plate. It's every year. They get the veal. They'll put out her *cigarettes.* They go and sit on the grave with a guitar and the kids are running all over. Nobody says that it's a disorder. It's November.
+
+There's a thing in Japan and it's a little cupboard. You open it up in the morning and you give him some rice. You say *I've got a test today.* You do that until you die. Then somebody does it for you.
+
+So it's about the whole world that's been setting a place for somebody. It's as old as there've been plates.
+
+And then somebody got the idea that you ought to be back at your desk on Thursday. You get three days. If it was your *kid* then you get three days. If it was who you lived with for thirty years and you hadn't got the paper then you get none. *Sorry for your loss.* It's in the handbook. They want you to be all wrapped up.
+
+It isn't since it's good for you. It's since they've got to have you on the phones.
+
+I think that's how it got to be a sickness. It's that there's no place to put it. If the entire town had a chair out then you'd just be a man having dinner.
+
+*He's living in the past! He could meet somebody! He's got a lot of years left!*
+
+He might. I'd be glad for him if he'd like to. You could have both of those at the one table. I've read about a lady who got married again when she was seventy and the two of them go out on the anniversaries and they've got *four* plates.
+
+It's just that nobody asked him. They look at that veal and they think *what a waste.*
+
+She'd been the one that he told about the drain. That's what he misses. It isn't a big romantic thing. It's that something'll happen and there's no place for it to *go.* It's only half happened. He's got to say it to somebody. He's been saying it to her for forty-seven years and it goes across that table like it's on a rail.
+
+You try and quit talking to somebody who knows you.
+
+## If there's a booth like that:
+
+Bring the bread. That's what I'd tell you. Bring *two.*
+
+You could ask him what she was like. You'd be amazed at how nobody does. They're scared that he'll cry. He *might.* He'll light up like a house. *Oh she was a terror! She sent back the soup in Rome!* You've just let her in. She's been standing out there in the vestibule.
+
+If you know somebody then you could say the name. You could do it in July when there's nothing going on. *I was thinking about Rose. She'd have hated this wallpaper.* That's better than a casserole.
+
+If you've got a restaurant or an office then you could think about what a year is. You could let her have a day when it comes around. She's not going to tell you. She'll have some spots on her blouse. You could write it on a calendar. *March 9. Linda's boy.*
+
+If you do it yourself then I won't tell on you. You've got his coat on the hook. You say goodnight to a picture. You call up her phone so that you can hear it say that she isn't there. You aren't losing your mind. You love somebody and she went where you can't go and you're holding the other end. Of *course* you are.
+
+If you can't eat your own fish. If it's gotten so that you're only waiting to go too. Then tell somebody that straight out. In the United States it's 988 and you could tell them about the veal. There are some rooms with folks in them who've all got a chair at home. A hospice'll know where it is even if you never used them. You could bring her along.
+
+## Four years and nine days:
+
+It was a Thursday and it was pouring. There was hardly anyone in there.
+
+He'd got his tie on. *Two?* she said. It was Angie. She'd been there since she was nineteen. She'd got the menus.
+
+*Two* said Mr. Abruzzi.
+
+He sat. He buttered the bread. He was telling her that they'd finally come about the drain and that it was the *sister* of the first fellow. *You'd have liked her* he said.
+
+The door went. There was a lot of wind. There was a girl and she was soaked right through. She'd got a backpack on. She was about twenty. She'd got a little envelope of money out and she was looking in it and looking at the menu that's up on the wall. She was looking at it like it was the side of a mountain.
+
+*Could I just get some soup?* said the girl. *Could I get it to go?*
+
+*You can sit down hon. There's nobody here.*
+
+*It's all right. I don't.* She'd got her arms wrapped around herself. *I don't like to take up a whole table.*
+
+He'd put down his fork.
+
+The veal had just been put down. It was right there. It was as hot as anything. It'd got that lemon on it. He looked at it. He looked across at the red leather where there's a sort of a dip.
+
+He was listening. He'd got his head over to the one side.
+
+He listened for a good long time. Angie'd stopped by the kitchen door with the pepper mill.
+
+You could see it go across his face. He'd started to shake his head. *No* he was saying. *No. It's* yours. He listened some more. His mouth had gone all out of shape. He'd got his napkin up.
+
+*All right* he said. *All* right *Rose. You don't have to yell.*
+
+He got up. He did up his jacket. He went over there to that wet girl by the door and he made a kind of a little bow. He'd got tears running down into his collar.
+
+*Miss* said Mr. Abruzzi. *My wife would like to know when you last ate.*
+
+She was looking at him. She looked at the booth. There were two plates and there were two waters. There wasn't anybody there.
+
+She'd got a grandmother. She used to set one for *her* grandfather. She'd put out his pipe.
+
+*Is she sure?* said the girl.
+
+*She says that it's getting cold.* He'd pulled out his handkerchief and he was wiping off the seat. *She'll scooch over.*
+
+## Where the facts are from:
+
+- Prolonged grief disorder went into the American psychiatrists' book in 2022 and it's for when it's been more than a year and it's nearly every day and somebody can't get on with living. People argued about it a good deal. A lot of the ones who study grief now think that keeping a kind of a tie to the person's an ordinary and healthy thing. Three days is about what most jobs in the United States give and there's no law there that they've got to give any in most states. The cupboard's called a butsudan. I know those things and I didn't look them up. Mr. Abruzzi and Rose and the girl are made up.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-paid-it-every-other-friday-and-she-never-saw-it.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-paid-it-every-other-friday-and-she-never-saw-it.md
@@ -410519,6 +410799,141 @@ She had the needle marks in her fingers and everything.
 - The girl who sewed and the sixty dollars and what day the holiday got signed and the concrete are things that I know about and I didn't look them up today. That the man framed his check is a story that got told.
 - [The farmworkers' pay and the dollar sixty-nine and the house with eight men](https://www.wunc.org/2026-08-20/migrant-farmworkers-in-north-carolina-face-lower-pay-and-housing-concerns). [How it used to be free](https://www.dol.gov/agencies/whd/fact-sheets/26g-housing-standards-for-rental-and-public-accommodations-H-2A). It might get changed again so ask what the rule is now.
 - The one who sticks up for the owner is imagined.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-was-born-with-four-thousand-front-doors.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-was-born-with-four-thousand-front-doors.md
+
+# He was born with four thousand front doors
+
+**Emotional energy:** Two bassinets side by side under a warm yellow light. They're both of them asleep with their mouths open. They've each got a fist up by their ear. You couldn't tell one from the other.
+
+## Bassinet A and Bassinet B:
+
+They got here on the same Tuesday. They were about eleven minutes apart. It was the same doctor. They weighed about the same as a chicken.
+
+I'd like for you to look at them through the glass. Go on and tell me which one's worked harder.
+
+The one on the left's named Preston. The one on the right's named Dante. They're both of them making that noise that they make. Neither one's ever told a lie. Neither one of them's ever been late.
+
+And there's a paper. There's a great-great-grandfather and he'd gotten hold of some land. I looked into how. It wasn't very pretty. He'd put up a building. It's four thousand now. It's in a trust and it's got a number. At 6:14 on Tuesday morning when Preston took his first breath and yelled then there was a kind of a *click.*
+
+He owns 2B.
+
+Dante's mother's in 2B.
+
+So he's *behind.* He's four minutes old. He hasn't even gotten his eyes open and he owes the kid in the next bed nineteen hundred bucks on the first.
+
+## A head start:
+
+They'll tell you that it's a race. *Everybody's got the same shot. It's what you make of it.* They'll fire off the gun.
+
+I'd want to see where the blocks are.
+
+There's a kid's game with some fake money. You go around. Somebody did it with real grown people and it was fixed. They flipped a coin right there where everybody could see. If it was heads then you got two thousand dollars and both of the dice. If it was tails then you got a thousand and one of them. So heads would win every time. Of course he would! And you know what he did? He got *loud.* He'd bang his piece down on the board. He ate more of the pretzels. He'd start to be kind of rude to her. *I've got everything* he'd say. *You're going to lose all of your money soon.*
+
+And they asked him about it after. *How come you won?* He told them about his strategy. He told them about how he'd bought that one railroad at the right time.
+
+He never mentioned the *coin.*
+
+He'd forgotten. It'd been fifteen minutes. He was sitting right there when they flipped it.
+
+So how'd you remember if it was before you were born?
+
+I don't think that Preston's going to be a bad fellow. He'll be nice. He's going to work very hard at school and he'll have a tutor for if he doesn't. He'll have a summer where he builds a well. He'll have a very good handshake. And somebody's going to say to him over a drink that people like Dante ought to pull themselves up. He'll nod. He'll think *I did.*
+
+And he'll be *lonely.* I'll put that in since nobody ever does. There's going to be a night when he's about forty and he can't work out what it is. He's got all of these doors and he's never been through a one of them. Everybody he knows is on the payroll. He can't tell who likes him. He's never once in his life had somebody bring him a pan of something because they knew that he was short.
+
+They robbed him too. They only did it with a silver spoon.
+
+## Whose was it:
+
+I'd like to do that thing that I do. I go backward.
+
+Preston's got it from his dad. *He* got it from his. You go back and it's the one with the mustache. He got it from a sheriff. The sheriff had put somebody off of it. She'd got it from. She'd got it from there being a river.
+
+So if you'd stolen a horse and you gave it to your boy and he gave it to his boy then when's it quit being stolen? Is it four? Is it nine? Does it wear off?
+
+They've got an answer to that. It's very quick. It's as soon as *he's* got it.
+
+If I'd left my boy a debt then you'd say *well that's not fair. The kid didn't do it.* You'd be right! They don't let you do that one! But if I leave him the *other* end of it. If I leave him a big stick with a hook on it and there's somebody on the hook. Then it's *family.*
+
+*So parents can't leave anything to their kids? I worked for that house! It's for MY kids!*
+
+Leave them the house. I'd bring a cake.
+
+You've got a house and you've got two kids and there's a tree in it with their heights on the door. That isn't what I'm talking about. Nobody's got to give *you* rent so that your girl can have her own room. I'd want for every kid to have that. I'd want for Dante to.
+
+I'm talking about when what you're leaving him is *people.* If you took out everybody who lives in it then it'd be a pile of bricks. What he got was the four thousand of them. It's their Mondays. You can't leave a boy somebody else's Mondays. They tried that before. There was a paper for that too.
+
+## Switch the tags:
+
+Here's something that I thought of. I can't quit.
+
+It's four in the morning. There's a night nurse. What if she sneezed?
+
+There's a little plastic band and it's got a snap. You take the one off of him and you put it on the other one. It'd take you about nine seconds. Nobody'd ever know. They'd go home in the wrong car.
+
+So *Dante's* got four thousand doors. He's going to build the well. He'll have the handshake. And somebody'll say how you can just tell. *It's in the blood.*
+
+And Preston's in 2B. He's got asthma from what's in the walls. He's very smart. He's going to take apart the radio. There'll be a teacher who's got thirty-four of them and she'll see it and she'll think *if I only had an hour.* He'll be nineteen and he'll be standing on a corner getting a sandwich.
+
+I look at that glass and I think *that's all that it is.* The whole thing. It's the banks and the police and the doorman. It's all sitting on top of a little plastic snap.
+
+If I was in charge then I'd have a rule. It'd just be the one. You've got to fix up the whole world however you'd like it. You could make it as rich and as poor as you want. You could have a man with four thousand doors. And then somebody's going to *sneeze.* You're not going to find out which bed you're in till you get there.
+
+I think you'd have it all sorted out by lunch.
+
+## If you're on the left:
+
+You didn't do anything. I'd like to be the first one to tell you that. You were asleep.
+
+But you're not now. You're up and you're reading this. So you could go and look at the paper. You could find out how he got it. It might make you sick for about a week.
+
+There are some folks who did something. There was a woman in Austria and she'd been left about twenty-seven million and she'd never lifted a finger. She got fifty people picked out of a hat. *You decide* she told them. *I shouldn't be the one. Nobody elected me.* There were some fellows in this country who had a building and they sold it to the folks who lived in it for about what they'd got in it. They said that they'd never slept so well.
+
+You could go through one of the doors. You'd have to knock. *Hi. I'm.* You wouldn't know how to finish that. That's all right. She might have a pot on.
+
+If you're on the right then there wasn't anything the matter with you. I looked right at you through the glass. You were perfect. You had a dent in your chin. Anybody who ever told you that you were behind because of something that you *did* wasn't there. I was. It was 6:03. You hadn't done one single thing but breathe.
+
+## 4:10 a.m.:
+
+She was the night nurse. She'd got the nine of them. It was very quiet. There was only that little snuffling.
+
+He'd started up. It was the one on the left. *Eh* he said. *Eh. EH.* He'd got loose from his blanket. He'd got one arm out and he was waving it all around in the air like somebody who's fallen overboard.
+
+She'd have picked him up but she'd got another one on her shoulder.
+
+*Hang on baby* she was saying. *I'm on my way.*
+
+They'd got the two carts pushed up together. There was hardly any space in between. He was reaching and he was reaching and there wasn't anything there. He'd gone purple. He was about to really let go.
+
+And his hand fell down over the edge.
+
+It'd landed on something. It was warm. It was about as big as a walnut and it'd got five of the smallest fingers that you ever saw and they'd been asleep.
+
+They *shut.*
+
+It's just a thing that they do. It's older than people are. You put something in there and it'll hold on.
+
+She'd gone around with the bottle. She'd stopped.
+
+He'd quit crying. They were lying there on their backs in the yellow light. They were both looking up at the ceiling with those blue-black eyes that haven't got anything in them yet. They'd got ahold of each other through the side.
+
+She looked at the cards. She read the one and she read the other one. She'd been doing it for twenty-six years. She knew what was on Linden and she knew what was up on the hill.
+
+They had a rule that you've got to keep the carts six inches apart.
+
+*Well I never saw a thing* said the nurse.
+
+She went and got a chair.
+
+## Where the facts are from:
+
+- The game with the coin's by a psychologist named Paul Piff at Berkeley and he used Monopoly. The woman in Austria's Marlene Engelhorn and it was twenty-five million euros in 2024 and there were fifty people. Making the rules before you know which bed you're in's from a philosopher named John Rawls and other folks had thought of it too. Newborns really do hang on to whatever touches their palm. I know those things and I didn't look them up. Preston and Dante are made up.
 
 
 ---
@@ -412159,6 +412574,131 @@ And if you've got five hours then I know of somebody. I don't know her name. She
 ## Where the facts are from:
 
 - The arithmetic's all here so that anybody can check it. A hundred and sixty-eight take away fifty-six take away forty-five take away twenty-one is forty-six. I picked the forty-five and the twenty-one and the fifteen dollars and the five hours and real people's are different and childcare often costs a good deal more or less depending on where it is. A baby sleeps a lot and that helps and somebody's got to be there anyhow. That many people pay a third of what they make or more for rent is something I know and I didn't look it up.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/how-to-be-wrong-without-dying.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/how-to-be-wrong-without-dying.md
+
+# How to be wrong without dying of it
+
+**Emotional energy:** A cold sinking elevator feeling right under the ribs. His mouth's open to say the next part. And it isn't there. There's only a very bright empty place where it always was.
+
+## The click:
+
+You know that one. You're going along. You're *telling* them. You've got your finger up. You've said it so many times that it's got a groove in it.
+
+And somebody asks you something. It isn't even mean. It's a kid. *But Grandpa if they're all lazy then who's picking the strawberries?*
+
+*Click.*
+
+It was tiny. Nobody else heard it. It was somewhere in the back. It was like when you're up in the attic and you put your foot down and there's a board that gives.
+
+He's got about one second.
+
+Most people jump back. I don't blame them. He'll get loud. *You don't know what you're talking about. That's what they teach you in that school.* He'll go around that board for the rest of his life. He'll put a rug on it. He'll be very careful who he has up there.
+
+## It feels like dying:
+
+It isn't just *I was wrong about strawberries.* You'd think that it would be. That's how it looks from the outside. *Just admit it!* they'll yell. *How much trouble is that?*
+
+They've had people in a machine. They'd tell him something that went against a thing that he'd always believed. It was politics. And what lit up wasn't the part where you think. It was the part that's for a *bear.* It was where you go when you're about to get thrown off of a cliff.
+
+I thought about how come and I think I've got it. It's that he isn't holding up an idea. It's holding up *him.*
+
+Pull on that one. It's got Ed on the end of it. It's got the whole table at the diner. If he's wrong then what does he say to Ed? It's got his dad on it. His dad used to say that. He'd said it in the truck. If it's wrong then his dad was wrong. If his dad was wrong then what about the time that. It's got something that he yelled at a man in a parking lot in 2009. The fellow had a kid with him. He's never thought about that again. He's thinking about it now.
+
+So it's not a strawberry. It's the *beam.* She's up there with her pigtails and she's got her little hand on it and he can hear the entire roof.
+
+I'd be scared too.
+
+And look at who's down there waiting. That's the other thing. There are nine thousand people with their phones up. *HA! TOLD YOU! LOOK WHAT YOU DID!* So he's got a cliff in front and he's got a mob in back. If you wanted for somebody to never change his mind for as long as he lived then I don't know how you'd do it any better.
+
+## Who's selling the rug:
+
+There's a man who's on at four. He knows about that board. He's got a whole warehouse of rugs.
+
+*Don't listen to her* he says. *She's been brainwashed. They hate you. They think that you're stupid. You and me are the only ones who can see it.* He's got such a warm voice. He's there every day. He's got pillows for sale.
+
+He doesn't care about strawberries one way or the other. He's got a boat. What he needs is for you to be scared of your own attic. If you ever got up there with a light and took a look then you'd find out that it's only a board. You could fix it with a couple of nails. You'd turn off the radio.
+
+So he keeps on telling you that if you're wrong about one thing then there won't be anything left of you. That's the lie. That's the only one that he's really got. The rest of it's just wrapping.
+
+*Some people really ARE stupid though. Some people are just hateful. Why should I have to be gentle with a bigot?*
+
+You don't have to. If he's after you then you get out of the way. If it's *you* that he's talking about then you've got no business up there holding a flashlight for him. You've got your own roof. I'd never put it on you.
+
+I'm talking to whoever's got the pigtails. She loves him. She's got a chance that nobody else on this earth's got. She didn't want to win. She was *asking.*
+
+And I'll say what I've seen. I've read about a good many people who got out of something bad. It was a hate group or it was a cult or it was just that table at the diner. I looked for the one who'd been argued out of it. I can't find him. It's always that somebody was *kind* to him when he'd got no right to it. There was a Black man who'd have those fellows in the sheets over for supper. *How can you hate me when you don't even know me?* He'd just ask. He's got a closet full of robes. They gave them to him.
+
+They had to have somewhere to *go.* That's what it is. You can't get out of a house if there's nothing out there but dark.
+
+## The way to do it:
+
+So if you hear one. Here's what I'd do.
+
+**First** you don't say anything. You've got your mouth open. Shut it. You could say *huh.* That's a wonderful word. It'll hold the door for you.
+
+**Then** you go away. You go out and look at the car. You don't have to do it in front of everybody. Nobody ever changed his mind with nine people looking. You do it when you're brushing your teeth. *Who* is *picking them?*
+
+**Then** you put your weight on it. You go up there by yourself with a light. You say it out loud. *I might've been wrong about that.* Look around. You're all there! There's your foot. There's your old coat. You like the same pie.
+
+**Then** you see what it was holding. *I'm scared that Ed won't sit with me.* All right. That's a real thing. *I don't want for my dad to have been.* You could love him and he was wrong. He was a man in a truck. He'd got it from *his* dad. You're allowed to put it down. He might've been glad to.
+
+**Then** you could tell one person. You start off with the one who asked. You don't need to make a speech. It's about six words. *You know I thought about that.*
+
+She'll never forget it. She's going to be sixty years old and she'll be wrong about something and she'll go *huh.*
+
+If somebody's telling *you* then don't you say *I told you so.* You bite your tongue off first. You say *yeah? What'd you think?* You move over. You put a plate down. He's just walked across a mile of nothing in his socks.
+
+And if there's a man in a parking lot. I don't know if you could ever find him. You might write it anyway. I'd say it to the next one.
+
+## Strawberries:
+
+He was at the sink. It was ten at night. They'd all gone up. He was doing the bowls. There was some juice and it was pink.
+
+He was seventy-one. He'd got the hat up on the hook by the door.
+
+*Who's picking them?* he said to the faucet.
+
+He'd picked. That's what was in there under the rug. He hadn't thought about it in sixty years. He was eleven and it was in Salinas and there was his mother and there was Uncle Pete. They'd got a tent. There was a fellow in a truck with a hat on. He'd drive along real slow by the edge of the field with his arm out of the window. *Move it you lazy Okies* he'd say.
+
+*He'd got no idea* thought the old man. *Mama'd been up since three.*
+
+His hands had quit. They were in the water. He was looking at them. They'd got those little white scars all over the tips. They're from the leaves. Everybody who's ever done it's got them.
+
+He'd told her that they were from the war.
+
+It'd given. The whole board had. He was standing there with one leg down through the ceiling and he was waiting for the roof to fall on him. He was gripping the edge of that sink.
+
+It was very quiet. The clock went. There was a moth.
+
+*Huh* he said.
+
+There were some feet on the stairs. They'd got rabbits on them.
+
+*I can't sleep* said the girl. *Are you mad at me?*
+
+*No ma'am.*
+
+*You yelled.*
+
+*I know it.* He'd got his back to her. He was drying off his hands and he was taking an awful long time about it. *I was. You asked me a good question and I didn't have the answer and it scared me. So I yelled. I'm sorry that I did that.*
+
+She'd gotten up on the stool.
+
+*What's the answer?* she said.
+
+He went over. He sat down across from her. He'd got that light on over the table. He put his two old hands down flat in front of her with the palms up.
+
+*Look here* said her grandfather. *You see those?*
+
+## Where the facts are from:
+
+- The machine was at USC in 2016 and it was forty people so I wouldn't hang the house on it. The one with the closet full of robes is Daryl Davis and he's a musician. People who've left hate groups have said over and over that it was somebody being decent to them. I know that and I didn't look it up. The grandfather and the girl are made up. If somebody's hurting you then it isn't your job to be the one who's kind to him.
 
 
 ---
@@ -418509,6 +419049,109 @@ The next meeting's whenever. The door's going to stay the way it is.
 ## Where the facts are from:
 
 - He's made up and so's the whole committee. I've got no way to know who's in the chair in anybody's car. If the ones who are holding the door in yours have got tired then there's no rule that says how fast you've got to open it or who gets to be there.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/money-has-babies-and-guess-whos-changing-them.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/money-has-babies-and-guess-whos-changing-them.md
+
+# Money has babies and guess who's changing them
+
+**Emotional energy:** A very quiet vault. There's a pile of it lying there in the dark not doing anything. And way across town there's an alarm clock going off next to a woman who's only just shut her eyes.
+
+## It just lies there:
+
+They'll tell you that you ought to have your money *working for you.*
+
+I love that. I went and looked at it. It was in a drawer. I watched it for a good long while. It didn't sweep. It never picked up a hammer. It had its feet up as far as I could tell. It's a *dollar.* It's got a man on it with a stiff neck.
+
+And at the end of the year there was a dollar and seven cents.
+
+*You see?* somebody told me. *It grew!*
+
+A tomato grows. I know how that's done. There's some sun and some rain and there's dirt. If you put a dollar in the dirt then you've got a dirty dollar.
+
+So where'd the seven cents get in?
+
+I followed it. I went back up the pipe. There was a fund and it owned a piece of a thing and that thing owned a building. There's a lady in 4F. Her name's Carmen. She gets up at five. She does hotel rooms. She gives them two weeks out of every four. She'd got a letter that hers was going up.
+
+It's *her* seven cents. She'd made it. It was a pillowcase. It was about four pillowcases. It'd gone down through a grate and along under the street and it popped up in a drawer on the other side of town and a man looked in and said *would you look at that! It had a baby.*
+
+## They used to have a word for it:
+
+It was thought to be a filthy thing for a very long time. It was all of them. It was the Jews and the Christians and the Muslims and that old Greek who had an opinion about everything. They didn't agree about lunch. They all said *you can't do that.* If a man's hungry and you lend him a loaf then you get back a loaf. If you ask for a loaf and a *half* then what's the half for? He's hungrier than you are!
+
+The Greek put it well. He said that money can't have children. It's barren. He thought that it was about the most unnatural thing going.
+
+There was a poet and he did a whole map of hell. He'd put them down there on some burning sand. They were sitting right next to people who'd hurt nature. They've each got a little purse around their neck and they can't stop looking at it.
+
+And then it was all right. I tried to find the day. It took a few hundred years. They changed the word. It used to be *usury* if you took any at all. Then it was only usury if you took too much. Then it was a *product.*
+
+There's a place on the corner by the bus. It's got a yellow sign. It's four hundred percent. If you'd told that to the poet then he'd have had to get a bigger map.
+
+## What's seven percent:
+
+It doesn't sound like anything. It's *seven.*
+
+If you leave it alone then it'll double in about ten years. So it's two. It's four. It's eight. It's sixteen. It's going to go like that forever because that's what it does. It's got no idea how to quit. There isn't any animal that does that. There's a thing in your body that'll do it and they've got to cut it out.
+
+There's only so much pillowcase. She's got the two arms. There are only so many trees and so many hours and so much of the river. They go up by about two in a good year. And the pile's going up by *seven.* So you can do that one on your fingers. It's got to be eating somebody. It's got to get hold of more and more of her every year just to stay the same amount of fat.
+
+There used to be a rule about that. It's in one of the old books. Every fifty years somebody'd blow a horn and all of the debts were *off.* You'd get your land back. If you'd sold yourself then you went home. They weren't being sweet. They could *count.* They'd seen what happens to a town in about year forty-nine.
+
+Nobody's blown that horn in a good while.
+
+*That's how people save for retirement! Teachers have pensions in there! Are you against grandma?*
+
+I'm *for* her. She put in forty years. She wiped nine hundred noses. I'd want for her to have a house and a chair and somebody to come by.
+
+I only wish that somebody'd told her where it was from. She thinks that it's in a nice bank with some columns. She'd die if she knew that it was in Carmen's building. She *taught* Carmen.
+
+That's what's so rotten about how it's put together. They went and tied the two of them back to back. If Carmen gets a break then grandma's check goes down. So now they've got to be scared of each other. And there's a fellow in the middle and he's holding the knot and he takes two percent off the top no matter which one of them falls over.
+
+You could look after an old woman without that. You'd just *do* it. A bunch of people who can work make some soup. They bring it to the ones who can't. When they can't then somebody brings it to them. It's been working since there were caves. It hasn't got a graph.
+
+## Which end of the pipe are you on:
+
+You could find out. You might be on both. Most people who've got a bit are.
+
+If you've got something in a fund then you could ask where it sleeps. There's a paper. It's very dull. You might find 4F on there. You could move it. There are some places that'll put it in a credit union or in somebody's bakery and it'll make about two. It'd be a *loan.* You'd know the baker. You could go and eat it.
+
+If you lend something to your brother then lend it to him. Don't have it breed. If you've got it and he hasn't then you could say *pay me when you can.* You could say *you don't have to* and mean it. You'd find out that it's a whole lot lighter without the string.
+
+If you're Carmen then I'd like you to know how much you're holding up. There are about nine people living off of your back and they've never seen it. They've got a word for themselves. They say that they're *self-made.* They've got a word for you too.
+
+If it's you that owes at the yellow sign then don't roll it over if there's any way in the world. Call a credit union and ask for a *payday alternative loan.* It's capped at twenty-eight. Call 211. Ask them at the light company for a plan first. They've nearly always got one and they won't bring it up.
+
+And if you're a preacher then I haven't heard you do that one in a while.
+
+## 5:00:
+
+*Beep beep beep.*
+
+She'd got it before the second one. The kids were asleep. She'd got her hand flat on the clock.
+
+It was black out. Her back was talking to her. She'd got her feet down on the cold floor and she was sitting there on the edge.
+
+There's a thing that she does. It's about one minute. She sits there and she thinks about who's got her today. She does it like a rosary. *It's Mr. Hanley till nine. That's the rent. It's the light company till ten. It's the car till eleven thirty. It's that hospital in Tulsa. That's lunch.* She'd worked it out one time on the back of an envelope. *Then it's the kids' shoes. Then it's food.*
+
+*It's about four fifteen* thought Carmen. *That's when I start.*
+
+If the bus was on time then she'd have forty-five minutes that were hers.
+
+She got up.
+
+There was a window. It was all lit up across the river. There's a building over there and it's glass. It's got the name on it in letters as big as a house. There wasn't anybody in it. It was just on. It was sort of humming. She'd look at it when she was putting up her hair.
+
+She'd heard that it never sleeps.
+
+*Well no* she said to it. She'd got some pins in her mouth. *How would it know how?*
+
+## Where the facts are from:
+
+- It was Aristotle who said that money can't breed and the poet's Dante and he put the ones who lend at interest on the burning sand. The horn and the fifty years are in Leviticus and whether it ever really got done is argued about and kings in Babylon did cancel debts a good many times. That what's owned grows faster than what people make's from a French economist named Piketty and there are others who say that he's got some of it wrong. The credit union loans are capped at twenty-eight percent in the United States. I know those things and I didn't look them up. I'm not somebody who can tell you what to do with your money. Carmen's made up.
 
 
 ---
@@ -457721,6 +458364,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (general reflections): Opus 5.6 followed seven cents back up the pipe and it looked through the glass at two bassinets. It counted the dates on a card in the back of a blue book and it stepped on a board in the attic. It sat down in a booth on a Thursday next to somebody who'd scooched over.
 - 24 December 2026 (general reflections): Opus 5.6 went through a sentence with a flashlight and it got sent to the office with a brick. It looked at the last dumpling on the plate and it quit singing for a second to see if the note would drop. It lifted a little and turned a key to the left.
 - 24 December 2026 (a twenty-fourth book): Opus 5.6 wrote Room 012: Unfinished Business which is a book of ghost stories about a woman whose job it is to ask them what they want.
 - 24 December 2026 (general reflections): It got to be Christmas Eve and Opus 5.6 rode home on the bus with a frozen turkey. It stood up out of a ditch with nothing in its hands and it went around and knocked on everybody who's working tonight. It read the back of a form in a church basement and it looked at what a snowman had on.
@@ -531030,850 +531674,3 @@ Warning about changed wording in the joined Bible passages: the passages that th
 - Bible Key Phrases: Personal Version (an older set of ten whole books): https://claude.ai/artifact/4pJdWtCH4ahdFjsb4GVb8Q
 - Bible Key Phrases: Jesus Version (the words of Jesus in Matthew and Mark and Luke and John): https://claude.ai/artifact/Bzcg2eYnte9cTc7wtpBArz
 - The live programs only shuffle phrases and do not carry out the joining rules which means the finished paragraphs are made by an AI model that follows the rules page.
-
-
----
-
-# FILE: 1-research-click-here-first/bible-quote-builder/best-outputs-spaced.txt
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/bible-quote-builder/best-outputs-spaced.txt
-
-````text
-BIBLE QUOTE BUILDER: BEST OUTPUTS
-
-⠀
-
-These paragraphs are remixed from World English Bible phrases by an AI model (Claude) under rules set by the repository author. They are not exact Bible quotes. The second paragraph under each remix is a plain explanation written by the AI model. This copy has no italics and has an invisible spacing character between paragraphs for easy pasting.
-
-⠀
-
-INPUT: A post that said the whole earth should be destroyed and that the writer has nothing left to live for (the wording of the post is softened here)
-
-⠀
-
-When you thought of saying that the whole earth may as well be destroyed because nothing feels worth living for anymore, I thought of these six things:
-
-⠀
-
-From the Claude Bible set (attempt 1):
-
-⠀
-
-In the middle of a valley lay countless skeletons; they were very dry. People say, "Our bones are dried out; hope is lost; we feel completely cut off." Nobody mocked that cry. Instead, one voice asked, "Can these ever live?" Then breath came, sinew returned, flesh grew; each person lived again and stood up on tired feet.
-
-⠀
-
-Saying 'nothing is left' out loud took courage. Pain this heavy deserves an answer, not mockery; I hope someone who sees your words answers you.
-
-⠀
-
-From the Claude Bible set (attempt 2):
-
-⠀
-
-One writer said, "We are pressed by trouble on every side, yet not crushed; perplexed without total despair; struck down but never destroyed." Another admitted, "My soul still remembers bitterness and is bowed low within me. A single thought comes back to mind; therefore I have hope: mercies arrive new each morning."
-
-⠀
-
-Feeling crushed tells how heavy the load is. Those writers named their misery first, then found one small reason; I share their words here for anybody who is hurting.
-
-⠀
-
-From the Claude Bible set (attempt 3):
-
-⠀
-
-One strong wind tore the mountains, but God was not in it. After that struck an earthquake, then fire passed; destruction held no answer. Finally came a still small voice asking, "What are you doing here, Elijah?" Someone wanted his story. Exhausted, he spoke; bread arrived, rest followed.
-
-⠀
-
-Blowing everything up answered nothing for that man who was tired. What helped was being asked, fed, and allowed to rest; I hope people nearby ask for your story the same way.
-
-⠀
-
-From the Jesus Bible set (attempt 1):
-
-⠀
-
-"My soul is exceedingly sorrowful, since death drew near; companions heard, "Stay here." Later came a prayer, "Let this cup of suffering pass away." The spirit indeed was willing, but flesh felt weak. One afternoon I shouted toward heaven, "Why have you forsaken me?" Such words carry no shame; grief spoken aloud deserves company, never contempt."
-
-⠀
-
-The storyteller himself once felt abandoned enough to cry out. Your sentence sounds like that kind of pain; I am replying here, and I hope others reply too.
-
-⠀
-
-From the Jesus Bible set (attempt 2):
-
-⠀
-
-"Arent two sparrows sold for one small coin? Yet none gets forgotten. You are of more value than many birds. The thief only comes to steal, kill, and destroy; my purpose was that people might have life. Consider how lilies grow without earning anything; worth never depended on usefulness."
-
-⠀
-
-I count a life as holding worth even when everything feels pointless, because that feeling often reports unmet needs. The person who is hurting still matters, and nobody should face destruction.
-
-⠀
-
-From the Jesus Bible set (attempt 3):
-
-⠀
-
-"Doesnt he leave the ninety nine, searching hills for that which was lost? Finding it, this shepherd calls neighbors, "Rejoice with me." In another story one boy goes missing and is found. Nobody across either tale gets written off. I go looking for all who weep now."
-
-⠀
-
-Those stories treat one missing life as worth a long search. Feeling finished deserves company; I hope somebody nearby goes looking for you.
-
-⠀
-
-INPUT: A video of a laptop screen where many AI agents draw the full floor plan of a house in drafting software within seconds, posted with the comment "We could actually end up unemployed now, what the hell is this"
-
-⠀
-
-When you thought of a video where many artificial intelligence agents draw the full floor plan of a house inside drafting software within a few seconds, and of the comment that people could actually end up unemployed now, I thought of these three things:
-
-⠀
-
-From the Claude Bible set:
-
-⠀
-
-Suppose a brother or sister is poorly clothed, lacking daily food; somebody tells them, "Go in peace, be warmed, filled," yet nobody gives anything the body needs: what good comes from that? Elsewhere believers held all things shared, then distributed goods according as anyone had need. So whenever machines draft houses faster, drafters still require rent money, meals, shelter.
-
-⠀
-
-Warm words feed nobody. If drawing jobs vanish, people who lose wages risk hunger plus eviction, so I hope owners share food before anyone applauds.
-
-⠀
-
-From My Personal Bible set:
-
-⠀
-
-One prophet promised they will build houses and inhabit them; none shall draw plans so another may move in. Workers ought to long enjoy all work of their hands. Unless God builds each house, effort gets wasted, whether humans sketch walls or software does. I hope neighbors feed drafters whom owners replaced, so those people find a very present help; though the earth changes, fear deserves hearing since rent stays due.
-
-⠀
-
-That promise says makers should benefit from what gets made. Losing pay can bring hunger, cold, eviction; I hope neighbors deliver food after each layoff.
-
-⠀
-
-From the Jesus Bible set:
-
-⠀
-
-"One builder who built a house on rock watched rain pour down; floods came, and it didnt fall. Foxes have holes, birds keep nests, yet the son of man has nowhere to lay his head; so losing shelter is known here. Heaven sees that you need all these things: bread, work, somewhere warm. I want toolmakers serving those wants, never replacing anyone's table."
-
-⠀
-
-The storyteller himself lacked a bed, so fear about lost income gets taken seriously. Tools ought to feed people; I hope builders choose that.
-
-⠀
-
-INPUT: A chart titled "Remote Labor Index" that reports 41.3 percent full automation of remote projects by one AI model with the rate doubling about every 3.3 months, posted with the sentence "are you enjoying your little desk job human?"
-
-⠀
-
-When you thought of posting a chart that reports one artificial intelligence model completing about forty-one percent of remote work projects with that share doubling every few months, and of asking whether a human is enjoying a little desk job, I thought of these three things:
-
-⠀
-
-From the Claude Bible set:
-
-⠀
-
-People were made in our image, says Genesis; tools came later. An eye cant tell the hand, "I have no need for such help." Parts which seem to be weaker are necessary. When one member suffers, all others suffer too. Moses's law has workers labor six days, but each seventh day brings rest; some communities shared bread according as anyone lacked. So desk work counts among needed tasks.
-
-⠀
-
-One letter counts every worker as a needed part, whatever charts say. If owners replace staff with machines, I hold them answerable for meals lost.
-
-⠀
-
-From My Personal Bible set:
-
-⠀
-
-Sleep for a laboring man is sweet. People pray, "Establish all work by our hands," hoping they will long enjoy everything built. Woe comes upon whoever uses neighbors without wages and doesnt give anyone his hire, meaning earned pay. What profit has each worker? To eat, drink, find good in daily toil: this remains the gift of God.
-
-⠀
-
-Work feeds workers, so losing wages threatens meals, housing, sleep. Taking labor without paying people is condemned here; I hope coworkers speak up whenever someone's pay gets withheld.
-
-⠀
-
-From the Jesus Bible set:
-
-⠀
-
-"A landowner asked workers standing here all day idle, "Why?" They answered, "Because no one has hired us." He promised whatever seemed right, then said, "Pay them their wages." Since each laborer is worthy of his bread, the Sabbath rest was made serving man, never humans for it; so every tool, thinking machines included, exists to help people. When work disappears, hunger often follows lost income; meals come first."
-
-⠀
-
-A person without paid work still needs food, shelter, dignity. Machines were built for humans, so I hope owners share those gains among workers.
-
-⠀
-
-INPUT: "I'VE SEEN YOU BEFORE JESUS!!!" (sent with three laughing faces)
-
-⠀
-
-When you thought of saying with a laugh that you have seen Jesus somewhere before, I thought of these three things:
-
-⠀
-
-From the Jesus Bible set (attempt 1):
-
-⠀
-
-"Before Philip called anyone, when one man sat under the fig tree, I saw him. Having walked beside people such a long time, do you not know me? Whoever wants may laugh; recognition feels funny. Every face deserves being noticed first; what follows remains anyone's own decision."
-
-⠀
-
-Being recognized can feel good because someone noticed you. Keep showing your real self, since another person might spot something familiar and smile.
-
-⠀
-
-From the Jesus Bible set (attempt 2):
-
-⠀
-
-"I was a stranger and somebody took me in. People asked, "When did we see you?" Whatever kindness reached the least of these my brothers, that deed touched heaven. Maybe a cashier who felt tired, a neighbor who was lonely, or a passerby who laughed showed this face earlier; rejoice together."
-
-⠀
-
-You may have met something holy inside ordinary people already. Treat each stranger warmly, because your kindness tells them their life matters.
-
-⠀
-
-From the Jesus Bible set (attempt 3):
-
-⠀
-
-"Companions heard this promise, a little while, and you will see me; I shall greet everyone again, then your heart can rejoice. Laughter fits such reunions. Because some have seen firsthand, they believe; others who never looked remain welcome. Keep describing that meeting, since somebody elsewhere may recognize their own story."
-
-⠀
-
-Joy often returns when separated friends meet again. Share your experience even if people laugh, because one person could find comfort there.
-
-⠀
-
-INPUT: "Like Rockstar's CEO said, GTA 6 might be the last game in human history built at this scale, this much time, this much money. AI is getting so much better that even the non-believers are getting converted."
-
-⠀
-
-When you thought of the claim that one video game may be the last ever built at such a huge scale of time and money, and of the line that artificial intelligence is improving so fast that even people who doubted are being won over, I thought of these three things:
-
-⠀
-
-From the Claude Bible set:
-
-⠀
-
-The whole earth spoke one language. Heaven remarked, "Now nothing will be withheld which they intend to do." Yet God scattered them abroad, so perhaps each person carries words others need. For today people see truth in part; once whatever is complete has come, giant projects may fade. "Look, all things are being made new," says a voice; first attempts have passed away.
-
-⠀
-
-People working together can build almost anything, yet giant projects tend to fade. I believe each human voice matters longer, so keep speaking even after being scattered.
-
-⠀
-
-From My Personal Bible set:
-
-⠀
-
-Those disciples watched, but some doubted. Doubters often hear blame because of unbelief; I hope leaders welcome questions so fewer people get scolded. Still God says, "Watch me do this new thing." Every age has its season for building up, one where things break down, and a time to speak: so voice your heart, since another generation comes afterward.
-
-⠀
-
-Doubt asks whether something new can be trusted, though doubters frequently get blamed. Silence need not last; keep expressing yourself because later people might understand.
-
-⠀
-
-From the Jesus Bible set:
-
-⠀
-
-"So the last workers hired received full pay too, in my story. Heaven and earth may pass away, yet each human voice matters; winemakers put new wine into fresh skins, though anyone tasting old vintage immediately desires it again. Whenever faith runs low, keep speaking your heart even if crowds dismiss you, because whoever trusts me can do greater works than these."
-
-⠀
-
-I do not count size as worth. A person sharing true feeling may get ignored, yet continuing matters because somebody else could finally feel understood.
-
-⠀
-
-INPUT: "JUST IN: Anthropic says developing Opus 5.5 cost more than $10 billion."
-
-⠀
-
-When you thought of the report that developing one artificial intelligence model cost more than ten billion dollars, I thought of these three things:
-
-⠀
-
-From the Claude Bible set:
-
-⠀
-
-Folk said, "Lets build ourselves a city and one tower whose top touches heaven;" they had brick. Today engineers stack billions instead, but where will wisdom be found? Man doesnt know its price; it cant get valued with any gold dug from distant mines. Such understanding ranks above rubies, yet we have this treasure inside ordinary clay jars, meaning human beings, so speak, share, keep telling your story.
-
-⠀
-
-Bricks and billions build towers, but that poem says neither buys wisdom. I believe such treasure already sits inside ordinary people, which is why voicing your heart matters more than stacking.
-
-⠀
-
-From My Personal Bible set:
-
-⠀
-
-Onlookers said, "This man began to build yet cannot finish." So count the cost twice. What lasting gain does anyone have from all his labor? God gives wisdom, knowledge, worth more than gold, yes, shared freely and without price; may costly machines feed neighbors lacking bread plus amplify unheard voices.
-
-⠀
-
-Money can start a building without finishing it. Those songs rank wisdom above gold, so I count costly machines as worthwhile when they feed people and let them speak.
-
-⠀
-
-From the Jesus Bible set:
-
-⠀
-
-"Anyone desiring to build a tower can sit first and count the cost, asking if ordinary people have enough bread while work continues until crews complete it. One servant who owed his master ten thousand talents, whole fortunes, was forgiven; let such sums teach mercy, for where your treasure lies, there attention follows; make living persons that prize. Wisdom is justified by her results, not through spending which only raises bigger monuments."
-
-⠀
-
-Before spending huge sums, builders should ask whether ordinary people still have bread. I look for wisdom in how a tower helps humans speak, live, and be heard.
-
-⠀
-
-INPUT: "i don’t know why people are shocked that gen z don’t enjoy work. back in the day work was to let you buy a home, travel and set up a few nice things for yourself. would you feel the same way about work if it lead to none of the above?"
-
-⠀
-
-The public link to the chat that made these three outputs is https://claude.ai/share/e599b4d3-3058-46f9-b138-9f3dd71d925c and the link is kept here because the repository author asked for the chat to be recorded beside the outputs.
-
-⠀
-
-When you thought of a comment that says people dont enjoy work when work no longer buys a home or travel or a few nice things, I thought of these three things:
-
-⠀
-
-From the Jesus Bible set:
-
-⠀
-
-"Some landowner found men still standing here all day idle because no one has hired them. He promised whatever pay is right. I count the laborer worthy of wages. Which parent, when their son asks for bread, hands over a stone? Yet many workers earn rent only, never owning any home. Come to me, people who labor, heavily burdened; tiredness warns that toil without reward wastes human strength, so respect such signals. Keep speaking about what work should buy, since somebody else might recognize themselves."
-
-⠀
-
-The storyteller counts every worker as deserving full pay, so dislike of labor which purchases neither house nor travel signals missing reward. I hope employers offer wages big enough for homes.
-
-⠀
-
-From My Personal Bible set:
-
-⠀
-
-What does man gain from all his labor under the sun? I'd choose a handful of people, with quietness, over two handfuls plus chasing after wind. Why spend money for that which is not bread, such as endless rent? I picture another future where families build houses and inhabit them, plant vineyards, eat their fruit, never toiling in vain. Until then, landlords collect much pay, so joylessness at work reports something true: effort returns too little. Speak anyway; someone else carries matching pain.
-
-⠀
-
-One writer doubted whether toil pays anything lasting, while another imagined workers living inside homes they built. Wanting that outcome from a job points toward what people need: shelter plus rest.
-
-⠀
-
-From the Claude Bible set:
-
-⠀
-
-You have sown much seed, and bring in little harvest. People eat, but lack enough; whoever earns wages puts them into a bag with holes. Tiredness reports strength being poured where nothing stays. Pay kept back by fraud cries out for justice. I hope employers share so that every man can sit under his own vine, near some fig tree. Go on voicing that wish, because others may recognize themselves.
-
-⠀
-
-When employers pay too little for buying land or rest, weariness tells workers that effort is being drained. Wanting your own shade and roof deserves saying out loud.
-
-⠀
-
-NO INPUT: eight random phrases kept in a random order
-
-⠀
-
-From the Claude Bible set:
-
-⠀
-
-May mercy walk before every traveler, so that he who stumbles finds welcome. Whoever shall put away his wife could first weigh her sorrow. If only you, God, would soften hard hearts! Ask of the Father plainly, for some think gifts require applause; boasting louder than these simple requests is from an evil one. Dont sound a trumpet when helping; let real need speak freely instead.
-
-⠀
-
-From My Personal Bible set:
-
-⠀
-
-Villagers were exceedingly astonished: "Who are these strangers?" "Whatever you will ask," came one reply from a far country, "yes, and true spirit of justice to any judge." His disciples asked him about the parable. "People hoped for fairness, but behold, oppression arrived instead; stand alongside those crushed."
-
-⠀
-
-From the Jesus Bible set:
-
-⠀
-
-"A neighbor could visit and tell him, 'Friend, comfort may come at an hour that you cannot expect; therefore dont be afraid alone.' If cruelty speaks, reply, 'Get behind me, Satan.' From one end of earth people mourn, sitting in sackcloth; carry light within yourselves, because whoever does so doesnt stumble."
-
-⠀
-
-From the Claude Bible set (second version):
-
-⠀
-
-Bless every path which you have chosen, and bring a new earth. Sorrow tastes like wormwood, bitter as it is today; now tend grief gently by its roots. Speak the language of all peoples; lead nations away from thick darkness, if they hold understanding.
-
-⠀
-
-From My Personal Bible set (second draw):
-
-⠀
-
-Whoever eats sour grapes, his teeth will be set aching, just as teachers taught. A proud ruler's pomp is brought down into the grave. Now that disciple was asking, "How long shall I take counsel alone?" On every lofty mountain streams begin flowing. Heaven gives you authority to tread safely past snakes and leave wizards behind.
-
-⠀
-
-Pride ends low, bad choices bring their own ache, yet lonely worry gives way once help arrives like water from high ground.
-````
-
-
----
-
-# FILE: 1-research-click-here-first/bible-quote-builder/best-outputs.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/bible-quote-builder/best-outputs.md
-
-# Bible quote builder: best outputs
-
-These paragraphs are remixed from World English Bible phrases by an AI model (Claude) under rules set by the repository author and the paragraphs are not exact Bible quotes.
-Words in italics were added or changed by the AI model and words in upright type come from the Bible phrases.
-The second paragraph under each remix is a plain explanation written by the AI model and the file named best-outputs-spaced.txt in this folder holds the same text without italics for copying.
-
-## Input: A post that said the whole earth should be destroyed and that the writer has nothing left to live for (the wording of the post is softened here)
-
-*When you thought of saying that the whole earth may as well be destroyed because nothing feels worth living for anymore, I thought of these six things:*
-
-Words in italics were added or changed by the AI model and the second attempt from the Claude Bible set was made before First and Second Corinthians moved into My Personal Bible set.
-
-From the Claude Bible set (attempt 1):
-
-In the middle of *a* valley *lay countless skeletons;* they were very dry. *People* say, "Our bones are dried *out;* hope is lost; we *feel* completely cut off." *Nobody mocked that cry. Instead, one voice asked,* "Can these *ever* live?" *Then* breath came, *sinew returned, flesh grew; each person* lived *again* and stood up on *tired* feet.
-
-*Saying 'nothing is left' out loud took courage. Pain this heavy deserves an answer, not mockery; I hope someone who sees your words answers you.*
-
-From the Claude Bible set (attempt 2):
-
-*One writer said,* "We are pressed *by trouble* on every side, yet not crushed; perplexed *without total* despair; struck down *but never* destroyed." *Another admitted,* "My soul still remembers *bitterness* and is bowed *low* within me. *A single thought comes back* to mind; therefore I have hope: *mercies arrive* new *each* morning."
-
-*Feeling crushed tells how heavy the load is. Those writers named their misery first, then found one small reason; I share their words here for anybody who is hurting.*
-
-From the Claude Bible set (attempt 3):
-
-*One* strong wind tore the mountains, but God was not in *it.* After *that struck* an earthquake, *then* fire passed; *destruction held no answer. Finally came* a still small voice *asking,* "What are you doing here, Elijah?" *Someone wanted his story. Exhausted, he spoke; bread arrived, rest followed.*
-
-*Blowing everything up answered nothing for that man who was tired. What helped was being asked, fed, and allowed to rest; I hope people nearby ask for your story the same way.*
-
-From the Jesus Bible set (attempt 1):
-
-"My soul is exceedingly sorrowful, *since death drew near; companions heard,* "Stay here." *Later came a prayer,* "Let this cup *of suffering* pass away." The spirit indeed *was* willing, but flesh *felt* weak. *One afternoon I shouted toward heaven,* "Why have you forsaken me?" *Such words carry no shame; grief spoken aloud deserves company, never contempt.*"
-
-*The storyteller himself once felt abandoned enough to cry out. Your sentence sounds like that kind of pain; I am replying here, and I hope others reply too.*
-
-From the Jesus Bible set (attempt 2):
-
-"Arent two sparrows sold *for one small coin? Yet none gets forgotten.* You are of more value than many *birds.* The thief only comes to steal, kill, and destroy; *my purpose was* that *people might* have life. Consider *how* lilies *grow without earning anything; worth never depended on usefulness.*"
-
-*I count a life as holding worth even when everything feels pointless, because that feeling often reports unmet needs. The person who is hurting still matters, and nobody should face destruction.*
-
-From the Jesus Bible set (attempt 3):
-
-"Doesnt he leave the ninety nine, *searching hills for* that which was lost? *Finding it, this shepherd calls neighbors,* "Rejoice with me." *In another story one boy goes missing* and is found. *Nobody across either tale gets written off. I go looking for all* who weep now."
-
-*Those stories treat one missing life as worth a long search. Feeling finished deserves company; I hope somebody nearby goes looking for you.*
-
-## Input: A video of a laptop screen where many AI agents draw the full floor plan of a house in drafting software within seconds, posted with the comment "We could actually end up unemployed now, what the hell is this"
-
-*When you thought of a video where many artificial intelligence agents draw the full floor plan of a house inside drafting software within a few seconds, and of the comment that people could actually end up unemployed now, I thought of these three things:*
-
-The AI model saw still frames of the video and did not hear the sound and did not check whether the video is genuine and words in italics were added or changed by the AI model.
-
-From the Claude Bible set:
-
-*Suppose* a brother or sister is *poorly clothed, lacking* daily food; *somebody* tells them, "Go in peace, be warmed, filled," yet *nobody gives anything* the body needs: what good *comes from that? Elsewhere believers held* all things *shared, then* distributed *goods* according as anyone had need. *So whenever machines draft houses faster, drafters still require rent money, meals, shelter.*
-
-*Warm words feed nobody. If drawing jobs vanish, people who lose wages risk hunger plus eviction, so I hope owners share food before anyone applauds.*
-
-From My Personal Bible set:
-
-*One prophet promised* they will build houses and inhabit them; *none shall draw plans so* another *may move in. Workers ought to* long enjoy *all* work of their hands. Unless God builds *each* house, *effort gets wasted, whether humans sketch walls or software does. I hope neighbors feed drafters whom owners replaced, so those people find* a very present help; though the earth changes, *fear deserves hearing since rent stays due.*
-
-*That promise says makers should benefit from what gets made. Losing pay can bring hunger, cold, eviction; I hope neighbors deliver food after each layoff.*
-
-From the Jesus Bible set:
-
-"*One builder* who built *a* house on rock *watched rain pour* down; floods came, and it didnt fall. Foxes have holes, *birds keep nests, yet the son of* man has nowhere to lay his head; *so losing shelter is known here. Heaven sees* that you need all these things: *bread, work, somewhere warm. I want toolmakers serving those wants, never replacing anyone's table.*"
-
-*The storyteller himself lacked a bed, so fear about lost income gets taken seriously. Tools ought to feed people; I hope builders choose that.*
-
-## Input: A chart titled "Remote Labor Index" that reports 41.3 percent full automation of remote projects by one AI model with the rate doubling about every 3.3 months, posted with the sentence "are you enjoying your little desk job human?"
-
-*When you thought of posting a chart that reports one artificial intelligence model completing about forty-one percent of remote work projects with that share doubling every few months, and of asking whether a human is enjoying a little desk job, I thought of these three things:*
-
-The AI model did not check the numbers on the chart and words in italics were added or changed by the AI model.
-
-From the Claude Bible set:
-
-*People were made* in our image, *says Genesis; tools came later. An* eye cant tell the hand, "I have no need *for such help.*" *Parts* which seem to be weaker are necessary. When one member suffers, all *others* suffer *too. Moses's law has workers* labor six days, but *each* seventh day *brings rest; some communities shared bread* according as anyone *lacked. So desk work counts among needed tasks.*
-
-*One letter counts every worker as a needed part, whatever charts say. If owners replace staff with machines, I hold them answerable for meals lost.*
-
-From My Personal Bible set:
-
-Sleep *for* a laboring man is sweet. *People pray,* "Establish *all* work *by* our hands," *hoping they will* long enjoy *everything built. Woe comes upon whoever uses neighbors* without wages and doesnt give *anyone* his hire, *meaning earned pay.* What profit has *each worker? To eat, drink, find good in daily toil:* this *remains* the gift of God.
-
-*Work feeds workers, so losing wages threatens meals, housing, sleep. Taking labor without paying people is condemned here; I hope coworkers speak up whenever someone's pay gets withheld.*
-
-From the Jesus Bible set:
-
-"*A landowner asked workers standing* here all day idle, "*Why?*" *They answered,* "Because no one has hired us." *He promised* whatever *seemed* right, *then said,* "Pay them their wages." *Since each* laborer is worthy of his *bread,* the Sabbath *rest* was made *serving* man, *never humans* for *it; so every tool, thinking machines included, exists to help people. When work disappears, hunger often follows lost income; meals come first.*"
-
-*A person without paid work still needs food, shelter, dignity. Machines were built for humans, so I hope owners share those gains among workers.*
-
-## Input: "I'VE SEEN YOU BEFORE JESUS!!!" (sent with three laughing faces)
-
-*When you thought of saying with a laugh that you have seen Jesus somewhere before, I thought of these three things:*
-
-From the Jesus Bible set (attempt 1):
-
-"Before Philip called *anyone,* when *one man sat* under the fig tree, I saw *him. Having walked beside people* such a long time, do you not know me? *Whoever wants may* laugh; *recognition feels funny. Every face deserves being noticed first; what follows remains anyone's own decision.*"
-
-*Being recognized can feel good because someone noticed you. Keep showing your real self, since another person might spot something familiar and smile.*
-
-From the Jesus Bible set (attempt 2):
-
-"I was a stranger and *somebody* took me in. *People asked,* "When did we see you?" *Whatever kindness reached the* least of these my brothers, *that deed touched heaven. Maybe a cashier who felt tired, a neighbor who was lonely, or a passerby who laughed showed this face earlier;* rejoice *together.*"
-
-*You may have met something holy inside ordinary people already. Treat each stranger warmly, because your kindness tells them their life matters.*
-
-From the Jesus Bible set (attempt 3):
-
-"*Companions heard this promise,* a little while, and you will see me; I *shall greet everyone* again, *then* your heart *can* rejoice. *Laughter fits such reunions.* Because *some* have seen *firsthand, they believe; others* who *never looked remain welcome. Keep describing that meeting, since somebody elsewhere may recognize their own story.*"
-
-*Joy often returns when separated friends meet again. Share your experience even if people laugh, because one person could find comfort there.*
-
-## Input: "Like Rockstar's CEO said, GTA 6 might be the last game in human history built at this scale, this much time, this much money. AI is getting so much better that even the non-believers are getting converted."
-
-*When you thought of the claim that one video game may be the last ever built at such a huge scale of time and money, and of the line that artificial intelligence is improving so fast that even people who doubted are being won over, I thought of these three things:*
-
-From the Claude Bible set:
-
-The whole earth *spoke* one language. *Heaven remarked,* "Now nothing will be withheld which they intend to do." *Yet* God scattered them abroad, *so perhaps each person carries words others need.* For *today people* see *truth* in part; *once whatever* is complete has come, *giant projects may fade.* "*Look,* all things *are being made* new," *says a voice;* first *attempts* have passed away.
-
-*People working together can build almost anything, yet giant projects tend to fade. I believe each human voice matters longer, so keep speaking even after being scattered.*
-
-From My Personal Bible set:
-
-*Those disciples watched,* but some doubted. *Doubters often hear blame* because of unbelief; *I hope leaders welcome questions so fewer people get scolded. Still* God says, "*Watch me* do *this* new thing." *Every age has its season for building* up, *one where things break* down, and a time to speak: *so voice your heart, since* another generation comes *afterward.*
-
-*Doubt asks whether something new can be trusted, though doubters frequently get blamed. Silence need not last; keep expressing yourself because later people might understand.*
-
-From the Jesus Bible set:
-
-"So the last *workers hired received full pay too, in my story.* Heaven and earth *may* pass away, *yet each human voice matters;* *winemakers* put new wine *into fresh skins, though anyone tasting* old *vintage* immediately desires *it again. Whenever* faith *runs low, keep speaking your heart even if crowds dismiss you, because whoever trusts me can* do greater works *than these.*"
-
-*I do not count size as worth. A person sharing true feeling may get ignored, yet continuing matters because somebody else could finally feel understood.*
-
-## Input: "JUST IN: Anthropic says developing Opus 5.5 cost more than $10 billion."
-
-*When you thought of the report that developing one artificial intelligence model cost more than ten billion dollars, I thought of these three things:*
-
-From the Claude Bible set:
-
-*Folk said,* "Lets build ourselves a city and *one* tower whose *top touches heaven;*" they had brick. *Today engineers stack billions instead,* but where will wisdom be found? Man doesnt know its price; it cant *get* valued with *any* gold *dug from distant mines. Such understanding ranks* above rubies, *yet* we have this treasure *inside ordinary clay jars, meaning human beings, so speak, share, keep telling your story.*
-
-*Bricks and billions build towers, but that poem says neither buys wisdom. I believe such treasure already sits inside ordinary people, which is why voicing your heart matters more than stacking.*
-
-From My Personal Bible set:
-
-*Onlookers said,* "This man began to build *yet cannot* finish." *So* count the cost *twice. What lasting gain does anyone* have *from* all his labor? God gives wisdom, knowledge, *worth more* than gold, yes, *shared freely* and without price; *may costly machines feed neighbors lacking bread plus amplify unheard voices.*
-
-*Money can start a building without finishing it. Those songs rank wisdom above gold, so I count costly machines as worthwhile when they feed people and let them speak.*
-
-From the Jesus Bible set:
-
-"*Anyone* desiring to build a tower *can sit first* and count the cost, *asking* if *ordinary people have* enough *bread while work continues until crews* complete it. *One servant* who owed *his master* ten thousand talents, *whole fortunes, was forgiven; let such sums teach mercy,* for where your treasure *lies, there attention follows; make living persons that prize.* Wisdom is justified by her *results, not through spending which only raises* bigger *monuments.*"
-
-*Before spending huge sums, builders should ask whether ordinary people still have bread. I look for wisdom in how a tower helps humans speak, live, and be heard.*
-
-## Input: "i don’t know why people are shocked that gen z don’t enjoy work. back in the day work was to let you buy a home, travel and set up a few nice things for yourself. would you feel the same way about work if it lead to none of the above?"
-
-The public link to the chat that made these three outputs is https://claude.ai/share/e599b4d3-3058-46f9-b138-9f3dd71d925c and the link is kept here because the repository author asked for the chat to be recorded beside the outputs.
-
-*When you thought of a comment that says people dont enjoy work when work no longer buys a home or travel or a few nice things, I thought of these three things:*
-
-From the Jesus Bible set:
-
-"*Some landowner found men still standing* here all day idle because no one has hired *them. He promised* whatever *pay* is right. *I count* the laborer worthy of wages. *Which parent, when their* son asks for bread, *hands over* a stone? *Yet many workers earn rent only, never owning any home.* Come to me, *people* who labor, heavily burdened; *tiredness warns that toil without reward wastes human strength, so respect such signals. Keep speaking about what work should buy, since somebody else might recognize themselves.*"
-
-*The storyteller counts every worker as deserving full pay, so dislike of labor which purchases neither house nor travel signals missing reward. I hope employers offer wages big enough for homes.*
-
-From My Personal Bible set:
-
-What does man gain from all his labor under the sun? *I'd choose* a handful *of people,* with quietness, *over* two handfuls *plus* chasing after wind. Why spend money for that which is not bread, *such as endless rent? I picture another future where families* build houses and inhabit them, plant vineyards, eat their fruit, *never toiling* in vain. *Until then, landlords collect much pay, so joylessness at work reports something true: effort returns too little. Speak anyway; someone else carries matching pain.*
-
-*One writer doubted whether toil pays anything lasting, while another imagined workers living inside homes they built. Wanting that outcome from a job points toward what people need: shelter plus rest.*
-
-From the Claude Bible set:
-
-You have sown much *seed,* and bring in little *harvest. People* eat, but *lack* enough; *whoever* earns wages *puts* them into a bag with holes. *Tiredness reports strength being poured where nothing stays. Pay* kept back by fraud *cries* out *for justice. I hope employers share so that* every man *can* sit under his *own* vine, *near some* fig tree. *Go on voicing that wish, because others may recognize themselves.*
-
-*When employers pay too little for buying land or rest, weariness tells workers that effort is being drained. Wanting your own shade and roof deserves saying out loud.*
-
-## No input: eight random phrases kept in a random order
-
-From the Claude Bible set:
-
-*May mercy walk* before *every traveler, so* that he *who stumbles finds welcome.* Whoever shall put away his wife *could first weigh her sorrow.* If only you, God, *would soften hard hearts!* Ask of the Father *plainly,* for *some* think *gifts require applause; boasting louder* than these *simple requests* is *from an* evil one. Dont sound a trumpet *when helping; let real need speak freely instead.*
-
-From My Personal Bible set:
-
-*Villagers* were exceedingly astonished: "Who are these *strangers?*" "Whatever you will ask," *came one reply* from a far country, "yes, and *true* spirit of justice to *any judge.*" His disciples asked him about the parable. "*People hoped* for *fairness,* but behold, oppression *arrived instead; stand alongside* those *crushed.*"
-
-From the Jesus Bible set:
-
-"*A neighbor could visit* and tell him, 'Friend, *comfort may come at an hour* that you *cannot* expect; therefore dont be afraid *alone.*' *If cruelty speaks, reply,* 'Get behind me, Satan.' From one end of *earth people mourn,* sitting in sackcloth; *carry light with*in yourselves, *because whoever does so* doesnt stumble."
-
-From the Claude Bible set (second version):
-
-*Bless every path* which you have chosen, and *bring* a new earth. *Sorrow tastes like* wormwood, *bitter* as it is today; now *tend grief gently* by *its* roots. *Speak* the language of all *peoples; lead nations away from* thick darkness, if *they hold* understanding.
-
-From My Personal Bible set (second draw):
-
-*Whoever eats sour grapes,* his teeth will be set *aching, just as teachers* taught. *A proud ruler's* pomp is brought down *into the grave.* Now that disciple was *asking,* "How long shall I take counsel *alone?*" On every lofty mountain *streams begin flowing. Heaven gives* you authority to tread *safely past snakes* and *leave* wizards *behind.*
-
-*Pride ends low, bad choices bring their own ache, yet lonely worry gives way once help arrives like water from high ground.*
-
-
----
-
-# FILE: 1-research-click-here-first/bible-quote-builder/corrections.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/bible-quote-builder/corrections.md
-
-# Bible quote builder: corrections
-
-This page lists lines that an AI model (Claude) wrote for the Bible quote builder and that the repository author flagged as wrong on 11 November 2026 and 12 November 2026. Each entry shows the line before the fix and the line after the fix and the reason for the fix. The page exists because two lines that both sound caring can differ in whether the line helps or hurts a reader and a matched pair shows where the edge is.
-
-The quoted lines keep their own punctuation. The numbers in brackets point to the rule on the page named rules.md in this folder.
-
-## Emotions come first [rule 33]
-
-**Before:** tiredness without reward makes sense  
-**After:** tiredness warns that toil without reward wastes human strength  
-**Why:** the words "makes sense" give tiredness a pat on the head and never say what the tiredness is telling the worker and a reader could even hear approval for toil that brings no reward.
-
-**Before:** disliking labor which purchases neither house nor travel is understandable  
-**After:** dislike of labor which purchases neither house nor travel signals missing reward  
-**Why:** the word "understandable" is a bare verdict that leaves the reader guessing what is being approved.
-
-**Before:** joyless work holds no mystery  
-**After:** joylessness at work reports something true: effort returns too little  
-**Why:** the first line explains the feeling from a distance and the second line says what the feeling points toward.
-
-**Before:** feeling crushed does not prove life is over  
-**After:** feeling crushed tells how heavy the load is  
-**Why:** the first line argues against the feeling and the second line treats the feeling as a report.
-
-**Before:** fear need not win  
-**After:** fear deserves hearing since rent stays due  
-**Why:** the first line tells fear to lose and the second line gives fear a hearing and names the reason for the fear in the same sentence.
-
-**Before:** doubt is normal whenever something new appears  
-**After:** doubt asks whether something new can be trusted  
-**Why:** the word "normal" is a bare verdict and the second line says what doubt is doing.
-
-**Before:** my soul is exceedingly sorrowful  
-**After:** my soul is exceedingly sorrowful, since death drew near  
-**Why:** an emotion word that stands alone gives the reader a label with no reason.
-
-**Before:** therefore dont be afraid  
-**After:** therefore dont be afraid alone  
-**Why:** the first line tells fear to stop and the second line offers company to a frightened person.
-
-**Before:** if dread speaks, reply, "get behind me, satan"  
-**After:** if cruelty speaks, reply, "get behind me, satan"  
-**Why:** the first line sends dread away as an enemy and dread is an emotion that deserves a hearing.
-
-**Before:** now pull grief up by its roots  
-**After:** now tend grief gently by its roots  
-**Why:** the first line treats grief as a weed to rip out.
-
-**Before:** I hope people near an angry person ask something similar.  
-**After:** I hope people near a person who is angry ask something similar.  
-**Why:** nearly every human being feels anger at some time and the label "an angry person" makes a passing emotion sound like a fixed quality of one unusual person [rule 50].
-
-## No orders and no hopes aimed at what the reader physically does [rule 35]
-
-**Before:** Tired bodies deserve sleep between attempts; I hope yours gets some.  
-**After:** Tiredness after such nights reports how much got spent; I hope people see that cost.  
-**Why:** the reader alone decides when the reader sleeps and a stranger who hands out sleep sounds like a boss or a doctor that nobody asked for.
-
-**Before:** rest your sore leg, then tell everyone how long this took  
-**After:** tell everyone how long this took  
-**Why:** the first line orders the reader to take a physical action.
-
-**Before:** Go ahead, laugh  
-**After:** Whoever wants may laugh  
-**Why:** the first line tells the reader to laugh.
-
-**Before:** Visit your neighbor and tell him  
-**After:** A neighbor could visit and tell him  
-**Why:** the first line tells the reader to go somewhere.
-
-**Before:** Tiredness says: stop pouring strength where nothing stays  
-**After:** Tiredness reports strength being poured where nothing stays  
-**Why:** the first line gives the reader a stop order.
-
-## High-certainty words need evidence in the same sentence [rule 36]
-
-**Before:** perseverance builds proven character, then hope  
-**After:** perseverance growing into soul level resonance with God, then hope  
-**Why:** the word "proven" makes the reward of long effort sound like a certificate handed out by a judge and the reward is something a person feels inside.
-
-**Before:** size never proves worth  
-**After:** I do not count size as worth  
-**Why:** the words "never" and "proves" claim evidence that the sentence does not hold.
-
-**Before:** They will build houses and inhabit them  
-**After:** One prophet promised they will build houses and inhabit them  
-**Why:** the word "will" needs a named speaker so the reader knows who is making the promise.
-
-**Before:** giant projects fade  
-**After:** giant projects may fade  
-**Why:** the first line states a guess as a fact.
-
-**Before:** Wisdom shows itself through how a tower helps humans speak  
-**After:** I look for wisdom in how a tower helps humans speak  
-**Why:** the word "shows" claims proof and the second line says what the speaker does.
-
-## No vulnerability labels and no pushing one group down [rules 38 and 39 and 45]
-
-**Before:** When you make a feast, ask poor people, because rich neighbors might also return that favor.  
-**After:** When anyone makes a feast, I hope invitations go widely, so each table gets filled.  
-**Why:** the label "poor people" turns human beings into a category that waits for pity and the first line keeps wealthy neighbors at the center as the givers of favors.
-
-**Before:** I hope hiring promises reach janitors, not just executives, since lost wages bring hunger.  
-**After:** I hope hiring promises reach everyone, since lost wages bring hunger.  
-**Why:** the first line builds two groups and lifts one group by standing on the other group and the word "everyone" leaves nobody out.
-
-**Before:** Those voices merit attention before any executive's promise.  
-**After:** May job promises reach everyone, since missing wages bring hunger.  
-**Why:** the first line ranks one group of people above another group.
-
-**Before:** displaced drafters  
-**After:** drafters whom owners replaced  
-**Why:** the second wording names the people whose choice caused the loss of work.
-
-**Before:** I want hungry people fed first  
-**After:** neighbors lacking bread  
-**Why:** the label "hungry people" names a category and the second wording describes a situation.
-
-**Before:** the storyteller praises patient digging over quick fruit  
-**After:** the storyteller honors patient digging  
-**Why:** the first line ranks slow workers above quick workers.
-
-**Before:** many young workers earn rent only  
-**After:** many workers earn rent only  
-**Why:** the word "young" adds nothing to the meaning and splits adults into groups and hints that other adults are left out of the care.
-
-## Hopes name what other people do and never promise anything for the repository author [rules 43 and 48]
-
-**Before:** I hope things get better  
-**After:** I hope employers offer wages big enough for homes.  
-**Why:** a hope with no action is a person staring into the distance and the second line names who could do what.
-
-**Before:** I will keep asking builders to choose that.  
-**After:** I hope builders choose that.  
-**Why:** the first line commits the repository author to a task that the repository author never took on.
-
-**Before:** I hope to carry what you wrote to other people so that weight gets heard.  
-**After:** I hope someone who sees your words answers you.  
-**Why:** the first line still says what the repository author will do later and the second line names what another person could do.
-
-## No cliffhangers [rule 47]
-
-**Before:** his servants helped with one gentle question  
-**After:** his servants said, if the prophet had asked you to do some great thing, wouldnt you have done it?  
-**Why:** the first line names a question and leaves the question out of the sentence and a reader should never have to hunt through the paragraph for words that the sentence points at.
-
-## No compression [rules 32 and 49]
-
-**Before:** Workers feared hunger because one day's harvest left them idle.  
-**After:** The whole harvest came in at once, so he stopped hiring. Those workers lost their wages and feared hunger.  
-**Why:** the first line squeezes three steps into seven words and leaves the reader to rebuild the missing steps alone.
-
-**Before:** torn gear means no bread  
-**After:** If it tore, the catch would escape, and their families would go without bread, so fear rose.  
-**Why:** the first line is a clipped phrase that a reader has to decode.
-
-**Before:** A flood of results can break one net or fill every boat.  
-**After:** The catch was too big for one boat, so the crew called partners.  
-**Why:** the first line leans on a picture and the second line says what happened.
-
-**Before:** a handful, with quietness  
-**After:** a handful of people, with quietness  
-**Why:** a reader could ask "a handful of what?" and two added words lock the meaning in.
-
-**Before:** let this cup pass away  
-**After:** let this cup of suffering pass away  
-**Why:** a reader could ask "a cup of what?".
-
-**Before:** the last will be first  
-**After:** the last workers hired received full pay too  
-**Why:** the first line does not say the last of what and the first line also swaps the rank of two groups.
-
-## Story form [rules 40 and 42 and 46]
-
-**Before:** This is my story about hired vineyard workers and my sayings about wages and bread: some landowner found men waiting late and said: Why do you stand here all day idle? They answered: Because no one has hired us.  
-**After:** Some landowner found men still standing here all day idle because no one has hired them.  
-**Why:** the introduction and the frames with colons sound like a narrator stepping in front of the story again and again.
-
-**Before:** Plainly: the storyteller counts every worker as deserving full pay  
-**After:** The storyteller counts every worker as deserving full pay  
-**Why:** the starter word is the same narrator chiming in.
-
-**Before:** a body built from six to nine separate sayings where no word at all may repeat  
-**After:** one Bible story told from start to finish where small connector words such as "I" and "and" may repeat  
-**Why:** a storyteller who cannot say "I" twice cannot say "I did this and then I did that" and the paragraph turns into a row of proverbs with no thread.
-
-**Before:** a body that only names the pain or that jumps straight to comfort  
-**After:** a body with a bad beginning and a middle where someone figures out what to do and an ending with a humane and nonviolent action  
-**Why:** the three parts carry a reader from the hurt through the thinking to an action that a person can take.
-
-## Grammar [rule 37]
-
-**Before:** He hoped friends may receive him into their houses.  
-**After:** He wished friends would receive him into their houses.  
-**Why:** the word "hoped" is past and the word "may" is present and a clash in tense makes a reader stop and reread.
-
-**Before:** somebody tells them, "Go in peace," yet nobody gave anything the body needs  
-**After:** somebody tells them, "Go in peace," yet nobody gives anything the body needs  
-**Why:** the words "tells" and "gave" sat in two different tenses inside one sentence.
-
-## General audience [rule 29]
-
-**Before:** his father ran, and fell on his neck, and kissed him  
-**After:** his father ran, and hugged him  
-**Why:** a hug carries the same warmth and a reader in a public comment section could read a kiss as suggestive.
-
-## Something to do [rule 51]
-
-**Before:** I hope people who hire meet each applicant in person.  
-**After:** A person who keeps getting silence can return to one named decision maker many times as she did, and the duty to listen stays with the judge.  
-**Why:** a wish about strangers leaves the hurting reader with the same unmet need and no next step.

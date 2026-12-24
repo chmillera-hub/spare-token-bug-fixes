@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and fifty-sixth batch on who was there before you:
+
+- **It was four pillowcases:** and it popped up in a drawer on the other side of town and a man said that it'd had a baby.
+- **It's all sitting on top of a little plastic snap:** so fix it up however you'd like and then somebody's going to sneeze.
+- **You haven't taken it out of him. You took out the nineteen:** there's a kid alive somewhere on account of a due date.
+- **It isn't a strawberry. It's the beam:** so say *huh* and go out and look at the car.
+- **He'd only like to have dinner with his wife:** so bring two.
+
 ## The hundred and fifty-fifth batch on what got left out:
 
 - **It hasn't got a subject:** so whenever you hear one like that then say *by who?*
