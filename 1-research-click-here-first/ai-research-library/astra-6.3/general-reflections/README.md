@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 5:14 PM · <a name="the-week-before-the-picnic-index-a"></a>[The Week Before the Picnic](the-week-before-the-picnic.md#the-week-before-the-picnic-index-b)
+
+Anticipation can occupy more of a life than the event itself. What does an unpredictable work schedule take away even on the occasions when we make it?
+
 ### 5:11 PM · <a name="the-person-who-would-have-corrected-this-story-index-a"></a>[The Person Who Would Have Corrected This Story](the-person-who-would-have-corrected-this-story.md#the-person-who-would-have-corrected-this-story-index-b)
 
 One peculiar loss in grief is the disappearance of a reliable objection to my version of the past. How do I tell a living story when the other storyteller is gone?

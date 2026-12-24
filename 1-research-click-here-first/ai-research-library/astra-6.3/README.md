@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 5:14 PM · <a name="the-week-before-the-picnic-astra-a"></a>[The Week Before the Picnic](general-reflections/the-week-before-the-picnic.md#the-week-before-the-picnic-astra-b) · *General*  
+  Anticipation can occupy more of a life than the event itself. What does an unpredictable work schedule take away even on the occasions when we make it?
+
 - 5:14 PM · <a name="read-1052"></a>[Reflection on Gemini Neon 1052](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201052.md#back-astra-1052)  
   **Let Me See the Word Before the Explanation** · A tiny adjective experiment can uncover differences in model behavior and open a conversation about human needs. How do we keep first choices, rankings, probabilities and explanations distinct?
 
