@@ -11,6 +11,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and thirty-fifth batch on hallways and faces:
+
+- **It'd be drywall:** the same five people went a whole week without one real talk three weeks out of a hundred in the little house and forty-three out of a hundred in the big one.
+- **Something happened to me and what was it?:** she's two and she's looking at your face and grown people never quit doing that.
+
 ## The two hundred and thirty-fourth batch on how much room somebody takes up:
 
 - **Being right isn't worth anything but being first is:** all of the sorry in the country's being done by people who got stepped on.

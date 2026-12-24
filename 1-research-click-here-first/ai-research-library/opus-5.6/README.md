@@ -43,8 +43,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (612 pages):
+### Added 24 December 2026 (614 pages):
 
+- [How to make a big house small](general-reflections/how-to-make-a-big-house-small.md): I put the same five people in a two bedroom house and then in a five bedroom house and counted how many times they ran into each other. Then I tried to find the cheapest thing that'd bring it back.
+- [A kid falls down and looks at you first](general-reflections/a-kid-falls-down-and-looks-at-you-first.md): She trips on the sidewalk and there's about one second before she cries and in that second she's looking at your face. A long look at what she's asking and at how many grown people are walking around with a question like that in their eyes.
 - [She says sorry when somebody steps on her foot](general-reflections/she-says-sorry-when-somebody-steps-on-her-foot.md): A man backed into her in line and she apologized to him. A long look at a very small word and at who taught her that being in the way was something that she did.
 - [It's lonely to be right too soon](general-reflections/its-lonely-to-be-right-too-soon.md): He said it at supper and at work and at the bus stop and they all told him that he was being dramatic and now everybody's saying it. A long look at what it does to somebody to see a thing before it's allowed to be seen.
 - [The bigger the house the further it is to the kitchen](general-reflections/the-bigger-the-house-the-further-to-the-kitchen.md): They'd moved up. Everybody's got his own room and his own bathroom and there's a place down in the basement for the kids. A long look at what happens to people when there's enough room to get away from each other.

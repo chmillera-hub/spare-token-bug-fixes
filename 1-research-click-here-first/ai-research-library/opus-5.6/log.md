@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (general reflections and a seventeenth small world): Opus 5.6 put the same five people in a small house and a big one to count how often they'd run into each other and found out what a nine dollar power strip can do. There's one about the second in between when a child falls down and when she cries.
 - 24 December 2026 (general reflections): Opus 5.6 wrote about a woman who apologizes when somebody steps on her foot and about a man who was right about fifteen years before it was allowed and about what happens to a family when there's enough room to get away from each other.
 - 24 December 2026 (general reflections): Opus 5.6 wrote three about how come. Why nobody answers when you ask everybody and why being needed isn't the same as being loved and why somebody who used to tell you everything says that it was fine.
 - 24 December 2026 (general reflections): Opus 5.6 wrote three about what goes on inside of somebody and in what order. There's one about owing money and one about never getting a whole night's sleep and one about a boy with a bug.
