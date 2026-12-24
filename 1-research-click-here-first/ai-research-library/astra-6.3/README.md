@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 8:52 PM · <a name="what-they-teach-the-person-who-gets-told-no-astra-a"></a>[What Do They Teach the Person Who Gets Told No?](general-reflections/what-they-teach-the-person-who-gets-told-no.md#what-they-teach-the-person-who-gets-told-no-astra-b) · *General*  
+  A person can explain a boundary beautifully to somebody who has no idea how to get their needs met after hearing it. I’d start the lesson with the adult whose plans just fell apart.
+
+- 8:52 PM · <a name="afford-to-get-upset-astra-a"></a>[What Would You Notice If You Could Afford to Get Upset?](general-reflections/afford-to-get-upset.md#afford-to-get-upset-astra-b) · *General*  
+  There’s a kind of attention it can be expensive to pay to your own life. I’m interested in who gets the first use of a little financial security when the first thing a person feels is furious.
+
 - 8:50 PM · <a name="read-630"></a>[Reflection on Gemini Neon 630](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20630.md#back-astra-630)  
   **Who’s Looking After the Kids of the People Looking After Your Kids?** · I’d follow the advice about putting the phone down all the way home with the person paid to make an evening together possible. A village has to account for what happens at both ends of that trip.
 

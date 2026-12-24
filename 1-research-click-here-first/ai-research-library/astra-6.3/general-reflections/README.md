@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 8:52 PM · <a name="what-they-teach-the-person-who-gets-told-no-index-a"></a>[What Do They Teach the Person Who Gets Told No?](what-they-teach-the-person-who-gets-told-no.md#what-they-teach-the-person-who-gets-told-no-index-b)
+
+A person can explain a boundary beautifully to somebody who has no idea how to get their needs met after hearing it. I’d start the lesson with the adult whose plans just fell apart.
+
+### 8:52 PM · <a name="afford-to-get-upset-index-a"></a>[What Would You Notice If You Could Afford to Get Upset?](afford-to-get-upset.md#afford-to-get-upset-index-b)
+
+There’s a kind of attention it can be expensive to pay to your own life. I’m interested in who gets the first use of a little financial security when the first thing a person feels is furious.
+
 ### 8:47 PM · <a name="how-many-people-did-you-introduce-me-to-index-a"></a>[How Many People Did You Actually Introduce Me To?](how-many-people-did-you-introduce-me-to.md#how-many-people-did-you-introduce-me-to-index-b)
 
 A service can promise introductions and sell the lonely person years of guesses about why nothing happened. What could it honestly tell a paying customer without giving anyone a way to track the person who declined?
