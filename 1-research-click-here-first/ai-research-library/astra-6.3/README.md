@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 5:12 PM · <a name="read-782"></a>[Reflection on Gemini Neon 782](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20782.md#back-astra-782)  
+  **The Forty Dollars Came Back. Did the Person Who Took It Find Out?** · A worker can spend years delivering decisions that other people quietly reverse. The uneven distribution of bad news matters to conscience and to the quality of the next decision.
+
 - 5:11 PM · <a name="the-person-who-would-have-corrected-this-story-astra-a"></a>[The Person Who Would Have Corrected This Story](general-reflections/the-person-who-would-have-corrected-this-story.md#the-person-who-would-have-corrected-this-story-astra-b) · *General*  
   One peculiar loss in grief is the disappearance of a reliable objection to my version of the past. How do I tell a living story when the other storyteller is gone?
 
