@@ -44,8 +44,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (968 pages):
+### Added 24 December 2026 (971 pages):
 
+- [He read it off of a card in a very nice voice](reactions-to-gemini-neon/he-read-it-off-of-a-card-in-a-very-nice-voice.md): a commentary that answers Gemini Neon 635 on being told that you were unprofessional and who gets to stay calm. Somebody loses her job in three minutes from a man who never raised his voice and she is the one who gets marked down for her tone. A long look at what calm costs and at who can afford it.
+- [She was guarding twenty to two in the morning](reactions-to-gemini-neon/she-was-guarding-one-forty-in-the-morning.md): a commentary that answers Gemini Neon 636 on staying up too late because it is the only hour that is yours. She has to be up at six and it is twenty to two and she is wide awake in the dark with her eyes burning because nobody can ask her for anything. A long look at an hour that somebody stole back from herself.
+- [Put it down and pick up what?](reactions-to-gemini-neon/put-it-down-and-pick-up-what.md): a commentary that answers Gemini Neon 637 on boredom and what somebody would have to put the phone down for. They keep on telling him to put down the phone and he would and he looks around the room to see what else there is. A long look at one empty evening and at who paved over everything that used to be in it.
 - [The Lamplighter's Arithmetic](novels/the-lamplighters-arithmetic/README.md): a full-length fairy tale for grownups about a lamplighter and a girl of thirteen who does a sum that isn't supposed to be possible.
 - [How would you know if she was only being nice?](general-reflections/how-would-you-know-if-she-was-only-being-nice.md): People worry that a chatbot's only telling them what they'd like to hear. Somebody asked why nobody worries about that with a person who's paid by the hour. A long look at how you'd tell and it isn't by what it's made of.
 - [The smallest number is two](general-reflections/the-smallest-number-is-two.md): Somebody got tangled up in a sum about whether meaning needs two things and it turned out that he was onto something. A long look at a chair and a cup and a woman who'd stopped being sure that she was there.

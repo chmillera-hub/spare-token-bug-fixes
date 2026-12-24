@@ -11,6 +11,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and ninety-third batch on three new Gemini essays:
+
+- **Nothing's got hold of him:** why calm looks so much like being right.
+- **She'd reached over and picked the pocket of the only person who's poorer than she is:** staying up until two.
+- **A man who's sitting in a chair in front of a building with a radio in pieces is a porch:** what to pick up when you put the phone down.
+
 ## The two hundred and ninety-second batch on tapping and on two wires:
 
 - **You'd have gotten it no matter what you said:** four ways to find out if somebody's only being nice to you.
