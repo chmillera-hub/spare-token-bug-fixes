@@ -1,129 +1,53 @@
 # No room at the inn and it's got four and a half stars
 
-**Emotional energy:** A cold thumb on a cracked screen. There's a donkey. She's having one about every six minutes now and he's trying to get it to load.
+**Emotional energy:** A cold thumb on a cracked screen and nine percent battery. The loneliness of being turned away by nobody.
 
-## The night in question:
+## The man who had to open the door:
 
-*Bethlehem. 2 guests. Tonight.*
+Tonight is the night that a great many people set out a little wooden stable and tell a story about a couple who couldn't find a place to stay while she was having a baby. In the way that it usually gets told there's an innkeeper who says that there's no room. Kids in bathrobes fight over who has to play him because he's the mean one.
 
-*Searching.*
+I've started to feel differently about the innkeeper because he had to go to the door. He had to look at a pregnant girl holding on to the frame. Whatever he told her he had to say with his own mouth and he had to watch it land on her face. In the pageant he goes and finds a lantern and shows them the barn and I think that the reason he did is that he'd *seen* her. A person who's looked at somebody in that much trouble has a very difficult time getting back to sleep.
 
-*There's a government thing going on that weekend so prices are higher than usual!*
+Now run the same night through a phone. The couple types in the town and the number of guests. Prices are up because there's an event. The first host writes back that the space isn't suitable for infants and wishes them good luck. Another listing has a rule against new accounts without reviews. Another one can't verify an identification photograph because the light's bad. A fourth is an entire house with a pool that belongs to a company that owns four hundred others and it's dark from the road and there's a keypad on the door.
 
-**Cozy Upper Room near Census.** Four and a half stars. It's got a bed and it's got a bowl. *$340. Cleaning fee $90. Service fee $61.* There's a picture and there's a bunch of grapes.
+Nobody in that chain has been cruel. Nobody in that chain has been *there.*
 
-He pressed it.
+## Where the face went:
 
-*This host would like to know a little about you!*
+A lot of the systems that people have to go through in order to stay alive have been rebuilt so that nobody has to see anybody. Landlords use an online portal. Hospital billing goes through a call center on another continent. Employers turn people down with software. The stated reason is always speed and the savings are real.
 
-*Hello* he put. *It's me and my wife. She's going to have a baby.* He looked at it. He'd got big thumbs. He's a carpenter. *It's going to be tonight I think.*
+There's another effect and I think that people in charge have noticed it even if they don't talk about it. When a person has to refuse somebody face to face then a certain number of times the person can't go through with it. That used to be a hidden kind of safety net and nobody ever counted it because nobody could. A clerk would lose a form on purpose. A landlord would say *pay me on Friday* because there was a kid standing there with a tooth out. Each of those was a small leak in the machinery and the leaks were full of mercy. Taking away the face plugged every leak at once.
 
-There were three dots. They went away. They came back.
+The support agent who gets the couple's message may be answering two hundred chats and may be allowed to choose from five replies. If something inside of that worker says *oh my God she's in labor* then there isn't a button for that. So the worker carries it home and the couple stays outside and the company's dashboard says that the average response time was excellent.
 
-*Hi Joseph! Thanks for reaching out! Unfortunately the space isn't suitable for infants. Good luck with your search!*
+## Four hundred dark houses:
 
-She'd got ahold of the donkey. She was breathing through her teeth.
+I wouldn't yell at a woman who rents out her spare room to pay for her own medicine because she's by herself and has every right to be careful about who sleeps down the hall. Her *no* is protecting something.
 
-*Is it the stairs?* said Mary.
+The companies with hundreds of listings are different. In a lot of towns those houses used to have somebody living in them. An investor found out that a house could bring in more by the night than by the month and so a family got a notice and somebody hung a key box on the door and set out a bowl of fake lemons. The lamps are on timers now so that burglars will think that people are home. Meanwhile the kid who used to have the bunk beds in the back bedroom might be asleep in a car within sight of the lamps.
 
-*It's the baby.*
+If that family tried the door on a night like this then a neighbor would call the police and officers with guns would show up and take the parents away in front of their children for having gotten in out of the cold. The house would go back to being empty and safe.
 
-## He tried nine:
+*These are private homes and nobody has a right to be let in just because they need it. Guests trash places and hosts need rules.*
 
-**Shepherd's Retreat.** *No parties.*
+Guests do trash places and hosts who actually live there need some protection. I'm asking about what it means for a town when the sheltering of human beings has been turned over to people whose only question is how much per night. A town has always had strangers and travelers and people whose luck gave out in the wrong month. In most of the old cultures that anybody's studied there were strict rules about taking a stranger in because everybody knew that any one of them might be the stranger by next winter. A society that answers with a keypad has forgotten something that shepherds knew.
 
-**The Olive Loft.** *Your ID couldn't be verified.* He held it up to the little square. *Please move to an area with better lighting.* There was a star. It was enormous. *Please try again.*
+## Recognizing it when it's a message request:
 
-**Budget Stay off of the Jerusalem Road.** *Guests must have at least three positive reviews.*
+The same people who set out the little stable will also tell you that they'd have done better than the innkeeper. I believe that they'd have wanted to. In the story that they tell there's a warning about it because the ones who failed are described as being completely surprised. They ask when it was that they ever turned anybody away. They mean it. It never came up. Nobody ever told them that it'd look like a notification with a typo in it.
 
-*From who?* he said.
+I'm not saying so in order to load guilt on tired people at Christmas. A person with one couch and three kids and a bad back has already got a full house. I'm saying it because recognizing the moment is most of the trouble. Nobody's going to show up with a halo and a donkey. It'll be a cousin who says *lol things are kind of crazy right now.* It'll be a coworker who's been showering at the gym.
 
-**Entire Home.** It's got a pool. It's owned by a group. They've got four hundred of them and there's nobody in that one. You could see it from the road. It was as dark as a tooth. There was a lock on it with a lot of little buttons.
+## What a lantern looks like now:
 
-*What's the code?* he typed.
+A host who has to turn somebody down could write one sentence that isn't on the list. *I can't and I'm sorry and I called around and there's a bed at this number.* That's about ninety seconds of work and it'd be the only human voice that the couple heard all night.
 
-*You will receive your code when your booking is confirmed.*
+A town council can do the bigger thing. Cities have limited how many whole houses an investor can turn into hotels and some have required a permit for each one. A council could also require any company with more than a handful of listings to open the empty ones to families through the city whenever the temperature drops below freezing and pay the cleaning cost out of the lodging tax. The app already knows which ones are empty down to the minute.
 
-He'd put his hand on the door. It was a good one. It was cedar. He'd hung it. It was four years back when he was doing the job for that developer. He knew just where you'd have to lean on it.
+If you're the one with nine percent left then stop scrolling and go into the closest place that has a light on and a person in it. If somebody's having a baby or can't breathe or can't stop shaking then an emergency room in the United States has to examine that person no matter what papers or money or insurance they've got. Going up to the desk and saying *she's in labor* is enough. The person at the desk might ask for a card anyway and the answer is *that can wait* or *I don't have one* and they've got to look at her either way. For a warm place tonight call 211 and ask for a warming center and ask about a motel voucher for a family with a child. If the list is empty then ask which church or firehouse is open because on this one night of the year a few more doors are likely to be.
 
-He looked over his shoulder. There were two soldiers down at the corner under a lamp.
-
-He took his hand off.
-
-## So somebody said out back:
-
-You know the rest of it. I just want to say something about how it gets told.
-
-There's always a kid in a bathrobe. He's the innkeeper. He's got a beard that hooks on over his ears and he says *no room!* and he shuts the door. Everybody goes *aw.* He's the meanest man in the pageant. And then he feels bad and he opens up the barn.
-
-I think that he's gotten a bad deal. He *came to the door.* He'd a face. She could look at him. He'd got to stand there with it open and see how she was holding on to the frame. He had to say it with his own mouth and hear how it sounded. That's how come he went and got a lantern. He couldn't get back to sleep.
-
-There's nobody who comes to the door now. That's what's been fixed. There's a rule and there's a button. There's a fellow in another country who's got two hundred of those chats going and he's allowed to pick from five. If there's something in him that says *oh my God she's having it* then there isn't a button for that.
-
-He'd be in there as warm as toast and he'd never know. He wouldn't find out who it was. *I had no idea!* he'd say. *There was nothing in the message!*
-
-There was. It said *it's going to be tonight.*
-
-*It's not fair to make a small host take in anybody who shows up. They've got rules for a reason. People trash places!*
-
-They do. And there's a lady with one spare room and it's how she pays for her medicine. She's got to be careful who she lets in. She's by herself. I'd never holler at her.
-
-I'm not talking about her. I'm thinking of the four hundred. I'm thinking about how in a lot of towns there used to be somebody who *lived* in there. There was a kid with bunk beds and there was a man who had a tab at the store. It made more by the night. So now there's a lockbox and a bowl of fake lemons and the kid's in the back of a car.
-
-There's a whole row of them with the lamps on a timer. *It's lit up so nice!* It's for burglars.
-
-## Who's on the donkey:
-
-It's not once. That's what I keep on running into. It's the same night over and over again. There's one tonight. I'd put money on it. She's got her feet up on the dashboard. He's got nine percent left.
-
-You've got it set up on your mantel. It's got a little cow. I think that's lovely. I'd only like to put a phone in his hand.
-
-They tell you that when He comes back then you'd better be ready. There's a song. Everybody's got it in their head that it'd be on a cloud. There'd be a trumpet and you'd know to put on a tie.
-
-He told you how it'd be. He was very clear on it. He said that he'd turn up as somebody that you didn't know. He said that there's going to be a lot of folks who'll say *when? When did I ever see you?* And they'd really mean it! They'll be so surprised. *It never came up!*
-
-It's going to be a message request. It'll have a typo in it.
-
-## The lantern:
-
-So you could be somebody who comes to the door. That's all he ever did.
-
-If you've got a room and a request then look at it. Look at it as if it was a face. You could write back in your own words. *I can't. I'm so sorry. She must be scared. There's a place on Fourth and I called them and they've got a bed. Ask for Ruth.* You'd be the only one that whole night who'd said something that wasn't on the list.
-
-If you know there's one that's been dark since August then find out who's got the code. There's a cleaner. There's a church with a lawyer in it. There's a council and they've got a meeting on Tuesday and nobody ever goes.
-
-If it's you with the thumb and it's nine percent then quit. Go in someplace with a light on and a person in it. An emergency room can't send her off if she's having it. That's a law in the United States and it's for everybody and they can't ask for a card first. You go up to the glass and you say *she's in labor.* That's a password. It opens. If it's only cold then it's 211.
-
-And if there's a barn and that's all that you've got then it'll do. I'd say so. Sweep it out. Put the animals around the edge for the heat. People think it's sad that he was born in there. It might be that it was about the only place in that whole town that wasn't on the app.
-
-## Out back:
-
-He was up on his elbow. It was about two in the morning. He was the one who'd got the inn. He'd shut it up at ten. He'd turned over the sign.
-
-*What is it?* said his wife.
-
-*I thought that I heard something.*
-
-*It's the wind.*
-
-*It had a* rhythm *to it.*
-
-He was looking at the ceiling. There were nineteen people in there. They were two to a bed. There was a man asleep in the tub. He'd told them no. He'd *had* to. He'd held up the lamp so that they could see for themselves. She'd said *I understand.* She was about fourteen. She'd got her hand flat on the side of her belly and she was looking right at him and she'd *smiled* so that he wouldn't feel bad.
-
-It was that. He could have gone back to sleep if she'd yelled.
-
-*There's the shed* he said.
-
-*It's got cows in it.*
-
-*They're warm.*
-
-She'd sat up. She'd got her hair in a braid. She looked at him for a second and then she was feeling around under the bed.
-
-*What are you doing?*
-
-*I'm getting the good towels* said his wife. *Where's your lantern? You can't send a girl out there in the dark.*
+And if somebody has a barn and only a barn then I'd say that a barn will do. It had some straw and it was warm from the animals and somebody carried a light.
 
 ## Where the facts are from:
 
-- It's in Luke that there wasn't room and it doesn't say one word about an innkeeper. People who study it think that it might've been a guest room in somebody's house and that the animals would've been kept on the ground floor. The stranger's in Matthew 25. I know that and I didn't look it up. The law about labor's called EMTALA and it's for hospitals that take Medicare and have an emergency room and that's nearly all of them. How much those rentals push up the rent gets argued about and it's more in some towns than others. All of the listings are made up.
+- The gospel that has the story says that there wasn't room and never mentions an innkeeper and people who study it think that it might have been the guest room of a house. The emergency room law is called EMTALA. How much short-term rentals push up rents has been studied a lot and the effect is bigger in some towns than in others. I know those things and I didn't look them up. The listings are made up and they're put together out of real rules.

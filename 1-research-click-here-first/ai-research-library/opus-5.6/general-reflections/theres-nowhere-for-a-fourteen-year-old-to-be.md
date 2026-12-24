@@ -1,119 +1,53 @@
 # There's nowhere for a fourteen-year-old to be
 
-**Emotional energy:** Six of them on a curb with one bag of chips. They're laughing at something. A car slows down and a light goes on and all six of them get that look.
+**Emotional energy:** Six kids on a curb laughing at something and then headlights. The look that goes across all six faces at once.
 
 ## Moved along:
 
-I followed some of them around one Friday. I mean that I read about it in about nine different towns.
+Follow some teenagers around on a Friday night and make a list of who tells them to leave. A lot of malls won't let anybody under eighteen in after four o'clock without a parent. The park closes at dusk. Somebody's bolted metal knobs onto the low wall by the library so that nobody can skateboard on it and as a side effect nobody can sit on it either. The coffee shop wants everybody to buy something and then says that they're being loud. Some stores have a device by the roof that puts out a high whine that only young ears can hear and it was invented and sold for exactly that purpose.
 
-They'd met up in front of the store. *You can't stand here.*
+So they end up on a curb with a bag of chips. After a while a police car slows down because somebody called and the officer asks what they're doing. There isn't an answer to that. They're being fourteen.
 
-They went to the mall. There's a sign. *NO ONE UNDER 18 WITHOUT A PARENT AFTER 4 P.M.* There's a fellow on a thing with wheels.
+## It looks like nothing and it's the main job:
 
-They went to the park. It shuts at dusk. Dusk's at 4:40.
+Standing around in a clump looks like wasted time to an adult who's paying a mortgage. I'd say that it's the most important work that a person that age has to do.
 
-They sat on the wall by the library. Somebody'd put some little metal bumps on it. It's so that a skateboard can't. It's also so that a *behind* can't.
+At four the job was learning how to run. At fourteen the job is finding out who you are when your parents aren't in the room and nobody can do that alone in a bedroom. It takes a few other people who are just as lost. Somebody tries being mean and sees what happens to a friend's face. Somebody's kind to the kid with the stutter and discovers that the sky doesn't fall. Somebody says something true on a dark sidewalk for the first time and hears *me too.* A person can't learn that from an app or in the back seat on the way to practice because it only happens in the boring stretches. It takes hundreds of hours of nothing in particular with an adult *sort of* nearby.
 
-There's a coffee place. You've got to buy. It's a table for four and there's six. *You guys are being a little loud.*
+Every generation used to have a spot for it. It was a creek or a stoop or a soda fountain where somebody could sit on one drink for two hours. There'd often be an old man in a chair who pretended not to listen. Owners and officials have taken those places out one after another and given a reason each time such as insurance or complaints or the comfort of customers. A fourteen-year-old's got a dollar and ten cents. In a town where being allowed to exist somewhere depends on spending money then a kid's the first one who's told to go.
 
-There's a gas station and there's a noise out of a box up by the roof. It's a high whine. The grown-ups can't hear it. It's only for if your ears are new. It's like having a mosquito in your head and it's on all day. They invented that. Somebody got a patent.
+Then the same adults read in the news that teenagers are lonelier than ever and spend seven hours a day on a screen. The screen was the only door that nobody locked.
 
-So they were on the curb. They weren't doing anything. They'd got some chips.
+## Whose headlights:
 
-*What are you kids doing here?* said the policeman.
+The police car doesn't mean the same thing on every curb. For white kids by a lake an officer might roll down the window and tell them to pour it out and go home. For Black and brown kids it's more likely to be hands on the wall. In 2011 police in New York City stopped people on the street nearly seven hundred thousand times and most of those stopped were young Black and Latino men and close to nine out of ten had done nothing wrong. Some boys were stopped dozens of times before they finished high school.
 
-There isn't an answer to that. I've thought about it. What'd you say? *Being fourteen.*
+A boy who's been put up against a brick wall in front of a girl that he likes learns something from it. He learns that being outside is dangerous. So he goes home and he stays there and his mother tells people that she's just glad to know where he is. She's right to be glad because she's trying to keep him alive. What nobody writes down is what he gave up. He lost the curb and the *me too.*
 
-## What's it for:
+Many cities have a curfew for anybody under a certain age. Researchers have looked at whether curfews cut crime and mostly they don't. What a curfew does is to make it illegal to be young out of doors and the people who enforce it carry guns.
 
-I wondered about that. How come they'll go out in the cold with no coat and stand around in a clump?
+*Groups of teenagers scare customers away. They break things and get into fights. A shop owner has a right to protect the business.*
 
-It's the most important thing that they've got to do. They're not wasting time! That's the *job.* When you're four then you've got to learn how to walk. When you're fourteen then you've got to go out and find out who you are when your mother's not in the room. You can't do it by yourself. You need about five others who're every bit as stupid. You need a place and it's got to have no grown-up in it and it's got to have one that's *sort of* near.
+Some of them do break things and a person who's been scrubbing paint off of a wall for twenty years is allowed to be fed up. If somebody breaks a window then he ought to help put in the new one. A fight ought to get broken up.
 
-You say something. *Oh my God shut up* they'll say. So then you know. You try being mean. You see somebody's face. You try being kind to the kid with the stutter and nobody dies. You fall in love with the back of somebody's neck. You say the thing that you've never said to anybody and it's dark and there's a streetlight and she says *me too.*
+But I'd look at which kids are breaking windows and which ones aren't. In place after place where somebody opened up a gym at night or let kids hang around a bike shop in exchange for sweeping the damage went down because there was finally something to lose and there were nineteen others who'd be furious. A kid who belongs to a place protects it. A kid who's been chased out of every place in town might put a rock through a window partly to find out whether anybody's in there.
 
-You can't do that in a car on the way to soccer. There's no app for it. It takes about four hundred hours of nothing.
+## The cheapest thing that a town could do:
 
-There've always been places. It was a barn or it was the creek. It was a stoop. There'd be some old man out there with a pipe and he'd act like he didn't see. There was a soda fountain. You could sit on a Coke for two hours.
+A recreation center that closed in a budget cut is usually standing there with the lights off. It needs one trusted adult and a ball and somebody to pay the electric bill until eleven at night. Compare that to the cost of a single squad car.
 
-They took them all out one at a time. *Insurance.* *There were complaints.* They wanted for it to be nice for customers and somebody who's fourteen's got a dollar ten.
+A mall that's half empty could give a corner of itself to teenagers and let them pick the furniture. A library could take the knobs off of the wall because a wrench is cheap. A shop owner could set aside one table and ask the kids to write their own rules for it and I'd bet that the rules would be stricter than his.
 
-And then somebody gets on the TV and he's very worried. *Teens are lonelier than they've ever been. They're spending seven hours a day on a screen. What's* wrong *with them?*
+A parent who's got a basement with a bad couch could put out some snacks and go upstairs and make a little noise before going back down. Other parents would need to know and be comfortable with it and there ought to be an adult that every kid feels all right going to. If somebody in the house isn't safe around children then the basement isn't an option and nobody should be talked into it. A lot of people in their fifties can get choked up over the smell of a friend's basement and I think that's because somebody's mother let them be nobody for a few hundred hours.
 
-It was the only door that you left unlocked!
+And an officer who gets the call could turn off the spotlight. *What kind of chips are those?* is a perfectly good opening. The officer probably had a curb too.
 
-## Who gets the light in the face:
+## If you're fourteen:
 
-It isn't the same for all of them. You'd know that.
+There isn't anything the matter with you for wanting to go stand around. You're supposed to want that. When adults drain a pond and then write articles about why ducks won't swim anymore the ducks shouldn't take it to heart.
 
-There are six of them and they're white and it's out by the lake. *All right you guys. Pour it out. Go on home.* He'd say it out of the window. He did the same thing when he was that age.
-
-There are six of them and they're not. It's *hands.* It's *where I can see them.* It's up against the wall with your cheek on the brick in front of a girl that you like. It's eleven times in one summer. There was a boy in New York and he kept a little list. He'd been stopped twenty-six times before he was eighteen and they'd never found so much as a gum wrapper. He said that you get so that you quit going out.
-
-So he's home. He's in his room. *He's so quiet* says his mother. *I'm just glad I know where he is.*
-
-There are towns with a *curfew.* It doesn't work. They've looked. It doesn't bring down a thing. It only means that there's a law now against being fourteen out of doors.
-
-*They vandalize! They fight! They scared my customers off! What am I supposed to do?*
-
-There's some who do. I know that you've been cleaning something off of that wall since 1996. If there's a fight then break up the fight. If somebody broke a window then he can go and hold the glass while you put it in.
-
-But I looked at what they do when there's a *place.* There's a bike shop and the fellow said that you can sit here if you'll sweep. He's got nineteen of them. Nobody's ever broken a thing. He'd have to hear about it from the other eighteen.
-
-It's never a kid who's got someplace to be who's breaking your window. He's breaking it to see if there's anybody in there.
-
-## Leaving a light on:
-
-You could leave the wall alone. You could take off the bumps. It takes a wrench.
-
-If you've got a garage or a basement with a bad couch then you'd be about the most important house in the county. You put out some of those pizza rolls. You make a noise when you're on your way down the stairs. You'd say *don't mind me I'm only getting the laundry.* You don't ask them a thing. You just go through every so often with a basket. They'll act like you aren't there. They'll remember you for the rest of their lives. *Mrs. Kowalski's basement.* There'll be a man of fifty who gets choked up over a *smell.*
-
-If you've got a store then give them the corner. Put a table. Hang up a sign and let them write it. I've seen that. *DONT BE GROSS. THANK YOU. — MGMT.*
-
-If you're the policeman then roll the window down and turn off the light. You could say *what kind of chips?*
-
-If your town's got a rec center that shut in 2009 then who's got the key? It's a gym and it's sitting there in the dark. You'd need one fellow and a ball and somebody's got to stay till eleven. They did it in the eighties and it was midnight basketball and it *worked* and there was a senator who made fun of it.
-
-And if you're fourteen and you're reading this on your phone in your room with the door shut then it isn't you. You're supposed to want to go out. You're supposed to be dying to. It's like being a duck and they've drained the pond and everybody's writing articles about how ducks don't swim.
-
-I haven't got a curb. I'd sit on it with you. You could text the one with the stutter. *im going to go stand by the thing. u in?* You don't need a reason. Bring the chips.
-
-## The curb:
-
-The light had gone on. It was that white one. It went across them one at a time.
-
-There was Deja and there was Marcus and little Tran. There was the girl who never said anything. They'd all of them quit laughing. Marcus had his hands out in front of him already with the chips in one of them.
-
-It was a lady cop. She'd got out. She was looking at them with her thumbs in her belt. She was about forty and she'd got gray in her braid.
-
-*I got a call* she said. *Somebody says that there's six kids standing around.*
-
-Nobody said a word.
-
-*So what are you doing?*
-
-*Nothing* said Marcus.
-
-She was looking at the six of them. She was looking at the curb. It was right in between the drugstore and where the arcade used to be. There was a sort of a flat place on it. It was all worn down. You wouldn't have noticed it.
-
-*There was a pay phone right there* said the cop. She'd pointed with her chin. *My friends and me used to call up the time lady. For about three hours.*
-
-They were looking at her.
-
-*There was a boy named Hector* she told them. *He could burp the alphabet.* She'd put her hand up on the back of her neck. *I hadn't thought about that. I had my first.* She coughed. *This is where I found out that I was funny.*
-
-The radio was saying something. It wanted to know if she'd cleared it.
-
-She looked at that thing on her shoulder. She looked up at the drugstore. There was somebody in there behind the glass with his arms folded.
-
-She turned the light off. She sat down. She'd got all of that stuff on her belt and it creaked. She sat right down there on the curb in the flat place with her boots out in the street.
-
-*I'm on break* said the policewoman. *What kind of chips are those?*
-
-It was the girl who never said anything. She'd got her hood up. She looked at the bag and she held it out.
-
-*Can you do any of the alphabet?* she said.
+If there's somebody that you'd like to know then a small plain message does the job. *I'm going to go sit by the thing. You want to?* The answer might be no and it'll sting and it usually isn't about you. If going out isn't safe where you live then a phone call with somebody's actual voice in it is a lot closer to a curb than a feed is. Some libraries have a room for teenagers and many don't. If a grown-up asks what you're doing and you've done nothing then it's all right to say *just hanging out* and it's smart to keep your hands where they can see them. I hate that I have to add the second part.
 
 ## Where the facts are from:
 
-- A good many malls in the United States do have a rule about chaperones and there's been a big wave of them since about 2020. The box with the whine's called the Mosquito. Curfews for kids have been studied a good deal and it hasn't shown that they bring down crime. In New York City when the stops were at their highest in 2011 there were close to seven hundred thousand and about nine out of ten didn't turn up anything. I know those things and I didn't look them up. How much midnight basketball did is argued about too. The policewoman and the six on the curb are made up.
+- Malls with rules about unaccompanied minors have been spreading for years and there's been a wave of new ones since about 2020. The device with the whine is called the Mosquito. The stop numbers for New York in 2011 are from the police department's own counts and a judge ruled in 2013 that the way that it was being done broke the Constitution. Reviews of curfew studies haven't found that they lower crime. I know those things and I didn't look them up.

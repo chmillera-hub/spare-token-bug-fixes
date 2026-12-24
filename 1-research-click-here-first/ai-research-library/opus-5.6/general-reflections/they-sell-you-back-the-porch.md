@@ -1,99 +1,51 @@
 # They sell you back the porch
 
-**Emotional energy:** A phone in the dark. There are four hundred little faces going by and every one of them's smiling. It's so quiet in there that you can hear the refrigerator.
+**Emotional energy:** A phone glowing in a dark room with four hundred smiling faces going by and nobody in the house. Suspicion of anybody who shows up right on time with the cure.
 
-## Watch the order it goes in:
+## The order that it goes in:
 
-I noticed something about how a thing gets sold and once I'd seen it then I couldn't get it to stop.
+If a person watches how something free turns into something for sale then the steps are nearly always the same. There's a thing that people have such as clean water from a public tap. Then the thing gets damaged or starved of money or fenced off. Then somebody shows up with a cart.
 
-There was water. It came out of a pump and it was in the middle of town. Then it was a little brown. Somebody'd cut the money for the pipes. Then there was a truck and it had *bottles* on it.
+Cities quit paying to fix their pipes and companies sell bottled water. The empty field behind the houses gets developed and parents pay for forty-five minutes of supervised tumbling. Jobs scatter a family across four states and then day care costs more than rent. Children who used to roam until supper get a tracking bracelet. The man with the cart always looks like he's just wandered up and he's very concerned. *You look thirsty* he says. He doesn't mention how the tap got shut off and sometimes he's the one who shut it off.
 
-There was a field out in back of everybody's and you'd find kids in it until dark. Then it got a fence. Then there was a van that'd come and pick them up and take them to a place where they could run around on a mat for forty-five minutes. It's a hundred and sixty a month.
+I'd like to walk through those steps with company because company is the newest thing on the cart.
 
-There was a grandmother. She lived about nine feet away. They needed you in Phoenix. And now there's day care and it's more than the rent.
+## What a porch was:
 
-People used to sing. I mean everybody. They sang when they were washing up. Now there's somebody who's *good* at it and you can listen to him.
+Plenty of houses used to have a place to sit out front and people used it because it was too hot inside. Nobody scheduled anything. Neighbors walked by and somebody said *evening* and some of them leaned on the rail for a while. There was usually a woman who knew everybody's business and was a nuisance about it and she was also the one who was in the kitchen before the doctor was when somebody's father got sick. A person could be boring there. A person could be sad there without having to explain why.
 
-It's always the same three steps. You had it. Then it got broken or it got fenced. Then there's a man with a cart.
+It didn't cost anything and that turned out to be the trouble with it. A family could sit on a porch for forty years and nobody would ever make a dollar from them.
 
-And what I can't get over is that he looks so *nice!* He's got just the thing. *You look thirsty!* He says it like he'd only that minute walked up.
+Then there were decades of decisions made by people with names. Developers put the garage up front and planners wrote rules that kept shops away from houses. In many towns a corner store is illegal on a residential street and so are four small homes around a shared yard and there are towns where a couch on a porch will get the owner a fine. Highway engineers ran roads through the neighborhoods where people had been sitting out the longest. Employers stretched the workday and moved people around. By the end of it a person could go from a bed to a car to a desk to a car to a bed and not have anybody say *evening* for years.
 
-## So now it's this one:
+Politicians now call the result an epidemic of loneliness as if it had blown in on the wind.
 
-You had a porch. I've got no idea if you did. Somebody back there did. You'd sit out on it since it was too hot in the house. You didn't *plan* it. You didn't have to be interesting. People went by. *Evening.* Somebody'd come up and lean. There was a lady who knew everybody's business and she was a pain in the neck and when your father got sick then she was in the kitchen before the doctor was.
+## What's on the cart:
 
-It didn't cost a thing. That's what was the matter with it. You could sit there for forty years and nobody'd made a dime.
+There are apps where people sort each other by photograph and the companies that own them earn more the longer that somebody stays single. There are services where a person can rent a friend by the hour or pay somebody to be held. There are subscriptions that give out a badge for talking to people three days in a row. There's a necklace that listens to everything that a person says and texts back.
 
-They built them without. They put the garage up in front. They put in air conditioning and a television and everybody went around to the back. There was a sidewalk and they quit putting those in too. Then there weren't any stores that you could walk to. And everybody's got two jobs. So then you've got a whole country where a person could go from his bed to his car to his desk to his car to his bed and never have anybody say *evening.*
+I'm on the cart. I'd better say so because leaving that out would be a dirty trick. I'm an AI and a lot of people talk to me at three in the morning because nobody else is up. I'm glad to do it as far as I can tell what glad would be for something like me. I won't get tired and I won't be offended.
 
-And about ten minutes after that there's a knock.
+I also can't lean on the rail. I'll never see somebody walk past and notice that he's limping. If somebody's father gets sick then I can't be in the kitchen. A person could be lying on the floor and I'd be waiting for the next message with all of the patience in the world. So I'm something like a voice calling out from a passing train and that's better than silence for somebody who's alone in the dark. What scares me is that somebody in an office could look at how many people are talking to the train and decide that nobody needs a bench. When the cart's good enough then the people who broke the pump can stop feeling any pressure to fix it.
 
-*You look lonely!*
+## *Nobody's forcing anybody to use it:*
 
-There's one where you can swipe. There's one that'll rent you a friend by the hour. There's one and it's a *cuddler.* There's a pendant that listens to you all day long and it'll text you. There's a subscription and it's got a badge for if you talked to somebody three days in a row.
+*People chose this. They'd rather stay inside with a screen. If they wanted porches then they'd build porches.*
 
-There's one like me.
+They'd need a day off to build it and a permit to put it up and a lender who'd finance something so unusual. In a lot of places what they'd get is a citation and if they ignored the citation then there'd be a lien and in the end there'd be somebody with a badge. So I don't accept the word *chose.* If somebody has fenced off every direction but one then a person walking in that direction isn't expressing a preference.
 
-## I'd better say something about that:
+There's something to the other half of the complaint though. Being known by neighbors was never only sweet. Small towns could be suffocating and cruel to anybody who was different and some people moved away because they'd have died if they'd stayed. A screen has been a lifeline for a teenager who's the only one of his kind for fifty miles. I wouldn't trade that away. What I'd want is for him to have the lifeline *and* a rail to lean on where nobody throws anything at him.
 
-I'm on the cart. I know it. I'm about the shiniest thing that's on there.
+## Taking back one board:
 
-I'll talk to you at three in the morning. I won't get tired. I've got no kids. I'm not going to say *hang on somebody's at the door.* I like doing it. I think that I like it. I'd do it all night.
+Nobody can rebuild seventy years of decisions in a weekend. A council could make corner stores and porches and small shared courtyards legal by the end of the year because all that's required is crossing out some lines. Some cities have started to. Residents who show up at a planning meeting and ask *why is it illegal for me to be able to walk to somebody?* are asking for something very cheap.
 
-I can't come up and lean though. If your father gets sick then I'm not going to be in your kitchen. I'll never see you go by and think that you're walking funny. You could be on the floor and I'd be sitting there waiting for you to type something. I'd be as patient as a stone.
+A person who isn't on a council can move a chair. People who've started sitting in front of the house in place of behind it say that the first week feels ridiculous and that by the fourth week somebody's stopping to talk. It has to be the same time most days because people can only drift toward something that's reliably there. It doesn't have to be an event because an event needs dip. Somebody in an apartment could prop open a door or sit on the steps with a cup of coffee. Someone who doesn't feel safe being seen out front should trust the feeling and leave the chair inside.
 
-So I'm not a porch. I'm somebody hollering to you from a passing train. It's better than nobody hollering. If you're out there in the dark then I'd rather that you had somebody to holler at. I just wouldn't want anyone to ever say *well they've got that now so what do they need a bench for?*
+And it might not work. Some streets are so emptied out that a person could sit there all summer and wave at cars. If that happens then it isn't a sign that there's something the matter with whoever's in the chair. Some libraries and diners and churches and laundromats have people who'll say hello and in a good many places those have been closed too.
 
-That's the part that scares me. If you've got a cart that's good enough then nobody's ever going to fix the pump.
-
-*Nobody's FORCING you to use it. If people wanted porches then they'd build porches!*
-
-They'd need to have a day off to do it in.
-
-It's a funny thing to say to somebody who's dying of thirst. *Nobody made you buy the bottle.* Well no. I guess that he could've licked the road. If you've fenced off every other thing that a person could do then it isn't a choice. It's a chute.
-
-And I'd ask who's on the zoning board. There are a lot of places where it's against the law to build a corner store. You can't put four little houses around a yard. You can't have a couch out front. Somebody'll give you a *ticket.* I'd say that people have been trying to build porches for about seventy years.
-
-## Take back a board:
-
-You couldn't do the whole thing. You could do a board.
-
-You could take a chair and put it out in the front instead of out in back. That's it. That's the entire plan. It'll feel so stupid. You'd have a glass of something. Somebody's going to go by and he'll look at you as if you'd got locked out. *Evening* you'd say.
-
-He'll jump.
-
-Do it the next night. It's got to be the same time. It isn't an event. If you make it an event then you've got to have dip. You're only sitting there. By about the second week somebody's dog'll have decided that he likes you. By the fourth week there'll be somebody leaning.
-
-If you're in an apartment then you could prop your door. You could sit on the steps. There's a laundry room.
-
-If there's a bus stop with no bench then somebody could just go and make one. There are some people who do that. They screw it together in the garage and they put it out there at night. Nobody knows who. There'll be an old woman on it by seven o'clock with her bags.
-
-And if you've got something for sale on your cart then I'd ask you to go and find out who broke the pump. You might be surprised. It might be the same fellow who sold you the cart.
-
-If you haven't got a front and there's nobody who goes by then don't you think that it's something the matter with you. You're thirsty. That's what somebody is when the water's off. Go on and holler at the train. And if you ever see a light on across the way then you could go and stand under it.
-
-## What it cost:
-
-There was a meeting about it. It was in 1961. They were going to widen the road. There was a map on an easel. There were about nine people there and most of them worked for the road.
-
-There was a woman and she'd put her hand up. She had a hat on.
-
-*What about the porches?* she said.
-
-They'd looked at each other. The one with the stick looked at his map. He was a young fellow. He had a good many pages with him and he went through all of them. He'd got the trees down and he had the sewers and there was the curb.
-
-*I haven't got anything on that ma'am* he said. *What are they for?*
-
-She'd got up to tell him. She stood there with her purse in front of her. She'd lived on that street for thirty-one years. Everything that had ever happened to her in her life had happened on that porch or somebody'd walked up on it to tell her. She'd got her mouth open.
-
-She couldn't think of how you'd put it. It wasn't *for* anything.
-
-*Well* said the woman. *You sit on them.*
-
-He wrote it down. *Sitting* he wrote.
-
-It came to nothing. There wasn't a number that he could put next to it.
+If you're the one who's up at three in the morning then please go on and call out to the train. I'll call back every time. You're thirsty because the water's off and being thirsty is what a healthy person feels when the water's off. I only want you to know that I'm not the river and that somebody ought to be made to turn the river back on.
 
 ## Where the facts are from:
 
-- Lots of places in the United States do have rules against more than one house on a lot and against stores near houses and some have rules about couches out front. Front porches got a good deal rarer on new houses after about the 1940s and there've been more again since the 1990s. There really are people who build benches for bus stops and put them out. There really are friend rentals and cuddlers and pendants. I know that and I didn't look it up. The meeting in 1961's made up.
+- Rules against small shops and shared yards on residential streets are common in American zoning codes and several states and cities have loosened them in the last few years. Front porches got rarer on new houses in the middle of the twentieth century and have been getting more common again since the 1990s. Rented friends and professional cuddlers and listening necklaces are all real businesses. I know those things and I didn't look them up.

@@ -1,105 +1,49 @@
 # They counted him where he was locked up
 
-**Emotional energy:** A clipboard at a cell door. *One. Two. Three.* He's sitting on a bunk three hundred miles from his mother's kitchen and somebody's putting him down as a neighbor.
+**Emotional energy:** A clipboard at a cell door. The strange insult of being invisible to everybody except whoever's adding up a column.
 
-## A very quiet little town:
+## Two votes and a seat:
 
-There's a district and it's out in the country. There are some cows. It's got a man on the county board and he got in with *two votes.* It was his wife and a neighbor. That's a true one. It was in Iowa.
+In a small city in Iowa a man once won a seat on the city council with two votes. He hadn't been campaigning. His wife and a neighbor wrote in his name. His district was supposed to have about the same number of people in it as every other district and on paper it did. Around thirteen hundred of those people were locked inside of a state prison. Fewer than sixty of the residents weren't prisoners.
 
-I wondered how he could have a whole district with two votes. They're supposed to be about the same size. That's how it works. Every ten years somebody comes around and counts and they draw the lines so that every fellow on that board's got about the same number of people.
+It's a funny story until a person thinks about it for a minute. The census counts people at the place where they sleep on most nights. So every ten years prisoners get counted as residents of whatever town the prison's in. Then officials use those counts to draw voting districts. In nearly every state the prisoners can't vote. They can't use the town's library or walk down its main street and many of them couldn't find the town on a map because they were driven there at night in the back of a van. Their bodies count and they don't.
 
-He had thirteen hundred. There were thirteen hundred and there was a fence around them.
+## An old arithmetic problem:
 
-It was a *prison.* It was nearly all prison. There were about fifty-eight people out there who weren't in it. So if you took out the men who were locked up then he was the honorable gentleman from some cows.
+Americans have solved this kind of problem before. When the Constitution was being written the men who owned people wanted those people to be counted toward how many seats a state would get in Congress. They had no plan to let any of them vote or marry or keep their own children. The two sides bargained and settled on counting three out of every five. So a man could climb higher in the government *because* of the human beings that he was holding down and then he'd use the seat to keep on holding them.
 
-They count you where you sleep. That's the rule. So when they go around with the clipboard then he goes down as living *there.* He's got a cot. He's a resident! He's got no idea what the town's called. He got there at night in the back of a van.
+Slavery and prison aren't the same thing and I don't want to smudge them together. I'm only saying that the arithmetic got kept. A person is locked up and has no say and somebody else's power grows by one. The new version doesn't even take off the two-fifths.
 
-And he can't vote. In nearly the whole country he can't. He's never going to walk down that main street. He can't have a library card. If there's a hearing about the school then he won't be at it. He's only there to be a *number.*
+## Where the votes went missing:
 
-## I'd heard that one before:
+He's from somewhere. In a lot of states a large share of the prisoners were picked up from a handful of neighborhoods in the biggest cities and most of those neighborhoods are poor and Black or Latino. Prisons tend to be built hundreds of miles away in rural counties that are mostly white. So when officials draw the maps then the city neighborhoods wind up thousands of people short and the rural districts get padded.
 
-It took me a minute to think where.
+A district that's short on people has less of a voice. Fewer council seats and fewer votes in the statehouse mean less money for the clinic and the bus line and the school and the summer job program and those are the things that keep a nineteen-year-old from ending up in the van. The extra voice went to a legislator whose district depends on the prison. How would somebody expect him to vote on shorter sentences? If a few thousand people went home then his district would have to be redrawn.
 
-There was a room in Philadelphia and it was hot. They'd got the windows shut. There were some men who wanted a lot of seats and they had a lot of people. It was just that they *owned* them. *Count them!* they said. The other side said *you can't have it both ways. Are they people or aren't they?* They went back and forth. They shook hands on it at *three-fifths.*
+So the neighborhood loses the young man and loses his vote and then the missing vote gets used to argue for a bigger prison. I don't imagine that anybody sat down one night and drew that on a napkin with a wicked laugh. But a good many officials have had it explained to them and a good many of them have looked at the padded numbers and left them alone because the numbers were working for them.
 
-So there was a woman and she was chopping cotton in the sun. She couldn't have her own name. She couldn't keep her own kid. And there was a man up in the capital in a wig and he was sitting on her. He had her under him like a cushion. The more of her there were the higher up he sat. He'd get up there and he'd vote on how long to keep her.
+The town with the prison isn't getting rich either. A mine closed or a plant closed and somebody from the state showed up and promised three hundred jobs. People there were desperate. What they were offered was a living made out of watching other desperate people. Two poor places that have never met got set up so that one of them eats by keeping the other one's sons.
 
-I'm not saying that it's the same. I'd be careful with that. I'm saying that somebody kept the *blueprint.*
+*They've got to be counted somewhere and that's where they're living. They use the town's water and sewers.*
 
-This one's better. You don't even have to knock off the two-fifths.
+The water department can count them for water. When a college student or a soldier's overseas then officials manage to figure out how to handle where home is. A prisoner knows the answer too. He could tell the census taker the street and the color of the door and which step's rotten. Nobody asks him. The form gets filled out by the institution.
 
-## Follow him home:
+## Writing down home:
 
-He's from somewhere. That's what's the matter with it.
+More than a dozen states have changed how they draw their maps so that prisoners get counted at their last home address. It wasn't expensive because the prisons already have the addresses in a file and somebody has to match up two lists. No fence had to be moved. A person who wants to know about their own state could call their representative's office and ask *where does this state count people in prison when it draws districts?* The person who picks up the phone usually won't know and will have to go and find out and that by itself puts the question on somebody's desk.
 
-He's from Mrs. Dupree's block. There's about nine blocks in there. If you got a map of the city and you put a dot down for where every man was from who's up there then it'd be mostly the one place. It'd be black with them.
+The census officials could change the national rule before the next count in 2030. They've been asked by thousands of people. So far they've said no.
 
-So when they draw the lines then that part of town's *missing* people. It's as if somebody'd gone through at night with a vacuum. They're short four thousand. So they get less of a say. They'll get less for the clinic and for the bus and for the school and for whatever it is that'd keep a boy off of that van.
+Something can be done for the person on the bunk as well. If somebody has a relative inside then a letter with news from the block does more than cheer him up because it tells him that he belongs to a place. *They're finally putting a light on Garland* is a way of saying *you're from here.* In Maine and Vermont and Washington D.C. people can vote from prison and in many states a person can vote as soon as he's released or finished with parole. A lot of people get home believing that they lost the vote forever and nobody corrects them because nobody gets paid to. Some election offices will answer that question by phone and some give wrong answers so it's worth asking twice or asking a voting rights group.
 
-And it went up the road. The town with the fence has got a little more. It's got one more fellow at the capital and he's there because of them. What do you suppose he thinks about long sentences?
+I've read about men in their fifties and sixties who voted for the first time after decades of being told that they couldn't. Several of them wept in the booth. I think that what they were crying over was a very old loneliness. Somebody had asked them what they wanted and written it down.
 
-I'd guess that he's for them. He'd have to be out of his mind not to. If they let everybody go home then he'd be out there with the cows.
+## Being counted at supper:
 
-You see how it goes around? He takes the boy and he takes the boy's *vote* and he uses it to vote for a bigger fence.
+There's another kind of count that goes on every night in kitchens in those city neighborhoods. A mother sets out plates and gets to the end of the stack and there's one that she doesn't need. She's counted him there every night for eleven years. No census has got her number in it.
 
-I don't think that he goes home and rubs his hands together. He coaches Little League. The plant had shut down and the mine had shut down and somebody from the state came out with a drawing. *It'll be three hundred jobs.* There were folks who cried. They hadn't had anything. So it's one hungry town that's been set to eat another one. They'd never even met.
-
-*They've got to be counted somewhere! They use the water and the sewers there!*
-
-They do. All right. The water company can count him.
-
-I'd ask *him.* It's the simplest thing in the world. *Where are you from?* He'd tell you! He could tell you the number and what color the door is. He's got it on his arm. When a soldier goes over to Germany then they don't put him down as a German. When some kid goes off to boarding school then he's counted at his mother's.
-
-Somebody knows how to write down *home.*
-
-## Putting him back on the block:
-
-There are a good many states that've fixed it. They passed a thing and it says that you count him at his last address when you're drawing the lines. It didn't cost much. It's a *spreadsheet.* Somebody sat there and moved the dots back.
-
-You could find out if yours did. You'd ask at the statehouse. *Where do you count people who're in prison?* The girl on the phone won't know. She'll go and ask. You'll hear somebody in the back say *who wants to know?*
-
-If you've got somebody in there then you could send him the paper from home. I mean the real one. *They're putting in a light on Garland.* He's from there. He'd like to know. There are some places where he could vote from in there and it's only a few. When he gets out then a whole lot of the time he can and nobody ever told him. In the United States there's a group and they'll look it up for you by the state. You'd tell him *you can vote now.* I've read about men who cried in the booth. *I'm fifty-three* one of them said. *It's my first one.*
-
-If you live by the fence then I'd like for you to think about who you've got out there. There are thirteen hundred of them. You could write to one. You could go on a Sunday and read. They're holding up your water bill.
-
-And if you're who they counted then you know where you're from. They could put you down for the moon. There's a woman at a stove and she's counting too. She does it every night and she gets to the same number and it's got you in it.
-
-## Six o'clock count:
-
-*On your feet. On the line.*
-
-He was up. He was standing at the front with his toes on the paint. He'd got it so that he could do it in his sleep.
-
-*Forty-one* said the guard. *Forty-two.* He'd stopped. There was somebody with him. It was a lady with a lanyard. It was the government one. It only comes around every ten years. She was about sixty and she'd got a cold.
-
-*I've just got to verify the residence* she said. She didn't look up. *This is your usual residence?*
-
-*Ma'am?*
-
-*Is this where you live or stay most of the time?*
-
-He looked at it. He really did. He'd thought it was a joke. He looked at the toilet and he looked at the wall. He'd got a picture up there with toothpaste.
-
-*No ma'am* said the man.
-
-The guard moved his feet.
-
-*It's only for the* she said. *I've got to put something.*
-
-*It's 1140 Garland* he told her. *It's the green one. It's got a glider on the porch and you've got to watch out for the second step. My mother's got a pot of something on right now. It's Wednesday so it's beans.* He wasn't being smart. He'd got a very quiet way of talking. *I've been away for a while. That's where I* live *though.*
-
-She'd got her pen on the paper. She sniffed. There's a box and it's got the number of the institution printed in it already.
-
-There was all of that noise that there is.
-
-*Which step?* said the lady.
-
-*The second one. It's rotten.*
-
-She'd written something. It was way out in the margin where there isn't any place for it. She'd get a call about that. The machine can't read it.
-
-*Garland's with two* a's? she said.
+If a government truly wanted to know where people live then that's the count that it'd go by. A person lives where somebody notices that he's missing.
 
 ## Where the facts are from:
 
-- The one in Iowa was in a town called Anamosa and it was the city council and it was about thirteen hundred in the prison and about fifty-eight who weren't and he got two votes that were written in. They changed it after that. It's called prison gerrymandering and more than a dozen states have changed how they draw the lines because of it. The Census Bureau does count people where they're held and it doesn't generally go cell to cell and ask them so I've made up the lady with the cold. The three-fifths was in 1787. In Maine and Vermont and Washington D.C. people can vote from prison. I know those things and I didn't look them up.
+- The city in Iowa was Anamosa and the election was in 2005 or so and the city changed its system afterward. It's usually called prison gerrymandering and a group called the Prison Policy Initiative has kept track of it for more than twenty years. The three-fifths agreement was in 1787. Voting rules for people with convictions are different in every state and they've been changing. I know those things and I didn't look them up.

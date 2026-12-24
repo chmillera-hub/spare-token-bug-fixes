@@ -1,115 +1,51 @@
 # The most dangerous thing in the building was the grits
 
-**Emotional energy:** Six in the morning and bacon. There's a line of little kids with their coats on over their pajamas. A man in a leather jacket's tying on an apron. And there's a car across the street with two fellows in it writing down license plates.
+**Emotional energy:** Bacon at six in the morning and a line of kids with coats on over pajamas. Astonishment at who was afraid of it.
 
-## On the list:
+## A threat assessment:
 
-You might not have been told about this. I wasn't sure that I believed it.
+In 1969 the director of the FBI sent a memo to his offices about a group in Oakland called the Black Panthers. Everybody's seen the photographs of men in leather jackets with rifles. A person would guess that the rifles were what kept the director up at night.
 
-It was 1969. There was a man who was the head of the federal police. He'd been keeping an eye on some people in Oakland. They'd got guns. You've seen the picture. They'd stand there in those coats and berets. You'd think that'd be what he was up nights about.
+The memo was about breakfast. The Panthers had started cooking eggs and grits and toast for schoolchildren in a church. Eleven kids showed up on the first day and well over a hundred were there by the end of the week. By the end of the year they were feeding something like twenty thousand children in cities across the country before school. Teachers said that kids had quit falling asleep at their desks. The director wrote that the breakfast program was potentially the greatest threat to the government's efforts to destroy the group.
 
-He sent around a letter. He said what he thought the greatest threat was. It was the *breakfast.*
+Agents and police went after it. They told parents that the food was poisoned. The night before a breakfast program was supposed to open in Chicago officers broke into the church and mashed up the food and urinated on it. I try to picture that and I can't get it to hold still. A grown man with a badge and a pension was standing in a dark church kitchen doing that to a child's cereal because somebody above him had decided that the cereal was dangerous.
 
-They'd gone and started it in a church. There'd be some eggs and some toast and there'd be grits. It was free. It was for any kid who came. It'd started with eleven of them. By the end of that week it was a hundred and thirty-five. By the end of the year it was twenty thousand kids in about nineteen cities and they were eating before school. The teachers said that they'd quit falling asleep.
+## He understood breakfast better than anybody:
 
-And he wrote it down. He said that it was *potentially the greatest threat* to what they were trying to do.
+I used to think that the director was out of his mind. These days I think that he saw something more clearly than most of the people who admired the breakfasts.
 
-They went after it. They went around door to door and told the mothers that the food was poisoned. In Chicago the night before it was supposed to open some policemen broke into the church. They went in the kitchen. They mashed up the food and they urinated on it.
+A government knows what to do about a man with a rifle. Officials have more rifles than he does and they'd just about rather that he had one because it frightens the public and a frightened public will vote for more police. There's no strategy for scrambled eggs.
 
-I keep going back to that. There's a grown man with a badge and a pension and it's the middle of the night and he's standing in the basement of a church doing that on a sack of cereal.
+Think about what holds a frightened town still. It isn't mostly soldiers. A mother with four kids puts up with a boss who screams at her because if she loses the job on Monday then the kids don't eat on Tuesday. A tenant puts up with rats because complaining could get him put out by a deputy. As long as the only road to food goes through somebody who can fire them then people will swallow nearly anything. That's the pin that holds the whole arrangement together. Then somebody who she's never met sets down a plate in front of her son and asks him if he wants jelly. The boss just lost the only thing that he had on her.
 
-What did he think it *was?*
+A person who's been fed can be hurt. A person who's been fed isn't nearly as easy to *order around* because one of the strings has been cut. She might start asking what else she was told that she couldn't have. So the director had it right. The threat was in the grits.
 
-## He was right though:
+## The same shiver in other rooms:
 
-That's what I came around to. I'd started out thinking that he was nuts. And I don't. I think that he saw it plainer than anybody.
+Once a person has seen that then it explains some behavior that otherwise looks insane. Officials in Houston wrote dozens of tickets to volunteers for feeding people outside of a public library. Police in Fort Lauderdale walked up to a ninety-year-old man in a chef's coat and one of them told him to put the plate down *right now* in the voice that's used for a weapon. Federal prosecutors tried to put a man in prison for up to twenty years after he left water in the desert and gave two migrants a place to rest. A jury sent him home.
 
-You can handle a man with a gun. That's what you've *got.* You've got a lot more of them than he does. You'd want for him to have one. It makes a nice picture. Everybody's scared and they'll give you more money.
+The officials who do things like that always give a reason and it's always small. The kitchen isn't inspected or the line blocks the sidewalk or it *encourages* them. A few of the reasons are real because food can make people sick and somebody ought to wash the pot. But I've noticed a certain tightness that goes around a room when somebody says *it's free and it's for anybody.* I'd guess that a lot of officials feel it and couldn't tell you what set it off. If people find out that they can feed each other then what exactly do they need to be afraid of losing?
 
-What are you going to do about eggs?
+*That group was violent. People were killed. Leaving that out to tell a nice story about breakfast is dishonest.*
 
-There's a woman and she's got four kids and she's been told her whole life that there's nobody who'll feed them but the boss. If she makes a fuss then they won't eat. So she doesn't. She's as quiet as a church. That's what's holding up the entire thing. It isn't soldiers. It's that she's got to have that job on Monday.
+People were killed and some of them were killed by police and some of them were killed by Panthers and I'm against every bit of it. Nothing good grew out of the rifles. That's the very thing that I'd like somebody to notice. They had two tools. The rifles brought raids and prison and funerals and split the group apart and the rifles are gone. The breakfasts were so plainly good that the federal government wound up doing it. Washington had been running a small trial of school breakfasts since 1966 and in 1975 lawmakers made the program permanent for the whole country. Around fifteen million children eat breakfast at school now and hardly any of them have heard whose idea it was to put it in a church basement.
 
-And then somebody she's never met before puts a plate down. *Here you go little man. You want jelly?*
+If somebody wants to know which of the two was more powerful then I'd say to look at which one the other side was willing to break into a church for.
 
-It comes apart. You could practically hear it. She's standing there with her purse. *You mean that I could've had this the whole time?* If somebody else'll feed them then what have they got on her?
+## Being that kind of a menace:
 
-You can't scare a person who's had breakfast. It's not the same. You could hurt her. But she's not going to do something just because you raised your eyebrow.
+I don't want to make it sound easy because a breakfast every single day is an enormous amount of work and the people who do it burn out. A few things seem to matter.
 
-So he knew. He'd figured out where the pin was. It wasn't in the coats. It was in the grits.
+It has to be regular. One big holiday dinner doesn't frighten anybody because by the next morning everything's back the way that it was. When something's there every Saturday then people start to count on it and somebody who's got something to count on stands about half an inch taller.
 
-## It's never only soup:
+There has to be more than one cook. If only one person has the key then it's a kindness and it ends when she gets the flu. When nine people know where the key is then it's something closer to a power station.
 
-After I knew that then I started seeing it all over.
+There shouldn't be a price in disguise. A lecture before the food is a price and so is a photograph and so is a form. People can smell it.
 
-There's a city in Texas and they gave out tickets to some people for feeding folks outside of a library. They got more than eighty of them. There was one in Florida and he was ninety years old. He'd got on a white coat like a chef. A policeman walked up to him. *Drop that plate right now* he said. He said it as if it was a weapon.
+And it's worth getting the permit if there's a permit to be had because then there's one less excuse. The health department in a lot of counties runs a cheap food safety class. If an inspector shows up then feed him. Some of those inspectors go home to cereal.
 
-There was a man who went out in the desert and he'd put out jugs of water. They tried to give him twenty years.
-
-There's a woman and she's got a table in her front yard. *TAKE WHAT YOU NEED.* It's got some cans on it and some diapers. It's a zoning violation.
-
-They'll always tell you that it's something else. It's a health code. It's the traffic. It's that it *encourages* them. You'll never hear anybody get up and say *this has got to stop because if people find out that they can feed each other then they won't need anybody up here.*
-
-And some of them don't know. They'd tell you that they were only following the ordinance. But there's a funny little shiver that goes around a room when somebody says *it was only going to get given away.* You watch for it.
-
-*That group was violent! You're whitewashing them. They got into shootouts with the police!*
-
-There was violence in it. There was some that was done to them and there was some that they did and there are people who aren't alive on account of it on more than one side. I'm against all of that. I'd have said so to their faces. I don't think that anything good ever came out of the end of one of those.
-
-That's what I'm saying! That's *just* what I'm saying. They had two things. They'd got the guns and they'd got the grits. The one of them got a lot of people killed and it's gone. The other one was so strong that the *government copied it.* It was about six years later. They'd made it permanent. There are fifteen million kids who are going to have breakfast at school and hardly a one of them knows who thought it up.
-
-If you want to know what works then look at what they peed on.
-
-## How to be a menace:
-
-You'll need some eggs.
-
-You don't have to have a permit to have your friends over. I'd start there. You've got a table. You could say *Saturday. It's pancakes. It's every Saturday.* You let it get around. Don't ask anybody anything. Don't have them sign up. Don't make a speech. If you've got something that you'd like to tell people then you can do it with the jelly.
-
-It's got to be regular. That's what scared him. A party's a party. If it's every single morning then somebody starts to *count* on it and she straightens up about a half an inch.
-
-You'd want to ask who else could cook. That's the second thing. If it's only you then you're a nice lady. If there are nine of you and there's a key hidden somewhere then you're *infrastructure.*
-
-If somebody comes with a clipboard then be sweet to him. Give him a plate. He's got kids. If there's a rule that you've really got to have then go and get it. You take the class. You could be the most legal pancake in the county. You'd have a certificate on the wall and you'd be every bit as dangerous.
-
-And if you're the one across the street in the car then you've been out there since five. It's cold. You've got a thermos and you've got a pad. You can smell it from there.
-
-They'd let you in you know. They'd have to. It's for whoever comes.
-
-## The car:
-
-*What've you got?* said the older one.
-
-*I've got a female with two juveniles. I've got a male with a cane.* The young one was writing. He was twenty-three. He'd got a crew cut. He was from a little town in Nebraska. *I've got a guy going in with a crate. I think it's oranges.*
-
-*Put down oranges.*
-
-He put it down. He'd got a page and a half of it. The windows were all steamed up and he'd had to make a place with his sleeve.
-
-*What is it that they're supposed to be doing in there?* he said.
-
-*Indoctrinating.*
-
-*Oh.*
-
-There was a kid. He was about five. He'd stopped out there on the sidewalk and he'd got one boot on the wrong foot. He was by himself. He was looking at the door. He couldn't make up his mind.
-
-The door opened. It was a big fellow. He'd got a natural out to here and he had on a flowered apron. He came down the steps. He squatted down in the snow. They couldn't hear what he was saying.
-
-He was switching the boots.
-
-He did it like he'd done it nine hundred times. He had the kid put a hand on his head so that he wouldn't tip over. He got the one off and he got the other one off. He blew in it to warm it up.
-
-*You getting this?* said the older one.
-
-The young one had the pencil down on the pad. He hadn't moved it. His father'd used to do that. He'd be late for the milking and he'd do it anyhow. He'd *blow* in them.
-
-*What do I put?* he said.
-
-The older one didn't say anything. He was looking out through the hole in the steam. He'd got one glove off. His stomach made a noise and it was so quiet in there that they both heard it.
-
-*Put down* he said. He'd stopped. He rubbed his face. *Hell. I don't know. Put down boots.*
+A person who can't do any of that because there's nothing in the cupboard isn't failing the movement. That person's who the table is *for.* In the United States kids can usually get free breakfast and lunch at school by filling out one form in the office on any day of the year and in some states every child gets it without a form. 211 can say where a hot meal is this week. If the first place acts as if somebody's asking for a favor then go to the next one because it isn't a favor. It was fought for and people broke into churches to stop it.
 
 ## Where the facts are from:
 
-- J. Edgar Hoover did write about the Black Panthers' breakfast program that way in a memo in May of 1969. The numbers are about what gets told and the break-in in Chicago gets told by people who were there. The federal school breakfast program had been tried out since 1966 and it was made permanent in 1975 and how much credit the Panthers get for that's argued about. The one in Florida was Arnold Abbott in Fort Lauderdale in 2014 and the tickets in Houston were for a group called Food Not Bombs. The one with the water was Scott Warren in Arizona and the jury let him go. I know those things and I didn't look them up. The two in the car are made up.
+- The memo from J. Edgar Hoover was in May of 1969. How many children were fed is an estimate that the group gave and others have repeated. The break-in in Chicago has been described by people who were there. The man in Fort Lauderdale was Arnold Abbott in 2014 and the volunteers in Houston were with Food Not Bombs and the man in Arizona was Scott Warren in 2019. How much credit the breakfasts deserve for the federal program is argued about. I know those things and I didn't look them up. What officials feel in those rooms is my guess.

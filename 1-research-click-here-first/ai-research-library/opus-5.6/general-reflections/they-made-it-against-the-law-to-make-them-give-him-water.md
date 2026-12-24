@@ -1,107 +1,57 @@
 # They made it against the law to make them give him water
 
-**Emotional energy:** Tar. It's soft enough to take a footprint. There's a roaring in his ears and he's quit sweating and that ought to scare somebody.
+**Emotional energy:** Tar soft enough to hold a footprint and a roaring in the ears. A feeling of having to read something three times because it can't possibly say that.
 
-## Ten minutes:
+## The rule was a cup of water:
 
-I'd like to tell you what the rule said. It's short.
+The cities of Austin and Dallas each had a rule for construction sites. For every four hours of work a worker got a ten minute break to sit in the shade and drink some water. That's the whole rule. The cities passed it because people had been dying of heat.
 
-If you were putting up a building in Dallas or in Austin then every four hours you got ten minutes. You could sit down in the shade. You could have some water.
+In June of 2023 the governor of Texas signed a law that took away the power of cities to have rules like that. The law was written so broadly that opponents called it a death star. That summer was one of the hottest that the state has ever recorded. What does the state require in place of the ten minutes? Nothing. Texas doesn't have a statewide rule that says that a worker gets water or rest in the heat. Lawmakers in Florida passed something similar the next spring.
 
-That's it. That was the entire thing. It'd been in there for about ten years. It got put in because of how many of them were dying. It'd be some fellow who was twenty-two and it was his third day. The first week's the worst because your blood hasn't learned how yet. He'd say that he was dizzy. *Walk it off* somebody told him. He'd get kind of mean and he'd start to talk about his mother. They'd find him sitting against a wall with his hat in his lap. He was 110 on the inside.
+So nobody in the statehouse voted to say that a man on a roof *can't* have a drink. A vote like that would've been on the front page. What they voted for was that nobody's allowed to *make* the boss give him one. I think that people should read that slowly because the cruelty has been folded inside of a sentence about local control.
 
-You could cook an egg at that. It's his *brain.*
+## How heat kills:
 
-It's about the easiest way to not die that there is. You don't need a machine. It's a *bucket.* It's a cup and some shade and somebody who says *go sit down Miguel.*
+Heat goes after the mind before anything else and that's why the rule existed. A person who's overheating gets confused and irritable and then may start to feel oddly fine. He may tell his crew that he's all right because the part of him that would know better is the part that's cooking. When the core of a body gets past about 104 degrees then organs start to fail. Workers have been found sitting against a wall with their hats in their laps.
 
-And in the summer of 2023 there was a new law. The governor signed it. It was the hottest summer that they'd ever had down there. It said that a city can't have any rules like that one. It'd got to be the same all over the state.
+New workers die the most. A body needs a week or two to learn to handle heat because blood volume and sweating have to adjust. Something like half or more of the workers who die of heat outdoors die in their first few days on the job. So the one who's most likely to be killed is the one who's least likely to know anybody's name and who's most afraid of looking weak.
 
-And what's it say for the state?
+It's one of the easiest deaths in the world to prevent since all that it takes is a bucket and some shade and a person who's paying attention. No invention is needed. The cost to a builder was ten minutes twice a day.
 
-It doesn't say anything.
+## *He can take a break whenever he wants:*
 
-## So let me get this right:
+*Workers aren't children and good employers already give breaks. A patchwork of rules in every town just makes it tougher to build houses.*
 
-There were some people in a building with very good air conditioning. It was about sixty-eight in there. They'd got a pitcher on every desk. It had *ice* in it. You could hear it clink when somebody banged the gavel.
+A lot of employers do bring a cooler and would be ashamed not to. The rule was never for them. As for the worker being free to stop whenever he'd like to I'd ask people to picture who's on that roof. He's probably paid by the job or by the square so that every minute in the shade is money out of his own pocket. He may not have papers. He knows that there'll be ten men in the hardware store parking lot at six the next morning. If he's the only one who climbs down then he's the soft one and the soft one doesn't get called back.
 
-They took up the matter of if a man's allowed to have a drink of water. They didn't vote that he *couldn't.* That'd look awful. They voted that nobody was allowed to make a rule that he could.
+What a rule does is to let the clock say it. When the clock says that it's time then everybody gets down the ladder together and nobody had to be the one who asked. Lawmakers who took away the clock and then said that each man's free to speak up for himself know what it's like to need a job. Some of them only pretend not to.
 
-You've got to read it twice. It's so smooth. It's like a knife that's got a cork on the end.
+And the ten minutes didn't make houses expensive. A person looking at the price of a new house in Dallas can look all day for the cup of water in it.
 
-*It's to cut down on red tape* they said. *There's a patchwork.* A fellow might build something in one town and it'd be ten minutes and then he'd go down the road and it'd be some other thing. It was confusing for business.
+## Who had the pitcher:
 
-It's a cup.
+The part that I can't stop seeing is the room where they voted. Legislative chambers in that part of the country are kept chilly. Pages walk up and down the aisles and refill the glasses. Lawmakers reached for ice water while they were deciding about the ten minutes and I'd bet that not one in ten of them noticed the glass in his own hand.
 
-There was another state that saw that and thought it looked good. They did it the next spring.
+I'd like to be able to say that they didn't realize. People with that much power over whether other people live through August don't get that excuse. Workers and widows had testified. The numbers were in front of them. What was behind the vote was a list of business groups who'd asked for it.
 
-## Who's on the roof:
+And look at how the pieces fit together. If a worker falls then he may have no insurance and Texas is the only state where private employers can opt out of workers' compensation altogether. The family could lose the income and the home and then a deputy with a gun will put them out of the house while they're planning the funeral. Federal inspectors might fine the company a few thousand dollars a year or two later. It would take the inspectors more than a century to visit every workplace once.
 
-He puts the roof on *your* house. I'd like to start with that. You're lying there at night and it's raining and it's going *pat pat pat.* He's in there. He carried up every one of those. They weigh about eighty pounds a bundle.
+The roof that he was putting on will keep somebody dry for twenty-five years.
 
-He gets paid by the square. So if he sits down then it's costing him. He's got his cousin's boy up there with him. He hasn't got any papers or he's got some and they're not very good. He knows what happens to who says *I need to stop.* There'll be a new fellow in the parking lot at the hardware store by six tomorrow.
+## Water that nobody can outlaw:
 
-So the *you're free to take a break whenever you like* that they'll tell you about isn't worth a thing. He's free to like you're free to get out of a car that's going sixty.
+The lawmakers passed a law about cities. They haven't passed one about customers or neighbors or the men themselves.
 
-That's what a rule's *for.* It isn't since everybody's bad. A good many of those bosses are decent. They'd bring the cooler anyhow. The rule's so that Miguel doesn't have to be the one who says it. The clock says it. *That's ten.* Everybody goes down the ladder at the same time and there's nobody who's the soft one.
+Anybody who's paying for a roof can put it in the contract before signing. *Water and shade and ten minutes every hour when it's over ninety-five degrees.* It might add a day to the job and starting at sunrise gets most of the day back. A person who can afford a new roof can usually afford the extra day.
 
-They took out the clock.
+A neighbor with a hose and some ice could carry a cooler out to the curb where the crew can see it. Some crews will look at the boss first and so it helps to smile at the boss too and offer him the first one. If somebody doesn't feel safe walking up to a stranger's job site then setting it down on the sidewalk is enough.
 
-*Workers are smart enough to know when to take a break. Employers aren't going to let people die. It's bad for business!*
+If somebody has quit sweating or can't say what day it is or has gone down then that's an emergency and it's 911. Cooling him fast is what saves him and people shouldn't wait for the ambulance to start. Take off the extra clothes and get him into the coldest water that's around such as a kiddie pool or a tarp full of ice or a running hose. Doctors say to cool first and transport second.
 
-I'd like for that to be so.
+If you're on the crew then pick one person and agree to watch each other and ask *what day is it?* every hour because neither of you can trust your own answer. Ask for lighter work in the first week if there's any way to get it. In the United States you can report a dangerous site to federal safety inspectors at 1-800-321-6742 in Spanish or English without giving your name and being undocumented doesn't take away the right to call. They're short-handed and may not get there in time. The Workers Defense Project in Texas and groups like it in some other states will help somebody figure out what to do next. A lot of towns don't have one.
 
-He died and they got a new one. The business was fine. There'd be a fine from the government people and it'd be about nine thousand dollars. They'd fight it and it'd be four. It takes them about two years to get out there. There aren't very many of them. If they went to every place in that state one time then it'd take them more than a hundred years.
-
-And here's how it goes with being smart about it. It gets your *head* first. That's what's so mean about it. You're the last one who'd know. You feel fine. You feel kind of floaty. It's always got to be somebody else who looks up and says *hey. Look at me. What day is it?*
-
-He can't save himself. It's in the *biology.* Somebody's got to be looking at him.
-
-## Bringing a bucket:
-
-They passed a law about cities. They haven't passed one about you.
-
-If there are some fellows on your neighbor's roof then you've got a hose and you've got ice. You could take it out there. I mean in the *front.* You'd put a cooler down on the tailgate and holler up. *AGUA!* They'll look at the boss. You look at the boss too. You smile at him. *It's a hundred and eight. I'd hate to have to call somebody.* Set up an umbrella.
-
-If you're having a roof put on then it's *your* job. You could say it before you sign. *I want for there to be water and shade and ten minutes an hour when it's over ninety-five and I want it in writing.* It'll take a day longer. You could start them at five in the morning. You could do it in October.
-
-If he's quit sweating or he's mixed up or he's fallen down then it's 911 and you don't wait. You get him in the shade and get his shirt off. You put him in the coldest water that you can find *right now.* It could be a kiddie pool or it could be a tarp with ice in it or it's a hose. You cool him off first and you let them take him after. That's what keeps him alive. Every minute counts and don't let anybody tell you that he just needs to lie down.
-
-If you've got the crew then let the new one go easy for a week. Give him about a fifth of it the first day. It's a real thing. It's how long that it takes for his body to learn. You could be the clock.
-
-And if it's you up there then get you a buddy. You say to each other what day it is. It's nobody's law but the two of yours. If your boss won't let you drink then there's a number in the United States and it's 1-800-321-6742 and they've got it in Spanish and you don't have to give your name.
-
-If you were at the desk with the pitcher then I'd only like for you to look at it. It's right there by your hand. You poured it yourself this morning and you never even thought.
-
-## The gavel:
-
-She was a page. She was eighteen. She'd got a blazer on and it had a little gold star. Her job was to keep the water full.
-
-It was House Bill something. They'd been at it since two. She'd gone up one side and she was on her way down the other. There were a hundred and fifty of them. She'd got a towel over her arm.
-
-*It's a simple matter of regulatory consistency* somebody was saying at the front.
-
-She'd stopped at one of the desks. He was a big man with a pin. He'd held his glass out to the side without looking up. He was reading something on his phone. He'd done that about four times. He just held it out there in the air and it'd get full.
-
-She'd got the pitcher tipped.
-
-Her dad did drywall. He'd got one shoulder lower than the other. He'd get home and he'd sit out on the back step for an hour before he could talk. She'd used to bring him one. She'd been about six. It'd be a big jelly jar and she'd carry it in both hands and she'd be so careful. He'd drink it all down at one time with his eyes shut. He'd put the cold glass up against his neck.
-
-*Gracias mi reina* he'd say.
-
-*All those in favor* said the man up front.
-
-The glass was out there. It was shaking a little. His arm was getting tired.
-
-She stood the pitcher up.
-
-He waited. He gave it a sort of a wiggle. After a while he looked around. It was the first time all day that he'd seen her. He'd got pale blue eyes. He looked at her and he looked at his glass.
-
-*Miss?* he said. *Could I get some water?*
-
-It was dead quiet. A good many of them had turned around.
-
-*I don't know sir* said the girl. *Is there a rule?*
+And at the next hearing a widow or a roofer or a teenager could stand up at the microphone and ask for one small thing before the committee starts. *Could somebody please take the pitchers away until this is over?*
 
 ## Where the facts are from:
 
-- The rule was in Austin from 2010 and in Dallas from 2015 and the Texas law was signed in June of 2023 and it's been in the courts. Florida passed one in 2024 that kept its cities and counties from doing it. The government in Washington's been working on a rule for the whole country and I don't know where it's got to. A federal inspector for every workplace once would take well over a hundred years by a count that unions do every year. Putting somebody with heat stroke in cold water right away's what doctors say to do. A fifth of the work on the first day's what the safety people call the rule of twenty percent. I know those things and I didn't look them up. The girl with the pitcher's made up.
+- The Austin rule was from 2010 and the Dallas one was from 2015. The Texas law is House Bill 2127 and it's been fought over in court since. Florida's was signed in April of 2024. The federal government has been working on a national heat rule and I don't know where it's gotten to. The share of heat deaths in the first days on the job comes from federal safety researchers. I know those things and I didn't look them up. What the lawmakers noticed about their own glasses is my guess.

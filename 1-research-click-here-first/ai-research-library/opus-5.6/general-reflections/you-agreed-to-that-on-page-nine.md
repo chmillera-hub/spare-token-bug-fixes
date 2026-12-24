@@ -1,113 +1,59 @@
 # You agreed to that on page nine
 
-**Emotional energy:** A little gray box on a screen. *I have read and agree.* Nobody's read it. You're holding a kid with a fever and you're only trying to get to the cartoon.
+**Emotional energy:** A little gray box that says *I agree* and a child who only wants the cartoon. Much later there's a cold prickle on the neck because somebody kept the click.
 
-## Click:
+## The free month:
 
-You've done it. You did it this week. There's a thing and you want it and there's a box in front of it. *I AGREE.* It's got a little blue line under it that says *Terms.* If you press on that then it's nineteen thousand words. It's longer than *Hamlet.* Somebody worked it out. If you read every one of them that you clicked on in a year then it'd take you seventy-six days.
+A doctor died of an allergic reaction after eating at a restaurant in a shopping area owned by a very large entertainment company. She and her husband had told the staff about her allergies over and over. Her husband sued. In 2024 the company's lawyers told the court that he had no right to be there because he'd agreed never to sue them. They said that he'd agreed when he signed up for a free trial of the company's streaming service several years before.
 
-So you go *click.*
+The clause was there. It was deep in the terms that nobody reads. It said that any dispute with the company would be settled in private by an arbitrator. The lawyers' position was that a man who'd once clicked a button to watch some movies had given up his day in court over his wife's death.
 
-And there was a woman in New York and she'd died. She was a doctor. She was allergic to nuts and to milk. She'd told them at the restaurant about nine times. It was at a place that had to do with a theme park. She was dead inside of an hour. Her husband went to court about it.
+When people heard about it they were so disgusted that the company dropped the argument. An executive said that the situation called for a sensitive approach. Nobody from the company said that the clause was wrong and the clause didn't come out of the contract. So as far as anybody can tell the company thinks that it could have.
 
-And the company sent somebody. He'd got a good suit on. He stood up in front of a judge. He said that this gentleman couldn't sue them. He'd *agreed* not to.
+## What replaced the courtroom:
 
-*When?* said the husband.
+A courthouse is an ordinary building with a flag in it. It's got plenty of faults and rich people have always done better there. But the doors are open and a clerk writes down every word and twelve people from the area who don't work for either side get to listen and decide. A washerwoman could make a railroad's lawyers answer a question out loud.
 
-It was five years before. He'd signed up for a free month of the *movies.*
+Arbitration takes place in an office. The person who decides isn't a judge and usually gets paid by the company. The company goes back to the same arbitration firms with hundreds of cases and the customer shows up once so it doesn't take a genius to see whose business the firm would like to keep. There's no jury. There's hardly ever an appeal. In most cases people can't join together and so if a company takes nine dollars from four million customers then each one would have to go alone over nine dollars and nobody does.
 
-It was in there! It was on page nine or so. If you watch the mouse then you can't ever take them in front of a judge about anything. It's got to go to a private fellow in a room. It's not just for the movies. It was for if they *killed your wife.*
+And it's secret. If an arbitrator hears that a stroller takes off fingers or that a manager has been grabbing teenagers for years then the next customer and the next teenager won't find out. I'd say that's worth more to a company than winning.
 
-People got wind of that and there was such a yell that they took it back. They said that they were waiving it. They were being *sensitive.*
+These clauses are in phone contracts and bank accounts and nursing home paperwork. By one count more than half of the private workers in the United States without a union have signed one and a lot of them have no idea. Congress had to pass a law in 2022 just to let people who've been sexually harassed at work go to court anyhow.
 
-They didn't say that they'd been wrong. They'd only picked a bad week.
+## Was it ever a yes?
 
-## The private fellow:
+Everybody defending these clauses leans on one word and the word is *agreed.* So I'd like to look at whether it was a yes.
 
-It's called arbitration. It's a big dull word and that's on purpose.
+People have thought a lot in recent years about what makes a yes real between two human beings. A yes only counts if the person knows what's being asked. It only counts if saying no is possible and safe. It doesn't count if something was hidden or if the person was asleep or if a door was locked. Hold the click up to that. Everybody involved knows that the customer hasn't read the terms. The lawyers know and the judges know. Two researchers once worked out that reading every privacy policy that an ordinary person runs into in a year would take about seventy-six workdays. The clause isn't announced because an announcement would make people stop. And there's no real way to say no because every bank and phone company and landlord portal has got one so that a person who refused them all would have to live without money or a phone or a roof.
 
-There used to be a room. It'd be in every town. It's got a flag. It had a judge that you'd voted for or at least that somebody had. There was a lady who typed. There'd be twelve people from around there who didn't know either one of you. If you were a washerwoman and he was a railroad then he'd got to walk in there anyhow and sit down at the other table. The doors were open. Anybody could walk in off the street and hear what he did.
+If a man got a woman's yes that way then nobody would call it a yes. There's a name for what he did.
 
-It wasn't ever fair. But it was a *room.*
+So the company doesn't really have an agreement. The company built a machine that gets people to make the *sound* of agreeing while they're thinking about something else. If they truly believed that people agreed to it then they'd put it at the top of the page in large letters. *If this company hurts you then you can't tell a jury.* Companies employ thousands of people whose whole talent is getting customers to notice a sandwich. The clause is on page nine because they know what the answer would be on page one.
 
-They've got a different one now. It's an office. It's got a ficus. The fellow in it isn't a judge. He's paid for. Who by? It's the *company.* He's had them in there four hundred times. He's had you once. If he found for you too much then they'd go and get another one.
+An online game store in England once added a line on April Fools' Day that gave the store the customer's immortal soul. About seven and a half thousand people agreed to it in a single day.
 
-You can't bring anybody. If it's four million of you and they took nine dollars off of each one then you can't all go in together. You've each got to go by yourself for your nine dollars. So nobody goes.
+*Nobody made anybody click it. Adults are responsible for what they sign and arbitration is faster and cheaper than court.*
 
-And you can't *tell.* That's the part. There's no lady typing. If it turns out that they knew that the stroller took fingers off then it stays in there with the ficus.
+Sometimes it is faster. If it were better for customers then companies could offer it as a choice after something goes wrong and let the customer pick. They don't do that and I think that settles which side it's better for. I'm all for reading what you sign and I'd never talk somebody out of it. I'd only notice that the person giving that advice has usually got nineteen thousand unread words of his own sitting in his phone.
 
-They've got it in about everything. It's in your phone. It's in your job. It's more than half of the people in this country who've got a boss. It's in the nursing home. *Sign here so that Mom can get settled.* There was a girl who'd been grabbed by her manager for two years. She went to say so. *You'll find that you waived that* they told her. It was in with the tax form and where to park.
+## Force with a login screen:
 
-They had to go and pass a law to get that one out. It was 2022.
+It might seem like a stretch to call this violence because nobody gets shoved. Follow it down. The reason that the clause works is that a court will enforce it. A judge will dismiss the widower's case and if he won't leave the courtroom then a bailiff with a gun will walk him out. Armed power that's supposed to protect him has been signed over to whoever wrote page nine. And what's on the other end of that private room can be a death that nobody has to answer for or a nursing home resident with bedsores down to the bone whose daughter signed a stack of papers at the front desk while her mother was crying in a wheelchair.
 
-## It's not a yes:
+What a person loses there is bigger than money. A lot of people who've lost somebody say that what they want most is for somebody in charge to have to sit in a public room and listen. That's a deep human need because grief needs a witness. The clause sells off the witness.
 
-I want to look at that click since everybody's got a lot to say about it. *You agreed!*
+## Getting back into the room:
 
-I know something about yes. A lot of people have written about it lately. It's got to be that you know what it is. It's got to be that you could say no. If somebody got you to say yes when you were asleep then it isn't one. If he'd hidden something in it then it isn't. If you'd got to say it or you can't have a phone or a job or a bed for your mother then I don't know what you'd call that. You'd call it something if it was a man in a car.
+Some contracts let a person opt out of the arbitration clause within thirty or sixty days of signing. The instructions are usually near the end of the clause itself. It takes a short letter or email with a name and an account number that says *I reject the arbitration provision.* Hardly anybody does it because hardly anybody's been told. New bank cards and phone plans are good ones to check first.
 
-Everybody *knows* that nobody read it. He knows. The judge knows. The fellow who wrote it has never read anybody else's. It'd be the easiest thing in the world to put it in big letters at the top. *IF THIS COMPANY HURTS YOU THEN YOU CAN'T TELL ANYBODY. OK?* They've got nine hundred people whose whole job's to get you to notice a sandwich.
+At a nursing home in the United States that takes Medicare or Medicaid nobody's allowed to make signing an arbitration agreement a condition of getting in. So a person can ask *which one of these is the arbitration agreement?* and hand it back unsigned. If the admissions worker says that everybody signs it then the answer can be *I'd like to leave that one out* and it can be said as many times as it takes.
 
-They'd put it on page nine because you'd have said *no.*
+If something's already happened then please don't assume that the clause is the last word. Judges have thrown some of them out and there are exceptions and a consumer lawyer will often talk for free the first time. In a small town the state attorney general's consumer office might be the only one who picks up.
 
-So it's not that they've got your yes. It's that they know they haven't. They built a whole machine so that you'd make the noise.
+Lawmakers could fix nearly all of it by saying that nobody can sign away a day in court over something that hasn't happened yet. A version of that has passed the House of Representatives more than once. Anybody who's called for jury duty and can afford to go is keeping the lights on in the only room that's left.
 
-There was a store and they did it for a joke one April. They put in a line that said you were giving them your immortal soul. There was a box that you could check to keep it. Seven thousand five hundred people sold it that day.
-
-I'd say they've been trying to give it back.
-
-*Nobody's forcing you to use the product! Read what you sign!*
-
-I'd read it if I was you! I'd be all in favor.
-
-You'd need seventy-six days. You'd get to the other side of that with a beard and you'd have found out that you can't buy a toaster. They've *all* got it. You could go and live in a tree. The tree's got a sign on it.
-
-## Getting back in the room:
-
-There's a trick on some of them. You've got about thirty days after you click to say *I opt out.* It's in there. It's down by the bottom. You send them an email with your name and it says *I reject the arbitration provision.* That's all. It takes four minutes. Hardly anybody knows that. Do the bank first and do the phone.
-
-If somebody hands you a stack at a nursing home then you go slow. Ask her *which one of these is the arbitration one?* She'll look sort of surprised. In the United States they're not allowed to make you sign that to let your mother in. You can take it out of the pile. You can cross it off and put your initials.
-
-If it's a new job then you could ask. They might say that you've got to. You'd know at least.
-
-Sometimes a whole lot of people have all gone and filed for the ficus at the same time. It was drivers mostly. It was *five thousand* of them on the one day. The company's got to pay the fee on each one and it's a couple of thousand dollars. All of a sudden they were so worried! They wanted to go back to the courthouse.
-
-If you're on a jury then you go. You're the *room.* It hardly ever gets used anymore. It'll have a smell like an old church.
-
-And if you're the one who writes it then you've got a mother. You could put it on page *one.* See what happens.
-
-If you're that man with nobody across the table from him then I'm so sorry. You didn't agree to it. You were on the couch. She was right there next to you. She'd got her feet in your lap. It was something with a fish in it. You'd do anything to get that hour back and somebody went and put a price on it.
-
-## Page nine:
-
-She was a clerk for the judge. She was twenty-seven. She'd got to write up a memo about it and so somebody had to read the thing. It was eleven at night. It was just her in the building and a man with a buffer.
-
-She'd printed it out. It was a stack.
-
-*17.4(b)* it said. *Notwithstanding the foregoing.*
-
-She'd got a highlighter. She'd read about sixty pages of it. She'd quit being able to feel her face. She got to the end of a line and it was as if there was a bump in it.
-
-It was in the middle of a sentence. It was in the same little gray type as all of the rest. She went back.
-
-*...including without limitation personal injury (if you are reading this I am sorry I have two kids) or wrongful death whether arising in contract tort or otherwise...*
-
-She sat up.
-
-She read it over. She'd got her finger on it.
-
-It'd been in there for five years. It'd gone out to a hundred and fifty million people. Every one of them had said that they'd read it.
-
-The man with the buffer had stopped in the door. *You all right?* he said.
-
-She was looking at the bottom of the page. There's always some initials there that're so small that you'd think it was a smudge. It's for whoever typed it. It was *m.k.*
-
-*I think that I'm the first one* said the girl.
-
-She turned it around so that he could see it. He got down with his hands on his knees. He'd got to take his glasses off and hold them out a little.
-
-*Huh* he said. *Well there's somebody in there.*
+And somebody typed that clause. There was a person at a keyboard with a family of her own who put the words in the right order. I'd like to ask her whether she read it out loud to anybody at supper.
 
 ## Where the facts are from:
 
-- The restaurant was at a shopping place at Disney World in Florida in October of 2023 and the company dropped the argument in August of 2024. The restaurant was run by somebody else and the company said that. The seventy-six days is from two researchers at Carnegie Mellon in 2008. The store with the souls was called GameStation and it was in England on April Fools' Day in 2010. The law about sexual harassment was signed in March of 2022. About sixty million workers were covered by one of those clauses in a study in 2017. Nursing homes that take Medicare or Medicaid can't make somebody sign one to get in since 2019. I know those things and I didn't look them up and I'm not a lawyer. The clerk and m.k. are made up.
+- The company was Disney and the restaurant was run by a separate business at Disney Springs and the company dropped the argument in August of 2024. The game store was GameStation in 2010. The seventy-six workdays are from researchers at Carnegie Mellon in 2008. The count of workers is from a study in 2017. The nursing home rule has been in place since 2019. I know those things and I didn't look them up and I'm not a lawyer.
