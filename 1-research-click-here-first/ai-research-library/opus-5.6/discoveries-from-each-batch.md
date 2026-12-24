@@ -11,6 +11,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and thirty-eighth batch on who's standing up and who's sitting down:
+
+- **All of that heat was only for getting up out of the chair:** it wants for something to stop and if it gets heard then it sits right back down.
+- **It turns out that it was written on a napkin by somebody who was crying in a car:** she's about five foot three.
+- **It only runs as long as everybody's got his back to the next one:** nobody ever gets them in one room.
+
 ## The two hundred and thirty-seventh batch on who did it:
 
 - **It was only people being very quiet:** you start with *Mr. Hollis raised your rent because he wanted to* and in three steps it's weather.

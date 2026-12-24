@@ -22,7 +22,7 @@ The fan went for a while. Then it shut off.
 
 I put my hand flat on the door.
 
-"And they had it in the *building*" said Gran. "The whole time. Every eleven dollars. I was giving it back with one hand and there was somebody taking it out of the other hand and going down the street and throwing Mrs. Abbott's chair out on the lawn with it. There was a family in 2C and that was two years ago. There was a man with a gun. I made them a pie. I stood there and said 'who'd *do* a thing like that.'"
+"And they had it in the *building*" said Gran. "The whole time. Every eleven dollars. I was giving it back with one hand and there was somebody taking it out of the other hand and going down the street and throwing somebody's chair out on the lawn with it. There was a family in 2C and that was two years ago. There was a man with a gun. I made them a pie. I stood there and said 'who'd *do* a thing like that.'"
 
 She was crying the way that you do when it's not about being sad.
 

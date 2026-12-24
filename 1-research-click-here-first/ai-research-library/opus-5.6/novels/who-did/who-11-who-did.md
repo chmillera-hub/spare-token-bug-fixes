@@ -16,7 +16,7 @@ And there's 2C. They never found them. Gran wrote it on a piece of paper and it'
 
 I got a letter on the first of April. It got pushed under the door. I've got it right here and I'm going to put it all in.
 
-*Dear Mrs. Tate and Odessa: Your rent's going down by a hundred and sixty dollars because eleven thousand retired cooks and custodians voted for that on March the eleventh and I counted them. I'm the one who told everybody eight. I was wrong about what they'd want because I never asked. Trevor Mills took you off of his list. Carl Hollis picked the old number and he's sorry about the extra twenty-five and he'll be over to do the boiler on Tuesday. I typed this myself. Yolanda Reyes. P.S. Barbara Aldrich says that she'd like to regret the inconvenience in person and is there any pie.*
+*Dear Mrs. Tate and Odessa: Your rent's going down by a hundred and sixty dollars because eight hundred and eleven retired cooks and custodians voted for that on March the eleventh and I counted them. I'm the one who told everybody eight. I was wrong about what they'd want because I never asked. Trevor Mills took you off of his list. Carl Hollis picked the old number and he's sorry about the extra twenty-five and he'll be over to do the boiler on Tuesday. I typed this myself. Yolanda Reyes. P.S. Barbara Aldrich says that she'd like to regret the inconvenience in person and is there any pie.*
 
 I went over it with my pencil. I went line by line. I put a circle around every single who.
 

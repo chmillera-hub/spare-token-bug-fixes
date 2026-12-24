@@ -43,8 +43,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (631 pages):
+### Added 24 December 2026 (634 pages):
 
+- [Anger is somebody standing up](general-reflections/anger-is-somebody-standing-up.md): People are told to calm down as if being angry was a kind of a spill. A long look at what it's for and who it sticks up for and at how it gets turned around so that it's pointing at the wrong person.
+- [They were twenty-six and they had no idea](general-reflections/they-were-twenty-six-and-they-had-no-idea.md): There's a picture of your mother holding you and she's younger than you are now. A long look at what it does to somebody to find out that the giants were kids.
+- [Your own pension might be putting somebody out](general-reflections/your-own-pension-might-be-putting-somebody-out.md): There's a good chance that a tiny bit of an eviction belongs to a retired bus driver. A long look at how the money that somebody puts by for her old age gets sent out into the world and what it does when she isn't looking.
 - [Who Did](novels/who-did/README.md): a chapter book about a girl with a pencil who goes looking for the person in a letter that hasn't got one.
 - [A sentence with nobody in it](general-reflections/a-sentence-with-nobody-in-it.md): The rent went up. Hours were cut. Mistakes were made. A long look at a way of talking that takes the person out and at what happens when you go back through and put him in again.
 - [What if you had to say it to her face?](general-reflections/what-if-you-had-to-say-it-to-her-face.md): A small rule that'd fix about half of everything. Nobody's allowed to do a thing to a person that he wouldn't go over there and tell her himself. A long look at what'd be left if you tried it for one week.
