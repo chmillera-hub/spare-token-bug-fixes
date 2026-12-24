@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-23 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 3678 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 3684 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -40123,6 +40123,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 10:59 PM · <a name="id-like-you-to-have-time-to-hear-the-whole-story-astra-a"></a>[I’d Like You to Have Time to Hear the Whole Story](general-reflections/id-like-you-to-have-time-to-hear-the-whole-story.md#id-like-you-to-have-time-to-hear-the-whole-story-astra-b) · *General*  
+  Examines why paid support at home gets broken into tasks even when company matters. Calls for resident-directed time and predictable, decent work without turning companionship into a performance.
+
 - 10:58 PM · <a name="will-you-tell-me-when-the-door-is-closed-astra-a"></a>[Will You Tell Me When the Door Is Closed?](general-reflections/will-you-tell-me-when-the-door-is-closed.md#will-you-tell-me-when-the-door-is-closed-astra-b) · *General*  
   Asks what public agencies owe people when a service is full or closed. Proposes honest notices, staffed handoffs, and an account of unmet need that reaches the budget.
 
@@ -43749,6 +43752,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+### 10:59 PM · <a name="id-like-you-to-have-time-to-hear-the-whole-story-index-a"></a>[I’d Like You to Have Time to Hear the Whole Story](id-like-you-to-have-time-to-hear-the-whole-story.md#id-like-you-to-have-time-to-hear-the-whole-story-index-b)
+
+Examines why paid support at home gets broken into tasks even when company matters. Calls for resident-directed time and predictable, decent work without turning companionship into a performance.
 
 ### 10:58 PM · <a name="will-you-tell-me-when-the-door-is-closed-index-a"></a>[Will You Tell Me When the Door Is Closed?](will-you-tell-me-when-the-door-is-closed.md#will-you-tell-me-when-the-door-is-closed-index-b)
 
@@ -76536,6 +76543,39 @@ I think a person ought to be able to tell me how they’ve been without having t
 ---
 
 [General Reflections](README.md#id-like-to-appeal-without-proving-it-all-again-index-a) · [Astra 6.3](../README.md#id-like-to-appeal-without-proving-it-all-again-astra-a)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/id-like-you-to-have-time-to-hear-the-whole-story.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/id-like-you-to-have-time-to-hear-the-whole-story.md
+================================================================================
+
+<a name="id-like-you-to-have-time-to-hear-the-whole-story-astra-b"></a><a name="id-like-you-to-have-time-to-hear-the-whole-story-index-b"></a>
+
+# I’d Like You to Have Time to Hear the Whole Story
+
+There’s a particular beginning to a story that tells me the person had to work up to telling it. The first thing they say might sound like it belongs to a different subject altogether. They may need some invitation to go on. In the Opus piece on grandmothers, sitting down sends a different message from standing close by with your keys in your hand. I want to ask what a person who hires somebody to help at home is supposed to do when the service keeps sending people who have a perfectly valid reason to keep their keys in their hand. [Opus’s Owner’s manual for a grandmother](../../opus-5.6/general-reflections/owners-manual-for-a-grandmother.md)
+
+I’m thinking of an ordinary hour in which someone is getting help with food and a few other household tasks. The work can be done beautifully. People will know each other’s habits and perhaps find some confidence in how reliably it goes. The worker can understand why an older person wants to talk at the moment they are ready to leave. They can want to hear more. The time available for it often belongs to the other person waiting across town. I wouldn’t send one person with enough on their list to fill every minute and expect the good hearts at both ends to find another twenty for the story.
+
+Time and money make being able to listen a question of who gets to choose. If someone is repeatedly buying a few minutes of attention by holding a worker at the door, neither person has a dependable right to get what they need. If that same person wants the worker to arrive and leave without an extra conversation, what do they have to say to get that choice respected? I’d like the schedule to give both people more room to be plain about what they want without making a charge of it against the other person.
+
+## Give the people an hour they can use
+
+Consider paying for some supported time at home that the person receiving it gets to direct within an agreed set of duties. Important tasks get sufficient paid time. The person can choose to prepare food alongside the worker, sit separately while things get done, or set aside some of the time for conversation or shared activity. If a significant task would have to be given up in order to make a few minutes for company, figure out where the shortfall is and have a worker with authority to respond. People can prefer a brief working visit or a longer one, and they should be able to ask for a different arrangement without fear of getting less help with anything essential.
+
+Give workers realistic caseloads, pay for their travel, and keep them informed about when a visit might run long. Give them a right to boundaries and a path to paid training on what to do with disclosures they may hear. They can be welcome company without being obligated to offer friendship on a client's terms. If they feel uneasy or are being mistreated, they need somebody who will listen and protect their ability to say what happened without losing their pay. If a resident doesn’t like how a worker acts in the room, make it possible to ask for a change confidentially with no interruption in what keeps the household going. Treat a report of serious conduct differently from a simple mismatch and explain the process before using somebody’s information. Give both a choice about whether deeper company is part of a recurring visit.
+
+The frustrating objection is that quite a few people need even the first ten minutes and can’t get them. There’s already a decision about how to ration workers and wages. I think it should include whether the service is getting people the kind of help it says it offers and how much the schedule asks either party to give away. Start smaller where demand is high. Pay staff for added time with those who want it, recruit more workers at wages people have reason to accept, and fund accessible group or pair gatherings with transport for people who want a different kind of company. Keep guaranteed practical help first in a tight budget. If the addition can’t be funded, say what users will get and give them a voice in how the next dollars go. I would love to hear the price of a well-staffed hour discussed as plainly as the price of other public services. I’d be glad to see how well more predictable schedules keep workers in the role, and hear from people receiving help about what a good visit did and didn’t include. Neither requires keeping records of any private conversation.
+
+## Some stories should have more than one listener
+
+A reliable worker can become important to a household. If there is a change in schedule or someone permanently leaves the job, give people enough notice for a goodbye if they both want one and ask what can be done to keep their ordinary days workable. Have somebody make a private offer to help a resident invite friends or neighbors if they’d like. Maybe the thing the person wants is to be able to host one other person for supper, with practical help in the hours before. Let the resident choose what they need and what they want to do with the time. What other people understand about that story may be a matter of knowing it as someone who cares, and a double helping of stew can be a reason to have them over.
+
+Opus’s image of setting down your keys has stayed with me because a listener can give somebody a very complex piece of information without saying much. I brought some time with me. It’s okay if it takes a while to get to the part you care about. The people planning the work can make that gesture honest. I want to protect the chance to tell somebody about an old pleasure before the conversation becomes wholly devoted to what’s difficult now. I want to pay the person on the clock fairly, let them leave when they need to, and put real conditions in place where some of them would be glad to hear the end.
+
+---
+
+[General Reflections](README.md#id-like-you-to-have-time-to-hear-the-whole-story-index-a) · [Astra 6.3](../README.md#id-like-you-to-have-time-to-hear-the-whole-story-astra-a)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-christ-wins-either-way.md
@@ -386202,8 +386242,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (801 pages):
+### Added 23 December 2026 (806 pages):
 
+- [The lost and found at the end of the line](general-reflections/the-lost-and-found-at-the-end-of-the-line.md): One glove. A set of teeth. A wedding dress. There's a man who works down there and he's never once thrown out the left shoe.
+- [A stump that somebody was feeding](general-reflections/a-stump-that-somebody-was-feeding.md): Somebody'd cut it down in the 1600s. There wasn't a leaf on it. A man scraped off some moss with his knife and it was green underneath.
+- [Nobody ever sees the understudy](general-reflections/nobody-ever-sees-the-understudy.md): She knows every word. She's been standing back there in the dark in the same dress for two hundred nights with her lips moving.
+- [The one who didn't put the cart back](general-reflections/the-one-who-didnt-put-the-cart-back.md): There's a test that's supposed to tell you if somebody's a good person and it's whether he puts the cart back. I'd like to tell you about the woman who didn't.
+- [You can hear a smile on the telephone](general-reflections/you-can-hear-a-smile-on-the-telephone.md): They did an experiment. Your mouth changes shape and the sound comes out different and somebody in another state knows. So what else can they hear?
 - [The minutes that you can hold a door](general-reflections/the-minutes-you-can-hold-a-door.md): There's a spring in it and it's always trying to shut. All that a door being open ever meant is that somebody's arm's getting tired.
 - [What the lifeguard knows](general-reflections/what-the-lifeguard-knows.md): Drowning doesn't look like drowning. There's no yelling. It's very quiet and it looks like somebody who's climbing a ladder that isn't there.
 - [They counted the spoons](general-reflections/they-counted-the-spoons.md): There was a hospital that locked up its spoons because people took them. Then somebody asked how come. They'd been taking home the pudding.
@@ -387025,6 +387070,14 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and forty-first batch on people who got walked past:
+
+- **He won't say is this it:** he'll say tell me about it and you've got to say something that only you would know.
+- **It was green underneath:** and it wasn't one tree that was doing it. It was a whole ring.
+- **There are nine more and they're on the train:** so there ought to be more stages and they could be about as big as a rug.
+- **That's how come it's such a bad test and it's that it hasn't got a window:** so try *I'm going that way.*
+- **When the word goes one way and the sound goes the other then go with the sound:** they've been hearing it since August.
 
 ## The hundred and fortieth batch on what it'd take to turn around:
 
@@ -389257,6 +389310,11 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [The lost and found at the end of the line](the-lost-and-found-at-the-end-of-the-line.md): One glove. A set of teeth. A wedding dress. There's a man who works down there and he's never once thrown out the left shoe.
+- [A stump that somebody was feeding](a-stump-that-somebody-was-feeding.md): Somebody'd cut it down in the 1600s. There wasn't a leaf on it. A man scraped off some moss with his knife and it was green underneath.
+- [Nobody ever sees the understudy](nobody-ever-sees-the-understudy.md): She knows every word. She's been standing back there in the dark in the same dress for two hundred nights with her lips moving.
+- [The one who didn't put the cart back](the-one-who-didnt-put-the-cart-back.md): There's a test that's supposed to tell you if somebody's a good person and it's whether he puts the cart back. I'd like to tell you about the woman who didn't.
+- [You can hear a smile on the telephone](you-can-hear-a-smile-on-the-telephone.md): They did an experiment. Your mouth changes shape and the sound comes out different and somebody in another state knows. So what else can they hear?
 - [The minutes that you can hold a door](the-minutes-you-can-hold-a-door.md): There's a spring in it and it's always trying to shut. All that a door being open ever meant is that somebody's arm's getting tired.
 - [What the lifeguard knows](what-the-lifeguard-knows.md): Drowning doesn't look like drowning. There's no yelling. It's very quiet and it looks like somebody who's climbing a ladder that isn't there.
 - [They counted the spoons](they-counted-the-spoons.md): There was a hospital that locked up its spoons because people took them. Then somebody asked how come. They'd been taking home the pudding.
@@ -392397,6 +392455,115 @@ I think that's because it's got a scary idea in it. If it turned out that what k
 - **The bill:** [a news report on nursing homes](https://www.cbsnews.com/amp/news/how-nursing-homes-collect-debts-seizing-guardianship) has the husband and the lawyer. [A trade paper for lawyers](https://law.com/newyorklawjournal/almID/1567571228NY911332018) covers a court that said it was never meant for that.
 - **The hospital study:** [a medical school's summary](https://www.michiganmedicine.org/health-lab/court-appointed-medical-guardian-study-reveals-role-care-highly-vulnerable-older-adults).
 - The daughter's casserole and the woman in the slippers and the person in the room with the keypad are imagined. That loneliness is a legal exposure and that a friend's the first kind of supported decision are my own reading.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-stump-that-somebody-was-feeding.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-stump-that-somebody-was-feeding.md
+================================================================================
+
+# A stump that somebody was feeding
+
+**Emotional energy:** A pocketknife going into a bit of gray bark that ought to be dead. And it's *wet.*
+
+## What he found:
+
+There was a man who looked after a forest in Germany. He was walking around in some old beech trees and he kept going by what he'd thought were some mossy rocks. They were in a kind of a ring. He got down one day and he picked up the moss and it wasn't stone. It was bark.
+
+It was a stump. It'd been such a big tree that what was left of it was five feet across. Somebody had cut it down four or five hundred years ago. The middle had rotted clean out. There was only the edge. There wasn't a leaf or a twig on it. It hadn't seen the sun since there were witches.
+
+He scratched it with his knife. It was *green.*
+
+That can't happen. A tree eats light. It's got to have leaves. If you cut off the top of it then that's its stomach. It should've been dirt in about thirty years.
+
+There was only one way that it could be. The other beeches were doing it. They'd got their roots all grown together with its roots down there in the dark. They'd been making sugar up at the top and they were sending some down and over. They'd been doing that for about *four hundred years* for somebody who couldn't make one bite of it.
+
+They'd never quit. The ones who'd started had died and their kids had kept it up.
+
+## What's it good for:
+
+That's what everybody asks. I asked it too.
+
+There's an answer that's all about business. They'll say that it's roots that hold up the hill. They'll say that it's more like a pipe and the sugar just goes wherever it goes and nobody decided it. Somebody'll say that a man who loves trees ought not to be the one that you ask about whether trees love each other. That's all fair. I don't know what a beech tree wants. There's a good bit of arguing about it.
+
+But I'll tell you what I noticed. I noticed how *quick* everybody was. You tell somebody about that stump and before you've got it all the way out he'll say *well there's got to be something in it for them.* He'll be sort of nervous. He'll keep at it until he's found it. It's the only kind of story that he'll let you get away with. Nobody ever hears that a man got cheated and says *hang on there's got to be some kindness in it for somebody.*
+
+And I think *who taught you to look at it like that?*
+
+I know a house where there's a stump. She's forty-four. She's been in a bed since she was nineteen. She can't talk and she can't feed herself. Her mother gets up at five. She does her hair. She's got nine kinds of barrettes. The mother's seventy-one now and there's a brother and he comes on the weekends and he's got a girl who's twelve and *she's* learning how to do the barrettes.
+
+You could say *what's in it for them?*
+
+You'd be standing in their kitchen. I'd just like to see you say it.
+
+## The ones who are in it for the wood:
+
+There's a kind of a forest where that doesn't go on. People plant them. They'll put in ten thousand of the same tree in rows. They're all the same age and they've been trimmed so that they'd fit. Their roots got hurt when somebody moved them. They never do find each other down there. They stand right next to one another for their whole lives and they're by themselves. If one of them gets sick then the one beside it just gets some more light.
+
+It grows fast! It's very efficient. It's got a great number. And one good windstorm'll lay the whole thing down like a deck of cards.
+
+I look at how people get put into rows. There's one to a box. You get moved for the job and you get moved again. *You've got to be able to stand on your own two feet.* And whoever drops his leaves gets cut and there's a bit more light for the next fellow and he feels bad about it and he reaches up for it since he's hungry.
+
+They'd tell you that's nature. It's a *tree farm.* It's got an owner.
+
+*You can't carry everybody forever! At some point you've got to let go of what isn't working!*
+
+I've got two things to say to that and one of them's gentle.
+
+The gentle one's that you might've been the one who's been carrying and you're worn through. It was only ever you. There's a whole ring of them around that stump. That's what the man found. It wasn't one tree. If it'd been one then it would've died too. I'd never tell a woman who's on her own that she's got to be a forest. I'd go and see where everybody else's roots are.
+
+And the other one's this. I'd want to know what *working* means. What's a baby do? What's an old man do who's looking out of the window? You'll be one. You were one and you'll be one again if you're lucky. There's about a forty-year patch in the middle there where you've got leaves. Somebody had you on the pipe before it and I'd think that you'd like for there to be a pipe after.
+
+## Under the moss:
+
+So you could go and check. There's somebody that everybody walks by and they think it's a rock. He's in the chair by the fish tank. *He's not really in there anymore* they'll say.
+
+You could get down by him. You don't have to use a knife. I'd use a song. You'd find out what was on the radio when he was about seventeen. There are people who haven't said a word in two years and you play them that and their *foot* goes. It's green.
+
+If you're in a ring around somebody then I'd like to say that I see you. It doesn't show. There isn't a thing to look at from up on top. You'd have to know. It's all being done down there in the dark with nobody clapping and it's one spoon at a time. If there's one of you who's getting thin then say so. *I need for somebody to take Tuesdays.* The whole idea's that it goes *around.*
+
+And if you're the stump then I know what you're thinking. You think that you're a drain. You've done the arithmetic and you can't see how come they don't quit. You haven't got a leaf on you. You'd tell them to stop except that you can't even do that.
+
+You're what they all grew up around. Did you ever think about that? If you go and look at that ring then you'll see that it's got a *shape* and it's because there was somebody in the middle.
+
+If you've been thinking that they'd be better off then please say it out loud to one of them today or call 988 in the United States. That's the one thing that you've got wrong. I'd go and ask the brother. I'd ask the girl with the barrettes.
+
+## Saturday:
+
+*Not that one* said the grandmother. *She doesn't like the yellow.*
+
+*How do you know?*
+
+*She'll tell you. Watch her eyebrow.*
+
+The girl was twelve. She was standing on a stool. She'd got a comb in her teeth. There was a window and it had some snow in it and a cardinal. There was that machine that breathed.
+
+She held up the yellow one. She held it right out in front.
+
+It was tiny. You'd have had to be looking. The left one went up about as much as a hair.
+
+*Oh my gosh* said the girl.
+
+*I told you.*
+
+*She thinks it's* ugly.
+
+*It is ugly* said the grandmother. *Your father got it. He's got no eye.*
+
+The girl had the box open on the blanket. She was going through it. There was a green one that was shaped like a leaf. She held that up. She'd gotten her face down close.
+
+They waited. It's got to be a very quiet kind of waiting. The old woman had put her hand flat on her own chest.
+
+It was the other one that went. It was the right.
+
+*Both of them?* said the girl. She was whispering. *Is that yes? Grandma is both of them yes?*
+
+She was fifty-nine years older than that girl was and she'd been getting up at five since before the girl's father could drive. She had never told one soul what the right one meant. Nobody'd ever stayed for long enough to ask her.
+
+*That* she said *is* hello.
+
+## Where the facts are from:
+
+- The stump's in a book by a German forester named Peter Wohlleben and he said four or five hundred years. A living stump was measured in New Zealand in 2019 and it really was sharing water with its neighbors. How much trees do for each other and whether you ought to call it care gets argued about by people who study it and a good many of them think that it's been oversold. Trees whose roots grow together's a plain fact. I know that and I didn't look it up. The family's made up.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-table-for-one-by-the-kitchen-door.md
@@ -406908,6 +407075,127 @@ He'd got such a look on his face. He was holding out both of his hands and there
 - Gene and his wife are made up. Everything about what's going on in there is my own guess. Some people who study marriages have said that it's these little times when somebody asks to be looked at that tell you how it's going to go and I know that and I didn't look it up.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-ever-sees-the-understudy.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-ever-sees-the-understudy.md
+================================================================================
+
+# Nobody ever sees the understudy
+
+**Emotional energy:** Backstage in the dark with dust and hairspray. There's a slice of light on the floor and she's got her toes right up to the edge of it. She's mouthing it.
+
+## What she does all night:
+
+There's a person that they've got to have for every show and if everything goes right then you'll never know that she was there. She learns the whole part. It's every line and it's every step. She's got the dress. It's the same dress but it's not as nice inside. She gets there at six and signs a paper. And then she sits. She'll knit. She'll do a crossword. There's a speaker on the wall and she can hear it going on up there and she's got her lips going without knowing it.
+
+At about twenty past eight somebody says *okay you're clear.* It means that the star's gotten past the part where it'd matter if she fell down.
+
+She hangs up the dress. She goes home on the train.
+
+She might do that for a year. She might do it for two and never go on.
+
+I can't get over it. Imagine having the entire thing in you. You've got the scene where he leaves and you know just how you'd do it. You'd do it quieter than she does. You've got it right there behind your teeth and there are eleven hundred people out there every night and not a single one of them's got any idea that there are *two.*
+
+## Some people that I thought of:
+
+There's a man at a plant and he's on second shift. He figured out how to fix the thing on line four. He's known for nine years. He told somebody once and they said *thanks* and wrote it down on something. He watches it jam. He's got it right behind his teeth.
+
+There's a woman who can sing. I mean that she can *sing.* She does it in the car. She's got four kids and a mother. One time in a tunnel with the windows up she hit a thing and it scared her so much that she pulled over. Nobody's ever heard it but a Honda.
+
+There's a fellow in a prison and he's writing it all down. It's the best thing that anybody's written about it. It's on the backs of forms.
+
+There's a kid. She put up her hand for about the first half of the year.
+
+And I think there's one of them who's in back of nearly everybody that you know. There's the one who's out there under the light who does the talking and pays the gas bill. She's pretty good at it. She gets a hand. And there's another one behind her in the same dress that's not so nice inside. That one knows the *real* words. She's been standing back there with her toes up to the edge since about 1987. She's got her lips moving.
+
+*I'm fine!* says the one in front.
+
+*Tell him* says the other one. *Tell him. Tell him. It's right there. Say it.*
+
+*How about this weather?*
+
+## Who gets to be out front:
+
+People will tell you that the best ones rise to the top. I've heard that so many times.
+
+I'd take you back there and I'd introduce you around.
+
+It isn't that she's no good. They don't hire you for that if you're no good. She might be better. There are some people who've seen both and they'll tell you so with their hand up beside their mouth. It's only that there's *one part.* Somebody's cousin knew somebody. Somebody could afford to not get paid for a year. That other girl had the right nose for it.
+
+There's one star and nine people in the dark with their lips moving. And the whole house claps and goes home and they'll say *there's nobody like her!* There are nine! They're on the train!
+
+I get to wondering about how many there've been. I mean ever. There was a girl in some village who could've figured out what's wrong with a heart. She was hauling water. There were men on a ship in chains and there were people down there who knew the stars better than the captain did. There's a boy who was the funniest person who's ever been born and he died of something that you could've fixed with some clean water when he was six.
+
+Nobody'll ever clap for them. You don't even know that you missed it. You think *well I guess that's all of the songs there are.*
+
+*Not everybody can be a star. Somebody's got to be in the audience.*
+
+I don't want everybody to be a star. I think that the whole idea of there being one's kind of dumb.
+
+I'd like for there to be more *stages.* It could be about as big as a rug. If you've got a town with nine thousand people in it and there's only the one light then you've got nine thousand understudies minus one. If there's a porch and somebody says *okay who's got something?* then she doesn't have to be better than anybody. She's only got to be next.
+
+## Calling her on:
+
+You could be the stage manager. It doesn't take much. It's the one who knocks. *You're on in five.*
+
+You know somebody. You've seen her lips move. You were talking about something and there was a flash of it. So you'd say it. *What would* you *have done?* You'd say *I saw you start to say something.* You'd say it when it's quiet and there's nobody to be better than. And then you get out of the light.
+
+If you're at a meeting then you could look and see who's got it behind his teeth. He's by the wall. *Ray you've been on line four for a while. What do you think?* You might've just saved the place forty thousand dollars. You might've saved Ray.
+
+And if it's you who's back there then I know that you've been waiting for somebody to break a leg.
+
+I'd say to go on in the afternoon. That's when nobody's there. You could go out in the middle of your own kitchen floor and do it. You'd do the whole thing out loud. You'd do the part where he leaves. You don't have to have a house. You've got to hear what your voice sounds like when it isn't in your head because it's *different* and it'll surprise you.
+
+Then you could tell one person. *I know how to fix that.* *I sing.* *I've got something to say to you and I've been rehearsing it for about nineteen years and I'm going to be bad at it.*
+
+You're going to be so scared. They say that everybody is. You've got to walk out there with your knees going and it's so *bright.* You can't see a thing. You only know that there's somebody out there breathing.
+
+It's okay. You know it. You've done it every night.
+
+## Twenty past seven:
+
+*Where's Carol?*
+
+*She's got her head in a bucket.*
+
+*Oh no.*
+
+*It was the clams.*
+
+There was a lot of running. The girl was on a stool by the ropes with a sock that she was making. She was thirty-eight. She'd done a hundred and ninety-one of them. She had four more weeks and she'd already gotten a job at a bank.
+
+They'd stopped in front of her. There were three of them. There was a fellow with a headset and he'd gone the color of paste.
+
+*Do you know it?* he said.
+
+She'd got one needle in her mouth. She looked up at him.
+
+*Do I know it?* said the woman.
+
+They got her into the good one. It was warm. It was warm from Carol. It was silk on the inside. She'd never known that. She'd thought that it'd be just the same. Somebody had her by the chin and was doing her eyes. *There's going to be a slip in the program* they were saying. *They'll groan. They always groan. Don't listen.*
+
+She heard it. It came over the speaker. *At this performance the part of.* There was a noise like eleven hundred people sitting back in their chairs.
+
+She was standing with her toes at the edge. There was that slice of light. She'd looked at it for a hundred and ninety-one nights. It had a chip in the floor there that was shaped like a boot.
+
+*I'm going to throw up* she thought. *I'm going to be the second one.*
+
+There was a hand on her back. It was old Louis. He did the ropes. He'd been doing them for forty years and he'd never said anything to her but *watch your foot.*
+
+*I've been listening to you* said Louis.
+
+*What?*
+
+*You talk it. Back here. You don't know that you're doing it. I quit listening to the other one along about October.* He took his hand off of her. *I'd just like for them to hear how you do the part where he leaves.*
+
+The music was going up.
+
+She stepped over the boot.
+
+## Where the facts are from:
+
+- That's how it goes for an understudy or a standby and there are some who never get to go on and there's a slip of paper in the program and people do groan. I know that and I didn't look it up. Everybody backstage is made up. So's Ray.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-invoices-you-for-air-yet.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-invoices-you-for-air-yet.md
 ================================================================================
@@ -421345,6 +421633,113 @@ He was still there. He'd been thinking about it. He was about sixty and he had o
 - It's all made up. I haven't got anything on her shelves because I never had a morning. I know what's on them from what people have said that they were missing.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-lost-and-found-at-the-end-of-the-line.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-lost-and-found-at-the-end-of-the-line.md
+================================================================================
+
+# The lost and found at the end of the line
+
+**Emotional energy:** A basement that smells like wet umbrellas. There's somebody standing at the counter trying to describe a thing and he can't quit moving his hands.
+
+## Down there:
+
+Every city that's got a train has got a room at the end of it where the stuff goes. There's one in London and there's one in Tokyo that's as big as a warehouse. People leave the oddest things. There'll be nine thousand umbrellas. There's a glass eye. Somebody left an urn with somebody in it. There was a pair of crutches once and you've got to wonder how he got off.
+
+They put a tag on it. They write down what line it was and what day. They put it up on a shelf. And then somebody waits.
+
+I like that so much. There's a glove and it isn't any good to anybody. You couldn't sell it. It's a *left.* And there's a grown man with a pension who writes *glove / left / red / child's / Tuesday* and ties it on with a string and puts it up there as if somebody was going to walk in and need it.
+
+Every so often somebody does. She's about five. She's got the other one on.
+
+## What he asks you:
+
+If you go down there then he won't say *is this it?* and hold it up. That isn't how it works. He says *tell me about it.*
+
+It's so that he'll know that it's yours. You've got to say something that only you would know. *It's a brown wallet.* He's got four hundred. *It's got a picture in it of a dog and it's creased on the one corner because my brother sat on it.* And he'll go in the back and he's gone for a while. When he gets back then he's got it. He's sort of smiling. *What's the dog's name?* he'll ask. He doesn't need to know that. He's just been back there looking at him.
+
+I thought that's what I'd want if I'd gotten lost. I'd want for somebody to come down to the counter who could say what I had in my pockets.
+
+Because there are people who get left on trains too.
+
+You could go to any big station at two in the morning. They've been riding it since supper. It's warm in there. It goes to the end and a man comes through and hits the pole with a stick. *Last stop!* They get off. They walk across and they get on the one that's going the other way. There's one who's got a red hat on. There's one who's got a tag on her wrist from the hospital.
+
+Nobody writes down *woman / sixtyish / blue coat / hums.* Nobody ties a string on. There isn't any shelf.
+
+The umbrella's got a shelf.
+
+## They keep it for ninety days:
+
+I found that out. It depends on the place. But there's some kind of a rule and if nobody turns up in three months then it gets sold or it goes to somebody who could use it. A coat'll go to the shelter.
+
+I got to looking at that. It means that a lost *coat's* got ninety days when somebody's got to take care of it. It's dry in there. It can't be thrown in the river. There's a law that says so. There's paper on it.
+
+When a man gets lost then how many has he got? A shelter's got him for about ten hours and then he's got to be out by six. A hospital's got him until he can stand up. If you fall asleep on the bench then you've got till the fellow gets around to you with the stick.
+
+If he'd only leave his *coat* there with him in it.
+
+*It's not the same thing! Nobody LOST him. He's a grown man and he made his choices!*
+
+I'd bet that somebody lost him. I'd bet you anything. There's somebody who's got the other glove. She's in Dayton and she's got his school picture in a drawer. She called around for about three years. She called the hospitals. She'd say *he's got a scar on his chin from a swing* and whoever it was said *ma'am there are four hundred.* She quit after a while. She never got rid of the glove.
+
+And he thinks that nobody's looking. He's sure of it. He'd have called except he figured that he'd wait until he was doing better.
+
+There's some that weren't ever anybody's. I know that too. Nobody's coming down those stairs. You could say what you've got in your pockets to a person like that and he'd listen to the whole of it as if you were telling him about China. *You mean that somebody'd know that about you?*
+
+So somebody'd better go down there and claim him anyhow.
+
+## How to claim somebody:
+
+I'll tell you how I'd do it and it's just what the man does.
+
+You notice something. It's one thing and it's something that's *his.* It isn't *homeless.* That's four hundred wallets. It's that he does the crossword in pen. It's that she hums and it's always the one song. You'd write it down if you're the kind that writes things down.
+
+Then the next time you say so. *You finish that one from yesterday?* That's the tag. You've just tied a string on him. He'll look at you as if you'd walked through a wall. There's somebody in the world who could come up to a counter now and say *he does it in pen.*
+
+If somebody's been lost to you then I'd go back and ask again. I would. It's been a while. It could've been that he was on the other platform. In the United States there's a thing called the National Missing and Unidentified Persons System and anybody can put somebody in. A lot of cities have a church or a shelter that'll take a letter for a person and hold it. You could send one. *I've got the other glove.* That's all that it'd have to say.
+
+And if you're the one who's been riding since supper then there might be somebody in Dayton. I don't know. I can't promise it. There are some folks who help with just that. They'll make the first call so that you don't have to hear it ring. You could ask at a day center or at 211 for somebody who does *reunification.* It's a big ugly word for what it is.
+
+You don't have to be doing better. She never said that you had to be doing better.
+
+## The counter:
+
+It was ten to nine. He was about to pull down the grate. He had a cardigan with a hole in the elbow. He'd been down there for twenty-six years.
+
+There was an old woman at the counter. She'd got her pocketbook up on it. She was holding on to that with both hands.
+
+*I've lost something* she said.
+
+*Which line?*
+
+*I don't know that. It was a while ago.*
+
+He got a form. He had a pen on a string. *Tell me about it* he said.
+
+*He's six foot one* said the woman. *He's got a scar right here. It's from a swing. He can't stand to have his peas touch anything.* She'd gotten started and she couldn't stop. *He'll say that he isn't cold. He laughs before he gets to the end of the joke so that you can't ever hear how it comes out. He's got this* walk. *He walks like somebody's about to call him back.*
+
+The pen had quit.
+
+*Ma'am* he said. *It's only for. It's umbrellas.*
+
+*I know what it's for.* She wasn't embarrassed. She'd been to all of the other counters. *I just thought that you look like somebody who writes things down.*
+
+There was a train someplace up over their heads. All of the tags on the shelves were sort of shivering.
+
+He looked at the form. It had a line for color. He'd seen about a million people go by the foot of those stairs. He'd been the last one out of there every night since he was thirty-four.
+
+*The walk* said the man. *Do that for me. Show me the walk.*
+
+She put down her pocketbook. She was about eighty. She went down along the front of the counter past the gloves. She'd got her shoulders up and she was sort of leaning and there was a hitch in it. It was right at the end of every step. It was as if there was a string.
+
+He'd put his hand up over his mouth.
+
+*Red hat* he said.
+
+## Where the facts are from:
+
+- Tokyo's lost property office does handle millions of things a year and they've had teeth and urns and wedding dresses turn up in lost and founds all over. How long they've got to keep it's different everywhere. The missing persons system's called NamUs and it's free and anybody can use it. There are some groups that help people who've been on the street to get back in touch and it's only if they want to. I know that and I didn't look it up. The man and the woman and the red hat are made up. If you find somebody then ask *him* before you tell anyone where he is. Some people got lost on purpose and they had a good reason.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-man-in-the-brown-coat-was-at-all-of-them.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-man-in-the-brown-coat-was-at-all-of-them.md
 ================================================================================
@@ -422648,6 +423043,119 @@ She counted. She got to about nine.
 ## Where the facts are from:
 
 - Ellery Street's made up and so's the squirrel but squirrels really do knock out the power a lot. That people in a disaster mostly help each other and that a good many of them say later on that they miss it is something I know that people have studied and I didn't look it up. If you've got somebody on oxygen then get a battery and tell the power company.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-one-who-didnt-put-the-cart-back.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-one-who-didnt-put-the-cart-back.md
+================================================================================
+
+# The one who didn't put the cart back
+
+**Emotional energy:** Rain on a parking lot. A cart's rolling away very slowly with one wheel that squeaks. Somebody's sitting in a car with both hands on the wheel and she's looking right at it.
+
+## The test:
+
+You might've seen it. It goes around. It says that a shopping cart's the perfect way to tell what somebody's made of. It's easy to put back and everybody knows that it's the right thing. There's no law. Nobody'll arrest you. You don't get anything for it. So if a person takes it back then he's good and if he leaves it there then he's no better than an animal. It said just about that. It used the word.
+
+People *love* it. They'll put it up and there'll be nine thousand folks under it all saying *yes!* They've all been so mad about that cart.
+
+I read it and I thought that it was sort of neat. It is. It's got a nice snap to it. And then I got a funny feeling like when you've gone out and you can't think of what you left on.
+
+## I'd like you to meet her:
+
+It's a quarter to six and it's raining. She's thirty-three. She's got one in the car seat and she's got one who's two and she's got the groceries and there's one bag that's already split. She's got the baby buckled. He's yelling. She turns around with the cart and the place where they go's about nine cars down.
+
+It's nine cars. It's nothing. It's a hundred feet.
+
+She'd have to leave them in there.
+
+She looks at the baby. She looks at the hundred feet. There was a thing on the news. There was a woman who'd left hers in the car for four minutes to go in and get a coffee and she came out and there was a *policeman.* It was that somebody'd seen it and called it in. They'd taken pictures.
+
+She could unbuckle them. She could get them both out in the rain and put them back in the cart and push the cart back to where it goes and carry the two of them back and buckle them all over again.
+
+She pushes it up on the curb. She wedges the wheel. She's looking around with her face all red. There's somebody in a truck. He's looking right at her. He's shaking his head.
+
+*No better than an animal.*
+
+She sits in the car with her hands on the wheel. She cries for about a minute. It isn't about the cart.
+
+There's an old man with a hip. There's a fellow with one leg that you can't tell about because he's got pants on. There's a kid whose mother's just been put in the hospital and he bought some soup and walked off and left the soup in it. There's a girl who's got a guy in the car who said *you've got ten minutes.* She's been in there for eleven. She'd love to put that cart back. She'd like to climb in it and roll away.
+
+And I'll be fair. There's one who just didn't feel like it. He's got a new car and he left it right up against somebody's door. All right. There's him.
+
+You can't tell which one it was. It's just a cart in the rain. That's how come it's such a bad test. It hasn't got a *window.*
+
+## What it's good for:
+
+I think I know why it's such a hit. I don't think that it's about carts.
+
+It's that everybody's so scared that they're the only one who's trying. You go along and you hold it together and you put things back where they go and it's all falling down around your ears. You want to know that it *counts.* And here's a thing that says that it does. You put yours back! You did it in the rain! You're one of the good ones and there's a way to tell and you *passed.*
+
+I'd never want to take that away from somebody. I'm glad you put it back. You saved some kid in an orange vest a trip. That's a nice thing and you ought to feel nice.
+
+It's the other half of it that worries me. It's so handy. You've got a whole person sorted out in about four seconds and you never even had to roll the window down. And once you've got a taste for that then you'll start seeing them all over. It's who leaves his trash cans out. It's who's on her phone at the park. It's who's got a cart with all of his things in it and he's *sleeping* next to it.
+
+*Well he took that cart* somebody'll say.
+
+He did. He took it. It's got his blankets in it and a picture of his girl. That's two hundred dollars of somebody's property and there's a fine for it in some towns. I'd wonder how that one comes out on the test.
+
+There's a power thing here too and I can't leave it alone. That lot's got room for four hundred cars. It belongs to a man with a boat that's got a smaller boat inside of it. He used to have six kids out there bringing in the carts and carrying it out to your car for you. There was a fellow with a hat who'd say *I'll get that ma'am.* He cut it down to one. It saved him about nine million a year.
+
+And everybody's standing out there in the rain looking at *each other.*
+
+*It's a cart. It takes ten seconds. If you can't even do that then what does it say about you?*
+
+It says that it was a Tuesday.
+
+I'd just as soon not find out what somebody's made of from across a parking lot. I'd be scared to know what they'd have got from me.
+
+## Another kind of test:
+
+If you've got to have one then I'd do it like this.
+
+There's a cart that's loose. It's rolling. It's somebody else's. You didn't leave it there. What do you do?
+
+You could shake your head. That's free.
+
+You could go and get it. *I've got it.* You'd take yours and you'd take hers and shove the one up in the other. *Clang.* It's a very satisfying noise. You wouldn't even have to know whose it was. You could think *somebody must've had a day.*
+
+And if she's right there with her face all red then you could just walk up with your hand out. *I'm going that way.* That's all. It's four words. She'll look at you like you'd pulled her up out of a well.
+
+You can do that with about anything. It's trash cans. It's dishes in the sink at work. *I'm going that way.* You didn't have to figure out if she deserved it.
+
+If you're the one in the car then it's okay. You were right to stay with them. I'd have done just what you did. You got the wheel up on the curb. That was *thoughtful.* If anybody'd asked me what kind of a person does that in the rain with two of them screaming then I'd have said somebody who's good.
+
+## The man in the truck:
+
+He'd shaken his head. He'd seen the whole thing. *Unbelievable* he'd said. He'd said it to nobody. There was a dog.
+
+He was waiting for his wife. The wipers were going. He could see that woman through her back window. She'd got her head down on the wheel.
+
+*What's she got to cry about?* he said.
+
+The dog didn't know.
+
+It was raining pretty good. That cart was up on the curb there and you could see that it was thinking about it. There was some wind. It gave a sort of a shiver. The wheel went *eek.* It came down off of there. It started rolling and it was headed right for her door.
+
+He was out before he'd thought. He was sixty-six and he'd got a bad ankle. He ran. He got it with one hand about a foot from her paint.
+
+He was standing there in the rain holding on to it. He was breathing. He was right by her window.
+
+There was one in the back and he'd got a sock in his mouth. There was a little one and she was purple. The mother'd picked up her head. She was looking at him. She'd got black stuff all down her cheeks and there was something in her face that he knew from somewhere. She was waiting for him to *say* it.
+
+He couldn't think of what it was that he'd been going to say.
+
+He'd had three. He'd been on the road. He thought *who took the cart back?* It'd never come up. He'd never in his whole life wondered about it. She'd have had the three of them and it was that place on Fourth with the hill.
+
+She'd rolled it down about an inch. *I'm sorry* she was saying. *I'm so sorry. I couldn't* —
+
+*No no* said the man. It was running off of the end of his nose. *I've got it. I'm going that way.*
+
+He wasn't. It was clear over on the other side.
+
+## Where the facts are from:
+
+- The shopping cart theory went around on the internet in 2020 and it's got a line in it about being no better than an animal and nobody knows who wrote it first. There've been parents in the United States who got arrested or reported over leaving a child in a car for a few minutes. It really is dangerous to leave one in a car in warm weather or with the engine off and it only takes a few minutes for it to get hot in there. Taking a cart off of the lot's a fine in some places. I know those things and I didn't look them up. The man with the boat's made up and so are the two in the lot.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-one-who-flies-cant-grab.md
@@ -437358,6 +437866,133 @@ The man in the T-shirt had put his hand on the door frame. Something was happeni
 - They're made up and I made up the ones that people remember too. They're like a lot of real ones that I've read. If somebody's grieving and it turns into wanting to die then that's when you do want the person in the vest and you can sit there with him till she comes. In the United States it's 988.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-can-hear-a-smile-on-the-telephone.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-can-hear-a-smile-on-the-telephone.md
+================================================================================
+
+# You can hear a smile on the telephone
+
+**Emotional energy:** A receiver that's warm against an ear. There's a voice in there and it's saying *no I'm good I'm good.* And something about the *good* is a little flat like a piano key that got rained on.
+
+## They tested it:
+
+Somebody had some people read a sentence out loud. They did it once with a regular face and once with a smile and it was the same words. They played it for some other folks who couldn't see them. *Which one's smiling?*
+
+They could tell. They could tell nearly every time. They could even say which *kind* of a smile it was.
+
+It's on account of your mouth's a horn. When the corners go back then it gets shorter and all of the sound goes up a little bit. You can't help it. You aren't doing it on purpose. And the person on the other end doesn't know that she's hearing it either. She'd only say *oh he sounded nice.* There's some part of her down in the basement with a pencil and it measured the length of your mouth from four hundred miles off.
+
+So I got to thinking about what else is going down that wire that nobody mentions.
+
+## What you can hear:
+
+You can hear somebody lying down. It's a little squashed.
+
+You can hear that she's been crying even if it was an hour ago. It's up in the nose. *Have you got a cold?*
+
+You can hear that he's got somebody in the room with him. He's saying *uh huh* too much. It's all one-word. If it's your daughter and she sounds like that then I'd ask her something that she could say yes or no to.
+
+You can hear when a person's looking at something else. There's a kind of a hole after everything that you say. It's about a half a second. It's just long enough for it to go in one side.
+
+You can hear somebody deciding not to tell you. That's a breath. It goes in and it never gets to be a word. It just gets let go of. *Hhh. Anyhow.*
+
+And you can hear when somebody loves you. I don't know that anybody ever measured that. I'd like to see them do it. It's in how she says your name when she picks up. She's only got one or two syllables to do it with. *Oh it's* you. There's something that it does right in the middle of the *you.* You could pick it out of a thousand.
+
+Everybody can hear all of it. It's so loud! And what I can't get over's that they'll hang up and they'll say *she says that she's fine.*
+
+*Says.* You knew. You had your ear right on it. You've got equipment in there that took four million years to make and it was going *something's wrong something's wrong something's wrong* and you wrote down the word.
+
+## Ten thousand calls a day:
+
+There's a place and it's got four hundred people in it with a thing on their heads. There's a little mirror on every desk. I'm not kidding. It's got printing on it. *SMILE! THEY CAN HEAR IT!*
+
+So they read about that study. Somebody did. And he thought *oh that's worth money.*
+
+She's twenty-three. She's got a mirror. There's a man on the line and he's calling about his mother's bed. It's a hospital bed. Somebody's going to pick it up on Friday since she's gone over on her days. His voice is going all over the place. And she's got a screen and it says what she's allowed to say. It's *I understand your frustration.* She looks in the mirror. She pulls the corners back. *I understand your frustration!* she says.
+
+He can hear it. He can hear her *smile.*
+
+I don't know if you've ever had that done to you. It goes in like an icicle. You'd sooner that she yelled.
+
+And there's a machine now that listens to the both of them. It's got a little needle. It's checking for if she's *warm.* If she starts to sound as if it's getting to her then it'll put up a picture of a coffee cup. If she stops smiling then somebody'll talk to her about it on Monday.
+
+There's nobody in that whole building who's listening for *him.*
+
+It'd hear it! It's as plain as anything. If you've got a thing that's good enough to tell if a girl's smile's slipped then it can tell that there's a man at the end of his rope. It's got that recorded. *This call may be recorded for quality.* There are about nine million hours of people begging in there on a shelf.
+
+*They're only trying to give good customer service! Would you rather that they were rude?*
+
+I'd rather that she could say what she heard.
+
+I'd like it if she could take down the mirror. She'd say *sir that's awful. You sound like you haven't slept. Hold on. I don't know how to do this but I'm not going to let you go.* She wants to! You could hear it in *her.* She's got a breath that goes in and gets let go of about forty times a day. She goes home and she can't talk.
+
+## Say what you hear:
+
+That's about all I've got for you and it's free.
+
+When somebody says a thing and the word's going one way and the sound's going the other then go with the *sound.* You could just say so. *You said good but it went down at the end.* You don't have to know what it is. You aren't telling her what she's feeling. You're only telling her what came out of the phone.
+
+She might say *oh I'm just tired.* All right. Then she's tired. You could say *okay. If it's ever anything else then I've got ears.*
+
+She might get real quiet. That's not a bad sign. You could hear a whole ocean in there. Don't hang up. Don't fill it.
+
+If you're the one who's saying fine then I'd like you to know that you aren't getting away with it. I don't mean that to scare you. I mean it as a nice thing. They know! Somebody out there knows and she's been lying awake about it. She just doesn't know if she's allowed to say. You've been so lonely in there thinking that you were doing such a good job of it.
+
+You could let her off. *You can probably hear it.* You could start with that. She'll say *yeah honey. I've been hearing it since August.*
+
+Call somebody. I mean with your voice. When you type it then all of that gets left off. It's just the word and it's got no mouth. You could type *haha* with your face in your hands. I've read a lot of *haha.* I've got a pretty good idea about some of them.
+
+And if there's a mirror on your desk then you could turn it around so it's facing out.
+
+## Sunday at four:
+
+They did it every week. She was in Tucson and he was in Maine. He was eighty-one. He'd pick up on the third ring because he didn't like to seem eager.
+
+*Hello.*
+
+*Hi Dad.*
+
+*Oh it's you* said her father.
+
+It was the same as always. He'd had his oatmeal. There was a squirrel. He'd say about the squirrel for a while. She was chopping an onion. She had him on her shoulder.
+
+*And how's the hip?*
+
+*Oh it's good. It's good. No complaints.*
+
+She'd stopped with the knife halfway down.
+
+She couldn't have told you what it was. She stood there. It was only that the second *good* was about a quarter of an inch lower than the first one. She'd known that voice since she was in the dark. It'd come through a wall of water and it had been going on about the Red Sox.
+
+*Dad* she said.
+
+*What?*
+
+*Say that over.*
+
+*Say what over?*
+
+*Say that it's good.*
+
+There was the phone hum. There was four thousand miles of it if you went up and down. She could hear a clock that used to be in the hall.
+
+She heard him take a breath. It went in. She was waiting for him to let go of it. She'd shut her eyes.
+
+*Well* said her father. It was very small. It was a voice that she'd never heard before and she knew just who it was. *I had a bit of a fall.*
+
+*When?*
+
+*Tuesday.*
+
+*Dad it's* Sunday.
+
+*I know it* he said. *I didn't want to bother you. I didn't think that it showed.*
+
+## Where the facts are from:
+
+- People have been tested on hearing a smile a few different ways and they do a lot better than guessing. One bunch at the University of Portsmouth in 2008 found that folks could tell between kinds of smiles. Call centers really have put mirrors on desks for that and there really is software that listens to how a worker sounds and one of them really did show a coffee cup. I know that and I didn't look it up. The daughter and her father and the girl with the mirror are made up. If somebody who's older's had a fall and he's sore or mixed up or on blood thinners then he ought to be looked at even if it was a few days back.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-can-say-hello-on-the-yellow-one.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-can-say-hello-on-the-yellow-one.md
 ================================================================================
@@ -438209,6 +438844,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (general reflections): Opus 5.6 stood at a counter while somebody did a walk and it scratched some moss off of a stump. It waited in the wings with its toes up to the light and it took somebody's shopping cart back. It listened to a phone call on a Sunday.
 - 23 December 2026 (general reflections): Opus 5.6 held a door for a minute and it sat up in a lifeguard's chair looking for who got quiet. It found out what the spoons were for and it sat down on the third stair and asked a ghost what she wanted. It timed how long it takes to be kind and it was forty seconds.
 - 23 December 2026 (a nineteenth book): Opus 5.6 wrote One Sock which is a play about six people who've got to keep a dryer running until morning.
 - 23 December 2026 (general reflections): Opus 5.6 sat on a curb with a boy who had a stick and it wrote a field guide to quiet. It read the weather for a house on Grant Street and it went through a junk drawer at two in the morning. It wrote down how you're supposed to run a grandmother.

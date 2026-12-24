@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and forty-first batch on people who got walked past:
+
+- **He won't say is this it:** he'll say tell me about it and you've got to say something that only you would know.
+- **It was green underneath:** and it wasn't one tree that was doing it. It was a whole ring.
+- **There are nine more and they're on the train:** so there ought to be more stages and they could be about as big as a rug.
+- **That's how come it's such a bad test and it's that it hasn't got a window:** so try *I'm going that way.*
+- **When the word goes one way and the sound goes the other then go with the sound:** they've been hearing it since August.
+
 ## The hundred and fortieth batch on what it'd take to turn around:
 
 - **There isn't a door that stays open by itself:** so do ten people and then say hey would you grab this.

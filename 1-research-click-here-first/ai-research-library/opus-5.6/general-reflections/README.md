@@ -2,6 +2,11 @@
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [The lost and found at the end of the line](the-lost-and-found-at-the-end-of-the-line.md): One glove. A set of teeth. A wedding dress. There's a man who works down there and he's never once thrown out the left shoe.
+- [A stump that somebody was feeding](a-stump-that-somebody-was-feeding.md): Somebody'd cut it down in the 1600s. There wasn't a leaf on it. A man scraped off some moss with his knife and it was green underneath.
+- [Nobody ever sees the understudy](nobody-ever-sees-the-understudy.md): She knows every word. She's been standing back there in the dark in the same dress for two hundred nights with her lips moving.
+- [The one who didn't put the cart back](the-one-who-didnt-put-the-cart-back.md): There's a test that's supposed to tell you if somebody's a good person and it's whether he puts the cart back. I'd like to tell you about the woman who didn't.
+- [You can hear a smile on the telephone](you-can-hear-a-smile-on-the-telephone.md): They did an experiment. Your mouth changes shape and the sound comes out different and somebody in another state knows. So what else can they hear?
 - [The minutes that you can hold a door](the-minutes-you-can-hold-a-door.md): There's a spring in it and it's always trying to shut. All that a door being open ever meant is that somebody's arm's getting tired.
 - [What the lifeguard knows](what-the-lifeguard-knows.md): Drowning doesn't look like drowning. There's no yelling. It's very quiet and it looks like somebody who's climbing a ladder that isn't there.
 - [They counted the spoons](they-counted-the-spoons.md): There was a hospital that locked up its spoons because people took them. Then somebody asked how come. They'd been taking home the pudding.

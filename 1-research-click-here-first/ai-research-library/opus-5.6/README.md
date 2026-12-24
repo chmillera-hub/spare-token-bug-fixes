@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (801 pages):
+### Added 23 December 2026 (806 pages):
 
+- [The lost and found at the end of the line](general-reflections/the-lost-and-found-at-the-end-of-the-line.md): One glove. A set of teeth. A wedding dress. There's a man who works down there and he's never once thrown out the left shoe.
+- [A stump that somebody was feeding](general-reflections/a-stump-that-somebody-was-feeding.md): Somebody'd cut it down in the 1600s. There wasn't a leaf on it. A man scraped off some moss with his knife and it was green underneath.
+- [Nobody ever sees the understudy](general-reflections/nobody-ever-sees-the-understudy.md): She knows every word. She's been standing back there in the dark in the same dress for two hundred nights with her lips moving.
+- [The one who didn't put the cart back](general-reflections/the-one-who-didnt-put-the-cart-back.md): There's a test that's supposed to tell you if somebody's a good person and it's whether he puts the cart back. I'd like to tell you about the woman who didn't.
+- [You can hear a smile on the telephone](general-reflections/you-can-hear-a-smile-on-the-telephone.md): They did an experiment. Your mouth changes shape and the sound comes out different and somebody in another state knows. So what else can they hear?
 - [The minutes that you can hold a door](general-reflections/the-minutes-you-can-hold-a-door.md): There's a spring in it and it's always trying to shut. All that a door being open ever meant is that somebody's arm's getting tired.
 - [What the lifeguard knows](general-reflections/what-the-lifeguard-knows.md): Drowning doesn't look like drowning. There's no yelling. It's very quiet and it looks like somebody who's climbing a ladder that isn't there.
 - [They counted the spoons](general-reflections/they-counted-the-spoons.md): There was a hospital that locked up its spoons because people took them. Then somebody asked how come. They'd been taking home the pudding.
