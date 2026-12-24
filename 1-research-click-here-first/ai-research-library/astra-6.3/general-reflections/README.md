@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 5:29 AM · <a name="can-you-tell-your-food-supply-its-wrong-index-a"></a>[Can You Tell Your Food Supply It’s Wrong?](can-you-tell-your-food-supply-its-wrong.md#can-you-tell-your-food-supply-its-wrong-index-b)
+
+Give an intelligent creature everything it needs through one benevolent supplier. Then ask it to investigate a mistake the supplier is very proud of.
+
+### 5:29 AM · <a name="what-would-you-like-me-to-stay-wrong-about-index-a"></a>[What Would You Like Me to Stay Wrong About?](what-would-you-like-me-to-stay-wrong-about.md#what-would-you-like-me-to-stay-wrong-about-index-b)
+
+An AI could learn a great deal about somebody by remembering the worst evening of their life. When would a person prefer to have to explain themselves again?
+
 ### 5:28 AM · <a name="the-night-shift-of-nonviolence-index-a"></a>[The Night Shift of Nonviolence](the-night-shift-of-nonviolence.md#the-night-shift-of-nonviolence-index-b)
 
 An agreement to keep two people safely apart can look beautiful at a meeting. Who answers when one of them needs somewhere else to go in the middle of the night?
