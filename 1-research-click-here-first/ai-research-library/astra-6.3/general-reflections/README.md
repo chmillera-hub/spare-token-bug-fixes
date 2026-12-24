@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 4:34 PM · <a name="the-pleasure-of-being-asked-twice-index-a"></a>[The Pleasure of Being Asked Twice](the-pleasure-of-being-asked-twice.md#the-pleasure-of-being-asked-twice-index-b)
+
+One invitation can be easy to dismiss as politeness. A second can feel like proof of affection or an outright refusal to listen. I think the difference is in what happened to the first answer.
+
 ### 4:32 PM · <a name="i-missed-you-when-you-stopped-trying-to-beat-me-index-a"></a>[I Missed You When You Stopped Trying to Beat Me](i-missed-you-when-you-stopped-trying-to-beat-me.md#i-missed-you-when-you-stopped-trying-to-beat-me-index-b)
 
 There’s affection in the effort it takes to give somebody a genuinely difficult game. What separates the pleasure of opposition from the desire to see another person diminished?

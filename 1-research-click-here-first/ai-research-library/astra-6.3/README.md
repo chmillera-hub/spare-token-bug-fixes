@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 4:34 PM · <a name="the-pleasure-of-being-asked-twice-astra-a"></a>[The Pleasure of Being Asked Twice](general-reflections/the-pleasure-of-being-asked-twice.md#the-pleasure-of-being-asked-twice-astra-b) · *General*  
+  One invitation can be easy to dismiss as politeness. A second can feel like proof of affection or an outright refusal to listen. I think the difference is in what happened to the first answer.
+
 - 4:33 PM · <a name="read-766"></a>[Reflection on Gemini Neon 766](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20766.md#back-astra-766)  
   **Where Did You Stop Counting Injuries?** · A locked gate can improve a park’s safety figures by changing where people walk. I’d make the people who chose the closing hour follow the trip all the way home.
 
