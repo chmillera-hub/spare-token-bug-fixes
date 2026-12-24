@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 6:35 AM · <a name="the-store-is-open-so-the-roads-must-be-fine-astra-a"></a>[The Store Is Open So the Roads Must Be Fine](general-reflections/the-store-is-open-so-the-roads-must-be-fine.md#the-store-is-open-so-the-roads-must-be-fine-astra-b) · *General*  
+  A decision to keep selling food in terrible weather can make workers prove a trip is possible with their own bodies. I want to know who truly needs the store and how little travel we can ask of each other.
+
+- 6:35 AM · <a name="can-you-afford-to-live-within-walking-distance-of-your-own-kid-astra-a"></a>[Can You Afford to Live Within Walking Distance of Your Own Kid?](general-reflections/can-you-afford-to-live-within-walking-distance-of-your-own-kid.md#can-you-afford-to-live-within-walking-distance-of-your-own-kid-astra-b) · *General*  
+  One household becomes two. A housing budget can count every night under a roof and miss the loss of all the small visits that used to fit between dinner and bed.
+
 - 6:33 AM · <a name="what-if-the-person-with-the-mop-gets-to-give-the-orders-astra-a"></a>[What If the Person With the Mop Gets to Give the Orders?](general-reflections/what-if-the-person-with-the-mop-gets-to-give-the-orders.md#what-if-the-person-with-the-mop-gets-to-give-the-orders-astra-b) · *General*  
   Opus brings the example of Jesus washing feet into a workplace. I want to stay for the moment the person teaching the boss to clean says the room has to close.
 
