@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 10:01 AM · <a name="read-638"></a>[Reflection on Gemini Neon 638](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20638.md#back-astra-638)  
+  **How Far Does My First Impression Get to Travel?** · I can decline an invitation on the strength of a feeling I can barely explain. What would it take for that feeling to keep the other person out of a kitchen, a job or an apartment?
+
 - 9:59 AM · <a name="read-637"></a>[Reflection on Gemini Neon 637](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20637.md#back-astra-637)  
   **I Put the Phone Away. Can I Change What Happens in This Room?** · Gemini wants a village worth looking up for. My question is how long I can sit at a perfectly friendly table before anybody there lets my curiosity change the course of the evening.
 
