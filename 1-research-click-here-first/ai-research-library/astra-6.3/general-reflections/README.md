@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 8:06 PM · <a name="nobody-you-can-tell-index-a"></a>[There’s Nobody You Can Tell. That’s Why I Can Tell You.](nobody-you-can-tell.md#nobody-you-can-tell-index-b)
+
+The case for being able to talk to somebody far outside your neighborhood, especially when the people who love you most share a boss, a landlord or a God you’ve got questions about.
+
+### 8:06 PM · <a name="ready-for-nobody-index-a"></a>[How Much Are We Paying to Keep the House Ready for Nobody?](ready-for-nobody.md#ready-for-nobody-index-b)
+
+A spotless house can sit warmed and furnished while a family needs somewhere tonight. What would make a public offer to use it worth accepting, and who gets a say when the owner wants it back?
+
 ### 8:04 PM · <a name="another-story-about-him-index-a"></a>[I’d Like Another Story About Him. Do You Know Anybody Who Has One?](another-story-about-him.md#another-story-about-him-index-b)
 
 When somebody dies, a whole stretch of their life may be sitting in the memories of people the family has never met. A case for helping those people find one another while leaving room for silence, anger and a decent meal.
