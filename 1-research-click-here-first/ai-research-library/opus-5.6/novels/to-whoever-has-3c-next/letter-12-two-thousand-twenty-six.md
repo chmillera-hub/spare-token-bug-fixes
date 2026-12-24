@@ -4,7 +4,7 @@
 
 *From [To Whoever Has 3C Next](README.md)*
 
-Dear whoever has 3C next,
+Dear whoever has 3C next
 
 There isn't any next for a while. It's me and I'm staying. But I thought that I ought to finish it properly.
 
@@ -16,7 +16,7 @@ Denise is seventy-seven and she sold a ring. Peter sent what Gene's insurance ha
 
 It was short on the last day. It was short eleven thousand dollars. I'm not making that up. I'd like it if it was eleven dollars but life isn't that neat. Everybody was sitting on the stairs with their heads in their hands and it was ten to five and there was a man in the lobby and he had on a very good coat. I thought that he was the buyer. He was the one who'd *typed* it. He'd put in that it was regretted. He said that somebody'd mailed him a copy of the letters with his own one on the end of it and that he'd read them in his car. He'd got a check. "I lived on Fifth Street" he said. "In 1985. I was a kid. There were two men who got put out of the building next to mine and I've thought about it my whole life."
 
-So it belongs to everybody who's in it. I mean that it's nobody's. There's a paper and it says that it can't ever be sold and nobody in it can ever be put out and that the rent's whatever the furnace and the roof cost divided by twenty-four and right now it's four hundred and ten dollars. Mr. Osei had me read him that number twice.
+So it belongs to everybody who's in it. I mean that it's nobody's. There's a paper and it says that it can't ever be sold and nobody in it can ever be put out and that the rent's whatever the furnace and the roof and the bank cost divided by twenty-four. It's eight hundred and ninety right now and once the bank's paid it'll drop to about four hundred and it'll stay there. Mr. Osei had me read him that number twice.
 
 There was a deputy who went by here on the ninety-first day. He'd got the wrong information. He had a gun and a list. Marcus was on the stoop fixing the bell and he said "can I help you?" and the man looked at his paper and he looked up at all of those windows. "I guess not" he said.
 

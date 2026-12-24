@@ -4,7 +4,7 @@
 
 *From [To Whoever Has 3C Next](README.md)*
 
-To the next family,
+To the next family
 
 I am Hector Ruiz. My daughter is writing this down because her English is better. She is eleven and her name is Ana. I say it and she writes it and she is not supposed to put in anything of her own. (I'm not going to. Ana)
 

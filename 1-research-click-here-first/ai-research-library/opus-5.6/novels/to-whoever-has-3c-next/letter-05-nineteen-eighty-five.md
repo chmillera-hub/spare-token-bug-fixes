@@ -4,7 +4,7 @@
 
 *From [To Whoever Has 3C Next](README.md)*
 
-Dear Marta and Denise and Hector and Ana and Walter,
+Dear Marta and Denise and Hector and Ana and Walter
 
 I hope you don't mind if I write to you and not to whoever's next. I feel like I know you.
 

@@ -4,7 +4,7 @@
 
 *From [To Whoever Has 3C Next](README.md)*
 
-Hello,
+Hello
 
 I'm Priya and I've got a rule about not touching other people's things but I dropped a contact lens.
 

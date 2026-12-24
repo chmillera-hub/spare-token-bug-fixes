@@ -4,7 +4,7 @@
 
 *From [To Whoever Has 3C Next](README.md)*
 
-to whoever,
+to whoever
 
 i dont have paper so this is on the back of the notice. sorry about the printing. my names Marcus. me and my mom and my sister have been here since 05. im 16
 

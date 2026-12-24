@@ -4,7 +4,7 @@
 
 *From [To Whoever Has 3C Next](README.md)*
 
-Dear Wall,
+Dear Wall
 
 It's Marcus. I'm twenty-seven and I'm lying on this floor. Priya's got the lease and I've got the couch in 3D because it was on the listing as "furnished." It's green. There's a spring in it that'll kill you.
 

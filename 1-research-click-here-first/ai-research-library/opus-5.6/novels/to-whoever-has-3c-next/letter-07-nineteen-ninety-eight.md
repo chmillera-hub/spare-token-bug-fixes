@@ -4,11 +4,11 @@
 
 *From [To Whoever Has 3C Next](README.md)*
 
-Dear everybody in the wall,
+Dear everybody in the wall
 
 My name is Ana Ruiz Delgado. I was eleven the last time that I wrote in here and I put things in the parentheses.
 
-I've been back for two years. I didn't tell anyone that it was on purpose. I got divorced and I needed a place and I was going down the listings with a pen and I saw the address. My hand went cold. I thought *it can't be.* It's five-sixty now. I went up the stairs and I put my hand on that door frame before I'd even said hello to the man and there I was. I'm forty-one inches with my hair up.
+I've been back for two years. I didn't tell anyone that it was on purpose. I got divorced and I needed a place and I was going down the listings with a pen and I saw the address. My hand went cold. I thought *it can't be.* It's five-sixty now. I went up the stairs and I put my hand on that door frame before I'd even said hello to the man and there I was. I'm four foot eight with my hair up.
 
 I waited until he'd gone. I lay down on the floor in my good skirt.
 

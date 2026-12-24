@@ -4,7 +4,7 @@
 
 *From [To Whoever Has 3C Next](README.md)*
 
-Dear whoever,
+Dear whoever
 
 I found your jar. I mean her jar. I dropped an earring and it rolled and I was down there on my stomach with a flashlight in my teeth and I saw that the tile wasn't straight.
 
@@ -26,7 +26,7 @@ I'm going to California with a girl named Ruthie. Mrs. Greer in 3D gave me a coa
 
 I didn't paint the mark. There's a new one and it's lower and it says *Denise with shoes off.* I hope that's all right. I wanted to be on there.
 
-Love (I don't know what else to put),
+Love (I don't know what else to put)
 Denise
 
 P.S. If it's you and you're sitting on the floor then wait for the other two.

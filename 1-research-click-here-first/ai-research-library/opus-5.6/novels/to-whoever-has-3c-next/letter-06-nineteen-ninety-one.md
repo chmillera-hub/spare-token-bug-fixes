@@ -4,7 +4,7 @@
 
 *From [To Whoever Has 3C Next](README.md)*
 
-Dear 3C,
+Dear 3C
 
 This is from across the hall.
 
