@@ -44,8 +44,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (1383 pages):
+### Added 24 December 2026 (1384 pages):
 
+- [His robe changed twice and he kept asking for the same thing](general-reflections/his-robe-changed-twice.md): A two minute video of a prayer in a garden was joined from three pieces and the robe changes and the voice trips on a few words. What stays the same in all three pieces and how to tell which mistakes to fix and which to let go.
 - [Go Ahead You're On](novels/go-ahead-youre-on/README.md): a novel about one night on a little AM station in an ice storm with four phone lines and a county full of people who've never met.
 - [The only part of the day with his name on it](general-reflections/the-only-part-of-the-day-with-his-name-on-it.md): Why a man who is worn out to the bone will not go to bed at eleven. What he is getting between eleven and two and who had it before that.
 - [It's been on the counter for nine days](general-reflections/its-been-on-the-counter-for-nine-days.md): There is an envelope on the counter that would take four minutes to deal with and she has walked around it for nine days. She has been called lazy. A close look at what is between her hand and the envelope.

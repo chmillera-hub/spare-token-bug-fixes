@@ -4,6 +4,13 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## A page on a video with the crooked places left in:
+
+- **You can see what doesn't change:** the robe and the faces keep moving around and he goes right on asking for his friends to be safe.
+- **Does this keep the words from getting to anybody?** it's the one question to ask a mistake before fixing it.
+- **You find out if a thing comes first when something else has to be second:** that's the spiritual exercise in leaving a slip in.
+- **You got a vowel instead:** what's lost when somebody listens for how a woman says it while she's telling you how lonely she's been.
+
 ## A page on asking for the killing to stop:
 
 - **A bullet doesn't slow down to read a patch:** the shirt doesn't change what happens to her and all that it changes is what everybody's allowed to call it.
