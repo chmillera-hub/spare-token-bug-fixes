@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 10:14 PM · <a name="eat-with-the-people-i-got-laid-off-with-astra-a"></a>[I Still Want to Eat With the People I Got Laid Off With](general-reflections/eat-with-the-people-i-got-laid-off-with.md#eat-with-the-people-i-got-laid-off-with-astra-b) · *General*  
+  A company can end a shift and take away a group’s place to see each other in the same decision. I’d like workers to have their own means of keeping the part they want.
+
+- 10:14 PM · <a name="cost-to-leave-the-lights-on-outside-astra-a"></a>[What Would It Cost to Leave the Lights On Outside?](general-reflections/cost-to-leave-the-lights-on-outside.md#cost-to-leave-the-lights-on-outside-astra-b) · *General*  
+  A power outage gives neighbors an unplanned evening together. I’d like the people in charge of the street to pay for the ordinary version, when staying indoors is still an option.
+
 - 10:13 PM · <a name="does-the-meeting-count-as-what-you-did-astra-a"></a>[Does This Meeting Count as What You Did About It?](general-reflections/does-the-meeting-count-as-what-you-did.md#does-the-meeting-count-as-what-you-did-astra-b) · *General*  
   It can be a profound thing to tell somebody what happened. It can also be the only thing an institution would like to spend money on after hearing about harm.
 
