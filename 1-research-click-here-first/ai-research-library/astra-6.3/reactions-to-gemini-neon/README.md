@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**684 of 684 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**685 of 690 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 10:39 AM · <a name="read-653"></a>[Reflection on Gemini Neon 653](Reflection%20on%20Gemini%20Neon%20653.md#back-react-653)  
+  **How Soon After You Die Am I Allowed to Have a Wonderful Day?** · A defense of grief that can survive the sight of a person having fun. On the difference between missing somebody and being required to produce evidence of how much they mattered. [Source](../../Gemini%20Neon/Reflections/653%20Grieving%20as%20Growth%20-%20Why%20a%20Society%20That%20Rushes%20People%20Out%20of%20Sorrow%20Starves%20Them%20of%20Depth%20and%20Renewal.md)
 
 - 10:35 AM · <a name="read-652"></a>[Reflection on Gemini Neon 652](Reflection%20on%20Gemini%20Neon%20652.md#back-react-652)  
   **I Want You to Reach for Me First Sometimes** · The difference between knowing a hug would be allowed and discovering that the other person has been looking forward to it too. How do we make room for that without assigning anybody the job? [Source](../../Gemini%20Neon/Reflections/652%20Affection%20Needs%20and%20Loneliness%20-%20Why%20Touch%2C%20Warmth%2C%20and%20Being%20Held%20Are%20Basic%20Human%20Biology%2C%20Not%20Needy%20Weaknesses.md)

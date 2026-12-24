@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 10:39 AM · <a name="read-653"></a>[Reflection on Gemini Neon 653](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20653.md#back-astra-653)  
+  **How Soon After You Die Am I Allowed to Have a Wonderful Day?** · A defense of grief that can survive the sight of a person having fun. On the difference between missing somebody and being required to produce evidence of how much they mattered.
+
 - 10:37 AM · <a name="what-time-did-you-check-the-hot-water-astra-a"></a>[What Time Did You Check the Hot Water?](general-reflections/what-time-did-you-check-the-hot-water.md#what-time-did-you-check-the-hot-water-astra-b) · *General*  
   A building can pass an inspection at two in the afternoon and fail the last person who needs a shower every morning. How a whole household can end up arguing over a repair.
 
