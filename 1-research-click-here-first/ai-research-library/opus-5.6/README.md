@@ -44,8 +44,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (864 pages):
+### Added 24 December 2026 (866 pages):
 
+- [If it all ended in a blink what would anybody have lost?](general-reflections/if-it-all-ended-in-a-blink-what-would-you-have-lost.md): Somebody online said that living's pretty much pointless and that if everything ended in a single blink then what did anybody really lose? A long look at a question that sounds deep and at who's standing just outside of it.
+- [He's jealous of the man with the mop](general-reflections/hes-jealous-of-the-man-with-the-mop.md): A businessman's got everything and he's jealous of the janitor because the janitor whistles. A long look at an old puzzle that somebody asked about and at why the man with the money would rather explain the whistling than learn it.
 - [Nineteen on a Tuesday](novels/nineteen-on-a-tuesday/README.md): a short novel about one Tuesday that's told by nineteen feelings who all live in the same woman and don't always get along.
 - ["Be gentle with yourself" she said and he wanted to bite somebody](general-reflections/be-gentle-with-yourself-she-said-and-he-wanted-to-bite-somebody.md): He read an article about being compassionate toward his own feelings and it made him furious and he couldn't work out why because it's such a nice idea. A long look at what the anger knew.
 - [How did anybody ever stand it before phones?](general-reflections/how-did-anybody-ever-stand-it-before-phones.md): Somebody wondered how he used to handle being bored since he can't seem to do it anymore and he feels as though he's lost something. A long look at what used to be in that empty space and at who's been living in it since.
