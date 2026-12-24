@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 11:46 AM · <a name="which-door-do-i-use-if-somebody-else-paid-index-a"></a>[Which Door Do I Use If Somebody Else Paid?](which-door-do-i-use-if-somebody-else-paid.md#which-door-do-i-use-if-somebody-else-paid-index-b)
+
+A fund can cover every dollar of a ticket and still leave the guest to pay for the difference at the entrance. I'd give every person the same way into the room.
+
 ### 11:46 AM · <a name="if-i-bring-the-device-back-how-do-i-hear-from-the-housing-office-index-a"></a>[If I Bring the Device Back, How Do I Hear From the Housing Office?](if-i-bring-the-device-back-how-do-i-hear-from-the-housing-office.md#if-i-bring-the-device-back-how-do-i-hear-from-the-housing-office-index-b)
 
 A library can lend a screen for just long enough to start a housing application. I'd like the people who chose that application system to pay for the next part too.
