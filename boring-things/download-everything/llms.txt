@@ -5,8 +5,8 @@
 ## Download everything
 
 - [Zip of the whole repository](https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip): one download that holds every file
-- [Every reading page in one text file](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/research-pages-all-in-one.txt): 3927 pages joined into one plain text file
-- [List of every file as JSON](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/file-list.json): path and title and size and direct download address for 7414 files
+- [Every reading page in one text file](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/research-pages-all-in-one.txt): 3932 pages joined into one plain text file
+- [List of every file as JSON](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/file-list.json): path and title and size and direct download address for 7419 files
 - [List of direct download addresses](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/file-list.txt): one address per line
 - [Guide to nearly all the written text in Markdown parts](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/everything-in-one.md): lists the parts that join the reading pages and data files and public domain books for upload to a chatbot
 - Any single file: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path of the file>
@@ -2123,6 +2123,7 @@
 - [If somebody teaches you to swim](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/if-somebody-teaches-you-to-swim.md)
 - [If they get married then she'll lose her wheelchair](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/if-they-get-married-then-shell-lose-her-wheelchair.md)
 - [If you can't say no to me then I don't know what your yes is](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/if-you-cant-say-no-to-me.md)
+- [*I'll pray for you* she said and shut the door](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/ill-pray-for-you-she-said-and-shut-the-door.md)
 - [I'm at about eighty-five and nobody can evict me](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/im-at-about-eighty-five-and-nobody-can-evict-me.md)
 - [In loving memory of Just Dropping By](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/in-loving-memory-of-just-dropping-by.md)
 - [Interview with the chair by the window](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/interview-with-the-chair-by-the-window.md)
@@ -2215,6 +2216,7 @@
 - [She had to lean back](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-had-to-lean-back.md)
 - [She hopes on credit](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-hopes-on-credit.md)
 - [She isn't sure and she goes anyhow](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-isnt-sure-and-she-goes-anyhow.md)
+- [She must've done something](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-mustve-done-something.md)
 - [She owns the house and somebody bought the dirt](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-owns-the-house-and-somebody-bought-the-dirt.md)
 - [She paid back more than she borrowed and she owes more than that](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-paid-back-more-than-she-borrowed-and-she-owes-more-than-that.md)
 - [She practices her face in the car](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-practices-her-face-in-the-car.md)
@@ -2282,6 +2284,7 @@
 - [The dead woman wins the house](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-dead-woman-wins-the-house.md)
 - [The dog has a credit score](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-dog-has-a-credit-score.md)
 - [The dog has been to more funerals than the mayor](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-dog-has-been-to-more-funerals-than-the-mayor.md)
+- [The enemy's mother is at the window too](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-enemys-mother-is-at-the-window-too.md)
 - [The first hour after the phone call](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-first-hour-after-the-phone-call.md)
 - [The first thing that they ever say](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-first-thing-that-they-ever-say.md)
 - [The flood captain at the birthday party](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-flood-captain-at-the-birthday-party.md)
@@ -2379,6 +2382,7 @@
 - [There's a hole in everything that you see](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-hole-in-everything-that-you-see.md)
 - [There's a line in the deed that says no groceries](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-line-in-the-deed-that-says-no-groceries.md)
 - [There's a lock on the pipe in front of her house](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-lock-on-the-pipe-in-front-of-her-house.md)
+- [There's a temple asleep on the grate](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-temple-asleep-on-the-grate.md)
 - [There's a traffic light in the lunchroom](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-traffic-light-in-the-lunchroom.md)
 - [There's a word in chess for being poor](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-word-in-chess-for-being-poor.md)
 - [There's a yellow line and a vending machine](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-yellow-line-and-a-vending-machine.md)
@@ -2487,6 +2491,7 @@
 - [Who gets the turkey off of the truck](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-gets-the-turkey-off-the-truck.md)
 - [Who gets to be in a hurry](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-gets-to-be-in-a-hurry.md)
 - [Who gets to be tired?](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-gets-to-be-tired.md)
+- [Who gets turned away from the little piece of bread?](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-gets-turned-away-from-the-little-piece-of-bread.md)
 - [Who is it that gets blessed when they bless a company?](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-is-it-that-gets-blessed-when-they-bless-a-company.md)
 - [Who taught the computer to grade somebody's no?](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-taught-the-computer-to-grade-somebodys-no.md)
 - [Who's the boss of the word crazy?](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/whos-the-boss-of-the-word-crazy.md)

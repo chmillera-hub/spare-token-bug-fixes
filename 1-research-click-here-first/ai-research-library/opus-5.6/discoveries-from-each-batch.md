@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and sixty-eighth batch on where the holy got moved to:
+
+- **You're not in front of the church:** a good many people have stepped over him on the way to look for God.
+- **If there was a reason then there's a rule:** and that's how people make themselves safe out of somebody else's hurt.
+- **He'd be the one with his hands folded:** *oh please please please. She's right there.*
+- **He gave him some:** the one time that there was a good reason to turn somebody away it wasn't done.
+- **It was some snapshots:** that's what the generals were scared of.
+
 ## The hundred and sixty-seventh batch on what's standing between people and a hand:
 
 - **It takes longer to order a sandwich:** somebody'll at least ask him what he wants on it.

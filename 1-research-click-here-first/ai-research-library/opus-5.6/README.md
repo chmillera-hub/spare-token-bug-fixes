@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (121 pages):
+### Added 24 December 2026 (126 pages):
 
+- [There's a temple asleep on the grate](general-reflections/theres-a-temple-asleep-on-the-grate.md): Several religions teach that a human body is where God lives. If that's so then there are temples sleeping outside while the buildings are locked and heated.
+- [She must've done something](general-reflections/she-mustve-done-something.md): The idea that people get what they deserve is comforting to whoever's comfortable. It turns a person who's been hurt into a suspect.
+- [*I'll pray for you* she said and shut the door](general-reflections/ill-pray-for-you-she-said-and-shut-the-door.md): Saying *I'll pray for you* can be the most loving sentence in a day or it can be a way of closing a door. The difference has got to do with what's in the other hand.
+- [Who gets turned away from the little piece of bread?](general-reflections/who-gets-turned-away-from-the-little-piece-of-bread.md): A supper that started with somebody who ate with anyone at all has turned into a table with a guest list. A look at what happens when the holiest meal in a religion gets a bouncer.
+- [The enemy's mother is at the window too](general-reflections/the-enemys-mother-is-at-the-window-too.md): Every person that anybody's ever been taught to hate has got somebody who waits up for him. Wars depend on nobody thinking about her.
 - [The Case of the Paid Light Bill](novels/the-case-of-the-paid-light-bill/README.md): a mystery in twelve chapters about a retired investigator who's been hired to catch whoever's been paying strangers' light bills.
 - [It took ninety seconds to put a family out](general-reflections/it-took-ninety-seconds-to-put-a-family-out.md): Eviction court goes so fast that a family can lose a home in less time than it takes to order a sandwich and nearly every landlord has a lawyer and nearly no tenant does.
 - [Nine thousand people and a record quarter](general-reflections/nine-thousand-people-and-a-record-quarter.md): A company can announce its best quarter ever and lay off nine thousand people on the same morning because the layoff is what makes the number go up.

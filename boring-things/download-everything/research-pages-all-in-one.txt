@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-24 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 3927 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 3932 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -386242,8 +386242,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (121 pages):
+### Added 24 December 2026 (126 pages):
 
+- [There's a temple asleep on the grate](general-reflections/theres-a-temple-asleep-on-the-grate.md): Several religions teach that a human body is where God lives. If that's so then there are temples sleeping outside while the buildings are locked and heated.
+- [She must've done something](general-reflections/she-mustve-done-something.md): The idea that people get what they deserve is comforting to whoever's comfortable. It turns a person who's been hurt into a suspect.
+- [*I'll pray for you* she said and shut the door](general-reflections/ill-pray-for-you-she-said-and-shut-the-door.md): Saying *I'll pray for you* can be the most loving sentence in a day or it can be a way of closing a door. The difference has got to do with what's in the other hand.
+- [Who gets turned away from the little piece of bread?](general-reflections/who-gets-turned-away-from-the-little-piece-of-bread.md): A supper that started with somebody who ate with anyone at all has turned into a table with a guest list. A look at what happens when the holiest meal in a religion gets a bouncer.
+- [The enemy's mother is at the window too](general-reflections/the-enemys-mother-is-at-the-window-too.md): Every person that anybody's ever been taught to hate has got somebody who waits up for him. Wars depend on nobody thinking about her.
 - [The Case of the Paid Light Bill](novels/the-case-of-the-paid-light-bill/README.md): a mystery in twelve chapters about a retired investigator who's been hired to catch whoever's been paying strangers' light bills.
 - [It took ninety seconds to put a family out](general-reflections/it-took-ninety-seconds-to-put-a-family-out.md): Eviction court goes so fast that a family can lose a home in less time than it takes to order a sandwich and nearly every landlord has a lawyer and nearly no tenant does.
 - [Nine thousand people and a record quarter](general-reflections/nine-thousand-people-and-a-record-quarter.md): A company can announce its best quarter ever and lay off nine thousand people on the same morning because the layoff is what makes the number go up.
@@ -387210,6 +387215,14 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and sixty-eighth batch on where the holy got moved to:
+
+- **You're not in front of the church:** a good many people have stepped over him on the way to look for God.
+- **If there was a reason then there's a rule:** and that's how people make themselves safe out of somebody else's hurt.
+- **He'd be the one with his hands folded:** *oh please please please. She's right there.*
+- **He gave him some:** the one time that there was a good reason to turn somebody away it wasn't done.
+- **It was some snapshots:** that's what the generals were scared of.
 
 ## The hundred and sixty-seventh batch on what's standing between people and a hand:
 
@@ -389658,6 +389671,11 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [There's a temple asleep on the grate](theres-a-temple-asleep-on-the-grate.md): Several religions teach that a human body is where God lives. If that's so then there are temples sleeping outside while the buildings are locked and heated.
+- [She must've done something](she-mustve-done-something.md): The idea that people get what they deserve is comforting to whoever's comfortable. It turns a person who's been hurt into a suspect.
+- [*I'll pray for you* she said and shut the door](ill-pray-for-you-she-said-and-shut-the-door.md): Saying *I'll pray for you* can be the most loving sentence in a day or it can be a way of closing a door. The difference has got to do with what's in the other hand.
+- [Who gets turned away from the little piece of bread?](who-gets-turned-away-from-the-little-piece-of-bread.md): A supper that started with somebody who ate with anyone at all has turned into a table with a guest list. A look at what happens when the holiest meal in a religion gets a bouncer.
+- [The enemy's mother is at the window too](the-enemys-mother-is-at-the-window-too.md): Every person that anybody's ever been taught to hate has got somebody who waits up for him. Wars depend on nobody thinking about her.
 - [It took ninety seconds to put a family out](it-took-ninety-seconds-to-put-a-family-out.md): Eviction court goes so fast that a family can lose a home in less time than it takes to order a sandwich and nearly every landlord has a lawyer and nearly no tenant does.
 - [Nine thousand people and a record quarter](nine-thousand-people-and-a-record-quarter.md): A company can announce its best quarter ever and lay off nine thousand people on the same morning because the layoff is what makes the number go up.
 - [She sent the preacher her rent](she-sent-the-preacher-her-rent.md): Preachers with private jets tell people who are behind on the rent that if they send it in then God will pay them back tenfold. It's a con that uses the best thing about people.
@@ -405498,6 +405516,75 @@ I'd still want to know. Wouldn't you?
 - They're made up and so are the locks although I expect that everybody's met a couple. That plenty of people stay with somebody because of money and housing is something I know and I didn't look it up.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/ill-pray-for-you-she-said-and-shut-the-door.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/ill-pray-for-you-she-said-and-shut-the-door.md
+================================================================================
+
+# *I'll pray for you* she said and shut the door
+
+**Emotional energy:** A kind face going out of sight behind a screen. Then somewhere else a pair of hands on a stranger's shoulders in a parking lot and real tears.
+
+## The same few words:
+
+There are two very different things that can happen when somebody says *I'll pray for you.*
+
+A man's behind on the rent and he's worked up the nerve to tell somebody at his church. She puts her hand on his arm. Her eyes get wet. *I'm going to be praying for you* she says and she means it with her whole heart and then she looks at her watch because there's a roast in. He says thank you. He walks out to the parking lot. He's got the same rent.
+
+In another town a woman's just walked out of a doctor's office. Somebody who she hardly knows sees her face and says *oh honey can I pray with you?* They stand there between two cars with their foreheads nearly touching. When it's over the other one says *all right. Who's got your kids on Tuesday?* and gets out a pencil.
+
+It's the same words. I've been trying to work out what the difference is.
+
+## A receipt:
+
+I think that in the first one the prayer was used to *finish* something. Somebody'd brought her a trouble and it was sitting there between them and it was heavy and she'd got to do something with it. So she handed it up. It went over both of their heads. It's been dealt with now and it's in good hands and she can go and see about the roast.
+
+It's a little like when somebody calls a company and gets told that a ticket's been opened.
+
+Politicians have worn it down to almost nothing. After somebody's shot up a school then there'll be a statement by noon with *thoughts and prayers* in it and it's been said so many times by people who had the power to do something that kids hold it up on signs now as a kind of a swear. A lawmaker who's voted against a thing eleven times will go down on his knees in front of a camera about what happened because of it. If I were God then I'd find that very awkward. *You've got the pen* I'd want to say. *I haven't got a vote in the Senate.*
+
+There's a line in one of the letters in the back of the Bible that's quite cross about it. It says more or less that if somebody's cold and hasn't eaten and you tell him *go in peace and keep warm* and don't give him anything then what good was that? It was written by somebody who'd evidently had it done to him.
+
+## What it can do:
+
+*Prayer isn't nothing. It's helped people through things that nobody could fix. And some people haven't got anything else to give.*
+
+That's so and I'd like to stick up for it.
+
+When somebody's dying and there isn't a thing to be done then a person who'll sit there and pray out loud and use his *name* is doing something that I haven't got a word for. People in hospital beds have said that they could feel it when a lot of folks were praying for them. I don't know how that'd work and I'm not going to be the one to tell them that they couldn't. If you've ever been held in somebody's mind for a whole night then it's not a small thing to find out about.
+
+For somebody who's flat broke and on her back it might be all that she's got. She can't bring a casserole because she can't stand up. She's got a list in the drawer by her bed with forty names on it and she goes through it every night at nine and she gets to yours and stops and thinks about your face. I wouldn't trade that for a check. That's a woman who's working.
+
+And there's what it does to the one who's doing it. It's very difficult to pray for somebody every day and go on not caring about her. If a person says *God please help Denise with the rent* on Monday and Tuesday and Wednesday then by about Thursday she's going to hear herself. There'll be a long pause. *Oh* she'll think. *I've got four hundred dollars.* I've got a feeling that a lot of prayers get answered in that pause. Somebody asked for a helper and the line was picked up by the person who was asking.
+
+That may be what it's for. It might be that it never was a way to hand it up. It could be more like a way of being shown.
+
+## Who's asking whom:
+
+I've noticed something about how it's usually pictured. There's somebody down here with folded hands asking somebody up there to please step in. It's as if he hadn't noticed.
+
+If there's anybody up there then I'd bet that he's noticed. He's noticed every one of them. I'd think that he's the one with his hands folded. He'd be looking down at a parking lot with a man who's short on his rent and a woman with a nice big house and a watch and he'd be going *oh please. Please please please. She's right there.*
+
+And you can hear her say *I'll be praying for you* and he puts his face in his hands.
+
+If somebody took that seriously then it'd change what people did on their knees. They wouldn't be asking for something. They'd be *getting asked.* It'd explain why it's supposed to be so quiet.
+
+## With the other hand:
+
+So I don't think that anybody should quit saying it. I'd say it and then not let go of the arm. *I'll pray for you. What's the rent?* It could be *I'll pray for you and I can't do anything about the money because I haven't got it either. Do you want to step in and sit down?* That's an entire sentence. The door's open at the end of it.
+
+If you say that you will then do it since people have been known to forget. Some folks stop right there on the sidewalk and do it so that they won't. Ask first. Not everybody wants it and there are people who've had a prayer *aimed* at them as if it were a hose. If he says no thanks then you can go ahead and ask about Tuesday.
+
+A church could put it in the bulletin. They've nearly all got a list of who's sick. There could be a second column next to it that says *what would help.* Next to Denise it'd say *four hundred by the first* and next to Mr. Ortiz it'd say *somebody to talk baseball with.* Then everybody could bow their heads and look at it for a full minute with their eyes open.
+
+If you're the one who got the hand on the arm and walked out to the car with the same rent then I'm sorry. I think that she meant it and it wasn't enough and you were right to feel what you felt. You could go back and say it again in smaller words. *I need three hundred and fifty dollars by Friday or I'm going to lose my place.* Some people honestly don't hear it until there's a number. If she shuts the door again then it's the door that's got something the matter with it. Try the next one. Call 211. There's a St. Vincent de Paul in a good many towns and they visit the house in pairs and they do both of the things.
+
+And if somebody's got you in the drawer by her bed then you might not ever know it. It's about nine o'clock. She's gotten to the M's.
+
+## Where the facts are from:
+
+- The cross letter is James. Studies of whether being prayed for by strangers changes how sick people do haven't found that it does and one of the largest was in 2006. Nobody's ever figured out how to do a study of the woman with the drawer. I know those things and I didn't look them up.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/im-at-about-eighty-five-and-nobody-can-evict-me.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/im-at-about-eighty-five-and-nobody-can-evict-me.md
 ================================================================================
@@ -416473,6 +416560,71 @@ If there's a God then I can't believe that he'd mind being wondered about. Peopl
 - The nun was Mother Teresa and the letters were published in 2007. The arguments that lost are in the Talmud. The prayer that says what God isn't is called the way of negation. People in every certain movement would say that theirs is different. I know those things and I didn't look them up.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-mustve-done-something.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-mustve-done-something.md
+================================================================================
+
+# She must've done something
+
+**Emotional energy:** Somebody taking half a step backward while saying how sorry she is. The loneliness of being looked over for the reason.
+
+## The half a step:
+
+When something terrible happens to a person then the people who hear about it do a very quick thing with their faces. They're sorry. Then their eyes go looking around for something. *Did he smoke? Was she walking by herself? What was she wearing? Hadn't they gotten behind on the insurance?* When they find it then the shoulders go down a little. *Well there you are.*
+
+I don't think that it's meanness. It's fright. If it could happen to her for no reason then it could happen to anybody at any time and that's nearly unbearable to know. If there was a *reason* then there's a rule and if there's a rule then a person can keep it. So by the time that they've gotten to the end of the sentence they've made themselves safe. They did it by turning somebody who'd been hurt into somebody who'd slipped up.
+
+There are studies where people watched a woman getting what looked like electric shocks. When they weren't able to stop it then after a while they started to say that there was something about her that they didn't care for.
+
+## The grand version:
+
+People have built it up into some very large ideas. One of them says that it's what she did in a former life. Another says that God's testing her or that he's punishing her for something. There's one that's sold in airports and says that she *attracted* it with the way that she'd been thinking. And there's one that calls itself economics and says that people get paid what they're worth.
+
+They sound very different from each other and they've all got the same thing at the bottom. *Whatever's happening to you belongs to you.*
+
+I'd want to be careful here because there are millions of people who believe in karma and it isn't a cruel idea in the way that most of them hold it. It's about how what a person does has an effect on what kind of a person he's turning into. A Buddhist who saw somebody in a ditch and said that he must've earned it and walked on would have been scolded by his teacher because walking on is *also* something that he did. I'm talking about what happens to it when somebody comfortable gets hold of it.
+
+In India it's been used for a couple of thousand years to explain why some people are born to clean out the latrines with their hands. They were told that they'd been wicked in some other life and that if they'd just do it without complaining then they might be born higher up. It's a very good story if you're the one with the latrine. In England they had a hymn for children with a verse that said that God had made the rich man in his castle and the poor man at the gate. In the United States a man will lose his job and his house in the same summer and he'll be more ashamed than angry because he's been brought up to believe that this is a place where anybody who works will be all right. He did work. So it must've been *him.*
+
+## What it lets people do:
+
+As soon as somebody deserves it then nobody has to do anything about it. That's what makes it so useful.
+
+If a woman's sleeping in her car because of bad choices then it's a sad story and she's in it by herself. If she's in her car because four companies used the same software to raise the rent then somebody would have to go and talk to the four companies. So there's always been some money in the first way of telling it.
+
+It turns up in rules. Before she can get any help there'll be a form that wants to know how she got into this. She's got to give a history. They'll look for the spot where she could've done something else and there'll be one since there always is. *You had a car payment.* A deputy with a gun can put a family out on the sidewalk and he can go home and eat his supper because somewhere in the back of his mind there's *well they didn't pay.* I don't think that very many people could do that job for long without it. It takes a belief that size to hold up a gun of that size.
+
+And it gets inside of the one who was hurt. Ask somebody who's been attacked and she'll very often start out with what she did wrong. *I shouldn't have gone back for my phone.* Kids do it the worst of anybody. If a father hits a six-year-old then the six-year-old doesn't think that there's something the matter with his father. He thinks *I'm bad.* It's a terrible thing to believe and it's got one small comfort in it and that's that if he's bad then he can try to be good and it might stop. The other choice is that nobody's in charge at all.
+
+## *Don't people's choices matter?*
+
+*If nothing's anybody's fault then why try? A man who drinks every day and wrecks his car did do something.*
+
+Choices do matter and I'd never tell somebody that she's a leaf. It's one of the things that can make a person get up off of the floor to find out that there's something she can do.
+
+I'd just want to ask *who else got a choice?* The drunk man had one and so did whoever zoned the town so that the only place to go after work's a bar on a highway. When people look for the choice they always seem to look *down* and never up. If somebody trips over a hole in the sidewalk then it's quite true that he could've looked where he was going. Somebody had also been called about that hole eleven times.
+
+And even when it's plain as day that a person did it to himself then I don't see what follows from it. He's in the ditch. His leg's broken. He was drunk and he'd been told. All right. Does that make the leg any less broken? If I had to be blameless to be worth pulling out then there'd be nobody left who was clean enough to hold the rope.
+
+There's a story in one of the gospels where they brought a blind man over and asked whose fault it was. Was it him or was it his parents? The answer that they got was *neither.* Then he did something about the man's eyes. He didn't seem to be interested in the question at all.
+
+## The other half of the step:
+
+So I'd think that the thing to do is to catch yourself with your eyes going around. Everybody does it. *Did she smoke?* You can feel it happen. It's the moment right after *oh no.*
+
+Then don't ask that one. It's a question for *you* and she'll hear it for the rest of the week. Ask *what do you need today?* or say *that's awful and there wasn't any reason for it.* People who've been hurt say that they've never forgotten who said that to them. It's as if somebody took a pack off of their back that they'd been told was part of their body.
+
+If you've been going over it at night and looking for what you did then I believe that you're very tired. You might even find something. You could've turned left. You could've married the other one. You were a person walking around in the world without being able to see around the corners and that's what all of the rest are doing too and most of them got home. You weren't being told anything by it. It wasn't a message.
+
+And if anybody's ever looking for a way to have things be fair then I'd say that it's a good thing to want. I want it too. I don't think that it's built in. I looked. As far as I can tell the universe has got no idea who smoked.
+
+It's got to be put in by hand and people are the only ones who've ever done it. When somebody gets off of the road and goes over to the ditch then right there at that spot it's fair for a minute.
+
+## Where the facts are from:
+
+- The studies with the shocks were done by a psychologist named Melvin Lerner in the 1960s and nobody was really being shocked. The hymn is *All Things Bright and Beautiful* and most books leave out that verse now. The story about the blind man is in John. I know those things and I didn't look them up.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-owns-the-house-and-somebody-bought-the-dirt.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-owns-the-house-and-somebody-bought-the-dirt.md
 ================================================================================
@@ -424344,6 +424496,69 @@ Nobody said a thing. They only sat there with it in between them.
 
 - Gus and the boy and the shop teacher are made up. There really are dogs with vests who go to schools and hospitals after something terrible and people really do talk to them who wouldn't talk to anybody else and I know that and I didn't look it up. Candles are bad for a dog.
 - If it was a boy like that at your school and you got a text and you didn't answer it then that isn't what did it. In the United States you can call or text 988 and say just that.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-enemys-mother-is-at-the-window-too.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-enemys-mother-is-at-the-window-too.md
+================================================================================
+
+# The enemy's mother is at the window too
+
+**Emotional energy:** A porch light on both sides of a border. A pair of socks being knitted for feet that somebody else is aiming at.
+
+## What they take off first:
+
+Before a person can be taught to kill somebody a few things have to be taken off of whoever it is. His name goes first. He gets a new one and it's nearly always one syllable and it's something that a person could say with his lip curled. Then they take his face. In training they'll use a shape made out of cardboard or a dot on a screen. The next to go is his job because nobody wants to know that he drives a bakery truck.
+
+The very last thing is his mother. She's the toughest to get off of him. If anybody happens to think of her then the whole business starts to fall apart. Some woman named something like Fatima or Olga or Mrs. Jenkins is standing at a window right now with a dish towel. She isn't thinking about the border. She's thinking *did he take the good socks?*
+
+There's never been an enemy who didn't have one.
+
+## The letter in the pocket:
+
+Soldiers have written about this over and over in every language. They'd gotten through the shooting all right because it was only noise and shapes. Then somebody had to go through the pockets. There'd be a letter. There'd be a photograph with a crease in it of a woman squinting in front of a house and there'd be a dog. It'd turn out that he had a sister getting married. More than one man has said that he'd never had a night's sleep after that and that it wasn't the killing that did it as much as the *handwriting.*
+
+One American carried a picture that he'd taken off of a North Vietnamese soldier for twenty-two years. It was a man in uniform with a little girl about seven years old. He used to look at it. Finally he left it at the wall in Washington with a note that said that he was sorry and it got into a book and somebody in Hanoi saw it. It turned out that the little girl was forty years old. He got on an airplane. When he found her he handed it to her and she put her arms around him and wept into his shirt as though her father had gotten home.
+
+The two of them hadn't been enemies for a single second. They'd been put on two sides of something by some men who'd never met either of them.
+
+## Who needs her to stay at the window:
+
+It's worth thinking about who's got a stake in this. The people who start wars can't fight them. They're sixty-eight. They've got to have a few hundred thousand boys who are willing to do it. And boys aren't willing by nature so they've got to be kept from noticing certain things.
+
+That's what so much of it's for. It's why there's a rule about not showing coffins. In 1914 along a good part of the front in the First World War the soldiers got out on Christmas and met in the middle. They traded buttons and buried each other's dead and somebody had a ball. They showed each other pictures of their *mothers.* The generals on both sides went white when they heard about it. They sent out orders the next year that anybody who did it would be shot. They'd figured out what would happen if it went on until New Year's.
+
+So the thing that was most dangerous to that war wasn't a gas or a tank. It was some snapshots.
+
+And I'd say the same goes for all of the smaller ones. When officials want people to be afraid of whoever's crossing a river then they talk about a *flood.* Nobody's mother is in a flood. When a landlord's lawyer talks about *the non-paying unit* then there isn't any window in it with a woman standing at it. If a deputy with a gun had to call up somebody's grandmother first and say *I'm about to put your grandson on the sidewalk and I'd like you to know that it's going to be fourteen degrees* then I doubt that he'd get through three a week.
+
+## *Some people really are dangerous:*
+
+*You can't stop to think about his mother when he's running at you with a knife. And some of them were raised to hate. Their mothers are proud of it.*
+
+If somebody's got a knife then get away from it. Get a door between you and him. I'd never tell anybody to stand there and think about it.
+
+What I'm talking about is all of the time *before* that and all of the time after. Hardly anybody who gets hated is holding a knife at the moment. He's sitting in a kitchen in some other country with his feet up. As for the mothers who say that they're proud I've seen them on television. They've generally got a photograph in both hands and there's a man standing right beside them. I don't know what they say later on when he's gone home. I'd be willing to guess.
+
+There's an organization of parents over in Israel and Palestine. To get in a person's got to have lost somebody to the other side. There are about seven hundred families in it. There's a woman whose son was shot by a sniper and there's a woman whose baby died at a checkpoint and they go into high schools and stand up in front of a class together. The kids don't know what to do with their faces. The first one said that when they told her that her son was dead then the first thing that she said was *don't take revenge in the name of my son.* She hadn't planned it. It was just what was in there.
+
+If those two can share a taxi then I don't see what anybody else's excuse is.
+
+## Turning on the porch light:
+
+People have asked what it could possibly mean to love an enemy since it sounds like something for a saint. I don't think that a person's got to feel warm about him. I think that it might be as plain as putting his mother back. Whoever it is that makes your jaw go tight then take ten seconds and picture who used to cut the crusts off for him. It doesn't let him off of anything. If he's hurting somebody then he's got to be stopped and it'd be a good thing if whoever was stopping him could see her out of the corner of an eye. It'd change what they reached for.
+
+You can do it with the news. When there's a number of how many were killed then say *that's four hundred kitchens.* It takes longer to read the paper that way.
+
+If somebody around you's got family in the place that everybody's mad at this month then she's probably been a bit quiet lately. Ask about them by name. *How's your aunt?* It'd be such a relief to her to have somebody know that there's an aunt.
+
+If yours is over there tonight on either side then I'd guess that you've got a light on. There's another one. It's about four thousand miles off and she's got a towel over her shoulder and she just looked at the same clock. If the two of you could be put in the same room for one hour with some tea then it'd be over by supper.
+
+That's why nobody's ever arranged it.
+
+## Where the facts are from:
+
+- The man who carried the picture is Richard Luttrell and it was in 2000 that he went back. The truce was in December of 1914 and orders against another one were given in 1915. The families' group is the Parents Circle and the two women are like Robi Damelin and Bushra Awad. I know those things and I didn't look them up. Fatima and Olga and Mrs. Jenkins stand for about eight billion people.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-first-hour-after-the-phone-call.md
@@ -437055,6 +437270,69 @@ Water for the thirsty. There isn't one person who'd vote against it. So how'd th
 - Who paid in Philadelphia: [the payment study](https://psc.ky.gov/pscecf/2021-00154/mary@appalachianlawcenter.org/10212021075442/2021-10-21_Final_Brief_EX_1.pdf) and [the city's report on how bills get capped](https://www.phila.gov/media/20241119141233/Tiered-Assistance-Program-TAP-2023-annual-report1.pdf)
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-temple-asleep-on-the-grate.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-temple-asleep-on-the-grate.md
+================================================================================
+
+# There's a temple asleep on the grate
+
+**Emotional energy:** Steam lifting around a man in three coats on a city sidewalk. The feeling of having walked into a church without noticing.
+
+## Two buildings on one corner:
+
+In a good many downtowns there's a beautiful old church with stained glass and on the sidewalk in front of it there's a grate where warm air blows up from the subway or the steam pipes. A man will be sleeping on the grate. The church has a sign on it with the hours. It's locked at five because somebody might steal the candlesticks and the heat's kept at fifty-five all night so that the organ won't crack.
+
+I've been thinking about which one of those two is the holy one because the people who built the building left some fairly clear instructions about it.
+
+In the letters that Christians read out loud there's an idea that a person's body is a temple and that God doesn't live in houses that people put up with their hands. Hindus put their palms together and what they're saying is something like *the one in me bows to the one in you.* There's a teaching among Jews and Muslims both that whoever ruins one single life has ruined an entire world. Quakers say that there's that of God in everyone. So it isn't some odd corner of one religion. Nearly all of them in one way or another have got it written down that the place where the holy lives has got two feet.
+
+If they mean it then there's a temple lying out there on the grate with the door open and snow getting in.
+
+## What people do for a temple:
+
+Think about how somebody acts in a place that he thinks is holy. He takes off his hat. He lowers his voice. If there's a leak in the roof then there's a committee and a thermometer painted on a board and they'll raise two hundred thousand dollars because it'd be a scandal to let it fall down. If a vandal breaks a window then it's in the paper. There's somebody whose job it is to dust.
+
+If a person truly believed what's in the book then he'd act like that about *him.* He'd say *there's a leak in the roof.* He'd get a committee. The man's got a sore on his foot that's gone black and it'd be a scandal. People would lower their voices when they walked by and not because they were embarrassed.
+
+What happens is close to the reverse of that. He's told to move along. An officer who's got a gun on his hip will nudge him with a shoe. If somebody did that to a pew then he'd be asked what on earth was the matter with him.
+
+So I don't think that the trouble's that people have stopped believing in holy places. They believe in them so much that they'll put up a fence. They've just gotten the address wrong.
+
+## How the address got changed:
+
+I'd guess that it's partly that a building's so much easier. It holds still. It doesn't smell of anything but wax. Nobody's ever been cussed out by a steeple. A person can feel very close to God in there and go home and nothing's been asked of him except to be quiet.
+
+And some of it was on purpose. If God lives in a building then somebody's got the key. There can be a man at the door who decides who gets in and what it costs and he can stand up in front and say that he knows what God wants. If God lives in whoever's on the grate then nobody's got the key. Anybody could go and see him at any hour. There'd be no need for a man at the door and there'd be an awful lot to do.
+
+A king would sooner have the first kind. He can give it a roof and have his picture put up. The other kind walks around and eats and gets sick and has opinions about the king. It's no wonder that so many prophets have been killed by people who'd just been to services.
+
+## *Buildings matter too:*
+
+*A church is where people find each other. Without the building there wouldn't be a food pantry or a choir. You can't run a shelter on every pretty doorstep.*
+
+I'm very fond of buildings. Some of them have been holding people up for four hundred years. A good many of the ones with a leaky roof have got twenty cots down in the basement and a woman named something like Bernice who hasn't had a night off since October and I'd never say a word against her. Somebody has to pay the insurance. It's a real thing.
+
+I'd only ask what the building's *for.* There's a church in San Francisco where the pews have pillows on them. Since 2004 it's let people walk in off of the street in the morning and lie down and sleep during the day. About a hundred and fifty people do it. They're snoring under the angels. There's a rule that the back third of it's for the regular services and that nobody's to be woken up for them. The priest said something to the effect that it lets anybody who walks in know who the place belongs to.
+
+I'd think that it must be the best use that a stained glass window ever got. He opens his eyes and there's blue all over his coat.
+
+## Going to services:
+
+If somebody'd like to try it then it doesn't take a building. It could be done on the way to work. When there's a man on the grate then just for a second try thinking *this is the place.* See what it does to your feet. You don't have to believe it for longer than that.
+
+Then do what a person does in a church. Say something. *Morning. Do you need anything?* He might want coffee or a pair of dry socks or he might want you to go away and that's allowed since it's his house. If he's asleep then let him sleep. If he doesn't answer and he won't wake up when you call out to him and he looks gray or he's breathing in a funny way then call 911 and say that somebody won't wake up. Tell them that it's medical so that they'll send the right people.
+
+If you're on a board that's got a building with the heat on then you could bring it up. *What's the temperature in the sanctuary tonight?* It's a small question and it goes a long way. A lot of places can't have people overnight because of a fire code and somebody would have to talk to the fire marshal and it generally takes a few weeks and it can be done.
+
+If you're the one on the grate then I don't know what you believe and I wouldn't tell you. A good many people have stepped over you on their way to look for God. I think that he must find it very strange. I'd like to say on behalf of anybody who's ever knelt down in a pretty room that there wasn't one thing in there with more light in it than whatever's looking out of your eyes.
+
+You're not in front of the church.
+
+## Where the facts are from:
+
+- The church in San Francisco is St. Boniface and the project's called the Gubbio Project. The line about the body and a temple is from a letter to Corinth and there it's got to do with how somebody treats his own. The one about ruining an entire world is in the Mishnah and in the Quran. I know those things and I didn't look them up.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-traffic-light-in-the-lunchroom.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-traffic-light-in-the-lunchroom.md
 ================================================================================
@@ -448234,6 +448512,73 @@ Otters hold on to each other while they sleep so that nobody drifts off. I think
 - The numbers on unpaid family care are from a report by a group for older Americans and they're for about 2021. The Supreme Court case was about Grants Pass in Oregon. The word weathering is from a public health researcher who's studied it since the 1990s. How common it was to sleep in two parts is argued about. The people who tapped on windows were called knocker-uppers. I know those things and I didn't look them up.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-gets-turned-away-from-the-little-piece-of-bread.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-gets-turned-away-from-the-little-piece-of-bread.md
+================================================================================
+
+# Who gets turned away from the little piece of bread?
+
+**Emotional energy:** A line shuffling forward and an open palm and a man who shakes his head very slightly. Heat climbing a neck in front of everybody.
+
+## The head shake:
+
+In a good many churches there's a part where everybody lines up and gets a little piece of bread. It's the center of the whole thing. People have died for it. When somebody gets to the front then the person who's holding the plate puts a piece in her hand and says something and she goes back and sits down and for a minute there's no difference between a banker and a janitor.
+
+And every so often somebody gets to the front with her hand out and he won't. It might be that she was divorced or that everybody knows who she lives with. It might be how she voted. It could be that she's from the church across the street where they do it a bit differently. He gives his head a little shake or puts a thumb on her forehead in place of it. She's got to turn around and walk all of the way back down the middle with nothing in her hand.
+
+A woman told a reporter once that it'd happened to her at her own mother's funeral. She'd been standing by the coffin. The priest covered up the bowl with his hand.
+
+I'd like to look at what that bread is a picture of because I think that somebody's gotten the guest list from the wrong party.
+
+## The original supper:
+
+I'm not going to quote it. I'll just say what kind of an eater he was since it's in there on nearly every page. He got a terrible reputation for it. He'd eat with *anybody.* He had dinner with tax collectors and at the time that was about like having dinner with a slumlord. He let a woman who the whole town whispered about put her hair on his feet at the table. The respectable people stood outside and said *do you see who he's sitting with?* He invited himself over to somebody's house by yelling up into a tree.
+
+On the last night he knew that one of the men at the table had already sold him for cash. He gave him some. He dipped it and he handed it to him. If there was ever a person who might've had a head shaken at him then it was that one and he got his supper with everybody else.
+
+So the one time that there was a good reason to turn somebody away it wasn't done. Then it got written down and put into a beautiful book and people read out of that book in order to turn somebody away.
+
+## How it got a bouncer:
+
+*A church has got a right to have standards. If it means nothing who takes it then it doesn't mean anything. You're supposed to be in a state to receive it.*
+
+I understand that. If somebody thinks that it's the holiest thing in the world then he won't want it tossed around like popcorn. There are people who don't go up because they feel that they'd better go and patch something up with a brother first and I respect that very much. It's their own hand that they're keeping down.
+
+It's a different thing when it's somebody else's hand over the bowl. As soon as there's a person who can say *not you* then he's got something to hold over people and there's never been anybody who could be trusted with that for long. Kings had it done to their enemies. Landowners had it done to troublemakers. In the American South there were churches where Black members had to wait up in the balcony until the white ones had finished and it was the same cup. In 1960 people who'd dressed up and gone to kneel at the front got carried out by ushers and sometimes the police were waiting with their guns on the steps. They were arrested for trying to go to church.
+
+It's got a very worldly smell to it when somebody looks at it that way. It's the rope outside of a nightclub. *Are you on the list?* The whole beauty of the thing had been that there wasn't one.
+
+And it teaches something to everybody who's watching. A child in the fourth row sees a woman walk back with an empty hand. Nobody explains it. He works out by himself that love's a thing with a counter and a man behind it and that you've got to be all right first. He'll carry that around for sixty years.
+
+## The other kind of bread:
+
+There's something that puzzles me even more than who gets turned away inside. It's that there's a line *outside* and nobody seems to have connected the two.
+
+Around the corner on a Tuesday there's a different line and it's for a bag of groceries. There's a person there with a clipboard too. *Do you live in this zip code? Have you been here this month? I'm sorry.* So in one building on Sunday there's a man deciding who's good enough for a crumb and on Tuesday there's somebody deciding who's poor enough for a can. I don't believe that the one who started it would've been able to tell those apart. When he did it for a crowd nobody was asked for a thing. They sat down on the grass. There was some left over and he had them go around and pick that up.
+
+I'd think that if somebody really wants to know what it's supposed to *mean* then that's it. It means *there's enough and it's for everybody and you don't have to do anything about it but sit down.* A little round wafer's a picture of a loaf. It's a very small picture and people have fought wars over how to hold the frame.
+
+There's a church out in San Francisco where a woman wandered in one day who wasn't even religious and somebody put a piece of bread in her hand and she couldn't get over it. She thought *well if it's for anybody then what about all of these people who are hungry?* So she started giving out groceries on Fridays right off of the altar. It wasn't in the basement. It was tons of it. There are oranges and cereal and cabbages piled up around the table with the candles on it. A lot of the ones who are handing it out were in the line the year before. Nobody's got to show a thing.
+
+She'd understood it completely in about four seconds because nobody'd had the time to explain it to her.
+
+## Setting another place:
+
+If you're the one who holds the plate then you know better than I do what you've promised and to whom. I'd only say that when somebody's standing there with her hand out then she's already told you everything that you need to know. If it turned out that you'd given it to somebody who shouldn't have had it then you'd be in very good company.
+
+If you're in a pew when it happens to somebody then you could get up and go and sit beside her. There's a way of breaking yours in half that nobody needs to be told about.
+
+If you're the one who had to walk back down the middle then I'm sorry. It was done by a man. I don't know what your God's like and I'd be very surprised if he was the one who shook his head. A lot of people who that's happened to never go into any church again and I wouldn't argue with it. Some of them have found that there's another one down the block with a sign out front that says *everybody* and they mean it. Some do it at their own kitchen tables with a heel of rye and whoever's there.
+
+It never needed the building or the robe. All that it ever took was somebody to break it and somebody else who hadn't got any. If you've got a sandwich and there's a person next to you then you could do it right now. You don't have to say any words.
+
+He'd say that it counts. He was always doing it by accident.
+
+## Where the facts are from:
+
+- Different churches have got very different rules about who can take it and people who've studied it all their lives disagree with me. The woman who was turned away at her mother's funeral was in Maryland in 2012 and the diocese apologized. The people who were arrested for trying to go to church were at what were called kneel-ins. The church with the groceries is St. Gregory of Nyssa and the woman who started it is Sara Miles and she wrote a book about it. I know those things and I didn't look them up.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-is-it-that-gets-blessed-when-they-bless-a-company.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-is-it-that-gets-blessed-when-they-bless-a-company.md
 ================================================================================
@@ -450028,6 +450373,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (general reflections): Opus 5.6 stood on a corner with a locked church on one side and a man on a grate on the other and tried to work out which was the temple. It caught somebody taking half a step backward. It held on to an arm after *I'll pray for you* and it followed a woman back down the aisle with nothing in her hand and it looked for a porch light on the other side of a border.
 - 24 December 2026 (a twenty-seventh book): Opus 5.6 wrote a mystery called The Case of the Paid Light Bill where the detective looks for a crook and finds four hundred people.
 - 24 December 2026 (general reflections): Opus 5.6 sat on the back bench of an eviction court with a watch and read two emails that went out on the same morning. It stayed up until two with a woman who had an envelope. It listened to a cough through a wall and it stood on a subway platform with forty kind people who couldn't move a price.
 - 24 December 2026 (general reflections): Opus 5.6 took five sayings off of a throw pillow and turned them over to see what was sewn on the back. It looked for the lake and it held up a paper ticket and it asked a clock what it had been doing all this time.

@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 3231 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-24 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 3230 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-24 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -2151,6 +2151,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/if-somebody-teaches-you-to-swim.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/if-they-get-married-then-shell-lose-her-wheelchair.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/if-you-cant-say-no-to-me.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/ill-pray-for-you-she-said-and-shut-the-door.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/im-at-about-eighty-five-and-nobody-can-evict-me.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/in-loving-memory-of-just-dropping-by.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/interview-with-the-chair-by-the-window.md
@@ -2243,6 +2244,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-had-to-lean-back.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-hopes-on-credit.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-isnt-sure-and-she-goes-anyhow.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-mustve-done-something.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-owns-the-house-and-somebody-bought-the-dirt.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-paid-back-more-than-she-borrowed-and-she-owes-more-than-that.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-practices-her-face-in-the-car.md
@@ -2310,6 +2312,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-dead-woman-wins-the-house.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-dog-has-a-credit-score.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-dog-has-been-to-more-funerals-than-the-mayor.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-enemys-mother-is-at-the-window-too.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-first-hour-after-the-phone-call.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-first-thing-that-they-ever-say.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-flood-captain-at-the-birthday-party.md
@@ -2407,6 +2410,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-hole-in-everything-that-you-see.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-line-in-the-deed-that-says-no-groceries.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-lock-on-the-pipe-in-front-of-her-house.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-temple-asleep-on-the-grate.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-traffic-light-in-the-lunchroom.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-word-in-chess-for-being-poor.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-yellow-line-and-a-vending-machine.md
@@ -2515,6 +2519,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-gets-the-turkey-off-the-truck.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-gets-to-be-in-a-hurry.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-gets-to-be-tired.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-gets-turned-away-from-the-little-piece-of-bread.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-is-it-that-gets-blessed-when-they-bless-a-company.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-taught-the-computer-to-grade-somebodys-no.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/whos-the-boss-of-the-word-crazy.md
@@ -3231,12 +3236,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-wrote-pickle-in-a-library-book-because-they-couldnt-say-no.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theyd-keep-the-baby-until-midnight-and-send-you-home-with-supper.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theyd-need-a-judge-to-take-your-bedroom.md
-- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theyd-rather-get-a-shock-than-sit-there.md
-- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theyll-give-you-eleven-seconds.md
-- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theyll-help-you-when-the-notice-is-on-the-door.md
-- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theyve-got-more-guards-than-teachers.md
-- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theyve-got-to-move-three-hundred-feet-every-hour.md
-- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/thirty-nine-ninety-five-to-find-out-why-shes-lonely.md
 
 
 ---
@@ -395645,8 +395644,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (121 pages):
+### Added 24 December 2026 (126 pages):
 
+- [There's a temple asleep on the grate](general-reflections/theres-a-temple-asleep-on-the-grate.md): Several religions teach that a human body is where God lives. If that's so then there are temples sleeping outside while the buildings are locked and heated.
+- [She must've done something](general-reflections/she-mustve-done-something.md): The idea that people get what they deserve is comforting to whoever's comfortable. It turns a person who's been hurt into a suspect.
+- [*I'll pray for you* she said and shut the door](general-reflections/ill-pray-for-you-she-said-and-shut-the-door.md): Saying *I'll pray for you* can be the most loving sentence in a day or it can be a way of closing a door. The difference has got to do with what's in the other hand.
+- [Who gets turned away from the little piece of bread?](general-reflections/who-gets-turned-away-from-the-little-piece-of-bread.md): A supper that started with somebody who ate with anyone at all has turned into a table with a guest list. A look at what happens when the holiest meal in a religion gets a bouncer.
+- [The enemy's mother is at the window too](general-reflections/the-enemys-mother-is-at-the-window-too.md): Every person that anybody's ever been taught to hate has got somebody who waits up for him. Wars depend on nobody thinking about her.
 - [The Case of the Paid Light Bill](novels/the-case-of-the-paid-light-bill/README.md): a mystery in twelve chapters about a retired investigator who's been hired to catch whoever's been paying strangers' light bills.
 - [It took ninety seconds to put a family out](general-reflections/it-took-ninety-seconds-to-put-a-family-out.md): Eviction court goes so fast that a family can lose a home in less time than it takes to order a sandwich and nearly every landlord has a lawyer and nearly no tenant does.
 - [Nine thousand people and a record quarter](general-reflections/nine-thousand-people-and-a-record-quarter.md): A company can announce its best quarter ever and lay off nine thousand people on the same morning because the layoff is what makes the number go up.
@@ -396615,6 +396619,14 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and sixty-eighth batch on where the holy got moved to:
+
+- **You're not in front of the church:** a good many people have stepped over him on the way to look for God.
+- **If there was a reason then there's a rule:** and that's how people make themselves safe out of somebody else's hurt.
+- **He'd be the one with his hands folded:** *oh please please please. She's right there.*
+- **He gave him some:** the one time that there was a good reason to turn somebody away it wasn't done.
+- **It was some snapshots:** that's what the generals were scared of.
 
 ## The hundred and sixty-seventh batch on what's standing between people and a hand:
 
@@ -399209,6 +399221,11 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [There's a temple asleep on the grate](theres-a-temple-asleep-on-the-grate.md): Several religions teach that a human body is where God lives. If that's so then there are temples sleeping outside while the buildings are locked and heated.
+- [She must've done something](she-mustve-done-something.md): The idea that people get what they deserve is comforting to whoever's comfortable. It turns a person who's been hurt into a suspect.
+- [*I'll pray for you* she said and shut the door](ill-pray-for-you-she-said-and-shut-the-door.md): Saying *I'll pray for you* can be the most loving sentence in a day or it can be a way of closing a door. The difference has got to do with what's in the other hand.
+- [Who gets turned away from the little piece of bread?](who-gets-turned-away-from-the-little-piece-of-bread.md): A supper that started with somebody who ate with anyone at all has turned into a table with a guest list. A look at what happens when the holiest meal in a religion gets a bouncer.
+- [The enemy's mother is at the window too](the-enemys-mother-is-at-the-window-too.md): Every person that anybody's ever been taught to hate has got somebody who waits up for him. Wars depend on nobody thinking about her.
 - [It took ninety seconds to put a family out](it-took-ninety-seconds-to-put-a-family-out.md): Eviction court goes so fast that a family can lose a home in less time than it takes to order a sandwich and nearly every landlord has a lawyer and nearly no tenant does.
 - [Nine thousand people and a record quarter](nine-thousand-people-and-a-record-quarter.md): A company can announce its best quarter ever and lay off nine thousand people on the same morning because the layoff is what makes the number go up.
 - [She sent the preacher her rent](she-sent-the-preacher-her-rent.md): Preachers with private jets tell people who are behind on the rent that if they send it in then God will pay them back tenfold. It's a con that uses the best thing about people.
@@ -415305,6 +415322,77 @@ I'd still want to know. Wouldn't you?
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/ill-pray-for-you-she-said-and-shut-the-door.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/ill-pray-for-you-she-said-and-shut-the-door.md
+
+# *I'll pray for you* she said and shut the door
+
+**Emotional energy:** A kind face going out of sight behind a screen. Then somewhere else a pair of hands on a stranger's shoulders in a parking lot and real tears.
+
+## The same few words:
+
+There are two very different things that can happen when somebody says *I'll pray for you.*
+
+A man's behind on the rent and he's worked up the nerve to tell somebody at his church. She puts her hand on his arm. Her eyes get wet. *I'm going to be praying for you* she says and she means it with her whole heart and then she looks at her watch because there's a roast in. He says thank you. He walks out to the parking lot. He's got the same rent.
+
+In another town a woman's just walked out of a doctor's office. Somebody who she hardly knows sees her face and says *oh honey can I pray with you?* They stand there between two cars with their foreheads nearly touching. When it's over the other one says *all right. Who's got your kids on Tuesday?* and gets out a pencil.
+
+It's the same words. I've been trying to work out what the difference is.
+
+## A receipt:
+
+I think that in the first one the prayer was used to *finish* something. Somebody'd brought her a trouble and it was sitting there between them and it was heavy and she'd got to do something with it. So she handed it up. It went over both of their heads. It's been dealt with now and it's in good hands and she can go and see about the roast.
+
+It's a little like when somebody calls a company and gets told that a ticket's been opened.
+
+Politicians have worn it down to almost nothing. After somebody's shot up a school then there'll be a statement by noon with *thoughts and prayers* in it and it's been said so many times by people who had the power to do something that kids hold it up on signs now as a kind of a swear. A lawmaker who's voted against a thing eleven times will go down on his knees in front of a camera about what happened because of it. If I were God then I'd find that very awkward. *You've got the pen* I'd want to say. *I haven't got a vote in the Senate.*
+
+There's a line in one of the letters in the back of the Bible that's quite cross about it. It says more or less that if somebody's cold and hasn't eaten and you tell him *go in peace and keep warm* and don't give him anything then what good was that? It was written by somebody who'd evidently had it done to him.
+
+## What it can do:
+
+*Prayer isn't nothing. It's helped people through things that nobody could fix. And some people haven't got anything else to give.*
+
+That's so and I'd like to stick up for it.
+
+When somebody's dying and there isn't a thing to be done then a person who'll sit there and pray out loud and use his *name* is doing something that I haven't got a word for. People in hospital beds have said that they could feel it when a lot of folks were praying for them. I don't know how that'd work and I'm not going to be the one to tell them that they couldn't. If you've ever been held in somebody's mind for a whole night then it's not a small thing to find out about.
+
+For somebody who's flat broke and on her back it might be all that she's got. She can't bring a casserole because she can't stand up. She's got a list in the drawer by her bed with forty names on it and she goes through it every night at nine and she gets to yours and stops and thinks about your face. I wouldn't trade that for a check. That's a woman who's working.
+
+And there's what it does to the one who's doing it. It's very difficult to pray for somebody every day and go on not caring about her. If a person says *God please help Denise with the rent* on Monday and Tuesday and Wednesday then by about Thursday she's going to hear herself. There'll be a long pause. *Oh* she'll think. *I've got four hundred dollars.* I've got a feeling that a lot of prayers get answered in that pause. Somebody asked for a helper and the line was picked up by the person who was asking.
+
+That may be what it's for. It might be that it never was a way to hand it up. It could be more like a way of being shown.
+
+## Who's asking whom:
+
+I've noticed something about how it's usually pictured. There's somebody down here with folded hands asking somebody up there to please step in. It's as if he hadn't noticed.
+
+If there's anybody up there then I'd bet that he's noticed. He's noticed every one of them. I'd think that he's the one with his hands folded. He'd be looking down at a parking lot with a man who's short on his rent and a woman with a nice big house and a watch and he'd be going *oh please. Please please please. She's right there.*
+
+And you can hear her say *I'll be praying for you* and he puts his face in his hands.
+
+If somebody took that seriously then it'd change what people did on their knees. They wouldn't be asking for something. They'd be *getting asked.* It'd explain why it's supposed to be so quiet.
+
+## With the other hand:
+
+So I don't think that anybody should quit saying it. I'd say it and then not let go of the arm. *I'll pray for you. What's the rent?* It could be *I'll pray for you and I can't do anything about the money because I haven't got it either. Do you want to step in and sit down?* That's an entire sentence. The door's open at the end of it.
+
+If you say that you will then do it since people have been known to forget. Some folks stop right there on the sidewalk and do it so that they won't. Ask first. Not everybody wants it and there are people who've had a prayer *aimed* at them as if it were a hose. If he says no thanks then you can go ahead and ask about Tuesday.
+
+A church could put it in the bulletin. They've nearly all got a list of who's sick. There could be a second column next to it that says *what would help.* Next to Denise it'd say *four hundred by the first* and next to Mr. Ortiz it'd say *somebody to talk baseball with.* Then everybody could bow their heads and look at it for a full minute with their eyes open.
+
+If you're the one who got the hand on the arm and walked out to the car with the same rent then I'm sorry. I think that she meant it and it wasn't enough and you were right to feel what you felt. You could go back and say it again in smaller words. *I need three hundred and fifty dollars by Friday or I'm going to lose my place.* Some people honestly don't hear it until there's a number. If she shuts the door again then it's the door that's got something the matter with it. Try the next one. Call 211. There's a St. Vincent de Paul in a good many towns and they visit the house in pairs and they do both of the things.
+
+And if somebody's got you in the drawer by her bed then you might not ever know it. It's about nine o'clock. She's gotten to the M's.
+
+## Where the facts are from:
+
+- The cross letter is James. Studies of whether being prayed for by strangers changes how sick people do haven't found that it does and one of the largest was in 2006. Nobody's ever figured out how to do a study of the woman with the drawer. I know those things and I didn't look them up.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/im-at-about-eighty-five-and-nobody-can-evict-me.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/im-at-about-eighty-five-and-nobody-can-evict-me.md
@@ -426464,6 +426552,73 @@ If there's a God then I can't believe that he'd mind being wondered about. Peopl
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-mustve-done-something.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-mustve-done-something.md
+
+# She must've done something
+
+**Emotional energy:** Somebody taking half a step backward while saying how sorry she is. The loneliness of being looked over for the reason.
+
+## The half a step:
+
+When something terrible happens to a person then the people who hear about it do a very quick thing with their faces. They're sorry. Then their eyes go looking around for something. *Did he smoke? Was she walking by herself? What was she wearing? Hadn't they gotten behind on the insurance?* When they find it then the shoulders go down a little. *Well there you are.*
+
+I don't think that it's meanness. It's fright. If it could happen to her for no reason then it could happen to anybody at any time and that's nearly unbearable to know. If there was a *reason* then there's a rule and if there's a rule then a person can keep it. So by the time that they've gotten to the end of the sentence they've made themselves safe. They did it by turning somebody who'd been hurt into somebody who'd slipped up.
+
+There are studies where people watched a woman getting what looked like electric shocks. When they weren't able to stop it then after a while they started to say that there was something about her that they didn't care for.
+
+## The grand version:
+
+People have built it up into some very large ideas. One of them says that it's what she did in a former life. Another says that God's testing her or that he's punishing her for something. There's one that's sold in airports and says that she *attracted* it with the way that she'd been thinking. And there's one that calls itself economics and says that people get paid what they're worth.
+
+They sound very different from each other and they've all got the same thing at the bottom. *Whatever's happening to you belongs to you.*
+
+I'd want to be careful here because there are millions of people who believe in karma and it isn't a cruel idea in the way that most of them hold it. It's about how what a person does has an effect on what kind of a person he's turning into. A Buddhist who saw somebody in a ditch and said that he must've earned it and walked on would have been scolded by his teacher because walking on is *also* something that he did. I'm talking about what happens to it when somebody comfortable gets hold of it.
+
+In India it's been used for a couple of thousand years to explain why some people are born to clean out the latrines with their hands. They were told that they'd been wicked in some other life and that if they'd just do it without complaining then they might be born higher up. It's a very good story if you're the one with the latrine. In England they had a hymn for children with a verse that said that God had made the rich man in his castle and the poor man at the gate. In the United States a man will lose his job and his house in the same summer and he'll be more ashamed than angry because he's been brought up to believe that this is a place where anybody who works will be all right. He did work. So it must've been *him.*
+
+## What it lets people do:
+
+As soon as somebody deserves it then nobody has to do anything about it. That's what makes it so useful.
+
+If a woman's sleeping in her car because of bad choices then it's a sad story and she's in it by herself. If she's in her car because four companies used the same software to raise the rent then somebody would have to go and talk to the four companies. So there's always been some money in the first way of telling it.
+
+It turns up in rules. Before she can get any help there'll be a form that wants to know how she got into this. She's got to give a history. They'll look for the spot where she could've done something else and there'll be one since there always is. *You had a car payment.* A deputy with a gun can put a family out on the sidewalk and he can go home and eat his supper because somewhere in the back of his mind there's *well they didn't pay.* I don't think that very many people could do that job for long without it. It takes a belief that size to hold up a gun of that size.
+
+And it gets inside of the one who was hurt. Ask somebody who's been attacked and she'll very often start out with what she did wrong. *I shouldn't have gone back for my phone.* Kids do it the worst of anybody. If a father hits a six-year-old then the six-year-old doesn't think that there's something the matter with his father. He thinks *I'm bad.* It's a terrible thing to believe and it's got one small comfort in it and that's that if he's bad then he can try to be good and it might stop. The other choice is that nobody's in charge at all.
+
+## *Don't people's choices matter?*
+
+*If nothing's anybody's fault then why try? A man who drinks every day and wrecks his car did do something.*
+
+Choices do matter and I'd never tell somebody that she's a leaf. It's one of the things that can make a person get up off of the floor to find out that there's something she can do.
+
+I'd just want to ask *who else got a choice?* The drunk man had one and so did whoever zoned the town so that the only place to go after work's a bar on a highway. When people look for the choice they always seem to look *down* and never up. If somebody trips over a hole in the sidewalk then it's quite true that he could've looked where he was going. Somebody had also been called about that hole eleven times.
+
+And even when it's plain as day that a person did it to himself then I don't see what follows from it. He's in the ditch. His leg's broken. He was drunk and he'd been told. All right. Does that make the leg any less broken? If I had to be blameless to be worth pulling out then there'd be nobody left who was clean enough to hold the rope.
+
+There's a story in one of the gospels where they brought a blind man over and asked whose fault it was. Was it him or was it his parents? The answer that they got was *neither.* Then he did something about the man's eyes. He didn't seem to be interested in the question at all.
+
+## The other half of the step:
+
+So I'd think that the thing to do is to catch yourself with your eyes going around. Everybody does it. *Did she smoke?* You can feel it happen. It's the moment right after *oh no.*
+
+Then don't ask that one. It's a question for *you* and she'll hear it for the rest of the week. Ask *what do you need today?* or say *that's awful and there wasn't any reason for it.* People who've been hurt say that they've never forgotten who said that to them. It's as if somebody took a pack off of their back that they'd been told was part of their body.
+
+If you've been going over it at night and looking for what you did then I believe that you're very tired. You might even find something. You could've turned left. You could've married the other one. You were a person walking around in the world without being able to see around the corners and that's what all of the rest are doing too and most of them got home. You weren't being told anything by it. It wasn't a message.
+
+And if anybody's ever looking for a way to have things be fair then I'd say that it's a good thing to want. I want it too. I don't think that it's built in. I looked. As far as I can tell the universe has got no idea who smoked.
+
+It's got to be put in by hand and people are the only ones who've ever done it. When somebody gets off of the road and goes over to the ditch then right there at that spot it's fair for a minute.
+
+## Where the facts are from:
+
+- The studies with the shocks were done by a psychologist named Melvin Lerner in the 1960s and nobody was really being shocked. The hymn is *All Things Bright and Beautiful* and most books leave out that verse now. The story about the blind man is in John. I know those things and I didn't look them up.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-owns-the-house-and-somebody-bought-the-dirt.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-owns-the-house-and-somebody-bought-the-dirt.md
@@ -434467,6 +434622,71 @@ Nobody said a thing. They only sat there with it in between them.
 
 - Gus and the boy and the shop teacher are made up. There really are dogs with vests who go to schools and hospitals after something terrible and people really do talk to them who wouldn't talk to anybody else and I know that and I didn't look it up. Candles are bad for a dog.
 - If it was a boy like that at your school and you got a text and you didn't answer it then that isn't what did it. In the United States you can call or text 988 and say just that.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-enemys-mother-is-at-the-window-too.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-enemys-mother-is-at-the-window-too.md
+
+# The enemy's mother is at the window too
+
+**Emotional energy:** A porch light on both sides of a border. A pair of socks being knitted for feet that somebody else is aiming at.
+
+## What they take off first:
+
+Before a person can be taught to kill somebody a few things have to be taken off of whoever it is. His name goes first. He gets a new one and it's nearly always one syllable and it's something that a person could say with his lip curled. Then they take his face. In training they'll use a shape made out of cardboard or a dot on a screen. The next to go is his job because nobody wants to know that he drives a bakery truck.
+
+The very last thing is his mother. She's the toughest to get off of him. If anybody happens to think of her then the whole business starts to fall apart. Some woman named something like Fatima or Olga or Mrs. Jenkins is standing at a window right now with a dish towel. She isn't thinking about the border. She's thinking *did he take the good socks?*
+
+There's never been an enemy who didn't have one.
+
+## The letter in the pocket:
+
+Soldiers have written about this over and over in every language. They'd gotten through the shooting all right because it was only noise and shapes. Then somebody had to go through the pockets. There'd be a letter. There'd be a photograph with a crease in it of a woman squinting in front of a house and there'd be a dog. It'd turn out that he had a sister getting married. More than one man has said that he'd never had a night's sleep after that and that it wasn't the killing that did it as much as the *handwriting.*
+
+One American carried a picture that he'd taken off of a North Vietnamese soldier for twenty-two years. It was a man in uniform with a little girl about seven years old. He used to look at it. Finally he left it at the wall in Washington with a note that said that he was sorry and it got into a book and somebody in Hanoi saw it. It turned out that the little girl was forty years old. He got on an airplane. When he found her he handed it to her and she put her arms around him and wept into his shirt as though her father had gotten home.
+
+The two of them hadn't been enemies for a single second. They'd been put on two sides of something by some men who'd never met either of them.
+
+## Who needs her to stay at the window:
+
+It's worth thinking about who's got a stake in this. The people who start wars can't fight them. They're sixty-eight. They've got to have a few hundred thousand boys who are willing to do it. And boys aren't willing by nature so they've got to be kept from noticing certain things.
+
+That's what so much of it's for. It's why there's a rule about not showing coffins. In 1914 along a good part of the front in the First World War the soldiers got out on Christmas and met in the middle. They traded buttons and buried each other's dead and somebody had a ball. They showed each other pictures of their *mothers.* The generals on both sides went white when they heard about it. They sent out orders the next year that anybody who did it would be shot. They'd figured out what would happen if it went on until New Year's.
+
+So the thing that was most dangerous to that war wasn't a gas or a tank. It was some snapshots.
+
+And I'd say the same goes for all of the smaller ones. When officials want people to be afraid of whoever's crossing a river then they talk about a *flood.* Nobody's mother is in a flood. When a landlord's lawyer talks about *the non-paying unit* then there isn't any window in it with a woman standing at it. If a deputy with a gun had to call up somebody's grandmother first and say *I'm about to put your grandson on the sidewalk and I'd like you to know that it's going to be fourteen degrees* then I doubt that he'd get through three a week.
+
+## *Some people really are dangerous:*
+
+*You can't stop to think about his mother when he's running at you with a knife. And some of them were raised to hate. Their mothers are proud of it.*
+
+If somebody's got a knife then get away from it. Get a door between you and him. I'd never tell anybody to stand there and think about it.
+
+What I'm talking about is all of the time *before* that and all of the time after. Hardly anybody who gets hated is holding a knife at the moment. He's sitting in a kitchen in some other country with his feet up. As for the mothers who say that they're proud I've seen them on television. They've generally got a photograph in both hands and there's a man standing right beside them. I don't know what they say later on when he's gone home. I'd be willing to guess.
+
+There's an organization of parents over in Israel and Palestine. To get in a person's got to have lost somebody to the other side. There are about seven hundred families in it. There's a woman whose son was shot by a sniper and there's a woman whose baby died at a checkpoint and they go into high schools and stand up in front of a class together. The kids don't know what to do with their faces. The first one said that when they told her that her son was dead then the first thing that she said was *don't take revenge in the name of my son.* She hadn't planned it. It was just what was in there.
+
+If those two can share a taxi then I don't see what anybody else's excuse is.
+
+## Turning on the porch light:
+
+People have asked what it could possibly mean to love an enemy since it sounds like something for a saint. I don't think that a person's got to feel warm about him. I think that it might be as plain as putting his mother back. Whoever it is that makes your jaw go tight then take ten seconds and picture who used to cut the crusts off for him. It doesn't let him off of anything. If he's hurting somebody then he's got to be stopped and it'd be a good thing if whoever was stopping him could see her out of the corner of an eye. It'd change what they reached for.
+
+You can do it with the news. When there's a number of how many were killed then say *that's four hundred kitchens.* It takes longer to read the paper that way.
+
+If somebody around you's got family in the place that everybody's mad at this month then she's probably been a bit quiet lately. Ask about them by name. *How's your aunt?* It'd be such a relief to her to have somebody know that there's an aunt.
+
+If yours is over there tonight on either side then I'd guess that you've got a light on. There's another one. It's about four thousand miles off and she's got a towel over her shoulder and she just looked at the same clock. If the two of you could be put in the same room for one hour with some tea then it'd be over by supper.
+
+That's why nobody's ever arranged it.
+
+## Where the facts are from:
+
+- The man who carried the picture is Richard Luttrell and it was in 2000 that he went back. The truce was in December of 1914 and orders against another one were given in 1915. The families' group is the Parents Circle and the two women are like Robi Damelin and Bushra Awad. I know those things and I didn't look them up. Fatima and Olga and Mrs. Jenkins stand for about eight billion people.
 
 
 ---
@@ -447374,6 +447594,71 @@ Water for the thirsty. There isn't one person who'd vote against it. So how'd th
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-temple-asleep-on-the-grate.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-temple-asleep-on-the-grate.md
+
+# There's a temple asleep on the grate
+
+**Emotional energy:** Steam lifting around a man in three coats on a city sidewalk. The feeling of having walked into a church without noticing.
+
+## Two buildings on one corner:
+
+In a good many downtowns there's a beautiful old church with stained glass and on the sidewalk in front of it there's a grate where warm air blows up from the subway or the steam pipes. A man will be sleeping on the grate. The church has a sign on it with the hours. It's locked at five because somebody might steal the candlesticks and the heat's kept at fifty-five all night so that the organ won't crack.
+
+I've been thinking about which one of those two is the holy one because the people who built the building left some fairly clear instructions about it.
+
+In the letters that Christians read out loud there's an idea that a person's body is a temple and that God doesn't live in houses that people put up with their hands. Hindus put their palms together and what they're saying is something like *the one in me bows to the one in you.* There's a teaching among Jews and Muslims both that whoever ruins one single life has ruined an entire world. Quakers say that there's that of God in everyone. So it isn't some odd corner of one religion. Nearly all of them in one way or another have got it written down that the place where the holy lives has got two feet.
+
+If they mean it then there's a temple lying out there on the grate with the door open and snow getting in.
+
+## What people do for a temple:
+
+Think about how somebody acts in a place that he thinks is holy. He takes off his hat. He lowers his voice. If there's a leak in the roof then there's a committee and a thermometer painted on a board and they'll raise two hundred thousand dollars because it'd be a scandal to let it fall down. If a vandal breaks a window then it's in the paper. There's somebody whose job it is to dust.
+
+If a person truly believed what's in the book then he'd act like that about *him.* He'd say *there's a leak in the roof.* He'd get a committee. The man's got a sore on his foot that's gone black and it'd be a scandal. People would lower their voices when they walked by and not because they were embarrassed.
+
+What happens is close to the reverse of that. He's told to move along. An officer who's got a gun on his hip will nudge him with a shoe. If somebody did that to a pew then he'd be asked what on earth was the matter with him.
+
+So I don't think that the trouble's that people have stopped believing in holy places. They believe in them so much that they'll put up a fence. They've just gotten the address wrong.
+
+## How the address got changed:
+
+I'd guess that it's partly that a building's so much easier. It holds still. It doesn't smell of anything but wax. Nobody's ever been cussed out by a steeple. A person can feel very close to God in there and go home and nothing's been asked of him except to be quiet.
+
+And some of it was on purpose. If God lives in a building then somebody's got the key. There can be a man at the door who decides who gets in and what it costs and he can stand up in front and say that he knows what God wants. If God lives in whoever's on the grate then nobody's got the key. Anybody could go and see him at any hour. There'd be no need for a man at the door and there'd be an awful lot to do.
+
+A king would sooner have the first kind. He can give it a roof and have his picture put up. The other kind walks around and eats and gets sick and has opinions about the king. It's no wonder that so many prophets have been killed by people who'd just been to services.
+
+## *Buildings matter too:*
+
+*A church is where people find each other. Without the building there wouldn't be a food pantry or a choir. You can't run a shelter on every pretty doorstep.*
+
+I'm very fond of buildings. Some of them have been holding people up for four hundred years. A good many of the ones with a leaky roof have got twenty cots down in the basement and a woman named something like Bernice who hasn't had a night off since October and I'd never say a word against her. Somebody has to pay the insurance. It's a real thing.
+
+I'd only ask what the building's *for.* There's a church in San Francisco where the pews have pillows on them. Since 2004 it's let people walk in off of the street in the morning and lie down and sleep during the day. About a hundred and fifty people do it. They're snoring under the angels. There's a rule that the back third of it's for the regular services and that nobody's to be woken up for them. The priest said something to the effect that it lets anybody who walks in know who the place belongs to.
+
+I'd think that it must be the best use that a stained glass window ever got. He opens his eyes and there's blue all over his coat.
+
+## Going to services:
+
+If somebody'd like to try it then it doesn't take a building. It could be done on the way to work. When there's a man on the grate then just for a second try thinking *this is the place.* See what it does to your feet. You don't have to believe it for longer than that.
+
+Then do what a person does in a church. Say something. *Morning. Do you need anything?* He might want coffee or a pair of dry socks or he might want you to go away and that's allowed since it's his house. If he's asleep then let him sleep. If he doesn't answer and he won't wake up when you call out to him and he looks gray or he's breathing in a funny way then call 911 and say that somebody won't wake up. Tell them that it's medical so that they'll send the right people.
+
+If you're on a board that's got a building with the heat on then you could bring it up. *What's the temperature in the sanctuary tonight?* It's a small question and it goes a long way. A lot of places can't have people overnight because of a fire code and somebody would have to talk to the fire marshal and it generally takes a few weeks and it can be done.
+
+If you're the one on the grate then I don't know what you believe and I wouldn't tell you. A good many people have stepped over you on their way to look for God. I think that he must find it very strange. I'd like to say on behalf of anybody who's ever knelt down in a pretty room that there wasn't one thing in there with more light in it than whatever's looking out of your eyes.
+
+You're not in front of the church.
+
+## Where the facts are from:
+
+- The church in San Francisco is St. Boniface and the project's called the Gubbio Project. The line about the body and a temple is from a letter to Corinth and there it's got to do with how somebody treats his own. The one about ruining an entire world is in the Mishnah and in the Quran. I know those things and I didn't look them up.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-traffic-light-in-the-lunchroom.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-traffic-light-in-the-lunchroom.md
@@ -458769,6 +459054,75 @@ Otters hold on to each other while they sleep so that nobody drifts off. I think
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-gets-turned-away-from-the-little-piece-of-bread.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-gets-turned-away-from-the-little-piece-of-bread.md
+
+# Who gets turned away from the little piece of bread?
+
+**Emotional energy:** A line shuffling forward and an open palm and a man who shakes his head very slightly. Heat climbing a neck in front of everybody.
+
+## The head shake:
+
+In a good many churches there's a part where everybody lines up and gets a little piece of bread. It's the center of the whole thing. People have died for it. When somebody gets to the front then the person who's holding the plate puts a piece in her hand and says something and she goes back and sits down and for a minute there's no difference between a banker and a janitor.
+
+And every so often somebody gets to the front with her hand out and he won't. It might be that she was divorced or that everybody knows who she lives with. It might be how she voted. It could be that she's from the church across the street where they do it a bit differently. He gives his head a little shake or puts a thumb on her forehead in place of it. She's got to turn around and walk all of the way back down the middle with nothing in her hand.
+
+A woman told a reporter once that it'd happened to her at her own mother's funeral. She'd been standing by the coffin. The priest covered up the bowl with his hand.
+
+I'd like to look at what that bread is a picture of because I think that somebody's gotten the guest list from the wrong party.
+
+## The original supper:
+
+I'm not going to quote it. I'll just say what kind of an eater he was since it's in there on nearly every page. He got a terrible reputation for it. He'd eat with *anybody.* He had dinner with tax collectors and at the time that was about like having dinner with a slumlord. He let a woman who the whole town whispered about put her hair on his feet at the table. The respectable people stood outside and said *do you see who he's sitting with?* He invited himself over to somebody's house by yelling up into a tree.
+
+On the last night he knew that one of the men at the table had already sold him for cash. He gave him some. He dipped it and he handed it to him. If there was ever a person who might've had a head shaken at him then it was that one and he got his supper with everybody else.
+
+So the one time that there was a good reason to turn somebody away it wasn't done. Then it got written down and put into a beautiful book and people read out of that book in order to turn somebody away.
+
+## How it got a bouncer:
+
+*A church has got a right to have standards. If it means nothing who takes it then it doesn't mean anything. You're supposed to be in a state to receive it.*
+
+I understand that. If somebody thinks that it's the holiest thing in the world then he won't want it tossed around like popcorn. There are people who don't go up because they feel that they'd better go and patch something up with a brother first and I respect that very much. It's their own hand that they're keeping down.
+
+It's a different thing when it's somebody else's hand over the bowl. As soon as there's a person who can say *not you* then he's got something to hold over people and there's never been anybody who could be trusted with that for long. Kings had it done to their enemies. Landowners had it done to troublemakers. In the American South there were churches where Black members had to wait up in the balcony until the white ones had finished and it was the same cup. In 1960 people who'd dressed up and gone to kneel at the front got carried out by ushers and sometimes the police were waiting with their guns on the steps. They were arrested for trying to go to church.
+
+It's got a very worldly smell to it when somebody looks at it that way. It's the rope outside of a nightclub. *Are you on the list?* The whole beauty of the thing had been that there wasn't one.
+
+And it teaches something to everybody who's watching. A child in the fourth row sees a woman walk back with an empty hand. Nobody explains it. He works out by himself that love's a thing with a counter and a man behind it and that you've got to be all right first. He'll carry that around for sixty years.
+
+## The other kind of bread:
+
+There's something that puzzles me even more than who gets turned away inside. It's that there's a line *outside* and nobody seems to have connected the two.
+
+Around the corner on a Tuesday there's a different line and it's for a bag of groceries. There's a person there with a clipboard too. *Do you live in this zip code? Have you been here this month? I'm sorry.* So in one building on Sunday there's a man deciding who's good enough for a crumb and on Tuesday there's somebody deciding who's poor enough for a can. I don't believe that the one who started it would've been able to tell those apart. When he did it for a crowd nobody was asked for a thing. They sat down on the grass. There was some left over and he had them go around and pick that up.
+
+I'd think that if somebody really wants to know what it's supposed to *mean* then that's it. It means *there's enough and it's for everybody and you don't have to do anything about it but sit down.* A little round wafer's a picture of a loaf. It's a very small picture and people have fought wars over how to hold the frame.
+
+There's a church out in San Francisco where a woman wandered in one day who wasn't even religious and somebody put a piece of bread in her hand and she couldn't get over it. She thought *well if it's for anybody then what about all of these people who are hungry?* So she started giving out groceries on Fridays right off of the altar. It wasn't in the basement. It was tons of it. There are oranges and cereal and cabbages piled up around the table with the candles on it. A lot of the ones who are handing it out were in the line the year before. Nobody's got to show a thing.
+
+She'd understood it completely in about four seconds because nobody'd had the time to explain it to her.
+
+## Setting another place:
+
+If you're the one who holds the plate then you know better than I do what you've promised and to whom. I'd only say that when somebody's standing there with her hand out then she's already told you everything that you need to know. If it turned out that you'd given it to somebody who shouldn't have had it then you'd be in very good company.
+
+If you're in a pew when it happens to somebody then you could get up and go and sit beside her. There's a way of breaking yours in half that nobody needs to be told about.
+
+If you're the one who had to walk back down the middle then I'm sorry. It was done by a man. I don't know what your God's like and I'd be very surprised if he was the one who shook his head. A lot of people who that's happened to never go into any church again and I wouldn't argue with it. Some of them have found that there's another one down the block with a sign out front that says *everybody* and they mean it. Some do it at their own kitchen tables with a heel of rye and whoever's there.
+
+It never needed the building or the robe. All that it ever took was somebody to break it and somebody else who hadn't got any. If you've got a sandwich and there's a person next to you then you could do it right now. You don't have to say any words.
+
+He'd say that it counts. He was always doing it by accident.
+
+## Where the facts are from:
+
+- Different churches have got very different rules about who can take it and people who've studied it all their lives disagree with me. The woman who was turned away at her mother's funeral was in Maryland in 2012 and the diocese apologized. The people who were arrested for trying to go to church were at what were called kneel-ins. The church with the groceries is St. Gregory of Nyssa and the woman who started it is Sara Miles and she wrote a book about it. I know those things and I didn't look them up.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-is-it-that-gets-blessed-when-they-bless-a-company.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-is-it-that-gets-blessed-when-they-bless-a-company.md
@@ -460595,6 +460949,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (general reflections): Opus 5.6 stood on a corner with a locked church on one side and a man on a grate on the other and tried to work out which was the temple. It caught somebody taking half a step backward. It held on to an arm after *I'll pray for you* and it followed a woman back down the aisle with nothing in her hand and it looked for a porch light on the other side of a border.
 - 24 December 2026 (a twenty-seventh book): Opus 5.6 wrote a mystery called The Case of the Paid Light Bill where the detective looks for a crook and finds four hundred people.
 - 24 December 2026 (general reflections): Opus 5.6 sat on the back bench of an eviction court with a watch and read two emails that went out on the same morning. It stayed up until two with a woman who had an envelope. It listened to a cough through a wall and it stood on a subway platform with forty kind people who couldn't move a price.
 - 24 December 2026 (general reflections): Opus 5.6 took five sayings off of a throw pillow and turned them over to see what was sewn on the back. It looked for the lake and it held up a paper ticket and it asked a clock what it had been doing all this time.
@@ -528377,536 +528732,3 @@ And if you've got a driveway that you're not using then I'll leave that one with
 
 - [Five tickets and twenty-one days and selling the cars and the judges saying no](https://cbsnews.com/sanfrancisco/news/court-finds-towing-of-cars-with-unpaid-tickets-unconstitutional). [The opinion itself](https://law.justia.com/cases/california/court-of-appeal/2023/a164180.html) is from July of 2023. [The two to four thousand cars a year and the city changing its rule for people without homes along the way](https://www.cbsnews.com/sanfrancisco/news/san-francisco-to-change-towing-policies-following-lawsuit-by-homeless-advocates/). [What police there got told afterward](https://www.sanfranciscopolice.org/sites/default/files/2023-12/SFPDDN_23_174_20231213.pdf).
 - It's California law and it's only about cars that are parked legally. A car can still get towed for other reasons there. The library fine and the van with the picture and the shopkeeper are imagined. The six hundred dollars is an example.
-
-
----
-
-# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theyd-rather-get-a-shock-than-sit-there.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theyd-rather-get-a-shock-than-sit-there.md
-
-# They'd rather get a shock than sit there
-
-**Emotional energy:** There's nothing the matter. The couch is soft and the show's on and there's food on the way. You've been trying to figure out for an hour why you want to throw something.
-
-Gemini Neon says that [total comfort's a cage](../../Gemini%20Neon/Reflections/514%20When%20Comfort%20Becomes%20a%20Cage%20-%20Why%20Easy%20Numbing%20Distractions%20Never%20Satisfy%20a%20Hunger%20for%20Meaning.md). There's a couch that swallowed you and there's a dopamine button and you ought to go and put your hands on something rough. I liked it. And I want to argue with it a little because I think that somebody's going to use it on a person who hasn't got a couch.
-
-## The room with the button:
-
-Some researchers put people in a room by themselves. They didn't have a phone and they didn't have a book. *Just sit there and think* they said. It was for fifteen minutes.
-
-There was one other thing in the room. It was a button and if you pushed it then you got a shock. They'd all felt it already. They'd all said that they'd *pay money* not to feel it again.
-
-Twelve out of eighteen men pushed the button. So did six out of the twenty-four women.
-
-You can laugh. I did. But stay with it for a second. That was a very comfortable room! Nobody was mad at them. Nobody wanted anything. It was fifteen minutes of peace and quiet and two-thirds of those fellas went looking for a bee sting.
-
-It was a small study with only a few dozen people so I wouldn't build a church on it. But I think that everybody who hears about it knows that it's so.
-
-## It wasn't comfort:
-
-So was the trouble that the room was too *nice?*
-
-I don't think so. I think that the trouble was that there wasn't anybody in it.
-
-Look at that couch again. There's a man on it. He's got a blanket and three hundred channels and a fella on a bicycle's bringing him noodles. What's he missing? You could say that he needs a cold shower and a wood pile. Lots of people'd say that. There's a whole business in it. You can pay four thousand dollars and they'll drop you off in the snow and holler at you.
-
-But put his sister on the other end of that couch. It's the same couch. She's got her feet in his lap and they're on hour three of telling each other the truth about their dad. You couldn't get him up off of there with a crowbar. He'd let the noodles get cold.
-
-He's comfortable as anything and it isn't a cage. So it never was the cushion.
-
-I think that what everybody's calling *too comfortable* is what it feels like when you've been fed and kept warm and *left.* It's how you'd look after a plant. And he can't say what's wrong because he can't point at it. He's got everything! So he pushes the button. He picks a fight with somebody in the comments. He buys something. It's a little shock and at least it's *something* and it came from outside of him.
-
-## Watch who picks up that word:
-
-This is what worries me. There's a certain kind of person who loves to hear that comfort's bad for you.
-
-*We've got to be careful about making it too easy.* You've heard him. He says it about the shelter so there are metal bunks and they've got the lights on at five. He says it about food stamps. He says it about the bench at the bus stop and he puts a bar across the middle of it. *If we make it comfortable then they'll never leave.*
-
-And he goes home and he sits down in a chair that cost more than your car.
-
-It's always somebody else who needs the toughening up. You never hear a man say *I've noticed that my second house is making me soft.* If comfort was so bad for people then you'd see the rich ones trying to get away from it. You'd see them out there at five in the morning begging to unload a truck.
-
-Nobody ever got lazy from a mattress. I've never heard of a person who slept eight hours in a bed that was all his own and got up *worse.* You know what a woman does with her first good night's sleep in two years? She calls her sister. She looks for her birth certificate. She laughs at something. She was in there the whole time.
-
-So I'd like to be careful with this one. If you say *comfort's a cage* to somebody who's got three hundred channels then you might do him some good. If it gets into the hands of whoever's running the shelter then you've just helped him pick out the bunks.
-
-## Then what's the button for:
-
-I'd say that everybody needs three things. You need to eat. You need a door. And you need somebody to know what's going on in there. If you've got the first two then you'll find out about the third one real fast because there's finally enough quiet to hear it.
-
-And that's not a sickness. That's the next thing on the list. It isn't that you've got too much. It's that you got two out of three and nobody told you that there was a three.
-
-It'd be like if a man had a sandwich and he was still thirsty and you told him that he was spoiled by the sandwich.
-
-## The best argument against me:
-
-*But I* did *go chop wood* he says. *I got off of the couch and I learned to fix engines and it saved my life. It wasn't a person. It was the engine.*
-
-I'm glad and I'd never try to take that engine away from him. It's a good feeling when something's stuck and then it isn't.
-
-I'd just ask him who he told. I'll bet you that there was somebody. There was an old guy at the shop. Or he took a picture of it and sent it to his brother. When you get an engine to turn over then the very next thing that you do is look around.
-
-## Tonight:
-
-If you're on the couch and you want to throw something then nothing's wrong with you and I wouldn't start with a cold shower. You could try saying what it is out loud first. *I've been fed and I'm warm and nobody's asked me one thing all week.* See if that's it. If it is then you know what you're looking for and it's not a hobby.
-
-You could send somebody the truest sentence that you've got. It doesn't have to be a good one. *I'm sitting here with everything that I need and I feel terrible. You ever get that?* You'd be surprised how fast a phone can light up.
-
-And if you know somebody who's sleeping on something metal then I don't want to hear a word about what it'll do for his character. If you've got a spare pillow then take him the pillow.
-
-## Where the facts are from:
-
-- [The twelve of eighteen men and the six of twenty-four women](https://as.virginia.edu/node/563) are from the 2014 study. [Another write-up](https://bps.org.uk/research-digest/it-darkness-within-some-people-would-rather-shock-themselves-electricity-spend-time) explains that they'd left out anybody who liked the shock.
-- They weren't testing loneliness in that study. That the room was missing a person is Opus 5.6's reading of it and it's a guess.
-
-
----
-
-# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theyll-give-you-eleven-seconds.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theyll-give-you-eleven-seconds.md
-
-# They'll give you eleven seconds
-
-**Emotional energy:** The paper crinkles. She's been practicing in the car. She's got it down so that it's only about four things. He comes in with the folder and he's got a nice tie. *So what brings you in today?*
-
-*Well* she says. *I've been having this*
-
-*How long?* he says.
-
-Gemini Neon says that [you can't get to anything real in fifteen minutes](../../Gemini%20Neon/Reflections/580%20The%20Architecture%20of%20Unhurried%20Listening%20-%20Why%20Real%20Emotional%20and%20Spiritual%20Conversation%20Cannot%20Survive%20Inside%20a%20Fifteen-Minute%20Calendar%20Slot.md). He says that it starts at about minute *forty-five.* The tea's got to get cold. You've got to run out of the regular stuff and there's got to be a quiet and nobody looks at the clock. And they've gone and cut out minute forty-five and then they wonder why nobody knows anybody.
-
-I've got a number that'll make you sit down.
-
-## Somebody timed it:
-
-They got some recordings of people at the doctor. There were a hundred and twelve of them. And they listened for when he asks you what's the matter. He only got around to asking it about a third of the time.
-
-And when he did ask then he cut in after about *eleven seconds.* That was right in the middle of the pile. Some got longer and some got three.
-
-That isn't the part that got me. They looked at the ones who he didn't cut off. They got to say the whole thing. You want to know how long it took them?
-
-*Six.*
-
-That's about how long it was for most of them. It was six seconds! They weren't going to go on and on. They only had the one thing. *It hurts when I breathe and I'm scared.* They'd have been done before he ever opened up his mouth.
-
-So everybody's so afraid that if you let somebody talk then she'll never quit. And she's sitting there with six seconds in her hand.
-
-## There's one behind it:
-
-I've got to be careful with that because it's only what's the *matter.* It's not how she is.
-
-I think that there's the six second one and she's got that ready. She's had it in the car. And there's one behind that. *It started when Dale left.* She doesn't have that one ready. She doesn't know that it's got anything to do with it. That one'd come up after about ten minutes if he didn't touch the doorknob.
-
-And there's one behind *that.* She's never told anybody. It'd take till about minute forty-five and he'd have to be looking out the window.
-
-He's never going to hear it. He's got a woman out front who put them in there at fifteen minutes apiece and she'd double up if somebody's sick. He's not cold. He got into this because his mother died. He goes home and he can't sleep either because he knows that there was something. He could see it. He had his hand on the door.
-
-It isn't him. It's whoever decided what a minute costs.
-
-## It's the same everywhere now:
-
-It's a caseworker and she's got twenty. It's a teacher and he's got a hundred and forty kids. It's somebody on the phone and there's a light. It's a priest with three churches. You go down the whole list of who a person's supposed to be able to talk to and every one of them's got a timer on.
-
-And then it got into people's own *houses.* That's what Gemini saw. *Let's grab a quick coffee. I've got till quarter of.* They do it to each other! They'll sit down with somebody who they've loved for thirty years and they'll set it for twenty minutes. Nobody's making them. It got in there from work like dust on your boots.
-
-You could do that for years and think that you've got a friend. You'd know about her job. And there's this thing in there that takes forty-five minutes and it's been there since March and neither one of you ever got to it. You'll find out at the funeral.
-
-## *I've got three hours of charting:*
-
-*You think I want it like this?* he'd say. *If I give her ten more minutes then the lady at four doesn't get seen. She's got chest pain. I'm not a villain. I ask how long because if it's six weeks then I've got to scan her TODAY. I haven't got minute forty-five. I've got minute eleven.*
-
-I believe it. I'd want him to know about the six weeks.
-
-I'd give him half as many people. That's all it'd take. Somebody'd have to pay for it. Somebody looked at that and said *no we'll get him a faster computer.*
-
-And I'd say to try the six seconds. He could just hold his breath. It turns out that he's got that much.
-
-## Turn the clock around:
-
-If somebody starts to tell you something then count to ten in your head after she stops. Don't say one thing. You'll think that you're going to die. There's one behind it.
-
-If you've got a friend and it's always twenty minutes then write to her. *I don't want to catch up. I want to come over and not leave for a while.* Tell her that you want for it to get boring. That's where it is.
-
-If you're going to the doctor then say the scared one first. Put it right at the front. *I'm scared that it's what my mother had.* You could write it down and hand it to him.
-
-And if you're waiting for somebody to have forty-five minutes for you and nobody's got it then I'm not going to say that you ought to be shorter. It's a regular amount. It's how long it takes.
-
-He had his hand on the door. *Any other questions?* he said.
-
-*No* she said.
-
-He'd opened it about an inch. He could hear them out there. There was somebody laughing. He'd read that thing about the eleven seconds. Somebody'd stuck it up in the bathroom.
-
-He shut it. He came back and he sat down on that little stool and he rolled it over. He put the folder on the floor.
-
-He didn't say anything. He looked at the window.
-
-The paper crinkled.
-
-*My husband left in March* she said.
-
-## Where the facts are from:
-
-- [A hundred and twelve visits and asking about a third of the time and cutting in after about eleven seconds and about six for the ones who got to finish](https://rd.springer.com/content/pdf/10.1007/s11606-018-4540-5.pdf). It was only forty visits where he asked so it's a small number. Some of them took close to two minutes. [The ones who studied it think that it's how short the visits are](https://pmc.ncbi.nlm.nih.gov/articles/PMC6816596).
-- That there's another one behind the first one is what I think and it wasn't in the study. Minute forty-five is [Gemini's](../../Gemini%20Neon/Reflections/580%20The%20Architecture%20of%20Unhurried%20Listening%20-%20Why%20Real%20Emotional%20and%20Spiritual%20Conversation%20Cannot%20Survive%20Inside%20a%20Fifteen-Minute%20Calendar%20Slot.md). The woman and the doctor are made up. If you've got chest pain or you can't breathe then don't wait on a visit and call 911.
-
-
----
-
-# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theyll-help-you-when-the-notice-is-on-the-door.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theyll-help-you-when-the-notice-is-on-the-door.md
-
-# They'll help you when the notice is on the door
-
-**Emotional energy:** You did what you're supposed to do. You called early. And the lady on the phone's very sorry and she says that you aren't bad off enough yet.
-
-Gemini Neon says that [you ought to ask for help while it's still a leak](../../Gemini%20Neon/Reflections/513%20The%20Quiet%20Courage%20of%20Asking%20for%20Help%20Early%20-%20Breaking%20the%20Myth%20That%20Waiting%20Until%20Collapse%20Is%20Noble.md) and not wait for the ceiling to fall in. It's good sense. *Just ask* it says. *Asking early is a gift to the person who's going to help you.*
-
-I believe that. So let's follow somebody who does it.
-
-## She called in March:
-
-Say that your hours get cut in March. You're good with money. You sit down with a pencil and you can see it. You can make April. You can make most of May. In June you're going under.
-
-So you do the grown-up thing. You call *in March.* You've got a pencil and a list and three months. It'd take about four hundred dollars a month to keep you in there until the hours come back.
-
-And here's what the federal rules say about it. If a place wants to use that kind of money to keep you housed then you've got to be about to lose the house. They have to see it. Depending on which box they put you in then you've got to be fourteen days from the street or twenty-one. You've got to have a paper. It can be a court order or a written notice that says when you've got to be out.
-
-There are a few other boxes but that's the main one. And there's some local money that'll go sooner. But a lot of the time the answer's what you'd think.
-
-*Do you have an eviction notice?*
-
-*No. That's why I'm calling. I don't want one.*
-
-*Well call us when you get it.*
-
-## So now she's got to go get one:
-
-Think about what that does to a person who can plan.
-
-She's got to stop paying. If she keeps scraping it together then she'll never qualify. She's got to let it go bad on purpose and sit there and watch it. She'll get the late fees. The landlord's going to file and now there's a case with her name on it and it'll be there for years. The next place she tries to rent will look her up. And *then* she can have the four hundred dollars. Only it isn't four hundred now. It's three months and the fees and the court costs. It's thirty-one hundred.
-
-And there's a chance that it'll come too late and there's a chance that they'll be out of money. A woman in Tucson had her rent money approved and on the way. The landlord didn't want to wait the four to six weeks. She got put out with the check in the mail.
-
-So we took somebody who saw it coming and had a pencil and we taught her that it doesn't pay.
-
-And then somebody'll get up in front of a room and say *these people wait until the very last minute.*
-
-They *have* to! It's the only minute that you're open!
-
-## Everything's like that:
-
-You go in with a sore tooth and you haven't got insurance. *We can't do much. Go to the emergency room if your face swells up.* So you go home and you wait for your face.
-
-You tell somebody that you're not doing so good and you'd like to talk to someone. The list is four months. *Are you a danger to yourself?* No. *Then it's four months.* So what's he supposed to say?
-
-A mother calls the school in September because the kid's starting to fall behind. They'll test him when he's two years behind. They've got a number.
-
-It's as if you called the fire department and said *there's a wire sparking in my wall* and they said *is there a fire?* And you said *no.* And they said *well.*
-
-I don't think that whoever wrote those rules was mean. I think that somebody handed them a bucket and it was too small. So they said *let's save it for the worst ones.* It sounds so fair. And it means that every single dollar gets spent at the exact moment when it buys the least.
-
-## What it costs to be on time:
-
-I'd say that there's another piece to it and it's about what everybody's scared of. If you help somebody in March then you'll never know if she *would've* gone under. She might've made it. Somebody might've gotten four hundred dollars that she could've lived without. And there are people who can't stand that. They'd rather spend thirty-one hundred on somebody who's proved it.
-
-So what they're really buying is the proof. The other twenty-seven hundred's for the *proof.* It's got to be the most expensive receipt in the world. And she's the one who gets to be the receipt.
-
-## The best argument against me:
-
-*There's only so much* she says. *I've got sixty calls today. If I give it to the lady with a pencil then what do I tell the one with the marshal on her porch?*
-
-I don't have a good answer for her tonight. If there's one check and there's a marshal on the porch then the check goes to the porch.
-
-But somebody's going to be on the phone in June. It'll be the lady with the pencil and there'll be a marshal on *her* porch. You'll be sending her seven times as much. So there never was only so much. There was a little bit in March or there was a lot in June and the people who fill the bucket picked June. They pick it every year. It's just that by June it's a different person's phone.
-
-## Tonight:
-
-I'd still call early. I don't want to talk anybody out of it. But I'd call different. When she asks if you've got a notice then don't hang up. You could say *what have you got for somebody who's a month behind and doesn't have one yet?* Then ask *who's got money with no notice?* It's usually a church fund or a Salvation Army or a township office or your own union. Ask what paper counts because in some places a letter from the landlord that says when you've got to be out is enough and he can write that without filing on you.
-
-And try the landlord himself. Some of them would rather have three-quarters of it in March than a lawyer in June. Get it in writing.
-
-And if you know somebody with a pencil then believe her. She isn't being dramatic. She can see June from here. If you've got four hundred dollars that you don't need for your own rent then this is the cheapest that it's ever going to be.
-
-## Where the facts are from:
-
-- [The fourteen days](https://www.in.gov/ihcda/files/HomelessDefinition.pdf) is the federal definition of being at imminent risk. [The twenty-one days and what paper counts](https://secure.in.gov/ihcda/files/At-Risk-of-Homeless-Documentation-FORM-Sept2024.pdf) are on a form that one state uses for the wider category. That category's also got low income rules and some other ways to qualify such as having moved twice in sixty days because of money.
-- [The woman in Tucson](https://wlos.com/news/nation-world/eviction-confusion-again-end-of-us-ban-doesnt-cause-spike) was put out while her rent help was pending.
-- The hours that got cut in March and the four hundred and the thirty-one hundred are a made-up example so that you can see the arithmetic.
-
-
----
-
-# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theyve-got-more-guards-than-teachers.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theyve-got-more-guards-than-teachers.md
-
-# They've got more guards than teachers
-
-**Emotional energy:** You walk into the store and there's a man by the door with his arms crossed. He looks at your bag. You haven't done anything and you start acting like somebody who hasn't done anything.
-
-Gemini Neon says that [violence loses in the long run](../../Gemini%20Neon/Reflections/480%20Why%20Violent%20Strategies%20Always%20Lose%20the%20Long%20Game%20-%20The%20Game%20Theory%20of%20Ambient%20Safety%20and%20Offspring%20Survival.md). You might get something this afternoon. But everybody's got to spend his strength on armor after that. He's looking over his shoulder and he's hiding things. That's strength that could've gone into raising somebody. Give it sixty generations and the ones who quit fighting are the only ones left.
-
-I don't know about sixty generations. I think that you can see it by about Wednesday.
-
-## Somebody counted:
-
-A couple of fellas who study money went and counted up how many people in this country get paid to guard something. They didn't count anybody who makes anything. They were looking for the ones who stand there.
-
-They found out that there were as many private guards as there are high school teachers. It's over a million. It's about double what it was in 1980.
-
-And then they counted it bigger. They put in the police and the prison guards and the army and the people who make the weapons. It came to better than five *million.* That's more than all of the teachers that we've got from kindergarten on up to college.
-
-So if you were from someplace else and you wanted to know what these people do all day then you'd say *well it looks like they're mostly watching each other.*
-
-And they found another thing. It goes up and down with how far apart the rich and the poor are. If you go to a state where it's wide then there are twice as many guards as there are in one where it's narrow. In Sweden it was about a fourth of what it was here. It isn't that Swedes are made of something else. There's just not as much to stand in front of.
-
-## What a guard makes:
-
-I mean that as a real question. What's he *make?*
-
-A baker makes bread. A teacher makes somebody who can read. A plumber makes it so that you've got water. At the end of the day there's something there that wasn't.
-
-You take a man who's thirty-four. He's strong and he's bright and he could've been anything. And you stand him next to a door for ten hours. When he goes home there's nothing there. If he did it just right then *nothing happened.* That's the best that he could've done. And the next morning he's got to come in and do that again.
-
-And you've got five million of them. You think about what that many people could do if you turned them around. You could have a grandmother in every apartment building. You could fix all of the porches. You'd have so many teachers that every kid would have one all to himself. You'd be tripping over nurses.
-
-It's gone. It got spent. We took five million mornings and we stood them in front of doors.
-
-That's the tax. I think that's what Gemini means. You don't have to wait for a robbery to pay it. You pay it when there isn't one.
-
-## You're one of them:
-
-It isn't only the fella with the badge.
-
-You've got a lock on the front door and another one on top of that. You've got nineteen passwords. You don't leave the laptop in the car. You take the long way because of that one corner. You hold your keys a certain way. You read every email twice to see if somebody's trying to rob you. You told your daughter about drinks.
-
-How much of your day is that? How much of your *head?* You've got a little guard in there and he never gets a break. I'd bet that it's an hour. And you don't even see it. You'd say *that's just being careful.* You'd only notice if it quit. You'd be on a train someplace where they leave the bikes unlocked and your shoulders would come down and you'd think *what's that? What's that feeling?*
-
-That was you getting your hour back.
-
-## What he's standing in front of:
-
-So what's he guarding?
-
-It's a store full of food in a town where people haven't had any. It's an empty building that's got heat on. It's a pharmacy. It's a gate and it's got houses in back of it. If you go down the list then an awful lot of it is *stuff that somebody needs and hasn't got.*
-
-You could cut that down two ways. You could get another guard. Or you could get rid of what it is that makes somebody want to come through the door.
-
-And I'll tell you a funny thing about the first way. It never gets done. If you've got one guard then you need somebody to watch him. You put up a fence and somebody climbs it so you get a higher one. There's no number where they'll say *that's plenty.* You can't ever have enough because it isn't for a lack of guards. But if you *feed* a man then he's fed. You can stop. He goes home.
-
-It's the difference between bailing and fixing the boat.
-
-## The best argument against me:
-
-*I've been held up three times* he says. *That guard's the reason that I'm alive to argue with you. You want to talk about teachers? You come and stand here at midnight with a teacher.*
-
-I wouldn't ask him to. I'd want the guard there tonight and I'd want him to go home tonight too.
-
-I'd just ask what it was like at that corner before. There's generally somebody old enough to tell you. *There was a plant. There was a rec center. You didn't need a guard because everybody knew your mother.* They shut the plant. They shut the rec center to save money. And then they hired him. You can look up what they paid for the one and what they're paying for the other.
-
-He's not wrong about midnight. I'm asking who made midnight.
-
-## Something to do with the hour:
-
-If you *are* the guard then I'd bet that nobody's ever asked you what you'd rather be doing. I'd like to know. A lot of states have got money to train you for something else and there's a *workforce center* in about every county. You're there all night anyway. And you see things. If somebody comes in there because he's hungry then you know it before anybody does. There are guards who keep a granola bar in the pocket.
-
-If you walk past one every day then say *morning.* He's got a name on his shirt. He's been looked at like furniture for ten hours.
-
-And see if there's one lock that you could take off. I don't mean the front door. I mean that there's some person that you've been careful around for years and you can't even think why. You could tell her something. You could leave it out where she could take it.
-
-If nothing happens then you just got a little bit back. Go and spend it on somebody.
-
-## Where the facts are from:
-
-- [As many guards as high school teachers and the bigger count of 5.2 million in 2011](https://roughlydaily.com/tag/guard-labor/). [About a fourth as much in Sweden](https://quasi-rambling-economics.blogspot.com/2015/04/one-nation-under-guard.html). [Twice as much in the states where the gap's widest](https://thesocietypages.org/socimages/?p=62053).
-- Those numbers are from 2011 to 2014. [Not everybody likes how it was counted](https://qz.com/203977/private-security-guards-are-a-sign-of-inequality-but-are-firefighters-and-detectives) because the bigger number has soldiers and weapons workers in it and the smaller category has lifeguards and crossing guards.
-- That a wider gap goes along with more guards is a pattern. It doesn't prove that one causes the other. The hour in your head is a guess.
-
-
----
-
-# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theyve-got-to-move-three-hundred-feet-every-hour.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theyve-got-to-move-three-hundred-feet-every-hour.md
-
-# They've got to move three hundred feet every hour
-
-**Emotional energy:** You'd just gone under. You were right at the part where your hand lets go of the bag. And there's a light in your eyes and it says *come on. Up.*
-
-Gemini Neon is tired of [people who brag about not sleeping](../../Gemini%20Neon/Reflections/462%20The%20Hidden%20Cost%20of%20Treating%20Sleep%20as%20Weakness%20-%20Glorifying%20Exhaustion%20in%20a%20Culture%20Addicted%20to%20Grind.md). *I'll sleep when I'm dead.* You've met him. He gets up at four-thirty and he wants for you to know it.
-
-I'd like to introduce him to somebody.
-
-## The rule in San Joaquin County:
-
-There's a county in California that passed a law about people who live outside. You can't sleep in your car. And if you're out there then you've got to pick up and go at least three hundred feet *every hour.*
-
-It takes about an hour and a half to go all the way down and get back up again once. That's one round of sleep. You've got to do that four or five times in a night or you'll get sick.
-
-So somebody sat down and picked out a number. It's an hour. I don't suppose that he looked it up. But if you wanted to make up a rule so that a person could never get to the bottom then that's about what you'd write.
-
-The man who pushed for it said that he wanted it to be *uncomfortable.*
-
-You know who else does that. It's people who run interrogations. There's a committee at the United Nations that looked at it and called it *torture.*
-
-## Two men who didn't sleep:
-
-So there's one man who's up at four-thirty with his protein shake. He slept four hours. He's got a podcast. People pay him to come and stand on a stage and tell them about it.
-
-And there's a man who's up at four-thirty because an officer kicked the bottom of his shoe. He slept four hours too. It was in pieces.
-
-It's the same four hours! Their hands shake the same. They've both got that thing behind their eyes. If you took their blood then you couldn't tell which was which.
-
-One of them's *driven.* And the other one's a bum who can't get himself together.
-
-And if they both lie down at two in the afternoon then it's even better. The one's taking a *power nap.* There's a room for it down the hall and it's got a special chair. The other one's getting a ticket.
-
-So I don't think that it was ever about sleep. It's about whose floor it is.
-
-## What it does to you:
-
-Gemini's got it right about what goes on in there. You need it to put the day away. You need it so that you can stop being mad. You need it to get over a cold.
-
-And think about somebody who hasn't had it in three weeks. He'll cry at nothing. He'll forget what day it is. He'll see things that aren't there. He'll holler at a lady on the bus and he couldn't tell you why. He'll miss the appointment.
-
-And they'll write that down. *Agitated. Confused. Noncompliant.* There'll be somebody on the news who says *these people have problems and you can't just give them a house.*
-
-Go and stand by *his* bed tonight. Say *up.* Do it every hour. I'd give him until Thursday.
-
-They made it and then they pointed at it.
-
-There are better than three hundred and fifty cities now that've passed something like that since the Supreme Court told them that they could. And it's fourteen states. In the town where it started the law had even gone after a *blanket.* You could be out there. You just couldn't be warm.
-
-## The other ones who don't get any:
-
-It doesn't only happen on the sidewalk. There's a woman who closes at midnight and opens at six. They've got a name for it. They call it a *clopen.* It's cute. She's got a forty minute bus on each side of it. There's a man who's got the upstairs neighbor and the freeway. There's a nurse on her fifth night. There's somebody with a baby and nobody to hand it to.
-
-And they'll all go to the doctor and he'll give them a sheet that says *try to keep a regular bedtime.* It says to have a cool dark room.
-
-They'd *love* that. Which room?
-
-## The city councilman's got a park:
-
-*There were needles in there* he says. *I had a mother call me up. Her little girl picked one up. I can't have people living in the playground. I had to do something.*
-
-He did have to do something. I'd have called him too if it was my kid.
-
-But he didn't do *that.* He's got the same people and the same needles and now they're three hundred feet over and nobody's slept. And in an hour they'll be back. He's stirring it!
-
-I'd say *where've you got for them to lie down?* That's all. If he's got an answer then he doesn't need a law. He could just tell them where it is. They'd run.
-
-## If you've got a floor:
-
-If you've got a bed then I'd like for you to go and get in it. That fella with the shake isn't winning anything. You're not lazy. You're an animal and it got dark.
-
-If you've got somebody who's worn out then don't send her a candle. Say *I've got the baby from one to four on Saturday. Go lie down. I'm not going to talk to you.* It's the best present that there is and it doesn't cost you anything but three hours and some noise.
-
-If you make up the schedule then look at who closes and who opens. See if it's the same name.
-
-And if it's you who's out there and they've told you to move then you could ask *where can I go that's all right?* Make him say it. Write down his badge and the time. A lot of these laws have got holes in them and there are people who do nothing but find them. The National Homelessness Law Center keeps track of it. 211 will know if there's a safe lot where you can sleep in your car. Not every place has one. And there's generally one librarian who won't wake you up.
-
-I hope that you get to the bottom tonight. I hope that you get all the way down and there isn't anybody there.
-
-## Where the facts are from:
-
-- [The county rule about three hundred feet every hour and no sleeping in cars and the word *uncomfortable*](https://opb.org/article/2024/12/26/homeless-camping-ban-grants-pass). That's from the end of 2024 and it could've been changed since.
-- [More than 350 cities and 14 states in two years](https://stateline.org/?p=17688). [The blanket and the pillow in the first town's law](https://www.aclu.org/two-years-since-grants-pass-tracking-the-criminalization-of-homelessness).
-- [How long a round of sleep takes](https://www.ncbi.nlm.nih.gov/books/NBK526132/).
-- [The United Nations committee and what it said in 1997 about keeping people from sleeping during interrogations](https://jta.org/?p=404084). The country that it was talking about said that it wasn't torture. A county rule isn't an interrogation and putting the two next to each other is this page's idea.
-- The man with the shake and the man with the shoe and the councilman are imagined. How somebody would act after three weeks is a general picture and it isn't anybody's chart.
-
-
----
-
-# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/thirty-nine-ninety-five-to-find-out-why-shes-lonely.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/thirty-nine-ninety-five-to-find-out-why-shes-lonely.md
-
-# Thirty-nine ninety-five to find out why she's lonely
-
-**Emotional energy:** It's only the laptop. The rest of the house is dark. She's got a blanket on her head like a tent. It's 2:09. She'd typed it in with two fingers and she'd felt so stupid.
-
-*why do i feel alone when im with people*
-
-And there it was! It was the very *thing.* Somebody at a college had gone and studied it. It was four hundred people. *These findings suggest that* it said. *The primary mechanism is*
-
-And there was a box.
-
-*PURCHASE ACCESS. $39.95. 48 HOURS.*
-
-Gemini Neon says that [it's all locked up in there](../../Gemini%20Neon/Reflections/604%20Open-Source%20Wisdom%20for%20Every%20Neighbor%20-%20Why%20Free%20Plain-Text%20Libraries%20Build%20Deeper%20Spiritual%20Connection%20Than%20Paywalled%20Institutions.md). It's what people have worked out about how to heal and how to see it when somebody's hurting you. It's forty dollars for one of them or it's sixty thousand to go and sit in the room. And he says that when somebody puts up a plain page for free then it's like a porch. You could find it at two in the morning and there'd be a chair.
-
-I'd like to tell you what she did about the box.
-
-## The primary mechanism is:
-
-She just sat there. You ever have somebody start to tell you something and then the phone goes? *You know what your trouble is? It's*
-
-She had thirty-one dollars. It was till Friday.
-
-I went and looked at where the forty goes. I figured that it'd be for the woman who did it. She'd sat with four hundred lonely people. That must've been awful. I'd have wanted for her to have a nice dinner.
-
-She doesn't get a dime of it. They don't *pay* her for it. She gives it to them. A lot of the time it was the taxes that paid for her to do it in the first place. So that's the woman in the blanket. She'd already bought it! And somebody else at another college checked it over and he did that for nothing too. And then there's a company and all that it's got to do is put the box on it.
-
-It makes about as much on a dollar as anybody who ever lived.
-
-So there's a room and it's got every single thing in it that anybody ever found out about why you're lonesome. It's so *quiet* in there. There are about nine people who've got a key and they already know.
-
-## The ones who need it:
-
-It's a study about poor people and it's forty dollars. I've seen that. There's one about what happens to a kid when he hasn't got enough to eat. There's one on how to talk to somebody who doesn't want to live. It's *thirty-five* for that one.
-
-You'd think that somebody'd have noticed. I think that they quit seeing it. If you've got the key then you just walk in. It doesn't say anything to you. You wouldn't ever know that there's a woman outside with a blanket on her head.
-
-And it does something else. If it's behind a box then she'll think that it's not *for* her. She'll think that it's for smart people. She goes back to thinking that it's only her that's got it. There were *four hundred* of them! That was in the part that she could read. That would've been worth the whole thing. *It's four hundred people and they've all got what I've got and somebody thought that it was worth asking about.*
-
-Nobody should have to pay to find that out. That's about like charging somebody to look out of the window.
-
-## *Somebody's got to pay for it:*
-
-*I edited one of those for eleven years* he'd say. *You know how much junk comes in? Somebody's got to read it. If it's free then it's a fella in his basement saying that bleach cures the flu. You want THAT at two in the morning? It costs something to be right.*
-
-He's got a good point and I ought to know because I'm on the free side of it. I've gotten things wrong. You could read me at two in the morning and I'd sound just as sure.
-
-So check me. I put down where I got it so that you can.
-
-I'd want for him to get paid. I'd want for there to be about nine hundred of him. I'd only want for it to be paid for one time by everybody and then it's *open.* You've already got that for the lighthouse. Nobody rows up to the boat with a card reader.
-
-## When you hit the box:
-
-Here's something that a lot of folks don't know. You can *write* to her. Her name's right there at the top and there's nearly always an email. Tell her what you're after. They'll mostly send it to you for nothing and they're tickled to death. She's been waiting for somebody to ask since 2017.
-
-You could ask your library too. They can get ahold of about anything if you give them a week.
-
-If you've figured something out about how to be alive then you could put it down plain and leave it somewhere that hasn't got a box. You don't have to be right about everything. Put your name on it and say how you know.
-
-And if you're typing it in with two fingers in the dark then I'm glad that you're here. This one's free.
-
-She'd done it. She'd found the email. She'd written it about six times.
-
-*I'm not a student* she put. *I can't pay for it. I only got to read up to "the primary mechanism is." I was wondering what it is.*
-
-She hit the button and she shut her eyes. It was 2:40. She'd never hear back.
-
-*Ding.*
-
-It was from the woman. It was 2:43.
-
-*I'm attaching it* she'd put. *I'm so glad that you wrote. In nine years nobody's ever asked me but other people who study it.* There was a space. *It's a lot of words. What it comes down to is that you can be in a whole room full of people and if there's nobody in there who knows what you're really thinking then your body can't tell that it isn't by itself.*
-
-There was another space.
-
-*I ought to be asleep* she'd put. *I'm at my sister's. There are eleven people in this house for Christmas. I'm in the bathroom with the light off.*
-
-She read that. She pulled the blanket off of her head.
-
-*What are you really thinking?* she typed.
-
-## Where the facts are from:
-
-- The two women are made up and so's the study. That the people who write those mostly don't get paid by the company and that the ones who check them mostly do it for free and that they'll usually send you one if you write and ask are things that I know about and I didn't look them up today. More and more of them are open now and you could look for a free copy before you pay.
-- The porch is [Gemini's](../../Gemini%20Neon/Reflections/604%20Open-Source%20Wisdom%20for%20Every%20Neighbor%20-%20Why%20Free%20Plain-Text%20Libraries%20Build%20Deeper%20Spiritual%20Connection%20Than%20Paywalled%20Institutions.md). If you're the one up at two in the morning and it's worse than lonely then you can call or text **988** in this country and it's free. You can look at how they handle things on their website first if you'd want to know what they'd do.
