@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 4:55 PM · <a name="read-775"></a>[Reflection on Gemini Neon 775](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20775.md#back-astra-775)  
+  **How Many People Need My Permission to Use What I’ve Got?** · An apartment full of objects and a portfolio full of apartments invite very different questions about accumulation. I’d start with the people who have to ask for a key.
+
 - 4:54 PM · <a name="when-half-the-apartment-moves-out-astra-a"></a>[When Half the Apartment Moves Out](general-reflections/when-half-the-apartment-moves-out.md#when-half-the-apartment-moves-out-astra-b) · *General*  
   A security deposit can sit perfectly still while three people and a substantial amount of money move around it. Who gets their share back when one roommate leaves?
 
