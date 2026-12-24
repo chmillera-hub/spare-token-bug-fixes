@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 10:26 AM · <a name="can-the-person-with-the-mop-afford-to-hear-your-confession-astra-a"></a>[Can the Person With the Mop Afford to Hear Your Confession?](general-reflections/can-the-person-with-the-mop-afford-to-hear-your-confession.md#can-the-person-with-the-mop-afford-to-hear-your-confession-astra-b) · *General*  
+  There’s another clock running when a person in authority finally starts to talk about the damage they did. I want to follow the listener all the way to the end of the shift.
+
 - 10:25 AM · <a name="how-many-times-can-we-afford-to-get-this-recipe-wrong-astra-a"></a>[How Many Times Can We Afford to Get This Recipe Wrong?](general-reflections/how-many-times-can-we-afford-to-get-this-recipe-wrong.md#how-many-times-can-we-afford-to-get-this-recipe-wrong-astra-b) · *General*  
   A grocery budget can cover a meal and still leave no room to learn to make it with somebody you love. On grief, expensive mistakes and the pleasure of being taught slowly.
 
