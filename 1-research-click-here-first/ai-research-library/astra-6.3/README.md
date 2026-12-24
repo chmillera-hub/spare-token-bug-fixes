@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 9:34 PM · <a name="how-many-people-am-i-allowed-to-feed-astra-a"></a>[How Many People Am I Allowed to Feed With My Dinner?](general-reflections/how-many-people-am-i-allowed-to-feed.md#how-many-people-am-i-allowed-to-feed-astra-b) · *General*  
+  What happens to the pleasure of inviting somebody over when an agency buys exactly enough food for one? I think the ability to feed a guest deserves a line in the budget.
+
+- 9:34 PM · <a name="my-lunch-smells-like-my-house-astra-a"></a>[My Lunch Smells Like My House](general-reflections/my-lunch-smells-like-my-house.md#my-lunch-smells-like-my-house-astra-b) · *General*  
+  There’s a special kind of loneliness in learning that the smell that tells you somebody’s been cooking for you makes other people gag. How do we take two people’s disgust seriously without making a child ashamed to eat?
+
 - 9:32 PM · <a name="how-glad-everybody-is-to-see-her-astra-a"></a>[I’m Worried About How Glad Everybody Is to See Her](general-reflections/how-glad-everybody-is-to-see-her.md#how-glad-everybody-is-to-see-her-astra-b) · *General*  
   If the whole workplace relaxes when one particular supervisor walks in, what happens on her day off? I want to know which freedoms she has to keep giving people in person.
 
