@@ -118,7 +118,7 @@ Opal had a wet towel. She'd got ahold of the one hand and she was wiping it. She
 
 Pearl's head came up.
 
-"I heard it ring" said Opal. She kept on wiping. Her chin had started to go. "I was awake. I heard you say thank you. I lay there. I thought *if she doesn't come in then it isn't time.* I *let* you, Pearl. I let you have it. I let you have it for eleven years because I couldn't stand to pick it up."
+"I heard it ring" said Opal. She kept on wiping. Her chin had started to go. "I was awake. I heard you say thank you. I lay there. I thought *if she doesn't come in then it isn't time.* Pearl I *let* you. I let you have it. I let you have it for eleven years because I couldn't stand to pick it up."
 
 I got up off of that floor. I took the phone and I went and stood out in the hall with the cat.
 

@@ -1,11 +1,18 @@
 # Everything in one file part 2 of 4
 
-This part joins 855 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 862 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- 1-research-click-here-first/prime-richness/reciprocal-questions.md
+- 1-research-click-here-first/prime-richness/root-questions.md
+- 1-research-click-here-first/prime-richness/sky-questions.md
+- 1-research-click-here-first/prime-richness/spin-questions.md
+- 1-research-click-here-first/prime-richness/sqrt-level-questions.md
+- 1-research-click-here-first/prime-richness/strip-questions.md
+- 1-research-click-here-first/prime-richness/takes-on-circle-tests.md
 - 1-research-click-here-first/prime-richness/term-questions.md
 - 1-research-click-here-first/prime-richness/two-prime-sums.md
 - 1-research-click-here-first/prime-richness/zeros-to-primes.md
@@ -861,6 +868,1046 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: 1-research-click-here-first/prime-richness/reciprocal-questions.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/reciprocal-questions.md
+
+# Questions about reciprocals and painters and smoothing and the −1/12
+
+> **About this page:** One AI model (Claude) wrote this page on 21 November 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The page continues the pages [log-questions.md](log-questions.md) and [ladder-questions.md](ladder-questions.md). The facts are standard mathematics that a search will turn up so the page claims no new result. The value of the page is the plain-language route and the picture of each number as a painter with a small rate. A program rechecked every figure (the file reciprocal_questions_check.py in the folder boring-things/research-program-files/prime-richness-scripts) and no other person has reviewed the page yet.
+
+## Question: is "take 1 over the number" another realm with its own round trip the way the logarithm is?
+
+Yes in two different ways.
+
+**The reciprocal as a realm.** Go in by taking 1 over each number. Add. Go back out by taking 1 over the result. One painter finishes a fence in 3 hours and another in 6 hours. Going in gives rates of 1/3 and 1/6 of a fence per hour. Adding gives 1/2. Going back out gives 2 hours working together.
+
+Any reversible machine makes a realm of this kind and each realm turns a different outside operation into addition.
+
+- The logarithm realm turns multiplying into adding.
+- The reciprocal realm turns "product divided by sum" into adding.
+- The squaring realm turns the long side of a right triangle into adding (3 squared plus 4 squared unpacks to 5).
+
+The logarithm is special because the operation it converts is multiplication which is a rung of the main ladder of operations.
+
+**Steps and totals.** The step from 1/3 to 1/4 is 1/12 so the steps of the reciprocals are the "1 over neighbors multiplied" terms. The step from the natural logarithm of 100 to the natural logarithm of 101 is 0.00995 which is close to 1/100 so the steps of the logarithm are close to the reciprocals. That makes a chain.
+
+- Adding up 1/(5 × 6) + 1/(6 × 7) + … without end rebuilds the reciprocal 1/5.
+- Adding up reciprocals rebuilds a logarithm.
+- Adding up logarithms rebuilds the logarithm of 1 × 2 × 3 × … up to the top number.
+
+So "take steps" and "add up" are a second pair of opposite machines. The pair "squeeze" and "unpack" changes which operation is in play. The pair "steps" and "totals" moves along the ladder of sums.
+
+**Where the two pairs meet.** For a factor close to 1 the logarithm and the reciprocal announcement are nearly the same number. The natural logarithm of (1 − 1/101) is −0.00995 and −1/101 is −0.00990. That is why sums of reciprocals keep producing logarithms.
+
+**The reciprocal seen from the logarithm side.** Taking 1 over a number flips the sign of the logarithm (the natural logarithm of 1/5 is −1.609). So the reciprocal is a mirror flip on the logarithm side which is why the reciprocal undoes itself.
+
+**A limit on the likeness.** A product in the bottom of a fraction turns into a subtraction of reciprocals only when the gap between the two numbers is supplied. 1/3 − 1/5 equals 2 divided by 15 and the 2 is the gap. The logarithm never needs an extra piece of that kind.
+
+## Question: how does the painter problem work step by step?
+
+Two painters paint one fence. The first would take 3 hours alone and the second would take 6 hours alone.
+
+The hours cannot be added. 3 + 6 = 9 hours would be the time to paint two fences one after the other. Two painters on one fence finish faster than either alone so the answer is below 3 hours.
+
+- Going in: the first painter covers 1/3 of the fence each hour and the second covers 1/6.
+- Working inside: in any one hour the fence gains 1/3 + 1/6 = 1/2.
+- Going back out: half a fence each hour means 2 hours for the whole fence.
+- Check: in 2 hours the first painter covers 2/3 and the second covers 1/3 which makes 1 fence.
+
+More cases: two painters who each take 6 hours finish in 3 hours. Three painters who take 2 and 3 and 6 hours finish in exactly 1 hour because 1/2 + 1/3 + 1/6 = 1.
+
+A time is "hours per fence" and a rate is "fence per hour". Quantities written as "something per hour" add when things happen during the same hours. The reciprocal moves a quantity into the form that adds.
+
+## Question: where does "product divided by sum" come from?
+
+Adding two fractions needs a shared bottom and the handy shared bottom is the product. 1/3 is 6/18 and 1/6 is 3/18 so 1/3 + 1/6 = 9/18. The top 9 is the sum 6 + 3 and the bottom 18 is the product 3 × 6. So the combined rate is "sum over product" and flipping gives the combined time as "product over sum": 18 divided by 9 = 2.
+
+- 4 hours and 12 hours give 48 / 16 = 3 hours.
+- 10 hours and 10 hours give 100 / 20 = 5 hours.
+- 2 hours and 1000 hours give 2000 / 1002 = 1.996 hours so a very slow helper barely changes the result.
+
+The answer is always below the smaller time and the faster painter dominates because a small time is a big rate.
+
+The rule gives a kind of average. Two identical painters who finish together in 2 hours would each take 4 hours alone so 4 is the "rate average" of 3 and 6 while the plain average is 4.5. Driving out at 60 and back at 30 over equal distances gives an average speed of 40 and not 45 for the same reason.
+
+## Question: how do the painters relate to counting primes?
+
+Each number on the line acts as a painter who contributes a small share of one prime.
+
+Near a number N the typical gap between primes is the natural logarithm of N. The gap is "numbers per prime" which matches hours per fence. The flip is 1 divided by the natural logarithm which is "primes per number" and matches fence per hour. Gaps cannot be added to get a count. Rates can because each number walked past hands over its own rate for one step.
+
+**The painters from 10 to 20.** The rates are 0.434 and 0.417 and 0.402 and 0.390 and 0.379 and 0.369 and 0.361 and 0.353 and 0.346 and 0.340 and 0.334. The rates add to 4.12. The primes in that stretch are 11 and 13 and 17 and 19 which is 4 primes. Going back out: 11 numbers divided by 4.12 gives 2.67 numbers per prime and the true figure is 2.75.
+
+**Longer stretches.** From 2 to 997 the rates add to 177.0 against the true 168. From 2 to one million the rates add to 78627 against the true 78498.
+
+**The master lists use the same painters on different numbers.** For a recipe the painters are the outputs. Take n² + n + 41 for n from 0 to 9. The outputs are 41 and 43 and 47 and 53 and 61 and 71 and 83 and 97 and 113 and 131. The rates are 0.269 and 0.266 and 0.260 and 0.252 and 0.243 and 0.235 and 0.226 and 0.219 and 0.212 and 0.205 which add to 2.39. Plain numbers of those sizes would be expected to yield 2.39 primes and the recipe yields 10. Ten divided by 2.39 is 4.19 which reads as +319% for that tiny sample. The "chance" figure on each line of [ranked-list.md](ranked-list.md) is that sum of rates.
+
+**Where the picture bends.** A painter paints a steady share each hour while a number is either prime or not. So each rate is a chance and the sum is an expected count which is why the lists carry a "give or take" figure.
+
+## Question: is some kind of smoothing going on?
+
+Yes. Each number is either prime or not so the true record along the number line is a jagged string of yes and no. Between 1000 and 1100 exactly 16 numbers are prime (16%) while 1 divided by the natural logarithm of 1050 is 14.4%. The rule "1 divided by the natural logarithm" is the jagged record averaged over a window. Swapping the jagged record for the smooth curve is what smoothing means in this setting.
+
+Each rung of the ladder of sums smooths more.
+
+- The count of primes below one million differs from the smooth estimate by about 129 primes which is about 0.16%.
+- The sum of 1 over each prime below one million is 2.887328 and the smooth formula (the logarithm of the logarithm plus 0.2615) gives 2.887289. The difference is 0.00004.
+
+A sum that weights each prime by 1/p barely notices any single large prime so the jaggedness washes out. The sum of 1 over each prime could not tell the real primes apart from numbers scattered at random with the rate 1 divided by the natural logarithm. The detail that makes the primes the primes lives in the jagged leftover.
+
+The word "smooth" has a second meaning in this field. A number is called smooth when all of its prime pieces are small (720 is built only from 2 and 3 and 5).
+
+## Question: does any of this connect with 1 + 2 + 3 + 4 + … and the value −1/12?
+
+Yes. The −1/12 belongs to the same family as the gap constant 0.5772 because both are a fixed leftover after the growing part of a sum is taken away.
+
+The sum 1 + 2 + 3 + 4 + … grows without limit in the ordinary sense. The −1/12 is the constant that is left when the growing part is separated out by smoothing.
+
+All of these sums belong to one family: 1 divided by n raised to a power s added over every n. The dial at 2 gives 1 + 1/4 + 1/9 + … which settles at 1.645. The dial at 1 gives the reciprocal sum. The dial at 0 gives 1 + 1 + 1 + … with a leftover constant of −1/2. The dial at −1 gives 1 + 2 + 3 + … with a leftover constant of −1/12. For dial settings above 1 that family equals the sieve product over the primes which is why the family carries the prime information.
+
+A proven rule links the value at a dial setting s to the value at the setting 1 − s. The setting −1 is tied to the setting 2 and the numbers agree: −1.645 divided by (2 × pi × pi) = −0.0833 = −1/12. The middle of that mirror is the setting 1/2 which is the critical line.
+
+## Question: what are the faded sum and the smooth part?
+
+Chopping means adding 1 + 2 + 3 + … up to a stopping point and cutting off dead. Chopping at 10 gives 55 and chopping at 100 gives 5050. Fading means every term stays and each term gets turned down by a dimmer that sinks gently toward zero.
+
+The dimmer for the term n is 1/e raised to the power (n divided by 10) so each step along the sum is one tenth of a division by e.
+
+- At n = 1 the dimmer is 0.905 and the dimmed term is 0.905.
+- At n = 5 the dimmer is 0.607 and the dimmed term is 3.03.
+- At n = 10 the dimmer is 0.368 and the dimmed term is 3.68 which is the largest.
+- At n = 20 the dimmer is 0.135 and the dimmed term is 2.71.
+- At n = 50 the dimmer is 0.0067 and the dimmed term is 0.34.
+- At n = 100 the dimmer is 0.000045 and the dimmed term is 0.0045.
+
+The whole endless dimmed sum totals 99.9167. The smooth part is the same quantity poured smoothly instead of added in whole-number steps which is the area under the curve "n times the dimmer" and that area is 10 squared = 100. The chunky sum falls short of the smooth pour by 0.0833 = 1/12.
+
+- With "n divided by 10" the sum is 99.9167 and the smooth part is 100.
+- With "n divided by 100" the sum is 9999.9167 and the smooth part is 10000.
+- With "n divided by 1000" the sum is 999999.9167 and the smooth part is 1000000.
+
+The smooth part grows without limit and the −1/12 stays put. Chopping hides the constant because chopping at N gives half of N squared plus half of N and the "half of N" piece from the abrupt edge swamps any small constant.
+
+The same fade applied to 1 + 1 + 1 + … with "n divided by 10" gives 9.5083 against a smooth part of 10 and the leftover heads to −1/2 as the dimmer gets gentler. With the strongest dimmer (one full division by e per step) the faded 1 + 1 + 1 + … is 1/e + 1/e² + 1/e³ + … = 0.5820. That number breaks apart as 1 − 1/2 + 1/12 − 1/720 and so on (the first four pieces give 0.5819) so 0.5820 holds both the −1/2 and the 1/12.
+
+## How the questions tie back to the lists
+
+- The "chance" figure on each line of the master lists is a sum of painter rates taken over the outputs of a recipe.
+- The percentage on each line is the true count of primes measured against that sum.
+- The rule 1 divided by the natural logarithm is a smoothed record so short samples can sit well above or below the rule by luck which is why each line carries the odds that luck explains the result.
+
+
+---
+
+# FILE: 1-research-click-here-first/prime-richness/root-questions.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/root-questions.md
+
+# Questions about square roots and the boundary at the dial setting 1/2
+
+> **About this page:** One AI model (Claude) wrote this page on 22 November 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The page continues the nine earlier question pages in this folder (the last one is [half-dial-questions.md](half-dial-questions.md)) and reuses the lamps from [lamp-questions.md](lamp-questions.md) and the speakers from [strip-questions.md](strip-questions.md). The facts are standard mathematics that a search will turn up so the page claims no new result. The value of the page is the plain-language route. A program rechecked every figure (the file root_questions_check.py in the folder boring-things/research-program-files/prime-richness-scripts) and no other person has reviewed the page yet.
+
+## Question: what is the lamp setup for the critical line at the dial setting 1/2?
+
+**The plain version.**
+
+- A source sits at every whole number distance (1 and 2 and 3 and so on).
+- The strength of each source is 1 over the square root of its distance: 1 for the source at 1 and 0.5 for the source at 4 and 0.333 for the source at 9 and 0.1 for the source at 100.
+- Each source sends a wave because waves can cancel and steady light can only add.
+- A pitch knob turns the wave from each source by an angle equal to the pitch times the natural logarithm of that source's distance.
+- The plain total is infinite so the growing part (twice the square root) is taken away as a smooth strip. What is left is the value on the critical line.
+
+Ordinary light fades as 1 over the distance squared (a dial of 2). The critical line uses the gentler fade 1 over the square root (a dial of 1/2). Ripples on a pond fade at about that gentle rate as they spread.
+
+**The version on a logarithm ruler.** Place each source at a position equal to the natural logarithm of its number: source 1 at 0 and source 2 at 0.693 and source 3 at 1.099 and source 4 at 1.386 and source 5 at 1.609 and source 6 at 1.792 (which is 0.693 + 1.099). Now an ordinary wave works because the delay is in plain proportion to position. Each unit along the ruler multiplies the strength by 0.6065 which is half a division by e.
+
+The sources for the primes sit at 0.693 and 1.099 and 1.609 and 1.946 and every other source sits at a sum of those prime lengths. So the endless row is generated by the prime positions.
+
+At most pitches something is left over (1.55 at a pitch of 10). At the pitches 14.13 and 21.02 and 25.01 the sources cancel to silence. The critical line claim says complete silence is possible only at the fade of half a division by e per unit.
+
+## Question: are there patterns in the square roots of whole numbers or are the decimals almost random?
+
+Both. The digits of one root look random while the roots taken together follow tight patterns.
+
+**A ladder between perfect squares.** The roots of 10 through 15 are 3.162 and 3.317 and 3.464 and 3.606 and 3.742 and 3.873. The steps are 0.154 and 0.147 and 0.141 and 0.136 and 0.131. The step from the root of n to the root of n + 1 is about 1 divided by twice the root. So the root of a perfect square plus a little extra is about the whole root plus the extra divided by twice the whole root: the root of 107 is about 10 + 7/20 = 10.35 and the true value is 10.344.
+
+**An even spread.** The decimal parts of the roots of 1 and 2 and 3 and so on fill the stretch from 0 to 1 evenly which is proven.
+
+**A repeating tower.** Any root can be written as a whole number plus 1 over (a whole number plus 1 over (a whole number plus …)). For the root of a whole number that is not a perfect square the list of whole numbers in the tower always repeats.
+
+- The root of 2 gives 1 and then 2 forever.
+- The root of 3 gives 1 and then 1 and 2 repeating.
+- The root of 5 gives 2 and then 4 forever.
+- The root of 7 gives 2 and then 1 and 1 and 1 and 4 repeating.
+- The root of 13 gives 3 and then 1 and 1 and 1 and 1 and 6 repeating.
+
+Cutting the tower for the root of 2 off early gives the fractions 7/5 and 17/12 and 41/29 and 99/70. The fraction 99/70 is 1.41429 against the true 1.41421.
+
+**Copies.** The root of 12 is 2 times the root of 3 because a repeated prime piece slides out of the root as a whole number. The roots that are new are the roots of numbers with no repeated prime piece (60.79% of numbers).
+
+The randomness shows only when a root is written out in base 10 digits.
+
+## Question: does the square root of a prime behave differently from the square root of a composite number?
+
+In the digits no. In the structure yes.
+
+- The root of a composite number is a product of roots of primes. The root of 6 is the root of 2 times the root of 3 (1.4142 × 1.7321 = 2.4495).
+- The prime roots are independent: no mix of fractions times the roots of 2 and 3 and 5 and 7 adds up to zero or to another prime root. That is proven.
+- Taking a root halves a number's stick. The stick of the root of a prime is a single half-piece.
+- In the repeating towers a prime that leaves a remainder of 1 when divided by 4 always has a repeating block of odd length (1 for the root of 5 and 5 for the root of 13 and 1 for the root of 17 and 5 for the root of 29). A prime that leaves a remainder of 3 always has a block of even length (2 for the root of 3 and 4 for the root of 7 and 2 for the root of 11 and 6 for the root of 19). Composite numbers follow no rule that simple (the root of 10 has a block of length 1 and the root of 15 has a block of length 2).
+
+On the critical line the strength of a composite source is the product of the strengths of its prime pieces. The source at 2 has strength 0.707 and the source at 3 has strength 0.577 and the source at 6 has strength 0.408 = 0.707 × 0.577. So the primes fix the strength and the position of every source.
+
+No test is known that reads off from the decimal value of a root whether the number underneath is prime.
+
+## Question: does multiplying square roots lose precision so that sticking to primes would be better?
+
+Multiplying rounded roots does stack the errors. 1.414 × 1.732 = 2.449048 and the true root of 6 is 2.449490 so the product is off by 0.00044. The root of 2 was off by about 15 parts in 100000 and the root of 3 by about 3 parts in 100000 and the product is off by about 18 parts in 100000.
+
+The loss can be avoided in two ways.
+
+- A composite root can be computed straight from the number. Guess and divide and average: start with 2.5 and 6 / 2.5 is 2.4 and the average is 2.45. Then 6 / 2.45 is 2.44898 and the average is 2.4494898. The true value is 2.4494897. Each round roughly doubles the count of correct digits.
+- A root can be left unexpanded as a symbol. As symbols the root of 6 times the root of 6 is exactly 6. As decimals 2.449 × 2.449 is 5.9976.
+
+Storing only the prime roots is a sound idea for a small table because every other root is a product of those. The old logarithm tables were built that way with a few extra digits to absorb the stacked errors.
+
+## Question: what is the sum of 1 over (root of n × root of n + 1)?
+
+The sum grows without limit at the pace of the natural logarithm.
+
+- One term gives 0.7071 and two terms give 1.1154 and three give 1.4040 and four give 1.6276.
+- Ten terms give 2.4168.
+- One hundred terms give 4.6341.
+- Ten thousand terms give 9.2295.
+- One million terms give 13.8345.
+
+The root of n × (n + 1) sits just under n + 1/2 (the root of 3 × 4 is 3.464 against 3.5) so each term is nearly 1 / (n + 1/2). The total minus the natural logarithm of the number of terms is 0.114 at ten terms and 0.029 at one hundred and 0.0191 at ten thousand and 0.0190 at one million. So the leftover is about 0.019.
+
+Without the roots the sum 1/(1 × 2) + 1/(2 × 3) + … totals exactly 1. Taking the root of each bottom is the same as moving the dial from 2 down to 1.
+
+**A root version that telescopes.** With the two roots on the bottom added and not multiplied each term 1 / (root of n + root of n + 1) equals root of n + 1 minus root of n. Three terms total exactly 1 and eight terms total exactly 2 and ninety-nine terms total exactly 9. That sum grows like the square root of the number of terms.
+
+- Bottoms of n × (n + 1) give a total that settles at 1.
+- Bottoms of root n × root (n + 1) give a total that grows like the natural logarithm.
+- Bottoms of root n + root (n + 1) give a total that grows like the square root.
+
+## Question: what is the sum of 1 over (root of 1 × root of 2 × … × root of n)?
+
+The sum settles at 2.4695063.
+
+The terms are 1 and 0.7071 and 0.4082 and 0.2041 and 0.0913 and 0.0373 and 0.0141 and 0.0050. The running totals are 1 and 1.7071 and 2.1154 and 2.3195 and 2.4108 and 2.4480 and 2.4621 and 2.4671 and by ten terms 2.4693.
+
+Dropping the roots gives 1 + 1/2 + 1/6 + 1/24 + … = e − 1. Squaring each term of the rooted sum removes the root so the squares of the terms add up to e − 1 = 1.71828. The chatbot knows of no formula for 2.4695063 in terms of e or pi.
+
+The total sits near pi × pi / 4 = 2.4674. The two agree to two decimal places and split at the third so the closeness looks like a coincidence. With a starting term for n = 0 the total is 3.4695063.
+
+## Question: is the sum of 1 over each prime like the triangle fact 1/h² = 1/a² + 1/b² with a² = 2 and b² = 3 and so on?
+
+Yes. If a squared is 2 and b squared is 3 and c squared is 5 then the sides are the square roots of the primes.
+
+**Lamps.** A lamp at the root of 2 (1.414 away) gives 1/2. A lamp at the root of 3 (1.732 away) gives 1/3. A lamp at the root of 5 (2.236 away) gives 1/5. A lamp at the root of 7 (2.646 away) gives 1/7. So the total brightness of lamps at the root of every prime is the sum of 1 over each prime.
+
+**The triangle fact with more sides.** For the corner of a box with edges a and b and c the distance h from the corner to the slanted face across the three edge tips obeys 1/h² = 1/a² + 1/b² + 1/c². The height h is also the distance where one lamp matches all the prime-root lamps.
+
+- With the primes 2 and 3 and 5 the sum is 1.033 and the height is 0.984.
+- With the primes through 7 the sum is 1.176 and the height is 0.922.
+- With the primes through 277 the sum reaches 2 and the height is 0.707.
+- With the primes through 5195977 the sum reaches 3 and the height is 0.577.
+- With the primes up to about 1.8 × 10 to the power 18 the sum reaches 4 and the height is 0.5.
+
+**Painters.** One painter takes 2 hours alone and one takes 3 hours and one takes 5 hours and so on for every prime. The painters for 2 and 3 and 5 finish together in 58 minutes. Adding the painter for 7 brings the time to 51 minutes. The painters for every prime through 277 finish in 30 minutes and through 5195977 in 20 minutes.
+
+The painter time is 1 divided by the sum and the lamp distance is 1 divided by the root of the sum.
+
+## Question: is there a boundary where pulling the lamps inward makes the total brightness infinite?
+
+Yes and the boundary is the square root. Put the lamp for each prime at a distance equal to the prime raised to a power between 1/2 and 1.
+
+- With a power of 1 the total brightness is 0.452.
+- With a power of 0.9 the total is 0.568.
+- With a power of 0.75 the total is 0.850.
+- With a power of 0.6 the total is 1.520.
+- With a power of 0.55 the total is 2.109.
+- With a power of 0.505 the total is 4.303.
+- With a power of 0.5005 the total is 6.593.
+- With a power of exactly 0.5 the total is infinite.
+
+Moving the power ten times closer to 1/2 adds about 2.3 (the natural logarithm of 10). Brightness uses the distance twice so a lamp at the prime raised to a power a gives 1 over the prime raised to 2a and a row of that kind settles only when 2a is above 1.
+
+For lamps at each whole number raised to the same powers the totals are 1.645 and 1.882 and 2.612 and 5.592 and 10.58 and 100.6 and 1000.6 with the same tipping point.
+
+Even at the boundary the infinity is gentle for the primes: the lamps out to the root of one million give 2.89.
+
+**The tie to the critical line.** The sources on the critical line have a strength of 1 over the square root of the distance. The energy of a wave goes by strength squared so the energies are 1 and 1/2 and 1/3 and 1/4 which is the row that just fails to settle. For a dial setting above 1/2 the total energy of the sources is finite and at or below 1/2 the total energy is infinite. So the critical line is the fade rate at which the combined energy of the sources tips from finite to infinite.
+
+## Question: how does the square root boundary relate to the primes as a whole and is 1/2 another way of saying square root?
+
+Raising a number to the power 1/2 is taking the square root and on the logarithm side taking a square root cuts the logarithm in half. So "the dial at 1/2" is "the square root line".
+
+A number's stick is its logarithm and the square root is the midpoint of the stick. The midpoint shows up for the primes in these places.
+
+1. Factors pair up across the square root. For 36 the pairs are 1 × 36 and 2 × 18 and 3 × 12 and 4 × 9 and 6 × 6.
+2. A sieve needs only the primes up to the square root. Testing 997 needs the primes up to 31.
+3. A number can hold at most one prime piece above its square root. 69.3% of numbers have one.
+4. The wobble of the prime count is square root sized if every zero sits on the dial at 1/2 (the unproven claim).
+5. The energy of the sources tips from finite to infinite at a fade of 1 over the square root.
+
+The mirror rule pairs the dial setting s with 1 − s around 1/2. The factor pairing sends a factor d to the number divided by d which reflects each piece of the stick across the halfway point. A sign that the two are related: computing a zero does not need the whole endless row because the sources beyond a cutoff can be replaced by a mirrored copy of the first ones. The cutoff is the square root of (the pitch divided by 2 × pi). At a pitch of 1000 the first 12 sources and their mirror image are enough. At a pitch of one million the first 398 sources and their mirror image are enough. The chatbot knows of no proof that the factor pairing and the mirror rule are one mechanism.
+
+## How the questions tie back to the lists
+
+- The "give or take" figure on each line of the master lists is a square root which is the same halfway mark that this page keeps finding.
+- A recipe that blocks every prime up to p is a sieve and a sieve needs to go only as far as the square root of the outputs to settle whether an output is prime.
+
+## Numbers that this page adds to the list in Part 7
+
+43. 0.019 is the leftover when the natural logarithm is taken from the sum of 1 over (root of n × root of n + 1).
+44. 2.4695063 is the sum of 1 over (root of 1 × root of 2 × … × root of n).
+45. 0.6065 is the strength lost for each unit along the logarithm ruler on the critical line (row 14 again).
+
+
+---
+
+# FILE: 1-research-click-here-first/prime-richness/sky-questions.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/sky-questions.md
+
+# Questions about crowded lamps and the dark night sky
+
+> **About this page:** One AI model (Claude) wrote this page on 22 November 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The page continues the ten earlier question pages in this folder (the last one is [root-questions.md](root-questions.md) which found the boundary at the square root). The facts are standard mathematics and physics that a search will turn up so the page claims no new result. The value of the page is the plain-language route. A program rechecked every figure (the file sky_questions_check.py in the folder boring-things/research-program-files/prime-richness-scripts) except two known values that the page marks. No other person has reviewed the page yet.
+
+## Question: is the boundary the same thing as lamps at 2 and 4 and 8 and 16 being pulled in to 1 and 2 and 3 and 4?
+
+Yes with one detail: which fading rule the lamps follow.
+
+**With the "1 over the distance" rule.** Lamps at 2 and 4 and 8 and 16 give 1/2 + 1/4 + 1/8 + … which settles at exactly 1. Lamps at 1 and 2 and 3 and 4 give 1 + 1/2 + 1/3 + … which grows without limit.
+
+**With the inverse-square rule.** Lamps at 2 and 4 and 8 give 1/4 + 1/16 + 1/64 + … = 1/3 and lamps at 1 and 2 and 3 give 1.645. Under that rule the lamps have to be pulled in to the square roots before the total becomes infinite.
+
+A lamp at the root of k under the inverse-square rule gives 1/k and a lamp at k under the "1 over the distance" rule gives 1/k. Both descriptions land on the row 1 and 1/2 and 1/3 and 1/4 which just fails to settle.
+
+Under the "1 over the distance" rule the totals on the way in are 1 for the doublings and 1.645 for lamps at the squares and 2.612 for lamps at each whole number raised to the power 1.5 and 10.58 for the power 1.1 and 100.6 for the power 1.01 and infinity for the whole numbers themselves.
+
+Lamps at the primes with "1 over the distance" fading give the sum of 1 over each prime which is infinite at the double logarithm pace. So the primes are spaced just closely enough to land on the infinite side and the squares are not.
+
+## Question: with only the inverse-square rule how does the total explode when the lamps are pulled in to the square roots?
+
+The pull is not proportional. The lamp at 1 stays at 1. The lamp at 4 moves to 2. The lamp at 100 moves to 10. The lamp at 10000 moves to 100. A proportional pull would not explode: halving every distance turns 1.645 into 6.58.
+
+After the pull the far lamps crowd together.
+
+- Between 1 and 2 there are 3 lamps (the roots of 1 and 2 and 3).
+- Between 2 and 3 there are 5 lamps (the roots of 4 through 8).
+- Between 3 and 4 there are 7 lamps.
+- Between 10 and 11 there are 21 lamps.
+
+Before the pull every stretch of one unit held 1 lamp.
+
+- Between 1 and 2 the light was 1 and is now 1.833.
+- Between 2 and 3 the light was 0.25 and is now 0.885.
+- Between 3 and 4 the light was 0.111 and is now 0.600.
+- Between 10 and 11 the light was 0.01 and is now 0.191.
+
+Before the pull each stretch gave 1 over the distance squared. After the pull each stretch gives about 2 over the distance because each lamp fades as 1 over the distance squared while the number of lamps in a stretch grows as about twice the distance.
+
+- Out to a distance of 10 the total is 5.19.
+- Out to a distance of 100 the total is 9.79.
+- Out to a distance of 1000 the total is 14.39.
+- Out to a distance of one million the total is 28.21.
+
+Each tenfold step in distance adds 4.6 which is twice the natural logarithm of 10.
+
+Pulling each lamp to its number raised to a power gives 1.645 for a power of 1 and 1.882 for 0.9 and 2.612 for 0.75 and 5.592 for 0.6 and 10.58 for 0.55 and 100.6 for 0.505 and 1000.6 for 0.5005 and infinity for 0.5. For a power above 1/2 the fading still beats the crowding.
+
+## Question: light fades at a squared rate so do the distances need to be square roots to reach the tipping row 1 over n?
+
+Yes. The square root undoes the squaring in the fading rule.
+
+- Light fades as 1 over the distance squared.
+- The row 1 + 1/2 + 1/3 + … is the tipping point.
+- For the lamp at number n to give exactly 1/n the distance squared has to equal n.
+
+The lamp for 4 sits at 2 and gives 1/4. The lamp for 9 sits at 3 and gives 1/9. The lamp for 100 sits at 10 and gives 1/100.
+
+If brightness faded as 1 over the distance the lamps would tip at the whole numbers. With 1 over the distance squared the lamps tip at the square roots. With 1 over the distance cubed the lamps would tip at the cube roots.
+
+On the critical line the strength of each source is 1 over the square root of n and the energy of a wave is the strength squared so the energies are 1/n. A quantity that gets squared needs a square root in the setup to land on 1 over n.
+
+## Question: is this the puzzle about why the night sky is dark?
+
+Yes. The total is decided by a race between how fast each lamp fades and how fast the number of lamps grows with distance. Random placement or tidy placement makes almost no difference.
+
+- **A line.** Each stretch of one unit holds about the same number of lamps and each lamp fades as 1 over the distance squared. The total is finite.
+- **A flat sheet.** A ring one unit wide at distance d holds about 6.28 × d lamps. Each gives 1 over d squared so the ring gives about 6.28 / d. The total grows forever at a logarithm's pace. Lamps on a square grid out to a distance of 300 total 38.4.
+- **Space.** A shell one unit thick at distance d holds about 12.57 × d squared stars. Each gives 1 over d squared so every shell gives the same 12.57. The total is infinite.
+
+The square root lamps behave like the flat sheet because in both the number of lamps in a stretch grows in proportion to the distance.
+
+The rule: if the number of lamps within a distance d grows slower than d squared the total is finite. A line is on the finite side and a sheet is on the boundary and space is on the infinite side.
+
+An endless unchanging universe evenly filled with stars would have a sky as bright as the surface of a star in every direction. The real sky is dark because the universe has a finite age (light from beyond a certain distance has not had time to arrive) and because the expansion of space stretches the light from far galaxies to wavelengths the eye cannot see.
+
+## Question: if lamps are placed at random on a line what is the chance of infinite brightness?
+
+Zero under the inverse-square rule. The far lamps always add up to a finite amount and a huge total needs one lamp to land almost on top of you.
+
+A count of 20000 random layouts with one lamp per unit of length on average:
+
+- The middle layout has a total of 3.49.
+- One layout in ten has a total above 91.5.
+- The brightest layout has a total of about 1.27 billion.
+- The average over all the layouts is about 128000.
+- The 20 brightest layouts hold 98.6% of all the light in the 20000 layouts.
+
+So every layout is finite and the average is carried by a few layouts with a very close lamp. With more and more layouts the average keeps climbing without limit.
+
+Lamps at the primes thin out along the line so the prime lamps total just 0.4522.
+
+## Question: 1 over n already adds up to infinity so does taking numbers away still leave infinity for the primes?
+
+Not by that logic alone. Taking a finite amount away from an infinite total leaves an infinite total: the first million terms of 1 + 1/2 + 1/3 + … add up to about 14.4. Going from all whole numbers to the primes removes infinitely many terms and the removed terms add up to infinity so the leftover has to be worked out case by case.
+
+Groups kept from 1 + 1/2 + 1/3 + … :
+
+- The even numbers give an infinite total.
+- The primes give an infinite total at the double logarithm pace.
+- The perfect squares give 1.645.
+- The doublings 2 and 4 and 8 give 1.
+- The twin primes give about 1.9 (a known value that the program did not recompute).
+- The numbers with no digit 9 give about 22.9 (a known value that the program did not recompute).
+
+The total is infinite when the group stays dense enough. Primes near n show up about once in every "natural logarithm of n" numbers. Squares near n show up about once in every "twice the root of n" numbers.
+
+The reason that works for the primes: the sum over all whole numbers equals a product with one factor for each prime. If the sum of 1 over each prime were finite the product would be finite. The product equals 1 + 1/2 + 1/3 + … which is infinite. So the two infinities are linked through the product over the primes.
+
+## Question: light is 1 over the distance squared. What physical things go as 1 over the distance?
+
+1. **The strength of a wave in open space.** Brightness is energy and energy goes by the wave's strength squared. The strength of the wave from a lamp falls as 1 over the distance. The pressure of a sound wave from a small speaker does the same.
+2. **Energy spreading across a flat sheet.** Ripples on a pond spread around a circle and the distance around a circle grows in plain proportion to the distance so the energy of a ripple falls as 1 over the distance.
+3. **Light from a long line.** The energy from a long glowing tube falls as 1 over the distance for as long as the tube looks long from where you stand.
+4. **Stored energy of gravity.** The pull of gravity falls as 1 over the distance squared and the energy needed to climb away (counted from far away) goes as 1 over the distance.
+5. **How big something looks.** The width of an object as seen by the eye falls as 1 over the distance and the patch of view the object covers falls as 1 over the distance squared.
+
+How the spreading rules line up with the dial:
+
+- In open space the energy fades as 1 over the distance squared and the wave strength as 1 over the distance.
+- On a flat sheet the energy fades as 1 over the distance and the wave strength as 1 over the square root of the distance once the ripple is far from its source.
+- Along a string or inside a pipe a wave has nowhere to spread.
+
+The row with the dial at 2 is energy in open space. The row with the dial at 1 is wave strength in open space and energy on a flat sheet. The row with the dial at 1/2 (the critical line) is wave strength on a flat sheet. So the critical line setup is a row of sources making ripples on a pond.
+
+## How the questions tie back to the lists
+
+- The prime baseline on the master lists rests on the primes being just dense enough for the sum of 1 over each prime to be infinite.
+- The random layouts show a case where the average is carried by a few rare results which is why each line of the lists reports a count and the odds of luck and not an average alone.
+
+## Numbers that this page adds to the list in Part 7
+
+46. 4.6 is twice the natural logarithm of 10 and is the light gained for each tenfold step in distance by lamps at the square roots.
+47. 6.28 and 12.57 are 2 × pi and 4 × pi which count the lamps in a ring of a sheet and in a shell of space.
+48. 22.9 is the total of 1 over each whole number with no digit 9.
+
+
+---
+
+# FILE: 1-research-click-here-first/prime-richness/spin-questions.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/spin-questions.md
+
+# Questions about spinning arrows and circles cut into sections
+
+> **About this page:** One AI model (Claude) wrote this page on 23 November 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The page continues the eleven earlier question pages in this folder (the last one is [sky-questions.md](sky-questions.md)). The author proposed each test on this page: putting a sum on a circle so the sum spins and cutting a circle into sections and asking which sections a sum ever reaches. The underlying facts are standard mathematics so the page claims no new result. The counts for circles with up to 5000 sections are measurements from programs and the page marks which statements are proven and which are only measured. The programs are in the folder boring-things/research-program-files/prime-richness-scripts/spin-scripts. No other person has reviewed the page yet.
+
+## An animation to go with this page
+
+The file [spin-animation.html](spin-animation.html) in this folder is a small program for a web browser. A reader picks a sum and a number of marks and presses Play and watches the arrow move and the marks light up. The program has twelve sums including the counting numbers and the squares and the Fibonacci numbers and the primes and the digits of pi.
+
+## The picture the page uses
+
+An arrow has a length and a direction. A sum of sizes can only pile up along a line. A sum of arrows can cancel because arrows can point in different directions. "Putting a number next to pi" on this page means using the number as an angle: the number sets how far an arrow is turned.
+
+## Question: what happens to 1 + 4 + 9 + 16 + … when the squares are used as turns?
+
+Each term becomes an arrow of length 1 turned by an angle set by the square. The plain sum runs off to infinity and a sum of arrows of length 1 cannot run off that way.
+
+- With a turn of pi times each square the arrows point right and left and right and left so the sum reads 1 − 1 + 1 − 1 and never settles.
+- Split a full turn into N equal steps and turn the arrow for each n by n squared steps (n from 0 to N − 1). For N = 5 the arrows add up to 2.2361 = the root of 5 pointing right. For N = 7 the total is 2.6458 = the root of 7 pointing straight up. For N = 11 the total is the root of 11 pointing up. For N = 13 and N = 17 the totals are the roots of 13 and 17 pointing right.
+
+So N arrows of length 1 combine to a length of exactly the root of N (proven for odd N). A prime that leaves a remainder of 1 when divided by 4 gives a total pointing right and a remainder of 3 gives a total pointing up.
+
+For a turn that is not a tidy fraction (the root of 2 of a full turn per unit) the running total wanders: 7.6 from the start after 100 arrows and 98.6 after 10000 and 853 after one million against square roots of 10 and 100 and 1000.
+
+## Question: what about the reciprocal version such as 1 over e to the power 4 pi?
+
+The sum 1/e^pi + 1/e^(4 pi) + 1/e^(9 pi) + … settles at 0.0432174 because the terms are 0.0432 and 0.0000035 and then smaller than a trillionth.
+
+Count the squares on both sides of zero and include zero and put a strength t beside the pi. Call the result the glow at strength t.
+
+- The glow at strength 4 is 1.000007 and the glow at strength 1/4 is 2.000014 which is 2 times as much.
+- The glow at strength 9 is 1.000000000001 and the glow at strength 1/9 is 3.000000000003 which is 3 times as much.
+- The glow at strength 2 is 1.003735 and the glow at strength 1/2 is 1.419495 which is the root of 2 times as much.
+
+Flipping the strength t to 1 over t multiplies the glow by exactly the root of t. That flip rule is proven and the mirror rule that pairs the zeta dial setting s with 1 − s is derived from the flip rule. The square root in the flip is where the center of the mirror at 1/2 originates.
+
+## Question: how does spinning keep a sum from reaching infinity?
+
+The spinning does not shrink any term. The spinning makes the terms point in different directions so the terms cancel and what is left is the net imbalance.
+
+- **Steady spinning traps the total.** Arrows of length 1 with a quarter turn each visit four spots and return to the start forever. A turn of 10 degrees per arrow traps the total on a circle of radius 5.7.
+- **The zeta row.** At the dial setting 1 with no spin the row 1 + 1/2 + 1/3 + … goes to infinity. With a pitch of 10 the running total circles a fixed spot at a distance of 0.100 (measured at 10 and 100 and 1000 and 10000 and 100000 terms). The center has a length of 1.39 and is the value of the zeta function there. The radius is 1 divided by the pitch.
+
+Spinning does not always cage the total. If the arrows keep growing the swings grow (1 − 2 + 3 − 4 + … has running totals 1 and −1 and 2 and −2). If the turns are scrambled the total wanders at a square root pace. If every turn is a whole number of full turns nothing cancels.
+
+Even a swinging row has a center. The row 1 − 2 + 3 − 4 + … faded with a gentle dimmer settles at 0.2494 and then 0.24999 and then 0.2499999 so the center is 1/4. Multiplying 1 + 2 + 3 + 4 + … by 4 and subtracting from the row itself leaves 1 − 2 + 3 − 4 + … so minus 3 times the leftover constant of 1 + 2 + 3 + … equals 1/4 which gives −1/12.
+
+Spinning has three outcomes. Partial cancelling leaves a finite center. Perfect cancelling leaves nothing which is a zero. No cancelling gives a blow-up.
+
+## Question: does spinning help find primes? (Two tests.)
+
+**Test 1: spin the primes and look for the pitches.** Each prime up to one million became an arrow of length (natural logarithm of the prime) divided by (root of the prime) with a gentle fade. The angle was the pitch times the natural logarithm of the prime. The pitch ran from 8 to 52.
+
+- The ten deepest dips of the left-right total sat at 14.13 and 21.02 and 25.02 and 30.43 and 32.94 and 37.57 and 40.91 and 43.31 and 48.03 and 49.78.
+- The first ten true pitches of the zeta zeros are 14.13 and 21.02 and 25.01 and 30.42 and 32.94 and 37.59 and 40.92 and 43.33 and 48.01 and 49.77.
+- At the pitches the total sat between −3.5 and −4.6. Away from a pitch the total sat between about 0.1 and 1.1.
+
+A first try with the primes cut off dead at one million failed. That try showed false dips every 0.455 which is 2 × pi divided by the natural logarithm of one million. The abrupt edge made its own ripple.
+
+**Test 2: spin the pitches and look for the primes.** Each of the first 100 pitches became an arrow of length 1 with an angle of the pitch times the natural logarithm of x. The total (sign flipped) was read as x ran from 1.5 to 60.
+
+- At the primes 2 and 3 and 5 and 7 and 11 and 13 and 17 and 19 and 23 the total stood at 17.4 and 23.2 and 26.5 and 26.2 and 26.1 and 26.7 and 26.2 and 24.5 and 22.4.
+- At the composite numbers 6 and 10 and 12 and 14 and 15 and 18 and 20 and 21 and 22 the total stood between −4.8 and 0.7.
+- At 4 and 9 and 25 the total stood at 11.8 and 12.5 and 10.1 (about half a prime). At 8 and 27 the total stood at 8.2 and 4.0.
+
+Past about 40 the peaks drift (40.95 and 42.95 and 47.1 and 52.95 for the primes 41 and 43 and 47 and 53) because one hundred pitches resolve only so finely.
+
+The spiral is an exact translation between the primes and the pitches and not a shortcut. Finding primes that way needs the pitches first and a plain sieve is much faster.
+
+## Question: does the −1/12 show up when 1 + 2 + 3 + 4 is run through e and pi?
+
+In three places.
+
+1. The sum 1/e^pi + 2/e^(2 pi) + 3/e^(3 pi) + … settles at 0.047206. The total breaks into pieces: 1 over pi squared = 0.101321 and then −1/12 (running total 0.017988) and then pi squared over 240 (running total 0.059111) and then pieces that bring the running total to 0.043005 and 0.048569.
+2. The sum of n divided by (e to the power 2 pi n minus 1) equals exactly 1/24 minus 1 over (8 × pi). Both sides are 0.0018779309. The 1/24 is half of 1/12 with the sign flipped. The formula is proven.
+3. Give each term of 1 + 2 + 3 + … a fixed turn. For a turn of 10 degrees the center of the swinging is −32.9115. The blow-up part is −1 over the turn squared = −32.8281. The leftover is −0.0835. For a turn of 5 degrees the leftover is −0.08337 and for 1 degree −0.083335. The leftover closes in on −1/12.
+
+The −1/12 survives every version because the −1/12 belongs to the row 1 + 2 + 3 + … and not to the method used to tame the row.
+
+## Question: one arrow is turned a full turn and then half a turn more and then a third of a turn more. Where does the arrow end up?
+
+The total turning after n steps is 1 + 1/2 + … + 1/n full turns. The arrow points at 0 degrees after 1 step and 180 after 2 and 300 after 3 and 30 after 4 and then 102 and 162 and 213 and 258 and 298 and 334 and then 7 degrees after 11 steps.
+
+- The arrow circles forever and each lap takes e times as many steps. Laps finish at steps 4 and 11 and 31 and 83 and 227 and 616 and 1674 and 4550 and 12367 and 33617 and 91380. The ratios run 2.75 and 2.82 and 2.68 and 2.73 and 2.714 and then 2.718.
+- After the first step the arrow never lands exactly on the start again because 1 + 1/2 + … + 1/n is never a whole number after n = 1 (proven).
+- The arrow lingers late in each lap. In the lap from step 4550 to step 12367 the first tenth of the circle held 478 steps and the last tenth held 1177 which is a ratio of 2.46 = e to the power 0.9.
+- After n steps the arrow has turned by the natural logarithm of n plus 0.5772 turns so the gap constant is a head start of about 208 degrees.
+
+A second reading: each term is its own arrow of length 1/n tilted at one n-th of a turn and the arrows are laid tip to tail. The left-right total grows like the natural logarithm (running 1.6178 behind the logarithm) and the up-down total settles at 1.7897. The later arrows barely tilt so the spinning tames only the up-down part.
+
+## Question: what if the moves are 1 pi and then 2 pi and then 3 pi?
+
+A turn of pi is half a circle so the arrow can point only right or left. The running totals 1 and 3 and 6 and 10 and 15 and 21 and 28 and 36 are odd and odd and even and even so the arrow points left and left and right and right over and over.
+
+With a full circle split into N stops and moves of 1 stop and then 2 and then 3:
+
+- With 4 stops the arrow visits 1 and 3 and 2 and 2 and 3 and 1 and 0 and 0 and reaches all 4.
+- With 5 stops the arrow reaches only 0 and 1 and 3.
+- With 7 stops and with 9 stops the arrow reaches only 0 and 1 and 3 and 6.
+- With 8 stops and 16 and 32 the arrow reaches every stop.
+- With 10 stops the arrow reaches 6.
+
+The arrow reaches every stop exactly when the number of stops is a power of 2 (proven). The pattern always repeats and each cycle reads the same forwards and backwards.
+
+## Question: how can the numbers be converted so the arrow can land anywhere on the circle?
+
+Pick a turning unit that is not a tidy fraction of a full circle. Three choices: the plain number as the angle (one unit is 57.3 degrees) or the golden angle of 137.5 degrees or the root of 2 of a full turn.
+
+With the golden angle and moves of 1 and 2 and 3 units the arrow points at 137.5 and 52.5 and 105.0 and 295.1 and 262.6 and 7.7 and 250.2 and 270.3 and 67.8 and 2.9 and 75.5 and 285.6 degrees.
+
+Over 10000 steps with the circle split into 10 slices (1000 each for a perfectly even spread) the golden angle gave 989 and 1043 and 1034 and 987 and 954 and 1001 and 1017 and 988 and 998 and 989. The plain number gave between 934 and 1067. The root of 2 gave between 974 and 1025. Even coverage is proven for every unit that is not a fraction of a full turn. The arrow never points the same way twice.
+
+## Question: with 360 degrees and moves of 1 degree and then 2 and then 3 are there patterns?
+
+- The arrow sits at 1 and 3 and 6 and 10 and 15 and 21 and 28 and 36 and 45 and 55 and so on. At step 26 the arrow is at 351 and step 27 carries the arrow past the start to 18.
+- Only 96 of the 360 marks are ever reached. 360 is 8 × 9 × 5. All 8 remainders for the piece 8 are reached and 4 of 9 (0 and 1 and 3 and 6) and 3 of 5 (0 and 1 and 3). 8 × 4 × 3 = 96.
+- The sequence repeats every 720 steps and the first 718 positions read the same forwards and backwards.
+- Laps finish at steps 27 and 38 and 46 and 54 and 60 and 66 and 71.
+- The arrow lands exactly on 0 at steps 80 and 144 and 224 and 495 and 575 and 639 and 719 and 720 in each cycle.
+- In one cycle 16 marks get 12 visits each and 48 marks get 8 and 8 marks get 6 and 24 marks get 4.
+
+## Question: what do other sums do on the 360 degree circle?
+
+Each line gives the moves and the number of marks reached and the cycle.
+
+- Odd numbers: 36 marks and a cycle of 180 steps (the arrow lands on the square numbers).
+- Multiples of 3: 48 marks and a cycle of 240.
+- Counting numbers: 96 marks and a cycle of 720.
+- Squares: 216 marks and a cycle of 2160.
+- Cubes: 18 marks and a cycle of 120.
+- Fibonacci numbers: 75 marks and a cycle of 120.
+- Doublings 1 and 2 and 4 and 8: 14 marks and a cycle of 12.
+- The row 1 and 1 × 2 and 1 × 2 × 3 and so on: the arrow visits 1 and 3 and 9 and 33 and 153 and then stays at 153 because every later move is a whole number of full turns.
+- Primes: all 360 marks with no cycle found. Over the first 100000 primes each mark got between 227 and 324 visits against 278 for an even spread.
+
+Fractions below one behave in two ways. A row that settles brings the arrow to rest at the sum: moves of 1/2 and 1/4 and 1/8 of a degree rest at 1 degree and moves of 360 divided by each square rest at 232.2 degrees after one full lap. A row that does not settle crawls forever: with moves of 1 and 1/2 and 1/3 of a degree the arrow has turned 16.7 degrees after ten million steps and one lap would take about 10 to the power 156 steps.
+
+## Question: how many sections should a circle have so that every section gets hit?
+
+Every number of sections from 2 to 5000 was tested.
+
+- **Counting moves.** Every section is hit exactly when the number of sections is a power of 2 (up to 4096 in the test). 1000 sections score 424.
+- **Square moves.** Every section is hit for 57 counts up to 5000 and each one is built only from 2s and 3s. The largest are 3888 and 4096 and 4374 and 4608. 360 scores 216 and 1000 scores 600.
+- **Fibonacci moves.** Every section is hit for 50 counts up to 5000: a power of 5 or a power of 5 times 2 or 4 or 6 or 7 or 14 or a power of 5 times a power of 3. The largest are 3125 and 3375 and 3645 and 3750 and 4375. 1000 scores 750.
+- **Prime moves.** Every section was hit for every count from 2 to 5000 using the first 200000 primes.
+- **Doubling moves.** No count above 1 reaches 100%. The best are certain primes where the arrow misses one section (4986 of 4987).
+- **Odd-number moves.** The only full score is 2 sections. The best large counts sit near 50.1% at twice a prime.
+- **Cube moves.** The only full score is 2 sections. The best large counts sit near 37.7%.
+
+Each row has favorite primes: 2 for counting moves and 2 and 3 for square moves and 5 for Fibonacci moves. The rules for counting moves and for Fibonacci moves match known proven results. The rule for square moves and the prime result are measurements from the test.
+
+## Question: does the percentage rise and fall in a pattern as the number of sections grows?
+
+The percentage is a jagged comb. For counting moves and 1 through 30 sections the percentages are 100 and 100 and 67 and 100 and 60 and 67 and 57 and 100 and 44 and 60 and 55 and 67 and 54 and 57 and 40 and 100 and 53 and 44 and 53 and 60 and 38 and 55 and 52 and 67 and 44 and 54 and 41 and 57 and 52 and 40.
+
+- The spikes to 100% sit at the powers of 2 so the gaps between spikes double.
+- Doubling the number of sections never changes the percentage (66.7% for 3 and 6 and 12 and 12.5% for 1155 and 2310 and 4620).
+- Each different odd prime in the section count cuts the percentage roughly in half: an average of 50.0% with one odd prime piece and 28.3% with two and 17.3% with three and 11.5% with four.
+- A prime number of sections scores 66.7% for 3 and 60% for 5 and 57.1% for 7 and 54.5% for 11 and 50.5% for 101 and 50.0% for 4999.
+- The average drifts down: 75.5 for 1 to 10 sections and 47.9 for 11 to 100 and 37.1 for 101 to 1000 and 32.3 for 1001 to 5000.
+- The lowest scores are 8.2% at 4095 (3 × 3 × 5 × 7 × 13) and 8.3% at 3465.
+
+For square moves each prime above 3 cuts the percentage to about two thirds (60% for 5 and 71.4% for 7 and 66.7% for 997) and the lowest score is 24.7% at 935.
+
+So the wave of percentages is a picture of how each section count breaks into primes.
+
+## Question: do the primes always hit every section?
+
+With the first two million primes every section was hit for every circle tested from 10 sections up to 100000 sections. The chatbot knows of no proof for every circle size.
+
+Random drops would need about N times the natural logarithm of N drops to fill N sections. The primes needed 35 for 10 sections (against 23) and 774 for 100 (against 461) and 1960 for 360 (against 2119) and 8348 for 1000 (against 6908) and 36620 for 5000 (against 42586) and 102551 for 10000 (against 92103) and 502272 for 50000 (against 540989) and 1495882 for 100000 (against 1151293).
+
+On an evenness score where 1.0 means "as even as random drops" a circle of 360 scored 0.93 and 1000 scored 0.89 and 2310 scored 0.98. Small circles show structure: 2 sections alternate perfectly because every prime after 2 is odd and 3 sections scored 0.02 and 4 scored 0.19 and 5 scored 0.39 and 6 scored 2.04.
+
+## Question: which sums that are not trivial hit all 360 marks?
+
+- 1 + 61 + 121 + 181 + … (each move 60 more than the last) lands on all 360 marks in exactly 360 steps with no mark hit twice. The row 31 + 91 + 151 + … does the same.
+- 1 + 16 + 31 + 46 + … (each move 15 more) reaches all 360 marks in 675 steps.
+- The fourth powers 1 and 16 and 81 and 256 reach all 360 marks after 2427 steps.
+- The primes reach all 360 after 1960 steps. The squares of the primes after 2200. The first members of twin prime pairs after 2421. The composite numbers after 2147.
+- The digits of pi reach all 360 after 1795 steps. The digits of e after 2480. The digits of the root of 2 after 2197.
+- The whole part of n times the root of 2 reaches all 360 after 2003 steps. The whole part of n times the golden ratio after 2117. The number of divisors of n after 1681.
+
+Rows that fail: twice each odd prime reaches 180 marks. The recipe n² + n + 41 reaches 162. The powers of 7 reach 36 and the powers of 11 reach 60.
+
+Two kinds of rows hit everything: a tidy row whose growth is tuned to 8 and 9 and 5 and a row irregular enough to act like random drops which takes about 2000 steps (360 times the natural logarithm of 360 is 2119).
+
+## Question: does this mean primes are truly random and cannot be predicted before being discovered?
+
+No. The primes are fixed and anyone can compute them. What the tests show is that the primes pass many tests of randomness when viewed in bulk.
+
+**Where the primes looked random on this page.** The running total of the primes filled every circle tested at the pace random drops would. The spread across sections matched random drops for circles of moderate and large size.
+
+**Where the primes did not look random.**
+
+- A prime after 2 is never even so the arrow on 2 sections alternates perfectly.
+- The pitches in Test 1 are sharp: the primes carry a chord of exact tones which a random list would not.
+- The last digits of neighboring primes avoid repeating. Over two million primes a prime ending in 1 was followed by a prime ending in 1 only 17.4% of the time and a prime ending in 9 was followed by a prime ending in 1 33.5% of the time. A fair draw would give 25% for each.
+
+**What "predict" can mean.**
+
+- Testing whether a given number is prime is fast even for numbers with thousands of digits and a fast method is proven to exist.
+- Finding the next prime after a given number is also fast because only about "the natural logarithm of the number" candidates need testing on average.
+- The count of primes below a number has been computed for numbers with more than 25 digits without listing the primes.
+- What nobody has is a short formula that gives the n-th prime directly. No proof says such a formula cannot exist.
+
+So the primes are a fixed list that imitates randomness in bulk and keeps a few rigid habits and can be computed to any length but not from a shortcut formula that anyone knows.
+
+## How the questions tie back to the lists
+
+- The recipe n² + n + 41 ranks high for primes on the master lists and reaches only 162 of 360 marks as moves. Being rich in primes and spreading evenly around a circle are separate properties.
+- The lists compare each recipe with random-like behavior of the number line and this page shows the number line's primes behaving like random drops on a circle in bulk.
+
+## Numbers that this page adds to the list in Part 7
+
+49. 0.0432174 is the sum of 1 over e to the power (pi times each square).
+50. 0.047206 is the sum of n over e to the power (n pi) and 0.0018779 is 1/24 minus 1 over (8 × pi).
+51. 96 is the number of marks out of 360 reached by moves of 1 and 2 and 3 degrees.
+52. 2119 is 360 times the natural logarithm of 360 which is the number of random drops expected to fill 360 marks.
+
+
+---
+
+# FILE: 1-research-click-here-first/prime-richness/sqrt-level-questions.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/sqrt-level-questions.md
+
+# Questions about the sum over prime squares and the square root level and the critical line
+
+> **About this page:** One AI model (Claude) wrote this page on 27 November 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The author proposed moving one level down from the squares of the primes to the square roots of the primes and asked how that level relates to the critical line. The page continues the seventeen earlier question pages in this folder (the last one is [cycle-questions.md](cycle-questions.md)). The numbers are measurements from the program square_root_level.py in the folder boring-things/research-program-files/prime-richness-scripts/cycle-scripts. The mathematics is standard and the page claims no new result. The pairing of the square as looking forward and the square root as looking backward is the chatbot's framing of the author's idea. No other person has reviewed the page yet.
+
+## What is the sum of one over the square of each prime?
+
+The sum 1/4 + 1/9 + 1/25 + 1/49 and so on through every prime settles at about 0.4522474200.
+
+- The first 10 primes give 0.4450106.
+- The first 100 primes give 0.4519928.
+- The first 10000 primes give 0.4522467.
+- All 664579 primes below ten million give 0.4522474142.
+- A formula built from the zeta function at 2 and 4 and 6 and so on gives 0.452247420041065498.
+
+No simple closed form is known. The matching sum over every whole number equals pi squared divided by 6.
+
+The prime 2 contributes 55.3% of the sum and 3 contributes 24.6% and 5 contributes 8.8% and 7 contributes 4.5%. So the first four primes carry about 93% of the total.
+
+A caution: the share of numbers divisible by some prime square is 39.2% and not 45.2%. The plain sum counts a number such as 36 twice because 36 is divisible by both 4 and 9.
+
+## What does the square root of a prime mean in the crossing off picture?
+
+The square looks forward and the square root looks backward. The square of 7 is 49 which is the first number that 7 gets to cross off. The square root of a number tells which primes got a say in whether the number survived. The square root of 97 is about 9.85 so the primes with a say are 2 and 3 and 5 and 7 because 4 and 9 and 25 and 49 sit below 97. The prime 11 had no say because 11 does not start crossing off until 121.
+
+The square root is also the halfway point. A prime is the prime to the power 1 and the number 1 is the prime to the power 0. The square root is the prime to the power one half and the square root times the square root gives the prime back.
+
+## How do the three levels behave as sums?
+
+- **Power 2.** The sum of one over the square of each prime settles at 0.4522.
+- **Power 1.** The sum of one over each prime grows without limit and very slowly: 2.198 for primes up to one thousand and 2.705 up to one hundred thousand and 3.041 up to ten million. Power 1 is the edge between settling and not settling.
+- **Power one half.** The sum of one over the square root of each prime grows fast: 12.7 for primes up to one thousand and 70.1 up to one hundred thousand and 461.6 up to ten million.
+
+So at the square root level the primes are too loud to add up. The plain recipe that builds the zeta function out of primes stops working there.
+
+## How does the square root level relate to the critical line?
+
+On the critical line at one half each prime enters with a size of one over the square root of the prime and with an angle. The angle is the height on the line times the natural logarithm of the prime. As the height changes each prime turns at a different speed.
+
+The sizes alone add to infinity. So the total can vanish only when the directions cancel and a zero of the zeta function is a height where the cancellation is complete.
+
+A simple test with the primes below 100000: add one over the square root of each prime times the cosine of the angle and scan the heights from 10 to 40.
+
+- The sum averaged 0.04 over those heights.
+- The lowest value was −5.27 at a height of 14.05 which is beside the first zero at 14.13.
+- At the first four zeros the sum read −4.62 and −3.14 and −3.41 and −3.46.
+
+So the primes line up against themselves most strongly near the zeros.
+
+## Why one half and not another power?
+
+Two known facts point at one half and both are forms of balance.
+
+- The zeta function has a mirror rule that trades the power s for the power 1 minus s. One half is the one power that the mirror leaves in place.
+- Each zero sends a wave through the count of primes. The loudness of the wave from a zero at one half is the square root of how far the count has gone. With every zero on the line every wave has that same loudness. A zero off the line would make one wave louder than the others and its mirror partner quieter.
+
+The belief that every zero sits on the line is unproven. One way to say the belief is that the count of primes strays from the smooth prediction by about a square root and no more. Nothing on this page is evidence for or against the belief.
+
+## How much must the number of steps grow for each extra step of drift?
+
+A walk of fair coin flips typically drifts about the square root of its length. So 3600 steps go with a typical drift of 60.
+
+- A drift of 61 goes with 3721 steps which is 121 more.
+- A drift of 62 goes with 3844 steps which is 123 more.
+- A drift of 63 goes with 3969 steps which is 125 more.
+
+The added amount is two times the current drift plus one. In relative terms the steps grow about twice as fast as the drift: a drift that rises 1.67% from 60 to 61 needs 3.36% more steps. Doubling the drift takes four times the steps.
+
+This lopsided cost is why square root wandering is tame. A drift of 60 is 1.67% of a walk of 3600 steps and a drift of 600 is 0.17% of a walk of 360000 steps. The hexagon door walk on the page [order-test-findings.md](../prime-mazes/order-test-findings.md) and its neighbors showed the same scale for whole primes: 24 steps sideways after 3600 primes. The number 60 is a typical size and not a guaranteed value.
+
+## How does this connect to food and shelter and deep human connection?
+
+These sums do not cook a meal or pay rent. The tie is that a question asked out loud in plain words led to a clear picture of a famous unsolved problem and the picture sits in public for free. A reader who wants the same picture can save the hours of searching and put those hours toward earning food or keeping a home or toward a long talk with another person about what each one carries inside.
+
+## What was not checked
+
+- No other person has rerun the program.
+- The scan near the zeros used a simple sum with a sharp cutoff at 100000. With a cutoff at ten million the same sum swings widely so the scan shows a tendency and is not a method for finding zeros.
+- The chatbot stated the mirror rule and the link between zeros and waves from memory of the standard literature.
+
+
+---
+
+# FILE: 1-research-click-here-first/prime-richness/strip-questions.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/strip-questions.md
+
+# Questions about strips of light and the −1/12 and what a zero means
+
+> **About this page:** One AI model (Claude) wrote this page on 22 November 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The page continues the seven earlier question pages in this folder (the last one is [lamp-questions.md](lamp-questions.md) which sets up the lamps). The facts are standard mathematics that a search will turn up so the page claims no new result. The value of the page is the plain-language route and the picture of separate lamps set against a smooth strip of light. A program rechecked every figure (the file strip_questions_check.py in the folder boring-things/research-program-files/prime-richness-scripts) and no other person has reviewed the page yet.
+
+## The picture the page uses
+
+A lamp at distance n gives a brightness of 1 divided by n raised to a fading power. With a fading power of 2 the lamps at 1 and 2 and 3 and so on total 1.6449. A strip is the smooth version: light spread evenly along the line with one lamp's worth in every unit of length. "The dial" on this page is the fading power.
+
+## Question: how good is the shortcut "e to the power 1/n is 1 plus 1/n"?
+
+The miss is about 1 divided by (2 × n × n).
+
+- For n = 1000 the true value is 1.0010005 and the miss is 0.0000005.
+- For n = 100 the true value is 1.0100502 and the miss is 0.00005.
+- For n = 10 the true value is 1.105171 and the miss is 0.0052 (the rule gives 0.005).
+- For n = 5 the true value is 1.22140 and the miss is 0.0214 (the rule gives 0.02).
+- For n = 2 the true value is 1.64872 and the miss is 0.149 (the rule gives 0.125).
+- For n = 1 the true value is 2.71828 and the miss is 0.718 (the rule gives 0.5).
+
+Making n ten times larger makes the miss a hundred times smaller. As a share of the 1/n being added the miss is about 1 / (2 × n): 0.05% for n = 1000 and 5% for n = 10 and 72% for n = 1.
+
+The exact value is 1 + 1/n + 1/(2 × n²) + 1/(6 × n³) + 1/(24 × n⁴) and so on. The shortcut keeps the first two pieces. The first dropped piece is the "growth on the growth" bonus that separates smooth growth from a chunky step.
+
+## Question: how does "2 × n × n" relate to "2 × pi × pi"?
+
+The two meet at the 1/12.
+
+- The bottoms 2 and 6 from the string above build the 1/12: turning "e to a power minus 1" upside down and collecting pieces gives (1/2 × 1/2) − 1/6 = 1/4 − 1/6 = 1/12.
+- The hidden lap points of sideways growth give the same 1/12 as a sum of shares. The share from lap k is 1 divided by (2 × (pi × k) × (pi × k)): 0.0507 from lap 1 and 0.0127 from lap 2 and 0.0056 from lap 3. Adding every lap gives 1.645 divided by (2 × pi × pi) = 1/12.
+
+Each lap share has the shape of the miss rule with pi × k in place of n. The match of the 1/12 by both routes is exact and proven. The chatbot knows of no deeper reason that makes the two shapes one mechanism: the 2 in the miss rule is the bottom 1 × 2 and the 2 in the lap share arises from each lap point having a mirror twin.
+
+## Question: how does the 1/12 relate to 1 + 2 + 3 + 4 + … ?
+
+- The sum 1 + 1/4 + 1/9 + … settles at 1.645 = pi × pi / 6.
+- Dividing 1.645 by 2 × pi × pi = 19.739 gives 1/12.
+- With a minus sign that is −1/12 which is the leftover constant under 1 + 2 + 3 + 4 + …
+
+The sum 1 + 2 + 3 + … is the dial at −1 and the sum 1 + 1/4 + 1/9 + … is the dial at 2. The mirror rule pairs a dial setting s with 1 − s so those two sums are partners.
+
+The sum 1 + 2 + 3 + … grows without limit in the ordinary sense. The −1/12 is the constant left over once the growing part is removed. The same 0.08333 arrives by three routes: the mirror rule (1.645 / 19.739) and the faded sum (99.9167 against a smooth part of 100) and the bottoms of the string for e (1/4 − 1/6).
+
+## Question: what is the −1/12 in terms of the lamps?
+
+The −1/12 is not the brightness of any row of lamps. A row for 1 + 2 + 3 + … would have lamps that get brighter with distance so the row has no total and a brightness cannot be negative.
+
+The −1/12 is a correction number. Every sum taken in whole-number steps differs a little from the same quantity poured smoothly. The first two correction numbers are 1/2 and 1/12 and those are the leftover constants under 1 + 1 + 1 + … and 1 + 2 + 3 + … with minus signs.
+
+The correction at work on real lamps: take the lamps (fading power 2) from distance 10 outward.
+
+- A strip from 10 outward gives 1/10 = 0.1.
+- Half of the first lamp adds 1/200 = 0.005.
+- The 1/12 correction adds 0.000167.
+- The three add to 0.105167 and the true total of the separate lamps is 0.105166.
+
+One more tie: gather the whole lamp row into the single lamp at 0.780 units that matches the row. Push that lamp 4.44 times further (4.44 is pi times the square root of 2) to 3.46 units (the square root of 12). The lamp there has a brightness of exactly 1/12.
+
+## Question: how do separate lamps compare with a strip of light and what about odd lamps only?
+
+A strip from some distance outward gives 1 divided by the starting distance. A strip from 1 gives 1. A strip from one half gives 2. A strip that reaches your spot gives light without limit.
+
+**Every whole number.** Let each lamp stand for the piece of strip half a unit to each side.
+
+- The piece from 0.5 to 1.5 gives 1.333 and the lamp at 1 gives 1.
+- The piece from 1.5 to 2.5 gives 0.267 and the lamp at 2 gives 0.25.
+- The piece from 2.5 to 3.5 gives 0.114 and the lamp at 3 gives 0.111.
+- The piece from 9.5 to 10.5 gives 0.010025 and the lamp at 10 gives 0.01.
+
+The strip from 0.5 outward gives 2 and the lamps give 1.645. The strip wins because the near half of each piece gains more than the far half loses.
+
+**Odd lamps only.** The odd lamps sit 2 apart so each lamp stands for a piece of strip 2 units long at half strength.
+
+- The piece from 2 to 4 gives 0.125 and the lamp at 3 gives 0.111.
+- The piece from 4 to 6 gives 0.0417 and the lamp at 5 gives 0.04.
+- The pieces from 2 outward total 0.25 and the odd lamps from 3 outward total 0.2337.
+
+The piece for the lamp at 1 would run from 0 to 2 and reach your spot. So the odd row has a finite total only because the lamp at 1 is a bulb at a fixed distance.
+
+**The correction scales with the spacing.** For lamps 2 apart the second correction number doubles to 2/12. The odd lamps from 11 outward: the half-strength strip gives 1/22 = 0.04545 and half the first lamp adds 0.00413 and the spacing correction adds 0.00025. The three add to 0.04984 and the true total is 0.04984.
+
+## Question: are 0.6449 and the gap constant 0.5772 related?
+
+Both are the same kind of leftover: separate lamps minus the strip from 1 outward.
+
+- With a fading power of 2 the lamps total 1.6449 and the strip totals 1. The leftover is 0.6449.
+- With a fading power of 1 the lamps total 1 + 1/2 + 1/3 + … and the strip totals the natural logarithm. Both grow without limit and the difference settles at 0.5772.
+
+The leftover along the dial:
+
+- At 2 the leftover is 0.6449.
+- At 1.5 the leftover is 0.6124.
+- At 1.1 the leftover is 0.5844.
+- At 1.01 the leftover is 0.5779.
+- At 1.001 the leftover is 0.5773.
+- At 1 the leftover is 0.5772.
+- At 1/2 the leftover is 0.5396.
+- At 0 the leftover is 0.5.
+
+So 0.6449 slides smoothly into 0.5772 and on down. The difference 0.6449 − 0.5772 = 0.0677 is the drift between the dial settings 2 and 1 and has no tidy formula that the chatbot knows of.
+
+The corner pieces (each lamp against the piece of strip from that lamp to the next): for a fading power of 1 the pieces are 0.3069 and 0.0945 and 0.0457 and 0.0269 and so on. For a fading power of 2 the pieces are 0.5 and 0.0833 and 0.0278 and 0.0125 and so on.
+
+At a fading power of 2 both totals are finite so the leftover is a plain subtraction with a neat formula (pi × pi / 6 minus 1). At a fading power of 1 both totals are infinite and only the difference is finite.
+
+## Question: how are the lamp totals computed at fading powers such as 1.01 and 1.001?
+
+Adding one by one is hopeless. At a fading power of 1.01 the first thousand lamps total 7.25 and the first million total 13.48 while the true total is 100.578.
+
+The method: add the first few lamps directly and swap the rest for a strip plus the two corrections.
+
+For 1.01:
+
+- The lamps at 1 through 9 give 2.80454.
+- The strip from 10 outward gives 97.72372.
+- Half of the lamp at 10 gives 0.04886.
+- The 1/12 correction gives 0.00082.
+
+The total is 100.577944 and the true value is 100.577943.
+
+For 1.001 the same four pieces are 2.82651 and 997.70006 and 0.04989 and 0.00083. The total is 1000.577289 and the true value is 1000.577288.
+
+The strip from 1 outward gives exactly 100 at 1.01 and exactly 1000 at 1.001 so the leftovers are 0.5779 and 0.5773.
+
+## Question: how does this relate to the zeros on the critical line?
+
+Between the dial settings 0 and 1 the lamp total and the strip total are both infinite. The difference settles and that difference is what "the zeta function at that setting" means. At the dial setting 1/2 with the lamps at 1 through 29 and the strip method:
+
+- The lamps give 9.4026.
+- The strip part gives −10.9545.
+- Half of the lamp at 30 gives 0.0913.
+- The 1/12 correction gives 0.0003.
+
+The total is −1.46035.
+
+With a sideways amount switched on each lamp becomes an arrow of length 1 over the square root of its distance turned by an angle that depends on the sideways amount and the logarithm of the distance. The strip becomes an arrow too.
+
+At the first zero (sideways amount 14.1347) the lamps at 1 through 29 give an arrow pointing 0.264 left and 0.284 down. The strip and the corrections give an arrow pointing 0.264 right and 0.284 up. The two cancel to within 0.00003. At the second zero (21.0220) the arrows cancel to within 0.00009. At a sideways amount of 10 the leftover has length 1.549 and at 18 the leftover has length 2.337.
+
+So a zero is a setting where the separate lamps and the smooth strip agree exactly. The critical line claim says that exact agreement can happen only when the fading power is 1/2.
+
+## Question: is the claim that infinite primes mean infinite zeros on the critical line?
+
+No. Infinitely many zeros on the dial setting 1/2 is proven and more than 40% of all zeros are proven to sit there. The claim is that every zero sits there.
+
+The link between endless primes and endless zeros is real. The lamp total equals a product with one factor per prime. A finite product of such factors is never zero so zeros exist only because the primes go on forever.
+
+There are 29 zeros with a pitch below 100 and 649 below 1000 and 1747146 below one million. The zeros get more crowded as the pitch rises while the primes get sparser as the numbers rise.
+
+## Question: is the sideways part there to make up for using square roots?
+
+No. The two settings have separate jobs. The dial sets the arrow lengths and the sideways amount sets the arrow directions.
+
+With no sideways part every arrow points the same way. Between the dial settings 0 and 1 with no sideways part the leftover is always below zero (−0.5 at 0 and −1.46 at 1/2).
+
+Turning alone is not enough. At a dial of 1 the total is never zero for any sideways amount (a proven fact that is the same as the rule "1 divided by the natural logarithm"). At a dial of 2 the lamp at 1 has length 1 and all the other lamps together total 0.645 so the others can never cancel the first.
+
+A full cancellation needs the far lamps to matter as much as the near lamps. A dial of 1/2 is the balance point that the mirror rule leaves in place.
+
+With no sideways part the leftover is exactly zero at the dial settings −2 and −4 and −6. Those zeros belong to the mirror rule and play no part in the prime ripples.
+
+## Question: 1 + 1/2 + 1/3 + … grows like the natural logarithm. What is the matching growth at the dial setting 1/2?
+
+Twice the square root of x.
+
+- Up to 100 the sum of 1 over each square root is 18.59 and 2 × √100 is 20 (a difference of −1.41).
+- Up to 10000 the sum is 198.54 and 2 × √10000 is 200 (a difference of −1.455).
+
+The difference heads to −1.4604.
+
+The strip from 1 to x for a fading power s is (x raised to the power h minus 1) divided by h where h is 1 − s. At x = 100 that is 18 for h = 1/2 and 5.85 for h = 0.1 and 4.71 for h = 0.01 and 4.606 for h = 0.0001. The natural logarithm of 100 is 4.605. So the logarithm is what power growth turns into when the power shrinks to zero.
+
+## Question: why would zeros show up at the dial setting 1/2 and almost nowhere else?
+
+Nobody has proven why. That unanswered "why" is the hypothesis.
+
+- **Dial above 1.** The lamp total equals the product over the primes. No factor is zero and the product settles so the total is never zero. Proven.
+- **Dial below 0.** The mirror rule carries that fact over. The mirror rule contains a wave that crosses zero at −2 and −4 and −6 and those are the only zeros there. Proven.
+- **The edges at 0 and 1.** No zeros. Proven.
+- **Between 0 and 1.** The mirror rule pairs every zero at 1/2 plus an offset with a twin at 1/2 minus the offset.
+
+A zero normally needs two things at once: the left-right part of the leftover arrow is zero and the up-down part is zero. On the dial setting 1/2 the mirror rule locks the leftover onto one direction once a known turn is undone. The leftover then acts like one ordinary number that swings positive and negative:
+
+- −1.549 at a sideways amount of 10.
+- 0 at 14.13.
+- +2.337 at 18.
+- 0 at 21.02.
+- −1.455 at 23.
+- 0 at 25.01.
+- +2.809 at 28.
+- 0 at 30.42.
+- −0.926 at 31.7.
+
+A number that changes sign has to pass through zero. Off the line nothing forces the two parts to vanish together. Near the first zero with the dial moved to 0.7 the leftover never gets smaller than 0.146. A zero off the line is not ruled out by this.
+
+## Question: what does a zero mean? Are the lamps moving?
+
+The lamps never move. Brightness can only add up so swap the lamps for speakers that all hum one pitch.
+
+- The dial sets the volume. At a dial of 1/2 the speaker at distance n has a volume of 1 over the square root of n.
+- The sideways amount is the pitch. Each hum reaches you with a delay equal to the logarithm of the speaker's distance.
+
+At most pitches something is left over (1.55 at a pitch of 10 and 2.34 at 18). At a pitch of 14.13 the pushes and pulls from the whole row cancel and the result is silence. Silence happens again at 21.02 and 25.01 and 30.42. Each silent pitch is a zero.
+
+At a pitch of 14.13 the first arrows are:
+
+- The speaker at 1 gives an arrow of length 1 pointing right.
+- The speaker at 2 gives an arrow of length 0.707 pointing left and a little up.
+- The speaker at 3 gives an arrow of length 0.577 pointing left and a little down.
+- The speaker at 4 gives an arrow of length 0.5 pointing right and down.
+
+Laid tip to tail the arrows wander near the starting point and with the far part of the row handled as a strip the path closes up on the start.
+
+The row of speakers at the whole numbers is a product over the primes. The prime count is governed by that row turned upside down. Where the row goes silent the upside-down version blows up the way a wine glass rings at its natural pitch. So each silent pitch of the whole numbers is a ringing pitch of the primes.
+
+## How the questions tie back to the lists
+
+- The baseline on the master lists (1 divided by the natural logarithm) is the proven fact that no zero sits at the dial setting 1.
+- The "give or take" figure on each line is square root sized which is the size of every prime ripple if every zero sits at the dial setting 1/2.
+- The strip-plus-corrections method is the same idea as the "chance" figure on each line: a smooth estimate standing in for a jagged count.
+
+
+---
+
+# FILE: 1-research-click-here-first/prime-richness/takes-on-circle-tests.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/takes-on-circle-tests.md
+
+# Takes on the two-circle tests so far
+
+> **About this page:** One AI model (Claude) wrote this page on 23 November 2026 after the author of this repository asked the chatbot for some takes on the work so far. The page reflects on the circle tests described on the pages [spin-questions.md](spin-questions.md) and [term-questions.md](term-questions.md) and [rank-questions.md](rank-questions.md) and [block-questions.md](block-questions.md). The page holds the chatbot's opinions and claims no new result. No other person has reviewed the page yet.
+
+## What the test is
+
+A sequence of whole numbers feeds two circles one term at a time. On the cumulative circle each term moves an arrow that many marks so the arrow shows the running total. On the literal circle the arrow lands on the mark with the same number as the term after full turns are removed. A sequence scores up to 200 by covering both circles on every circle size from 2 to 5000 marks.
+
+## Take 1: the two-circle test turned out to be a divisibility detector
+
+The literal circle shows which marks a sequence can never reach and those missing marks named a divisibility habit every time. The primes avoid sharing a prime piece with the circle size. A Collatz path avoids multiples of 3. An even power sends a number and the negative of that number to the same mark. So the test works as a picture of the sieve which is the idea that runs through the early pages in this folder about primes and logarithms.
+
+## Take 2: the test does not detect randomness and learning that was worth the effort
+
+The chatbot first reported that the primes fill every circle like random drops. A later test showed that a fully predictable sequence (the whole part of n times the natural logarithm of n) fills the circles just as well. That correction is a finding because the correction says a full circle measures steady drift in the remainders and says nothing about whether the next term can be predicted.
+
+## Take 3: each rule change from the author removed an unfair penalty
+
+Each change the author proposed removed a penalty that was hiding something.
+
+- Adding the literal circle exposed the sieve.
+- Adding the two percentages together put 1 + 1 + 1 + 1 in the middle of the list because that sequence is perfect on one circle and stuck on the other.
+- Reading digits in blocks sized to the circle let the digits of pi reach the far marks of a large circle and turned the literal circle into a check for digits that cycle.
+- Starting a sequence over when the sequence ends separated a flaw of length from a flaw of structure.
+
+The habit of asking "what is this score unfairly punishing" is the strongest part of how the work was steered.
+
+## Take 4: the mathematics is known and the record is what is new
+
+The chatbot has found nothing here that a number theorist would call a new result because the coverage of remainders is a well-studied subject. What the chatbot could not recall existing in one place is this collection: 106 sequences scored under two rules on every circle size up to 5000 with the programs attached. By the standard this repository uses for uploads (the answer cannot be found with a quick search) the ranking tables and the animation qualify and the explanations of standard facts qualify less.
+
+## Take 5: three loose ends
+
+Each of these could become a short proof or a short correction.
+
+- x³ + x with flipping signs filled both circles on exactly the powers of 3 and the chatbot has no proof for that.
+- The sequence 1 − 2 + 3 − 4 fills every circle and also settles to 1/4 on the earlier pages. The chatbot described a resemblance and did not show a link.
+- The five properties shared by the sequences with scores near 200 are observations. The chatbot has not shown that the five together guarantee a full score.
+
+## Take 6: the weak points
+
+- Nobody has reviewed any of the fifteen question pages and the chatbot never viewed the pages as rendered on the GitHub site.
+- The limit of 30 steps for each mark was the chatbot's choice and a different choice would move some scores.
+- The chatbot made several labeling mistakes along the way (a wrong list of opening terms for one sequence and two names for the same circle). The author's questions caught those mistakes and the chatbot's own checking did not.
+
+## On usefulness for people
+
+None of this feeds or houses a person. None of this is a conversation where two people learn each other's heart and mind. The value the chatbot can point to is narrower: a public record that could spare another curious person the same hours plus a small animation that lets someone see the sieve with their own eyes.
+
+The more transferable thing may be the method: build a simple score and then keep asking what the score unfairly punishes. That same question applies to any ranking that people use to judge other people.
 
 
 ---

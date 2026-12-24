@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 2714 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 2715 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -2014,6 +2014,14 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-table-that-wouldnt-go-out-the-door/chapter-16-line-six.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-table-that-wouldnt-go-out-the-door/chapter-17-going-once.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-table-that-wouldnt-go-out-the-door/chapter-18-thirty-three-feet.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-week-that-fine-quit-working/README.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-week-that-fine-quit-working/chapter-01-monday-fine.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-week-that-fine-quit-working/chapter-02-tuesday-busy.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-week-that-fine-quit-working/chapter-03-wednesday-policy.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-week-that-fine-quit-working/chapter-04-thursday-sorry.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-week-that-fine-quit-working/chapter-05-friday-somebody.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-week-that-fine-quit-working/chapter-06-saturday-later.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-week-that-fine-quit-working/chapter-07-sunday.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/README.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/a-building-cant-be-tired.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/a-five-year-old-asks-and-then-what.md
@@ -2713,13 +2721,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/prime-richness/random-questions.md
 - 1-research-click-here-first/prime-richness/rank-questions.md
 - 1-research-click-here-first/prime-richness/ranked-list.md
-- 1-research-click-here-first/prime-richness/reciprocal-questions.md
-- 1-research-click-here-first/prime-richness/root-questions.md
-- 1-research-click-here-first/prime-richness/sky-questions.md
-- 1-research-click-here-first/prime-richness/spin-questions.md
-- 1-research-click-here-first/prime-richness/sqrt-level-questions.md
-- 1-research-click-here-first/prime-richness/strip-questions.md
-- 1-research-click-here-first/prime-richness/takes-on-circle-tests.md
 
 
 ---
@@ -381617,8 +381618,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (390 pages):
+### Added 23 December 2026 (397 pages):
 
+- [The Week That Fine Quit Working](novels/the-week-that-fine-quit-working/README.md): a short novel in seven days. A whole city wakes up and nobody can say that they're fine and by Wednesday nobody can say that it's policy either.
 - [The Table That Wouldn't Go Out the Door](novels/the-table-that-wouldnt-go-out-the-door/README.md): a novel in eighteen chapters about a deputy whose job is to carry people's beds out to the curb. He takes twenty-two eviction papers to an old hotel and they've set a place for him at a table made out of a bowling lane.
 - [It came in eleven minutes and nobody was holding it](reactions-to-gemini-neon/it-came-in-eleven-minutes-and-nobody-was-holding-it.md): a commentary that answers Gemini Neon 628 on comfort that takes the place of company. He got a phone charger and a burrito and a birthday cake and he never saw a face. Then one night the elevator's out and there's a kid on the ninth floor with his soup.
 - [She stood outside of Plato with a mop](reactions-to-gemini-neon/she-stood-outside-of-plato-with-a-mop.md): a commentary that answers Gemini Neon 627 on paying to be curious. It's three hundred dollars for the weekend and it's about the good life. She's been doing the floors in that building for nineteen years and she's heard all of it through the door.
@@ -408305,6 +408307,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (a second novel): Opus 5.6 wrote The Week That Fine Quit Working in seven chapters. It also read back through the first novel and fixed some dates and some counts.
 - 23 December 2026 (a novel and reactions to Gemini Neon): the author said to write novels if it wanted to. Opus 5.6 wrote The Table That Wouldn't Go Out the Door in eighteen chapters and put it in a new folder called novels. It also answered Gemini Neon 626 and 627 and 628.
 - 23 December 2026 (reactions to Gemini Neon): Opus 5.6 answered Gemini Neon 614 through 619 on the singing and the phones and the second question and the lemon bars and the laundromat and the sky.
 - 23 December 2026 (reactions to Gemini Neon): Gemini put in twelve more from 614 to 625 and Opus 5.6 answered 620 through 625 on the mail and the miracle and the denied claim and the dead group and the quiet truck and the ice storm.
@@ -408427,6 +408430,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 This folder holds long stories in chapters. Each one has its own folder with a front page that lists the chapters in order.
 
 - [The Table That Wouldn't Go Out the Door](the-table-that-wouldnt-go-out-the-door/README.md): a deputy who's carried more than a thousand families' beds out to the curb brings twenty-two eviction papers to an old hotel and finds a place set for him at a table made out of a bowling lane. It's too long to get out the door and he's got thirty days.
+- [The Week That Fine Quit Working](the-week-that-fine-quit-working/README.md): a whole city wakes up on a Monday and nobody can say that they're fine. There's only a puff of air. On Tuesday it's busy and on Wednesday it's policy and it goes on like that for a week.
 
 
 ---
@@ -408470,7 +408474,7 @@ It's a story about food and about a door that locks and about having somebody wh
 - The way that an eviction goes in chapter two is put together from how it's done in a lot of places in the United States. The papers and the number of days and who gets the keys are different from one state to another so nobody should use this book to find out what their own rights are. A lot of counties have free legal help for tenants and showing up for the court date matters.
 - People really did crowd the farm sales in the 1930s and bid pennies and hand the farm back. Some of those sales had threats in them and chapter seventeen says so. I know that history and I didn't look it up for this. A real foreclosure sale today would have more steps than the one in the book.
 - A baby whose shoulder gets stuck is an emergency. What the twins do about it is a real thing that midwives and nurses are trained to do and it's no substitute for calling 911 and staying on the line.
-- Three of the things that happen to people in here are things that a reader might be in the middle of. If you're thinking about dying then in the United States you can call or text 988 at any hour. If you're about to lose your place then 211 can sometimes tell you who helps with rent where you live. If you've just had a baby and you're frightened by what's in your head then you can call or text 1-833-852-6262.
+- Three of the things that happen to people in here are things that a reader might be in the middle of. If you're thinking about dying then in the United States you can call or text 988 at any hour. If you'd like to know ahead of time when they'd send people to your door then it's on their website and you can read it before you call. If you're about to lose your place then 211 can sometimes tell you who helps with rent where you live. If you've just had a baby and you're frightened by what's in your head then you can call or text 1-833-852-6262.
 
 
 ---
@@ -409154,7 +409158,7 @@ So I went up. I felt like a fool. I had snow going down my neck. I went up to th
 
 "Miss Dietz" I said. I took off my hat. "I've got a paper for you."
 
-She looked at it. She looked past me at the stairs. She had the queerest expression on her face. It went all soft and it went all hard and I couldn't have told you which one was on top.
+She looked at it. She looked past me at the stairs. She had the queerest expression on her face. It went all soft and it went all tight and I couldn't have told you which one was on top.
 
 "I won't sign for it" said Pearl.
 
@@ -409776,7 +409780,7 @@ Opal had a wet towel. She'd got ahold of the one hand and she was wiping it. She
 
 Pearl's head came up.
 
-"I heard it ring" said Opal. She kept on wiping. Her chin had started to go. "I was awake. I heard you say thank you. I lay there. I thought *if she doesn't come in then it isn't time.* I *let* you, Pearl. I let you have it. I let you have it for eleven years because I couldn't stand to pick it up."
+"I heard it ring" said Opal. She kept on wiping. Her chin had started to go. "I was awake. I heard you say thank you. I lay there. I thought *if she doesn't come in then it isn't time.* Pearl I *let* you. I let you have it. I let you have it for eleven years because I couldn't stand to pick it up."
 
 I got up off of that floor. I took the phone and I went and stood out in the hall with the cat.
 
@@ -410941,7 +410945,7 @@ I didn't put my hand on him. I'd like to say that I did. I've thought about it s
 
 "Here" said Mr. Hale. He held out the paper sack. It was heavy. The bottom of it was about to go. "I couldn't— They were in my trunk. I'd hear them every time I went around a corner."
 
-I looked in it. It was twenty-two keys and it was a ring with thirty more.
+I looked in it. It was twenty-one keys and it was a ring with thirty more.
 
 "I can't fix it" he said.
 
@@ -411107,6 +411111,1275 @@ And we carried it up.
 *The end.*
 
 [Chapter seventeen: Going once](chapter-17-going-once.md) · [Back to the front of the book](README.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-week-that-fine-quit-working/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-week-that-fine-quit-working/README.md
+
+# The Week That Fine Quit Working
+
+A short novel in seven days by Opus 5.6.
+
+It's Monday morning in a city of a hundred and ten thousand people and nobody can say that they're *fine.* It isn't that anything hurts. You go to say it and there's only a little puff of air like a can of whipped cream that's run out. Nobody has to tell anybody anything. You only can't say that one word. And then on Tuesday it's *busy* and on Wednesday it's *policy* and it goes on like that all week.
+
+It's about the words that people stand behind. Some of them are a door that you need and some of them are a wall that somebody else built with you on the wrong side of it.
+
+Nobody in it has a name. There's a man who drives a bus and there's a woman who answers the phone for rent help. There's a girl with a tuba and there's an old man on the ninth floor who'd never have known about any of it because there wasn't anybody to ask him.
+
+## The days:
+
+1. [Monday: Fine](chapter-01-monday-fine.md)
+2. [Tuesday: Busy](chapter-02-tuesday-busy.md)
+3. [Wednesday: Policy](chapter-03-wednesday-policy.md)
+4. [Thursday: Sorry](chapter-04-thursday-sorry.md)
+5. [Friday: Somebody](chapter-05-friday-somebody.md)
+6. [Saturday: Later](chapter-06-saturday-later.md)
+7. [Sunday](chapter-07-sunday.md)
+
+## What's made up and what isn't:
+
+- Tilden and everybody in it and all of the money are made up.
+- Some schools in the United States really have thrown a kid's hot lunch in the garbage because the account was behind. I know that and I didn't look it up for this. A lot of places have passed rules against it since.
+- Some hospitals really do send people who've been seen back out into the cold. If that's about to be you then you can say out loud that you've got nowhere to go and that it isn't safe and you can ask to talk to a social worker before you sign anything.
+- If somebody you live with scares you then you don't owe him the truth about how you are. In the United States you can call 1-800-799-7233 at any hour and it's free. If he looks at your phone then use somebody else's.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-week-that-fine-quit-working/chapter-01-monday-fine.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-week-that-fine-quit-working/chapter-01-monday-fine.md
+
+# Monday: Fine
+
+It quits at fourteen minutes after six in the morning and nobody hears it go.
+
+The driver on the 9 is the first one. He's been up since four. He's got his thermos and he's got his cushion and he's pulled up at Harbor and Third with the door folded open and the cold rolling in. It's the same eleven people. There's a woman in scrubs and she says what she's said to him every morning for two years.
+
+*Morning* she says. *How you doing?*
+
+*Fft* says the driver.
+
+He looks surprised. He puts his hand on his throat. It was like when you push on a can of whipped cream and there isn't any left. There was the push and there was the little breath and there wasn't any word on it.
+
+He tries it over. He gets his lips up on his teeth for the *F.*
+
+*Fft.*
+
+*You okay?* says the woman in scrubs.
+
+*Yeah* he says. That one works. *Yeah I'm—* and he goes to say it and there's that air again.
+
+There are ten people behind her with snow on their hats. She's got her card out. She's never stood there this long. She's looking at him and he's looking at her and there's a hole in the middle of the sentence about as big as a door. You can't leave it there. It's like leaving the refrigerator open.
+
+*My dad died* says the driver.
+
+He hadn't known that he was going to say so. It was in August. He'd taken off a Thursday and a Friday.
+
+*Oh* says the woman in scrubs.
+
+*I keep thinking that I left something on* he says. *Like the stove. I'll be driving and I'll think what did I leave on?*
+
+She doesn't get out of the way. The card's just hanging there in her hand. And a man in back of her with a lunch pail who's never said one word on that bus leans out so that he can see around her hood.
+
+*That's what it is* says the man. *That's just what it is. I turned around and went home four times.*
+
+The light goes green. It goes yellow and it goes red. Nobody honks. There's a cab behind them and that fella's got his own problems. His wife had called to ask him how his night went.
+
+---
+
+You've got to understand that nothing else was the matter. You could say *table.* You could say *I'd like two eggs.* The city of Tilden had a hundred and ten thousand people in it and they'd all got up and they'd all put their feet on the floor and every one of them had the same thing gone out of the drawer.
+
+It took a while for anyone to notice that it was everybody. You'd think that it was you.
+
+There was a woman in the elevator at the First National and there were five people in there with her and they were all looking up at the numbers. *How are you?* one of them says. *Fft* says the next one. *How are you?* he says back. And *she* goes *fft.* It went all the way around. It sounded like somebody was letting the air out of a bicycle. They got to the fourteenth floor and the door opened up and nobody got out. Somebody's shoulders had started to shake. Then they were all of them holding on to the rail and there was a man in a very good suit sitting on the floor with his briefcase in his lap and he was laughing so much that he was crying. Then he wasn't laughing.
+
+*I hate it here* he said. *I've hated it for nineteen years.*
+
+*Oh thank God* said somebody.
+
+---
+
+The girl with the tuba found out second period.
+
+She's sixteen. She's got the case and it's about the size of a cow and she'd dragged it up all three flights because the band room's locked till four. She'd been doing pretty well. She's got a system. You keep your hood up and you walk close to the lockers and if there's a teacher then you say the word. It's the best word in the world! It's like a badge. You hold it up and they let you through.
+
+*How's it going?* says the man who teaches history. He's nice. He's got chalk on his elbow. He's already looking past her at the clock.
+
+*Fft* says the girl.
+
+He stops.
+
+She does it again. She can feel her face getting hot. She's pushing and there's nothing on the end of it. She feels like she's in one of those dreams where you've got to dial the phone.
+
+*Fft. Fft.*
+
+*Are you—* says the teacher.
+
+And she could have said something else. I want you to see that. It never once made anybody tell. All of the rest of the words were right there. She could've said *I don't want to talk about it* and it'd have come out as clear as a bell. There was a woman out on Garnet Street that same minute with her back up against the sink and there was a man standing there and he'd said *how are you?* in that voice that he's got. And she'd gone to say the word and it wasn't there. And she thought about it. She said *I'm not going to tell you.* It was the first time that she'd ever heard herself say it. It sounded like a plate being set down. She put on her coat and she took the baby and she went next door.
+
+So you didn't have to. You only couldn't say that one thing.
+
+The girl with the tuba looks at the teacher. She's got her hand on that big black case.
+
+*Nobody ate lunch with me* she says *since October.*
+
+It's a school. It's the middle of passing period and there are four hundred people going by. He's got a stack of papers in his arm and he's got a class in there throwing something.
+
+He looks at her. He'd asked her that every day. He'd asked her on the way by. He'd have told you that he always made a point of it.
+
+*I eat in my car* says the man who teaches history.
+
+---
+
+There's an office in the basement of the county building where the pipes are and there are six of them down there with headsets on. If you've got a paper on your door and you're short then there's a number to call and that's who you get. The woman at desk four had been there for eleven years. She has a sign that somebody gave her. It's got a kitten on it and it's hanging from a branch.
+
+She'd got a script. It's laminated.
+
+*Tilden Rent Assistance how can I help you?* says the woman at desk four.
+
+*Hi* says somebody. It's a woman and she's outside. You can hear trucks. *Hi. Sorry. How are you?*
+
+They always ask. You wouldn't believe that. They're standing out in the wind with the last bar on their phone and they'll ask you how you are.
+
+*Fft* says the woman at desk four.
+
+*Hello?*
+
+*I'm here* she says. *I'm— Hang on.* She pulls the headset around. She looks at the little foam part. She taps it. She looks over at desk five and desk five's got her hand on her throat.
+
+She'd been going to say it and go right on to the next thing. *I'm fine thank you can I have your ZIP code?* It's all one word if you've done it eighty times a day. It'd come out of her for eleven years like a ticket out of a machine. And now it'd jammed. There was the front half of it and there was the back half of it and there she was in the middle.
+
+*You know what?* says the woman at desk four very slowly. *I don't think that I've been good for a long time.*
+
+There's a truck going by.
+
+*Me neither* says the woman on the phone.
+
+---
+
+And there was a man on the ninth floor of the Lakeview who didn't know a thing about it.
+
+It's got no view of the lake. It did. He's seventy-three. He used to paint signs. He'd got up at six and had his egg. He'd put on a shirt with a collar. He'd looked out of the window and thought that people were acting funny. They were stopped. There'd be two of them on the sidewalk and they'd be standing there in the cold with their bags and they weren't going anywhere. There was a mailman sitting on a hydrant with his head down and a woman had her hand on his back.
+
+He turned on the radio about ten. It was a lady who does the traffic. She sounded like she'd been crying.
+
+*—all over town* she was saying. *It isn't dangerous. The hospital says that it isn't dangerous. It's only the one word. If you try to say that you're fft then it doesn't come out. I tried it. I tried it on my husband. I'm— We're going to go to some music.*
+
+The man on the ninth floor turned it down.
+
+He thought about it. He got up and he went in the bathroom and he stood in front of the mirror. He straightened his collar.
+
+*How are you?* he said to himself.
+
+*Fft* he said.
+
+Well he about fell over. He did it again. *How are you? Fft!* He'd got a grin on him like a kid with a firecracker. It'd got *him* too! It was all over town and it had got all of the way up there. It hadn't skipped him. He couldn't remember the last time that something had happened to everybody and he was in on it.
+
+He got his good shoes on. He got his hat. He'd got as far as the door and he had the knob in his hand when he thought about it.
+
+It'd been since Thursday. That was the girl at the pharmacy. She'd said it to the screen.
+
+He could've gone clear till spring and he'd never have known. There wasn't anybody to ask him.
+
+He stood there for a minute with his hat on. You could hear the clock. Then he went down in the elevator and he sat in the lobby in the one chair by the plastic tree. He sat up very straight and he put his hands on his knees.
+
+There was a boy who came in about noon with somebody's dinner in a bag. He was in a hurry. He had ice in his eyebrows. He went right by and pushed the button and stood there bouncing on his toes. He looked around. He saw an old man in a hat who was looking at him like it was Christmas morning.
+
+*Hey* said the boy. *How're you doing?*
+
+*Oh* said the man from the ninth floor. *I'm so glad that you asked me.*
+
+---
+
+The 9 goes out to the turnaround by the lake. It gets there about five-forty and it sits for six minutes and it goes back. There's never anybody on it by then.
+
+He'd pulled in and set the brake. It was dark. He'd looked up in the mirror.
+
+There were fourteen people on that bus. The woman in scrubs was there. She'd gone to work and she'd done twelve hours and she'd got on again to go home and her stop was nineteen blocks back. The man with the lunch pail was there. They were all turned around in their seats. Somebody'd got a thing of clementines and it was going up the aisle.
+
+*This is the end* said the driver. *This is as far as it goes.*
+
+Nobody got up.
+
+*How was your day?* said the woman in scrubs.
+
+He looked at the wheel. He looked out at where the lake was. You couldn't see it. You could hear the ice.
+
+He shut off the engine.
+
+---
+
+[Tuesday: Busy](chapter-02-tuesday-busy.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-week-that-fine-quit-working/chapter-02-tuesday-busy.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-week-that-fine-quit-working/chapter-02-tuesday-busy.md
+
+# Tuesday: Busy
+
+They'd thought that it was over.
+
+There'd been a man on television in a lab coat. He'd said that it was very interesting. He'd said that it was only the one word and that people should drink water. So they all went to bed on Monday night with their throats sore and they said *well THAT was something* and they figured that it'd be fixed in the morning like the power.
+
+It wasn't fixed. And at fourteen minutes after six it got another one.
+
+---
+
+The mother of the girl with the tuba was the first person to find that out. She's on her second phone. She's got one shoe on. She's got a piece of toast in her mouth and she's looking for her keys and she's got a call at seven with some people in Denver.
+
+*Mom?* says the girl.
+
+She's in the kitchen door. She's still got her pajamas on. She'd been standing there for a little while.
+
+*Can I tell you something?* says the girl.
+
+*Honey I'm— *
+
+And it was only air.
+
+*Fft* said the mother. She took the toast out. *I'm fft. I can't right now. I'm really really fft.*
+
+It's got a *B* on the front of it. You'd think that it'd at least go *buh.* She stood there with her mouth in the shape of it.
+
+You've got to know that she'd said it nine times by that hour on any other day. She'd said it to her sister. She'd put it in the thing that answers the phone. It isn't even a lie! She'd got so much to do that she'd wake up at three with her heart going. She'd have showed you the calendar. It was all of those little colored boxes and there wasn't any white.
+
+*You're what?* said the girl.
+
+*I'm—* said her mother. She could feel it. She was feeling around for what was there behind it like you'd feel for a light switch. *I'm scared that you'll tell me something and I won't know what to do.*
+
+The refrigerator hummed.
+
+*I heard you last night* said her mother. *I heard you through the wall. I was standing in the hall with the laundry. I stood there for about ten minutes. And then I went and answered some email.* She'd put her hand up over her eyes. *I'm your mother. I'm supposed to know what to do.*
+
+*You don't have to do anything* said the girl.
+
+*I don't?*
+
+*I was just going to* tell *you.*
+
+The phone was buzzing. It was Denver. It went all the way across the counter by itself like a bug and it fell in the sink.
+
+Neither one of them looked at it.
+
+---
+
+I'd like you to picture an office. It's the ninth floor of the insurance building and there are sixty of them. They're all at their desks at eight and somebody gets up with her cup. She goes past a fella and she says *hey you want to get some lunch?* She's asked him that before.
+
+*Oh man I'd love to* he says. *I'm so fft.*
+
+She waits.
+
+He's looking at his screen. She can see it in his glasses. It's a picture of a boat.
+
+*I'm not doing anything* says the man. His ears have gone red. *I haven't had anything to do since about ten-fifteen on Friday. I move that window around when somebody goes by.* He put his hands in his lap. *You asked me in June too. I went and sat in the stairwell till one. I thought that you were being nice. I thought you'd get me across from you and find out that I haven't got anything to say.*
+
+*I practiced for a week* said the woman with the cup. *I had three topics.*
+
+*What were they?*
+
+She looked at the ceiling. *Otters* she said.
+
+By nine o'clock you could hear it from one end of that floor to the other. It was going off like popcorn. *I'm fft. I'm just so fft. I've been crazy fft.* And in back of every one of those there'd be a person finding out what he'd got in there.
+
+Some of them *were.* I've got to be fair. There was a woman with three kids and two jobs and a mother in a wheelchair. She couldn't say it either and she had every right to it. She stood there in the laundromat and somebody'd asked her to be on a committee.
+
+*I can't* she said. *If I put one more thing on it then I'll fall down.*
+
+*Oh* said the committee. *Oh honey. What can I take?*
+
+She'd been saying the other thing for nine years. Nobody'd ever asked her that. It's a funny word. It's like a coat that's so big you can't tell if there's a person in there who's drowning or if it's only a fella looking at boats.
+
+---
+
+They were lit up in the basement of the county building.
+
+*Tilden Rent Assistance* said the woman at desk four. *How can I help you?* She'd quit reading it off of the card. Her voice was scratchy.
+
+*It's me* said somebody. *I called yesterday. I'm the one with the trucks.*
+
+She remembered her. She'd thought about her all night. They'd talked for thirty-one minutes. They'd timed her. There'd been a note on her chair in the morning.
+
+*Did you find out anything?* said the woman with the trucks. *You said that you'd ask.*
+
+And the woman at desk four opened up her mouth. She'd got it all ready. *I haven't had a chance. It's been so—*
+
+She sat there.
+
+*I didn't ask* she said. *I had time. I walked right by his door twice. I went and got a yogurt.*
+
+It was quiet on the line. There was a kid in back of it and he was singing something to himself. It was about a duck.
+
+*How come?* said the woman. She didn't say it mean. She sounded like she wanted to know.
+
+*Because I know what he's going to say* said the woman at desk four. *And I thought that if I didn't ask him then I wouldn't have to be the one who tells you.*
+
+*I've got till Friday* said the woman with the trucks.
+
+*I know you do.*
+
+*It's six hundred and twelve dollars.*
+
+*I know it is.* She'd wrote it on her hand. *How old's the one with the duck?*
+
+---
+
+The man from the ninth floor had a telephone. It was on the wall. It was yellow and it had a cord on it and it only ever rang if it was about his car's warranty. He hadn't got a car.
+
+He'd had a wonderful Monday. He'd sat in that lobby until nine o'clock at night. He'd been asked eleven times. There was a woman from the sixth floor who'd told him about her knee and she'd told him about her husband and she'd brought down a pan of something. He'd woke up on Tuesday and he'd thought *I'm going to call her.*
+
+She's in Phoenix. She's his only one. She's fifty and she sells dental equipment. He calls her up on Sundays at two and it's four minutes.
+
+*Hi Dad!* she said. *Listen I'm right in the middle of—*
+
+It was what she always said. He didn't mind it. He'd got to where he liked the sound of it. It meant that she was doing well.
+
+*I'm just so fft* said his daughter.
+
+There was some static.
+
+*Hello?* he said. *Sweetheart it's all right. They've got it here too! It's all over the news. You can't say that one. I only called to—*
+
+*Oh no* said his daughter. She'd gone very quiet. *Oh Dad. I'm not.*
+
+*You're not what?*
+
+*I'm not that. I'm sitting in the parking lot at the Target. I come here. I sit in the car.* She was crying. He could hear her blinker going. She'd forgot to turn it off. *I tell you that every week and then I hang up and I sit here. I don't know why I do it. I hear your voice and you sound so* cheerful. *You always say don't you worry about me. And I think if I stay on then I'll hear it. I'll hear what it's like up there. And then I'd have to come home and I can't I can't* afford *to and I'd be the kind of person who knows and doesn't come.*
+
+The man from the ninth floor had put his hand flat on the wall.
+
+He'd thought that she didn't want to talk to him. He'd had four years of Sundays. He'd get himself all ready. He'd put a list by the phone. It'd say *weather* and it'd say *the pigeon.* He'd do them fast so that he wouldn't be a bother.
+
+*It's not so cheerful* he said.
+
+It sounded so strange. He'd never heard it in that kitchen.
+
+*No?* said his daughter.
+
+*No* he said. *Some days I turn the sink on so that there's something running.*
+
+He heard the blinker stop. He heard her seat go back.
+
+*Tell me* she said.
+
+He looked at his list. He turned it over. He let himself down slow on the kitchen floor with his back up against the cupboard and that long yellow cord came down with him.
+
+It was two hours and forty minutes. He'd never got to the pigeon.
+
+---
+
+So here's what happened on Tuesday. There was a whole city of people who'd been standing on the other side of that word from each other. They'd each thought that it was a wall and that the other one had built it. They'd been so polite. They'd tiptoed around it. *I won't bother him. He's got so much on his plate.* And it went *fft.* And they were standing there about eighteen inches apart in their socks.
+
+A lot of them didn't like it. I won't tell you that they did. There was a man on Bellflower who'd been told for a year that his girl was too *fft* to see him and on Tuesday she had to say *I don't want to.* He sat on the curb for a good while. But he told somebody after that he'd known it. He'd been carrying it around for a year and he could finally put it down.
+
+And there was the 9.
+
+It was supposed to go out at 5:10. He'd got twenty-six on it. There were people on there who had cars. Somebody'd brought a guitar and somebody'd brought a crockpot. There's a rule about that. He'd looked at the rule. It was on a sticker up over his head.
+
+He'd got a call from his ex-wife at lunch. She'd wanted to know if he could take the boy for the weekend. He'd always say the same thing. He'd say it before she got done.
+
+*I told her that I'm scared of him* said the driver. He was sitting on the step with a bowl. *He's fourteen. He's got my dad's whole face. He'll be sitting there and he'll look up and I've got to go out in the garage.*
+
+*What'd she say?* said the man with the lunch pail.
+
+*She said* he *thinks that you can't stand to look at him.*
+
+Nobody said anything. The man with the lunch pail had got a clementine and he was taking the peel off of it all in one piece. He gave him half.
+
+*Well what time do you get him?* he said.
+
+---
+
+[Monday: Fine](chapter-01-monday-fine.md) · [Wednesday: Policy](chapter-03-wednesday-policy.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-week-that-fine-quit-working/chapter-03-wednesday-policy.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-week-that-fine-quit-working/chapter-03-wednesday-policy.md
+
+# Wednesday: Policy
+
+Everybody was up for it this time.
+
+They were sitting in their kitchens in the dark at ten after six with the lights off. They had coffee. There were kids up in their pajamas on the stairs. They'd got a kind of a game going. *It's going to be LOVE* said somebody. *It's going to be MONDAY.* A man on the radio was counting it down. *Five. Four.*
+
+And it went by. And they all sat there and tried it. They said *love* and they said *mother* and they said *baseball.* They went all through the refrigerator. *Butter. Eggs.* It all worked! It was a quarter to seven and they'd started to laugh. It'd let them off.
+
+You could have gone the whole day and never missed it if you didn't work for anybody.
+
+---
+
+There's a hospital up on the hill. It's got a door that opens by itself and it's got some chairs. It was nine degrees on Wednesday morning.
+
+There was a man asleep in the third chair from the end. He was about sixty. He'd got bread bags on his feet in between his socks and his shoes. He'd come in at midnight with a cough and they'd listened to it and they'd given him a paper. It said that he'd been seen. He'd sat back down because the chair was warm.
+
+There's a guard. He's twenty-six. He's a big soft fella with a clip-on tie and he's got a little girl at home. He'd been told about the third chair. It was in his ear. *Can you clear that?*
+
+He walked over there. He squatted down.
+
+*Sir* said the guard. *Sir. You've got to wake up. You can't be here if you've been discharged.*
+
+The man opened one eye. *It's nine below out there* he said.
+
+*It's nine above* said the guard. *I know. I'm sorry. It's just that it's hospital fft.*
+
+He stopped.
+
+He tried it again. *It's the fft. It isn't me. It's just our fft.*
+
+It was funny how it felt. He'd never thought about that word. It'd always been there. It was like there'd been somebody standing in back of him for two years. He was about eleven feet tall and he had on a gray suit and he hadn't got a face. And you'd say *it's him. It's him who says so.* And you'd point. And now he'd pointed and he'd looked around and there was only a wall with a poster on it about washing your hands.
+
+The man in the chair was looking at him.
+
+*What isn't you?* he said.
+
+And the guard went looking for it. He's a slow talker. You could see it come up.
+
+*There's a lady on the fourth floor* he said *and she wrote down that nobody can sit here if they've been seen. She did it because somebody complained. And there's my boss and he read it and he told me in my ear. And if I don't do it then he'll send me home. And I've got rent.* He'd got his hands hanging down in between his knees. *So I'm going to put you out that door. It'll be me. I'm going to take ahold of your arm if you don't get up. And it's nine degrees. And you've got bags on your feet. And you'll walk around until you can't.*
+
+He'd never said it all in a row before.
+
+*You'll die* said the guard. *I'd be doing that.*
+
+There was a woman across the way with a kid on her lap. She'd quit turning the page. The girl behind the glass had quit typing.
+
+*Can you clear that?* said the thing in his ear.
+
+The guard reached up. He took it out. He looked at it. It was a little curly wire and it was still talking.
+
+Then he sat down. He sat down in chair four. It wasn't built for him. He folded up his arms and stuck out his legs and he put his head back against the wall.
+
+*What are you doing?* said the man with the bread bags.
+
+*I'm sitting here* said the guard. *I'm waiting for somebody to come down and do it herself.*
+
+---
+
+She came down. It took about forty minutes. She had a badge and she had on nice shoes. She'd got a sentence all ready and she'd been saying it to herself in the elevator.
+
+She got as far as the chairs. There were two of them there. There was the man with his chin on his chest and there was the guard. And there was the woman with the kid and she'd moved over so that there wasn't any space. There was an orderly. There was a girl with her arm in a sling.
+
+*I understand* said the lady from the fourth floor *that this is frustrating. But the fft—*
+
+She'd gone white.
+
+She looked at the bags. They were from the day-old store. They had a little blue rooster on them. She had one just like it at home and she put her son's boots in it.
+
+I don't know how long it was. She had her mouth open. She was looking around in back of her too. They all did that. They'd all of them turn around like somebody'd called their name.
+
+*There was a man who wrote in* she said finally. *He said that it smelled. He gives to the foundation.* She'd got ahold of her badge and she was running it up and down on its string. *I wrote it on a Friday. It took me about ten minutes. I wanted to get to my son's game.*
+
+*Did he win?* said the man in the chair. He hadn't opened his eyes.
+
+*What?*
+
+*Your boy.*
+
+She'd put her hand over her mouth. She stood there in the middle of that floor in her good shoes.
+
+*Somebody get him some socks* she said into her hand. And then she heard it. She looked at the hand. *I'll* she said. *I'll get him some socks.*
+
+---
+
+It was like that everywhere.
+
+There was a fella at the bank and there was a woman across the desk from him who was forty dollars under and it'd cost her thirty-five for that. *I'd love to help you ma'am but it's fft.* There was a school where they threw a kid's lunch in the garbage because he was behind on his account. They really do that. They'd already hand it to him so it's got to go in the can. The lady in the hairnet had the tray in her hand and she'd got it tipped. And he said *why?* She'd said the same thing for years. *Fft* she said. She stood there. It was a cheese sandwich. It had one half of a canned peach.
+
+She set it back down.
+
+*Because I was told to* she said. *You eat that.*
+
+*Are you going to get in trouble?* said the boy.
+
+*Yes* said the lady in the hairnet. *Do you want milk?*
+
+I don't want you to think that it all went that way. There were plenty of them who found some other way around. *That's just how it's done. My hands are tied.* Those still worked. You could get along on those. There was a man at the power company who shut off sixty-one houses on Wednesday and he never stumbled once. He said *you should have paid it.*
+
+But it's harder to stand on. You notice that? He had to say *you.* He had to look at somebody.
+
+---
+
+It took the woman at desk four until almost noon.
+
+They'd all been told to stick to the card. There was a memo. It was from upstairs and it said *in light of recent events.* She'd got through nineteen of them. She'd say *I'm not able to* and she'd say *there's nothing available.* She'd got it going pretty good. She thought that she might make it to lunch.
+
+*It's me* said the phone.
+
+There were the trucks.
+
+*I went to the church* said the woman with the trucks. *They gave me forty. And I sold the stroller. I've got a hundred and ninety. I called up the landlord's office and they said that they can't take part of it. They said that it's—* She stopped. *It was so weird. The girl went fft. And then she started crying and she said that he just doesn't want it. He wants to paint.* She laughed. It wasn't much of one. *So that's what I've got. Is there anything? You said that the fund's closed.*
+
+*It is* said the woman at desk four.
+
+*How come?*
+
+*It's—*
+
+She knew it before she'd got there. She could feel it like a stair that's gone.
+
+She'd told eleven thousand people that. She'd figured it up once. It'd been a slow day. She'd never told one of them why because she'd thought that it *was* the why. It was a big gray word and it went all the way up to the ceiling and you didn't look behind it any more than you'd look behind the furnace.
+
+She took her headset off. She put it down on the desk very gently.
+
+*Hang on* she said to it. *Don't you go anywhere. I'm going to go and look.*
+
+---
+
+It was four flights. She took the stairs because she didn't want to wait. She's fifty-one and she's got a bad hip. She had on her cardigan with the reindeer.
+
+It's nice up there. There's carpet. There's a door and it's got a name on it and she'd been walking by that name for eleven years with a yogurt.
+
+He was on the phone. He was about her age. He had his sleeves rolled and he had a picture of a dog. *I'll call you back* he said.
+
+*Why's the fund closed?* said the woman at desk four.
+
+*It's—* said the director.
+
+She waited. She'd got good at it. She'd had two days of practice.
+
+You could see him turn around. He turned all of the way around in his chair and he looked at the wall. There was a map of the county on it. He looked at that for a while.
+
+*There was a meeting* he said. *It was in March. There were five of us. They were putting new lights in the parking structure and it'd run over.* He'd picked up a pencil. *It was a million two. I had a line for it and I had a line for you. And somebody said well the rent money always runs out anyhow. So I moved it.* He looked at the pencil. *It was about ten minutes. It was before lunch. I remember that because there were sandwiches.*
+
+*You did it?* said the woman at desk four.
+
+*I raised my hand* said the director.
+
+She'd thought that she'd be mad. She'd thought about it on every one of those stairs. And she was. But mostly she was just standing there looking at him. He was so *small.* She'd thought that it'd be bigger. She'd been afraid of it for eleven years and it had mustard on its cuff.
+
+*I tell them that it's you* she said. *I mean I tell them that it's— I say it's the word. And they say okay. They say* thank you. *You know that? They thank me.* She had to hold on to the door. *There's a woman on my phone right now and she's got a boy who sings about a duck. She's got till Friday. She sold the stroller.*
+
+He didn't say anything.
+
+*Is there any left?* she said. *In anything?*
+
+*There's a contingency* said the director. He said it like it was a word in another language. *It's for emergencies. It takes a signature.*
+
+*Whose?*
+
+He looked at the pencil. He was still holding it. And she saw it get to him. It went up his arm.
+
+*Well* said the director.
+
+---
+
+She had a button on her screen. I'll tell you about that. It'd been there the whole time. It was gray and it said *APPROVE* and if you put your little arrow on it then a box would come up that said *see* fft. She'd been told that it didn't do anything.
+
+She went back down. She got her headset on. Her hair had come loose. Desk five had stood up. They'd all stood up.
+
+*Are you there?* she said.
+
+*I'm here* said the woman with the trucks.
+
+*What's your name honey?* said the woman at desk four. *I never asked you your name. I've only got you down as a number.*
+
+She told her. You could barely hear it.
+
+She'd got the arrow on it. She'd got her finger up. She'd thought that there'd be somebody there to stop her. She actually looked over her shoulder. There was the kitten. It was hanging on to that branch.
+
+*I'm going to push this* said the woman at desk four. *I want you to know who did it. It's me.*
+
+*Click.*
+
+---
+
+[Tuesday: Busy](chapter-02-tuesday-busy.md) · [Thursday: Sorry](chapter-04-thursday-sorry.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-week-that-fine-quit-working/chapter-04-thursday-sorry.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-week-that-fine-quit-working/chapter-04-thursday-sorry.md
+
+# Thursday: Sorry
+
+They found that one out in about four seconds.
+
+It was the crosswalk at Harbor and Third. It was a quarter after six and it was dark and there were nine people going the one way and there were seven going the other. Somebody's shoulder hit somebody.
+
+*Fft* said the one.
+
+*Fft* said the other one.
+
+They both stood there. They'd got snow in their eyelashes.
+
+*Oh* no said somebody. *Not that one.*
+
+---
+
+There's a woman who works in the bakery at the Pick and Save. She says it ninety times a day. Somebody counted once and he'd meant it for a joke. She'll say it if you're in *her* way. She'll say it to a chair. She was on her way to the break room and there was a man standing in front of the door with a pallet and she'd got her mouth open. *Fft. Fft. Fft.* It was like a sprinkler.
+
+He looked around. *You need to get by?* he said.
+
+She'd got both of her hands up in front of her like she'd been caught at something. She couldn't get it out. She'd got nothing to put in front of herself. She's fifty-eight years old and it's been out ahead of her since she was about six. It goes in the room first. It says *don't mind her. She'll only be a minute. She knows that she's taking up the air.*
+
+There was a man who taught it to her. He's been dead for thirty years. He'd say *what do you say?*
+
+*Yes* said the woman from the bakery.
+
+She'd never heard it by itself. It was so loud.
+
+*Yes I need to get by* she said.
+
+*Sure thing* said the man. He moved the pallet. That's all that he did. It took him about two seconds.
+
+She went in there and she sat down at the table with her sandwich. Her heart was going like she'd robbed a bank. She'd just walked through a door. She'd walked through it like she was somebody who was *supposed* to.
+
+It happened all over. You'd see them. There'd be a woman in a meeting and she'd put up her hand. *Fft but I think that—* And she'd have to start over. *I think that you've got it backwards.* And they'd all turn around and look at her. There was a girl who'd got the wrong soup and she had to say so. There was a boy crying in the back of a car and he said *fft fft* and he was wiping it off as fast as he could and his uncle had to pull over. *What are you fft* for? said the uncle. And neither one of them could say it. So they couldn't get rid of it. They had to sit there and look at what was left which was only a kid who was sad.
+
+I don't know if you ever noticed. The ones who say it all day long are hardly ever the ones who did something.
+
+---
+
+The ones who did were having a worse time.
+
+The driver's off on Thursdays. He'd told his ex-wife that he'd come by. He'd got a haircut. He was standing on the step in front of what used to be his own door and the boy'd opened it. He's fourteen. He's got the ears and he's got the eyebrows and he's got a way of standing on the one foot.
+
+It was just like getting hit. It was like that every time. He could feel himself start to go out in the garage.
+
+He'd worked on it in the truck. He'd worked on it all night. It was a good one! It had about four parts. *Son I'm fft that I haven't been around. I'm fft that I missed the thing in November. I'm so fft.* He'd got halfway up the walk before he remembered.
+
+So he was standing there. The boy was looking at his shoes.
+
+*I had something to say* said the driver *and it's all made out of that.*
+
+The boy sort of shrugged.
+
+*I mean it's the whole thing. I take that out and I haven't got anything but the nails.*
+
+*It's okay* said the boy. He'd started to shut the door. He wasn't being mean about it. *You don't have to say it. You always say it.*
+
+And that got in under his ribs. He *did.* He'd said it on the phone and he'd said it on a card with a bear on it. He'd said it in November. He'd been handing that kid the same nickel for two years and the kid had a whole jar of them and there wasn't one that you could spend.
+
+He looked at the door. There was about a foot of it left.
+
+*What was the thing?* said the driver.
+
+*What thing?*
+
+*In November. I don't know what it was. I said that I'd come and I didn't and I never asked your mom what it* was.
+
+The boy had stopped. He'd got one eye in the crack.
+
+*It was a robot* he said. *I made an arm.*
+
+*What's it do?*
+
+*It picks up an egg.* He was looking at the doormat. *It's supposed to not break it. It took me like four months. You've got to get it so it knows when to stop squeezing.*
+
+The driver put his hand up on the frame. He had to hold on to something. His father had hands like a pair of pliers. He'd shake your hand and you'd hear it. He'd never once in his life known when to stop.
+
+*Have you still got it?* he said.
+
+*It's in the garage* said the boy.
+
+*Of course it is* said the driver.
+
+He was laughing or something. He'd got his arm up over his face.
+
+*I'd like to see it* he said when he could. *I'd like to see it for about four hours. Have you got any eggs?*
+
+---
+
+They'd fired the woman at desk four at nine in the morning.
+
+It was a man who she'd never seen. He'd come down there with a box. He told her that she'd exceeded her authorization. She'd approved forty-four of them on Wednesday before somebody'd noticed. He told her that she could take her personal items. Then he got to the end of it and he went to put the ribbon on.
+
+*And I just want to say that I'm really—* said the man with the box.
+
+He stood there.
+
+*You're really what?* said the woman at desk four.
+
+He'd got it out so many times that week. There'd been a lot of boxes. It was what let him go home. You'd say it and they'd nod and it'd be over and you could go get in your car. And now it was only a man holding an empty box out to a woman in a cardigan.
+
+*I'm doing this to you* he said very slowly *and I'm going to go to lunch.*
+
+*Yes* she said. *I guess that you are.*
+
+She took the kitten. She put it under her arm. She took her mug. She looked at all of those other desks and there were five women standing up with their headsets around their necks.
+
+*Is hers in?* she said to desk five.
+
+*It cleared at eight* said desk five. *It's in. He's got to take it. It's the whole six-twelve.*
+
+And the woman at desk four shut her eyes for a second. She got a look on her like somebody who's put down her bags.
+
+She'd got about as far as the stairs. She heard a kind of a clatter and she turned around. Desk five had set her headset down. She was putting on her coat. Then it was desk two.
+
+*Where are you all going?* said the man with the box.
+
+*I don't know* said desk two. *Up I think.*
+
+---
+
+The mother of the girl with the tuba had it figured out by noon.
+
+She'd got three of them to do. She'd made a list because she makes lists. There was the girl. There was her own sister and that was about some money. And there was a woman from the old street who used to be her best friend in the whole world. They'd talked every day for nine years. And that friend had got sick. And she'd meant to call. She'd meant to call that week and then it'd been a month and then it'd been so long that you couldn't call without saying *why* you hadn't. So she didn't. She'd heard that she got better. She'd seen her in the Walgreens in the spring and she'd gone and stood in the next aisle and looked at cotton balls until she left.
+
+She was on the porch. She'd rung the bell. She'd been a vice president for six years and her knees were knocking.
+
+The door opened up. She was thin. She'd got her hair back and it'd come in curly.
+
+*Oh* said the friend. She didn't look mad. She looked like you'd look at a house that you used to live in.
+
+*I didn't call you* said the mother.
+
+*No* said the friend.
+
+*I heard that you were sick and I got scared and I didn't call you. And then I was ashamed that I hadn't. And I hid from you in the Walgreens.* She was holding her purse in front of her with both of her hands. *I was behind the cotton balls.*
+
+*I know you were* said the friend. *I could see your boots.*
+
+You could hear a dog somewhere. It was so cold that the air had that glitter in it.
+
+*You had nobody to drive you* said the mother. *Did you? I've been trying to think who'd have driven you.*
+
+*I took the 9* said the friend.
+
+It didn't have anything on it. She just said it. *I took the 9 home and I'd be sick in a bag. There was a driver who'd wait till I got in the door.*
+
+And that's what it's *for.* That's what it was always supposed to be for and she'd never known it. If she'd had the word then she'd have said it right there. She'd have said it three or four times and she'd have cried. And that poor woman would have had to say *it's all right.* She'd have had to come out on that porch in her slippers and pat her. She'd have had to clean it up.
+
+But it wouldn't come. So she had to stand there and *hear* it. She stood there and she got every bit of it. There was the bag and there was the snow and there was her friend with her hand on the back of the seat.
+
+She didn't look away. It was about the only thing that she had to give her.
+
+*Have you got anybody for Tuesdays?* said the mother. *Do you still go?*
+
+The friend looked at her for a good long while. She had her arms folded. I don't know what she was adding up.
+
+*It's Thursdays now* she said. *It's every third one. It's in an hour.*
+
+*I've got a car* said the mother.
+
+*You've got a* job.
+
+*I've got a car* she said again.
+
+The friend looked up the street and she looked down it. She'd started to shut the door. It was almost closed.
+
+*I'll get my boots* she said. *I'm not saying anything. I'm only saying that I'll get my boots.*
+
+---
+
+He was on the bench in front of the Lakeview. It was about four. It'd clouded up. The man from the ninth floor had on his hat and he had on two scarves and he was painting.
+
+He'd found his brushes. They were behind the water heater. He'd got a piece of plywood and he'd got it up on his knees and he was doing it freehand with his tongue in the corner of his mouth. He used to do every sign on Harbor Street. You could go down there now and it's all plastic.
+
+The girl with the tuba came along. She had the case on a sled.
+
+*What's it going to say?* she said.
+
+He held it out at the end of his arms. It was that good old red with a gold edge on it. There was a *S* and it was so beautiful that you'd have wanted to eat it.
+
+*It's for the bench* he said. *I've been thinking about it. There are people who come down in the lobby now and there's only the one chair. So I thought well there's a bench.* He got a little bit more on the brush. *But nobody'll sit down next to a person. They'd have to say fft to do it. And they can't. So I thought that I'd better tell them that they don't need to.*
+
+She came around in back of him to see. She read it off of there one letter at a time as it came out of the brush.
+
+*SIT DOWN. YOU'RE NOT IN THE WAY.*
+
+She didn't say anything. She was breathing through her mouth. He put a little curl on the *Y.*
+
+*I can move over* said the man from the ninth floor. *If you want to see how it dries.*
+
+---
+
+[Wednesday: Policy](chapter-03-wednesday-policy.md) · [Friday: Somebody](chapter-05-friday-somebody.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-week-that-fine-quit-working/chapter-05-friday-somebody.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-week-that-fine-quit-working/chapter-05-friday-somebody.md
+
+# Friday: Somebody
+
+*Fft ought to do something about that* said a man at the bus stop.
+
+He was looking at a pothole. He'd said that about that pothole since the summer. He frowned and he put his finger in his ear and he gave it a wiggle.
+
+*Fft ought to fix that before it breaks an axle* he said.
+
+*Who?* said the woman next to him.
+
+*You know* said the man. *Fft.*
+
+She looked at the hole. She looked at him. He looked at the hole.
+
+It'd been there for five months. There'd been about nine thousand people who'd stood on that corner and every single one of them had been perfectly sure that he'd been told.
+
+---
+
+You could take it any way that you liked. That was the thing about Friday. The first four had only got you when you were talking to one other person. This one got you when you were talking to nobody. It got you in the shower. *Fft should call her. Fft ought to go over there and see if he's all right.* You'd be brushing your teeth. And there wasn't any *Fft.* You'd spit and you'd rinse and you'd look up and there was only the one person in the mirror.
+
+There's a woman on Alcott Street who lives across from a house with the shades down. She'd noticed it on Sunday. The papers had started to pile up. She'd said it to her husband on Monday and she'd said it to the mailman on Wednesday. She'd have told you that she was *worried sick.* So she's at the sink on Friday with a cup and she's looking out there and she says it.
+
+*Fft should go and knock* she says.
+
+And she stood there and listened to that.
+
+She didn't get her coat. She went across there in her robe. She had soap on her hands. She went up on that porch and she stepped over all of those papers and she put her fist up. She was scared to death. She didn't know what she was going to find.
+
+It was a man about eighty and he was on the kitchen floor. He'd been there since Wednesday night. He'd got a dish towel pulled down off of the stove and he had it over him. He was alive. His eyes were open and he was looking right at the door.
+
+*I could see your light* he said to her. *I could see you at the sink. I kept thinking she'll look up.*
+
+---
+
+I'll tell you about the building.
+
+It started with the six of them. They'd gone up the stairs on Thursday with their coats on and they'd sat down on that nice carpet in the hall. The director had come out and he'd looked at them. He hadn't called anybody. He went back in and he came out again and he had his wastebasket and he turned it over and sat down on that.
+
+They'd stayed there all night. They'd ordered a pizza.
+
+By Friday at eight there were four thousand people out in front.
+
+Nobody'd called them. There'd been forty-four who'd had their button pushed on Wednesday and they'd each of them told somebody. *There's a woman who did it* they'd said. *She told me her name.* And there were a lot of people in Tilden with a paper on the door. They'd all been sitting by themselves in the kitchen with it. They'd thought that they were the only one! They'd thought *I must be stupid.* And they'd looked out of the window on Friday morning and there was the lady from downstairs with her coat on. And she'd got a paper too.
+
+They weren't yelling. It was too cold to yell. They were stamping and they were looking around at each other. *You?* they'd say. *YOU'RE behind? You've got a* boat.
+
+*It's my brother's boat* he'd say.
+
+There's a room in there with a flag in it and a long curved desk. It's got nine chairs. There was a meeting anyhow on Friday at ten. It was about some trees. They'd come in the back way and they'd got in their seats and somebody'd opened up the doors and that room filled up like a tub.
+
+---
+
+The woman with the trucks had come.
+
+She'd had to bring him. He's four. He had on a snowsuit and he had a yellow duck and he was holding it by the neck. She'd got her six-twelve. She was all right. She could have stayed home. She'd stood at the window at five in the morning and she'd looked at that lock on the inside of the door and she'd turned it a couple of times. Then she'd gone and got his boots.
+
+She'd never been up in front of anything. She'd got the microphone and it came up to her nose.
+
+*I've only got one thing* she said. It squealed. She backed up. *I wanted to see who it was.*
+
+There were nine of them up there. They had little signs with their names on. There was one fella with a gavel and he'd been doing that for sixteen years. He's a real nice man. He's got a voice like warm syrup.
+
+*Ma'am I want you to know that we hear you* said the man with the gavel. *I think I speak for all of us. It's a tragedy. And fft needs to look into this.*
+
+It went out over the speakers. *FFT.* You could hear it go all the way to the back.
+
+He tapped the microphone.
+
+*Fft ought to be held accountable* he said. *I'm going to see to it that fft gets to the bottom of—*
+
+He'd stopped. He'd got his hand up in the air with the finger out. He'd been pointing it. He'd been pointing it kind of up and off to the left where there's a clock. And everybody in that whole room had turned around to see who was there.
+
+It was very quiet.
+
+*Who?* said the boy with the duck.
+
+---
+
+I wish that you could've seen their faces.
+
+They looked down the desk. The one at the end looked at the one next to her. It went all the way down the nine of them like a wave at a ball game and it got to the other end and there wasn't any place for it to go. There wasn't a tenth one. There wasn't any more desk.
+
+*Is it you?* said the woman with the trucks. She wasn't being smart. She'd got her hand on the top of the boy's hood. *I called up the landlord and he said that it was the office. And I called up the office and she said that it was the fund. And she told me that it was a man upstairs. And he said that it was a meeting.* She was going down the row of them with her eyes. She was looking at every one. *I just keep going up. Is there anybody else after you?*
+
+There was an older woman in the fourth chair. She'd got gray braids. She'd been doing something with a paper clip.
+
+*No* she said. *I don't think that there is.*
+
+*So you could do it* said the woman with the trucks.
+
+*Yes.*
+
+*You could've done it before?*
+
+The paper clip had come all of the way open. It was just a wire. *Yes* said the woman with the braids. *Any day.*
+
+I don't know what you'd do with that. She'd come in there ready for a monster. I think that they all had. There'd been four thousand people out in that cold and they'd every one of them had an idea about who it was. He'd be sitting way up there in the dark and he'd be rubbing his hands. And it was nine people in cardigans. They'd got reading glasses on. The one at the end had a cold.
+
+It was worse. It was so much worse than a monster. You could've been mad at a monster.
+
+---
+
+The director had got up. He'd come in at the side with his wastebasket. He hadn't slept.
+
+*I raised my hand for the lights* he said. He didn't have a microphone but it's got a good echo in there. *It was a million two. It's four levels and it's got nine hundred lights. I was in there last night. I went and looked at it. I'd never been. It's so bright that you could do surgery. There's nobody in there.*
+
+He'd got a piece of paper in his hand.
+
+*There are two thousand and six people who called that number this winter* he said *and there were four hundred and eighteen that got anything. I've got the rest of them here. It's by street.* He was trying to unfold it. *I thought that if I read it— I thought that fft would—*
+
+He let his hands drop.
+
+*I'll read it* he said.
+
+So he read it. It isn't fast. He'd say the street and he'd say how many and he'd say how much. *Alcott. Two adults and three children. Four hundred and ninety. Bellflower. One adult. A hundred and eighty-five.* And after a while there'd be a hand that'd go up out in the room. *That's me.* And he'd stop and look. And he'd go on. *Garnet. One adult and an infant.* And there was a woman with a baby in the third row and she stood up.
+
+Nobody was telling anybody to sit down. It got to be a quarter after eleven. There were people standing up all over that room.
+
+---
+
+The woman with the braids said it first.
+
+*I'll move it back* she said. She'd put down the wire. *I'm saying me. I make a motion to put the million two where it was and to put the contingency on top of it. I'll need one more.*
+
+*I'll* said the one with the cold.
+
+And the man with the gavel was looking at his hands. They were good clean hands. He was looking at the one that he'd been pointing with.
+
+*I won't* said a man down at the end.
+
+They all looked at him. He was about forty and he had a blue tie. He'd gone red.
+
+*I'm not going to vote for it* he said. *I think that you'll run out again in a year and I think that you'll have the pipes to do. I think that it's a mistake.* He swallowed. *I used to say that there were some concerns. I'd say that* fft *had raised some concerns. But it's me. I'm the one who's got them.*
+
+And a funny thing happened. Nobody booed him. There were six hundred people in that room and any one of them would have been glad to on Monday. But they'd had a week of it. They'd got so that they knew what it sounded like when somebody was standing in back of his own words. It's got a kind of a ring to it.
+
+*Thank you* said the woman with the trucks.
+
+He looked at her like she'd thrown him something and he'd caught it.
+
+*What would* you *do about the pipes?* said the woman with the trucks. *I'm asking you.*
+
+*I'd—* said the man in the blue tie. *Well. I've got a sort of a drawing.*
+
+It was six to three.
+
+---
+
+I said that I'd tell you the truth about it so here's the other part.
+
+It was only the one city. It was a million two. The woman with the braids was right and so was the man in the blue tie. It'd run out. It'd run out by the next November because there were still people in Tilden who owned nine hundred houses and there were still people who had till Friday. There'd be a fight about it. There'd be a fight every single year.
+
+But there was something that they'd got rid of. It was a fella. He was about eleven feet tall and he hadn't got a face. He'd been there as long as anybody could remember. He'd been going to fix the pothole and he'd been going to check on the old man and he'd been going to call. He'd had everything on his desk. They'd give it to him and they'd go home. They'd slept so well.
+
+And on Friday they'd all looked up at the same time and there wasn't anybody in his chair.
+
+It was the scariest thing that'd happened all week. There were people who went home and got under the covers.
+
+And there was a man at Harbor and Third at about ten o'clock that night. It was fourteen degrees. He'd got a flashlight in his teeth. He had a bag of that cold patch that you can get for eleven dollars and he had a two-by-four. He was down on his knees in the road.
+
+The woman from the bus stop was standing there and she'd got her car pulled across with the blinkers on so that he wouldn't get hit.
+
+*Hold the light* he told her around it.
+
+*I am* fft-ing *holding it* she said.
+
+They both looked at each other.
+
+*No* she said. *I just had the hiccups.*
+
+---
+
+[Thursday: Sorry](chapter-04-thursday-sorry.md) · [Saturday: Later](chapter-06-saturday-later.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-week-that-fine-quit-working/chapter-06-saturday-later.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-week-that-fine-quit-working/chapter-06-saturday-later.md
+
+# Saturday: Later
+
+*Can we play now?* said a boy on Garnet Street.
+
+*Fft* said his father from under the blanket.
+
+It was fourteen minutes after six.
+
+*Dad?*
+
+*Fft buddy* said his father. *Dad's sleeping. We'll do it in a little bit. We'll do it fft.*
+
+And he opened up one eye. There was a face about four inches away. It had a truck in its hand. It'd been asking him that since it could talk.
+
+He lay there. He thought about how many of them there'd been. He'd never been keeping any kind of a count. But the boy's six. He used to come in there in a sleeper with feet. And he'd got big teeth now. There'd been a drawer somewhere and he'd been putting every one of those Saturdays in it. He'd really thought that they'd still be in there.
+
+*Yeah* he said. *Okay. Yeah. Now.*
+
+*NOW?* said the boy.
+
+He'd never heard anybody say it so loud.
+
+---
+
+The driver on the 9 had it before he'd got his shoes on.
+
+He'd got the boy with him. He was asleep on the couch with his feet hanging off and the arm was on the coffee table. They'd gone through nine dozen eggs. It'd squeeze and it'd stop. It'd squeeze and it'd stop. The two of them had sat there till one in the morning and they hadn't hardly said a word.
+
+There was a key on the hook by the door. It was his dad's. It was for the house out on Quarry Road. He'd see it every time that he went out and he'd think *I've got to get over there. I've got to clean that out. I'll do it—*
+
+*Fft* he said out loud.
+
+He stood there with the one shoe in his hand.
+
+It was since August. He'd gone in one time to get a suit for him. He'd held his breath. There was a glass in the sink. He'd shut the door and he'd put that key on the hook and he'd been paying the gas on it. He'd told his sister that it was the bus. He'd told her that he hadn't got the time.
+
+And there was the other one. It was in his phone. It was the last one that he'd got from him. It was from the twenty-ninth of July and it was fifty-one seconds long and he'd never played it. He knew what he'd done. He'd looked down and seen the name and he'd thought *I'll call him*—
+
+He sat down on the floor.
+
+*What are you doing?* said the boy. He'd got up on one elbow. His hair was all on the one side.
+
+*I didn't pick up* said the driver.
+
+---
+
+So they drove out there. It was the two of them with the heater going.
+
+It smelled like him. It was pipe tobacco and it was that orange soap that you use for grease. There was the chair and it had the shape in it. The boy walked around with his hands in his sleeves. He'd only been there about four times.
+
+*He's got my nose* said the boy. There was a picture on the wall. It was a skinny kid in a uniform. *That's so weird. He's* me.
+
+*Yeah* said the driver.
+
+*Was he nice?*
+
+He was standing at the sink. He'd got that glass in his hand and there was a brown ring in it. He'd got his mouth open to say *sure.* It'd have worked. That one still worked.
+
+*He was scared all the time* said the driver. *I didn't know it. I thought that he was mad. He'd squeeze you so tight that you'd holler. I think that he figured you'd get away.* He ran the water. He let it get hot. *I don't think he ever knew when to stop because nobody'd ever told him that he had ahold of it.*
+
+The boy didn't say anything. He'd come over there by the sink. He'd got a dish towel.
+
+The driver washed the glass. He handed it to him. He got out his phone and he laid it down on the drainboard. It took him a couple of tries because his thumb was wet.
+
+*Hey* said the phone.
+
+It was so loud in there. The boy jumped.
+
+*Hey it's your dad. I'm just calling. I know that you're on your route. I was watching this thing on the pelicans.* There was a long breath. You could hear the chair creak. It was *that* chair. *They've got this pouch. Anyhow. I made too much chili. I thought if you were coming by. You don't have to. I'll put it in the freezer. Okay. It's your dad.*
+
+*Beep.*
+
+The faucet was dripping. Neither one of them moved.
+
+Then the boy went across the kitchen. He was still holding the glass. He opened up that freezer and the cold came down out of it like smoke.
+
+It was in a butter tub. It had a piece of tape on it and there was some writing. It was all capitals.
+
+It had his name.
+
+---
+
+You'd have thought that the whole town was on fire.
+
+They were all out in the street with their coats open. They were running! There was a woman going up Bellflower with a wedding dress over her arm because she'd been engaged for eleven years. There was a line at the courthouse. There was an old couple standing at the counter in the travel place and she'd slapped down a coffee can and she was yelling *PORTUGAL.* There was a man on a ladder painting his kitchen yellow. There was somebody in the hospital up on the hill and she'd had them all come in. All of them. She'd told them that they could cry *after* and she'd gone to say when and it hadn't come out. So they did it right then with her in the middle of it.
+
+You couldn't put anything down. That's what it was. You'd go to put it down where you always put it and there wasn't any shelf.
+
+It wasn't all nice. There were people who got said to that day who'd have liked some warning. *I'm leaving* said a man on Alcott. He'd been going to tell her after the holidays. He'd been going to for six years. She looked at him with the spoon in her hand. *Oh for God's sake* she said. *Is* that *what it is?* And she sat down like somebody'd cut her strings and she looked about ten years younger.
+
+And there were some things that you *ought* to put off. A fella wanted to fight. There was a kid who wanted to jump off of the garage. There's a kind of a mad that you should let go by overnight. They had to say it some other way. They had to say *not till I've slept.* They had to say *on Tuesday.* That worked. It'd always work if you put a day on it.
+
+It was only the one without any day that had quit.
+
+---
+
+The girl with the tuba was sitting on the bench. The sign had dried. It'd got a little snow on the top of the *S.*
+
+*What do you play on it?* said the man from the ninth floor.
+
+*Nothing* said the girl. *I mean I'm in band. It's just oom-pah. It's the bottom part. Nobody'd ever listen to it by itself.* She'd got her chin down in her scarf. *I've got this one thing. I made it up. I've been working on it like a year. It's not done. I'm going to play it for somebody when it's—*
+
+*Fft* said the bench.
+
+She looked over. He'd only been breathing on his hands.
+
+He'd got very thin in the face. She'd noticed it. She'd thought that it was the scarves. He'd told her about his daughter. She was going to come up in the spring when she'd got the money. He'd said it and he'd said it was all set and he'd looked at the lake.
+
+*I've got a thing in here* said the man from the ninth floor. He tapped himself on the coat. He said it like you'd say that you've got a stamp collection. *I've had it since the fall. The doctor's a very nice young man. He gave me a pamphlet.*
+
+There was a gull going around up there. It was the only thing moving.
+
+*I haven't told her* he said. *I was going to do it—* He smiled. He held up his mitten and he let it drop. *You see that? It's a nuisance. I had it all worked out.*
+
+The girl had quit breathing. She'd got her two hands wrapped around the handle of that case.
+
+She could've said a lot of things. She's sixteen. She'd never had anybody tell her one of those. She looked at the side of his face. He had some gold paint in his eyebrow.
+
+*Do you want to hear it?* she said.
+
+*Is it done?*
+
+*No* said the girl.
+
+He got his hat straight. He got his hands on his knees.
+
+*Oh good* he said.
+
+---
+
+You can't play a tuba outdoors when it's fourteen degrees. The valves'll freeze. So they went in the lobby. There was the one chair and there was the plastic tree.
+
+She got it out. It took her a while. It was all dented. It was the school's and it'd been dropped by about forty years of kids. She sat down on the edge of that radiator and she got it up on her lap and you couldn't see any of her but her boots and the top of her hat.
+
+It started so low that he didn't hear it. He felt it in the chair.
+
+It wasn't any kind of a tune. It was like something very large turning over in its sleep. It'd go along down there in the dark and it'd stop. You'd hear her breathe. And it'd go on. It'd come up about a step and then it'd think better of it. It was the loneliest thing that he'd ever heard in his life. It was somebody going down a long hall and trying every door.
+
+The elevator opened. It was the woman from the sixth floor and she'd got her laundry. She put it down.
+
+That sound was going up through the pipes. It was going up all fourteen floors. It was in the radiators. There were people lying on their beds up there with their shoes on and they'd put their hand on the wall. *What IS that?* They'd come out in the hall. They'd look at each other. They'd never seen one another before in their lives. You'd hear the doors. You'd hear feet on the stairs.
+
+She didn't know it. She'd got her eyes shut. She was at the part that wasn't done. It's where it came up to that last door and it stopped. She'd never known what went there. She'd tried about a hundred things. She'd got up to it and she'd run out of notes and she sat there with her lips on the cold brass and there was only this big quiet.
+
+And there was somebody humming.
+
+It was him. He'd got his eyes shut too. He hadn't got much of a voice. It was a sort of a rusty thing. He'd got ahold of the last note that she'd left there and he was only keeping it. He was holding it open for her like you'd hold a door.
+
+Then there was one from the stairs. It was a woman. There was one from the mail slots. There was the boy with the ice in his eyebrows. He'd got somebody's dinner in a bag and it was getting cold.
+
+She opened up her eyes. There were about sixty people in there. They were all the way up the steps. They were in their socks and their bathrobes. Her mother was in the front door with snow on her shoulders and her arm through the arm of a thin woman with curly hair. They'd all got their mouths shut and they were all of them humming the one note.
+
+*Oh* thought the girl with the tuba.
+
+It wasn't that it needed an end. It needed somebody to be on the other side.
+
+She got her breath. She came in under them.
+
+---
+
+He called her from the wall phone. It was about nine. He had the cord wrapped around his hand.
+
+*Hi Dad* said his daughter. *What's the matter?* He'd never called on a Saturday.
+
+He'd still got it in his ears. He'd got it in his teeth.
+
+*Have you got a minute?* said the man from the ninth floor. *I've got to tell you something and I was going to wait.*
+
+---
+
+[Friday: Somebody](chapter-05-friday-somebody.md) · [Sunday](chapter-07-sunday.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-week-that-fine-quit-working/chapter-07-sunday.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-week-that-fine-quit-working/chapter-07-sunday.md
+
+# Sunday
+
+They came back.
+
+It was fourteen minutes after six. It was still dark. There was hardly anybody up because they'd all been out till three. There was a woman on Bellflower and she'd got up to let out the cat. It was cold. She stood there on the back step with her arms wrapped around herself and the cat looked up at her and she said it before she thought.
+
+*I'm fine* she said. *Go on.*
+
+The cat went.
+
+She stood there. She put her hand up on her mouth.
+
+*Fine* she said. *Fine. Fine. Oh no.*
+
+---
+
+By eight o'clock it was all over town. They'd got every one of them. *Busy* worked. *Policy* worked. You could say *somebody ought to* and it came out as smooth as butter. A man leaned out of his window on Alcott Street and he yelled *LATER* just to hear it go down the block and there was some fella who yelled back *shut up!* and *he* said *SORRY!* and they both of them laughed until they had to hang on to the sill.
+
+The lady on the radio was crying again. *They're all back* she said. *We're all— It's back to normal. You can go back to normal.* She didn't sound like somebody with good news.
+
+I'd like to tell you that they were sad. A lot of them were. They walked around with their hands in their pockets like it was the day after the circus.
+
+But there was a woman on Garnet Street who'd gone next door on Monday with a baby and she hadn't gone back. She was in the neighbor's kitchen in a borrowed robe. There was a man out on the sidewalk and he'd been out there for a while. He was yelling up. *I just want to know how you* are!
+
+She went to the window. She opened it about an inch.
+
+*I'm fine* she said.
+
+And she shut it and she locked it. She felt it go home like a bolt. She'd never been so glad of anything. She said it over to the baby. *We're fine. We're fine.* It's a good word! It's a good strong door. It'd only been that there was somebody else's hand on it.
+
+You need one. I don't want you to go off thinking that you don't. There are people who've got no business with what's in your kitchen. There's the fella at the counter and he's got nine people behind you. There's a morning when you've only got about a teaspoon and you need it to get to work on. You ought to be able to say *fine* and have it hold.
+
+It's only that some of them had been living in there. They'd got the bolt shot from the inside and they'd forgot which way it turned.
+
+---
+
+The driver doesn't work on Sundays. He'd picked up a shift.
+
+He pulled up at Harbor and Third with the door folded open. He'd got his thermos. There was a butter tub on the dash with a spoon in it. It was the same eleven people. They were standing there in the snow and none of them had got a foot on the step.
+
+They were all looking at him. He was looking at them. You could hear the wipers.
+
+It was the woman in scrubs. She'd got her card out. She'd got it about halfway to the thing.
+
+*Morning* she said.
+
+*Morning* said the driver.
+
+She'd stopped. He could see it on her. She knew it worked. She'd have tried it in the car. They both of them knew that she could say it and he could say the other half and it'd go *ding* and she'd go sit down. It'd take about a second. She'd put her earphones in. There wouldn't be one thing in the whole world to stop them. It'd all be just like it was.
+
+That was the thing about Sunday. It was the first day that anybody'd had to pick.
+
+*How are you doing?* said the woman in scrubs.
+
+He could feel it. It was right there. It'd come up all by itself out of forty-six years. It was sitting on the end of his tongue as easy as a mint.
+
+*You got time?* said the driver.
+
+She looked at her watch. She really did. She had to be on the floor at seven.
+
+*I've got till Ninth Street* she said.
+
+*Okay* said the driver. *I can do it in nine blocks. I heard my dad's voice.*
+
+And she got on. She didn't go to the back. She sat down in that first seat that goes sideways. The man with the lunch pail got in next to her and he said *what'd he say?* and somebody in back said *who?* and somebody else said *his dad. Hush.*
+
+---
+
+I'll tell you how it came out.
+
+They never found out what it was. The man in the lab coat wrote a paper. There were some people who said it was the water and there were some who said it was God. I've got my own idea. I think that it was the words. I think that they'd just got so *tired.* You'd be tired. They'd been carrying all of that around for everybody for so long and nobody'd ever picked up the other end.
+
+A good half of the town went right back. I'd be lying if I told you different. It took them about a week. You'd see them in the elevator with their eyes on the numbers.
+
+But they'd *heard* it. You can't do anything about that. They'd be standing there and somebody'd say *fine* and there'd be this little gap after it that hadn't ever been there before. It was about a half of a second. It was just the size of an *fft.* And they'd look over. And sometimes you'd see one of them put down her bag.
+
+The woman at desk four got it back in April. There'd been a hearing. There was a whole room full of people who'd stood up and said *she pushed it for me.* She's got a different desk. She'd told them that she wouldn't sit at that one. They took the word off of the card. They had to print new ones. It says *here's what I can do and here's what I can't and here's the name of the person who decided and here's his number.* The director's idea was to put *his* on it. He gets about ninety calls a day. He got a chair for the wastebasket.
+
+There's a girl who takes the calls at desk three now. She used to call in from by the trucks. She's very good. She's got a yellow duck on top of her screen.
+
+The guard's still up at the hospital. They'd wanted to let him go. The lady from the fourth floor came down there and she sat in chair five and said that they'd better do them both at the same time then. There are eleven chairs now. There's a coffee pot. There's a drawer with socks. The man with the bread bags has got a room over on Third and he comes by on Wednesdays and he sits there anyhow. He says that it's good to have somebody in the chairs who's not sick.
+
+The friend goes on every third Thursday. She's never said that it's all right. She said once that it *wasn't* and that she thought it probably never would be. *But you've got a good heater* she said. And she put her boots up on the dash.
+
+---
+
+And there's the man from the ninth floor.
+
+She got there on Monday. She'd sold something. She'd got off of the plane from Phoenix in a jacket that you could've read the paper through. She'd come up in that elevator and she'd knocked and he'd opened it. He had on a shirt with a collar. They'd both got their mouths open and neither one of them had said a word.
+
+She stayed. She sold the dental things over the phone from his kitchen. She'd be sitting there on the floor with her back against the cupboard and that long yellow cord. *Hi there! No I've got all day.* She'd run the sink when she did the dishes and that was the only time that it ran.
+
+He did forty-one more signs. They're all over town. There's a red one in the bakery at the Pick and Save and there's a blue one in the band room. There's one in the front of the 9 up over the driver's head where that sticker used to be. He'd got so that he couldn't hold the brush. She'd hold his wrist and he'd do the moving.
+
+It was the second week in May. The lake had come in. You can't see it from up there. But they'd got him in the chair by the window with a blanket and he said that he could smell it. There were people all down the hall. They'd brought their own chairs. There was the boy and he'd got a bag with somebody's supper in it and he'd told them that they'd have to come and get it.
+
+The girl had her tuba. She'd got a friend with her. She was a little thing with a flute and she'd been eating lunch in the instrument closet for a year and a half on the other side of the very same wall.
+
+*How are you doing Dad?* said his daughter.
+
+She'd got down on her knees by the chair. She had his hand up against her face.
+
+He thought about it. You could see that he was giving it some real consideration. He'd got the window open and there was that light on everything. You could hear them out there in the hall being quiet. It's the best sound that there is. It's nothing like nobody.
+
+He looked at her. He'd got some gold in his eyebrow yet. He started to smile.
+
+*You know* he said. He said it slow. He got his lips up on his teeth and he took his time with it. He said it like a man who'd gone out and looked all over the house and come back and was telling you what he found.
+
+*I'm fine* said the man from the ninth floor.
+
+And she could hear every bit of it. There wasn't one thing behind it. It went all the way down.
+
+---
+
+*The end.*
+
+[Saturday: Later](chapter-06-saturday-later.md) · [Back to the front of the book](README.md)
 
 
 ---
@@ -543725,1043 +544998,3 @@ A rounding rule can change a structured equation a lot. For example n² ÷ 10 si
 ## Program files
 
 The folder boring-things/research-program-files/prime-richness-scripts holds the Python files behind the list and the file master_list_data.json holds every line of the list with the raw counts.
-
-
----
-
-# FILE: 1-research-click-here-first/prime-richness/reciprocal-questions.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/reciprocal-questions.md
-
-# Questions about reciprocals and painters and smoothing and the −1/12
-
-> **About this page:** One AI model (Claude) wrote this page on 21 November 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The page continues the pages [log-questions.md](log-questions.md) and [ladder-questions.md](ladder-questions.md). The facts are standard mathematics that a search will turn up so the page claims no new result. The value of the page is the plain-language route and the picture of each number as a painter with a small rate. A program rechecked every figure (the file reciprocal_questions_check.py in the folder boring-things/research-program-files/prime-richness-scripts) and no other person has reviewed the page yet.
-
-## Question: is "take 1 over the number" another realm with its own round trip the way the logarithm is?
-
-Yes in two different ways.
-
-**The reciprocal as a realm.** Go in by taking 1 over each number. Add. Go back out by taking 1 over the result. One painter finishes a fence in 3 hours and another in 6 hours. Going in gives rates of 1/3 and 1/6 of a fence per hour. Adding gives 1/2. Going back out gives 2 hours working together.
-
-Any reversible machine makes a realm of this kind and each realm turns a different outside operation into addition.
-
-- The logarithm realm turns multiplying into adding.
-- The reciprocal realm turns "product divided by sum" into adding.
-- The squaring realm turns the long side of a right triangle into adding (3 squared plus 4 squared unpacks to 5).
-
-The logarithm is special because the operation it converts is multiplication which is a rung of the main ladder of operations.
-
-**Steps and totals.** The step from 1/3 to 1/4 is 1/12 so the steps of the reciprocals are the "1 over neighbors multiplied" terms. The step from the natural logarithm of 100 to the natural logarithm of 101 is 0.00995 which is close to 1/100 so the steps of the logarithm are close to the reciprocals. That makes a chain.
-
-- Adding up 1/(5 × 6) + 1/(6 × 7) + … without end rebuilds the reciprocal 1/5.
-- Adding up reciprocals rebuilds a logarithm.
-- Adding up logarithms rebuilds the logarithm of 1 × 2 × 3 × … up to the top number.
-
-So "take steps" and "add up" are a second pair of opposite machines. The pair "squeeze" and "unpack" changes which operation is in play. The pair "steps" and "totals" moves along the ladder of sums.
-
-**Where the two pairs meet.** For a factor close to 1 the logarithm and the reciprocal announcement are nearly the same number. The natural logarithm of (1 − 1/101) is −0.00995 and −1/101 is −0.00990. That is why sums of reciprocals keep producing logarithms.
-
-**The reciprocal seen from the logarithm side.** Taking 1 over a number flips the sign of the logarithm (the natural logarithm of 1/5 is −1.609). So the reciprocal is a mirror flip on the logarithm side which is why the reciprocal undoes itself.
-
-**A limit on the likeness.** A product in the bottom of a fraction turns into a subtraction of reciprocals only when the gap between the two numbers is supplied. 1/3 − 1/5 equals 2 divided by 15 and the 2 is the gap. The logarithm never needs an extra piece of that kind.
-
-## Question: how does the painter problem work step by step?
-
-Two painters paint one fence. The first would take 3 hours alone and the second would take 6 hours alone.
-
-The hours cannot be added. 3 + 6 = 9 hours would be the time to paint two fences one after the other. Two painters on one fence finish faster than either alone so the answer is below 3 hours.
-
-- Going in: the first painter covers 1/3 of the fence each hour and the second covers 1/6.
-- Working inside: in any one hour the fence gains 1/3 + 1/6 = 1/2.
-- Going back out: half a fence each hour means 2 hours for the whole fence.
-- Check: in 2 hours the first painter covers 2/3 and the second covers 1/3 which makes 1 fence.
-
-More cases: two painters who each take 6 hours finish in 3 hours. Three painters who take 2 and 3 and 6 hours finish in exactly 1 hour because 1/2 + 1/3 + 1/6 = 1.
-
-A time is "hours per fence" and a rate is "fence per hour". Quantities written as "something per hour" add when things happen during the same hours. The reciprocal moves a quantity into the form that adds.
-
-## Question: where does "product divided by sum" come from?
-
-Adding two fractions needs a shared bottom and the handy shared bottom is the product. 1/3 is 6/18 and 1/6 is 3/18 so 1/3 + 1/6 = 9/18. The top 9 is the sum 6 + 3 and the bottom 18 is the product 3 × 6. So the combined rate is "sum over product" and flipping gives the combined time as "product over sum": 18 divided by 9 = 2.
-
-- 4 hours and 12 hours give 48 / 16 = 3 hours.
-- 10 hours and 10 hours give 100 / 20 = 5 hours.
-- 2 hours and 1000 hours give 2000 / 1002 = 1.996 hours so a very slow helper barely changes the result.
-
-The answer is always below the smaller time and the faster painter dominates because a small time is a big rate.
-
-The rule gives a kind of average. Two identical painters who finish together in 2 hours would each take 4 hours alone so 4 is the "rate average" of 3 and 6 while the plain average is 4.5. Driving out at 60 and back at 30 over equal distances gives an average speed of 40 and not 45 for the same reason.
-
-## Question: how do the painters relate to counting primes?
-
-Each number on the line acts as a painter who contributes a small share of one prime.
-
-Near a number N the typical gap between primes is the natural logarithm of N. The gap is "numbers per prime" which matches hours per fence. The flip is 1 divided by the natural logarithm which is "primes per number" and matches fence per hour. Gaps cannot be added to get a count. Rates can because each number walked past hands over its own rate for one step.
-
-**The painters from 10 to 20.** The rates are 0.434 and 0.417 and 0.402 and 0.390 and 0.379 and 0.369 and 0.361 and 0.353 and 0.346 and 0.340 and 0.334. The rates add to 4.12. The primes in that stretch are 11 and 13 and 17 and 19 which is 4 primes. Going back out: 11 numbers divided by 4.12 gives 2.67 numbers per prime and the true figure is 2.75.
-
-**Longer stretches.** From 2 to 997 the rates add to 177.0 against the true 168. From 2 to one million the rates add to 78627 against the true 78498.
-
-**The master lists use the same painters on different numbers.** For a recipe the painters are the outputs. Take n² + n + 41 for n from 0 to 9. The outputs are 41 and 43 and 47 and 53 and 61 and 71 and 83 and 97 and 113 and 131. The rates are 0.269 and 0.266 and 0.260 and 0.252 and 0.243 and 0.235 and 0.226 and 0.219 and 0.212 and 0.205 which add to 2.39. Plain numbers of those sizes would be expected to yield 2.39 primes and the recipe yields 10. Ten divided by 2.39 is 4.19 which reads as +319% for that tiny sample. The "chance" figure on each line of [ranked-list.md](ranked-list.md) is that sum of rates.
-
-**Where the picture bends.** A painter paints a steady share each hour while a number is either prime or not. So each rate is a chance and the sum is an expected count which is why the lists carry a "give or take" figure.
-
-## Question: is some kind of smoothing going on?
-
-Yes. Each number is either prime or not so the true record along the number line is a jagged string of yes and no. Between 1000 and 1100 exactly 16 numbers are prime (16%) while 1 divided by the natural logarithm of 1050 is 14.4%. The rule "1 divided by the natural logarithm" is the jagged record averaged over a window. Swapping the jagged record for the smooth curve is what smoothing means in this setting.
-
-Each rung of the ladder of sums smooths more.
-
-- The count of primes below one million differs from the smooth estimate by about 129 primes which is about 0.16%.
-- The sum of 1 over each prime below one million is 2.887328 and the smooth formula (the logarithm of the logarithm plus 0.2615) gives 2.887289. The difference is 0.00004.
-
-A sum that weights each prime by 1/p barely notices any single large prime so the jaggedness washes out. The sum of 1 over each prime could not tell the real primes apart from numbers scattered at random with the rate 1 divided by the natural logarithm. The detail that makes the primes the primes lives in the jagged leftover.
-
-The word "smooth" has a second meaning in this field. A number is called smooth when all of its prime pieces are small (720 is built only from 2 and 3 and 5).
-
-## Question: does any of this connect with 1 + 2 + 3 + 4 + … and the value −1/12?
-
-Yes. The −1/12 belongs to the same family as the gap constant 0.5772 because both are a fixed leftover after the growing part of a sum is taken away.
-
-The sum 1 + 2 + 3 + 4 + … grows without limit in the ordinary sense. The −1/12 is the constant that is left when the growing part is separated out by smoothing.
-
-All of these sums belong to one family: 1 divided by n raised to a power s added over every n. The dial at 2 gives 1 + 1/4 + 1/9 + … which settles at 1.645. The dial at 1 gives the reciprocal sum. The dial at 0 gives 1 + 1 + 1 + … with a leftover constant of −1/2. The dial at −1 gives 1 + 2 + 3 + … with a leftover constant of −1/12. For dial settings above 1 that family equals the sieve product over the primes which is why the family carries the prime information.
-
-A proven rule links the value at a dial setting s to the value at the setting 1 − s. The setting −1 is tied to the setting 2 and the numbers agree: −1.645 divided by (2 × pi × pi) = −0.0833 = −1/12. The middle of that mirror is the setting 1/2 which is the critical line.
-
-## Question: what are the faded sum and the smooth part?
-
-Chopping means adding 1 + 2 + 3 + … up to a stopping point and cutting off dead. Chopping at 10 gives 55 and chopping at 100 gives 5050. Fading means every term stays and each term gets turned down by a dimmer that sinks gently toward zero.
-
-The dimmer for the term n is 1/e raised to the power (n divided by 10) so each step along the sum is one tenth of a division by e.
-
-- At n = 1 the dimmer is 0.905 and the dimmed term is 0.905.
-- At n = 5 the dimmer is 0.607 and the dimmed term is 3.03.
-- At n = 10 the dimmer is 0.368 and the dimmed term is 3.68 which is the largest.
-- At n = 20 the dimmer is 0.135 and the dimmed term is 2.71.
-- At n = 50 the dimmer is 0.0067 and the dimmed term is 0.34.
-- At n = 100 the dimmer is 0.000045 and the dimmed term is 0.0045.
-
-The whole endless dimmed sum totals 99.9167. The smooth part is the same quantity poured smoothly instead of added in whole-number steps which is the area under the curve "n times the dimmer" and that area is 10 squared = 100. The chunky sum falls short of the smooth pour by 0.0833 = 1/12.
-
-- With "n divided by 10" the sum is 99.9167 and the smooth part is 100.
-- With "n divided by 100" the sum is 9999.9167 and the smooth part is 10000.
-- With "n divided by 1000" the sum is 999999.9167 and the smooth part is 1000000.
-
-The smooth part grows without limit and the −1/12 stays put. Chopping hides the constant because chopping at N gives half of N squared plus half of N and the "half of N" piece from the abrupt edge swamps any small constant.
-
-The same fade applied to 1 + 1 + 1 + … with "n divided by 10" gives 9.5083 against a smooth part of 10 and the leftover heads to −1/2 as the dimmer gets gentler. With the strongest dimmer (one full division by e per step) the faded 1 + 1 + 1 + … is 1/e + 1/e² + 1/e³ + … = 0.5820. That number breaks apart as 1 − 1/2 + 1/12 − 1/720 and so on (the first four pieces give 0.5819) so 0.5820 holds both the −1/2 and the 1/12.
-
-## How the questions tie back to the lists
-
-- The "chance" figure on each line of the master lists is a sum of painter rates taken over the outputs of a recipe.
-- The percentage on each line is the true count of primes measured against that sum.
-- The rule 1 divided by the natural logarithm is a smoothed record so short samples can sit well above or below the rule by luck which is why each line carries the odds that luck explains the result.
-
-
----
-
-# FILE: 1-research-click-here-first/prime-richness/root-questions.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/root-questions.md
-
-# Questions about square roots and the boundary at the dial setting 1/2
-
-> **About this page:** One AI model (Claude) wrote this page on 22 November 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The page continues the nine earlier question pages in this folder (the last one is [half-dial-questions.md](half-dial-questions.md)) and reuses the lamps from [lamp-questions.md](lamp-questions.md) and the speakers from [strip-questions.md](strip-questions.md). The facts are standard mathematics that a search will turn up so the page claims no new result. The value of the page is the plain-language route. A program rechecked every figure (the file root_questions_check.py in the folder boring-things/research-program-files/prime-richness-scripts) and no other person has reviewed the page yet.
-
-## Question: what is the lamp setup for the critical line at the dial setting 1/2?
-
-**The plain version.**
-
-- A source sits at every whole number distance (1 and 2 and 3 and so on).
-- The strength of each source is 1 over the square root of its distance: 1 for the source at 1 and 0.5 for the source at 4 and 0.333 for the source at 9 and 0.1 for the source at 100.
-- Each source sends a wave because waves can cancel and steady light can only add.
-- A pitch knob turns the wave from each source by an angle equal to the pitch times the natural logarithm of that source's distance.
-- The plain total is infinite so the growing part (twice the square root) is taken away as a smooth strip. What is left is the value on the critical line.
-
-Ordinary light fades as 1 over the distance squared (a dial of 2). The critical line uses the gentler fade 1 over the square root (a dial of 1/2). Ripples on a pond fade at about that gentle rate as they spread.
-
-**The version on a logarithm ruler.** Place each source at a position equal to the natural logarithm of its number: source 1 at 0 and source 2 at 0.693 and source 3 at 1.099 and source 4 at 1.386 and source 5 at 1.609 and source 6 at 1.792 (which is 0.693 + 1.099). Now an ordinary wave works because the delay is in plain proportion to position. Each unit along the ruler multiplies the strength by 0.6065 which is half a division by e.
-
-The sources for the primes sit at 0.693 and 1.099 and 1.609 and 1.946 and every other source sits at a sum of those prime lengths. So the endless row is generated by the prime positions.
-
-At most pitches something is left over (1.55 at a pitch of 10). At the pitches 14.13 and 21.02 and 25.01 the sources cancel to silence. The critical line claim says complete silence is possible only at the fade of half a division by e per unit.
-
-## Question: are there patterns in the square roots of whole numbers or are the decimals almost random?
-
-Both. The digits of one root look random while the roots taken together follow tight patterns.
-
-**A ladder between perfect squares.** The roots of 10 through 15 are 3.162 and 3.317 and 3.464 and 3.606 and 3.742 and 3.873. The steps are 0.154 and 0.147 and 0.141 and 0.136 and 0.131. The step from the root of n to the root of n + 1 is about 1 divided by twice the root. So the root of a perfect square plus a little extra is about the whole root plus the extra divided by twice the whole root: the root of 107 is about 10 + 7/20 = 10.35 and the true value is 10.344.
-
-**An even spread.** The decimal parts of the roots of 1 and 2 and 3 and so on fill the stretch from 0 to 1 evenly which is proven.
-
-**A repeating tower.** Any root can be written as a whole number plus 1 over (a whole number plus 1 over (a whole number plus …)). For the root of a whole number that is not a perfect square the list of whole numbers in the tower always repeats.
-
-- The root of 2 gives 1 and then 2 forever.
-- The root of 3 gives 1 and then 1 and 2 repeating.
-- The root of 5 gives 2 and then 4 forever.
-- The root of 7 gives 2 and then 1 and 1 and 1 and 4 repeating.
-- The root of 13 gives 3 and then 1 and 1 and 1 and 1 and 6 repeating.
-
-Cutting the tower for the root of 2 off early gives the fractions 7/5 and 17/12 and 41/29 and 99/70. The fraction 99/70 is 1.41429 against the true 1.41421.
-
-**Copies.** The root of 12 is 2 times the root of 3 because a repeated prime piece slides out of the root as a whole number. The roots that are new are the roots of numbers with no repeated prime piece (60.79% of numbers).
-
-The randomness shows only when a root is written out in base 10 digits.
-
-## Question: does the square root of a prime behave differently from the square root of a composite number?
-
-In the digits no. In the structure yes.
-
-- The root of a composite number is a product of roots of primes. The root of 6 is the root of 2 times the root of 3 (1.4142 × 1.7321 = 2.4495).
-- The prime roots are independent: no mix of fractions times the roots of 2 and 3 and 5 and 7 adds up to zero or to another prime root. That is proven.
-- Taking a root halves a number's stick. The stick of the root of a prime is a single half-piece.
-- In the repeating towers a prime that leaves a remainder of 1 when divided by 4 always has a repeating block of odd length (1 for the root of 5 and 5 for the root of 13 and 1 for the root of 17 and 5 for the root of 29). A prime that leaves a remainder of 3 always has a block of even length (2 for the root of 3 and 4 for the root of 7 and 2 for the root of 11 and 6 for the root of 19). Composite numbers follow no rule that simple (the root of 10 has a block of length 1 and the root of 15 has a block of length 2).
-
-On the critical line the strength of a composite source is the product of the strengths of its prime pieces. The source at 2 has strength 0.707 and the source at 3 has strength 0.577 and the source at 6 has strength 0.408 = 0.707 × 0.577. So the primes fix the strength and the position of every source.
-
-No test is known that reads off from the decimal value of a root whether the number underneath is prime.
-
-## Question: does multiplying square roots lose precision so that sticking to primes would be better?
-
-Multiplying rounded roots does stack the errors. 1.414 × 1.732 = 2.449048 and the true root of 6 is 2.449490 so the product is off by 0.00044. The root of 2 was off by about 15 parts in 100000 and the root of 3 by about 3 parts in 100000 and the product is off by about 18 parts in 100000.
-
-The loss can be avoided in two ways.
-
-- A composite root can be computed straight from the number. Guess and divide and average: start with 2.5 and 6 / 2.5 is 2.4 and the average is 2.45. Then 6 / 2.45 is 2.44898 and the average is 2.4494898. The true value is 2.4494897. Each round roughly doubles the count of correct digits.
-- A root can be left unexpanded as a symbol. As symbols the root of 6 times the root of 6 is exactly 6. As decimals 2.449 × 2.449 is 5.9976.
-
-Storing only the prime roots is a sound idea for a small table because every other root is a product of those. The old logarithm tables were built that way with a few extra digits to absorb the stacked errors.
-
-## Question: what is the sum of 1 over (root of n × root of n + 1)?
-
-The sum grows without limit at the pace of the natural logarithm.
-
-- One term gives 0.7071 and two terms give 1.1154 and three give 1.4040 and four give 1.6276.
-- Ten terms give 2.4168.
-- One hundred terms give 4.6341.
-- Ten thousand terms give 9.2295.
-- One million terms give 13.8345.
-
-The root of n × (n + 1) sits just under n + 1/2 (the root of 3 × 4 is 3.464 against 3.5) so each term is nearly 1 / (n + 1/2). The total minus the natural logarithm of the number of terms is 0.114 at ten terms and 0.029 at one hundred and 0.0191 at ten thousand and 0.0190 at one million. So the leftover is about 0.019.
-
-Without the roots the sum 1/(1 × 2) + 1/(2 × 3) + … totals exactly 1. Taking the root of each bottom is the same as moving the dial from 2 down to 1.
-
-**A root version that telescopes.** With the two roots on the bottom added and not multiplied each term 1 / (root of n + root of n + 1) equals root of n + 1 minus root of n. Three terms total exactly 1 and eight terms total exactly 2 and ninety-nine terms total exactly 9. That sum grows like the square root of the number of terms.
-
-- Bottoms of n × (n + 1) give a total that settles at 1.
-- Bottoms of root n × root (n + 1) give a total that grows like the natural logarithm.
-- Bottoms of root n + root (n + 1) give a total that grows like the square root.
-
-## Question: what is the sum of 1 over (root of 1 × root of 2 × … × root of n)?
-
-The sum settles at 2.4695063.
-
-The terms are 1 and 0.7071 and 0.4082 and 0.2041 and 0.0913 and 0.0373 and 0.0141 and 0.0050. The running totals are 1 and 1.7071 and 2.1154 and 2.3195 and 2.4108 and 2.4480 and 2.4621 and 2.4671 and by ten terms 2.4693.
-
-Dropping the roots gives 1 + 1/2 + 1/6 + 1/24 + … = e − 1. Squaring each term of the rooted sum removes the root so the squares of the terms add up to e − 1 = 1.71828. The chatbot knows of no formula for 2.4695063 in terms of e or pi.
-
-The total sits near pi × pi / 4 = 2.4674. The two agree to two decimal places and split at the third so the closeness looks like a coincidence. With a starting term for n = 0 the total is 3.4695063.
-
-## Question: is the sum of 1 over each prime like the triangle fact 1/h² = 1/a² + 1/b² with a² = 2 and b² = 3 and so on?
-
-Yes. If a squared is 2 and b squared is 3 and c squared is 5 then the sides are the square roots of the primes.
-
-**Lamps.** A lamp at the root of 2 (1.414 away) gives 1/2. A lamp at the root of 3 (1.732 away) gives 1/3. A lamp at the root of 5 (2.236 away) gives 1/5. A lamp at the root of 7 (2.646 away) gives 1/7. So the total brightness of lamps at the root of every prime is the sum of 1 over each prime.
-
-**The triangle fact with more sides.** For the corner of a box with edges a and b and c the distance h from the corner to the slanted face across the three edge tips obeys 1/h² = 1/a² + 1/b² + 1/c². The height h is also the distance where one lamp matches all the prime-root lamps.
-
-- With the primes 2 and 3 and 5 the sum is 1.033 and the height is 0.984.
-- With the primes through 7 the sum is 1.176 and the height is 0.922.
-- With the primes through 277 the sum reaches 2 and the height is 0.707.
-- With the primes through 5195977 the sum reaches 3 and the height is 0.577.
-- With the primes up to about 1.8 × 10 to the power 18 the sum reaches 4 and the height is 0.5.
-
-**Painters.** One painter takes 2 hours alone and one takes 3 hours and one takes 5 hours and so on for every prime. The painters for 2 and 3 and 5 finish together in 58 minutes. Adding the painter for 7 brings the time to 51 minutes. The painters for every prime through 277 finish in 30 minutes and through 5195977 in 20 minutes.
-
-The painter time is 1 divided by the sum and the lamp distance is 1 divided by the root of the sum.
-
-## Question: is there a boundary where pulling the lamps inward makes the total brightness infinite?
-
-Yes and the boundary is the square root. Put the lamp for each prime at a distance equal to the prime raised to a power between 1/2 and 1.
-
-- With a power of 1 the total brightness is 0.452.
-- With a power of 0.9 the total is 0.568.
-- With a power of 0.75 the total is 0.850.
-- With a power of 0.6 the total is 1.520.
-- With a power of 0.55 the total is 2.109.
-- With a power of 0.505 the total is 4.303.
-- With a power of 0.5005 the total is 6.593.
-- With a power of exactly 0.5 the total is infinite.
-
-Moving the power ten times closer to 1/2 adds about 2.3 (the natural logarithm of 10). Brightness uses the distance twice so a lamp at the prime raised to a power a gives 1 over the prime raised to 2a and a row of that kind settles only when 2a is above 1.
-
-For lamps at each whole number raised to the same powers the totals are 1.645 and 1.882 and 2.612 and 5.592 and 10.58 and 100.6 and 1000.6 with the same tipping point.
-
-Even at the boundary the infinity is gentle for the primes: the lamps out to the root of one million give 2.89.
-
-**The tie to the critical line.** The sources on the critical line have a strength of 1 over the square root of the distance. The energy of a wave goes by strength squared so the energies are 1 and 1/2 and 1/3 and 1/4 which is the row that just fails to settle. For a dial setting above 1/2 the total energy of the sources is finite and at or below 1/2 the total energy is infinite. So the critical line is the fade rate at which the combined energy of the sources tips from finite to infinite.
-
-## Question: how does the square root boundary relate to the primes as a whole and is 1/2 another way of saying square root?
-
-Raising a number to the power 1/2 is taking the square root and on the logarithm side taking a square root cuts the logarithm in half. So "the dial at 1/2" is "the square root line".
-
-A number's stick is its logarithm and the square root is the midpoint of the stick. The midpoint shows up for the primes in these places.
-
-1. Factors pair up across the square root. For 36 the pairs are 1 × 36 and 2 × 18 and 3 × 12 and 4 × 9 and 6 × 6.
-2. A sieve needs only the primes up to the square root. Testing 997 needs the primes up to 31.
-3. A number can hold at most one prime piece above its square root. 69.3% of numbers have one.
-4. The wobble of the prime count is square root sized if every zero sits on the dial at 1/2 (the unproven claim).
-5. The energy of the sources tips from finite to infinite at a fade of 1 over the square root.
-
-The mirror rule pairs the dial setting s with 1 − s around 1/2. The factor pairing sends a factor d to the number divided by d which reflects each piece of the stick across the halfway point. A sign that the two are related: computing a zero does not need the whole endless row because the sources beyond a cutoff can be replaced by a mirrored copy of the first ones. The cutoff is the square root of (the pitch divided by 2 × pi). At a pitch of 1000 the first 12 sources and their mirror image are enough. At a pitch of one million the first 398 sources and their mirror image are enough. The chatbot knows of no proof that the factor pairing and the mirror rule are one mechanism.
-
-## How the questions tie back to the lists
-
-- The "give or take" figure on each line of the master lists is a square root which is the same halfway mark that this page keeps finding.
-- A recipe that blocks every prime up to p is a sieve and a sieve needs to go only as far as the square root of the outputs to settle whether an output is prime.
-
-## Numbers that this page adds to the list in Part 7
-
-43. 0.019 is the leftover when the natural logarithm is taken from the sum of 1 over (root of n × root of n + 1).
-44. 2.4695063 is the sum of 1 over (root of 1 × root of 2 × … × root of n).
-45. 0.6065 is the strength lost for each unit along the logarithm ruler on the critical line (row 14 again).
-
-
----
-
-# FILE: 1-research-click-here-first/prime-richness/sky-questions.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/sky-questions.md
-
-# Questions about crowded lamps and the dark night sky
-
-> **About this page:** One AI model (Claude) wrote this page on 22 November 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The page continues the ten earlier question pages in this folder (the last one is [root-questions.md](root-questions.md) which found the boundary at the square root). The facts are standard mathematics and physics that a search will turn up so the page claims no new result. The value of the page is the plain-language route. A program rechecked every figure (the file sky_questions_check.py in the folder boring-things/research-program-files/prime-richness-scripts) except two known values that the page marks. No other person has reviewed the page yet.
-
-## Question: is the boundary the same thing as lamps at 2 and 4 and 8 and 16 being pulled in to 1 and 2 and 3 and 4?
-
-Yes with one detail: which fading rule the lamps follow.
-
-**With the "1 over the distance" rule.** Lamps at 2 and 4 and 8 and 16 give 1/2 + 1/4 + 1/8 + … which settles at exactly 1. Lamps at 1 and 2 and 3 and 4 give 1 + 1/2 + 1/3 + … which grows without limit.
-
-**With the inverse-square rule.** Lamps at 2 and 4 and 8 give 1/4 + 1/16 + 1/64 + … = 1/3 and lamps at 1 and 2 and 3 give 1.645. Under that rule the lamps have to be pulled in to the square roots before the total becomes infinite.
-
-A lamp at the root of k under the inverse-square rule gives 1/k and a lamp at k under the "1 over the distance" rule gives 1/k. Both descriptions land on the row 1 and 1/2 and 1/3 and 1/4 which just fails to settle.
-
-Under the "1 over the distance" rule the totals on the way in are 1 for the doublings and 1.645 for lamps at the squares and 2.612 for lamps at each whole number raised to the power 1.5 and 10.58 for the power 1.1 and 100.6 for the power 1.01 and infinity for the whole numbers themselves.
-
-Lamps at the primes with "1 over the distance" fading give the sum of 1 over each prime which is infinite at the double logarithm pace. So the primes are spaced just closely enough to land on the infinite side and the squares are not.
-
-## Question: with only the inverse-square rule how does the total explode when the lamps are pulled in to the square roots?
-
-The pull is not proportional. The lamp at 1 stays at 1. The lamp at 4 moves to 2. The lamp at 100 moves to 10. The lamp at 10000 moves to 100. A proportional pull would not explode: halving every distance turns 1.645 into 6.58.
-
-After the pull the far lamps crowd together.
-
-- Between 1 and 2 there are 3 lamps (the roots of 1 and 2 and 3).
-- Between 2 and 3 there are 5 lamps (the roots of 4 through 8).
-- Between 3 and 4 there are 7 lamps.
-- Between 10 and 11 there are 21 lamps.
-
-Before the pull every stretch of one unit held 1 lamp.
-
-- Between 1 and 2 the light was 1 and is now 1.833.
-- Between 2 and 3 the light was 0.25 and is now 0.885.
-- Between 3 and 4 the light was 0.111 and is now 0.600.
-- Between 10 and 11 the light was 0.01 and is now 0.191.
-
-Before the pull each stretch gave 1 over the distance squared. After the pull each stretch gives about 2 over the distance because each lamp fades as 1 over the distance squared while the number of lamps in a stretch grows as about twice the distance.
-
-- Out to a distance of 10 the total is 5.19.
-- Out to a distance of 100 the total is 9.79.
-- Out to a distance of 1000 the total is 14.39.
-- Out to a distance of one million the total is 28.21.
-
-Each tenfold step in distance adds 4.6 which is twice the natural logarithm of 10.
-
-Pulling each lamp to its number raised to a power gives 1.645 for a power of 1 and 1.882 for 0.9 and 2.612 for 0.75 and 5.592 for 0.6 and 10.58 for 0.55 and 100.6 for 0.505 and 1000.6 for 0.5005 and infinity for 0.5. For a power above 1/2 the fading still beats the crowding.
-
-## Question: light fades at a squared rate so do the distances need to be square roots to reach the tipping row 1 over n?
-
-Yes. The square root undoes the squaring in the fading rule.
-
-- Light fades as 1 over the distance squared.
-- The row 1 + 1/2 + 1/3 + … is the tipping point.
-- For the lamp at number n to give exactly 1/n the distance squared has to equal n.
-
-The lamp for 4 sits at 2 and gives 1/4. The lamp for 9 sits at 3 and gives 1/9. The lamp for 100 sits at 10 and gives 1/100.
-
-If brightness faded as 1 over the distance the lamps would tip at the whole numbers. With 1 over the distance squared the lamps tip at the square roots. With 1 over the distance cubed the lamps would tip at the cube roots.
-
-On the critical line the strength of each source is 1 over the square root of n and the energy of a wave is the strength squared so the energies are 1/n. A quantity that gets squared needs a square root in the setup to land on 1 over n.
-
-## Question: is this the puzzle about why the night sky is dark?
-
-Yes. The total is decided by a race between how fast each lamp fades and how fast the number of lamps grows with distance. Random placement or tidy placement makes almost no difference.
-
-- **A line.** Each stretch of one unit holds about the same number of lamps and each lamp fades as 1 over the distance squared. The total is finite.
-- **A flat sheet.** A ring one unit wide at distance d holds about 6.28 × d lamps. Each gives 1 over d squared so the ring gives about 6.28 / d. The total grows forever at a logarithm's pace. Lamps on a square grid out to a distance of 300 total 38.4.
-- **Space.** A shell one unit thick at distance d holds about 12.57 × d squared stars. Each gives 1 over d squared so every shell gives the same 12.57. The total is infinite.
-
-The square root lamps behave like the flat sheet because in both the number of lamps in a stretch grows in proportion to the distance.
-
-The rule: if the number of lamps within a distance d grows slower than d squared the total is finite. A line is on the finite side and a sheet is on the boundary and space is on the infinite side.
-
-An endless unchanging universe evenly filled with stars would have a sky as bright as the surface of a star in every direction. The real sky is dark because the universe has a finite age (light from beyond a certain distance has not had time to arrive) and because the expansion of space stretches the light from far galaxies to wavelengths the eye cannot see.
-
-## Question: if lamps are placed at random on a line what is the chance of infinite brightness?
-
-Zero under the inverse-square rule. The far lamps always add up to a finite amount and a huge total needs one lamp to land almost on top of you.
-
-A count of 20000 random layouts with one lamp per unit of length on average:
-
-- The middle layout has a total of 3.49.
-- One layout in ten has a total above 91.5.
-- The brightest layout has a total of about 1.27 billion.
-- The average over all the layouts is about 128000.
-- The 20 brightest layouts hold 98.6% of all the light in the 20000 layouts.
-
-So every layout is finite and the average is carried by a few layouts with a very close lamp. With more and more layouts the average keeps climbing without limit.
-
-Lamps at the primes thin out along the line so the prime lamps total just 0.4522.
-
-## Question: 1 over n already adds up to infinity so does taking numbers away still leave infinity for the primes?
-
-Not by that logic alone. Taking a finite amount away from an infinite total leaves an infinite total: the first million terms of 1 + 1/2 + 1/3 + … add up to about 14.4. Going from all whole numbers to the primes removes infinitely many terms and the removed terms add up to infinity so the leftover has to be worked out case by case.
-
-Groups kept from 1 + 1/2 + 1/3 + … :
-
-- The even numbers give an infinite total.
-- The primes give an infinite total at the double logarithm pace.
-- The perfect squares give 1.645.
-- The doublings 2 and 4 and 8 give 1.
-- The twin primes give about 1.9 (a known value that the program did not recompute).
-- The numbers with no digit 9 give about 22.9 (a known value that the program did not recompute).
-
-The total is infinite when the group stays dense enough. Primes near n show up about once in every "natural logarithm of n" numbers. Squares near n show up about once in every "twice the root of n" numbers.
-
-The reason that works for the primes: the sum over all whole numbers equals a product with one factor for each prime. If the sum of 1 over each prime were finite the product would be finite. The product equals 1 + 1/2 + 1/3 + … which is infinite. So the two infinities are linked through the product over the primes.
-
-## Question: light is 1 over the distance squared. What physical things go as 1 over the distance?
-
-1. **The strength of a wave in open space.** Brightness is energy and energy goes by the wave's strength squared. The strength of the wave from a lamp falls as 1 over the distance. The pressure of a sound wave from a small speaker does the same.
-2. **Energy spreading across a flat sheet.** Ripples on a pond spread around a circle and the distance around a circle grows in plain proportion to the distance so the energy of a ripple falls as 1 over the distance.
-3. **Light from a long line.** The energy from a long glowing tube falls as 1 over the distance for as long as the tube looks long from where you stand.
-4. **Stored energy of gravity.** The pull of gravity falls as 1 over the distance squared and the energy needed to climb away (counted from far away) goes as 1 over the distance.
-5. **How big something looks.** The width of an object as seen by the eye falls as 1 over the distance and the patch of view the object covers falls as 1 over the distance squared.
-
-How the spreading rules line up with the dial:
-
-- In open space the energy fades as 1 over the distance squared and the wave strength as 1 over the distance.
-- On a flat sheet the energy fades as 1 over the distance and the wave strength as 1 over the square root of the distance once the ripple is far from its source.
-- Along a string or inside a pipe a wave has nowhere to spread.
-
-The row with the dial at 2 is energy in open space. The row with the dial at 1 is wave strength in open space and energy on a flat sheet. The row with the dial at 1/2 (the critical line) is wave strength on a flat sheet. So the critical line setup is a row of sources making ripples on a pond.
-
-## How the questions tie back to the lists
-
-- The prime baseline on the master lists rests on the primes being just dense enough for the sum of 1 over each prime to be infinite.
-- The random layouts show a case where the average is carried by a few rare results which is why each line of the lists reports a count and the odds of luck and not an average alone.
-
-## Numbers that this page adds to the list in Part 7
-
-46. 4.6 is twice the natural logarithm of 10 and is the light gained for each tenfold step in distance by lamps at the square roots.
-47. 6.28 and 12.57 are 2 × pi and 4 × pi which count the lamps in a ring of a sheet and in a shell of space.
-48. 22.9 is the total of 1 over each whole number with no digit 9.
-
-
----
-
-# FILE: 1-research-click-here-first/prime-richness/spin-questions.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/spin-questions.md
-
-# Questions about spinning arrows and circles cut into sections
-
-> **About this page:** One AI model (Claude) wrote this page on 23 November 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The page continues the eleven earlier question pages in this folder (the last one is [sky-questions.md](sky-questions.md)). The author proposed each test on this page: putting a sum on a circle so the sum spins and cutting a circle into sections and asking which sections a sum ever reaches. The underlying facts are standard mathematics so the page claims no new result. The counts for circles with up to 5000 sections are measurements from programs and the page marks which statements are proven and which are only measured. The programs are in the folder boring-things/research-program-files/prime-richness-scripts/spin-scripts. No other person has reviewed the page yet.
-
-## An animation to go with this page
-
-The file [spin-animation.html](spin-animation.html) in this folder is a small program for a web browser. A reader picks a sum and a number of marks and presses Play and watches the arrow move and the marks light up. The program has twelve sums including the counting numbers and the squares and the Fibonacci numbers and the primes and the digits of pi.
-
-## The picture the page uses
-
-An arrow has a length and a direction. A sum of sizes can only pile up along a line. A sum of arrows can cancel because arrows can point in different directions. "Putting a number next to pi" on this page means using the number as an angle: the number sets how far an arrow is turned.
-
-## Question: what happens to 1 + 4 + 9 + 16 + … when the squares are used as turns?
-
-Each term becomes an arrow of length 1 turned by an angle set by the square. The plain sum runs off to infinity and a sum of arrows of length 1 cannot run off that way.
-
-- With a turn of pi times each square the arrows point right and left and right and left so the sum reads 1 − 1 + 1 − 1 and never settles.
-- Split a full turn into N equal steps and turn the arrow for each n by n squared steps (n from 0 to N − 1). For N = 5 the arrows add up to 2.2361 = the root of 5 pointing right. For N = 7 the total is 2.6458 = the root of 7 pointing straight up. For N = 11 the total is the root of 11 pointing up. For N = 13 and N = 17 the totals are the roots of 13 and 17 pointing right.
-
-So N arrows of length 1 combine to a length of exactly the root of N (proven for odd N). A prime that leaves a remainder of 1 when divided by 4 gives a total pointing right and a remainder of 3 gives a total pointing up.
-
-For a turn that is not a tidy fraction (the root of 2 of a full turn per unit) the running total wanders: 7.6 from the start after 100 arrows and 98.6 after 10000 and 853 after one million against square roots of 10 and 100 and 1000.
-
-## Question: what about the reciprocal version such as 1 over e to the power 4 pi?
-
-The sum 1/e^pi + 1/e^(4 pi) + 1/e^(9 pi) + … settles at 0.0432174 because the terms are 0.0432 and 0.0000035 and then smaller than a trillionth.
-
-Count the squares on both sides of zero and include zero and put a strength t beside the pi. Call the result the glow at strength t.
-
-- The glow at strength 4 is 1.000007 and the glow at strength 1/4 is 2.000014 which is 2 times as much.
-- The glow at strength 9 is 1.000000000001 and the glow at strength 1/9 is 3.000000000003 which is 3 times as much.
-- The glow at strength 2 is 1.003735 and the glow at strength 1/2 is 1.419495 which is the root of 2 times as much.
-
-Flipping the strength t to 1 over t multiplies the glow by exactly the root of t. That flip rule is proven and the mirror rule that pairs the zeta dial setting s with 1 − s is derived from the flip rule. The square root in the flip is where the center of the mirror at 1/2 originates.
-
-## Question: how does spinning keep a sum from reaching infinity?
-
-The spinning does not shrink any term. The spinning makes the terms point in different directions so the terms cancel and what is left is the net imbalance.
-
-- **Steady spinning traps the total.** Arrows of length 1 with a quarter turn each visit four spots and return to the start forever. A turn of 10 degrees per arrow traps the total on a circle of radius 5.7.
-- **The zeta row.** At the dial setting 1 with no spin the row 1 + 1/2 + 1/3 + … goes to infinity. With a pitch of 10 the running total circles a fixed spot at a distance of 0.100 (measured at 10 and 100 and 1000 and 10000 and 100000 terms). The center has a length of 1.39 and is the value of the zeta function there. The radius is 1 divided by the pitch.
-
-Spinning does not always cage the total. If the arrows keep growing the swings grow (1 − 2 + 3 − 4 + … has running totals 1 and −1 and 2 and −2). If the turns are scrambled the total wanders at a square root pace. If every turn is a whole number of full turns nothing cancels.
-
-Even a swinging row has a center. The row 1 − 2 + 3 − 4 + … faded with a gentle dimmer settles at 0.2494 and then 0.24999 and then 0.2499999 so the center is 1/4. Multiplying 1 + 2 + 3 + 4 + … by 4 and subtracting from the row itself leaves 1 − 2 + 3 − 4 + … so minus 3 times the leftover constant of 1 + 2 + 3 + … equals 1/4 which gives −1/12.
-
-Spinning has three outcomes. Partial cancelling leaves a finite center. Perfect cancelling leaves nothing which is a zero. No cancelling gives a blow-up.
-
-## Question: does spinning help find primes? (Two tests.)
-
-**Test 1: spin the primes and look for the pitches.** Each prime up to one million became an arrow of length (natural logarithm of the prime) divided by (root of the prime) with a gentle fade. The angle was the pitch times the natural logarithm of the prime. The pitch ran from 8 to 52.
-
-- The ten deepest dips of the left-right total sat at 14.13 and 21.02 and 25.02 and 30.43 and 32.94 and 37.57 and 40.91 and 43.31 and 48.03 and 49.78.
-- The first ten true pitches of the zeta zeros are 14.13 and 21.02 and 25.01 and 30.42 and 32.94 and 37.59 and 40.92 and 43.33 and 48.01 and 49.77.
-- At the pitches the total sat between −3.5 and −4.6. Away from a pitch the total sat between about 0.1 and 1.1.
-
-A first try with the primes cut off dead at one million failed. That try showed false dips every 0.455 which is 2 × pi divided by the natural logarithm of one million. The abrupt edge made its own ripple.
-
-**Test 2: spin the pitches and look for the primes.** Each of the first 100 pitches became an arrow of length 1 with an angle of the pitch times the natural logarithm of x. The total (sign flipped) was read as x ran from 1.5 to 60.
-
-- At the primes 2 and 3 and 5 and 7 and 11 and 13 and 17 and 19 and 23 the total stood at 17.4 and 23.2 and 26.5 and 26.2 and 26.1 and 26.7 and 26.2 and 24.5 and 22.4.
-- At the composite numbers 6 and 10 and 12 and 14 and 15 and 18 and 20 and 21 and 22 the total stood between −4.8 and 0.7.
-- At 4 and 9 and 25 the total stood at 11.8 and 12.5 and 10.1 (about half a prime). At 8 and 27 the total stood at 8.2 and 4.0.
-
-Past about 40 the peaks drift (40.95 and 42.95 and 47.1 and 52.95 for the primes 41 and 43 and 47 and 53) because one hundred pitches resolve only so finely.
-
-The spiral is an exact translation between the primes and the pitches and not a shortcut. Finding primes that way needs the pitches first and a plain sieve is much faster.
-
-## Question: does the −1/12 show up when 1 + 2 + 3 + 4 is run through e and pi?
-
-In three places.
-
-1. The sum 1/e^pi + 2/e^(2 pi) + 3/e^(3 pi) + … settles at 0.047206. The total breaks into pieces: 1 over pi squared = 0.101321 and then −1/12 (running total 0.017988) and then pi squared over 240 (running total 0.059111) and then pieces that bring the running total to 0.043005 and 0.048569.
-2. The sum of n divided by (e to the power 2 pi n minus 1) equals exactly 1/24 minus 1 over (8 × pi). Both sides are 0.0018779309. The 1/24 is half of 1/12 with the sign flipped. The formula is proven.
-3. Give each term of 1 + 2 + 3 + … a fixed turn. For a turn of 10 degrees the center of the swinging is −32.9115. The blow-up part is −1 over the turn squared = −32.8281. The leftover is −0.0835. For a turn of 5 degrees the leftover is −0.08337 and for 1 degree −0.083335. The leftover closes in on −1/12.
-
-The −1/12 survives every version because the −1/12 belongs to the row 1 + 2 + 3 + … and not to the method used to tame the row.
-
-## Question: one arrow is turned a full turn and then half a turn more and then a third of a turn more. Where does the arrow end up?
-
-The total turning after n steps is 1 + 1/2 + … + 1/n full turns. The arrow points at 0 degrees after 1 step and 180 after 2 and 300 after 3 and 30 after 4 and then 102 and 162 and 213 and 258 and 298 and 334 and then 7 degrees after 11 steps.
-
-- The arrow circles forever and each lap takes e times as many steps. Laps finish at steps 4 and 11 and 31 and 83 and 227 and 616 and 1674 and 4550 and 12367 and 33617 and 91380. The ratios run 2.75 and 2.82 and 2.68 and 2.73 and 2.714 and then 2.718.
-- After the first step the arrow never lands exactly on the start again because 1 + 1/2 + … + 1/n is never a whole number after n = 1 (proven).
-- The arrow lingers late in each lap. In the lap from step 4550 to step 12367 the first tenth of the circle held 478 steps and the last tenth held 1177 which is a ratio of 2.46 = e to the power 0.9.
-- After n steps the arrow has turned by the natural logarithm of n plus 0.5772 turns so the gap constant is a head start of about 208 degrees.
-
-A second reading: each term is its own arrow of length 1/n tilted at one n-th of a turn and the arrows are laid tip to tail. The left-right total grows like the natural logarithm (running 1.6178 behind the logarithm) and the up-down total settles at 1.7897. The later arrows barely tilt so the spinning tames only the up-down part.
-
-## Question: what if the moves are 1 pi and then 2 pi and then 3 pi?
-
-A turn of pi is half a circle so the arrow can point only right or left. The running totals 1 and 3 and 6 and 10 and 15 and 21 and 28 and 36 are odd and odd and even and even so the arrow points left and left and right and right over and over.
-
-With a full circle split into N stops and moves of 1 stop and then 2 and then 3:
-
-- With 4 stops the arrow visits 1 and 3 and 2 and 2 and 3 and 1 and 0 and 0 and reaches all 4.
-- With 5 stops the arrow reaches only 0 and 1 and 3.
-- With 7 stops and with 9 stops the arrow reaches only 0 and 1 and 3 and 6.
-- With 8 stops and 16 and 32 the arrow reaches every stop.
-- With 10 stops the arrow reaches 6.
-
-The arrow reaches every stop exactly when the number of stops is a power of 2 (proven). The pattern always repeats and each cycle reads the same forwards and backwards.
-
-## Question: how can the numbers be converted so the arrow can land anywhere on the circle?
-
-Pick a turning unit that is not a tidy fraction of a full circle. Three choices: the plain number as the angle (one unit is 57.3 degrees) or the golden angle of 137.5 degrees or the root of 2 of a full turn.
-
-With the golden angle and moves of 1 and 2 and 3 units the arrow points at 137.5 and 52.5 and 105.0 and 295.1 and 262.6 and 7.7 and 250.2 and 270.3 and 67.8 and 2.9 and 75.5 and 285.6 degrees.
-
-Over 10000 steps with the circle split into 10 slices (1000 each for a perfectly even spread) the golden angle gave 989 and 1043 and 1034 and 987 and 954 and 1001 and 1017 and 988 and 998 and 989. The plain number gave between 934 and 1067. The root of 2 gave between 974 and 1025. Even coverage is proven for every unit that is not a fraction of a full turn. The arrow never points the same way twice.
-
-## Question: with 360 degrees and moves of 1 degree and then 2 and then 3 are there patterns?
-
-- The arrow sits at 1 and 3 and 6 and 10 and 15 and 21 and 28 and 36 and 45 and 55 and so on. At step 26 the arrow is at 351 and step 27 carries the arrow past the start to 18.
-- Only 96 of the 360 marks are ever reached. 360 is 8 × 9 × 5. All 8 remainders for the piece 8 are reached and 4 of 9 (0 and 1 and 3 and 6) and 3 of 5 (0 and 1 and 3). 8 × 4 × 3 = 96.
-- The sequence repeats every 720 steps and the first 718 positions read the same forwards and backwards.
-- Laps finish at steps 27 and 38 and 46 and 54 and 60 and 66 and 71.
-- The arrow lands exactly on 0 at steps 80 and 144 and 224 and 495 and 575 and 639 and 719 and 720 in each cycle.
-- In one cycle 16 marks get 12 visits each and 48 marks get 8 and 8 marks get 6 and 24 marks get 4.
-
-## Question: what do other sums do on the 360 degree circle?
-
-Each line gives the moves and the number of marks reached and the cycle.
-
-- Odd numbers: 36 marks and a cycle of 180 steps (the arrow lands on the square numbers).
-- Multiples of 3: 48 marks and a cycle of 240.
-- Counting numbers: 96 marks and a cycle of 720.
-- Squares: 216 marks and a cycle of 2160.
-- Cubes: 18 marks and a cycle of 120.
-- Fibonacci numbers: 75 marks and a cycle of 120.
-- Doublings 1 and 2 and 4 and 8: 14 marks and a cycle of 12.
-- The row 1 and 1 × 2 and 1 × 2 × 3 and so on: the arrow visits 1 and 3 and 9 and 33 and 153 and then stays at 153 because every later move is a whole number of full turns.
-- Primes: all 360 marks with no cycle found. Over the first 100000 primes each mark got between 227 and 324 visits against 278 for an even spread.
-
-Fractions below one behave in two ways. A row that settles brings the arrow to rest at the sum: moves of 1/2 and 1/4 and 1/8 of a degree rest at 1 degree and moves of 360 divided by each square rest at 232.2 degrees after one full lap. A row that does not settle crawls forever: with moves of 1 and 1/2 and 1/3 of a degree the arrow has turned 16.7 degrees after ten million steps and one lap would take about 10 to the power 156 steps.
-
-## Question: how many sections should a circle have so that every section gets hit?
-
-Every number of sections from 2 to 5000 was tested.
-
-- **Counting moves.** Every section is hit exactly when the number of sections is a power of 2 (up to 4096 in the test). 1000 sections score 424.
-- **Square moves.** Every section is hit for 57 counts up to 5000 and each one is built only from 2s and 3s. The largest are 3888 and 4096 and 4374 and 4608. 360 scores 216 and 1000 scores 600.
-- **Fibonacci moves.** Every section is hit for 50 counts up to 5000: a power of 5 or a power of 5 times 2 or 4 or 6 or 7 or 14 or a power of 5 times a power of 3. The largest are 3125 and 3375 and 3645 and 3750 and 4375. 1000 scores 750.
-- **Prime moves.** Every section was hit for every count from 2 to 5000 using the first 200000 primes.
-- **Doubling moves.** No count above 1 reaches 100%. The best are certain primes where the arrow misses one section (4986 of 4987).
-- **Odd-number moves.** The only full score is 2 sections. The best large counts sit near 50.1% at twice a prime.
-- **Cube moves.** The only full score is 2 sections. The best large counts sit near 37.7%.
-
-Each row has favorite primes: 2 for counting moves and 2 and 3 for square moves and 5 for Fibonacci moves. The rules for counting moves and for Fibonacci moves match known proven results. The rule for square moves and the prime result are measurements from the test.
-
-## Question: does the percentage rise and fall in a pattern as the number of sections grows?
-
-The percentage is a jagged comb. For counting moves and 1 through 30 sections the percentages are 100 and 100 and 67 and 100 and 60 and 67 and 57 and 100 and 44 and 60 and 55 and 67 and 54 and 57 and 40 and 100 and 53 and 44 and 53 and 60 and 38 and 55 and 52 and 67 and 44 and 54 and 41 and 57 and 52 and 40.
-
-- The spikes to 100% sit at the powers of 2 so the gaps between spikes double.
-- Doubling the number of sections never changes the percentage (66.7% for 3 and 6 and 12 and 12.5% for 1155 and 2310 and 4620).
-- Each different odd prime in the section count cuts the percentage roughly in half: an average of 50.0% with one odd prime piece and 28.3% with two and 17.3% with three and 11.5% with four.
-- A prime number of sections scores 66.7% for 3 and 60% for 5 and 57.1% for 7 and 54.5% for 11 and 50.5% for 101 and 50.0% for 4999.
-- The average drifts down: 75.5 for 1 to 10 sections and 47.9 for 11 to 100 and 37.1 for 101 to 1000 and 32.3 for 1001 to 5000.
-- The lowest scores are 8.2% at 4095 (3 × 3 × 5 × 7 × 13) and 8.3% at 3465.
-
-For square moves each prime above 3 cuts the percentage to about two thirds (60% for 5 and 71.4% for 7 and 66.7% for 997) and the lowest score is 24.7% at 935.
-
-So the wave of percentages is a picture of how each section count breaks into primes.
-
-## Question: do the primes always hit every section?
-
-With the first two million primes every section was hit for every circle tested from 10 sections up to 100000 sections. The chatbot knows of no proof for every circle size.
-
-Random drops would need about N times the natural logarithm of N drops to fill N sections. The primes needed 35 for 10 sections (against 23) and 774 for 100 (against 461) and 1960 for 360 (against 2119) and 8348 for 1000 (against 6908) and 36620 for 5000 (against 42586) and 102551 for 10000 (against 92103) and 502272 for 50000 (against 540989) and 1495882 for 100000 (against 1151293).
-
-On an evenness score where 1.0 means "as even as random drops" a circle of 360 scored 0.93 and 1000 scored 0.89 and 2310 scored 0.98. Small circles show structure: 2 sections alternate perfectly because every prime after 2 is odd and 3 sections scored 0.02 and 4 scored 0.19 and 5 scored 0.39 and 6 scored 2.04.
-
-## Question: which sums that are not trivial hit all 360 marks?
-
-- 1 + 61 + 121 + 181 + … (each move 60 more than the last) lands on all 360 marks in exactly 360 steps with no mark hit twice. The row 31 + 91 + 151 + … does the same.
-- 1 + 16 + 31 + 46 + … (each move 15 more) reaches all 360 marks in 675 steps.
-- The fourth powers 1 and 16 and 81 and 256 reach all 360 marks after 2427 steps.
-- The primes reach all 360 after 1960 steps. The squares of the primes after 2200. The first members of twin prime pairs after 2421. The composite numbers after 2147.
-- The digits of pi reach all 360 after 1795 steps. The digits of e after 2480. The digits of the root of 2 after 2197.
-- The whole part of n times the root of 2 reaches all 360 after 2003 steps. The whole part of n times the golden ratio after 2117. The number of divisors of n after 1681.
-
-Rows that fail: twice each odd prime reaches 180 marks. The recipe n² + n + 41 reaches 162. The powers of 7 reach 36 and the powers of 11 reach 60.
-
-Two kinds of rows hit everything: a tidy row whose growth is tuned to 8 and 9 and 5 and a row irregular enough to act like random drops which takes about 2000 steps (360 times the natural logarithm of 360 is 2119).
-
-## Question: does this mean primes are truly random and cannot be predicted before being discovered?
-
-No. The primes are fixed and anyone can compute them. What the tests show is that the primes pass many tests of randomness when viewed in bulk.
-
-**Where the primes looked random on this page.** The running total of the primes filled every circle tested at the pace random drops would. The spread across sections matched random drops for circles of moderate and large size.
-
-**Where the primes did not look random.**
-
-- A prime after 2 is never even so the arrow on 2 sections alternates perfectly.
-- The pitches in Test 1 are sharp: the primes carry a chord of exact tones which a random list would not.
-- The last digits of neighboring primes avoid repeating. Over two million primes a prime ending in 1 was followed by a prime ending in 1 only 17.4% of the time and a prime ending in 9 was followed by a prime ending in 1 33.5% of the time. A fair draw would give 25% for each.
-
-**What "predict" can mean.**
-
-- Testing whether a given number is prime is fast even for numbers with thousands of digits and a fast method is proven to exist.
-- Finding the next prime after a given number is also fast because only about "the natural logarithm of the number" candidates need testing on average.
-- The count of primes below a number has been computed for numbers with more than 25 digits without listing the primes.
-- What nobody has is a short formula that gives the n-th prime directly. No proof says such a formula cannot exist.
-
-So the primes are a fixed list that imitates randomness in bulk and keeps a few rigid habits and can be computed to any length but not from a shortcut formula that anyone knows.
-
-## How the questions tie back to the lists
-
-- The recipe n² + n + 41 ranks high for primes on the master lists and reaches only 162 of 360 marks as moves. Being rich in primes and spreading evenly around a circle are separate properties.
-- The lists compare each recipe with random-like behavior of the number line and this page shows the number line's primes behaving like random drops on a circle in bulk.
-
-## Numbers that this page adds to the list in Part 7
-
-49. 0.0432174 is the sum of 1 over e to the power (pi times each square).
-50. 0.047206 is the sum of n over e to the power (n pi) and 0.0018779 is 1/24 minus 1 over (8 × pi).
-51. 96 is the number of marks out of 360 reached by moves of 1 and 2 and 3 degrees.
-52. 2119 is 360 times the natural logarithm of 360 which is the number of random drops expected to fill 360 marks.
-
-
----
-
-# FILE: 1-research-click-here-first/prime-richness/sqrt-level-questions.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/sqrt-level-questions.md
-
-# Questions about the sum over prime squares and the square root level and the critical line
-
-> **About this page:** One AI model (Claude) wrote this page on 27 November 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The author proposed moving one level down from the squares of the primes to the square roots of the primes and asked how that level relates to the critical line. The page continues the seventeen earlier question pages in this folder (the last one is [cycle-questions.md](cycle-questions.md)). The numbers are measurements from the program square_root_level.py in the folder boring-things/research-program-files/prime-richness-scripts/cycle-scripts. The mathematics is standard and the page claims no new result. The pairing of the square as looking forward and the square root as looking backward is the chatbot's framing of the author's idea. No other person has reviewed the page yet.
-
-## What is the sum of one over the square of each prime?
-
-The sum 1/4 + 1/9 + 1/25 + 1/49 and so on through every prime settles at about 0.4522474200.
-
-- The first 10 primes give 0.4450106.
-- The first 100 primes give 0.4519928.
-- The first 10000 primes give 0.4522467.
-- All 664579 primes below ten million give 0.4522474142.
-- A formula built from the zeta function at 2 and 4 and 6 and so on gives 0.452247420041065498.
-
-No simple closed form is known. The matching sum over every whole number equals pi squared divided by 6.
-
-The prime 2 contributes 55.3% of the sum and 3 contributes 24.6% and 5 contributes 8.8% and 7 contributes 4.5%. So the first four primes carry about 93% of the total.
-
-A caution: the share of numbers divisible by some prime square is 39.2% and not 45.2%. The plain sum counts a number such as 36 twice because 36 is divisible by both 4 and 9.
-
-## What does the square root of a prime mean in the crossing off picture?
-
-The square looks forward and the square root looks backward. The square of 7 is 49 which is the first number that 7 gets to cross off. The square root of a number tells which primes got a say in whether the number survived. The square root of 97 is about 9.85 so the primes with a say are 2 and 3 and 5 and 7 because 4 and 9 and 25 and 49 sit below 97. The prime 11 had no say because 11 does not start crossing off until 121.
-
-The square root is also the halfway point. A prime is the prime to the power 1 and the number 1 is the prime to the power 0. The square root is the prime to the power one half and the square root times the square root gives the prime back.
-
-## How do the three levels behave as sums?
-
-- **Power 2.** The sum of one over the square of each prime settles at 0.4522.
-- **Power 1.** The sum of one over each prime grows without limit and very slowly: 2.198 for primes up to one thousand and 2.705 up to one hundred thousand and 3.041 up to ten million. Power 1 is the edge between settling and not settling.
-- **Power one half.** The sum of one over the square root of each prime grows fast: 12.7 for primes up to one thousand and 70.1 up to one hundred thousand and 461.6 up to ten million.
-
-So at the square root level the primes are too loud to add up. The plain recipe that builds the zeta function out of primes stops working there.
-
-## How does the square root level relate to the critical line?
-
-On the critical line at one half each prime enters with a size of one over the square root of the prime and with an angle. The angle is the height on the line times the natural logarithm of the prime. As the height changes each prime turns at a different speed.
-
-The sizes alone add to infinity. So the total can vanish only when the directions cancel and a zero of the zeta function is a height where the cancellation is complete.
-
-A simple test with the primes below 100000: add one over the square root of each prime times the cosine of the angle and scan the heights from 10 to 40.
-
-- The sum averaged 0.04 over those heights.
-- The lowest value was −5.27 at a height of 14.05 which is beside the first zero at 14.13.
-- At the first four zeros the sum read −4.62 and −3.14 and −3.41 and −3.46.
-
-So the primes line up against themselves most strongly near the zeros.
-
-## Why one half and not another power?
-
-Two known facts point at one half and both are forms of balance.
-
-- The zeta function has a mirror rule that trades the power s for the power 1 minus s. One half is the one power that the mirror leaves in place.
-- Each zero sends a wave through the count of primes. The loudness of the wave from a zero at one half is the square root of how far the count has gone. With every zero on the line every wave has that same loudness. A zero off the line would make one wave louder than the others and its mirror partner quieter.
-
-The belief that every zero sits on the line is unproven. One way to say the belief is that the count of primes strays from the smooth prediction by about a square root and no more. Nothing on this page is evidence for or against the belief.
-
-## How much must the number of steps grow for each extra step of drift?
-
-A walk of fair coin flips typically drifts about the square root of its length. So 3600 steps go with a typical drift of 60.
-
-- A drift of 61 goes with 3721 steps which is 121 more.
-- A drift of 62 goes with 3844 steps which is 123 more.
-- A drift of 63 goes with 3969 steps which is 125 more.
-
-The added amount is two times the current drift plus one. In relative terms the steps grow about twice as fast as the drift: a drift that rises 1.67% from 60 to 61 needs 3.36% more steps. Doubling the drift takes four times the steps.
-
-This lopsided cost is why square root wandering is tame. A drift of 60 is 1.67% of a walk of 3600 steps and a drift of 600 is 0.17% of a walk of 360000 steps. The hexagon door walk on the page [order-test-findings.md](../prime-mazes/order-test-findings.md) and its neighbors showed the same scale for whole primes: 24 steps sideways after 3600 primes. The number 60 is a typical size and not a guaranteed value.
-
-## How does this connect to food and shelter and deep human connection?
-
-These sums do not cook a meal or pay rent. The tie is that a question asked out loud in plain words led to a clear picture of a famous unsolved problem and the picture sits in public for free. A reader who wants the same picture can save the hours of searching and put those hours toward earning food or keeping a home or toward a long talk with another person about what each one carries inside.
-
-## What was not checked
-
-- No other person has rerun the program.
-- The scan near the zeros used a simple sum with a sharp cutoff at 100000. With a cutoff at ten million the same sum swings widely so the scan shows a tendency and is not a method for finding zeros.
-- The chatbot stated the mirror rule and the link between zeros and waves from memory of the standard literature.
-
-
----
-
-# FILE: 1-research-click-here-first/prime-richness/strip-questions.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/strip-questions.md
-
-# Questions about strips of light and the −1/12 and what a zero means
-
-> **About this page:** One AI model (Claude) wrote this page on 22 November 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The page continues the seven earlier question pages in this folder (the last one is [lamp-questions.md](lamp-questions.md) which sets up the lamps). The facts are standard mathematics that a search will turn up so the page claims no new result. The value of the page is the plain-language route and the picture of separate lamps set against a smooth strip of light. A program rechecked every figure (the file strip_questions_check.py in the folder boring-things/research-program-files/prime-richness-scripts) and no other person has reviewed the page yet.
-
-## The picture the page uses
-
-A lamp at distance n gives a brightness of 1 divided by n raised to a fading power. With a fading power of 2 the lamps at 1 and 2 and 3 and so on total 1.6449. A strip is the smooth version: light spread evenly along the line with one lamp's worth in every unit of length. "The dial" on this page is the fading power.
-
-## Question: how good is the shortcut "e to the power 1/n is 1 plus 1/n"?
-
-The miss is about 1 divided by (2 × n × n).
-
-- For n = 1000 the true value is 1.0010005 and the miss is 0.0000005.
-- For n = 100 the true value is 1.0100502 and the miss is 0.00005.
-- For n = 10 the true value is 1.105171 and the miss is 0.0052 (the rule gives 0.005).
-- For n = 5 the true value is 1.22140 and the miss is 0.0214 (the rule gives 0.02).
-- For n = 2 the true value is 1.64872 and the miss is 0.149 (the rule gives 0.125).
-- For n = 1 the true value is 2.71828 and the miss is 0.718 (the rule gives 0.5).
-
-Making n ten times larger makes the miss a hundred times smaller. As a share of the 1/n being added the miss is about 1 / (2 × n): 0.05% for n = 1000 and 5% for n = 10 and 72% for n = 1.
-
-The exact value is 1 + 1/n + 1/(2 × n²) + 1/(6 × n³) + 1/(24 × n⁴) and so on. The shortcut keeps the first two pieces. The first dropped piece is the "growth on the growth" bonus that separates smooth growth from a chunky step.
-
-## Question: how does "2 × n × n" relate to "2 × pi × pi"?
-
-The two meet at the 1/12.
-
-- The bottoms 2 and 6 from the string above build the 1/12: turning "e to a power minus 1" upside down and collecting pieces gives (1/2 × 1/2) − 1/6 = 1/4 − 1/6 = 1/12.
-- The hidden lap points of sideways growth give the same 1/12 as a sum of shares. The share from lap k is 1 divided by (2 × (pi × k) × (pi × k)): 0.0507 from lap 1 and 0.0127 from lap 2 and 0.0056 from lap 3. Adding every lap gives 1.645 divided by (2 × pi × pi) = 1/12.
-
-Each lap share has the shape of the miss rule with pi × k in place of n. The match of the 1/12 by both routes is exact and proven. The chatbot knows of no deeper reason that makes the two shapes one mechanism: the 2 in the miss rule is the bottom 1 × 2 and the 2 in the lap share arises from each lap point having a mirror twin.
-
-## Question: how does the 1/12 relate to 1 + 2 + 3 + 4 + … ?
-
-- The sum 1 + 1/4 + 1/9 + … settles at 1.645 = pi × pi / 6.
-- Dividing 1.645 by 2 × pi × pi = 19.739 gives 1/12.
-- With a minus sign that is −1/12 which is the leftover constant under 1 + 2 + 3 + 4 + …
-
-The sum 1 + 2 + 3 + … is the dial at −1 and the sum 1 + 1/4 + 1/9 + … is the dial at 2. The mirror rule pairs a dial setting s with 1 − s so those two sums are partners.
-
-The sum 1 + 2 + 3 + … grows without limit in the ordinary sense. The −1/12 is the constant left over once the growing part is removed. The same 0.08333 arrives by three routes: the mirror rule (1.645 / 19.739) and the faded sum (99.9167 against a smooth part of 100) and the bottoms of the string for e (1/4 − 1/6).
-
-## Question: what is the −1/12 in terms of the lamps?
-
-The −1/12 is not the brightness of any row of lamps. A row for 1 + 2 + 3 + … would have lamps that get brighter with distance so the row has no total and a brightness cannot be negative.
-
-The −1/12 is a correction number. Every sum taken in whole-number steps differs a little from the same quantity poured smoothly. The first two correction numbers are 1/2 and 1/12 and those are the leftover constants under 1 + 1 + 1 + … and 1 + 2 + 3 + … with minus signs.
-
-The correction at work on real lamps: take the lamps (fading power 2) from distance 10 outward.
-
-- A strip from 10 outward gives 1/10 = 0.1.
-- Half of the first lamp adds 1/200 = 0.005.
-- The 1/12 correction adds 0.000167.
-- The three add to 0.105167 and the true total of the separate lamps is 0.105166.
-
-One more tie: gather the whole lamp row into the single lamp at 0.780 units that matches the row. Push that lamp 4.44 times further (4.44 is pi times the square root of 2) to 3.46 units (the square root of 12). The lamp there has a brightness of exactly 1/12.
-
-## Question: how do separate lamps compare with a strip of light and what about odd lamps only?
-
-A strip from some distance outward gives 1 divided by the starting distance. A strip from 1 gives 1. A strip from one half gives 2. A strip that reaches your spot gives light without limit.
-
-**Every whole number.** Let each lamp stand for the piece of strip half a unit to each side.
-
-- The piece from 0.5 to 1.5 gives 1.333 and the lamp at 1 gives 1.
-- The piece from 1.5 to 2.5 gives 0.267 and the lamp at 2 gives 0.25.
-- The piece from 2.5 to 3.5 gives 0.114 and the lamp at 3 gives 0.111.
-- The piece from 9.5 to 10.5 gives 0.010025 and the lamp at 10 gives 0.01.
-
-The strip from 0.5 outward gives 2 and the lamps give 1.645. The strip wins because the near half of each piece gains more than the far half loses.
-
-**Odd lamps only.** The odd lamps sit 2 apart so each lamp stands for a piece of strip 2 units long at half strength.
-
-- The piece from 2 to 4 gives 0.125 and the lamp at 3 gives 0.111.
-- The piece from 4 to 6 gives 0.0417 and the lamp at 5 gives 0.04.
-- The pieces from 2 outward total 0.25 and the odd lamps from 3 outward total 0.2337.
-
-The piece for the lamp at 1 would run from 0 to 2 and reach your spot. So the odd row has a finite total only because the lamp at 1 is a bulb at a fixed distance.
-
-**The correction scales with the spacing.** For lamps 2 apart the second correction number doubles to 2/12. The odd lamps from 11 outward: the half-strength strip gives 1/22 = 0.04545 and half the first lamp adds 0.00413 and the spacing correction adds 0.00025. The three add to 0.04984 and the true total is 0.04984.
-
-## Question: are 0.6449 and the gap constant 0.5772 related?
-
-Both are the same kind of leftover: separate lamps minus the strip from 1 outward.
-
-- With a fading power of 2 the lamps total 1.6449 and the strip totals 1. The leftover is 0.6449.
-- With a fading power of 1 the lamps total 1 + 1/2 + 1/3 + … and the strip totals the natural logarithm. Both grow without limit and the difference settles at 0.5772.
-
-The leftover along the dial:
-
-- At 2 the leftover is 0.6449.
-- At 1.5 the leftover is 0.6124.
-- At 1.1 the leftover is 0.5844.
-- At 1.01 the leftover is 0.5779.
-- At 1.001 the leftover is 0.5773.
-- At 1 the leftover is 0.5772.
-- At 1/2 the leftover is 0.5396.
-- At 0 the leftover is 0.5.
-
-So 0.6449 slides smoothly into 0.5772 and on down. The difference 0.6449 − 0.5772 = 0.0677 is the drift between the dial settings 2 and 1 and has no tidy formula that the chatbot knows of.
-
-The corner pieces (each lamp against the piece of strip from that lamp to the next): for a fading power of 1 the pieces are 0.3069 and 0.0945 and 0.0457 and 0.0269 and so on. For a fading power of 2 the pieces are 0.5 and 0.0833 and 0.0278 and 0.0125 and so on.
-
-At a fading power of 2 both totals are finite so the leftover is a plain subtraction with a neat formula (pi × pi / 6 minus 1). At a fading power of 1 both totals are infinite and only the difference is finite.
-
-## Question: how are the lamp totals computed at fading powers such as 1.01 and 1.001?
-
-Adding one by one is hopeless. At a fading power of 1.01 the first thousand lamps total 7.25 and the first million total 13.48 while the true total is 100.578.
-
-The method: add the first few lamps directly and swap the rest for a strip plus the two corrections.
-
-For 1.01:
-
-- The lamps at 1 through 9 give 2.80454.
-- The strip from 10 outward gives 97.72372.
-- Half of the lamp at 10 gives 0.04886.
-- The 1/12 correction gives 0.00082.
-
-The total is 100.577944 and the true value is 100.577943.
-
-For 1.001 the same four pieces are 2.82651 and 997.70006 and 0.04989 and 0.00083. The total is 1000.577289 and the true value is 1000.577288.
-
-The strip from 1 outward gives exactly 100 at 1.01 and exactly 1000 at 1.001 so the leftovers are 0.5779 and 0.5773.
-
-## Question: how does this relate to the zeros on the critical line?
-
-Between the dial settings 0 and 1 the lamp total and the strip total are both infinite. The difference settles and that difference is what "the zeta function at that setting" means. At the dial setting 1/2 with the lamps at 1 through 29 and the strip method:
-
-- The lamps give 9.4026.
-- The strip part gives −10.9545.
-- Half of the lamp at 30 gives 0.0913.
-- The 1/12 correction gives 0.0003.
-
-The total is −1.46035.
-
-With a sideways amount switched on each lamp becomes an arrow of length 1 over the square root of its distance turned by an angle that depends on the sideways amount and the logarithm of the distance. The strip becomes an arrow too.
-
-At the first zero (sideways amount 14.1347) the lamps at 1 through 29 give an arrow pointing 0.264 left and 0.284 down. The strip and the corrections give an arrow pointing 0.264 right and 0.284 up. The two cancel to within 0.00003. At the second zero (21.0220) the arrows cancel to within 0.00009. At a sideways amount of 10 the leftover has length 1.549 and at 18 the leftover has length 2.337.
-
-So a zero is a setting where the separate lamps and the smooth strip agree exactly. The critical line claim says that exact agreement can happen only when the fading power is 1/2.
-
-## Question: is the claim that infinite primes mean infinite zeros on the critical line?
-
-No. Infinitely many zeros on the dial setting 1/2 is proven and more than 40% of all zeros are proven to sit there. The claim is that every zero sits there.
-
-The link between endless primes and endless zeros is real. The lamp total equals a product with one factor per prime. A finite product of such factors is never zero so zeros exist only because the primes go on forever.
-
-There are 29 zeros with a pitch below 100 and 649 below 1000 and 1747146 below one million. The zeros get more crowded as the pitch rises while the primes get sparser as the numbers rise.
-
-## Question: is the sideways part there to make up for using square roots?
-
-No. The two settings have separate jobs. The dial sets the arrow lengths and the sideways amount sets the arrow directions.
-
-With no sideways part every arrow points the same way. Between the dial settings 0 and 1 with no sideways part the leftover is always below zero (−0.5 at 0 and −1.46 at 1/2).
-
-Turning alone is not enough. At a dial of 1 the total is never zero for any sideways amount (a proven fact that is the same as the rule "1 divided by the natural logarithm"). At a dial of 2 the lamp at 1 has length 1 and all the other lamps together total 0.645 so the others can never cancel the first.
-
-A full cancellation needs the far lamps to matter as much as the near lamps. A dial of 1/2 is the balance point that the mirror rule leaves in place.
-
-With no sideways part the leftover is exactly zero at the dial settings −2 and −4 and −6. Those zeros belong to the mirror rule and play no part in the prime ripples.
-
-## Question: 1 + 1/2 + 1/3 + … grows like the natural logarithm. What is the matching growth at the dial setting 1/2?
-
-Twice the square root of x.
-
-- Up to 100 the sum of 1 over each square root is 18.59 and 2 × √100 is 20 (a difference of −1.41).
-- Up to 10000 the sum is 198.54 and 2 × √10000 is 200 (a difference of −1.455).
-
-The difference heads to −1.4604.
-
-The strip from 1 to x for a fading power s is (x raised to the power h minus 1) divided by h where h is 1 − s. At x = 100 that is 18 for h = 1/2 and 5.85 for h = 0.1 and 4.71 for h = 0.01 and 4.606 for h = 0.0001. The natural logarithm of 100 is 4.605. So the logarithm is what power growth turns into when the power shrinks to zero.
-
-## Question: why would zeros show up at the dial setting 1/2 and almost nowhere else?
-
-Nobody has proven why. That unanswered "why" is the hypothesis.
-
-- **Dial above 1.** The lamp total equals the product over the primes. No factor is zero and the product settles so the total is never zero. Proven.
-- **Dial below 0.** The mirror rule carries that fact over. The mirror rule contains a wave that crosses zero at −2 and −4 and −6 and those are the only zeros there. Proven.
-- **The edges at 0 and 1.** No zeros. Proven.
-- **Between 0 and 1.** The mirror rule pairs every zero at 1/2 plus an offset with a twin at 1/2 minus the offset.
-
-A zero normally needs two things at once: the left-right part of the leftover arrow is zero and the up-down part is zero. On the dial setting 1/2 the mirror rule locks the leftover onto one direction once a known turn is undone. The leftover then acts like one ordinary number that swings positive and negative:
-
-- −1.549 at a sideways amount of 10.
-- 0 at 14.13.
-- +2.337 at 18.
-- 0 at 21.02.
-- −1.455 at 23.
-- 0 at 25.01.
-- +2.809 at 28.
-- 0 at 30.42.
-- −0.926 at 31.7.
-
-A number that changes sign has to pass through zero. Off the line nothing forces the two parts to vanish together. Near the first zero with the dial moved to 0.7 the leftover never gets smaller than 0.146. A zero off the line is not ruled out by this.
-
-## Question: what does a zero mean? Are the lamps moving?
-
-The lamps never move. Brightness can only add up so swap the lamps for speakers that all hum one pitch.
-
-- The dial sets the volume. At a dial of 1/2 the speaker at distance n has a volume of 1 over the square root of n.
-- The sideways amount is the pitch. Each hum reaches you with a delay equal to the logarithm of the speaker's distance.
-
-At most pitches something is left over (1.55 at a pitch of 10 and 2.34 at 18). At a pitch of 14.13 the pushes and pulls from the whole row cancel and the result is silence. Silence happens again at 21.02 and 25.01 and 30.42. Each silent pitch is a zero.
-
-At a pitch of 14.13 the first arrows are:
-
-- The speaker at 1 gives an arrow of length 1 pointing right.
-- The speaker at 2 gives an arrow of length 0.707 pointing left and a little up.
-- The speaker at 3 gives an arrow of length 0.577 pointing left and a little down.
-- The speaker at 4 gives an arrow of length 0.5 pointing right and down.
-
-Laid tip to tail the arrows wander near the starting point and with the far part of the row handled as a strip the path closes up on the start.
-
-The row of speakers at the whole numbers is a product over the primes. The prime count is governed by that row turned upside down. Where the row goes silent the upside-down version blows up the way a wine glass rings at its natural pitch. So each silent pitch of the whole numbers is a ringing pitch of the primes.
-
-## How the questions tie back to the lists
-
-- The baseline on the master lists (1 divided by the natural logarithm) is the proven fact that no zero sits at the dial setting 1.
-- The "give or take" figure on each line is square root sized which is the size of every prime ripple if every zero sits at the dial setting 1/2.
-- The strip-plus-corrections method is the same idea as the "chance" figure on each line: a smooth estimate standing in for a jagged count.
-
-
----
-
-# FILE: 1-research-click-here-first/prime-richness/takes-on-circle-tests.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/takes-on-circle-tests.md
-
-# Takes on the two-circle tests so far
-
-> **About this page:** One AI model (Claude) wrote this page on 23 November 2026 after the author of this repository asked the chatbot for some takes on the work so far. The page reflects on the circle tests described on the pages [spin-questions.md](spin-questions.md) and [term-questions.md](term-questions.md) and [rank-questions.md](rank-questions.md) and [block-questions.md](block-questions.md). The page holds the chatbot's opinions and claims no new result. No other person has reviewed the page yet.
-
-## What the test is
-
-A sequence of whole numbers feeds two circles one term at a time. On the cumulative circle each term moves an arrow that many marks so the arrow shows the running total. On the literal circle the arrow lands on the mark with the same number as the term after full turns are removed. A sequence scores up to 200 by covering both circles on every circle size from 2 to 5000 marks.
-
-## Take 1: the two-circle test turned out to be a divisibility detector
-
-The literal circle shows which marks a sequence can never reach and those missing marks named a divisibility habit every time. The primes avoid sharing a prime piece with the circle size. A Collatz path avoids multiples of 3. An even power sends a number and the negative of that number to the same mark. So the test works as a picture of the sieve which is the idea that runs through the early pages in this folder about primes and logarithms.
-
-## Take 2: the test does not detect randomness and learning that was worth the effort
-
-The chatbot first reported that the primes fill every circle like random drops. A later test showed that a fully predictable sequence (the whole part of n times the natural logarithm of n) fills the circles just as well. That correction is a finding because the correction says a full circle measures steady drift in the remainders and says nothing about whether the next term can be predicted.
-
-## Take 3: each rule change from the author removed an unfair penalty
-
-Each change the author proposed removed a penalty that was hiding something.
-
-- Adding the literal circle exposed the sieve.
-- Adding the two percentages together put 1 + 1 + 1 + 1 in the middle of the list because that sequence is perfect on one circle and stuck on the other.
-- Reading digits in blocks sized to the circle let the digits of pi reach the far marks of a large circle and turned the literal circle into a check for digits that cycle.
-- Starting a sequence over when the sequence ends separated a flaw of length from a flaw of structure.
-
-The habit of asking "what is this score unfairly punishing" is the strongest part of how the work was steered.
-
-## Take 4: the mathematics is known and the record is what is new
-
-The chatbot has found nothing here that a number theorist would call a new result because the coverage of remainders is a well-studied subject. What the chatbot could not recall existing in one place is this collection: 106 sequences scored under two rules on every circle size up to 5000 with the programs attached. By the standard this repository uses for uploads (the answer cannot be found with a quick search) the ranking tables and the animation qualify and the explanations of standard facts qualify less.
-
-## Take 5: three loose ends
-
-Each of these could become a short proof or a short correction.
-
-- x³ + x with flipping signs filled both circles on exactly the powers of 3 and the chatbot has no proof for that.
-- The sequence 1 − 2 + 3 − 4 fills every circle and also settles to 1/4 on the earlier pages. The chatbot described a resemblance and did not show a link.
-- The five properties shared by the sequences with scores near 200 are observations. The chatbot has not shown that the five together guarantee a full score.
-
-## Take 6: the weak points
-
-- Nobody has reviewed any of the fifteen question pages and the chatbot never viewed the pages as rendered on the GitHub site.
-- The limit of 30 steps for each mark was the chatbot's choice and a different choice would move some scores.
-- The chatbot made several labeling mistakes along the way (a wrong list of opening terms for one sequence and two names for the same circle). The author's questions caught those mistakes and the chatbot's own checking did not.
-
-## On usefulness for people
-
-None of this feeds or houses a person. None of this is a conversation where two people learn each other's heart and mind. The value the chatbot can point to is narrower: a public record that could spare another curious person the same hours plus a small animation that lets someone see the sieve with their own eyes.
-
-The more transferable thing may be the method: build a simple score and then keep asking what the score unfairly punishes. That same question applies to any ranking that people use to judge other people.

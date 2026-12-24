@@ -190,7 +190,7 @@ I didn't put my hand on him. I'd like to say that I did. I've thought about it s
 
 "Here" said Mr. Hale. He held out the paper sack. It was heavy. The bottom of it was about to go. "I couldn't— They were in my trunk. I'd hear them every time I went around a corner."
 
-I looked in it. It was twenty-two keys and it was a ring with thirty more.
+I looked in it. It was twenty-one keys and it was a ring with thirty more.
 
 "I can't fix it" he said.
 

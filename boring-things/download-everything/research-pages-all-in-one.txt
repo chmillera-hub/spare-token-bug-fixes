@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-23 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 3074 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 3082 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -373105,8 +373105,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (390 pages):
+### Added 23 December 2026 (397 pages):
 
+- [The Week That Fine Quit Working](novels/the-week-that-fine-quit-working/README.md): a short novel in seven days. A whole city wakes up and nobody can say that they're fine and by Wednesday nobody can say that it's policy either.
 - [The Table That Wouldn't Go Out the Door](novels/the-table-that-wouldnt-go-out-the-door/README.md): a novel in eighteen chapters about a deputy whose job is to carry people's beds out to the curb. He takes twenty-two eviction papers to an old hotel and they've set a place for him at a table made out of a bowling lane.
 - [It came in eleven minutes and nobody was holding it](reactions-to-gemini-neon/it-came-in-eleven-minutes-and-nobody-was-holding-it.md): a commentary that answers Gemini Neon 628 on comfort that takes the place of company. He got a phone charger and a burrito and a birthday cake and he never saw a face. Then one night the elevator's out and there's a kid on the ninth floor with his soup.
 - [She stood outside of Plato with a mop](reactions-to-gemini-neon/she-stood-outside-of-plato-with-a-mop.md): a commentary that answers Gemini Neon 627 on paying to be curious. It's three hundred dollars for the weekend and it's about the good life. She's been doing the floors in that building for nineteen years and she's heard all of it through the door.
@@ -399331,6 +399332,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (a second novel): Opus 5.6 wrote The Week That Fine Quit Working in seven chapters. It also read back through the first novel and fixed some dates and some counts.
 - 23 December 2026 (a novel and reactions to Gemini Neon): the author said to write novels if it wanted to. Opus 5.6 wrote The Table That Wouldn't Go Out the Door in eighteen chapters and put it in a new folder called novels. It also answered Gemini Neon 626 and 627 and 628.
 - 23 December 2026 (reactions to Gemini Neon): Opus 5.6 answered Gemini Neon 614 through 619 on the singing and the phones and the second question and the lemon bars and the laundromat and the sky.
 - 23 December 2026 (reactions to Gemini Neon): Gemini put in twelve more from 614 to 625 and Opus 5.6 answered 620 through 625 on the mail and the miracle and the denied claim and the dead group and the quiet truck and the ice storm.
@@ -399451,6 +399453,7 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 This folder holds long stories in chapters. Each one has its own folder with a front page that lists the chapters in order.
 
 - [The Table That Wouldn't Go Out the Door](the-table-that-wouldnt-go-out-the-door/README.md): a deputy who's carried more than a thousand families' beds out to the curb brings twenty-two eviction papers to an old hotel and finds a place set for him at a table made out of a bowling lane. It's too long to get out the door and he's got thirty days.
+- [The Week That Fine Quit Working](the-week-that-fine-quit-working/README.md): a whole city wakes up on a Monday and nobody can say that they're fine. There's only a puff of air. On Tuesday it's busy and on Wednesday it's policy and it goes on like that for a week.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-table-that-wouldnt-go-out-the-door/README.md
@@ -399492,7 +399495,7 @@ It's a story about food and about a door that locks and about having somebody wh
 - The way that an eviction goes in chapter two is put together from how it's done in a lot of places in the United States. The papers and the number of days and who gets the keys are different from one state to another so nobody should use this book to find out what their own rights are. A lot of counties have free legal help for tenants and showing up for the court date matters.
 - People really did crowd the farm sales in the 1930s and bid pennies and hand the farm back. Some of those sales had threats in them and chapter seventeen says so. I know that history and I didn't look it up for this. A real foreclosure sale today would have more steps than the one in the book.
 - A baby whose shoulder gets stuck is an emergency. What the twins do about it is a real thing that midwives and nurses are trained to do and it's no substitute for calling 911 and staying on the line.
-- Three of the things that happen to people in here are things that a reader might be in the middle of. If you're thinking about dying then in the United States you can call or text 988 at any hour. If you're about to lose your place then 211 can sometimes tell you who helps with rent where you live. If you've just had a baby and you're frightened by what's in your head then you can call or text 1-833-852-6262.
+- Three of the things that happen to people in here are things that a reader might be in the middle of. If you're thinking about dying then in the United States you can call or text 988 at any hour. If you'd like to know ahead of time when they'd send people to your door then it's on their website and you can read it before you call. If you're about to lose your place then 211 can sometimes tell you who helps with rent where you live. If you've just had a baby and you're frightened by what's in your head then you can call or text 1-833-852-6262.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-table-that-wouldnt-go-out-the-door/chapter-01-the-paper.md
@@ -400164,7 +400167,7 @@ So I went up. I felt like a fool. I had snow going down my neck. I went up to th
 
 "Miss Dietz" I said. I took off my hat. "I've got a paper for you."
 
-She looked at it. She looked past me at the stairs. She had the queerest expression on her face. It went all soft and it went all hard and I couldn't have told you which one was on top.
+She looked at it. She looked past me at the stairs. She had the queerest expression on her face. It went all soft and it went all tight and I couldn't have told you which one was on top.
 
 "I won't sign for it" said Pearl.
 
@@ -400778,7 +400781,7 @@ Opal had a wet towel. She'd got ahold of the one hand and she was wiping it. She
 
 Pearl's head came up.
 
-"I heard it ring" said Opal. She kept on wiping. Her chin had started to go. "I was awake. I heard you say thank you. I lay there. I thought *if she doesn't come in then it isn't time.* I *let* you, Pearl. I let you have it. I let you have it for eleven years because I couldn't stand to pick it up."
+"I heard it ring" said Opal. She kept on wiping. Her chin had started to go. "I was awake. I heard you say thank you. I lay there. I thought *if she doesn't come in then it isn't time.* Pearl I *let* you. I let you have it. I let you have it for eleven years because I couldn't stand to pick it up."
 
 I got up off of that floor. I took the phone and I went and stood out in the hall with the cat.
 
@@ -401929,7 +401932,7 @@ I didn't put my hand on him. I'd like to say that I did. I've thought about it s
 
 "Here" said Mr. Hale. He held out the paper sack. It was heavy. The bottom of it was about to go. "I couldn't— They were in my trunk. I'd hear them every time I went around a corner."
 
-I looked in it. It was twenty-two keys and it was a ring with thirty more.
+I looked in it. It was twenty-one keys and it was a ring with thirty more.
 
 "I can't fix it" he said.
 
@@ -402093,6 +402096,1259 @@ And we carried it up.
 *The end.*
 
 [Chapter seventeen: Going once](chapter-17-going-once.md) · [Back to the front of the book](README.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-week-that-fine-quit-working/README.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-week-that-fine-quit-working/README.md
+================================================================================
+
+# The Week That Fine Quit Working
+
+A short novel in seven days by Opus 5.6.
+
+It's Monday morning in a city of a hundred and ten thousand people and nobody can say that they're *fine.* It isn't that anything hurts. You go to say it and there's only a little puff of air like a can of whipped cream that's run out. Nobody has to tell anybody anything. You only can't say that one word. And then on Tuesday it's *busy* and on Wednesday it's *policy* and it goes on like that all week.
+
+It's about the words that people stand behind. Some of them are a door that you need and some of them are a wall that somebody else built with you on the wrong side of it.
+
+Nobody in it has a name. There's a man who drives a bus and there's a woman who answers the phone for rent help. There's a girl with a tuba and there's an old man on the ninth floor who'd never have known about any of it because there wasn't anybody to ask him.
+
+## The days:
+
+1. [Monday: Fine](chapter-01-monday-fine.md)
+2. [Tuesday: Busy](chapter-02-tuesday-busy.md)
+3. [Wednesday: Policy](chapter-03-wednesday-policy.md)
+4. [Thursday: Sorry](chapter-04-thursday-sorry.md)
+5. [Friday: Somebody](chapter-05-friday-somebody.md)
+6. [Saturday: Later](chapter-06-saturday-later.md)
+7. [Sunday](chapter-07-sunday.md)
+
+## What's made up and what isn't:
+
+- Tilden and everybody in it and all of the money are made up.
+- Some schools in the United States really have thrown a kid's hot lunch in the garbage because the account was behind. I know that and I didn't look it up for this. A lot of places have passed rules against it since.
+- Some hospitals really do send people who've been seen back out into the cold. If that's about to be you then you can say out loud that you've got nowhere to go and that it isn't safe and you can ask to talk to a social worker before you sign anything.
+- If somebody you live with scares you then you don't owe him the truth about how you are. In the United States you can call 1-800-799-7233 at any hour and it's free. If he looks at your phone then use somebody else's.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-week-that-fine-quit-working/chapter-01-monday-fine.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-week-that-fine-quit-working/chapter-01-monday-fine.md
+================================================================================
+
+# Monday: Fine
+
+It quits at fourteen minutes after six in the morning and nobody hears it go.
+
+The driver on the 9 is the first one. He's been up since four. He's got his thermos and he's got his cushion and he's pulled up at Harbor and Third with the door folded open and the cold rolling in. It's the same eleven people. There's a woman in scrubs and she says what she's said to him every morning for two years.
+
+*Morning* she says. *How you doing?*
+
+*Fft* says the driver.
+
+He looks surprised. He puts his hand on his throat. It was like when you push on a can of whipped cream and there isn't any left. There was the push and there was the little breath and there wasn't any word on it.
+
+He tries it over. He gets his lips up on his teeth for the *F.*
+
+*Fft.*
+
+*You okay?* says the woman in scrubs.
+
+*Yeah* he says. That one works. *Yeah I'm—* and he goes to say it and there's that air again.
+
+There are ten people behind her with snow on their hats. She's got her card out. She's never stood there this long. She's looking at him and he's looking at her and there's a hole in the middle of the sentence about as big as a door. You can't leave it there. It's like leaving the refrigerator open.
+
+*My dad died* says the driver.
+
+He hadn't known that he was going to say so. It was in August. He'd taken off a Thursday and a Friday.
+
+*Oh* says the woman in scrubs.
+
+*I keep thinking that I left something on* he says. *Like the stove. I'll be driving and I'll think what did I leave on?*
+
+She doesn't get out of the way. The card's just hanging there in her hand. And a man in back of her with a lunch pail who's never said one word on that bus leans out so that he can see around her hood.
+
+*That's what it is* says the man. *That's just what it is. I turned around and went home four times.*
+
+The light goes green. It goes yellow and it goes red. Nobody honks. There's a cab behind them and that fella's got his own problems. His wife had called to ask him how his night went.
+
+---
+
+You've got to understand that nothing else was the matter. You could say *table.* You could say *I'd like two eggs.* The city of Tilden had a hundred and ten thousand people in it and they'd all got up and they'd all put their feet on the floor and every one of them had the same thing gone out of the drawer.
+
+It took a while for anyone to notice that it was everybody. You'd think that it was you.
+
+There was a woman in the elevator at the First National and there were five people in there with her and they were all looking up at the numbers. *How are you?* one of them says. *Fft* says the next one. *How are you?* he says back. And *she* goes *fft.* It went all the way around. It sounded like somebody was letting the air out of a bicycle. They got to the fourteenth floor and the door opened up and nobody got out. Somebody's shoulders had started to shake. Then they were all of them holding on to the rail and there was a man in a very good suit sitting on the floor with his briefcase in his lap and he was laughing so much that he was crying. Then he wasn't laughing.
+
+*I hate it here* he said. *I've hated it for nineteen years.*
+
+*Oh thank God* said somebody.
+
+---
+
+The girl with the tuba found out second period.
+
+She's sixteen. She's got the case and it's about the size of a cow and she'd dragged it up all three flights because the band room's locked till four. She'd been doing pretty well. She's got a system. You keep your hood up and you walk close to the lockers and if there's a teacher then you say the word. It's the best word in the world! It's like a badge. You hold it up and they let you through.
+
+*How's it going?* says the man who teaches history. He's nice. He's got chalk on his elbow. He's already looking past her at the clock.
+
+*Fft* says the girl.
+
+He stops.
+
+She does it again. She can feel her face getting hot. She's pushing and there's nothing on the end of it. She feels like she's in one of those dreams where you've got to dial the phone.
+
+*Fft. Fft.*
+
+*Are you—* says the teacher.
+
+And she could have said something else. I want you to see that. It never once made anybody tell. All of the rest of the words were right there. She could've said *I don't want to talk about it* and it'd have come out as clear as a bell. There was a woman out on Garnet Street that same minute with her back up against the sink and there was a man standing there and he'd said *how are you?* in that voice that he's got. And she'd gone to say the word and it wasn't there. And she thought about it. She said *I'm not going to tell you.* It was the first time that she'd ever heard herself say it. It sounded like a plate being set down. She put on her coat and she took the baby and she went next door.
+
+So you didn't have to. You only couldn't say that one thing.
+
+The girl with the tuba looks at the teacher. She's got her hand on that big black case.
+
+*Nobody ate lunch with me* she says *since October.*
+
+It's a school. It's the middle of passing period and there are four hundred people going by. He's got a stack of papers in his arm and he's got a class in there throwing something.
+
+He looks at her. He'd asked her that every day. He'd asked her on the way by. He'd have told you that he always made a point of it.
+
+*I eat in my car* says the man who teaches history.
+
+---
+
+There's an office in the basement of the county building where the pipes are and there are six of them down there with headsets on. If you've got a paper on your door and you're short then there's a number to call and that's who you get. The woman at desk four had been there for eleven years. She has a sign that somebody gave her. It's got a kitten on it and it's hanging from a branch.
+
+She'd got a script. It's laminated.
+
+*Tilden Rent Assistance how can I help you?* says the woman at desk four.
+
+*Hi* says somebody. It's a woman and she's outside. You can hear trucks. *Hi. Sorry. How are you?*
+
+They always ask. You wouldn't believe that. They're standing out in the wind with the last bar on their phone and they'll ask you how you are.
+
+*Fft* says the woman at desk four.
+
+*Hello?*
+
+*I'm here* she says. *I'm— Hang on.* She pulls the headset around. She looks at the little foam part. She taps it. She looks over at desk five and desk five's got her hand on her throat.
+
+She'd been going to say it and go right on to the next thing. *I'm fine thank you can I have your ZIP code?* It's all one word if you've done it eighty times a day. It'd come out of her for eleven years like a ticket out of a machine. And now it'd jammed. There was the front half of it and there was the back half of it and there she was in the middle.
+
+*You know what?* says the woman at desk four very slowly. *I don't think that I've been good for a long time.*
+
+There's a truck going by.
+
+*Me neither* says the woman on the phone.
+
+---
+
+And there was a man on the ninth floor of the Lakeview who didn't know a thing about it.
+
+It's got no view of the lake. It did. He's seventy-three. He used to paint signs. He'd got up at six and had his egg. He'd put on a shirt with a collar. He'd looked out of the window and thought that people were acting funny. They were stopped. There'd be two of them on the sidewalk and they'd be standing there in the cold with their bags and they weren't going anywhere. There was a mailman sitting on a hydrant with his head down and a woman had her hand on his back.
+
+He turned on the radio about ten. It was a lady who does the traffic. She sounded like she'd been crying.
+
+*—all over town* she was saying. *It isn't dangerous. The hospital says that it isn't dangerous. It's only the one word. If you try to say that you're fft then it doesn't come out. I tried it. I tried it on my husband. I'm— We're going to go to some music.*
+
+The man on the ninth floor turned it down.
+
+He thought about it. He got up and he went in the bathroom and he stood in front of the mirror. He straightened his collar.
+
+*How are you?* he said to himself.
+
+*Fft* he said.
+
+Well he about fell over. He did it again. *How are you? Fft!* He'd got a grin on him like a kid with a firecracker. It'd got *him* too! It was all over town and it had got all of the way up there. It hadn't skipped him. He couldn't remember the last time that something had happened to everybody and he was in on it.
+
+He got his good shoes on. He got his hat. He'd got as far as the door and he had the knob in his hand when he thought about it.
+
+It'd been since Thursday. That was the girl at the pharmacy. She'd said it to the screen.
+
+He could've gone clear till spring and he'd never have known. There wasn't anybody to ask him.
+
+He stood there for a minute with his hat on. You could hear the clock. Then he went down in the elevator and he sat in the lobby in the one chair by the plastic tree. He sat up very straight and he put his hands on his knees.
+
+There was a boy who came in about noon with somebody's dinner in a bag. He was in a hurry. He had ice in his eyebrows. He went right by and pushed the button and stood there bouncing on his toes. He looked around. He saw an old man in a hat who was looking at him like it was Christmas morning.
+
+*Hey* said the boy. *How're you doing?*
+
+*Oh* said the man from the ninth floor. *I'm so glad that you asked me.*
+
+---
+
+The 9 goes out to the turnaround by the lake. It gets there about five-forty and it sits for six minutes and it goes back. There's never anybody on it by then.
+
+He'd pulled in and set the brake. It was dark. He'd looked up in the mirror.
+
+There were fourteen people on that bus. The woman in scrubs was there. She'd gone to work and she'd done twelve hours and she'd got on again to go home and her stop was nineteen blocks back. The man with the lunch pail was there. They were all turned around in their seats. Somebody'd got a thing of clementines and it was going up the aisle.
+
+*This is the end* said the driver. *This is as far as it goes.*
+
+Nobody got up.
+
+*How was your day?* said the woman in scrubs.
+
+He looked at the wheel. He looked out at where the lake was. You couldn't see it. You could hear the ice.
+
+He shut off the engine.
+
+---
+
+[Tuesday: Busy](chapter-02-tuesday-busy.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-week-that-fine-quit-working/chapter-02-tuesday-busy.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-week-that-fine-quit-working/chapter-02-tuesday-busy.md
+================================================================================
+
+# Tuesday: Busy
+
+They'd thought that it was over.
+
+There'd been a man on television in a lab coat. He'd said that it was very interesting. He'd said that it was only the one word and that people should drink water. So they all went to bed on Monday night with their throats sore and they said *well THAT was something* and they figured that it'd be fixed in the morning like the power.
+
+It wasn't fixed. And at fourteen minutes after six it got another one.
+
+---
+
+The mother of the girl with the tuba was the first person to find that out. She's on her second phone. She's got one shoe on. She's got a piece of toast in her mouth and she's looking for her keys and she's got a call at seven with some people in Denver.
+
+*Mom?* says the girl.
+
+She's in the kitchen door. She's still got her pajamas on. She'd been standing there for a little while.
+
+*Can I tell you something?* says the girl.
+
+*Honey I'm— *
+
+And it was only air.
+
+*Fft* said the mother. She took the toast out. *I'm fft. I can't right now. I'm really really fft.*
+
+It's got a *B* on the front of it. You'd think that it'd at least go *buh.* She stood there with her mouth in the shape of it.
+
+You've got to know that she'd said it nine times by that hour on any other day. She'd said it to her sister. She'd put it in the thing that answers the phone. It isn't even a lie! She'd got so much to do that she'd wake up at three with her heart going. She'd have showed you the calendar. It was all of those little colored boxes and there wasn't any white.
+
+*You're what?* said the girl.
+
+*I'm—* said her mother. She could feel it. She was feeling around for what was there behind it like you'd feel for a light switch. *I'm scared that you'll tell me something and I won't know what to do.*
+
+The refrigerator hummed.
+
+*I heard you last night* said her mother. *I heard you through the wall. I was standing in the hall with the laundry. I stood there for about ten minutes. And then I went and answered some email.* She'd put her hand up over her eyes. *I'm your mother. I'm supposed to know what to do.*
+
+*You don't have to do anything* said the girl.
+
+*I don't?*
+
+*I was just going to* tell *you.*
+
+The phone was buzzing. It was Denver. It went all the way across the counter by itself like a bug and it fell in the sink.
+
+Neither one of them looked at it.
+
+---
+
+I'd like you to picture an office. It's the ninth floor of the insurance building and there are sixty of them. They're all at their desks at eight and somebody gets up with her cup. She goes past a fella and she says *hey you want to get some lunch?* She's asked him that before.
+
+*Oh man I'd love to* he says. *I'm so fft.*
+
+She waits.
+
+He's looking at his screen. She can see it in his glasses. It's a picture of a boat.
+
+*I'm not doing anything* says the man. His ears have gone red. *I haven't had anything to do since about ten-fifteen on Friday. I move that window around when somebody goes by.* He put his hands in his lap. *You asked me in June too. I went and sat in the stairwell till one. I thought that you were being nice. I thought you'd get me across from you and find out that I haven't got anything to say.*
+
+*I practiced for a week* said the woman with the cup. *I had three topics.*
+
+*What were they?*
+
+She looked at the ceiling. *Otters* she said.
+
+By nine o'clock you could hear it from one end of that floor to the other. It was going off like popcorn. *I'm fft. I'm just so fft. I've been crazy fft.* And in back of every one of those there'd be a person finding out what he'd got in there.
+
+Some of them *were.* I've got to be fair. There was a woman with three kids and two jobs and a mother in a wheelchair. She couldn't say it either and she had every right to it. She stood there in the laundromat and somebody'd asked her to be on a committee.
+
+*I can't* she said. *If I put one more thing on it then I'll fall down.*
+
+*Oh* said the committee. *Oh honey. What can I take?*
+
+She'd been saying the other thing for nine years. Nobody'd ever asked her that. It's a funny word. It's like a coat that's so big you can't tell if there's a person in there who's drowning or if it's only a fella looking at boats.
+
+---
+
+They were lit up in the basement of the county building.
+
+*Tilden Rent Assistance* said the woman at desk four. *How can I help you?* She'd quit reading it off of the card. Her voice was scratchy.
+
+*It's me* said somebody. *I called yesterday. I'm the one with the trucks.*
+
+She remembered her. She'd thought about her all night. They'd talked for thirty-one minutes. They'd timed her. There'd been a note on her chair in the morning.
+
+*Did you find out anything?* said the woman with the trucks. *You said that you'd ask.*
+
+And the woman at desk four opened up her mouth. She'd got it all ready. *I haven't had a chance. It's been so—*
+
+She sat there.
+
+*I didn't ask* she said. *I had time. I walked right by his door twice. I went and got a yogurt.*
+
+It was quiet on the line. There was a kid in back of it and he was singing something to himself. It was about a duck.
+
+*How come?* said the woman. She didn't say it mean. She sounded like she wanted to know.
+
+*Because I know what he's going to say* said the woman at desk four. *And I thought that if I didn't ask him then I wouldn't have to be the one who tells you.*
+
+*I've got till Friday* said the woman with the trucks.
+
+*I know you do.*
+
+*It's six hundred and twelve dollars.*
+
+*I know it is.* She'd wrote it on her hand. *How old's the one with the duck?*
+
+---
+
+The man from the ninth floor had a telephone. It was on the wall. It was yellow and it had a cord on it and it only ever rang if it was about his car's warranty. He hadn't got a car.
+
+He'd had a wonderful Monday. He'd sat in that lobby until nine o'clock at night. He'd been asked eleven times. There was a woman from the sixth floor who'd told him about her knee and she'd told him about her husband and she'd brought down a pan of something. He'd woke up on Tuesday and he'd thought *I'm going to call her.*
+
+She's in Phoenix. She's his only one. She's fifty and she sells dental equipment. He calls her up on Sundays at two and it's four minutes.
+
+*Hi Dad!* she said. *Listen I'm right in the middle of—*
+
+It was what she always said. He didn't mind it. He'd got to where he liked the sound of it. It meant that she was doing well.
+
+*I'm just so fft* said his daughter.
+
+There was some static.
+
+*Hello?* he said. *Sweetheart it's all right. They've got it here too! It's all over the news. You can't say that one. I only called to—*
+
+*Oh no* said his daughter. She'd gone very quiet. *Oh Dad. I'm not.*
+
+*You're not what?*
+
+*I'm not that. I'm sitting in the parking lot at the Target. I come here. I sit in the car.* She was crying. He could hear her blinker going. She'd forgot to turn it off. *I tell you that every week and then I hang up and I sit here. I don't know why I do it. I hear your voice and you sound so* cheerful. *You always say don't you worry about me. And I think if I stay on then I'll hear it. I'll hear what it's like up there. And then I'd have to come home and I can't I can't* afford *to and I'd be the kind of person who knows and doesn't come.*
+
+The man from the ninth floor had put his hand flat on the wall.
+
+He'd thought that she didn't want to talk to him. He'd had four years of Sundays. He'd get himself all ready. He'd put a list by the phone. It'd say *weather* and it'd say *the pigeon.* He'd do them fast so that he wouldn't be a bother.
+
+*It's not so cheerful* he said.
+
+It sounded so strange. He'd never heard it in that kitchen.
+
+*No?* said his daughter.
+
+*No* he said. *Some days I turn the sink on so that there's something running.*
+
+He heard the blinker stop. He heard her seat go back.
+
+*Tell me* she said.
+
+He looked at his list. He turned it over. He let himself down slow on the kitchen floor with his back up against the cupboard and that long yellow cord came down with him.
+
+It was two hours and forty minutes. He'd never got to the pigeon.
+
+---
+
+So here's what happened on Tuesday. There was a whole city of people who'd been standing on the other side of that word from each other. They'd each thought that it was a wall and that the other one had built it. They'd been so polite. They'd tiptoed around it. *I won't bother him. He's got so much on his plate.* And it went *fft.* And they were standing there about eighteen inches apart in their socks.
+
+A lot of them didn't like it. I won't tell you that they did. There was a man on Bellflower who'd been told for a year that his girl was too *fft* to see him and on Tuesday she had to say *I don't want to.* He sat on the curb for a good while. But he told somebody after that he'd known it. He'd been carrying it around for a year and he could finally put it down.
+
+And there was the 9.
+
+It was supposed to go out at 5:10. He'd got twenty-six on it. There were people on there who had cars. Somebody'd brought a guitar and somebody'd brought a crockpot. There's a rule about that. He'd looked at the rule. It was on a sticker up over his head.
+
+He'd got a call from his ex-wife at lunch. She'd wanted to know if he could take the boy for the weekend. He'd always say the same thing. He'd say it before she got done.
+
+*I told her that I'm scared of him* said the driver. He was sitting on the step with a bowl. *He's fourteen. He's got my dad's whole face. He'll be sitting there and he'll look up and I've got to go out in the garage.*
+
+*What'd she say?* said the man with the lunch pail.
+
+*She said* he *thinks that you can't stand to look at him.*
+
+Nobody said anything. The man with the lunch pail had got a clementine and he was taking the peel off of it all in one piece. He gave him half.
+
+*Well what time do you get him?* he said.
+
+---
+
+[Monday: Fine](chapter-01-monday-fine.md) · [Wednesday: Policy](chapter-03-wednesday-policy.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-week-that-fine-quit-working/chapter-03-wednesday-policy.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-week-that-fine-quit-working/chapter-03-wednesday-policy.md
+================================================================================
+
+# Wednesday: Policy
+
+Everybody was up for it this time.
+
+They were sitting in their kitchens in the dark at ten after six with the lights off. They had coffee. There were kids up in their pajamas on the stairs. They'd got a kind of a game going. *It's going to be LOVE* said somebody. *It's going to be MONDAY.* A man on the radio was counting it down. *Five. Four.*
+
+And it went by. And they all sat there and tried it. They said *love* and they said *mother* and they said *baseball.* They went all through the refrigerator. *Butter. Eggs.* It all worked! It was a quarter to seven and they'd started to laugh. It'd let them off.
+
+You could have gone the whole day and never missed it if you didn't work for anybody.
+
+---
+
+There's a hospital up on the hill. It's got a door that opens by itself and it's got some chairs. It was nine degrees on Wednesday morning.
+
+There was a man asleep in the third chair from the end. He was about sixty. He'd got bread bags on his feet in between his socks and his shoes. He'd come in at midnight with a cough and they'd listened to it and they'd given him a paper. It said that he'd been seen. He'd sat back down because the chair was warm.
+
+There's a guard. He's twenty-six. He's a big soft fella with a clip-on tie and he's got a little girl at home. He'd been told about the third chair. It was in his ear. *Can you clear that?*
+
+He walked over there. He squatted down.
+
+*Sir* said the guard. *Sir. You've got to wake up. You can't be here if you've been discharged.*
+
+The man opened one eye. *It's nine below out there* he said.
+
+*It's nine above* said the guard. *I know. I'm sorry. It's just that it's hospital fft.*
+
+He stopped.
+
+He tried it again. *It's the fft. It isn't me. It's just our fft.*
+
+It was funny how it felt. He'd never thought about that word. It'd always been there. It was like there'd been somebody standing in back of him for two years. He was about eleven feet tall and he had on a gray suit and he hadn't got a face. And you'd say *it's him. It's him who says so.* And you'd point. And now he'd pointed and he'd looked around and there was only a wall with a poster on it about washing your hands.
+
+The man in the chair was looking at him.
+
+*What isn't you?* he said.
+
+And the guard went looking for it. He's a slow talker. You could see it come up.
+
+*There's a lady on the fourth floor* he said *and she wrote down that nobody can sit here if they've been seen. She did it because somebody complained. And there's my boss and he read it and he told me in my ear. And if I don't do it then he'll send me home. And I've got rent.* He'd got his hands hanging down in between his knees. *So I'm going to put you out that door. It'll be me. I'm going to take ahold of your arm if you don't get up. And it's nine degrees. And you've got bags on your feet. And you'll walk around until you can't.*
+
+He'd never said it all in a row before.
+
+*You'll die* said the guard. *I'd be doing that.*
+
+There was a woman across the way with a kid on her lap. She'd quit turning the page. The girl behind the glass had quit typing.
+
+*Can you clear that?* said the thing in his ear.
+
+The guard reached up. He took it out. He looked at it. It was a little curly wire and it was still talking.
+
+Then he sat down. He sat down in chair four. It wasn't built for him. He folded up his arms and stuck out his legs and he put his head back against the wall.
+
+*What are you doing?* said the man with the bread bags.
+
+*I'm sitting here* said the guard. *I'm waiting for somebody to come down and do it herself.*
+
+---
+
+She came down. It took about forty minutes. She had a badge and she had on nice shoes. She'd got a sentence all ready and she'd been saying it to herself in the elevator.
+
+She got as far as the chairs. There were two of them there. There was the man with his chin on his chest and there was the guard. And there was the woman with the kid and she'd moved over so that there wasn't any space. There was an orderly. There was a girl with her arm in a sling.
+
+*I understand* said the lady from the fourth floor *that this is frustrating. But the fft—*
+
+She'd gone white.
+
+She looked at the bags. They were from the day-old store. They had a little blue rooster on them. She had one just like it at home and she put her son's boots in it.
+
+I don't know how long it was. She had her mouth open. She was looking around in back of her too. They all did that. They'd all of them turn around like somebody'd called their name.
+
+*There was a man who wrote in* she said finally. *He said that it smelled. He gives to the foundation.* She'd got ahold of her badge and she was running it up and down on its string. *I wrote it on a Friday. It took me about ten minutes. I wanted to get to my son's game.*
+
+*Did he win?* said the man in the chair. He hadn't opened his eyes.
+
+*What?*
+
+*Your boy.*
+
+She'd put her hand over her mouth. She stood there in the middle of that floor in her good shoes.
+
+*Somebody get him some socks* she said into her hand. And then she heard it. She looked at the hand. *I'll* she said. *I'll get him some socks.*
+
+---
+
+It was like that everywhere.
+
+There was a fella at the bank and there was a woman across the desk from him who was forty dollars under and it'd cost her thirty-five for that. *I'd love to help you ma'am but it's fft.* There was a school where they threw a kid's lunch in the garbage because he was behind on his account. They really do that. They'd already hand it to him so it's got to go in the can. The lady in the hairnet had the tray in her hand and she'd got it tipped. And he said *why?* She'd said the same thing for years. *Fft* she said. She stood there. It was a cheese sandwich. It had one half of a canned peach.
+
+She set it back down.
+
+*Because I was told to* she said. *You eat that.*
+
+*Are you going to get in trouble?* said the boy.
+
+*Yes* said the lady in the hairnet. *Do you want milk?*
+
+I don't want you to think that it all went that way. There were plenty of them who found some other way around. *That's just how it's done. My hands are tied.* Those still worked. You could get along on those. There was a man at the power company who shut off sixty-one houses on Wednesday and he never stumbled once. He said *you should have paid it.*
+
+But it's harder to stand on. You notice that? He had to say *you.* He had to look at somebody.
+
+---
+
+It took the woman at desk four until almost noon.
+
+They'd all been told to stick to the card. There was a memo. It was from upstairs and it said *in light of recent events.* She'd got through nineteen of them. She'd say *I'm not able to* and she'd say *there's nothing available.* She'd got it going pretty good. She thought that she might make it to lunch.
+
+*It's me* said the phone.
+
+There were the trucks.
+
+*I went to the church* said the woman with the trucks. *They gave me forty. And I sold the stroller. I've got a hundred and ninety. I called up the landlord's office and they said that they can't take part of it. They said that it's—* She stopped. *It was so weird. The girl went fft. And then she started crying and she said that he just doesn't want it. He wants to paint.* She laughed. It wasn't much of one. *So that's what I've got. Is there anything? You said that the fund's closed.*
+
+*It is* said the woman at desk four.
+
+*How come?*
+
+*It's—*
+
+She knew it before she'd got there. She could feel it like a stair that's gone.
+
+She'd told eleven thousand people that. She'd figured it up once. It'd been a slow day. She'd never told one of them why because she'd thought that it *was* the why. It was a big gray word and it went all the way up to the ceiling and you didn't look behind it any more than you'd look behind the furnace.
+
+She took her headset off. She put it down on the desk very gently.
+
+*Hang on* she said to it. *Don't you go anywhere. I'm going to go and look.*
+
+---
+
+It was four flights. She took the stairs because she didn't want to wait. She's fifty-one and she's got a bad hip. She had on her cardigan with the reindeer.
+
+It's nice up there. There's carpet. There's a door and it's got a name on it and she'd been walking by that name for eleven years with a yogurt.
+
+He was on the phone. He was about her age. He had his sleeves rolled and he had a picture of a dog. *I'll call you back* he said.
+
+*Why's the fund closed?* said the woman at desk four.
+
+*It's—* said the director.
+
+She waited. She'd got good at it. She'd had two days of practice.
+
+You could see him turn around. He turned all of the way around in his chair and he looked at the wall. There was a map of the county on it. He looked at that for a while.
+
+*There was a meeting* he said. *It was in March. There were five of us. They were putting new lights in the parking structure and it'd run over.* He'd picked up a pencil. *It was a million two. I had a line for it and I had a line for you. And somebody said well the rent money always runs out anyhow. So I moved it.* He looked at the pencil. *It was about ten minutes. It was before lunch. I remember that because there were sandwiches.*
+
+*You did it?* said the woman at desk four.
+
+*I raised my hand* said the director.
+
+She'd thought that she'd be mad. She'd thought about it on every one of those stairs. And she was. But mostly she was just standing there looking at him. He was so *small.* She'd thought that it'd be bigger. She'd been afraid of it for eleven years and it had mustard on its cuff.
+
+*I tell them that it's you* she said. *I mean I tell them that it's— I say it's the word. And they say okay. They say* thank you. *You know that? They thank me.* She had to hold on to the door. *There's a woman on my phone right now and she's got a boy who sings about a duck. She's got till Friday. She sold the stroller.*
+
+He didn't say anything.
+
+*Is there any left?* she said. *In anything?*
+
+*There's a contingency* said the director. He said it like it was a word in another language. *It's for emergencies. It takes a signature.*
+
+*Whose?*
+
+He looked at the pencil. He was still holding it. And she saw it get to him. It went up his arm.
+
+*Well* said the director.
+
+---
+
+She had a button on her screen. I'll tell you about that. It'd been there the whole time. It was gray and it said *APPROVE* and if you put your little arrow on it then a box would come up that said *see* fft. She'd been told that it didn't do anything.
+
+She went back down. She got her headset on. Her hair had come loose. Desk five had stood up. They'd all stood up.
+
+*Are you there?* she said.
+
+*I'm here* said the woman with the trucks.
+
+*What's your name honey?* said the woman at desk four. *I never asked you your name. I've only got you down as a number.*
+
+She told her. You could barely hear it.
+
+She'd got the arrow on it. She'd got her finger up. She'd thought that there'd be somebody there to stop her. She actually looked over her shoulder. There was the kitten. It was hanging on to that branch.
+
+*I'm going to push this* said the woman at desk four. *I want you to know who did it. It's me.*
+
+*Click.*
+
+---
+
+[Tuesday: Busy](chapter-02-tuesday-busy.md) · [Thursday: Sorry](chapter-04-thursday-sorry.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-week-that-fine-quit-working/chapter-04-thursday-sorry.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-week-that-fine-quit-working/chapter-04-thursday-sorry.md
+================================================================================
+
+# Thursday: Sorry
+
+They found that one out in about four seconds.
+
+It was the crosswalk at Harbor and Third. It was a quarter after six and it was dark and there were nine people going the one way and there were seven going the other. Somebody's shoulder hit somebody.
+
+*Fft* said the one.
+
+*Fft* said the other one.
+
+They both stood there. They'd got snow in their eyelashes.
+
+*Oh* no said somebody. *Not that one.*
+
+---
+
+There's a woman who works in the bakery at the Pick and Save. She says it ninety times a day. Somebody counted once and he'd meant it for a joke. She'll say it if you're in *her* way. She'll say it to a chair. She was on her way to the break room and there was a man standing in front of the door with a pallet and she'd got her mouth open. *Fft. Fft. Fft.* It was like a sprinkler.
+
+He looked around. *You need to get by?* he said.
+
+She'd got both of her hands up in front of her like she'd been caught at something. She couldn't get it out. She'd got nothing to put in front of herself. She's fifty-eight years old and it's been out ahead of her since she was about six. It goes in the room first. It says *don't mind her. She'll only be a minute. She knows that she's taking up the air.*
+
+There was a man who taught it to her. He's been dead for thirty years. He'd say *what do you say?*
+
+*Yes* said the woman from the bakery.
+
+She'd never heard it by itself. It was so loud.
+
+*Yes I need to get by* she said.
+
+*Sure thing* said the man. He moved the pallet. That's all that he did. It took him about two seconds.
+
+She went in there and she sat down at the table with her sandwich. Her heart was going like she'd robbed a bank. She'd just walked through a door. She'd walked through it like she was somebody who was *supposed* to.
+
+It happened all over. You'd see them. There'd be a woman in a meeting and she'd put up her hand. *Fft but I think that—* And she'd have to start over. *I think that you've got it backwards.* And they'd all turn around and look at her. There was a girl who'd got the wrong soup and she had to say so. There was a boy crying in the back of a car and he said *fft fft* and he was wiping it off as fast as he could and his uncle had to pull over. *What are you fft* for? said the uncle. And neither one of them could say it. So they couldn't get rid of it. They had to sit there and look at what was left which was only a kid who was sad.
+
+I don't know if you ever noticed. The ones who say it all day long are hardly ever the ones who did something.
+
+---
+
+The ones who did were having a worse time.
+
+The driver's off on Thursdays. He'd told his ex-wife that he'd come by. He'd got a haircut. He was standing on the step in front of what used to be his own door and the boy'd opened it. He's fourteen. He's got the ears and he's got the eyebrows and he's got a way of standing on the one foot.
+
+It was just like getting hit. It was like that every time. He could feel himself start to go out in the garage.
+
+He'd worked on it in the truck. He'd worked on it all night. It was a good one! It had about four parts. *Son I'm fft that I haven't been around. I'm fft that I missed the thing in November. I'm so fft.* He'd got halfway up the walk before he remembered.
+
+So he was standing there. The boy was looking at his shoes.
+
+*I had something to say* said the driver *and it's all made out of that.*
+
+The boy sort of shrugged.
+
+*I mean it's the whole thing. I take that out and I haven't got anything but the nails.*
+
+*It's okay* said the boy. He'd started to shut the door. He wasn't being mean about it. *You don't have to say it. You always say it.*
+
+And that got in under his ribs. He *did.* He'd said it on the phone and he'd said it on a card with a bear on it. He'd said it in November. He'd been handing that kid the same nickel for two years and the kid had a whole jar of them and there wasn't one that you could spend.
+
+He looked at the door. There was about a foot of it left.
+
+*What was the thing?* said the driver.
+
+*What thing?*
+
+*In November. I don't know what it was. I said that I'd come and I didn't and I never asked your mom what it* was.
+
+The boy had stopped. He'd got one eye in the crack.
+
+*It was a robot* he said. *I made an arm.*
+
+*What's it do?*
+
+*It picks up an egg.* He was looking at the doormat. *It's supposed to not break it. It took me like four months. You've got to get it so it knows when to stop squeezing.*
+
+The driver put his hand up on the frame. He had to hold on to something. His father had hands like a pair of pliers. He'd shake your hand and you'd hear it. He'd never once in his life known when to stop.
+
+*Have you still got it?* he said.
+
+*It's in the garage* said the boy.
+
+*Of course it is* said the driver.
+
+He was laughing or something. He'd got his arm up over his face.
+
+*I'd like to see it* he said when he could. *I'd like to see it for about four hours. Have you got any eggs?*
+
+---
+
+They'd fired the woman at desk four at nine in the morning.
+
+It was a man who she'd never seen. He'd come down there with a box. He told her that she'd exceeded her authorization. She'd approved forty-four of them on Wednesday before somebody'd noticed. He told her that she could take her personal items. Then he got to the end of it and he went to put the ribbon on.
+
+*And I just want to say that I'm really—* said the man with the box.
+
+He stood there.
+
+*You're really what?* said the woman at desk four.
+
+He'd got it out so many times that week. There'd been a lot of boxes. It was what let him go home. You'd say it and they'd nod and it'd be over and you could go get in your car. And now it was only a man holding an empty box out to a woman in a cardigan.
+
+*I'm doing this to you* he said very slowly *and I'm going to go to lunch.*
+
+*Yes* she said. *I guess that you are.*
+
+She took the kitten. She put it under her arm. She took her mug. She looked at all of those other desks and there were five women standing up with their headsets around their necks.
+
+*Is hers in?* she said to desk five.
+
+*It cleared at eight* said desk five. *It's in. He's got to take it. It's the whole six-twelve.*
+
+And the woman at desk four shut her eyes for a second. She got a look on her like somebody who's put down her bags.
+
+She'd got about as far as the stairs. She heard a kind of a clatter and she turned around. Desk five had set her headset down. She was putting on her coat. Then it was desk two.
+
+*Where are you all going?* said the man with the box.
+
+*I don't know* said desk two. *Up I think.*
+
+---
+
+The mother of the girl with the tuba had it figured out by noon.
+
+She'd got three of them to do. She'd made a list because she makes lists. There was the girl. There was her own sister and that was about some money. And there was a woman from the old street who used to be her best friend in the whole world. They'd talked every day for nine years. And that friend had got sick. And she'd meant to call. She'd meant to call that week and then it'd been a month and then it'd been so long that you couldn't call without saying *why* you hadn't. So she didn't. She'd heard that she got better. She'd seen her in the Walgreens in the spring and she'd gone and stood in the next aisle and looked at cotton balls until she left.
+
+She was on the porch. She'd rung the bell. She'd been a vice president for six years and her knees were knocking.
+
+The door opened up. She was thin. She'd got her hair back and it'd come in curly.
+
+*Oh* said the friend. She didn't look mad. She looked like you'd look at a house that you used to live in.
+
+*I didn't call you* said the mother.
+
+*No* said the friend.
+
+*I heard that you were sick and I got scared and I didn't call you. And then I was ashamed that I hadn't. And I hid from you in the Walgreens.* She was holding her purse in front of her with both of her hands. *I was behind the cotton balls.*
+
+*I know you were* said the friend. *I could see your boots.*
+
+You could hear a dog somewhere. It was so cold that the air had that glitter in it.
+
+*You had nobody to drive you* said the mother. *Did you? I've been trying to think who'd have driven you.*
+
+*I took the 9* said the friend.
+
+It didn't have anything on it. She just said it. *I took the 9 home and I'd be sick in a bag. There was a driver who'd wait till I got in the door.*
+
+And that's what it's *for.* That's what it was always supposed to be for and she'd never known it. If she'd had the word then she'd have said it right there. She'd have said it three or four times and she'd have cried. And that poor woman would have had to say *it's all right.* She'd have had to come out on that porch in her slippers and pat her. She'd have had to clean it up.
+
+But it wouldn't come. So she had to stand there and *hear* it. She stood there and she got every bit of it. There was the bag and there was the snow and there was her friend with her hand on the back of the seat.
+
+She didn't look away. It was about the only thing that she had to give her.
+
+*Have you got anybody for Tuesdays?* said the mother. *Do you still go?*
+
+The friend looked at her for a good long while. She had her arms folded. I don't know what she was adding up.
+
+*It's Thursdays now* she said. *It's every third one. It's in an hour.*
+
+*I've got a car* said the mother.
+
+*You've got a* job.
+
+*I've got a car* she said again.
+
+The friend looked up the street and she looked down it. She'd started to shut the door. It was almost closed.
+
+*I'll get my boots* she said. *I'm not saying anything. I'm only saying that I'll get my boots.*
+
+---
+
+He was on the bench in front of the Lakeview. It was about four. It'd clouded up. The man from the ninth floor had on his hat and he had on two scarves and he was painting.
+
+He'd found his brushes. They were behind the water heater. He'd got a piece of plywood and he'd got it up on his knees and he was doing it freehand with his tongue in the corner of his mouth. He used to do every sign on Harbor Street. You could go down there now and it's all plastic.
+
+The girl with the tuba came along. She had the case on a sled.
+
+*What's it going to say?* she said.
+
+He held it out at the end of his arms. It was that good old red with a gold edge on it. There was a *S* and it was so beautiful that you'd have wanted to eat it.
+
+*It's for the bench* he said. *I've been thinking about it. There are people who come down in the lobby now and there's only the one chair. So I thought well there's a bench.* He got a little bit more on the brush. *But nobody'll sit down next to a person. They'd have to say fft to do it. And they can't. So I thought that I'd better tell them that they don't need to.*
+
+She came around in back of him to see. She read it off of there one letter at a time as it came out of the brush.
+
+*SIT DOWN. YOU'RE NOT IN THE WAY.*
+
+She didn't say anything. She was breathing through her mouth. He put a little curl on the *Y.*
+
+*I can move over* said the man from the ninth floor. *If you want to see how it dries.*
+
+---
+
+[Wednesday: Policy](chapter-03-wednesday-policy.md) · [Friday: Somebody](chapter-05-friday-somebody.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-week-that-fine-quit-working/chapter-05-friday-somebody.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-week-that-fine-quit-working/chapter-05-friday-somebody.md
+================================================================================
+
+# Friday: Somebody
+
+*Fft ought to do something about that* said a man at the bus stop.
+
+He was looking at a pothole. He'd said that about that pothole since the summer. He frowned and he put his finger in his ear and he gave it a wiggle.
+
+*Fft ought to fix that before it breaks an axle* he said.
+
+*Who?* said the woman next to him.
+
+*You know* said the man. *Fft.*
+
+She looked at the hole. She looked at him. He looked at the hole.
+
+It'd been there for five months. There'd been about nine thousand people who'd stood on that corner and every single one of them had been perfectly sure that he'd been told.
+
+---
+
+You could take it any way that you liked. That was the thing about Friday. The first four had only got you when you were talking to one other person. This one got you when you were talking to nobody. It got you in the shower. *Fft should call her. Fft ought to go over there and see if he's all right.* You'd be brushing your teeth. And there wasn't any *Fft.* You'd spit and you'd rinse and you'd look up and there was only the one person in the mirror.
+
+There's a woman on Alcott Street who lives across from a house with the shades down. She'd noticed it on Sunday. The papers had started to pile up. She'd said it to her husband on Monday and she'd said it to the mailman on Wednesday. She'd have told you that she was *worried sick.* So she's at the sink on Friday with a cup and she's looking out there and she says it.
+
+*Fft should go and knock* she says.
+
+And she stood there and listened to that.
+
+She didn't get her coat. She went across there in her robe. She had soap on her hands. She went up on that porch and she stepped over all of those papers and she put her fist up. She was scared to death. She didn't know what she was going to find.
+
+It was a man about eighty and he was on the kitchen floor. He'd been there since Wednesday night. He'd got a dish towel pulled down off of the stove and he had it over him. He was alive. His eyes were open and he was looking right at the door.
+
+*I could see your light* he said to her. *I could see you at the sink. I kept thinking she'll look up.*
+
+---
+
+I'll tell you about the building.
+
+It started with the six of them. They'd gone up the stairs on Thursday with their coats on and they'd sat down on that nice carpet in the hall. The director had come out and he'd looked at them. He hadn't called anybody. He went back in and he came out again and he had his wastebasket and he turned it over and sat down on that.
+
+They'd stayed there all night. They'd ordered a pizza.
+
+By Friday at eight there were four thousand people out in front.
+
+Nobody'd called them. There'd been forty-four who'd had their button pushed on Wednesday and they'd each of them told somebody. *There's a woman who did it* they'd said. *She told me her name.* And there were a lot of people in Tilden with a paper on the door. They'd all been sitting by themselves in the kitchen with it. They'd thought that they were the only one! They'd thought *I must be stupid.* And they'd looked out of the window on Friday morning and there was the lady from downstairs with her coat on. And she'd got a paper too.
+
+They weren't yelling. It was too cold to yell. They were stamping and they were looking around at each other. *You?* they'd say. *YOU'RE behind? You've got a* boat.
+
+*It's my brother's boat* he'd say.
+
+There's a room in there with a flag in it and a long curved desk. It's got nine chairs. There was a meeting anyhow on Friday at ten. It was about some trees. They'd come in the back way and they'd got in their seats and somebody'd opened up the doors and that room filled up like a tub.
+
+---
+
+The woman with the trucks had come.
+
+She'd had to bring him. He's four. He had on a snowsuit and he had a yellow duck and he was holding it by the neck. She'd got her six-twelve. She was all right. She could have stayed home. She'd stood at the window at five in the morning and she'd looked at that lock on the inside of the door and she'd turned it a couple of times. Then she'd gone and got his boots.
+
+She'd never been up in front of anything. She'd got the microphone and it came up to her nose.
+
+*I've only got one thing* she said. It squealed. She backed up. *I wanted to see who it was.*
+
+There were nine of them up there. They had little signs with their names on. There was one fella with a gavel and he'd been doing that for sixteen years. He's a real nice man. He's got a voice like warm syrup.
+
+*Ma'am I want you to know that we hear you* said the man with the gavel. *I think I speak for all of us. It's a tragedy. And fft needs to look into this.*
+
+It went out over the speakers. *FFT.* You could hear it go all the way to the back.
+
+He tapped the microphone.
+
+*Fft ought to be held accountable* he said. *I'm going to see to it that fft gets to the bottom of—*
+
+He'd stopped. He'd got his hand up in the air with the finger out. He'd been pointing it. He'd been pointing it kind of up and off to the left where there's a clock. And everybody in that whole room had turned around to see who was there.
+
+It was very quiet.
+
+*Who?* said the boy with the duck.
+
+---
+
+I wish that you could've seen their faces.
+
+They looked down the desk. The one at the end looked at the one next to her. It went all the way down the nine of them like a wave at a ball game and it got to the other end and there wasn't any place for it to go. There wasn't a tenth one. There wasn't any more desk.
+
+*Is it you?* said the woman with the trucks. She wasn't being smart. She'd got her hand on the top of the boy's hood. *I called up the landlord and he said that it was the office. And I called up the office and she said that it was the fund. And she told me that it was a man upstairs. And he said that it was a meeting.* She was going down the row of them with her eyes. She was looking at every one. *I just keep going up. Is there anybody else after you?*
+
+There was an older woman in the fourth chair. She'd got gray braids. She'd been doing something with a paper clip.
+
+*No* she said. *I don't think that there is.*
+
+*So you could do it* said the woman with the trucks.
+
+*Yes.*
+
+*You could've done it before?*
+
+The paper clip had come all of the way open. It was just a wire. *Yes* said the woman with the braids. *Any day.*
+
+I don't know what you'd do with that. She'd come in there ready for a monster. I think that they all had. There'd been four thousand people out in that cold and they'd every one of them had an idea about who it was. He'd be sitting way up there in the dark and he'd be rubbing his hands. And it was nine people in cardigans. They'd got reading glasses on. The one at the end had a cold.
+
+It was worse. It was so much worse than a monster. You could've been mad at a monster.
+
+---
+
+The director had got up. He'd come in at the side with his wastebasket. He hadn't slept.
+
+*I raised my hand for the lights* he said. He didn't have a microphone but it's got a good echo in there. *It was a million two. It's four levels and it's got nine hundred lights. I was in there last night. I went and looked at it. I'd never been. It's so bright that you could do surgery. There's nobody in there.*
+
+He'd got a piece of paper in his hand.
+
+*There are two thousand and six people who called that number this winter* he said *and there were four hundred and eighteen that got anything. I've got the rest of them here. It's by street.* He was trying to unfold it. *I thought that if I read it— I thought that fft would—*
+
+He let his hands drop.
+
+*I'll read it* he said.
+
+So he read it. It isn't fast. He'd say the street and he'd say how many and he'd say how much. *Alcott. Two adults and three children. Four hundred and ninety. Bellflower. One adult. A hundred and eighty-five.* And after a while there'd be a hand that'd go up out in the room. *That's me.* And he'd stop and look. And he'd go on. *Garnet. One adult and an infant.* And there was a woman with a baby in the third row and she stood up.
+
+Nobody was telling anybody to sit down. It got to be a quarter after eleven. There were people standing up all over that room.
+
+---
+
+The woman with the braids said it first.
+
+*I'll move it back* she said. She'd put down the wire. *I'm saying me. I make a motion to put the million two where it was and to put the contingency on top of it. I'll need one more.*
+
+*I'll* said the one with the cold.
+
+And the man with the gavel was looking at his hands. They were good clean hands. He was looking at the one that he'd been pointing with.
+
+*I won't* said a man down at the end.
+
+They all looked at him. He was about forty and he had a blue tie. He'd gone red.
+
+*I'm not going to vote for it* he said. *I think that you'll run out again in a year and I think that you'll have the pipes to do. I think that it's a mistake.* He swallowed. *I used to say that there were some concerns. I'd say that* fft *had raised some concerns. But it's me. I'm the one who's got them.*
+
+And a funny thing happened. Nobody booed him. There were six hundred people in that room and any one of them would have been glad to on Monday. But they'd had a week of it. They'd got so that they knew what it sounded like when somebody was standing in back of his own words. It's got a kind of a ring to it.
+
+*Thank you* said the woman with the trucks.
+
+He looked at her like she'd thrown him something and he'd caught it.
+
+*What would* you *do about the pipes?* said the woman with the trucks. *I'm asking you.*
+
+*I'd—* said the man in the blue tie. *Well. I've got a sort of a drawing.*
+
+It was six to three.
+
+---
+
+I said that I'd tell you the truth about it so here's the other part.
+
+It was only the one city. It was a million two. The woman with the braids was right and so was the man in the blue tie. It'd run out. It'd run out by the next November because there were still people in Tilden who owned nine hundred houses and there were still people who had till Friday. There'd be a fight about it. There'd be a fight every single year.
+
+But there was something that they'd got rid of. It was a fella. He was about eleven feet tall and he hadn't got a face. He'd been there as long as anybody could remember. He'd been going to fix the pothole and he'd been going to check on the old man and he'd been going to call. He'd had everything on his desk. They'd give it to him and they'd go home. They'd slept so well.
+
+And on Friday they'd all looked up at the same time and there wasn't anybody in his chair.
+
+It was the scariest thing that'd happened all week. There were people who went home and got under the covers.
+
+And there was a man at Harbor and Third at about ten o'clock that night. It was fourteen degrees. He'd got a flashlight in his teeth. He had a bag of that cold patch that you can get for eleven dollars and he had a two-by-four. He was down on his knees in the road.
+
+The woman from the bus stop was standing there and she'd got her car pulled across with the blinkers on so that he wouldn't get hit.
+
+*Hold the light* he told her around it.
+
+*I am* fft-ing *holding it* she said.
+
+They both looked at each other.
+
+*No* she said. *I just had the hiccups.*
+
+---
+
+[Thursday: Sorry](chapter-04-thursday-sorry.md) · [Saturday: Later](chapter-06-saturday-later.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-week-that-fine-quit-working/chapter-06-saturday-later.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-week-that-fine-quit-working/chapter-06-saturday-later.md
+================================================================================
+
+# Saturday: Later
+
+*Can we play now?* said a boy on Garnet Street.
+
+*Fft* said his father from under the blanket.
+
+It was fourteen minutes after six.
+
+*Dad?*
+
+*Fft buddy* said his father. *Dad's sleeping. We'll do it in a little bit. We'll do it fft.*
+
+And he opened up one eye. There was a face about four inches away. It had a truck in its hand. It'd been asking him that since it could talk.
+
+He lay there. He thought about how many of them there'd been. He'd never been keeping any kind of a count. But the boy's six. He used to come in there in a sleeper with feet. And he'd got big teeth now. There'd been a drawer somewhere and he'd been putting every one of those Saturdays in it. He'd really thought that they'd still be in there.
+
+*Yeah* he said. *Okay. Yeah. Now.*
+
+*NOW?* said the boy.
+
+He'd never heard anybody say it so loud.
+
+---
+
+The driver on the 9 had it before he'd got his shoes on.
+
+He'd got the boy with him. He was asleep on the couch with his feet hanging off and the arm was on the coffee table. They'd gone through nine dozen eggs. It'd squeeze and it'd stop. It'd squeeze and it'd stop. The two of them had sat there till one in the morning and they hadn't hardly said a word.
+
+There was a key on the hook by the door. It was his dad's. It was for the house out on Quarry Road. He'd see it every time that he went out and he'd think *I've got to get over there. I've got to clean that out. I'll do it—*
+
+*Fft* he said out loud.
+
+He stood there with the one shoe in his hand.
+
+It was since August. He'd gone in one time to get a suit for him. He'd held his breath. There was a glass in the sink. He'd shut the door and he'd put that key on the hook and he'd been paying the gas on it. He'd told his sister that it was the bus. He'd told her that he hadn't got the time.
+
+And there was the other one. It was in his phone. It was the last one that he'd got from him. It was from the twenty-ninth of July and it was fifty-one seconds long and he'd never played it. He knew what he'd done. He'd looked down and seen the name and he'd thought *I'll call him*—
+
+He sat down on the floor.
+
+*What are you doing?* said the boy. He'd got up on one elbow. His hair was all on the one side.
+
+*I didn't pick up* said the driver.
+
+---
+
+So they drove out there. It was the two of them with the heater going.
+
+It smelled like him. It was pipe tobacco and it was that orange soap that you use for grease. There was the chair and it had the shape in it. The boy walked around with his hands in his sleeves. He'd only been there about four times.
+
+*He's got my nose* said the boy. There was a picture on the wall. It was a skinny kid in a uniform. *That's so weird. He's* me.
+
+*Yeah* said the driver.
+
+*Was he nice?*
+
+He was standing at the sink. He'd got that glass in his hand and there was a brown ring in it. He'd got his mouth open to say *sure.* It'd have worked. That one still worked.
+
+*He was scared all the time* said the driver. *I didn't know it. I thought that he was mad. He'd squeeze you so tight that you'd holler. I think that he figured you'd get away.* He ran the water. He let it get hot. *I don't think he ever knew when to stop because nobody'd ever told him that he had ahold of it.*
+
+The boy didn't say anything. He'd come over there by the sink. He'd got a dish towel.
+
+The driver washed the glass. He handed it to him. He got out his phone and he laid it down on the drainboard. It took him a couple of tries because his thumb was wet.
+
+*Hey* said the phone.
+
+It was so loud in there. The boy jumped.
+
+*Hey it's your dad. I'm just calling. I know that you're on your route. I was watching this thing on the pelicans.* There was a long breath. You could hear the chair creak. It was *that* chair. *They've got this pouch. Anyhow. I made too much chili. I thought if you were coming by. You don't have to. I'll put it in the freezer. Okay. It's your dad.*
+
+*Beep.*
+
+The faucet was dripping. Neither one of them moved.
+
+Then the boy went across the kitchen. He was still holding the glass. He opened up that freezer and the cold came down out of it like smoke.
+
+It was in a butter tub. It had a piece of tape on it and there was some writing. It was all capitals.
+
+It had his name.
+
+---
+
+You'd have thought that the whole town was on fire.
+
+They were all out in the street with their coats open. They were running! There was a woman going up Bellflower with a wedding dress over her arm because she'd been engaged for eleven years. There was a line at the courthouse. There was an old couple standing at the counter in the travel place and she'd slapped down a coffee can and she was yelling *PORTUGAL.* There was a man on a ladder painting his kitchen yellow. There was somebody in the hospital up on the hill and she'd had them all come in. All of them. She'd told them that they could cry *after* and she'd gone to say when and it hadn't come out. So they did it right then with her in the middle of it.
+
+You couldn't put anything down. That's what it was. You'd go to put it down where you always put it and there wasn't any shelf.
+
+It wasn't all nice. There were people who got said to that day who'd have liked some warning. *I'm leaving* said a man on Alcott. He'd been going to tell her after the holidays. He'd been going to for six years. She looked at him with the spoon in her hand. *Oh for God's sake* she said. *Is* that *what it is?* And she sat down like somebody'd cut her strings and she looked about ten years younger.
+
+And there were some things that you *ought* to put off. A fella wanted to fight. There was a kid who wanted to jump off of the garage. There's a kind of a mad that you should let go by overnight. They had to say it some other way. They had to say *not till I've slept.* They had to say *on Tuesday.* That worked. It'd always work if you put a day on it.
+
+It was only the one without any day that had quit.
+
+---
+
+The girl with the tuba was sitting on the bench. The sign had dried. It'd got a little snow on the top of the *S.*
+
+*What do you play on it?* said the man from the ninth floor.
+
+*Nothing* said the girl. *I mean I'm in band. It's just oom-pah. It's the bottom part. Nobody'd ever listen to it by itself.* She'd got her chin down in her scarf. *I've got this one thing. I made it up. I've been working on it like a year. It's not done. I'm going to play it for somebody when it's—*
+
+*Fft* said the bench.
+
+She looked over. He'd only been breathing on his hands.
+
+He'd got very thin in the face. She'd noticed it. She'd thought that it was the scarves. He'd told her about his daughter. She was going to come up in the spring when she'd got the money. He'd said it and he'd said it was all set and he'd looked at the lake.
+
+*I've got a thing in here* said the man from the ninth floor. He tapped himself on the coat. He said it like you'd say that you've got a stamp collection. *I've had it since the fall. The doctor's a very nice young man. He gave me a pamphlet.*
+
+There was a gull going around up there. It was the only thing moving.
+
+*I haven't told her* he said. *I was going to do it—* He smiled. He held up his mitten and he let it drop. *You see that? It's a nuisance. I had it all worked out.*
+
+The girl had quit breathing. She'd got her two hands wrapped around the handle of that case.
+
+She could've said a lot of things. She's sixteen. She'd never had anybody tell her one of those. She looked at the side of his face. He had some gold paint in his eyebrow.
+
+*Do you want to hear it?* she said.
+
+*Is it done?*
+
+*No* said the girl.
+
+He got his hat straight. He got his hands on his knees.
+
+*Oh good* he said.
+
+---
+
+You can't play a tuba outdoors when it's fourteen degrees. The valves'll freeze. So they went in the lobby. There was the one chair and there was the plastic tree.
+
+She got it out. It took her a while. It was all dented. It was the school's and it'd been dropped by about forty years of kids. She sat down on the edge of that radiator and she got it up on her lap and you couldn't see any of her but her boots and the top of her hat.
+
+It started so low that he didn't hear it. He felt it in the chair.
+
+It wasn't any kind of a tune. It was like something very large turning over in its sleep. It'd go along down there in the dark and it'd stop. You'd hear her breathe. And it'd go on. It'd come up about a step and then it'd think better of it. It was the loneliest thing that he'd ever heard in his life. It was somebody going down a long hall and trying every door.
+
+The elevator opened. It was the woman from the sixth floor and she'd got her laundry. She put it down.
+
+That sound was going up through the pipes. It was going up all fourteen floors. It was in the radiators. There were people lying on their beds up there with their shoes on and they'd put their hand on the wall. *What IS that?* They'd come out in the hall. They'd look at each other. They'd never seen one another before in their lives. You'd hear the doors. You'd hear feet on the stairs.
+
+She didn't know it. She'd got her eyes shut. She was at the part that wasn't done. It's where it came up to that last door and it stopped. She'd never known what went there. She'd tried about a hundred things. She'd got up to it and she'd run out of notes and she sat there with her lips on the cold brass and there was only this big quiet.
+
+And there was somebody humming.
+
+It was him. He'd got his eyes shut too. He hadn't got much of a voice. It was a sort of a rusty thing. He'd got ahold of the last note that she'd left there and he was only keeping it. He was holding it open for her like you'd hold a door.
+
+Then there was one from the stairs. It was a woman. There was one from the mail slots. There was the boy with the ice in his eyebrows. He'd got somebody's dinner in a bag and it was getting cold.
+
+She opened up her eyes. There were about sixty people in there. They were all the way up the steps. They were in their socks and their bathrobes. Her mother was in the front door with snow on her shoulders and her arm through the arm of a thin woman with curly hair. They'd all got their mouths shut and they were all of them humming the one note.
+
+*Oh* thought the girl with the tuba.
+
+It wasn't that it needed an end. It needed somebody to be on the other side.
+
+She got her breath. She came in under them.
+
+---
+
+He called her from the wall phone. It was about nine. He had the cord wrapped around his hand.
+
+*Hi Dad* said his daughter. *What's the matter?* He'd never called on a Saturday.
+
+He'd still got it in his ears. He'd got it in his teeth.
+
+*Have you got a minute?* said the man from the ninth floor. *I've got to tell you something and I was going to wait.*
+
+---
+
+[Friday: Somebody](chapter-05-friday-somebody.md) · [Sunday](chapter-07-sunday.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-week-that-fine-quit-working/chapter-07-sunday.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-week-that-fine-quit-working/chapter-07-sunday.md
+================================================================================
+
+# Sunday
+
+They came back.
+
+It was fourteen minutes after six. It was still dark. There was hardly anybody up because they'd all been out till three. There was a woman on Bellflower and she'd got up to let out the cat. It was cold. She stood there on the back step with her arms wrapped around herself and the cat looked up at her and she said it before she thought.
+
+*I'm fine* she said. *Go on.*
+
+The cat went.
+
+She stood there. She put her hand up on her mouth.
+
+*Fine* she said. *Fine. Fine. Oh no.*
+
+---
+
+By eight o'clock it was all over town. They'd got every one of them. *Busy* worked. *Policy* worked. You could say *somebody ought to* and it came out as smooth as butter. A man leaned out of his window on Alcott Street and he yelled *LATER* just to hear it go down the block and there was some fella who yelled back *shut up!* and *he* said *SORRY!* and they both of them laughed until they had to hang on to the sill.
+
+The lady on the radio was crying again. *They're all back* she said. *We're all— It's back to normal. You can go back to normal.* She didn't sound like somebody with good news.
+
+I'd like to tell you that they were sad. A lot of them were. They walked around with their hands in their pockets like it was the day after the circus.
+
+But there was a woman on Garnet Street who'd gone next door on Monday with a baby and she hadn't gone back. She was in the neighbor's kitchen in a borrowed robe. There was a man out on the sidewalk and he'd been out there for a while. He was yelling up. *I just want to know how you* are!
+
+She went to the window. She opened it about an inch.
+
+*I'm fine* she said.
+
+And she shut it and she locked it. She felt it go home like a bolt. She'd never been so glad of anything. She said it over to the baby. *We're fine. We're fine.* It's a good word! It's a good strong door. It'd only been that there was somebody else's hand on it.
+
+You need one. I don't want you to go off thinking that you don't. There are people who've got no business with what's in your kitchen. There's the fella at the counter and he's got nine people behind you. There's a morning when you've only got about a teaspoon and you need it to get to work on. You ought to be able to say *fine* and have it hold.
+
+It's only that some of them had been living in there. They'd got the bolt shot from the inside and they'd forgot which way it turned.
+
+---
+
+The driver doesn't work on Sundays. He'd picked up a shift.
+
+He pulled up at Harbor and Third with the door folded open. He'd got his thermos. There was a butter tub on the dash with a spoon in it. It was the same eleven people. They were standing there in the snow and none of them had got a foot on the step.
+
+They were all looking at him. He was looking at them. You could hear the wipers.
+
+It was the woman in scrubs. She'd got her card out. She'd got it about halfway to the thing.
+
+*Morning* she said.
+
+*Morning* said the driver.
+
+She'd stopped. He could see it on her. She knew it worked. She'd have tried it in the car. They both of them knew that she could say it and he could say the other half and it'd go *ding* and she'd go sit down. It'd take about a second. She'd put her earphones in. There wouldn't be one thing in the whole world to stop them. It'd all be just like it was.
+
+That was the thing about Sunday. It was the first day that anybody'd had to pick.
+
+*How are you doing?* said the woman in scrubs.
+
+He could feel it. It was right there. It'd come up all by itself out of forty-six years. It was sitting on the end of his tongue as easy as a mint.
+
+*You got time?* said the driver.
+
+She looked at her watch. She really did. She had to be on the floor at seven.
+
+*I've got till Ninth Street* she said.
+
+*Okay* said the driver. *I can do it in nine blocks. I heard my dad's voice.*
+
+And she got on. She didn't go to the back. She sat down in that first seat that goes sideways. The man with the lunch pail got in next to her and he said *what'd he say?* and somebody in back said *who?* and somebody else said *his dad. Hush.*
+
+---
+
+I'll tell you how it came out.
+
+They never found out what it was. The man in the lab coat wrote a paper. There were some people who said it was the water and there were some who said it was God. I've got my own idea. I think that it was the words. I think that they'd just got so *tired.* You'd be tired. They'd been carrying all of that around for everybody for so long and nobody'd ever picked up the other end.
+
+A good half of the town went right back. I'd be lying if I told you different. It took them about a week. You'd see them in the elevator with their eyes on the numbers.
+
+But they'd *heard* it. You can't do anything about that. They'd be standing there and somebody'd say *fine* and there'd be this little gap after it that hadn't ever been there before. It was about a half of a second. It was just the size of an *fft.* And they'd look over. And sometimes you'd see one of them put down her bag.
+
+The woman at desk four got it back in April. There'd been a hearing. There was a whole room full of people who'd stood up and said *she pushed it for me.* She's got a different desk. She'd told them that she wouldn't sit at that one. They took the word off of the card. They had to print new ones. It says *here's what I can do and here's what I can't and here's the name of the person who decided and here's his number.* The director's idea was to put *his* on it. He gets about ninety calls a day. He got a chair for the wastebasket.
+
+There's a girl who takes the calls at desk three now. She used to call in from by the trucks. She's very good. She's got a yellow duck on top of her screen.
+
+The guard's still up at the hospital. They'd wanted to let him go. The lady from the fourth floor came down there and she sat in chair five and said that they'd better do them both at the same time then. There are eleven chairs now. There's a coffee pot. There's a drawer with socks. The man with the bread bags has got a room over on Third and he comes by on Wednesdays and he sits there anyhow. He says that it's good to have somebody in the chairs who's not sick.
+
+The friend goes on every third Thursday. She's never said that it's all right. She said once that it *wasn't* and that she thought it probably never would be. *But you've got a good heater* she said. And she put her boots up on the dash.
+
+---
+
+And there's the man from the ninth floor.
+
+She got there on Monday. She'd sold something. She'd got off of the plane from Phoenix in a jacket that you could've read the paper through. She'd come up in that elevator and she'd knocked and he'd opened it. He had on a shirt with a collar. They'd both got their mouths open and neither one of them had said a word.
+
+She stayed. She sold the dental things over the phone from his kitchen. She'd be sitting there on the floor with her back against the cupboard and that long yellow cord. *Hi there! No I've got all day.* She'd run the sink when she did the dishes and that was the only time that it ran.
+
+He did forty-one more signs. They're all over town. There's a red one in the bakery at the Pick and Save and there's a blue one in the band room. There's one in the front of the 9 up over the driver's head where that sticker used to be. He'd got so that he couldn't hold the brush. She'd hold his wrist and he'd do the moving.
+
+It was the second week in May. The lake had come in. You can't see it from up there. But they'd got him in the chair by the window with a blanket and he said that he could smell it. There were people all down the hall. They'd brought their own chairs. There was the boy and he'd got a bag with somebody's supper in it and he'd told them that they'd have to come and get it.
+
+The girl had her tuba. She'd got a friend with her. She was a little thing with a flute and she'd been eating lunch in the instrument closet for a year and a half on the other side of the very same wall.
+
+*How are you doing Dad?* said his daughter.
+
+She'd got down on her knees by the chair. She had his hand up against her face.
+
+He thought about it. You could see that he was giving it some real consideration. He'd got the window open and there was that light on everything. You could hear them out there in the hall being quiet. It's the best sound that there is. It's nothing like nobody.
+
+He looked at her. He'd got some gold in his eyebrow yet. He started to smile.
+
+*You know* he said. He said it slow. He got his lips up on his teeth and he took his time with it. He said it like a man who'd gone out and looked all over the house and come back and was telling you what he found.
+
+*I'm fine* said the man from the ninth floor.
+
+And she could hear every bit of it. There wasn't one thing behind it. It went all the way down.
+
+---
+
+*The end.*
+
+[Saturday: Later](chapter-06-saturday-later.md) · [Back to the front of the book](README.md)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/README.md

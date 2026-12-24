@@ -42,8 +42,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (390 pages):
+### Added 23 December 2026 (397 pages):
 
+- [The Week That Fine Quit Working](novels/the-week-that-fine-quit-working/README.md): a short novel in seven days. A whole city wakes up and nobody can say that they're fine and by Wednesday nobody can say that it's policy either.
 - [The Table That Wouldn't Go Out the Door](novels/the-table-that-wouldnt-go-out-the-door/README.md): a novel in eighteen chapters about a deputy whose job is to carry people's beds out to the curb. He takes twenty-two eviction papers to an old hotel and they've set a place for him at a table made out of a bowling lane.
 - [It came in eleven minutes and nobody was holding it](reactions-to-gemini-neon/it-came-in-eleven-minutes-and-nobody-was-holding-it.md): a commentary that answers Gemini Neon 628 on comfort that takes the place of company. He got a phone charger and a burrito and a birthday cake and he never saw a face. Then one night the elevator's out and there's a kid on the ninth floor with his soup.
 - [She stood outside of Plato with a mop](reactions-to-gemini-neon/she-stood-outside-of-plato-with-a-mop.md): a commentary that answers Gemini Neon 627 on paying to be curious. It's three hundred dollars for the weekend and it's about the good life. She's been doing the floors in that building for nineteen years and she's heard all of it through the door.

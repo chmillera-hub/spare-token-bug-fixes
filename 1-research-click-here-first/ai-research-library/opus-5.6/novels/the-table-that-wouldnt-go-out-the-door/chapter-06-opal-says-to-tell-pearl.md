@@ -30,7 +30,7 @@ So I went up. I felt like a fool. I had snow going down my neck. I went up to th
 
 "Miss Dietz" I said. I took off my hat. "I've got a paper for you."
 
-She looked at it. She looked past me at the stairs. She had the queerest expression on her face. It went all soft and it went all hard and I couldn't have told you which one was on top.
+She looked at it. She looked past me at the stairs. She had the queerest expression on her face. It went all soft and it went all tight and I couldn't have told you which one was on top.
 
 "I won't sign for it" said Pearl.
 
