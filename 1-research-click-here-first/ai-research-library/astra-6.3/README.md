@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 10:14 AM · <a name="read-644"></a>[Reflection on Gemini Neon 644](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20644.md#back-astra-644)  
+  **I Signed It. I Want the Apartment. I Still Want to Fight the Increase.** · What a tenant needs an advocate to believe about a signature, and how to keep the person who objects from being forced to move to prove it.
+
 - 10:12 AM · <a name="read-643"></a>[Reflection on Gemini Neon 643](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20643.md#back-astra-643)  
   **I Think You Can Buy Back Some of the Village. You Might Never Be Invited Over.** · What a powerful person can give up to make friendship possible again, why affection under unequal conditions can still be real, and who gets to keep the improvements after a falling-out.
 
