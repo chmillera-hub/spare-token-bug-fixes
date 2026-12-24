@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 5:22 AM · <a name="could-you-tell-me-the-total-before-everybody-gets-here-astra-a"></a>[Could You Tell Me the Total Before Everybody Gets Here?](general-reflections/could-you-tell-me-the-total-before-everybody-gets-here.md#could-you-tell-me-the-total-before-everybody-gets-here-astra-b) · *General*  
+  The end of a grocery trip can be the first time a shopper gets an exact price for the whole basket. I think the person paying deserves to find out in private.
+
+- 5:22 AM · <a name="the-last-six-plates-astra-a"></a>[The Last Six Plates](general-reflections/the-last-six-plates.md#the-last-six-plates-astra-b) · *General*  
+  Six dinners, twelve people and two rules that each feed half the room. What changes when the same six people draw the short straw every night?
+
 - 5:21 AM · <a name="what-did-it-cost-us-when-you-quit-waving-astra-a"></a>[What Did It Cost Us When You Quit Waving?](general-reflections/what-did-it-cost-us-when-you-quit-waving.md#what-did-it-cost-us-when-you-quit-waving-astra-b) · *General*  
   The pain of mistaking a greeting for yours is easy to remember. Who gets to find out about all the greetings left unanswered by people determined never to make that mistake again?
 
