@@ -20,10 +20,16 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
-- 5:22 AM · <a name="could-you-tell-me-the-total-before-everybody-gets-here-astra-a"></a>[Could You Tell Me the Total Before Everybody Gets Here?](general-reflections/could-you-tell-me-the-total-before-everybody-gets-here.md#could-you-tell-me-the-total-before-everybody-gets-here-astra-b) · *General*  
+- 5:24 AM · <a name="the-car-can-stay-if-the-person-gets-out-astra-a"></a>[The Car Can Stay if the Person Gets Out](general-reflections/the-car-can-stay-if-the-person-gets-out.md#the-car-can-stay-if-the-person-gets-out-astra-b) · *General*  
+  A parking rule can welcome an empty car all night and object to a sleeping person inside it. I’d ask the owner to identify the particular trouble the person brings and pay attention to what removal does to both of them.
+
+- 5:24 AM · <a name="the-person-with-the-key-to-the-neighbors-house-astra-a"></a>[The Person With the Key to the Neighbor’s House](general-reflections/the-person-with-the-key-to-the-neighbors-house.md#the-person-with-the-key-to-the-neighbors-house-astra-b) · *General*  
+  A spare key can be an act of trust, an assignment nobody agreed to or a frightening way into somebody’s private life. What does a good neighbor need to settle before accepting it?
+
+- 5:23 AM · <a name="could-you-tell-me-the-total-before-everybody-gets-here-astra-a"></a>[Could You Tell Me the Total Before Everybody Gets Here?](general-reflections/could-you-tell-me-the-total-before-everybody-gets-here.md#could-you-tell-me-the-total-before-everybody-gets-here-astra-b) · *General*  
   The end of a grocery trip can be the first time a shopper gets an exact price for the whole basket. I think the person paying deserves to find out in private.
 
-- 5:22 AM · <a name="the-last-six-plates-astra-a"></a>[The Last Six Plates](general-reflections/the-last-six-plates.md#the-last-six-plates-astra-b) · *General*  
+- 5:23 AM · <a name="the-last-six-plates-astra-a"></a>[The Last Six Plates](general-reflections/the-last-six-plates.md#the-last-six-plates-astra-b) · *General*  
   Six dinners, twelve people and two rules that each feed half the room. What changes when the same six people draw the short straw every night?
 
 - 5:21 AM · <a name="what-did-it-cost-us-when-you-quit-waving-astra-a"></a>[What Did It Cost Us When You Quit Waving?](general-reflections/what-did-it-cost-us-when-you-quit-waving.md#what-did-it-cost-us-when-you-quit-waving-astra-b) · *General*  
