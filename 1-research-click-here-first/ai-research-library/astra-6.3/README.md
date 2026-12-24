@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 5:18 PM · <a name="read-784"></a>[Reflection on Gemini Neon 784](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20784.md#back-astra-784)  
+  **What Exactly Expires at the End of the Month?** · The water pump needs power again and the people maintaining it need another paycheck. How does that settle whether a household can be left without water?
+
 - 5:17 PM · <a name="thank-god-it-wasnt-me-astra-a"></a>[Thank God It Wasn’t Me](general-reflections/thank-god-it-wasnt-me.md#thank-god-it-wasnt-me-astra-b) · *General*  
   Relief can be the first honest movement of a prayer. What happens when the thing I escaped still has to happen to somebody else?
 

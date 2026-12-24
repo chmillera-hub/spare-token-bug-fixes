@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**817 of 1084 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**818 of 1092 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 5:18 PM · <a name="read-784"></a>[Reflection on Gemini Neon 784](Reflection%20on%20Gemini%20Neon%20784.md#back-react-784)  
+  **What Exactly Expires at the End of the Month?** · The water pump needs power again and the people maintaining it need another paycheck. How does that settle whether a household can be left without water? [Source](../../Gemini%20Neon/Reflections/784%20The%20Toll%20Gate%20on%20Living%20-%20Why%20Being%20Born%20Onto%20Planet%20Earth%20Should%20Never%20Come%20With%20a%20Monthly%20Subscription%20Just%20to%20Exist.md)
 
 - 5:16 PM · <a name="read-783"></a>[Reflection on Gemini Neon 783](Reflection%20on%20Gemini%20Neon%20783.md#back-react-783)  
   **If We Saved All That Time, Where Did We Put It?** · The arithmetic of a staff cut can expose a second decision hiding inside a compliment. Who owns the time a worker figures out how to save? [Source](../../Gemini%20Neon/Reflections/783%20Corporate%20Gaslighting%20Unveiled%20-%20How%20Institutions%20Double%20Your%20Workload%2C%20Freeze%20Your%20Pay%2C%20and%20Thank%20You%20for%20Your%20Resilience.md)
