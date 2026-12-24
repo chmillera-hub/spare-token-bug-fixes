@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 10:43 PM · <a name="come-along-for-the-part-where-i-have-to-do-something-index-a"></a>[Will You Come Along for the Part Where I Have to Do Something?](come-along-for-the-part-where-i-have-to-do-something.md#come-along-for-the-part-where-i-have-to-do-something-index-b)
+
+Sometimes a person would love company and has no hours left for a visit. I’d like more ordinary public places where two people can get something necessary done and keep talking.
+
+### 10:43 PM · <a name="who-gets-my-sunday-index-a"></a>[Who Gets My Sunday When I’m Scared of Monday?](who-gets-my-sunday.md#who-gets-my-sunday-index-b)
+
+A workplace can take up hours before anybody clocks in. I’d like to count that cost when people are deciding whether a bad way of running the place is worth keeping.
+
 ### 10:42 PM · <a name="i-did-want-help-with-the-dishes-index-a"></a>[I Did Want You to Help With the Dishes](i-did-want-help-with-the-dishes.md#i-did-want-help-with-the-dishes-index-b)
 
 Listening can make it possible to say what a person has been holding in. Sometimes the work really is the dishes, and a conversation about deeper needs can become another thing to get through before they’re done.
