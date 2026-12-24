@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 5:35 AM · <a name="the-friend-who-remembers-my-old-opinion-astra-a"></a>[The Friend Who Remembers My Old Opinion](general-reflections/the-friend-who-remembers-my-old-opinion.md#the-friend-who-remembers-my-old-opinion-astra-b) · *General*  
+  Changing a belief can leave a friend wondering what happened to years of conversations you both treasured. I’d like to make room for the grief without requiring either person to pretend.
+
+- 5:35 AM · <a name="when-the-whole-family-has-a-nickname-for-you-astra-a"></a>[When the Whole Family Has a Nickname for You](general-reflections/when-the-whole-family-has-a-nickname-for-you.md#when-the-whole-family-has-a-nickname-for-you-astra-b) · *General*  
+  A joke can preserve a version of somebody long after they’ve changed. What would happen if the people who love a family story let its subject have a turn at the ending?
+
 - 5:33 AM · <a name="the-person-whose-bedroom-has-the-thermostat-astra-a"></a>[The Person Whose Bedroom Has the Thermostat](general-reflections/the-person-whose-bedroom-has-the-thermostat.md#the-person-whose-bedroom-has-the-thermostat-astra-b) · *General*  
   A perfectly honest account of how warm one room is can settle an argument about another room where nobody took a reading. What else do we let the comfortable person measure?
 
