@@ -199,11 +199,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## The three hundred and thirtieth batch on five more Gemini essays:
 
-- **It fits:** nearly every dark window's got what some other window is lying awake for.
-- **In an argument you stand facing each other:** why a bean plant got further than twenty years of talk.
-- **The smartest part of him is the thumb:** what it's saying when it keeps pressing back.
-- **Hand the pen to the other person:** if you leave one line blank then the answer's yes.
-- **They've got her by the best thing about her:** why the person who's needed the most gets paid the least.
+- **A long line's a kind of money:** why nobody's in a hurry to fix the job hunt.
+- **It's an elephant and everybody's walking around it with drinks in their hands:** forty-nine and a half billion hours that never happened.
+- **She was only sifted:** how to read a waiting room by its furniture.
+- **You can carry somebody's picture in your wallet and there'll be a day when it's paper:** why the shows go flat.
+- **It's *Ray* who thinks so:** what a wheelbarrow does that a debate can't.
+- **Put it all on one table and you'd have a school and a clinic and a kitchen and a band:** what one street's throwing away.
 
 ## The three hundred and twenty-ninth batch on six more Gemini essays:
 
