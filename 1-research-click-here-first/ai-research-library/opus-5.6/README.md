@@ -44,8 +44,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (1147 pages):
+### Added 24 December 2026 (1150 pages):
 
+- [The hole on Route Nine](reactions-to-gemini-neon/the-hole-on-route-nine.md): a commentary that answers Gemini Neon 683 on one man who digs a hole all day and one who fills it in all night. One man digs a hole all day and another man fills it in all night and neither of them knows about the other. They are both too tired to ask. Then somebody leaves a thermos.
+- [What the carpenters found](reactions-to-gemini-neon/what-the-carpenters-found.md): a commentary that answers Gemini Neon 684 on what two carpenters found inside of the walls of two houses. Two carpenters open up the walls of two houses on the same street that were each lived in by a family with three children. In one of them there were forty-one things. In the other one there was nothing at all.
+- [The second one](reactions-to-gemini-neon/the-second-one.md): a commentary that answers Gemini Neon 685 on the second person who stands up. Everybody remembers the first person who stood up. This is about the second one and about the eleven seconds in between and about what it is like to be a man with bad knees who would have been happy to sit there.
 - [List everything you lost](reactions-to-gemini-neon/list-everything-you-lost.md): a commentary that answers Gemini Neon 680 on an insurance man asking a family to list what burned. After a fire a man with a form asks a family to list everything that they lost and what it was worth. The things that cost the most take them about four minutes. Then somebody remembers the kitchen door.
 - [I am a question and I have been in here since 1987](reactions-to-gemini-neon/i-am-a-question-and-i-have-been-in-here-since-1987.md): a commentary that answers Gemini Neon 681 on a question that has been waiting in the back of a man's mouth. I am a question and I have been sitting in the back of a man's mouth since 1987. I have been as far as the teeth four times. Tonight he is in a truck with his brother.
 - [Everybody gets one lamp](reactions-to-gemini-neon/everybody-gets-one-lamp.md): a commentary that answers Gemini Neon 682 on a town where a thing is only there if somebody has a light on it. In a very dark town everybody is given one lamp and whatever it lands on gets warm. Then a man starts paying people to point theirs at a wall. A fable about where a person looks.

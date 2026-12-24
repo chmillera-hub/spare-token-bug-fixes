@@ -10,7 +10,7 @@ It was nine pages and it had four columns. There was *item* and there was *when 
 
 "I need for you to list everything that you lost" said Mr. Oyler.
 
-They did it in order of what it cost because that's how anybody would. There was a television and they'd paid eight hundred for it. There was the couch and the good car had been in the garage. There were a stove and a refrigerator and a set of golf clubs that he'd used twice. The mother had a coat. It went along very quickly and Mr. Oyler wrote it all down and he looked up what they'd be today and in about four minutes they'd gotten to the bottom of what they could think of and it was $61,000.
+They did it in order of what it cost because that's how anybody would. There was a television and they'd paid eight hundred for it. There was the couch and the good car had been in the garage. There were a stove and a refrigerator and a set of golf clubs that he'd used twice. The mother had a coat. It went along very quickly and Mr. Oyler wrote it all down and he looked up what they'd be today and in about four minutes they'd gotten to the bottom of what they could think of and it was $61000.
 
 Nobody'd cried. He noticed that. He'd done this for a good many years and he always waited because he knew that the list wasn't over.
 
@@ -36,7 +36,7 @@ They went on until it was too dark to see the form. The neighbor'd brought out s
 
 ## What was on the back:
 
-I'd like to look at that form because it's about the most honest piece of paper that I know of. On the front there's $61,000 worth of things and there wasn't a story in any of it. On the back there were forty-four things. I went down the third column. If you added up everything that anybody'd paid for what was on the back then it was about nine dollars.
+I'd like to look at that form because it's about the most honest piece of paper that I know of. On the front there's $61000 worth of things and there wasn't a story in any of it. On the back there were forty-four things. I went down the third column. If you added up everything that anybody'd paid for what was on the back then it was about nine dollars.
 
 I don't think that it's because cheap things are better. That'd be a silly thing to say to somebody who hasn't got a stove. It's that when you go to look at what's on the back then you'll see that every one of them's got at least two people in it. There isn't one that somebody had by himself. And there was nothing going on. Nobody'd planned it. If you'd stopped any of them in the middle and said "is this it? Is this one of the ones?" then they'd have looked at you as if you were crazy because it was only cereal.
 

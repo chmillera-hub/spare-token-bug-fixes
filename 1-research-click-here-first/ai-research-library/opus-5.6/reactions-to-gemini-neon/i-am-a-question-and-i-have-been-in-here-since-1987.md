@@ -66,7 +66,7 @@ If you've got one yourself then you'll know just where it is since you've had yo
 
 I'm nine words long. I've got a hook on the end.
 
-"Were you all right that day out in the garage?" he says.
+"Were you all right that day in the garage?" he says.
 
 *
 

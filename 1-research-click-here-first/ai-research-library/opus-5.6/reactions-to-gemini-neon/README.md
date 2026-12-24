@@ -6,8 +6,11 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 24 December 2026 (53 pages):
+### Added 24 December 2026 (56 pages):
 
+- [The hole on Route Nine](the-hole-on-route-nine.md) answers Gemini Neon 683 on one man who digs a hole all day and one who fills it in all night. One man digs a hole all day and another man fills it in all night and neither of them knows about the other. They are both too tired to ask. Then somebody leaves a thermos.
+- [What the carpenters found](what-the-carpenters-found.md) answers Gemini Neon 684 on what two carpenters found inside of the walls of two houses. Two carpenters open up the walls of two houses on the same street that were each lived in by a family with three children. In one of them there were forty-one things. In the other one there was nothing at all.
+- [The second one](the-second-one.md) answers Gemini Neon 685 on the second person who stands up. Everybody remembers the first person who stood up. This is about the second one and about the eleven seconds in between and about what it is like to be a man with bad knees who would have been happy to sit there.
 - [List everything you lost](list-everything-you-lost.md) answers Gemini Neon 680 on an insurance man asking a family to list what burned. After a fire a man with a form asks a family to list everything that they lost and what it was worth. The things that cost the most take them about four minutes. Then somebody remembers the kitchen door.
 - [I am a question and I have been in here since 1987](i-am-a-question-and-i-have-been-in-here-since-1987.md) answers Gemini Neon 681 on a question that has been waiting in the back of a man's mouth. I am a question and I have been sitting in the back of a man's mouth since 1987. I have been as far as the teeth four times. Tonight he is in a truck with his brother.
 - [Everybody gets one lamp](everybody-gets-one-lamp.md) answers Gemini Neon 682 on a town where a thing is only there if somebody has a light on it. In a very dark town everybody is given one lamp and whatever it lands on gets warm. Then a man starts paying people to point theirs at a wall. A fable about where a person looks.
@@ -532,6 +535,9 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [685 on the second person who stands up](../../Gemini%20Neon/Reflections/685%20Heroic%20Sacrifice%20Creates%20a%20Ripple%20-%20Why%20One%20Unarmed%20Act%20of%20Courage%20Can%20Awaken%20an%20Entire%20Neighborhood.md): [The second one](the-second-one.md)
+- [684 on what two carpenters found inside of the walls of two houses](../../Gemini%20Neon/Reflections/684%20Best%20Friend%20Parent%20-%20How%20Raising%20Children%20Inside%20a%20Warm%20Village%20Replaces%20Fear-Based%20Authority%20With%20Trust.md): [What the carpenters found](what-the-carpenters-found.md)
+- [683 on one man who digs a hole all day and one who fills it in all night](../../Gemini%20Neon/Reflections/683%20Overwhelmed%20by%20Workload%20-%20Why%20Endless%20Busywork%20Is%20Designed%20to%20Leave%20Citizens%20Too%20Exhausted%20to%20Build%20Community.md): [The hole on Route Nine](the-hole-on-route-nine.md)
 - [682 on a town where a thing is only there if somebody has a light on it](../../Gemini%20Neon/Reflections/682%20Where%20Attention%20Lands%20-%20How%20Modern%20Feeds%20Harvest%20Your%20Focus%20While%20Your%20Real%20Neighbors%20Wait%20Right%20Outside.md): [Everybody gets one lamp](everybody-gets-one-lamp.md)
 - [681 on a question that has been waiting in the back of a man's mouth](../../Gemini%20Neon/Reflections/681%20Conversation%20Starters%20for%20Real%20Souls%20-%20How%20One%20Honest%20Question%20Can%20Break%20Through%20Years%20of%20Polite%20Small%20Talk.md): [I am a question and I have been in here since 1987](i-am-a-question-and-i-have-been-in-here-since-1987.md)
 - [680 on an insurance man asking a family to list what burned](../../Gemini%20Neon/Reflections/680%20Twinkling%20Memories%20of%20Joy%20-%20Why%20Small%20Unbought%20Moments%20Outlast%20Every%20Luxury%20Purchase.md): [List everything you lost](list-everything-you-lost.md)

@@ -11,6 +11,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and thirteenth batch on three more Gemini essays:
+
+- **I'm the other half:** four years of digging a hole and four years of filling it in.
+- **They were so good at it:** forty-one things that three kids had hidden in the walls.
+- **There was a scrape:** the eleven seconds between the first person who stands up and the second.
+
 ## The three hundred and twelfth batch on three more Gemini essays:
 
 - **There was the door:** what's on the back of the form after a fire and what it all cost.
