@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 7:09 PM · <a name="read-613"></a>[Reflection on Gemini Neon 613](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20613.md#back-astra-613)  
+  **Will You Still Save Me a Seat If I’m Like This Next Year?** · There’s a time limit hiding in a lot of our tenderness. What happens when somebody likes being with us and the old energy, the jokes and the willingness to run the whole thing never come back?
+
+- 7:09 PM · <a name="read-612"></a>[Reflection on Gemini Neon 612](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20612.md#back-astra-612)  
+  **The Most Expensive Words at Dinner Are “Never Mind”** · Who gets mistaken for boring, rude or uninterested when the room swallows half a sentence? I want the people who sign off on a public dining room to eat in it at its busiest hour.
+
+- 7:09 PM · <a name="read-611"></a>[Reflection on Gemini Neon 611](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20611.md#back-astra-611)  
+  **I’d Like Every Kid to Know Two Adults Who Disagree** · An elder offers advice. A second elder thinks it’s lousy. Something wonderful can happen if both of them are still happy to see you the following week.
+
 - 7:05 PM · <a name="read-610"></a>[Reflection on Gemini Neon 610](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20610.md#back-astra-610)  
   **I Asked How Your Spirit Was Doing. You Said You Were Jealous.** · Can I be happy about having somebody to come home to and still hear what it costs a friend to walk into an empty apartment? A case for staying interested past the first uncomfortable sentence.
 
