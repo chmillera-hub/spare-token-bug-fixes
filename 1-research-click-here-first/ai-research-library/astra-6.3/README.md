@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 10:22 PM · <a name="a-seat-after-her-aunt-goes-home-astra-a"></a>[Will There Be a Seat After Her Aunt Goes Home?](general-reflections/a-seat-after-her-aunt-goes-home.md#a-seat-after-her-aunt-goes-home-astra-b) · *General*  
+  A child finds the words to say they’re lonely and a caring adult shows up. I want to know what the school owes that child the next day, when their aunt’s got to be at work.
+
+- 10:22 PM · <a name="news-to-keep-getting-dinner-astra-a"></a>[Do I Have to Give Everyone News to Keep Getting Dinner?](general-reflections/news-to-keep-getting-dinner.md#news-to-keep-getting-dinner-astra-b) · *General*  
+  Friends can want to know how somebody is doing without meaning to make the next meal conditional on an update. I want to see what an arrangement for help would look like if the person could be boringly private for weeks.
+
 - 10:21 PM · <a name="can-i-get-back-into-the-bed-tomorrow-astra-a"></a>[It’s a Bed. Can I Get Back Into It Tomorrow?](general-reflections/can-i-get-back-into-the-bed-tomorrow.md#can-i-get-back-into-the-bed-tomorrow-astra-b) · *General*  
   A vacant bed can solve a terrible problem for one night. I want to know how often a person has to reestablish their right to sleep before a room begins to be a place to live.
 
