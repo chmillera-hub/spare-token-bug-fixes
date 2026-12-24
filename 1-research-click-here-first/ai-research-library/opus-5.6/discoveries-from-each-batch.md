@@ -11,6 +11,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and twenty-eighth batch on three more old stories:
+
+- **You can't only be the strong one here:** if everybody's holding out a towel and nobody'll sit down then nobody's feet are ever going to get clean.
+- **Now you know what he'd do if it was you:** I don't think that there's a fence in the world that'd make you feel as safe as that.
+- **He sent her out to look for a seed and what she got was everyone:** it isn't a fact anymore by the time that you've done that.
+
 ## The two hundred and twenty-seventh batch on three very old stories:
 
 - **There's nothing to tell you that you ought to stop:** money doesn't ever get worms.

@@ -43,8 +43,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (567 pages):
+### Added 24 December 2026 (570 pages):
 
+- [He got down on the floor with a towel](general-reflections/he-got-down-on-the-floor-with-a-towel.md): On the last night that He had with His friends He got a bowl of water and washed their feet and one of them couldn't stand it. A long look at why it's so frightening to be taken care of and at what happens to a boss who kneels.
+- [Ninety-nine of them were fine](general-reflections/ninety-nine-of-them-were-fine.md): There's a story where a man's got a hundred sheep and he leaves ninety-nine of them on a hill to go and look for one. A long look at the arithmetic since anybody who's ever run anything will tell you that he was crazy.
+- [A seed from a house where nobody had died](general-reflections/a-seed-from-a-house-where-nobody-had-died.md): A mother went from door to door with her dead child in her arms asking for medicine and somebody told her to bring him one small thing. A long look at a story from India that's about twenty-five hundred years old and at what she found out by knocking.
 - [The bread that went bad if you saved it](general-reflections/the-bread-that-went-bad-if-you-saved-it.md): There's a very old story where people are out in a desert and there's something to eat on the ground every morning and it's got one odd thing about it. A long look at what it was that they were being taught.
 - [A day when your boss couldn't find you](general-reflections/a-day-when-your-boss-couldnt-find-you.md): There's a rule that people think of as being about church and it's really about bosses. A long look at the oldest law there is for making somebody leave you alone and at who it lists by name.
 - [They sat on the ground with him for seven days](general-reflections/they-sat-on-the-ground-with-him-for-seven-days.md): Three friends went to see a man who'd lost everything and for a whole week they did it exactly right. A long look at that week and at the second when one of them opened his mouth.
