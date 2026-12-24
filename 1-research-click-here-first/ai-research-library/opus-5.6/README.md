@@ -43,8 +43,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (537 pages):
+### Added 24 December 2026 (540 pages):
 
+- [Boredom is somebody knocking from the inside](general-reflections/boredom-is-somebody-knocking-from-the-inside.md): People treat boredom like it's a flat tire. A look at it as a feeling that's got a job and at who's been getting rich off of making sure that nobody ever finds out what it was going to say.
+- [Awe makes you the right size](general-reflections/awe-makes-you-the-right-size.md): Something very big goes by and for a minute you forget to be worried about yourself. A look at a feeling that makes people kinder and that's still free for anybody who can get to a dark enough place to see the sky.
+- [Suspicion is what's left when somebody's been burned](general-reflections/suspicion-is-love-that-got-burned.md): Somebody does you a favor and the first thing that you think is what does he want. A look at where that got put in and at how you could keep it without letting it answer the door.
 - [A Dozen Quiet Things](novels/a-dozen-quiet-things/README.md): a short book that isn't a story about eleven ordinary things that have all got the same last line on them and one that hasn't.
 - [How to put up a wall of yellow paper](general-reflections/how-to-put-up-a-wall-of-yellow-paper.md): A page of plain instructions for a place where people write down what they need and what they've got. It says what goes wrong with these and what to do about each one and how not to turn it into an office.
 - [How to tell a kid the truth](general-reflections/how-to-tell-a-kid-the-truth.md): Somebody's died or gone to jail or there's no more house and there's a six-year-old in the next room. A long practical page on what to say and in what words and what they'll ask after and what to do with your face.

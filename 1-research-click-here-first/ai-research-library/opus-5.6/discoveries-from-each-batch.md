@@ -4,6 +4,12 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The two hundred and eighteenth batch on some more feelings and what they're for:
+
+- **It needed the forty minutes:** the war's on the other side of being bored and somebody's getting paid so that you'll never get to minute two.
+- **It's as though you'd put down a suitcase that you'd forgotten you had in your hand:** a person who's been the right size for a minute picks up the pens.
+- **You did something and you didn't stop to be paid:** she's got a list in the back and she can't find what to put.
+
 ## The two hundred and seventeenth batch on things that you could do on Wednesday:
 
 - **Four things already on there when you walk away:** if the first four are all people offering to help then what you've got is a charity.
