@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and fifty-eighth batch on whose hand is on it:
+
+- **They were being good:** and when one other person said *I'm not doing that* then it was only ten.
+- **You could be the ugliest man in the county and you'd get held on Saturday:** nobody had to feel sorry for you because it was just your turn.
+- **They didn't bleep the water:** she'd used up all of the other ones.
+- **Nobody gave you a thing:** and there's one on the end with her arm stuck out as if she was saving a place.
+- **I don't know who told you that there was a lever:** I holler because I need hands.
+
 ## The hundred and fifty-seventh batch on somebody being in there:
 
 - **They didn't vote that he couldn't have any:** they voted that nobody's allowed to make a rule that he could.

@@ -2,6 +2,11 @@
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [He could see the lake](he-could-see-the-lake.md): It told him to turn left into a lake. He could see the lake. He turned left.
+- [They took out the dance](they-took-out-the-dance.md): There used to be one every Saturday. You'd get handed around the room. By ten o'clock you'd had your hand held by everybody in town including the man you couldn't stand.
+- [She said a word at the hearing](she-said-a-word-at-the-hearing.md): She said a word at the hearing. It had four letters. She'd just got through telling them about her son. They were so shocked by the word.
+- [Who gave you Saturday](who-gave-you-saturday.md): There's a picture on the wall and nobody knows who they are. There are forty of them and they've got their arms linked. You had Saturday off. That's who they are.
+- [She wanted to speak to whoever was in charge of the universe](she-wanted-to-speak-to-whoevers-in-charge-of-the-universe.md): She had a list. She'd been standing at the counter since the fourth grade. When somebody finally walked out from the back he was carrying a mop.
 - [They made it against the law to make them give him water](they-made-it-against-the-law-to-make-them-give-him-water.md): It was 108 degrees. A couple of cities had a rule that said that a man on a roof gets ten minutes and a drink. So the state passed a law about the rule.
 - [They counted him where he was locked up](they-counted-him-where-he-was-locked-up.md): He can't vote. He can't drive on the roads. But for ten years he counts as a person who lives in that town and there's a man who's got his seat on account of him.
 - [You agreed to that on page nine](you-agreed-to-that-on-page-nine.md): Her husband was dead. She went to court about it. A lawyer stood up and said that she couldn't because of a free trial for some cartoons.

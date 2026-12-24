@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (45 pages):
+### Added 24 December 2026 (50 pages):
 
+- [He could see the lake](general-reflections/he-could-see-the-lake.md): It told him to turn left into a lake. He could see the lake. He turned left.
+- [They took out the dance](general-reflections/they-took-out-the-dance.md): There used to be one every Saturday. You'd get handed around the room. By ten o'clock you'd had your hand held by everybody in town including the man you couldn't stand.
+- [She said a word at the hearing](general-reflections/she-said-a-word-at-the-hearing.md): She said a word at the hearing. It had four letters. She'd just got through telling them about her son. They were so shocked by the word.
+- [Who gave you Saturday](general-reflections/who-gave-you-saturday.md): There's a picture on the wall and nobody knows who they are. There are forty of them and they've got their arms linked. You had Saturday off. That's who they are.
+- [She wanted to speak to whoever was in charge of the universe](general-reflections/she-wanted-to-speak-to-whoevers-in-charge-of-the-universe.md): She had a list. She'd been standing at the counter since the fourth grade. When somebody finally walked out from the back he was carrying a mop.
 - [No Weather](novels/no-weather/README.md): a love story in twelve Tuesdays with five rules on a napkin and a question every week.
 - [They made it against the law to make them give him water](general-reflections/they-made-it-against-the-law-to-make-them-give-him-water.md): It was 108 degrees. A couple of cities had a rule that said that a man on a roof gets ten minutes and a drink. So the state passed a law about the rule.
 - [They counted him where he was locked up](general-reflections/they-counted-him-where-he-was-locked-up.md): He can't vote. He can't drive on the roads. But for ten years he counts as a person who lives in that town and there's a man who's got his seat on account of him.
