@@ -11,6 +11,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and sixth batch on saying what you want and on crying and on the voice that people use at work:
+
+- **Do you think that this is what happened to Andre?** there was a place that nobody minded on 95 nights out of a hundred and they went to one on 41.
+- **I'm just saying it with my eyes:** a list of every time that a person cries and what's standing next to it.
+- **She's found out that it hadn't gone anywhere:** a man who's lovely to forty strangers a day.
+
 ## The three hundred and fifth batch on three more Gemini essays:
 
 - **It faces north:** why the only people who'd want to be even are the ones who'd like to go.

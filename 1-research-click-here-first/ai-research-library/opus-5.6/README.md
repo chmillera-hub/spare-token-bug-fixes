@@ -44,8 +44,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (1097 pages):
+### Added 24 December 2026 (1100 pages):
 
+- [Oh I'm fine with whatever](general-reflections/oh-im-fine-with-whatever.md): Five friends who love each other have supper every Friday and they end up at a place that somebody can't stand on most of the nights of the year. I built it out of numbers to see where the fifth friend went.
+- [When did crying get to be a bad one?](general-reflections/when-did-crying-get-to-be-a-bad-one.md): Somebody asked when it was that crying got put on the list of the bad ones because when he looked at it closely it was the same feeling as love. I went through every kind of crying that I could think of to see if he was right.
+- [Who gets the good voice?](general-reflections/who-gets-the-good-voice.md): A man is lovely to forty strangers a day and then he goes home and there's nothing left but grunts. Somebody asked which one of those is really him. I don't think that's the question. I think the question is who bought the first one.
 - [The books won't balance](reactions-to-gemini-neon/the-books-wont-balance.md): a commentary that answers Gemini Neon 662 on an accountant who tries to balance fifty-one years of a marriage. A man from the county turns up to settle the accounts between two old people. He has got forms for it. By four in the afternoon each of them owes the other one everything.
 - [The shove](reactions-to-gemini-neon/the-shove.md): a commentary that answers Gemini Neon 663 on one shove that got handed down for a hundred and thirty years. It started in 1893 on a loading dock and it has been passed from hand to hand ever since. This follows it from person to person until it gets to somebody who does not know what to do with it.
 - [The case of the missing babies](reactions-to-gemini-neon/the-case-of-the-missing-babies.md): a commentary that answers Gemini Neon 664 on a detective who gets hired to find out where all the babies went. Some men in good suits hire a detective to solve a great mystery. She solves it on the way down in the elevator and then she spends three days trying to give them their money back.
