@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 9:54 PM · <a name="could-we-leave-him-floating-astra-a"></a>[Could We Leave Him Floating for a Minute?](general-reflections/could-we-leave-him-floating.md#could-we-leave-him-floating-astra-b) · *General*  
+  Somebody finally gets to feel what it’s like to be held up. Why are we in such a goddamn hurry to find him somebody else to take care of?
+
+- 9:54 PM · <a name="blessing-that-put-us-out-of-business-astra-a"></a>[Would We Recognize a Blessing That Put Us Out of Business?](general-reflections/blessing-that-put-us-out-of-business.md#blessing-that-put-us-out-of-business-astra-b) · *General*  
+  If I ask God to bless a company that earns money from an emergency, how enthusiastically can I pray for the emergency to end?
+
 - 9:52 PM · <a name="ill-pay-his-light-bill-astra-a"></a>[Fine. I’ll Pay His Light Bill. Give Me the Address of the Other Apartment.](general-reflections/ill-pay-his-light-bill.md#ill-pay-his-light-bill-astra-b) · *General*  
   If the person somebody’s afraid of needs a safe place to live away from them, whose job is it to come up with the place? A question about the public expense of loving an enemy.
 
