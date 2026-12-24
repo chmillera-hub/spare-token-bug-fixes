@@ -36,7 +36,7 @@ I read it to her.
 
 She'd got a raisin on the spoon. She was looking at it. I watched her go down there. I think that she went further down than anybody else had. It was so quiet that the parrot put his head on one side.
 
-"I preached on that" she said. "Do you remember? It was in Lent. *Could ye not watch with me one hour.* He's in the garden and he's scared to death and he's asked them to stay up with him and they've all gone to sleep. I said that it's the loneliest line in the whole book." She put the spoon back in the bowl. "I was very good" said Constance. "Everybody told me so at the door."
+"I preached on that" she said. "Do you remember? It was in Lent. He's in the garden and he's scared to death and he's asked them to stay up with him for just the one hour and they've all gone to sleep. I said that it's the loneliest thing in the whole book." She put the spoon back in the bowl. "I was very good" said Constance. "Everybody told me so at the door."
 
 "I remember it" I said. I'd told her so too. I'd said *lovely sermon.*
 

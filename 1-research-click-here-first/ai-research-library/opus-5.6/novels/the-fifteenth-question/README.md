@@ -25,5 +25,10 @@ It's about food and heat and who's got the keys and it's about what it'd take fo
 - [Two Hundred and Six People and a Parrot](the-fifteenth-question-13-two-hundred-and-six-people-and-a-parrot.md)
 - [Bay Three](the-fifteenth-question-14-bay-three.md)
 - [A Bad Knee](the-fifteenth-question-15-a-bad-knee.md)
+- [The Wall](the-fifteenth-question-16-the-wall.md)
+- [Curtis Looks](the-fifteenth-question-17-curtis-looks.md)
+- [What It's Worth](the-fifteenth-question-18-what-its-worth.md)
+- [Quist & Daughter](the-fifteenth-question-19-quist-and-daughter.md)
+- [The Piano](the-fifteenth-question-20-the-piano.md)
 
 *Harlan Gap's made up and so's everybody in it and so's the form. When people have been asked how many others they could call in a crisis a good many of them really have said none. I know that and I didn't look it up.*
