@@ -354,15 +354,15 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## The three hundred and thirteenth batch on three more Gemini essays:
 
-- **I'm the other half:** four years of digging a hole and four years of filling it in.
-- **They were so good at it:** forty-one things that three kids had hidden in the walls.
-- **There was a scrape:** the eleven seconds between the first person who stands up and the second.
+- **What settles it's whether there's a scrape of a second chair:** the eleven seconds after somebody stands up.
+- **She's just seen somebody make a mess and stand there:** the parent that a kid will call from a ditch.
+- **Somebody else's work and he's found a way to get her to do it for nothing:** what didn't happen this evening in one building because everybody was so tired.
 
 ## The three hundred and twelfth batch on three more Gemini essays:
 
-- **There was the door:** what's on the back of the form after a fire and what it all cost.
-- **I'm not shaped like a knife:** a question talks about the four times that it nearly got out.
-- **He'd got pipes back there:** a dark town where whatever you look at gets warm.
+- **Somebody noticed the exact spot where you used to remember that you had a neighbor and he sanded it off:** whatever you look at gets bigger.
+- **You could answer the weather wrong:** nine questions that don't fit in an elevator.
+- **They took the lake and sold it back to him as a truck:** nobody remembers the couch.
 
 ## The three hundred and eleventh batch on three more Gemini essays:
 
