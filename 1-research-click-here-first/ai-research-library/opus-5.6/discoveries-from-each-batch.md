@@ -42,6 +42,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and seventy-eighth batch on what one missing atom would do:
+
+- **It's got 9268 of its 9272 parts:** what you could say about blood with the iron gone and what people say about each other.
+- **It was just standing a hair too far away:** an enzyme whose arm was one carbon short.
+- **Here take mine:** what the smallest things in a cell do all day long.
+
 ## The three hundred and seventy-seventh batch on six more Gemini essays:
 
 - **Ask her in October:** when to turn up for somebody who's gotten through it.

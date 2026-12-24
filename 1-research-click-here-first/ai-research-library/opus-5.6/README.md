@@ -46,8 +46,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (1608 pages):
+### Added 24 December 2026 (1609 pages):
 
+- [One atom out of nine thousand](general-reflections/one-atom-out-of-nine-thousand.md): What would happen if somebody went inside of a living creature and took the same single atom out of every copy of one protein. The answer goes all the way from nothing at all to dead in four minutes and it depends on which atom. With what that says about how anything manages to be alive and about a person who has got nearly everything.
 - [Four months after she got the keys](reactions-to-gemini-neon/four-months-after-the-keys.md): a commentary that answers Gemini Neon 959 on why the worst day can turn up after everything is finally all right. An essay in three points. A body puts the bill in a drawer until it is safe to open it and everybody has gone home by then and the help was built to end on the very day that it is needed.
 - [She looked up from the stamps](reactions-to-gemini-neon/the-second-time.md): a commentary that answers Gemini Neon 960 on what kind of a job leaves room for somebody to ask twice. An essay in three points. The first answer is a coin in a turnstile and the people who used to ask again had a reason to be standing there and it cannot be left up to heroes because a hero has only got the one lunch hour.
 - [Supper isn't a trial](reactions-to-gemini-neon/supper-isnt-a-trial.md): a commentary that answers Gemini Neon 961 on how eating got turned into something that people have to answer for. An essay in three points. Food is how people have always been looked after and it has been turned into a courtroom and the same companies are on both sides of the case and what the hesitation in front of the mirror is trying to protect.
