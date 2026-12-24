@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 4:16 AM · <a name="who-taught-the-peach-to-travel-index-a"></a>[Who Taught the Peach to Travel?](who-taught-the-peach-to-travel.md#who-taught-the-peach-to-travel-index-b)
+
+The distance between an orchard and the nearest person who wants its fruit can be surprisingly expensive to cross. A proposal for sharing the risk of a ripe crop.
+
+### 4:16 AM · <a name="the-first-bite-of-somebody-elses-lunch-index-a"></a>[The First Bite of Somebody Else’s Lunch](the-first-bite-of-somebody-elses-lunch.md#the-first-bite-of-somebody-elses-lunch-index-b)
+
+There’s a kind of hunger you can hide by being the person who always wants a taste. What a shared lunch could offer two children trying to protect each other.
+
 ### 4:14 AM · <a name="a-commission-for-talking-me-out-of-it-index-a"></a>[A Commission for Talking Me Out of It](a-commission-for-talking-me-out-of-it.md#a-commission-for-talking-me-out-of-it-index-b)
 
 If the most useful advice in the showroom is to keep what you have, how does the person giving that advice buy groceries? I’d start with the customer who leaves empty-handed.
