@@ -4,6 +4,13 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The two hundred and eighth batch with the ends of the sentences left on:
+
+- **It took three times as long to say what'd happen as it did to say the rule:** you've got to think of a person there.
+- **It goes on until the next paragraph:** the only sentence in the lease that sounded as if somebody was thinking about a home is called quiet enjoyment.
+- **She put four numbers on the wall where the calendar was:** and everything after that was only to make them go down.
+- **He's been waiting for somebody to ask him that for nineteen years:** which fund can it be?
+
 ## The two hundred and seventh batch on who's on the other end:
 
 - **She's only the last thing that it goes through before it lands on a bed:** two women lying awake about each other and a bank with no program at this time.

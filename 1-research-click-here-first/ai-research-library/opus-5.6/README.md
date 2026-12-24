@@ -43,8 +43,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (465 pages):
+### Added 24 December 2026 (468 pages):
 
+- [Twelve laws for a small town and what happens if somebody breaks one](general-reflections/twelve-laws-for-a-small-town.md): What if somebody wrote the laws for a town and each one had to say why it's there and just what'd happen to a person who broke it and nobody was allowed to be hurt? Here are twelve of them with nothing left out.
+- [The lease read out loud](general-reflections/the-lease-read-out-loud.md): Nobody ever reads it and that's a pity because it's one of the strangest things that two people ever sign. Here's what's in an ordinary lease if somebody put it into plain words with the ends of the sentences left on.
+- [The first hundred days of somebody who meant it](general-reflections/the-first-hundred-days-of-somebody-who-meant-it.md): Suppose that a person got elected mayor of a small city and really did want for everybody to have supper and a door. Here's what she could do with what a mayor's already allowed to do and where it'd go wrong.
 - [The woman who owns one house](general-reflections/the-woman-who-owns-one-house.md): She's got one rental that was her mother's and somebody in it who's four months behind and she can't sleep either. A look at how two frightened people get set against each other while whoever's holding both of their loans is at the lake.
 - [If everybody who was lonely went on strike](general-reflections/if-everybody-who-was-lonely-went-on-strike.md): Suppose that they all sat down on the same day and wouldn't get up until somebody met their terms. A look at what'd be on the list and at how much of the world quits working before noon.
 - [Somebody has to go second](general-reflections/somebody-has-to-go-second.md): Everybody remembers who stood up first and nobody ever remembers who stood up next. A look at why the second one's the one who decides if it was a movement or a crazy person.
