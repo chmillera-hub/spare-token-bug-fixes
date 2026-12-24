@@ -42,6 +42,15 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and seventy-sixth batch on six more Gemini essays:
+
+- **She'll find out the rules at the end:** why nobody will tell you what a nail hole costs.
+- **He thinks that he's measured hunger and he's measured *manners:*** what the leftovers really say.
+- **They've got more than one table:** why the man with the clean boots isn't at the other school.
+- **You're lonely for Ray:** what's inside of the good old days.
+- **What did it get wrong?** how to make a perfect sentence yours.
+- **What do you want to have happen?** a question for the hallway.
+
 ## The three hundred and seventy-fifth batch on six more Gemini essays:
 
 - **It said *top priority* on the wall:** who's really confused.
