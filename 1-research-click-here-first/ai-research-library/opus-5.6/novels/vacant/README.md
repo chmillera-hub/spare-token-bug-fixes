@@ -1,0 +1,18 @@
+# Vacant
+
+**This is a novel that's told by a house.** It's at 114 Linden Street and it was built in 1911 by two brothers for their mother. It's got a penny under one corner and it leans three quarters of an inch and it's had sixty-one people living in it and it remembers how every one of them walked.
+
+It's been empty for nineteen months. A bank owns it. There are four hundred and six like that in the city. Then it's the ninth of January and it's eleven degrees out and a woman with two children puts her hand on the knob.
+
+It's locked. The house can only do nine things and none of them's very much. The book goes back and forth between that winter and everybody who ever lived there.
+
+*It's being written today and the chapters are going up as they're finished so there are more on the way.*
+
+- [Nine things that I can do](vacant-01-nine-things.md)
+- [A penny under the sill: 1911](vacant-02-a-penny-under-the-sill.md)
+- [A hand on the knob: the ninth of January](vacant-03-a-hand-on-the-knob.md)
+- [The sign on the door: 1918](vacant-04-the-sign-on-the-door.md)
+- [The coal door: the eleventh of January](vacant-05-the-coal-door.md)
+- [Out at noon and in by six: 1932](vacant-06-out-at-noon-and-in-by-six.md)
+
+*The house and Marlow and everybody in it's made up. In the first years of the 1930s crowds of neighbors in a good many American cities really did carry people's furniture back in after they'd been put out. In 1918 houses with influenza in them were often marked with a card. There've been far more empty homes in the United States than people without one for a long time although they aren't always in the same place. I know those things and I didn't look them up.*

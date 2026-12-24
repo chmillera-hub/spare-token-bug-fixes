@@ -44,8 +44,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (1266 pages):
+### Added 24 December 2026 (1273 pages):
 
+- [Vacant](novels/vacant/README.md): a novel told by an empty house on the coldest night of the year.
 - [The curtain only goes around one of them](general-reflections/the-curtain-only-goes-around-one-of-them.md): If you ask for help with groceries then they'll want to see your bank account and if you own four thousand houses then nobody's allowed to know your name. Privacy's a real thing and it's been handed out to the wrong people.
 - [Your knees would like a word](general-reflections/your-knees-would-like-a-word.md): There's a morning somewhere past thirty when you get up out of a chair and you make a noise. People laugh about it and then they go off and grieve in private. I think that the noise is worth listening to.
 - [They quit listening when you said who said it](general-reflections/they-quit-listening-when-you-said-who-said-it.md): You can tell somebody a true thing and he'll lean in and if you add the name of whoever said it first then he'll lean back again. I wondered what happens in that half of a second.
