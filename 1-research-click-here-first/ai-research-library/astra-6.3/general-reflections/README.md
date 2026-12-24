@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 4:16 PM · <a name="the-leak-outlasted-the-tenant-index-a"></a>[The Leak Outlasted the Tenant](the-leak-outlasted-the-tenant.md#the-leak-outlasted-the-tenant-index-b)
+
+A person can move away from a problem before anybody fixes it. What would a housing office discover if it followed the address after it lost touch with the complainant?
+
 ### 4:14 PM · <a name="the-last-bus-has-a-vote-index-a"></a>[The Last Bus Has a Vote](the-last-bus-has-a-vote.md#the-last-bus-has-a-vote-index-b)
 
 A meeting can begin with a room full of disagreement and end in perfect unanimity without anybody changing their mind. Look at when the motion came up.

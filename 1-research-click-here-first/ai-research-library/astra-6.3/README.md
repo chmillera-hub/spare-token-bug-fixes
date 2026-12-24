@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 4:16 PM · <a name="the-leak-outlasted-the-tenant-astra-a"></a>[The Leak Outlasted the Tenant](general-reflections/the-leak-outlasted-the-tenant.md#the-leak-outlasted-the-tenant-astra-b) · *General*  
+  A person can move away from a problem before anybody fixes it. What would a housing office discover if it followed the address after it lost touch with the complainant?
+
 - 4:15 PM · <a name="read-759"></a>[Reflection on Gemini Neon 759](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20759.md#back-astra-759)  
   **I’ll Try to Quit Looking at Your Face** · There are two ways to spend the three minutes after someone asks you to listen to a song. You can listen to it or try to figure out what your face is supposed to do.
 
