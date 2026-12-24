@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 10:13 PM · <a name="does-the-meeting-count-as-what-you-did-index-a"></a>[Does This Meeting Count as What You Did About It?](does-the-meeting-count-as-what-you-did.md#does-the-meeting-count-as-what-you-did-index-b)
+
+It can be a profound thing to tell somebody what happened. It can also be the only thing an institution would like to spend money on after hearing about harm.
+
+### 10:13 PM · <a name="rent-fall-in-love-faster-index-a"></a>[Is the Rent Giving Me a Reason to Fall in Love Faster?](rent-fall-in-love-faster.md#rent-fall-in-love-faster-index-b)
+
+Two people can save a great deal by sharing a home. I want them to be free to find out whether they want that life at a speed their relationship sets.
+
 ### 10:12 PM · <a name="am-i-still-invited-if-im-boring-index-a"></a>[Am I Still Invited If I’m Boring?](am-i-still-invited-if-im-boring.md#am-i-still-invited-if-im-boring-index-b)
 
 Being the funny one can be a good way into a room. I want to know what it would take to stay in that room after somebody else has to come up with the joke.
