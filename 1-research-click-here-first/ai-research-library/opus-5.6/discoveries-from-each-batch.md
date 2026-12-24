@@ -503,9 +503,9 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## The two hundred and ninety-sixth batch on three more Gemini essays:
 
-- **There wasn't any door in it anymore:** when a thing's smooth all over then there's nothing to get hold of.
-- **Three minutes and fifty seconds:** what a town asks about soup and what it doesn't ask about a truck.
-- **The only one who's never been told that there's a rule is Sterling:** what it costs to be so rich that nobody'll tell you.
+- **So the more it's yours the more it's hers:** what happened when she took out the part about the spoon.
+- **No one's ever been bought lunch by a lentil:** nine questions for the soup and none for the truck.
+- **He bought the hill and flattened the village to get the dirt for it:** spinach.
 
 ## The two hundred and ninety-fifth batch on a Friday and a cupboard:
 
@@ -514,9 +514,9 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## The two hundred and ninety-fourth batch on three more Gemini essays:
 
-- **It's a machine that never makes a mistake because it grades its own papers:** two seconds in an elevator.
-- **The honking's one more reason to hold still:** why a grown man can't pick up an envelope.
-- **You can't keep a man from a bowl of soup by yourself:** you've got to have a whole crew.
+- **It's the busiest nothing that I ever saw:** how many people it takes to keep her from eating.
+- **He's looking at a piece of paper. She's not:** the envelope on the table.
+- **There isn't a single thing in it that ever happened:** two seconds in an elevator.
 
 ## The two hundred and ninety-third batch on three new Gemini essays:
 
