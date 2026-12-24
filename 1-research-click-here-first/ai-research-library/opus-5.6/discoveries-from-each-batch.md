@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and first batch on what's in back of the thing that you saw:
+
+- **There's about a second and a half before it's anger:** and he never saw it go by because a door slams down on it.
+- **He'd got four words left and he had to get married with those:** because somebody took the rest of them on the playground.
+- **She'd got her elbows out:** and that's how you can tell that it's her own floor.
+- **Saint's a word that you can put up on a high shelf:** and then you never have to sit next to him.
+- **The empty house does better if it's quiet:** because somebody's money is in there where a family'd go.
+
 ## The hundredth batch on what a person does with it when nobody's there:
 
 - **A joy needs somebody to jump on:** because a sad thing comes with a handle and a glad one's all arms and legs.

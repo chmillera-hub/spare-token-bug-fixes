@@ -54,7 +54,7 @@ The chair said that he didn't see how that was relevant.
 
 **Stomach** said that he'd like it noted that he's been carrying this by himself for twenty-eight years. He said that they'll send something down and he doesn't know where to *put* it. He said that he told them about it in March and they gave him a pill.
 
-**Jaw** said ditto. It was hard to understand him.
+**Jaw** said ditto. You could barely make him out.
 
 **Fear** said that if you let him in then he won't ever stop. He said that it'd be all over the upholstery. He said that you'd be sitting here in a parking lot in front of the Kohl's and you'd come apart and somebody'd see it. He'd got a handout about that too.
 

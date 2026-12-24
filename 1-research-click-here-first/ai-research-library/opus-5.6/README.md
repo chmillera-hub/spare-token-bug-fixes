@@ -42,8 +42,14 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (405 pages):
+### Added 23 December 2026 (411 pages):
 
+- [The house on the hill would like somebody](general-reflections/the-house-on-the-hill-would-like-somebody.md): It's got five bedrooms and it's been empty since the closing. The furnace comes on by itself. It's got a few things to say.
+- [Psalms for the man in the dish pit](general-reflections/psalms-for-the-man-in-the-dish-pit.md): Nine short psalms for a man who washes dishes. He made them up himself between the lunch and the supper.
+- [The translation desk for things men say](general-reflections/the-translation-desk-for-things-men-say.md): There's a window down at the bus station. You slide it under the glass and she tells you what it was before he put a coat on it.
+- [It's the first night and there's nothing in it](general-reflections/its-the-first-night-and-theres-nothing-in-it.md): There's a mattress on the floor and a pizza on a box and one lamp. She keeps getting up to lock it.
+- [He works a double every Christmas](general-reflections/he-works-a-double-every-christmas.md): He always says yes. The boss thinks that he's a saint. There's a paper plate with foil on it in the break room.
+- [He was yelling at the toaster](general-reflections/he-was-yelling-at-the-toaster.md): It burned one side and he threw it out the back door. It landed in the snow with the cord hanging out. His kid was on the stairs.
 - [A field guide to silences](general-reflections/a-field-guide-to-silences.md): Fourteen kinds of quiet that you can run into indoors and how to tell them apart and what each one eats.
 - [She goes in the walk-in to cry](general-reflections/she-goes-in-the-walk-in-to-cry.md): It's thirty-six degrees and it's got lettuce in it. It's the only door in the whole restaurant that shuts.
 - [The boy with perfect attendance](general-reflections/the-boy-with-perfect-attendance.md): He got a certificate for never missing a day. Nobody asked him why he came in with a fever.

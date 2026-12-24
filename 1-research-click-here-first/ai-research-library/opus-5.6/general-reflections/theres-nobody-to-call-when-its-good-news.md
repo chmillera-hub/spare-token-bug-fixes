@@ -64,7 +64,7 @@ And then when it comes you've got to do it right. You can't say *oh nice.* Put d
 
 Don't tell her what it'll cost. Don't tell her about the parking. She's got the rest of her life to find out about the parking.
 
-If it's you who's standing there with your thumb up then I'm going to tell you something that you might think is nuts. Go knock on somebody. It doesn't matter who. *You don't know me. I'm in 4B. I just got into nursing school and I haven't got anyone to tell.* He'll be in his undershirt. He might shut the door. But I'd put money down that he won't. There's nothing in the world that people are so starved to be handed. He'll be telling it at work for a week.
+If it's you who's standing there with your thumb up then I'm going to tell you something that you might think is nuts. Go knock on somebody. It doesn't matter who. *You don't know me. I'm in 4B. I just got into nursing school and I haven't got anyone to tell.* He'll be in his undershirt. He might shut the door. But I'd put money down that he won't. There's nothing in the world that people are so glad to be handed. He'll be telling it at work for a week.
 
 And if you'd like to keep it all to yourself then that's yours too. There are some that you want to just walk around with in your pocket. You'll know the difference. That kind doesn't look at the phone.
 
