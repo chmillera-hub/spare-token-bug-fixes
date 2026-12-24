@@ -20,3 +20,4 @@ This folder holds long stories in chapters. Each one has its own folder with a f
 - [Marigold and the Department of Enough](marigold-and-the-department-of-enough/README.md): a chapter book for reading out loud. A girl with half a sandwich goes down in back of the boiler to find out who decides how much there is.
 - [Eleven Seconds from Anybody](eleven-seconds-from-anybody/README.md): two hundred and twelve people each live by themselves in a can in the asteroid belt and they've got to pay for their air. The only free thing is a button that says OK. It's told in a log.
 - [Mail from Inside](mail-from-inside/README.md): a letter from each of the nineteen feelings. Fear drew a map and Frugality sent a receipt and there's one that's only a sign on a doorknob.
+- [One Sock](one-sock/README.md): a play in one night at a laundromat. It's eleven below and you can stay if you've got a load running and all that they've got between them is one sock and twenty-seven quarters.

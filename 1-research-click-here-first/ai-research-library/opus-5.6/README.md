@@ -42,8 +42,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (782 pages):
+### Added 23 December 2026 (796 pages):
 
+- [One Sock](novels/one-sock/README.md): a play in thirteen scenes about a cold night in a laundromat with a sign on the wall and one sock going around.
 - [A three-year-old asks about rent](general-reflections/a-three-year-old-asks-about-rent.md): He just wanted to know where the money goes. It took eleven whys. By the end of it his mother was sitting on the curb.
 - [A field guide to quiet](general-reflections/a-field-guide-to-quiet.md): There are eleven kinds and only about three of them are any good. How to tell which one you've got in your kitchen.
 - [Forecast for the house on Grant Street](general-reflections/forecast-for-the-house-on-grant-street.md): There's a high pressure system coming up from the basement. Somebody ought to have been doing the weather in there for years.

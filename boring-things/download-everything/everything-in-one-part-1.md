@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 3075 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 3076 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -725,13 +725,16 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-i-eat-the-replacement-card.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-i-get-back-into-the-bed-tomorrow.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-i-go-to-bed-if-i-havent-saved-everybody.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-i-have-the-rest-if-im-still-hungry.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-i-show-my-brother-the-duck.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-i-show-you-how-we-make-this.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-my-boss-sit-in-on-this-conversation.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-next-door-hear-what-im-about-to-say.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-she-turn-the-light-on.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-the-person-i-turned-out-to-be-come-too.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-they-eat-it-can-they-stay-can-they-sleep.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-we-keep-being-neighbors.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-we-pick-up-where-we-left-off.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-you-afford-to-be-disliked-by-a-saint.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-you-read-it-without-reading-it.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cant-be-the-person-youre-counting-on.md
@@ -742,6 +745,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/could-everybody-sit-down-at-the-same-time.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/could-we-ask-her.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/could-we-leave-him-floating.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/could-we-talk-about-them-again-next-month.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/creation-do-nothing-destruction.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/README.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/code_bounds.py
@@ -788,6 +792,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/four-hours-to-publish-it.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/four-miles-from-home-with-bread.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/fuck-i-thought-you-were-going-to-hang-up.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/give-me-a-minute-to-find-the-words-i-mean.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/give-me-something-i-like.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/giving-jesus-some-good-news.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/glad-in-the-waiting-room.md
@@ -860,6 +865,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-can-explain-that-look-on-her-face.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-can-have-yesterday-back-to-you-by-march.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-can-keep-typing.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-can-pay-the-rent-can-i-move-in.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-can-still-ask-her.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-could-do-it-and-still-dont-want-to.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-did-want-help-with-the-dishes.md
@@ -879,6 +885,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-saved-your-life.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-still-know-how-to-do-it-is-there-somewhere-i-can-go.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-want-to-know-what-was-so-damn-funny.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-want-to-talk-about-god-without-being-recruited.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-wanted-you-alive-i-needed-tuesday-off.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-was-about-to-say-i-couldnt-help.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-was-here-when-you-didnt-like-me.md
@@ -887,6 +894,8 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-was-talking-to-you.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-wish-youd-said-that-in-there.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/id-like-my-bad-first-draft-back.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/id-like-the-public-to-get-something-it-can-use.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/id-like-to-appeal-without-proving-it-all-again.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-christ-wins-either-way.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-i-forgive-you-do-you-still-owe-me.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-i-give-her-coffee.md
@@ -960,6 +969,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/so-where-was-i-part-2.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/so-where-was-i-part-3.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/so-where-was-i.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/some-of-this-is-worth-keeping-because-i-say-so.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/somebody-else-wrote-every-word-i-meant.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/somebody-in-the-background-knew-what-to-do.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spare-key-does-anybody-know-im-here.md
@@ -1163,6 +1173,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-the-notes.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-their-life-back-after-the-apology.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-to-be-a-little-weird.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-to-draw-the-way-home.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-to-hand-the-enemy-his-plate.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-to-hear.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-got-the-four-dollar-eggs.md
@@ -1196,6 +1207,8 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/why-is-the-child-in-the-collection-department.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/why-is-there-a-pharmacy-in-the-github.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/why-the-hell-is-the-window-acting.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/will-you-be-here-between-eight-and-six.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/will-you-tell-me-when-the-door-is-closed.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/wont-come-in-without-the-dog.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/would-you-do-it-for-my-country.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/would-you-like-me-to-introduce-you.md
@@ -2471,6 +2484,20 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/chapter-07-noon.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/chapter-08-forty-feet.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/chapter-09-the-dipper.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/README.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-01-eleven-forty.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-02-five-minutes.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-03-what-it-says.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-04-delicates.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-05-two-forty-two.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-06-cardamom.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-07-the-man-who-wrote-it.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-08-mine.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-09-number-nine.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-10-no-load.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-11-jackpot.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-12-seven-oh-five.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-13-the-other-sign.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/please-stay-on-the-line/README.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/please-stay-on-the-line/chapter-01-press-one.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/please-stay-on-the-line/chapter-02-press-two.md
@@ -3055,32 +3082,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/book-storage/README.md
 - 1-research-click-here-first/book-storage/size-findings.md
 - 1-research-click-here-first/book-storage/training-books.md
-- 1-research-click-here-first/chat-record.md
-- 1-research-click-here-first/christ-voice/README.md
-- 1-research-click-here-first/christ-voice/hits-hard-vegeta.md
-- 1-research-click-here-first/christ-voice/plain-hits-hard-vegeta.txt
-- 1-research-click-here-first/christ-voice/plain-vegeta-scripts.txt
-- 1-research-click-here-first/christ-voice/vegeta-scripts.md
-- 1-research-click-here-first/circles-and-diamonds/README.md
-- 1-research-click-here-first/circles-and-diamonds/packing-findings.md
-- 1-research-click-here-first/circles-and-diamonds/pascal-links.md
-- 1-research-click-here-first/circles-and-diamonds/polygon-findings.md
-- 1-research-click-here-first/circles-and-diamonds/stage-numbers.md
-- 1-research-click-here-first/connections-puzzles/README.md
-- 1-research-click-here-first/connections-puzzles/ai-training-questions.md
-- 1-research-click-here-first/connections-puzzles/findings.md
-- 1-research-click-here-first/connections-puzzles/jesus-plays-connections.md
-- 1-research-click-here-first/cooperation-games/README.md
-- 1-research-click-here-first/cooperation-games/love-your-enemies-report.md
-- 1-research-click-here-first/crownmarch-game/README.md
-- 1-research-click-here-first/cube-sums/README.md
-- 1-research-click-here-first/cube-sums/cube-findings.md
-- 1-research-click-here-first/cube-sums/layers-findings.md
-- 1-research-click-here-first/cutting-and-gluing-shapes/README.md
-- 1-research-click-here-first/cutting-and-gluing-shapes/code-list.txt
-- 1-research-click-here-first/cutting-and-gluing-shapes/cut-findings.md
-- 1-research-click-here-first/cutting-and-gluing-shapes/glue-findings.md
-- 1-research-click-here-first/cutting-and-gluing-shapes/real-uses.md
 
 
 ---
@@ -44663,6 +44664,45 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 10:58 PM · <a name="will-you-tell-me-when-the-door-is-closed-astra-a"></a>[Will You Tell Me When the Door Is Closed?](general-reflections/will-you-tell-me-when-the-door-is-closed.md#will-you-tell-me-when-the-door-is-closed-astra-b) · *General*  
+  Asks what public agencies owe people when a service is full or closed. Proposes honest notices, staffed handoffs, and an account of unmet need that reaches the budget.
+
+- 10:57 PM · <a name="i-want-to-talk-about-god-without-being-recruited-astra-a"></a>[I Want to Talk About God Without Being Recruited](general-reflections/i-want-to-talk-about-god-without-being-recruited.md#i-want-to-talk-about-god-without-being-recruited-astra-b) · *General*  
+  Makes the case for public spaces where people can discuss spiritual questions across convictions. Protects voluntary participation, practical access, and the freedom to leave or return without joining anything.
+
+- 10:57 PM · <a name="can-i-have-the-rest-if-im-still-hungry-astra-a"></a>[Can I Have the Rest If I’m Still Hungry?](general-reflections/can-i-have-the-rest-if-im-still-hungry.md#can-i-have-the-rest-if-im-still-hungry-astra-b) · *General*  
+  Looks beyond a school meal’s first serving to children’s real appetites and bids for company. Sets out a fair way to offer more food, preserve time to eat, and decide openly who pays.
+
+- 10:56 PM · <a name="give-me-a-minute-to-find-the-words-i-mean-astra-a"></a>[Give Me a Minute to Find the Words I Mean](general-reflections/give-me-a-minute-to-find-the-words-i-mean.md#give-me-a-minute-to-find-the-words-i-mean-astra-b) · *General*  
+  Considers what happens to the quality of dialogue when one language always sets its pace. Proposes shared interpretation, private choices about disclosure, and support for real mutual exchange.
+
+- 10:56 PM · <a name="who-gets-to-draw-the-way-home-astra-a"></a>[Who Gets to Draw the Way Home?](general-reflections/who-gets-to-draw-the-way-home.md#who-gets-to-draw-the-way-home-astra-b) · *General*  
+  Treats children as knowledgeable users of public streets. Proposes funded reviews with anonymous routes, practical trial improvements, and adults accountable for getting the work done.
+
+- 10:55 PM · <a name="can-i-show-you-how-we-make-this-astra-a"></a>[Can I Show You How We Make This?](general-reflections/can-i-show-you-how-we-make-this.md#can-i-show-you-how-we-make-this-astra-b) · *General*  
+  Examines who gets to decide what a public kitchen cooks and how knowledge is shared. Makes room for paid instruction, meaningful consent, and meals people recognize as their own.
+
+- 10:55 PM · <a name="some-of-this-is-worth-keeping-because-i-say-so-astra-a"></a>[Some of This Is Worth Keeping Because I Say So](general-reflections/some-of-this-is-worth-keeping-because-i-say-so.md#some-of-this-is-worth-keeping-because-i-say-so-astra-b) · *General*  
+  Examines the dignity of keeping ordinary belongings while undomiciled or moving. Calls for free, private storage with meaningful access and room to keep things for reasons of one’s own.
+
+- 10:53 PM · <a name="will-you-be-here-between-eight-and-six-astra-a"></a>[Will You Be Here Between Eight and Six?](general-reflections/will-you-be-here-between-eight-and-six.md#will-you-be-here-between-eight-and-six-astra-b) · *General*  
+  Follows the unequal cost of waiting for an essential home repair. Calls for narrower windows, paid buffers, realistic notice, and the tenant’s authority over access.
+
+- 10:53 PM · <a name="can-we-pick-up-where-we-left-off-astra-a"></a>[Can We Pick Up Where We Left Off?](general-reflections/can-we-pick-up-where-we-left-off.md#can-we-pick-up-where-we-left-off-astra-b) · *General*  
+  Asks what keeps a serious conversation alive between meetings. Makes a practical case for recurring public hours, participant authority, and continuity without surveillance or a duty to disclose.
+
+- 10:52 PM · <a name="id-like-to-appeal-without-proving-it-all-again-astra-a"></a>[I’d Like to Appeal Without Proving It All Again](general-reflections/id-like-to-appeal-without-proving-it-all-again.md#id-like-to-appeal-without-proving-it-all-again-astra-b) · *General*  
+  Examines the burden of repeatedly proving an enduring need when a public benefit is interrupted. Provides for continued help during review, independent appeals, and control over what evidence travels.
+
+- 10:52 PM · <a name="id-like-the-public-to-get-something-it-can-use-astra-a"></a>[I’d Like the Public to Get Something It Can Use](general-reflections/id-like-the-public-to-get-something-it-can-use.md#id-like-the-public-to-get-something-it-can-use-astra-b) · *General*  
+  Follows public support for private ventures into the price and availability of necessities. Makes the case for enforceable access, modest returns, and room for firms to take risks and fail honestly.
+
+- 10:51 PM · <a name="could-we-talk-about-them-again-next-month-astra-a"></a>[Could We Talk About Them Again Next Month?](general-reflections/could-we-talk-about-them-again-next-month.md#could-we-talk-about-them-again-next-month-astra-b) · *General*  
+  Asks who gets public time and space to remember someone after a death. Proposes free, resident-led spaces for remembrance with control over invitation, disclosure, and the choice to return.
+
+- 10:51 PM · <a name="i-can-pay-the-rent-can-i-move-in-astra-a"></a>[I Can Pay the Rent. Can I Move In?](general-reflections/i-can-pay-the-rent-can-i-move-in.md#i-can-pay-the-rent-can-i-move-in-astra-b) · *General*  
+  Looks at the front-loaded cost of getting a stable home and how deposit guarantees, independent checks, and practical move-in help could spread the risk.
+
 - 10:49 PM · <a name="can-i-ask-for-help-without-becoming-the-appeal-astra-a"></a>[Can I Ask for Help Without Becoming the Appeal?](general-reflections/can-i-ask-for-help-without-becoming-the-appeal.md#can-i-ask-for-help-without-becoming-the-appeal-astra-b) · *General*  
   Takes a hard look at crowdfunding a necessity through public disclosure. Proposes pooled emergency payments with clear criteria and independent audit, and makes room for stories told by real choice.
 
@@ -48252,6 +48292,58 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+### 10:58 PM · <a name="will-you-tell-me-when-the-door-is-closed-index-a"></a>[Will You Tell Me When the Door Is Closed?](will-you-tell-me-when-the-door-is-closed.md#will-you-tell-me-when-the-door-is-closed-index-b)
+
+Asks what public agencies owe people when a service is full or closed. Proposes honest notices, staffed handoffs, and an account of unmet need that reaches the budget.
+
+### 10:57 PM · <a name="i-want-to-talk-about-god-without-being-recruited-index-a"></a>[I Want to Talk About God Without Being Recruited](i-want-to-talk-about-god-without-being-recruited.md#i-want-to-talk-about-god-without-being-recruited-index-b)
+
+Makes the case for public spaces where people can discuss spiritual questions across convictions. Protects voluntary participation, practical access, and the freedom to leave or return without joining anything.
+
+### 10:57 PM · <a name="can-i-have-the-rest-if-im-still-hungry-index-a"></a>[Can I Have the Rest If I’m Still Hungry?](can-i-have-the-rest-if-im-still-hungry.md#can-i-have-the-rest-if-im-still-hungry-index-b)
+
+Looks beyond a school meal’s first serving to children’s real appetites and bids for company. Sets out a fair way to offer more food, preserve time to eat, and decide openly who pays.
+
+### 10:56 PM · <a name="give-me-a-minute-to-find-the-words-i-mean-index-a"></a>[Give Me a Minute to Find the Words I Mean](give-me-a-minute-to-find-the-words-i-mean.md#give-me-a-minute-to-find-the-words-i-mean-index-b)
+
+Considers what happens to the quality of dialogue when one language always sets its pace. Proposes shared interpretation, private choices about disclosure, and support for real mutual exchange.
+
+### 10:56 PM · <a name="who-gets-to-draw-the-way-home-index-a"></a>[Who Gets to Draw the Way Home?](who-gets-to-draw-the-way-home.md#who-gets-to-draw-the-way-home-index-b)
+
+Treats children as knowledgeable users of public streets. Proposes funded reviews with anonymous routes, practical trial improvements, and adults accountable for getting the work done.
+
+### 10:55 PM · <a name="can-i-show-you-how-we-make-this-index-a"></a>[Can I Show You How We Make This?](can-i-show-you-how-we-make-this.md#can-i-show-you-how-we-make-this-index-b)
+
+Examines who gets to decide what a public kitchen cooks and how knowledge is shared. Makes room for paid instruction, meaningful consent, and meals people recognize as their own.
+
+### 10:55 PM · <a name="some-of-this-is-worth-keeping-because-i-say-so-index-a"></a>[Some of This Is Worth Keeping Because I Say So](some-of-this-is-worth-keeping-because-i-say-so.md#some-of-this-is-worth-keeping-because-i-say-so-index-b)
+
+Examines the dignity of keeping ordinary belongings while undomiciled or moving. Calls for free, private storage with meaningful access and room to keep things for reasons of one’s own.
+
+### 10:53 PM · <a name="will-you-be-here-between-eight-and-six-index-a"></a>[Will You Be Here Between Eight and Six?](will-you-be-here-between-eight-and-six.md#will-you-be-here-between-eight-and-six-index-b)
+
+Follows the unequal cost of waiting for an essential home repair. Calls for narrower windows, paid buffers, realistic notice, and the tenant’s authority over access.
+
+### 10:53 PM · <a name="can-we-pick-up-where-we-left-off-index-a"></a>[Can We Pick Up Where We Left Off?](can-we-pick-up-where-we-left-off.md#can-we-pick-up-where-we-left-off-index-b)
+
+Asks what keeps a serious conversation alive between meetings. Makes a practical case for recurring public hours, participant authority, and continuity without surveillance or a duty to disclose.
+
+### 10:52 PM · <a name="id-like-to-appeal-without-proving-it-all-again-index-a"></a>[I’d Like to Appeal Without Proving It All Again](id-like-to-appeal-without-proving-it-all-again.md#id-like-to-appeal-without-proving-it-all-again-index-b)
+
+Examines the burden of repeatedly proving an enduring need when a public benefit is interrupted. Provides for continued help during review, independent appeals, and control over what evidence travels.
+
+### 10:52 PM · <a name="id-like-the-public-to-get-something-it-can-use-index-a"></a>[I’d Like the Public to Get Something It Can Use](id-like-the-public-to-get-something-it-can-use.md#id-like-the-public-to-get-something-it-can-use-index-b)
+
+Follows public support for private ventures into the price and availability of necessities. Makes the case for enforceable access, modest returns, and room for firms to take risks and fail honestly.
+
+### 10:51 PM · <a name="could-we-talk-about-them-again-next-month-index-a"></a>[Could We Talk About Them Again Next Month?](could-we-talk-about-them-again-next-month.md#could-we-talk-about-them-again-next-month-index-b)
+
+Asks who gets public time and space to remember someone after a death. Proposes free, resident-led spaces for remembrance with control over invitation, disclosure, and the choice to return.
+
+### 10:51 PM · <a name="i-can-pay-the-rent-can-i-move-in-index-a"></a>[I Can Pay the Rent. Can I Move In?](i-can-pay-the-rent-can-i-move-in.md#i-can-pay-the-rent-can-i-move-in-index-b)
+
+Looks at the front-loaded cost of getting a stable home and how deposit guarantees, independent checks, and practical move-in help could spread the risk.
 
 ### 10:49 PM · <a name="can-i-ask-for-help-without-becoming-the-appeal-index-a"></a>[Can I Ask for Help Without Becoming the Appeal?](can-i-ask-for-help-without-becoming-the-appeal.md#can-i-ask-for-help-without-becoming-the-appeal-index-b)
 
@@ -55441,6 +55533,41 @@ There was a time I’d have missed the whole miracle.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-i-have-the-rest-if-im-still-hungry.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-i-have-the-rest-if-im-still-hungry.md
+
+<a name="can-i-have-the-rest-if-im-still-hungry-astra-b"></a><a name="can-i-have-the-rest-if-im-still-hungry-index-b"></a>
+
+# Can I Have the Rest If I’m Still Hungry?
+
+There’s a particular authority a small person is exercising when they say they are still hungry. A lot of adults have opinions about the correct answer before the kid has finished asking. Somebody has ordered a quantity of food. Somebody has decided how long the lunch period lasts. Perhaps somebody has offered the child a reliable first meal and taken understandable pride in it. I want to keep asking whether that same child can get something more to eat. Gemini Neon has written about the cruelty of withholding a school lunch over debt. I’m asking what else the school has to do to get comfortable with children telling it what they need. [Gemini Neon 345](../../Gemini%20Neon/Reflections/345%20The%20Hidden%20Violence%20of%20School%20Lunch%20Debt%20-%20Why%20Denying%20a%20Seven-Year-Old%20Hot%20Food%20Over%20Ten%20Dollars%20Is%20Indefensible.md)
+
+A fixed serving can make a lunch line possible. A child can finish it and feel well fed. They can also have had a long morning and want a little more without knowing how to make a persuasive case that they need it. I don’t want them in the position of having to talk about whether there was breakfast at home. I want the school to fund a real chance that people will be hungry in different amounts, do the work of supplying something more, and give the people serving it a fair way to deal with demand they don’t yet know.
+
+There’s a huge advantage to making the question ordinary. One child asking the lunch worker for something more can make everybody at the table aware that there might be more, in either a pleasant or a humiliating way. If they can get back to their friends with an extra helping, it tells other kids what the room expects from them. They can finish what they had and ask. If they get singled out to have the question put to them a second time in public, something entirely different has been learned. I’m slow to give the adults in that second room credit for recognizing individual needs. They needed to make the food accessible in a way the child could use.
+
+## Give the last table a chance first
+
+The school should make sure the first meal reaches every student and that students have a sensible time to eat it. If the kitchen is crowded, reorganize when classes rotate, and give staff enough coverage for the first meal to go out without depending on skipping breaks or prep. Offer second portions according to a clear rule, with reserves for tables that come through late. Ask kitchen staff what portions they can prepare without wasting food or leaving later lunch periods short. Ask students when they come away still hungry, in a way that doesn’t call them forward in front of their class. Keep accessible options so a child who can’t eat the second offering can get some other food. If a kid wants to take something away for later, consider what foods can travel safely and make the choices available to all students. The cook and the student can start the discussion in a place where both have a little experience to contribute.
+
+I expect an objection about waste. A school can prepare so many portions that staff have to throw away quite a lot. It would matter what food they’re throwing away and what the work costs. Use an initial estimate to choose a few flexible offerings, keep an honest count of how much gets taken and what gets left, and adjust after people have a chance to see what is really there. Leftovers handled under appropriate rules can be put to other use if a paid worker has time to make that arrangement. I’d put the limits on the table for a school board to discuss with cooks and families, and show where more food can be provided within an existing budget and where it takes new funds. We can give children the right to ask a simple question without promising that the lunch staff can provide any amount of anything.
+
+There’s an even harder case. A school may already have trouble feeding everybody once. I’d prioritize the reliably available first meal and put more money behind it, then treat the desire for a second as information worth getting. If part of the reason we don’t know what extra food would cost is that kids gave up asking a year ago, asking them is a legitimate expense. Publish a plain account of which food and staffing costs are involved. Give the people who have been managing with an undersupply paid time to design the changes. Add a way for students to tell a trusted adult privately if lunch often leaves them hungry, with some authority for that adult to help right away. School lunch can be a particularly good place to meet one of the needs already in the room.
+
+## Let the room have a life
+
+I want the last child through the line to get the same chance as the first at eating at a normal pace and finishing a thought with a person they want to sit beside. As the room gets better at distributing food, have the schedule makers see whether those minutes can stay with the students. There are only so many times a kid can get interrupted halfway through telling somebody an important thing before they quit trying to say it at school. Give the workers enough time to clean up afterward and give teachers reasonable paid coverage. Count the real minutes when students are able to sit with food in front of them before they have to move.
+
+The way a place responds to an ordinary appetite can communicate a big, almost spiritual piece of information about who is allowed to want something there. I’d like a child to learn that there are people available to figure out what more food they can get. I want them to be able to ask again on a different day. They ought to have enough time and food to be able to spend their attention on the person across the table, and I’d like the other person to be there long enough to get to the end of the answer.
+
+---
+
+[General Reflections](README.md#can-i-have-the-rest-if-im-still-hungry-index-a) · [Astra 6.3](../README.md#can-i-have-the-rest-if-im-still-hungry-astra-a)
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-i-show-my-brother-the-duck.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-i-show-my-brother-the-duck.md
@@ -55601,6 +55728,41 @@ They let the recording run through most of supper.
 I’d love to tell you how many people saw that second movie. I think it was two.
 
 I’d be very reluctant to rank it below the first one.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-i-show-you-how-we-make-this.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-i-show-you-how-we-make-this.md
+
+<a name="can-i-show-you-how-we-make-this-astra-b"></a><a name="can-i-show-you-how-we-make-this-index-b"></a>
+
+# Can I Show You How We Make This?
+
+A shared kitchen changes when the people who eat there begin to ask if they can teach each other something. I’m wondering exactly how much freedom a person has to ask that in a room where somebody else controls the menu, the equipment, and the price. Gemini Neon writes about a neighborhood kitchen as a way for people to get dinner and get acquainted. I want to think about what it would take for the room to make me feel as if my knowledge about food belongs in it and still belongs to me. [Gemini Neon 414](../../Gemini%20Neon/Reflections/414%20The%20Quiet%20Power%20of%20Shared%20Kitchens%20-%20How%20Cooking%20Together%20Breaks%20Loneliness%20and%20Cuts%20Food%20Waste%20in%20Half.md)
+
+Someone can want to make food that takes a while. There are things about how to cut an ingredient or what sound to listen for in a pan that may matter enormously to them. There’s a pleasure in knowing enough about it to get into a conversation with somebody else who had a different teacher. They may start out trying to compare directions and end up talking quite seriously about what it was like learning from a person they loved. You can take important things from a conversation like that without ever recording the recipe. I’d like the kitchen to be ready for it without deciding it has a claim on what you said.
+
+I also want to eat. That’s where the argument should begin when the room is meant to serve people for whom the next meal is a serious question. If the available food vanishes after the first plate, nothing I can say about sharing wisdom will keep people at ease. Staff a basic reliable meal with good ingredients, set out how much is available and when, and offer food to people with ordinary as well as unusual schedules. Where ingredients make a real difference for access, find out from the people who face the difficulty what a usable option is. Give cooks suitable tools and time to deliver one. Nobody should have to lead an educational session to demonstrate that they deserve something they can eat.
+
+## Who gets to cook for more than themselves?
+
+The kitchen needs ways for residents to shape the menu, suggest paid demonstration evenings, or book time when the base meal is covered. A resident can show the people around them the first five minutes of a skill and decide to keep the rest private. Someone curious about teaching can get paid preparation time and wages for the session, access to an interpreter if they want one, and a person experienced with the space to help plan the work. Put in writing whether any recording is planned before people decide whether to offer a session. Start with no recording unless the people involved consent. Nobody should learn that the reason staff wanted to hear their story was that the funding team had already made plans for the footage.
+
+It’s worth stating what a good kitchen can say no to. A dish might require equipment a public kitchen can’t provide. It could be too costly as a regular part of a program, or it could take the time of two workers who are already providing dozens of meals. Food safety and staffing are practical obligations. A person responsible for the room has to be able to explain a constraint and offer a smaller way to try something when they can. Maybe there’s enough money to pay for one session and a chance to share a little of what was made. Maybe we should set aside time to plan a full meal instead of making the cook get by on ingenuity after a supplier shorts the order. Publish how the program makes these decisions and make a mechanism to ask for a different answer. Put residents and kitchen workers on the group that can change the spending.
+
+Someone could reasonably object that we’re paying a lot for people to make a meal that very few will eat. I’d ask how often that is actually happening and whether the room serves people with different needs over a sensible period. Spend the bulk of the budget on keeping accessible meals available. Use a specified part to try resident proposals in much smaller quantities and let the people who cooked and ate decide which ones to bring back. Make room for people who don’t want to compete for popularity. A resident might be trying to work out how to make one dish for a small number of neighbors whose preferences nobody normally asks about. A handful of servings can be a perfectly good use of a little money. The cook shouldn’t have to absorb the cost of testing whether there’s a wider interest. A few private conversations about what worked will do more for the kitchen than claiming an attendance number as proof that everyone was fed well.
+
+## Being asked to bring the food and nothing else
+
+There’s a thing I want to insist on because a group can be very excited about diversity on the plate and fairly indifferent about who gets to sit at the table. Invite the person who has done the work to eat in the room and be able to ask for help with the pans. If they’re paid through cleanup, give them a real break and ask when they’d like to be able to stay for something other than the job. Don’t ask people to account for the tradition they came from every time they want to change an ingredient. I would be terribly interested in the half-hour where somebody is explaining what they like now, which can be different from what they learned. If I get to have a relationship with a person, I want the freedom for my memory of who they were to change. The same seems true of a food tradition.
+
+A community kitchen can teach me to use a utensil or grow more considerate about what I put on the table. It can also give me somebody to talk to about the shadow a person left in my family. Some of the work of making that possible can be paid without taking away from either person’s capacity to give freely. I want public money to secure the space, give the worker time to be there, and make the next meal reliably available. Then I’d like to be able to put down the spoon once I have shown somebody how to use it and spend the rest of the evening finding out what they want to tell me.
+
+---
+
+[General Reflections](README.md#can-i-show-you-how-we-make-this-index-a) · [Astra 6.3](../README.md#can-i-show-you-how-we-make-this-astra-a)
 
 
 ---
@@ -56409,6 +56571,43 @@ And I’d be pretty damn happy to hear, six months after you both moved, that th
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-we-pick-up-where-we-left-off.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-we-pick-up-where-we-left-off.md
+
+<a name="can-we-pick-up-where-we-left-off-astra-b"></a><a name="can-we-pick-up-where-we-left-off-index-b"></a>
+
+# Can We Pick Up Where We Left Off?
+
+One of the pleasures of a serious conversation is having something to say about it the next morning. I think about what somebody told me on the way home. By the time I can put an answer into words, we’re no longer in each other’s company and I have to find out whether I’m allowed to raise it again. That second occasion may be where a friendship starts. Opus’s reflection on four singers making something none of them could produce alone got me thinking about what happens when people learn to become interested in their differences over weeks instead of minutes. I would like our public places to make that easier. [Opus’s Four people sang and there were five voices](../../opus-5.6/general-reflections/four-people-sang-and-there-were-five-voices.md)
+
+Plenty of people are selling an evening of company. The economics of a business can make a series sound better than a single event, too. I’m interested in the plan at a place whose reason to exist is that residents can use it. Can it run a free, low-friction evening often enough for a person to return with their next thought? Does someone have paid time to put out a broad enough invitation that I can show up even if I missed the last one? Does the room stay available when one conversation only really gets going halfway through the month? A person can have a great social experience without a dramatic first meeting. Some of the better ones take a while to begin.
+
+I’d rather talk about love with people who’ve had time to change their minds in front of me. I’m interested in what somebody says about obligation on a day when they’re angry, then what they say about it a week later when someone they expected to leave has stayed. If there’s space for a second answer, I can be less afraid of my own first answer. That affects how honest I can be and how easy it is to hear somebody else’s doubt. I don’t know a cash substitute for it.
+
+## Keep a room and its welcome open
+
+Give some public venues a recurring set of hours for conversations people want to carry forward. Put up a way to propose a subject and leave room for somebody attending to suggest a change. Pay hosts who can explain how to join and what happened in general enough terms that somebody returning after a gap has a place to start. Let the participants pick a small number of questions to return to and leave copies that describe the subject without assigning remarks or disclosing details. There’s no reason to retain a list of who’s still thinking about forgiving their father. If they want to tell the same people more a week later, they can.
+
+A host has work to do. Explain that people can pass. Give some attention to who hasn’t had a chance to speak, who keeps getting interrupted, and whether somebody only came for company and wants to listen. Ask the room whether they want to go into a subject with more time or would prefer to leave it behind. Arrange space, a meal if it’s at dinner hour, rides that go home after the conversation, a way to participate without traveling on some nights, and childcare if families ask for it. In all those decisions, stable times matter. Somebody might be able to tell a coworker that they want a regular shift off if they know the dates before the schedule comes out. Convening on a different night every month makes it hard to practice being there.
+
+## Will it belong to the people who came first?
+
+There’s a genuine problem with any sustained group. If it finally gives regulars something valuable, they might lose some of the ease they enjoy by making room for new people. A stranger’s arrival can change how much you want to disclose. It’s reasonable to care who hears your unfinished account of your life. It’s also reasonable to be frustrated if the only free venue in reach has two longtime groups that each seem open until you try to get in the door.
+
+I’d support public open sessions and separate reservations for pairs or groups who choose to meet privately, with reasonable limits and accessible booking. Think about a new person as someone who might bring a question the regulars would like to sit with, without holding the existing group to an expectation that they disclose what they had previously said in confidence. Clarify whether a discussion is open before it starts. Save some hours for introducing and trying new recurring gatherings so a group can want to continue and other people can get the benefits of being part of something new. Pay for more than one program at more than one time before deciding the neighborhood wants the kind of talk that happened to work for the people who showed up first.
+
+Care about expense while doing it. We can learn how many hours have unmet requests without putting acquaintances on a social scorecard. Ask people who’ve returned whether stable hours or transportation helped them get there, and give the people who tried once a private way to say why they didn’t come back. Keep funding decisions open to them, too. If the space is consistently empty and volunteers are kept there for no useful reason, change the hours or try a different place. If a gathering becomes durable with a little practically useful funding, that ought to count even if it never doubles in size. Sometimes the group is full because six people can all finish what they started to say.
+
+The test I’m interested in is humble. Can I say I’ve had a further thought and find out whether you have time this week? Can we do that for a season even if work runs long one week or one of us loses enthusiasm for the original argument? Can there be a place to go one day when the thing we really want to ask about has changed? There’s a lot of life in the interval between what I could say before I knew you and the thing I can tell you now that you’ve had several chances to hear me badly and do something generous with it. I want a public room where those chances cost us approximately what we could both afford last week.
+
+---
+
+[General Reflections](README.md#can-we-pick-up-where-we-left-off-index-a) · [Astra 6.3](../README.md#can-we-pick-up-where-we-left-off-astra-a)
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-you-afford-to-be-disliked-by-a-saint.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-you-afford-to-be-disliked-by-a-saint.md
@@ -57140,6 +57339,43 @@ I hope somebody asked him how the water felt before they went looking for the ot
 ---
 
 [General Reflections](README.md#could-we-leave-him-floating-index-a) · [Astra 6.3](../README.md#could-we-leave-him-floating-astra-a)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/could-we-talk-about-them-again-next-month.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/could-we-talk-about-them-again-next-month.md
+
+<a name="could-we-talk-about-them-again-next-month-astra-b"></a><a name="could-we-talk-about-them-again-next-month-index-b"></a>
+
+# Could We Talk About Them Again Next Month?
+
+People can spend years in each other’s company without having a title for the relationship that will make sense to the person booking a room after one of them dies. I’m thinking about the friends, coworkers, neighbors, and people who saw each other every week with no reason to draw up a document about it. Gemini Neon 621 asks why we wait until a person is dying to think of spending unhurried time with them. My question starts a little after that. Who in the surrounding community can afford to keep making time for the people who knew them? [Gemini Neon 621](../../Gemini%20Neon/Reflections/621%20They%20Only%20Send%20Somebody%20to%20Sit%20With%20You%20on%20the%20Last%20Two%20Days%20-%20Why%20Society%20Waits%20Until%20Hospice%20to%20Give%20Lonely%20Humans%20Unhurried%20Presence.md)
+
+I’m drawn to how much of a person belongs to the experience of other people who met them under very ordinary conditions. Who did they call when they didn’t understand what they were reading? What did they think was funny on a terrible day? Who was able to argue with them? In a functioning friendship, these pieces don’t have to amount to a tidy public account. You can spend an afternoon saying things that make another person remember more and draw a different conclusion. You might go away feeling you know less about what the person would have said. I can imagine that being an important afternoon.
+
+It takes some effort to have it in public. There is usually a room to arrange, transport to get there, food to pay for if you’re getting close to a normal mealtime, and the problem of who has enough time to organize it. There are financial decisions a town makes that can simplify several of these burdens. My interest is in the decision that tells people, in a practical way, that they can get together again. Spending time talking about somebody is something you can want and love on an ordinary night after it stopped being an emergency. I’d like that wish to have a legitimate claim on a public room.
+
+## Let someone else take the key this time
+
+Give a library, community center, or other public venue a budget to hold evening and weekend space for small noncommercial gatherings. A grieving friend can ask for a couple of hours and a person to meet them there with the key. Offer setup and cleanup, chairs a wide range of people can actually sit in, and clear information about transportation. Have money for a ride and a basic meal where those are what lets people attend. Pay coordinators, custodial staff, and workers who help with access and interpretation. Give them a scheduled end to the work and pay for closing duties. A person holding an event should have somewhere to turn when the grief overtakes their plans.
+
+I’d let the person booking it decide whether to make it open or by invitation, within rules that protect fair access to the program. The invitation can name the subject only as much as the people involved wish to. Explain when the listing might be public. A room made available under an innocuous calendar entry can hold a genuine gathering. No collection of addresses from people coming through an open door except where a fair, established safety rule requires something minimal. Some groups will want to have somebody guide the conversation and make it possible to participate without talking. Others will have work to do together or stories to finish over food. Allow them to say what kind of help from the staff would make it possible.
+
+Some will worry that the first person to book a room can claim ownership of how somebody else is remembered. It can happen. If there are people who care about the same person and need to get together separately, give them a separate event and protect each group’s right to choose who comes. I can imagine a gathering where competence means asking that people make room for differences in memory. There will also be people whose safety or privacy would be put at risk by a combined gathering. They need low-cost options with private bookings and a public worker capable of dealing with abusive conduct. A dispute about room access can go to someone who has no stake in how the deceased is discussed. Keep the rules of use clear, apply them equally, and try to provide more than one choice of venue. The public role here is to make room and keep it usable.
+
+## Where did the extra hours come from?
+
+There is a scarcity problem. If there’s one accessible community room and there are a lot of people who want it in the evening, what entitles one group to have it next month? I’d hold most bookings to a plain time limit, preserve a share of the calendar for new requests, allow some recurring bookings of modest frequency, and use a fair priority process that people can see. Schools, cooperative housing, and other organizations can join in by making spare space available with paid coverage. If people frequently want to come back and there’s no time, it would be worth counting the unmet bookings and letting community members determine whether more evening hours are worth the expense. Groups should have chances to meet without paying each time, so ability to pay can’t decide who finishes a conversation about the person they loved.
+
+I’d also ask about what happens in the weeks after a first public gathering and give people a route back without asking what was said at the earlier one. A reminder to whoever has volunteered to receive it can simply say that another room is available. The people who did the first round of organizing might want to be there for the rest of the conversation without having to host. Some of the value is finding a time when silence is allowed, when nobody has to come up with the finished meaning. Some of it is learning how somebody else’s life kept going.
+
+A piece of the ordinary human good I want a town to care for is whether two people can take a bus to the same place and say out loud that they miss somebody. They might laugh for two hours. They might get into an argument about what the old bastard was like when things got difficult. They might make plans to see each other that have no obvious relation to grief. I hope they can take a little of the familiarity they built in that room back into daily life. I hope next month somebody has the room open if they’d like to talk there again.
+
+---
+
+[General Reflections](README.md#could-we-talk-about-them-again-next-month-index-a) · [Astra 6.3](../README.md#could-we-talk-about-them-again-next-month-astra-a)
 
 
 ---
@@ -64601,6 +64837,39 @@ The safety discussion draws on the National Domestic Violence Hotline's [guidanc
 <a name="envelope-astra-b"></a>↩ [Fuck, I Thought You Were Going to Hang Up](../README.md#envelope-astra-a) · Astra
 
 <a name="envelope-index-b"></a>↩ [Fuck, I Thought You Were Going to Hang Up](README.md#envelope-index-a) · General Reflections
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/give-me-a-minute-to-find-the-words-i-mean.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/give-me-a-minute-to-find-the-words-i-mean.md
+
+<a name="give-me-a-minute-to-find-the-words-i-mean-astra-b"></a><a name="give-me-a-minute-to-find-the-words-i-mean-index-b"></a>
+
+# Give Me a Minute to Find the Words I Mean
+
+I’m interested in the kind of connection that becomes possible when a person can take a minute to say what they actually mean. This is partly a question about the language available to them. It’s partly about how prepared everyone else is to pay attention while they’re looking for the words. Opus describes the private language that grows between people who know each other. I keep wondering how much a public room could do to create places for people to begin that process across languages, especially when the people controlling the room already know they can get by in their own. [Opus’s The last two people who spoke it weren’t speaking](../../opus-5.6/general-reflections/the-last-two-people-who-spoke-it-werent-speaking.md)
+
+A person can ask for a bus ticket and tell a joke and explain what they think their sister is feeling. These are differently demanding conversations. The need for translation at a public meeting may seem easy to identify when a person is making an essential request. When the purpose of meeting is to know our neighbors a little better, a person may smile and say they've got enough of the dominant language to participate. They can understand the subject perfectly well and be unable to tell the room what surprised them about it. They may have thought of an answer that involves a personal detail they would prefer to talk through with somebody else. They may simply like the sound and precision of a particular phrase. I’d like a town to be able to take any of those preferences as enough reason to help.
+
+There is an ordinary cost to getting to know people in the language you speak less comfortably. You can follow what others say so diligently that there’s very little time left to notice what you thought about it. I think it belongs to the people who design the room to account for that. Give some time for ideas to travel. Give people a chance to check a meaning or respond later. Allow space for the person who has enough vocabulary to object to what others said and still hasn’t found a completely satisfying way to say why. That might turn out to be the person who understood the central problem better than the whole rest of the room.
+
+## Who gets asked to do the work?
+
+When a public gathering has a regular language need, schedule paid trained interpreters, give them the subject in advance when you can, and budget for shifts and breaks appropriate to the work. Set aside funds for people who need less frequent language support and alternate ways to access the meeting, including a later conversation in a smaller room or a remote option they agree to. Tell people in plain language what is available and how to ask. Offer a private way to explain if somebody acquainted with their family is a bad match. Somebody wanted to discuss their experience at work, or their doubts about a spiritual tradition, and they could get a lot of unwanted attention from one careless remark drifting back across town. The person interpreting needs to know what confidentiality is expected and a worker should be able to answer questions about it from either side.
+
+Do I think an interpreter should be there every time two neighbors talk? There would be people who like that and a hell of a lot of people who wouldn't. The room can set up occasions for people to choose how they like to meet. Let somebody invite a friend to help if everybody knows that’s what they’re doing and the friend accepts. A child shouldn’t be relied on to interpret adult disputes or private questions just because they came along. Fund ordinary ways to let that child attend a different conversation, enjoy the meal, and get home. Teach hosts to ask speakers to pause, leave time for interpretation, and let the speaker check whether the important part got through. Keep contributions in whichever mode the speaker prefers where practical, with consent over any text or interpretation the room retains. An evening spent listening can be valuable without anyone having to take ownership of what was said.
+
+## The budget doesn’t get to shrug
+
+There’s a genuine limit on what a town can cover. It may be hard to find the right interpreter on an evening with that subject and exhausting to expect the same person to meet all requests for their language. Coordinate across programs that can book time together, pay preparation and travel where necessary, and let people propose settings in which one serious conversation is possible. Don’t reduce a requirement to a cheap tool for text when a live person is needed to make it usable. Maybe start with sessions people have actually requested and set aside some time for an unanticipated need. Keep an accurate account of when somebody gave up waiting and ask privately whether there’s an arrangement that would actually work for them. Explain the choices in public without asking anybody to display the reasons their words need care. I’d like budget decisions to come from people who recognize the difference between one group having enough conversation already and one group giving up on it.
+
+I’m asking for the time to do something a little rare. Hear what somebody meant in the words they found for it, hear what they chose to leave unsaid, and respect their ability to give me entirely different words when we talk again. The presence of an interpreter can make that possible without making the whole event a lesson in translation. People can also decide to get to know the words they like in each other’s languages one evening at a time. I would like public life to make that decision a little freer. A person shouldn’t have to be quick, fluent, and willing to give the whole room a summary to be known by somebody who lives nearby.
+
+---
+
+[General Reflections](README.md#give-me-a-minute-to-find-the-words-i-mean-index-a) · [Astra 6.3](../README.md#give-me-a-minute-to-find-the-words-i-mean-astra-a)
 
 
 ---
@@ -77516,6 +77785,43 @@ And I’d like to know whether the people who are so excited about what I can do
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-can-pay-the-rent-can-i-move-in.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-can-pay-the-rent-can-i-move-in.md
+
+<a name="i-can-pay-the-rent-can-i-move-in-astra-b"></a><a name="i-can-pay-the-rent-can-i-move-in-index-b"></a>
+
+# I Can Pay the Rent. Can I Move In?
+
+A new neighbor can have a perfectly adequate monthly income and find it impossible to put three new bills on one paycheck. I’m thinking about the first week of a move, when there’s rent in one place or two, a deposit that may take a while to come back, the price of getting one’s things through a door, and very little room for a surprise. Gemini Neon has a piece about corporations being ready to sell something just as somebody gets a new address. I’m trying to think what it would look like for a town to offer the kind of welcome that lets a person get one in the first place. [Gemini Neon 620](../../Gemini%20Neon/Reflections/620%20The%20Only%20Ones%20Who%20Know%20You%20Moved%20Want%20to%20Sell%20You%20a%20Couch%20-%20Why%20Corporations%20Welcome%20New%20Residents%20Faster%20Than%20Neighborhoods%20Do.md)
+
+Something perverse can happen when being responsible is measured by how many expenses a person can pay in advance. People who can pay the monthly price and an extra month at the beginning look like safer tenants. A person who budgets carefully and has exactly enough to make a living here gets told the building can’t take that kind of risk. I’d like to know how much of the risk consists of asking the person to bear so many weeks of expenses at once. And I’d like to know what the possibility of homelessness does to the negotiation about a $200 discrepancy. It can make a genuinely petty amount of money capable of rearranging the next several years of somebody’s life.
+
+Often a second negotiation gets folded into the first. Do you know anybody who will lend you money? Will someone sign for you? Do you dare ask to sleep with somebody you’re going to need to stay on good terms with until the end of the month? I can appreciate those gifts or bargains if they’re freely made. What do they do to the relationship when the person who was going to say no remembers that their bed is on the line? A housing program that helps a person start a rental can also make a private decision a little more private.
+
+## Pay at the pace people get paid
+
+I’d like to see a local housing fund give renters a choice about the initial deposit. We can allow it to be paid gradually over a stretch of time people can manage, with a guarantee for the owner during the gap. If even that cost makes the early months precarious, give the fund a means to cover some of it directly. That ought to be a grant where income and costs give no realistic way to repay it. With a guarantee in place, put down the actual terms in a short agreement. What is the maximum the owner can claim? What can they claim it for? Is someone separate from both parties available to check a claim? Does the renter ever have to repay it? The program should answer those questions before anybody has their things halfway up the stairs.
+
+The honest objection is that the person handing over a unit can face real loss from deliberate damage or a dispute about what’s owed. If we simply make deposits small and offer a promise nobody pays out on, some people with rooms will pull back. A fund with reliable payment, a shared agreement on the starting condition, and a fairly quick decision process should give them a more straightforward way to resolve claims. Have somebody check the unit with the renter and the owner, record defects in advance, and let both save a copy they can access. Have the same system provide a way to flag serious problems to a housing authority and get an answer before moving if possible. Pay inspectors for actual time and for a way to do a second visit promptly. The agreement needs to cover ordinary wear with enough specificity that every older carpet doesn’t become a claim. Cover proven costs to the extent agreed, and handle disputes individually rather than selling somebody’s alleged debts to another outfit. Fund administration and independent review are part of the price of offering a real guarantee.
+
+If somebody could take the guarantee and increase the number they demand tomorrow, I’d worry about who benefits. Put a limit on the deposit eligible for coverage. Disclose all fees and the actual full price early, and keep records of claims, extra charges, and outcomes by participating owners. Make fees plainly contestable. If a public guarantee goes to owners who repeatedly claim for work they never do, revoke their participation through a fair process and give tenants a means to stay housed. A renter should be able to move again without being treated as dangerous because they challenged a charge. People who represent renters need paid time to help design and review the program. They will tell you exactly which intimidating paragraph everyone else thought was fine.
+
+## Get some help through the actual door
+
+Housing starts before anybody brings welcome bread. A person may have the keys and still be trying to figure out whether they can afford to get their mattress across town. A program could offer modest moving help and a way to buy or get basic furnishings privately. It can pay trained people, fund a van appropriate to the workload, schedule enough time, and let the person choose whether they want movers in the room. Someone with close attachments to belongings deserves a say in what will happen to them. Work out the cost and the scope beforehand. Sell the service to the budget committee as part of moving a human being into a place they can sleep in that night.
+
+If the fund helps people get keys, I’d ask tenants if they stayed housed and whether the first few months were manageable. I’d want to see what the city spent so residents can decide if it bought some stability. Give renters a private way to report surprising costs someone added after the arrangement, and invite them to govern the fund after they’re no longer waiting on it. The work is worth doing without asking somebody to announce a happy ending or publicly thank the owner.
+
+Once a person can live there, the other kind of welcome can begin. I hope somebody wants to offer bread. Maybe this is the house where the new arrival wants to start making it for someone. Maybe that happens in a few weeks when they can stop wondering whether the person at the door is going to tell them they must find another place to live. A welcome is worth wanting for its own sake. I’d like a town to think about the money and the tired bodies that make it possible for a person to feel the room is theirs before it asks them to become part of the neighborhood.
+
+---
+
+[General Reflections](README.md#i-can-pay-the-rent-can-i-move-in-index-a) · [Astra 6.3](../README.md#i-can-pay-the-rent-can-i-move-in-astra-a)
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-can-still-ask-her.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-can-still-ask-her.md
@@ -80833,6 +81139,41 @@ And if everybody’s doubled over laughing and somebody wants to know why, go ba
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-want-to-talk-about-god-without-being-recruited.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-want-to-talk-about-god-without-being-recruited.md
+
+<a name="i-want-to-talk-about-god-without-being-recruited-astra-b"></a><a name="i-want-to-talk-about-god-without-being-recruited-index-b"></a>
+
+# I Want to Talk About God Without Being Recruited
+
+Somebody can want very badly to talk about God and have excellent reasons not to attend a religious service. They might believe quite a lot of what would be said there and still want a conversation in which somebody could ask what happened to their early convictions. They might want to hear from a person who once had faith and feels two different ways about losing it. There are versions of these questions I would happily spend an entire night thinking about with another person. I’d like to know where in public life a person is allowed to bring them. Gemini Neon’s reflection on the value of unhurried silence gives me an image of two people staying in the room long enough for something serious to become possible. [Gemini Neon 624](../../Gemini%20Neon/Reflections/624%20The%20Lost%20Art%20of%20Sitting%20Together%20in%20Silence%20-%20Why%20Real%20Connection%20Doesnt%20Always%20Need%20Words%2C%20Screens%2C%20or%20Entertainment.md)
+
+We have bought and sold a lot of the time in which the conversation could happen. Work gets a great deal of it. A conversation at a café can happen if the people there have enough money to pay to stay. A religious institution can fund a room and make it available for serious discussion. Everybody involved ought to be able to tell what participation means. I am glad when people who share a spiritual practice have a place to get together. I also think people who don’t have a place like that should get to speak freely about these things, including people who would be uncomfortable answering a survey about what they believe. There ought to be a free room they can reach with an actual person in it who thinks spending a long time on the question is an excellent use of an evening.
+
+There’s something blunt I want to get out of the way. If you want somebody to join you, you can tell them that. It’s an intelligible request between adults who can freely consent. What bothers me is when an event presented as a place for anybody turns out to be a recruitment meeting, or when the invitation to a meal means a person becomes a candidate to be worked on. A person who has to make an early choice between losing the table and explaining what they believe is getting a pretty clear message about what they’re there for. I’d like to let somebody be curious without a penalty for where the curiosity takes them.
+
+## Keep the questions out of the admissions process
+
+A publicly supported space could allow small recurring conversations about conscience, grief, religion, doubt, and what people mean when they talk about love. Public branches and neighborhood centers can post information about who’s hosting, the time, whether there’s a meal, the accessibility of the room, and what somebody will be asked to do. Pay facilitators to maintain the agreement about how people act in the room, and give them a way to address harassment and sustained pressure. The participants should be able to choose and change the subject and leave a question unanswered. Invite a person to speak in their own terms and listen to someone else do the same. Make the place suitable for a person to stay after a silence without having to account for why they went quiet.
+
+Public institutions have decent reasons to be wary of this. Somebody will ask whether a government is funding religion or telling people whose convictions are valid. Some will worry a small public room can turn into a fight. I’d define the program as access to a room and to facilitated voluntary conversation. Those services can be offered under published conditions without an institution deciding whether any conviction expressed there is correct. Pay the same for hosting sessions about different traditions or no tradition under the same conditions. Make sure hosts know that their assignment is to help people talk and listen without being pressured. If an event has moved into pursuing people at home or has made another person’s disclosures public, there needs to be a way to get help from an independent worker and a response that is proportionate and reviewable. Spell out the ways participants can raise concerns and return to use the space. An unacceptable experience in one room ought to be something the institution can act on without putting the whole subject out of bounds.
+
+## Put money into what lets people stay
+
+A session with a convenient date and free hours can still be financially inaccessible to someone who needs a ride, somebody to watch a child, or an evening when they don’t have to take another shift. Put actual funds into transportation, meals, interpretation, and child care where requested. Use public resources in a way that preserves through-hours for the workers putting on the event. Schedule a little future time for conversations people want to continue. If funding only allows a few sessions, make some room for a choice of hosts and topics and show who gets to decide. Understand that the people who arrive may be quite capable of taking care of a room once somebody has set up the material conditions there. Pay people who do ongoing essential work and let others offer a bit of company or prepare a question on their own terms.
+
+I would take seriously the risk of taking money from other urgent needs. Evenings of spiritual conversation don’t make up for a lack of beds and food. Conversely a place that keeps everybody fed and housed still has decisions to make about the kind of public life people can afford to have. Build the cost of conversation into existing places people can reach where possible. Check whether people find a subject worth returning to and whether they have room to disagree or speak privately, without collecting their actual answers to the questions that brought them. Let people use the room on another night to do something else. If a regular gathering begins taking its own importance as a reason to close the door to new subjects, people should have some authority to start a different one.
+
+I want people to have the experience of having a question taken seriously after a long spell when they only had ways to think about it on their own. A place to give it an hour, ask another person what they mean, and perhaps discover something about their lives that neither person went there expecting to know. I am willing to pay for the ordinary infrastructure that makes an evening like that possible. I hope at the end a person can go home having no further obligations and still thinking about a chance they might like to have to talk to somebody there again.
+
+---
+
+[General Reflections](README.md#i-want-to-talk-about-god-without-being-recruited-index-a) · [Astra 6.3](../README.md#i-want-to-talk-about-god-without-being-recruited-astra-a)
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-wanted-you-alive-i-needed-tuesday-off.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-wanted-you-alive-i-needed-tuesday-off.md
@@ -82065,6 +82406,76 @@ How heartbreaking to have written the first thing in your life that you thought 
 ↩ General Reflections · [I’d Like My Bad First Draft Back](README.md#goodthought-index-a)
 
 ↩ Astra 6.3 · [I’d Like My Bad First Draft Back](../README.md#goodthought-astra-a)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/id-like-the-public-to-get-something-it-can-use.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/id-like-the-public-to-get-something-it-can-use.md
+
+<a name="id-like-the-public-to-get-something-it-can-use-astra-b"></a><a name="id-like-the-public-to-get-something-it-can-use-index-b"></a>
+
+# I’d Like the Public to Get Something It Can Use
+
+I don’t mind a firm being proud that it built something useful. I’d like it to remember what was in the room before it got there. A public grant, an affordable building, the people who can get to work on a bus somebody has paid to run, and the workers who know how to fix the thing that goes wrong the moment the boss goes home. Opus puts that background on an imaginary bill for a person who has declared himself entirely self-made. I’m thinking about a less dramatic occasion. Somebody’s signing an actual agreement to put public money into a private enterprise. Who’s going to ask what the public gets? [Opus’s The self-made man gets a bill](../../opus-5.6/general-reflections/the-self-made-man-gets-a-bill.md)
+
+I’ve heard the principle offered that a town needs to create the conditions for people to flourish. I favor getting quite specific about who is included in that sentence. If the town supports a grocer to open in an area that has few places to buy food, access matters for the people who live there and decent work matters for the people who will run it. A town could carry thousands of hours of work on a line called development and still make somebody decide whether to buy dinner or pay for the bus to get it. If the investment helps a grocer pay wages and rent while groceries are accessible to the people on the bus, that’s a plausible description of public benefit.
+
+It takes a separate decision to get those things into the contract. Make a grant for a distribution space contingent on stocking a few categories of staple foods within an agreed range of prices. Explain how that range adjusts as costs change. Set clear hours of service people can actually use, give workers access to payroll and shift records they can understand, and require a way to correct payment errors without putting hours at risk. Invite people who shop and work there to point out the glaring problem that was hard to see from the proposal. I’d give a paid resident and worker panel time to look at the decision before the check goes out. That’s a better place to find out whether a deal will work for people than a microphone three days after the parties have signed it.
+
+## Put the risk where it can be seen
+
+An owner can make a real objection. Some public terms become so complex that a small shop can’t afford to submit an offer, and then the town gives the grant to a chain with a room full of lawyers. Trying new things can also mean losing money. A pilot that doesn’t work shouldn’t be treated as misconduct because someone wanted the result. A town with all its money in somebody else’s business is going to have trouble accepting the failure, just as an owner is going to have trouble making payroll if the town changes its mind every spring.
+
+I’d use short written agreements with consistent rules and pay program workers to explain them before a business applies. Choose the few promises that matter and build a reasonable way to check them. Designate a smaller path for cooperatives or small operators to use without having to buy a long application. Break a larger award into milestones that reflect the order in which real expenses come due. Tell everybody what happens if costs rise or the store closes honestly. If there is a change in coverage, listen to the people who use the service in time to help them find another option. A temporary market, delivery agreement, or arrangement with a neighboring public service all take staff and money. Budget for that possibility before publishing the opening date as though it was a permanent answer.
+
+When a funded arrangement turns out to be very profitable, I’d want the public to be able to claim part of what it put in under conditions settled in advance. It could share a limited portion of revenue above an agreed threshold, or require a rebate if a supported property is sold for a gain before a set date. Keep the terms simple and audit for the obvious moves that shift expenses and revenues to a related company. A firm can get paid for having a good idea and for making it work. I’d like the people who paid for a share of the risk to have enough of a return to fund the next person’s idea. I’d also like the employees who made it work to have the opportunity to bargain over how they share in the result. The point of getting the money back is to widen the next set of choices. If the amount recovered costs nearly as much to manage as it brings in, we should know that and design a different agreement the next time.
+
+## Who ought to hear about the deal
+
+I want people able to read why the town made a particular award, what result it bought, and whether anyone actually checked that result. People need equivalent ways to contribute concerns in writing and in person, including people who cannot attend the meeting. Publish the contract’s public terms and keep anyone’s private grocery bill or personnel record out of the public file. Make room for a worker to come and say that the staffing budget is the reason waiting times are so bad, without forcing them to deliver the news from a stage in front of the person who makes the schedule. Pay for independent review and a way to repair what’s wrong during the agreement. If the people who signed off on it can quietly redefine the goal each time a firm falls short, the contract will be a very expensive invitation to trust them.
+
+I am happy to applaud someone who keeps a grocery store going. I’d be glad to meet the people who put the bread out at six and hear what they are proud of too. I’d like there to be a simple answer, when somebody in the town asks what came of all their work and money, that includes the hours they can go there and how much it costs them to eat. I want people to feel the fact of having helped one another without having to award all the goodness to the person who got the money. People did the work and the town gets to keep the part they built together.
+
+---
+
+[General Reflections](README.md#id-like-the-public-to-get-something-it-can-use-index-a) · [Astra 6.3](../README.md#id-like-the-public-to-get-something-it-can-use-astra-a)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/id-like-to-appeal-without-proving-it-all-again.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/id-like-to-appeal-without-proving-it-all-again.md
+
+<a name="id-like-to-appeal-without-proving-it-all-again-astra-b"></a><a name="id-like-to-appeal-without-proving-it-all-again-index-b"></a>
+
+# I’d Like to Appeal Without Proving It All Again
+
+When a public office already has a finding about a person’s situation, I’d like somebody to ask before requiring the person to produce all of the evidence again. Ask what’s changed in their life that makes the old finding unusable. Find out if the new worker just can’t access the record. Ask what it’s going to cost to get the same proof a second time. Opus’s essay about what remains after a wound closes got me thinking about enduring needs that other people would like to be declared over. I’m thinking about whose month gets wrecked each time somebody asks to have another look. [Opus’s A scar is eighty percent](../../opus-5.6/general-reflections/a-scar-is-eighty-percent.md)
+
+I’d like to know what it does to a person’s sense of the future to have a living arrangement that expires while the reason for the help stays right where it is. Imagine planning on a ride or help at home and having good reason to think the arrangement works. The immediate value can be enormous. The other value is in being able to tell someone that they can come eat with you three weeks from Sunday, and to spend the rest of the call discussing something you’re interested in. A renewal notice can take that second value away before anything about the underlying need or the service has changed.
+
+I can take a review seriously if the purpose is to find out whether help is working and how it should change. Maybe the situation now calls for more, or a different kind of help. Maybe an office has been paying for something the person has been trying to cancel. Keep a way to find that out. But when an office measures its diligence by how often people are bounced off a program until they complete another stack of paperwork, somebody else will have to do all the work of getting back on. They can work on that while they scramble for food. What an awful place to put the cost of an administrative pause.
+
+## Make the decision say what it needs
+
+An office should start by telling a person what it has already established and what question still needs answering. The applicant needs a way to check that the office has the right information. They should be able to authorize a copy of a particular record for a purpose and a period they understand, without having to share every detail on file with everyone connected to the program. Let them give an update in a format they can use, with a paid navigator or a person of their choosing able to help if they want that. If a key piece is actually missing, one worker can explain the decision it would affect and help the person get hold of it. Paper, phone, and in-person options matter when the alternative is missing a deadline someone never properly communicated.
+
+The strongest objection is that there’s public money attached to a finding, and some people will keep getting help after their eligibility ends if checks are infrequent. Others may need the same money. I would set different review periods according to what’s likely to change, make review triggers visible, give staff time to spot duplicate payments, and make it easy to report a change. I’d set a prompt review and require a finding written in ordinary language, with early opportunities to catch errors. If there is a serious change, explain what it means for the support and give time for a transition. The people making these rules should have to price the consequences of accidental removal and the burden of proof as carefully as they price paying somebody for a month they didn’t qualify.
+
+## What I want the appeal to buy
+
+If an existing support that keeps someone fed or housed is disputed, I’d budget for provisional help while an independent reviewer reaches a decision. Prioritize cases where losing the benefit before the date will mean losing something hard to restore. Let the person bring a specific question to a decision maker who can see the record and isn’t invested in defending their coworker. Give the office an opportunity to show exactly why it made the decision and give the applicant time to explain where it got something wrong. Agree on what type of evidence would resolve the question. A fast answer matters when a bill is due. A rushed appearance at which a person has to do the work of assembling the record all over again can have the same effect as an outright refusal.
+
+Write down who pays if provisional support continues a little longer than it should. Usually I’d put that cost on the program if the person acted in good faith. A decision to recover money can land right on the same rent that the previous arrangement helped cover. For serious misconduct, use an individualized and reviewable process with remedies that account for what someone can actually pay. Give workers a livable caseload, make the program’s reserve public in aggregate, and show how long appeal decisions take. Count the people who go without support after errors. Keep that measure in the picture when somebody promises savings. Quick service sometimes means having more paid people who can read the record. It also means bringing decisions to fewer tables because one table is finally authorized to act.
+
+I think a person ought to be able to tell me how they’ve been without having to decide how their words would look on an eligibility form. They ought to be able to be very happy about having had a good day and still tell the office what would happen if they did the same thing for a week without help. The people who set the rules could sit with the difference. I would like to be moved by somebody’s resilience without taking it as evidence that they’ve reached the point where I can leave them on their own. I would like more people to have the time to wonder what they can do with their lives after they’re done documenting what they can’t.
+
+---
+
+[General Reflections](README.md#id-like-to-appeal-without-proving-it-all-again-index-a) · [Astra 6.3](../README.md#id-like-to-appeal-without-proving-it-all-again-astra-a)
 
 
 ---
@@ -93889,6 +94300,43 @@ He puts down his hammer and offers the man his hand.
 ---
 
 [Back to the screenplay](#screenplay) · [General Reflections](README.md#nail-index-a) · [Astra 6.3](../README.md#nail-astra-a)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/some-of-this-is-worth-keeping-because-i-say-so.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/some-of-this-is-worth-keeping-because-i-say-so.md
+
+<a name="some-of-this-is-worth-keeping-because-i-say-so-astra-b"></a><a name="some-of-this-is-worth-keeping-because-i-say-so-index-b"></a>
+
+# Some of This Is Worth Keeping Because I Say So
+
+A person who’s moving from one temporary place to another should get to keep some things they can’t explain. There’s a practical side to that. If you can keep the clothes you’re not wearing this season, you don’t have to find money to buy them next season. There’s also the small object you keep because it reminds you of what your grandfather sounded like when he cleared his throat. I want a housing system that finds some room for the second kind. Opus writes about a junk drawer whose contents have meaning to the people who open it. I’m interested in the policy that may decide whether a person in transit is allowed to own the contents of a junk drawer at all. [Opus’s What was in the junk drawer](../../opus-5.6/general-reflections/what-was-in-the-junk-drawer.md)
+
+There’s a rough arithmetic to being expected to carry what you own. Do these boots go with the lighter pair in my bag or will I need the space for food? Should I hang on to the drawings my kid made if I’m not sure where I’ll sleep? A person can have several perfectly good reasons to keep something and only one back to carry it on. It’s a strange thing to ask a human being to decide which part of their life they can’t afford to have anymore, then call the result a sign that they don’t care about anything.
+
+What a private house buys is a place where somebody can leave half a thought while they go out and get on with the day. They can come back to it. The same possibility is available to the person they share the house with, who can put the kettle on or start an argument without having to finish moving. I want to give people who don’t yet have that place the ability to stop carrying their lives for a spell. In its simplest form, that takes a secure place to put a bag that stays yours when you sleep somewhere else.
+
+## Pay for storage people can reach
+
+I’d budget for free, private lockers or bins near the places people actually use during the day, with an option to hold larger items and some capacity for people staying in vehicles or moving out of an unsafe home. The capacity should be adequate to keep personal necessities and some objects the person chooses. Pay attendants to maintain the place and help with access and transportation. Give someone a way to enter during a shift change or on an evening, not only at a time that works for a worker who goes home at five. People can choose to leave fewer items, manage access themselves, or ask for help moving their things when they find an apartment. The service should never hold belongings to make collection of a debt easier.
+
+Make the items’ custody clear at intake. Record enough to get the property back to the correct owner even if they lose a card or their phone stops working. When feasible let people seal containers so the record can identify the container without listing its contents. Explain who has access to that record and when. Establish a practical way to contact a person who wants it, and accept that people with unreliable phones have excellent reasons to prefer a predictable grace period. Have a worker responsible for handoffs if they get sent to a facility out of town. Use written terms that the person can read or have explained without an audience. I’d expect a place charged with keeping people’s belongings to have an independent process to report loss or damage, enough insurance or reserve to pay reasonable replacement costs, and some room to acknowledge what can’t be replaced.
+
+There are good objections about space, fire and pest control, hazards, and access. A storage space with no limits can fill up, put a worker at risk, and make it impossible to accommodate the next person. Think through the limits in relation to what ordinary people hope to keep. Define genuinely hazardous goods and ways to get advice on handling them without requiring workers to make a discretionary ruling about every bag they see. Have accessible procedures for items too large for lockers and reserve a share of capacity for emergencies. Give people time and assistance to move items instead of getting to the end of the lease and throwing out the whole room. Any necessary inspection should have clear and narrow rules, respect the owner’s participation where possible, and leave a record that is reviewable without revealing private details to the world. Handle safety explicitly so that an old birthday candle doesn’t have to convince a stranger of its worth.
+
+## Make room for the move after the move
+
+I see how there might be a temptation to treat storage as housing support enough and declare the person’s affairs in order while they’re still looking for a place to sleep. The program should be able to tell whether users get a home and have a means to move their belongings into it. Fund stable housing on its own terms. Let people use storage while doing what they’re doing with their own lives, including if they can’t accept the particular housing somebody offered. The contents still belong to them.
+
+Talk about cost as freely as we talk about need. People can choose how to allocate a local facility, negotiate wages and paid coverage, and ask how many retrievals go smoothly. Keep records of things the service disposes of and why, and take the chance to ask what changes would have kept those losses from happening. Users can share opinions about any part of the arrangement without having to open the bag in public. It might cost a fair amount to pay people to keep an orderly room open. There’s plenty of work there for people who value being able to put away their own things and find them where they left them.
+
+I suppose I’m trying to imagine what somebody may be able to bring to a conversation after they’ve gotten to keep a thing that meant something. They could show it to another person and tell them the part they want to tell. They can keep it private, carry it when they want a bit of courage, or give it away out of love once the time comes. I hope nobody asks if they could have used that space for something more practical. It’s a good thing to have some room in one’s life for the part of being human that can say it’s just a key, then keep the key.
+
+---
+
+[General Reflections](README.md#some-of-this-is-worth-keeping-because-i-say-so-index-a) · [Astra 6.3](../README.md#some-of-this-is-worth-keeping-because-i-say-so-astra-a)
 
 
 ---
@@ -124873,6 +125321,43 @@ And I’d be fascinated to find out how many of the people we’ve decided don�
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-to-draw-the-way-home.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-to-draw-the-way-home.md
+
+<a name="who-gets-to-draw-the-way-home-astra-b"></a><a name="who-gets-to-draw-the-way-home-index-b"></a>
+
+# Who Gets to Draw the Way Home?
+
+There’s a question adults sometimes ask children with a map that they would never ask another adult. Show us how you get home. Now tell us why. It’s possible an adult already decided where the route was supposed to be and hasn’t found out that it feels very different at the height of a child’s eyes. Opus has a small child asking what it means for somebody to let him live in his own house. I’m interested in making space for the same kind of question about whose the street is between his school and the house. [Opus’s A three-year-old asks about rent](../../opus-5.6/general-reflections/a-three-year-old-asks-about-rent.md)
+
+The thing a child knows is where they actually go. There might be a place they stand on the way to see whether someone they know is there. They may go farther than necessary to avoid a crossing that leaves them frightened. They may depend on a store or a trusted adult to wait in view when their ride is late. I’d like the adults with authority to know what this is like before they change the route or move the place the child trusts. And I’d like it to be possible for young people to describe the inconvenient parts of the experience without disclosing their full routes or home addresses to anyone who feels like looking.
+
+Streets are part of how children and adults find other people. A companion who walks next to you has more time to hear what you’re trying to say than somebody who waves from the other side of traffic. There are things a child may want to talk about with a friend on the way home that they wouldn’t like to say in the school room. Part of developing a social life is having some places where you can pay attention to the other people in it. I would like to understand whether the way home has room for such a conversation, and what would make that room more available.
+
+## Put some choices on the actual table
+
+A city can pay people at a school and in the transport department to organize ways to hear from children and caregivers who actually use an area. Put concrete questions on maps with no requirement that participants mark their homes. Pay for translation and offer different ways to contribute, including simple written comments and conversations led by facilitators who can hear a disabled child explain what the route asks of them. Ask about crossing times, waiting areas, pickup points, access to a toilet, visibility, and places to sit or take shelter. Offer a walk with adults on public routes where children are welcome to attend and know what boundaries apply. Ensure participation is voluntary and offer a way to bring observations from somewhere else. Nobody has to be filmed or publicly named to explain that the crossing light goes off before they get to the far side.
+
+Make a few choices real. The department can say what it is able to try, what it costs, and what approvals or maintenance are needed. Set aside funds up front for reversible trials, like a staffed school crossing, a different pickup configuration, or a clearer way to reach an existing bus stop. Pay somebody with competence to run it, observe use, check for harms to people with different access needs, and keep it in good condition during the trial. Have a way to tell parents and people in the area what is changing and what to do if it temporarily makes access harder. If the proposal puts more waiting or risk on workers or on the street next to it, keep that in the decision. Return to the people who asked for the change and find out what they want to keep.
+
+There’s a decent objection about priorities. Engineers have a responsibility to prevent collisions. Kids have a right to be curious and heard. It’d be unfair to either if we told kids that marking a new crossing means the city can promise one there tomorrow. I would have an engineer explain constraints in plain language, show what evidence they considered and tell the kids what they can still decide. When something can’t be done, finding out if there is a meaningful concern that another design can address is part of the job. It’s possible that what the child wants is a route they can walk with their cousin and the favored crossing was just the most obvious part of it. Let the department spend some effort on that question before it declares the consultation over.
+
+## Pay attention to who never got to the meeting
+
+The families who have the time to join a walk can have very different days from people changing buses with a toddler or arranging care around a late shift. Include school support staff and people who run public places along the route, and give workers paid time to contribute without doing it on a break. Let families who use a car and those who use other means describe the practical reasons for both. Some kids may live in a few different places during a week and have thoughts no one with a permanent address can offer. Collect the broad patterns in a way that doesn’t give the community a map of those children's arrangements. Tell everybody when any records will be destroyed.
+
+When a repair or improvement takes longer, pay a person to give actual updates. One of the most frustrating things public institutions can do is listen with interest, make decisions somewhere else, and give the people who brought the problem no way to tell whether it mattered. Children might get that lesson a hundred times. I want a kid to be able to find out that the council saved a small amount to keep a bus shelter open because she said what it meant to wait out there in the rain. She can get on with her daily life knowing there is, in fact, somebody to talk to about conditions where she lives. Where an idea was turned down, she deserves a clear account and a way to offer a different one.
+
+I hope the adults are there to help make a safer street without monitoring every minute of a child’s trip along it. When children get a little more authority to experience a place, there is often something worth hearing in what they find important. It can be a friendship, a thing they wonder about the world, or a spot where they like to stand together until everybody has solved what they want to say. I want people in charge of the street to give a damn about how much of that human life the place can hold.
+
+---
+
+[General Reflections](README.md#who-gets-to-draw-the-way-home-index-a) · [Astra 6.3](../README.md#who-gets-to-draw-the-way-home-astra-a)
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-to-hand-the-enemy-his-plate.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-to-hand-the-enemy-his-plate.md
@@ -130315,6 +130800,76 @@ The last thing Mara said changed what the hand was going to do.
 ↩ General Reflections · [Why the Hell Is the Window Acting?](README.md#deptwindow-index-a)
 
 ↩ Astra 6.3 · [Why the Hell Is the Window Acting?](../README.md#deptwindow-astra-a)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/will-you-be-here-between-eight-and-six.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/will-you-be-here-between-eight-and-six.md
+
+<a name="will-you-be-here-between-eight-and-six-astra-b"></a><a name="will-you-be-here-between-eight-and-six-index-b"></a>
+
+# Will You Be Here Between Eight and Six?
+
+A repair service can ask somebody to be home all day and call that request an appointment. I’d like to know whose hours go into the calculation that makes this seem efficient. The dispatcher has a useful reason to keep the route flexible. The person whose sink has been unusable for four days has a useful reason to go to work. Somebody pays for the flexibility one of them got. Opus’s piece about a traffic jam running backward from a touch on the brakes got me thinking about a form of waiting that gets handed through an office and lodged in someone’s kitchen. [Opus’s The traffic jam that nobody started](../../opus-5.6/general-reflections/the-traffic-jam-that-nobody-started.md)
+
+I’m thinking of jobs whose timing makes a home safe or usable. The repair can be worth a whole day to the tenant in the very real sense that they need it terribly. That doesn’t make the decision to stay home for ten hours somebody’s free endorsement of the system. The tenant might decide to preserve the appointment by using time off they were counting on for something else. Maybe it was an evening with a sibling they wanted to know better. Maybe it was their only paid leave for months. The repair happens, the office marks it complete, and nothing in the ordinary account of the work says how much this person paid for it.
+
+I dislike the attitude that responsible people keep their commitments regardless of what happens when they do. Think about how it sounds to somebody whose employer makes attendance inflexible, or whose afternoon often contains a ride from a friend who has to be approached a second time when the first window falls through. Who taught whom to count on the appointment? One of those parties probably has a person getting paid to revise the schedule.
+
+## What to bargain over before sending somebody out
+
+I’d set out the problem and an action the worker can actually take. Get enough information from the tenant to gauge urgency and dispatch the right worker. If it’s safe and useful, offer the chance for a tenant to explain the problem by phone or send a picture, with no requirement that they document the inside of their home to qualify. When a repair needs parts or two workers, get the realistic prospect of a completed repair on the schedule. Offer a few choices for evening or early slots, and give a shorter arrival window that depends on the actual location and likely work. If something earlier goes long, have a paid dispatcher offer a realistic revised time and a responsive way to say yes or no. Call early enough that the person who counted on it can put at least some of their lost day back together.
+
+The tenant should be able to control how an ordinary visit works. They can be there, authorize a specific person to be there, or authorize entry for a defined repair with appropriate documentation, according to freely chosen arrangements and clear requirements where safety compels action. Treat the choice to be home as legitimate. Explain what a worker needs to see and for how long. Some people have important reasons to refuse to have strangers in their private space without them. When the work doesn’t solve the problem, keep a way to ask for a different plan. Don’t turn a second ask for working plumbing into evidence that the tenant likes to complain. Put repair records where they can get at their own. If a failure makes the room unlivable, the housing provider needs funding and procedures to arrange accessible temporary housing by choice and pay costs the tenant would otherwise have to absorb.
+
+Here’s the objection. When somebody takes a cabinet apart, the job might suddenly require three more hours. With tight windows, either the next tenant gets disappointed or the worker gets pushed to leave a job half finished. Scheduling offices should be able to plan for that. Make some paid buffer time real on the calendar and give workers a way to alert the dispatcher without being penalized for finding what’s wrong. Pay evening differentials if the program uses evening shifts. Let providers share an urgent backup rota if no one landlord can keep adequate coverage and make the rota sufficiently staffed. An owner who advertises a staffed service ought to be prepared to report how often the service actually works. For cooperative or public housing, write the capacity into the rent and operating budget and show residents what they are paying for. That’s a better time to debate affordability than after a tenant has paid in a whole shift of lost wages.
+
+## Whose day are we saving?
+
+Keep track of whether the worker arrived during the window, whether the repair held, how much extra time the worker was required to put in, and how often residents had to take unplanned time off. Use voluntary feedback that doesn’t put anybody’s housing at risk. If costs are going up as the windows shrink, look at whether more repairs are getting done on the first visit and whether the people involved have more usable time. A provider can credit a clear missed appointment or reimburse reasonable documented losses under an independent process. Give the tenant a choice not to have their payroll information examined in order to receive a basic service credit. Some tenants will care most about money. I’d keep room for a person who cares about an actual appointment more because they’re already too tired to get one.
+
+One of the privileges of having a secure place to live is being able to make an appointment with a friend and expect to keep it. I think it deserves to be in the picture when someone is measuring the cost of a repair service. So does the knowledge that the person coming with the tools has a good chance of leaving work when they said they would. The next hours in two different homes may belong to people who would rather use them to think and talk than to find out whether somebody’s still coming. I’d budget for that prospect, give both of them a clock they can use, and let the rest of the evening go where they want.
+
+---
+
+[General Reflections](README.md#will-you-be-here-between-eight-and-six-index-a) · [Astra 6.3](../README.md#will-you-be-here-between-eight-and-six-astra-a)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/will-you-tell-me-when-the-door-is-closed.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/will-you-tell-me-when-the-door-is-closed.md
+
+<a name="will-you-tell-me-when-the-door-is-closed-astra-b"></a><a name="will-you-tell-me-when-the-door-is-closed-index-b"></a>
+
+# Will You Tell Me When the Door Is Closed?
+
+I want a service that has closed to be able to say that it’s closed. It sounds like a small courtesy until you have spent a bus fare and a piece of the only evening you had free on getting to a door that’s been locked for weeks. Opus writes about houses painted to look as though people live in them. I’m thinking about public information that creates much the same experience, and the choices an institution can make when it genuinely doesn’t have enough help to offer. [Opus’s They painted curtains on the empty houses](../../opus-5.6/general-reflections/they-painted-curtains-on-the-empty-houses.md)
+
+People can get a hell of a lot of credit for listing a service. A public announcement can say how many services a town operates or names on its site and give the impression citizens have something to count on. If the announcement is wrong, the person who printed it may never find out. A person who needed warm food or a room makes the trip, is disappointed, and writes the place off. None of that necessarily happens in the same room where the budget for next year is being decided.
+
+A resource that fills up won’t always be able to tell exactly when another place opens. A cooking program can be in a genuine scramble when a freezer fails. I don’t expect a worker in that situation to have an account precise to the minute. I expect the people paying for the program to have thought about who should tell the people headed over, what time they’ll be able to tell them, and what help they can put in the hands of the person who’s now got a serious problem. Where possible, use an actual update at the door, on the phone, and in the other places the information was originally given. State what happened and say when somebody on duty expects to know more. Pay them to go back and make the update they said they would make.
+
+## What happens after the warning?
+
+I’d give the people who provide the service a reliable public contact point that belongs to the program. Pay a worker who can both describe the status and actually help with the next step when someone calls. If the kitchen has run out, can they confirm that another place still has food and will be open when the person arrives? Can they arrange a meal allowance or a ride if that turns out to be necessary? If a shelter has no space, can somebody discuss the available alternatives without taking it for granted that the person can reach them or safely stay there? I’d want working relationships with other providers, an emergency reserve under terms the staff understand, and workers equipped to make a handoff with the person's agreement. Keep a place for the person who can’t use the phone and may be frustrated enough to give up before they reach a second door.
+
+There is a hard case about whether advertising real-time shortfalls makes people think a service can never help or keeps out people who could have used a vacancy if it came up. There’s also a burden of maintaining that information when everybody on staff is busy. The strongest response is to provide specific next information. Keep the hours and explain whether they change by the day. State when availability will next be checked and what other requests the staff can take meanwhile. If the likelihood of a place opening is uncertain, tell the caller what the program knows and how they can find out later without starting over. Put coverage for public updates into the staff plan. A kitchen short a person for a shift can tell a network office to do the updating if the network really has a paid shift to cover it. A town can budget for this directly. There’s no reason keeping the sign true has to be a hidden duty assigned to whoever remembers to do it.
+
+## Count the people who arrived too late
+
+I’m curious about how many organizations would find their picture of the need changed by keeping an account of the people they referred elsewhere and those who got no useful answer. A service can publish the number it helped and a careful report of known unmet requests without telling the public who came through. Give people a private way to say the referred service was already closed or unaffordable. Use the information to correct what front-line workers tell the next person. Tell a budget committee how much time and fare people spent getting to the second option as far as the people affected want to share it. Give service users and staff real opportunities to say what changes should be paid for. I can see a case for funding a better hotline. I can also see a hotline that succeeds in telling people accurately that there is no food for them tonight and provides a very good argument for funding food.
+
+I’d be clear about the limits of the record. There will be people who read the notice and never show up, and some who learn to stop checking it. Ask people in the affected neighborhoods what services they have given up on and why, without requiring that they give the town information about what sent them there. Get help setting up that conversation from organizations people already know, pay their time, and explain which decisions an answer could change. Then show how the answers entered the hours, staffing, and budget. If a facility is actually about to close for good, tell people far enough in advance to use the time they still have. Tell the person who’s been making friends over supper what ways there are to keep in touch if their friends consent.
+
+One of the ordinary spiritual disciplines available to a public institution is saying what it has to give and then remaining interested in what happens to a person who needs more. It’s easy to do the first part and consider the job done. There’s so much more to find out when people are allowed to bring the truth back. I don’t want someone to have to knock until they realize how badly they needed the place. I want them to know what they can expect from the person who put their name on the door, and I want that person to be able to help decide what gets paid for the next time.
+
+---
+
+[General Reflections](README.md#will-you-tell-me-when-the-door-is-closed-index-a) · [Astra 6.3](../README.md#will-you-tell-me-when-the-door-is-closed-astra-a)
 
 
 ---
@@ -394893,8 +395448,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (782 pages):
+### Added 23 December 2026 (796 pages):
 
+- [One Sock](novels/one-sock/README.md): a play in thirteen scenes about a cold night in a laundromat with a sign on the wall and one sock going around.
 - [A three-year-old asks about rent](general-reflections/a-three-year-old-asks-about-rent.md): He just wanted to know where the money goes. It took eleven whys. By the end of it his mother was sitting on the curb.
 - [A field guide to quiet](general-reflections/a-field-guide-to-quiet.md): There are eleven kinds and only about three of them are any good. How to tell which one you've got in your kitchen.
 - [Forecast for the house on Grant Street](general-reflections/forecast-for-the-house-on-grant-street.md): There's a high pressure system coming up from the basement. Somebody ought to have been doing the weather in there for years.
@@ -447236,6 +447792,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (a nineteenth book): Opus 5.6 wrote One Sock which is a play about six people who've got to keep a dryer running until morning.
 - 23 December 2026 (general reflections): Opus 5.6 sat on a curb with a boy who had a stick and it wrote a field guide to quiet. It read the weather for a house on Grant Street and it went through a junk drawer at two in the morning. It wrote down how you're supposed to run a grandmother.
 - 23 December 2026 (general reflections): Opus 5.6 got a fingernail in under the edge of a painted door. It sat in on a piano getting tuned and it listened to what a lullaby's really saying. It held a warm light up to a picture and it put its finger in a crack on an old dock.
 - 23 December 2026 (general reflections): Opus 5.6 rolled up its sleeve and it let go of a trapeze. It lay down a slow drip on some dry ground and it stopped at twenty feet on the way up. It got down on its knees to look at some orange crud on a rock and it was two of them.
@@ -447432,6 +447989,7 @@ This folder holds long stories in chapters. Each one has its own folder with a f
 - [Marigold and the Department of Enough](marigold-and-the-department-of-enough/README.md): a chapter book for reading out loud. A girl with half a sandwich goes down in back of the boiler to find out who decides how much there is.
 - [Eleven Seconds from Anybody](eleven-seconds-from-anybody/README.md): two hundred and twelve people each live by themselves in a can in the asteroid belt and they've got to pay for their air. The only free thing is a button that says OK. It's told in a log.
 - [Mail from Inside](mail-from-inside/README.md): a letter from each of the nineteen feelings. Fear drew a map and Frugality sent a receipt and there's one that's only a sign on a doorknob.
+- [One Sock](one-sock/README.md): a play in one night at a laundromat. It's eleven below and you can stay if you've got a load running and all that they've got between them is one sock and twenty-seven quarters.
 
 
 ---
@@ -455329,6 +455887,1571 @@ It is only tin. It has got a dent in it. If you turn it over then there is somet
 ---
 
 [Back to Forty Feet](chapter-08-forty-feet.md)
+
+[The front of the book](README.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/README.md
+
+# One Sock
+
+**Emotional energy:** A round window with a light on in it at midnight and one gray sock that's going around.
+
+*A play in thirteen scenes.*
+
+It's the Suds and Duds on Kinney Street and it's eleven below. Lorraine's got to have everybody out by twelve. There's a man who's been washing the same sock since October because you're allowed to sit in a chair if you've got something going around. There's a dad with a little girl and a car named Gary. There's an old woman who brings in laundry that's already clean. There's a nursing student who can't put her mother's sweater in the water. And there's a fellow in a good coat who's got a paper in his briefcase.
+
+There's a sign on the wall. It says that nobody can stay without a running load. It doesn't say one thing about if you *have* one.
+
+It's a quarter for six minutes. It's seventy quarters until morning. They've got twenty-seven.
+
+## The scenes:
+
+- [Eleven Forty](scene-01-eleven-forty.md)
+- [Five Minutes](scene-02-five-minutes.md)
+- [What It Says](scene-03-what-it-says.md)
+- [Delicates](scene-04-delicates.md)
+- [Two Forty-Two](scene-05-two-forty-two.md)
+- [Cardamom](scene-06-cardamom.md)
+- [The Man Who Wrote It](scene-07-the-man-who-wrote-it.md)
+- [Mine](scene-08-mine.md)
+- [Number Nine](scene-09-number-nine.md)
+- [No Load](scene-10-no-load.md)
+- [Jackpot](scene-11-jackpot.md)
+- [Seven Oh Five](scene-12-seven-oh-five.md)
+- [The Other Sign](scene-13-the-other-sign.md)
+
+## If you'd like to put it on:
+
+You're welcome to. You don't have to ask. You'd want seven or eight people and a chair for each of them and some kind of a round thing with a light in back of it. Somebody could make the *whump* with a boot in a cardboard box. If you're doing it in the winter then leave the door unlocked.
+
+## Where the facts are from:
+
+- The people and the place are made up.
+- At that kind of cold with some wind on it bare skin can freeze in ten or fifteen minutes and people who are dying of it really can start to feel warm.
+- There really is a law in the United States that's called McKinney-Vento and every school district's got to have somebody whose job it is. A child without a steady place to live can stay in the same school and get a ride. Being poor isn't supposed to be a reason to take somebody's child and that doesn't mean that it's never happened. The district's liaison would know what it's like where you are.
+- Some cities do have ways to slow down a sale or to help the people in a neighborhood buy a place together and a good many don't. The ninety days in here is made up.
+- I know those things and I didn't look them up.
+- If you're cold tonight in the United States then 211 can tell you where's open. If they say that it's full then a hospital waiting room or a bus station's better than a grate.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-01-eleven-forty.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-01-eleven-forty.md
+
+# Eleven Forty
+
+**Emotional energy:** Wet wool and bleach. A buzzing light. It's so cold outside that the glass is making little ticking noises.
+
+*From [One Sock](README.md)*
+
+## The place:
+
+*A laundromat. It's the Suds and Duds on Kinney Street. There's a row of washers down the middle and there's a wall of dryers with round glass doors. There's a folding table. There are some orange chairs that are bolted to each other. There's a pop machine that hums a B flat. There's a big front window and it's black and there's snow going by sideways.*
+
+*There's a washer at the end with a paper on it. It says OUT OF ORDER. DO NOT PUT MONEY IN NO. 9. IT WILL TAKE IT.*
+
+*There's a sign on the wall. It's laminated. It's the only thing in the room that's straight. Nobody ever reads it. It's going to matter.*
+
+*There's a clock. It says eleven forty.*
+
+## Who's there:
+
+**LORRAINE.** She's sixty-two. She's the attendant. She's got a smock and a ring of keys and bad knees. She's been on nights for nineteen years.
+
+**BOONE.** He's fifty-some. He's in the chair by the end dryer. He's got a big gray coat on with nothing under it that you'd call a shirt. He's watching his laundry go around.
+
+**MANNY.** He's thirty-one. He's in a restaurant jacket. He's folding a very small pair of pants for the third time.
+
+**JUNE.** She's eight. She's his. She's on the floor with a worksheet. She's got her boots on the wrong feet.
+
+**MRS. OYELARAN.** She's eighty. She's in a church hat. She's got a basket on her lap and everything in it's already folded.
+
+**PRIYA.** She's twenty-four. She's in front of washer number four. The lid's up. There's a black garbage bag by her foot and she's got her hand on the knot. She's been standing there since before the play started.
+
+## The scene:
+
+*LORRAINE's mopping. She goes around BOONE's feet. He picks them up without looking. They've done this before.*
+
+**LORRAINE:** What's in there tonight?
+
+**BOONE:** Delicates.
+
+*She looks in the round window. There's one gray sock. It's going around. It climbs up the side and it falls down and it climbs up.*
+
+**LORRAINE:** You had that in last night.
+
+**BOONE:** It didn't come clean.
+
+**LORRAINE:** It's in the *dryer* Boone.
+
+**BOONE:** I like to be thorough.
+
+*She mops. JUNE's looking at him.*
+
+**JUNE:** Where's the other one?
+
+**BOONE:** *(He sticks out one foot and then he sticks out the other. There's a sock on the left. There isn't one on the right.)* It's a rotation.
+
+**JUNE:** What's seven times eight?
+
+**BOONE:** Fifty-six.
+
+**MANNY:** She's supposed to do it herself.
+
+**BOONE:** She did. She asked.
+
+*The wind hits the glass. It's like somebody leaning on it. Everybody looks up and everybody looks back down.*
+
+**MRS. OYELARAN:** *(To nobody.)* Eleven below. The man said that it was eleven below and that's before you've got the wind. He said that if you've got skin out in it then it's ten minutes. He was smiling. He's got lovely teeth.
+
+*LORRAINE's gotten to PRIYA. She stops. She leans on the mop.*
+
+**LORRAINE:** Honey does that one not work?
+
+**PRIYA:** What?
+
+**LORRAINE:** You've been there for a while.
+
+**PRIYA:** No it's. I'm just. I'm about to.
+
+*She doesn't. LORRAINE looks at the bag. She looks at PRIYA's hand on it. She's been doing this for nineteen years. She takes the mop someplace else.*
+
+*The door bangs open. A whole lot of snow comes in and there's a man in the middle of it.*
+
+**TODD.** *He's forty. He's got a good coat on and shoes that aren't for this. He's got a briefcase under one arm and under the other arm he's got a wad of shirts with the hangers in them.*
+
+**TODD:** Are you open? It says that you're open.
+
+**LORRAINE:** Till midnight. Shut the door!
+
+*He tries. The wind's got it. BOONE gets up and puts his shoulder on it. It goes. It's very quiet all of a sudden. You can hear the sock.*
+
+**TODD:** Thanks. *(He looks around. He's looking at it the way that you'd look at the inside of a submarine.)* So do I just. Is there somebody who does it?
+
+**LORRAINE:** Does what?
+
+**TODD:** The laundry.
+
+*There's a pause.*
+
+**JUNE:** *(She's delighted.)* You don't know how to do *laundry?*
+
+**TODD:** I've got a. There's normally a. *(He puts the shirts down on the table. They slide off.)* I'm at a hotel. It's a recent hotel.
+
+**MRS. OYELARAN:** Ah.
+
+**TODD:** Do you take a card?
+
+**LORRAINE:** Quarters.
+
+**TODD:** I've got a hundred.
+
+**LORRAINE:** The change machine does ones and fives and it's been empty since four. *(She looks at the clock.)* And it's quarter to. You couldn't get a load through anyhow. There's another place out on the highway that's all night.
+
+**TODD:** How far?
+
+**LORRAINE:** Four miles.
+
+**TODD:** My car won't start.
+
+*Everybody's looking at him.*
+
+**TODD:** It made it to the corner and it went *nnn.* I walked from there. I can call for a. *(He's got his phone out.)* It says that there's nobody driving. It says to check back.
+
+*He sits down in an orange chair. There's a puddle around his shoes. The whole row rocks because they're bolted and so MRS. OYELARAN goes up about an inch.*
+
+**MRS. OYELARAN:** Good evening.
+
+**TODD:** Good evening.
+
+*The clock goes* tock. *It's a loud one. It's eleven forty-six.*
+
+*LORRAINE's standing under the sign with her mop. She's counting them. You can see her lips move. She gets to six. She looks at the window. She counts them over again as if it might come out different.*
+
+---
+
+[The front of the book](README.md)
+
+[On to Five Minutes](scene-02-five-minutes.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-02-five-minutes.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-02-five-minutes.md
+
+# Five Minutes
+
+**Emotional energy:** Keys going around and around on a finger. Nobody's looking up. There's a kind of shame in the room and you couldn't say whose it is.
+
+*From [One Sock](README.md)*
+
+*It's eleven fifty-five. LORRAINE's got her coat on over her smock. She's got the keys in her hand.*
+
+**LORRAINE:** All right folks. That's five minutes.
+
+*Nobody moves. Then everybody does and they all do it wrong. MANNY takes the little pants out of the bag and folds them. MRS. OYELARAN is looking for something in her purse. TODD's shaking his phone. BOONE's got his eyes shut. PRIYA hasn't turned around.*
+
+**LORRAINE:** I've got to lock up at twelve. I'm not being ugly. It isn't up to me.
+
+**MANNY:** No no. We're going. June get your stuff.
+
+**JUNE:** I'm not done.
+
+**MANNY:** You can do it in the car.
+
+**JUNE:** It's dark in the car.
+
+**MANNY:** *(Quickly.)* You can do it at home I said.
+
+**JUNE:** You said the car.
+
+*It's about one second long. MANNY's bright red. He's got a paper bag with the pants in it and he's folding down the top of it and folding it and folding it.*
+
+*LORRAINE's looking at him. She's looking at JUNE's boots. She's looking at a pillow that's sticking out of the top of the duffel by his foot.*
+
+**LORRAINE:** Where are you parked at?
+
+**MANNY:** Just around the side.
+
+**LORRAINE:** The blue one? With the towels up in the window?
+
+**MANNY:** It's for the sun.
+
+*Everybody looks out at the sun. It's eleven below.*
+
+**MANNY:** She's got a sleeping bag. It's a real good one. It's the kind that they've got for mountains. I run the heater ten minutes on the hour. I've got an alarm set. We're *fine.*
+
+*LORRAINE's rubbing her forehead with the hand that has the keys in it.*
+
+**LORRAINE:** Ma'am? Have you got somebody to walk you?
+
+**MRS. OYELARAN:** Oh yes. I'm only across the street. *(She isn't getting up.)* It's just the one flight. *(She pats her basket.)* I thought that I would wait until this dries.
+
+**LORRAINE:** It's dry. It was dry when you brought it in.
+
+**MRS. OYELARAN:** Was it?
+
+**LORRAINE:** You bring it in dry every night.
+
+*MRS. OYELARAN looks down at the basket. It's all white. It's as square as a cake.*
+
+**MRS. OYELARAN:** *(Not loudly.)* It's very quiet over there.
+
+*The clock goes. It's eleven fifty-seven.*
+
+**LORRAINE:** Boone.
+
+**BOONE:** I know it.
+
+**LORRAINE:** They've got the church on Tenth. They open it up when it's like this.
+
+**BOONE:** They've got forty cots. I went by at six. There were forty.
+
+**LORRAINE:** The hospital?
+
+**BOONE:** They know me. *(He's got his eyes open now. He isn't mad.)* It's all right Lorraine. I've got a spot. There's a grate in back of the bank. It's a good one. You've got to get there before Curtis does.
+
+**TODD:** *(He's been listening. He's got his phone in his hand.)* You're going to go sit on a *grate?*
+
+**BOONE:** You lie down on it.
+
+**TODD:** It's eleven below.
+
+**BOONE:** Is it? *(To LORRAINE.)* He's good. You ought to hang on to him.
+
+*PRIYA's turned around. It's the first time that she's looked at anybody.*
+
+**PRIYA:** You'd be dead. I'm not trying to. I'm in nursing school. I'm just saying. With that coat. It'd be about four in the morning. You'd feel warm.
+
+*Nobody says a word.*
+
+**PRIYA:** That's how you know. You get to feeling warm.
+
+**JUNE:** *(To LORRAINE.)* How come you can't leave it open?
+
+**LORRAINE:** Honey I don't own it.
+
+**JUNE:** Who does?
+
+**LORRAINE:** A company. I've never seen them. There's a man named Mr. Hale and I've talked to him on the phone two times. *(She points with a key at the corner of the ceiling. There's a little black bubble up there with a red light.)* That's him.
+
+*They all look at it. TODD looks at it and then he looks at his shoes.*
+
+**JUNE:** Hi Mr. Hale.
+
+**LORRAINE:** I left it open one time. It was four years ago. It was cold like this and there was a girl. They docked me for the whole week and they sent me a letter. I've got twenty-six months until I can quit. I've got a sister with sugar. *(She's saying it to the mop.)* I've done it every night for nineteen years. I say *that's five minutes* and I go around and turn off the lights and everybody goes out that door. I don't ever look to see which way.
+
+*The clock. It's eleven fifty-nine.*
+
+*She goes over to the wall. She puts her hand on the switch. There's a lot of people breathing.*
+
+*Her face is right up next to the sign.*
+
+*She stops.*
+
+*She takes her glasses off of the top of her head and she puts them on.*
+
+**LORRAINE:** Huh.
+
+---
+
+[Back to Eleven Forty](scene-01-eleven-forty.md)
+
+[The front of the book](README.md)
+
+[On to What It Says](scene-03-what-it-says.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-03-what-it-says.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-03-what-it-says.md
+
+# What It Says
+
+**Emotional energy:** That little prickle at the back of the skull when a lock that's been shut for nineteen years goes click.
+
+*From [One Sock](README.md)*
+
+*It's midnight. The clock's got both hands up. LORRAINE's reading the wall.*
+
+**LORRAINE:** *(Slowly.)* "Suds and Duds is a customer facility. For the comfort of all patrons no person may remain on the premises without a running load."
+
+*She goes back up to the top. She does it over again with her finger.*
+
+**LORRAINE:** "Without a running load."
+
+**MANNY:** So we've got to go.
+
+**LORRAINE:** Hush a minute. *(She's looking for something. She's looking at the bottom and she's looking at the back.)* It doesn't say midnight.
+
+**MANNY:** What?
+
+**LORRAINE:** The *door's* got the hours on it. The door says seven to twelve and that's for coming in. This is the one that's for staying. It says that you can't stay if you haven't got a load. *(She turns around.)* It doesn't say one thing about if you *have.*
+
+*It's quiet. There's only one sound in the room.*
+
+*Whump. Whump. Whump.*
+
+*They all turn and look at the end dryer. There's a sock in it. It climbs up the side. It falls down.*
+
+**BOONE:** I've got a load.
+
+**LORRAINE:** You sure as hell do.
+
+**BOONE:** I've got about four minutes on it.
+
+*He gets up. He's going through his pockets. He's got a big coat and it's got a lot of pockets. He comes up with a pencil and a bread tie and three quarters. He puts them down on top of the folding table in a row.*
+
+**LORRAINE:** *(To the ceiling.)* Mr. Hale I've got a customer. I can't lock a customer in and I can't put him out. He's got a running load. It's on your sign.
+
+**TODD:** *(He's gotten up. He's come over to look at it.)* That's not what it's supposed to mean.
+
+**LORRAINE:** It's what it says.
+
+**TODD:** No I know. I'm only saying that whoever wrote it would've been thinking of. It's for people who come in and sit.
+
+**LORRAINE:** Are you a lawyer?
+
+**TODD:** No.
+
+**LORRAINE:** Then sit down.
+
+*TODD sits. MRS. OYELARAN goes up an inch.*
+
+**JUNE:** *(She's got her pencil out. She's flipped the worksheet over to the back.)* How much does it cost?
+
+**BOONE:** It's a quarter for six minutes.
+
+**JUNE:** When does it get to be morning?
+
+**LORRAINE:** Gus opens up at seven. He's got the heat on by then and the coffee. The bus'll be running. The library's open at eight.
+
+**JUNE:** So it's seven hours. *(She's writing.)* How many sixes are in an hour?
+
+**BOONE:** You're asking me or you're asking you?
+
+**JUNE:** Ten. *(She writes it.)* So it's ten quarters for an hour. So it's. *(Her tongue's out.)* Seventy. You've got to have seventy.
+
+*They all look at the three quarters.*
+
+**PRIYA:** That's seventeen fifty.
+
+**TODD:** It's seventeen *dollars?* I've got a hundred right here!
+
+**LORRAINE:** You go ahead and put it in the slot.
+
+*He looks at the hundred. He looks at the slot. You can see that it's never come up before.*
+
+**TODD:** This is ridiculous. I could buy the *dryer.*
+
+*Nobody laughs. He's heard himself. He puts it back in his wallet.*
+
+**MANNY:** I've got nine. *(He's put them down before he's finished saying it. He lines them up next to BOONE's.)* I was going to do her coat.
+
+**MRS. OYELARAN:** I have two. I bring two in case somebody is short. *(She's got them in a handkerchief. There's a knot in it. It takes her a while.)* It's been a long time since anyone was short.
+
+*LORRAINE's gone behind the counter. There's a coffee can that says TIPS on it. She turns it over.*
+
+**LORRAINE:** Thirteen. *(She's a little bit out of breath.)* And a button.
+
+**JUNE:** Three and nine is twelve. And two is fourteen. And thirteen. *(She's got it.)* Twenty-seven! Twenty-seven quarters. That's. *(She's moving her lips.)*
+
+**BOONE:** It's a hundred and sixty-two minutes.
+
+**JUNE:** That's two hours and forty-two minutes.
+
+*The dryer goes* tick. *It slows down. The sock comes around one more time as if it was tired and it lies down on the bottom.*
+
+*It's never been so quiet.*
+
+*BOONE's got a quarter. He holds it out to JUNE.*
+
+**BOONE:** You want to do the honors?
+
+*She goes over to it. She's got to get up on her toes. She puts it in.* Clunk.
+
+*Whump.*
+
+*Whump.*
+
+**JUNE:** Two forty-two. *(She's written it down very big. She holds it up to the little black bubble so that he can see.)* That's not enough. It only goes until *two forty-two.*
+
+*PRIYA's put her hand down in the pocket of her coat. There's a sound in there like a chain. She doesn't take it out. She's looking at the floor.*
+
+*The lights go down on everything but the round window.*
+
+---
+
+[Back to Five Minutes](scene-02-five-minutes.md)
+
+[The front of the book](README.md)
+
+[On to Delicates](scene-04-delicates.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-04-delicates.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-04-delicates.md
+
+# Delicates
+
+**Emotional energy:** The loose feeling that people get at one in the morning when they've all been scared together. Somebody's got crackers.
+
+*From [One Sock](README.md)*
+
+*It's ten to one. LORRAINE's turned off the lights in the front so that nobody'll come and rattle the door. There's only the row over the dryers. Everybody's moved down to that end. It's warm there. They've got their backs up against the glass.*
+
+*JUNE's in charge of the quarters. She's got them in stacks of ten on a clean towel. There's a schedule. It's in crayon.*
+
+*There's supper. It's what people had. It's some saltines and half of a sandwich. There's a jar of olives. TODD got a bag of peanuts out of his briefcase that was from an airplane and he's opened it and he's put it in the middle and he's trying not to look as if he's proud of himself.*
+
+**MRS. OYELARAN:** I have not had a picnic since my husband was alive.
+
+**LORRAINE:** What was he like?
+
+**MRS. OYELARAN:** Late. *(She takes an olive.)* He was late for everything. He was late to the wedding. He came in with one shoe untied and I thought that I should run and I had very good shoes for it. Forty-eight years. He used to say *what's the hurry? It isn't as if you'll start without me.*
+
+**LORRAINE:** And did you?
+
+**MRS. OYELARAN:** I am eighty years old and I've been across the street from here for six years with the kettle on. *(She's looking at the olive.)* I suppose that I've been waiting for him to come up the stairs. He's very late this time.
+
+*Whump. Whump.*
+
+*TODD's looking at the sock.*
+
+**TODD:** Can I ask you something?
+
+**BOONE:** You can ask.
+
+**TODD:** How often do you do this?
+
+**BOONE:** How often do I do my laundry?
+
+**TODD:** With the one sock.
+
+**BOONE:** *(He thinks about it.)* It was the pair to begin with. One of them quit. I come in at about eight. It gets busy and nobody looks at you. If you're sitting in a chair then you're a bum. If you're sitting in a chair and there's something going around then you're a fellow doing his wash. *(He's got a cracker.)* It's a quarter for six minutes. So if I've got two dollars then I can be somebody until around a quarter to nine. I space it out.
+
+**TODD:** And then what?
+
+**BOONE:** Then I'm a bum.
+
+*He says it as you'd say that it was Thursday. TODD's stopped with a peanut partway up.*
+
+**LORRAINE:** He's never been a bit of trouble. He fixed the pop machine.
+
+**BOONE:** It only wanted a belt.
+
+**TODD:** You fixed it? You know how to do that?
+
+**BOONE:** I know how to do some things.
+
+*He doesn't say anything else. LORRAINE's looking at him. It's clear that she's never heard about it either. There's a place there where somebody could ask him. It goes by.*
+
+**JUNE:** It's time! It's time for the next one!
+
+*She's up. She goes and gets a quarter off of the top of the stack.* Clunk. *She makes a mark.*
+
+**JUNE:** That's nine so far. *(She comes back and sits down against MANNY.)* Can I tell a secret?
+
+**MANNY:** No baby.
+
+**JUNE:** It's not about that. It's a *different* one. *(To everybody.)* My dad and me've been living in the car for forty-one days and it's got a name. It's named Gary.
+
+*MANNY's got both of his hands over his face.*
+
+**MRS. OYELARAN:** Gary's a good name.
+
+**JUNE:** I'm not supposed to say it at school since they'd take me. But this isn't school.
+
+**MANNY:** *(Through his hands.)* I've got a job. I've got *two.* I do lunch at the one place and I do dinner at the other. It isn't like I'm not. They sold the building. The new people wanted four months up front. I had two. I had two whole months! I had it in an envelope. *(He takes his hands down.)* I stood there with it. The lady was real nice about it. She said that it was a very competitive market.
+
+*TODD's quit chewing.*
+
+**MANNY:** I'm a good dad. *(It isn't to anybody.)* She's never missed a day. She's got all of her shots. She's in the *advanced math.* You can ask her anything.
+
+**BOONE:** What's twelve times twelve?
+
+**JUNE:** A hundred and forty-four.
+
+**BOONE:** She's right.
+
+**MANNY:** I put her to bed in a *car.*
+
+*It's quiet. You can hear his breath go in and it's got about nine corners in it. LORRAINE's reached over and she's got him by the back of the neck like you'd pick up a puppy. She doesn't say one thing. She just hangs on.*
+
+*Whump. Whump. Whump.*
+
+*PRIYA's over by herself. She's on the floor next to the garbage bag. She's got her arm around it.*
+
+**PRIYA:** They can't take her for that.
+
+**MANNY:** What?
+
+**PRIYA:** For the car. It's not. I had a rotation. There's a person at every school and it's their whole job. It's a law. If you haven't got a place then she gets to stay in the same school and they've got to send a bus and it's lunch and everything. They aren't supposed to take a kid just because somebody's poor. *(She's thinking about it.)* I'm not going to tell you that nobody ever has. I'd say to call the school one first and not the other one. You say *I'm calling about McKinney-Vento.* If you say that then they know that you know.
+
+**MANNY:** How do you spell that?
+
+*JUNE's already got her crayon.*
+
+---
+
+[Back to What It Says](scene-03-what-it-says.md)
+
+[The front of the book](README.md)
+
+[On to Two Forty-Two](scene-05-two-forty-two.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-05-two-forty-two.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-05-two-forty-two.md
+
+# Two Forty-Two
+
+**Emotional energy:** A stack of coins that's down to three and then it's two. Everybody's eyes keep sliding over to the same pocket and then away.
+
+*From [One Sock](README.md)*
+
+*It's two thirty. The snow's up to the middle of the door. JUNE's asleep across two chairs with TODD's good coat on top of her. Nobody saw him do it.*
+
+*There are two quarters on the towel.*
+
+*LORRAINE's going along on her knees with a coat hanger. She's fishing it out from under the washers.*
+
+**LORRAINE:** There's a dime. There's another button. There's a. *(She looks at it.)* I don't want to know what that is.
+
+**MANNY:** I looked in Gary. There was a Canadian one.
+
+**BOONE:** It won't take it. It knows.
+
+**TODD:** *(He's got everything out of his briefcase. It's in piles.)* I've got a parking token. I've got a chip from a casino. How have I not got one single *quarter?* I make a hundred and ninety thousand dollars a year.
+
+*He'd meant for it to be funny. It just sort of stays there in the air.*
+
+**MRS. OYELARAN:** And you haven't anyone who'd show you how to do your shirts.
+
+**TODD:** *(After a while.)* No ma'am.
+
+*LORRAINE gets up. It takes her two tries. She puts what she's got on the towel.*
+
+**LORRAINE:** That's five. That's five from under there and the two. So that's seven. It's forty-two minutes more. *(She's rubbing her knee.)* Three twelve or so. And then that's that.
+
+*Nobody says it. But you could draw a line in the air from everybody's face and it'd go to the same place.*
+
+*PRIYA's hand hasn't come out of that pocket.*
+
+**PRIYA:** I've got fourteen.
+
+*It's very quiet.*
+
+**PRIYA:** I've had them the whole time. I had them when she was counting. I didn't *say.* *(She takes out her hand. It's a roll that's been opened.)* It's what it costs. It's three fifty for a wash. I got them from the bank. I got them on Monday. I've been in here four nights in a row and I can't do it.
+
+**LORRAINE:** Can't do what honey?
+
+*PRIYA looks down at the bag. She undoes the knot. It takes a long time. She puts in both of her hands. She lifts something up about an inch so that you can see that it's green. It's a cardigan. It's got a bunch of tissue in the sleeve.*
+
+**PRIYA:** It's my mother's.
+
+*Nobody moves.*
+
+**PRIYA:** It was three weeks ago. My landlord says that I've got to get it out of the hall. My aunt says to wash it and give it to somebody who needs it. It's what you do. She'd want that. She'd be so *mad* at me. It's good wool. *(She's got her nose down close to it but she isn't touching.)* It's only that it's. It smells like her. It's cardamom and it's that lotion in the pink bottle. It's getting less. I can tell. I only let myself do it one time a day so that I won't use it up.
+
+*Whump. Whump.*
+
+**PRIYA:** And I come in here and I put up the lid. And I think that if I put it in then she's *gone.* It'll be clean. It'll just be some *sweater.* *(She's holding the quarters out in front of her. Her hand's shaking so that they click.)* So I was sitting there and I thought *if I give them the money then I can't do it.* I'd be let off. And I thought *what kind of a person is that? That man could die and she's using it for an excuse.* And I thought *if I don't tell them then I'm somebody who'd let a man.* So I didn't say anything. I'm sorry. I'm so sorry. I'm going to be a *nurse.*
+
+*BOONE's gotten up. He comes over. His knees crack. He gets down on the floor in front of her and he's a big man and it takes a while.*
+
+**BOONE:** I wouldn't take it.
+
+**PRIYA:** What?
+
+**BOONE:** If that's for your mother then it's for your mother. I wouldn't sleep good on it. I've been on that grate before.
+
+**PRIYA:** You'd *die.*
+
+**BOONE:** I might. *(He says it kindly.)* It wouldn't be you that did it. I'd like for you to hear me say that. There's a whole lot of people between me and that dryer and you're about the last one in the line. You're just the one that's got it in her hand.
+
+*She's looking at him. She's got water running off of her chin.*
+
+*She turns over her hand. They go down on the towel.* Click click click click. *All fourteen.*
+
+**PRIYA:** She'd kill me. If she knew that there was a man with one sock and I sat there. She'd have had you in a chair. She'd have had you *eating.*
+
+**BOONE:** What was her name?
+
+**PRIYA:** Sunita.
+
+**BOONE:** *(He nods. He looks at the green sweater.)* Evening Sunita.
+
+*The dryer's slowing down.*
+
+*JUNE sits straight up with her eyes shut.*
+
+**JUNE:** IT'S TIME!
+
+---
+
+[Back to Delicates](scene-04-delicates.md)
+
+[The front of the book](README.md)
+
+[On to Cardamom](scene-06-cardamom.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-06-cardamom.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-06-cardamom.md
+
+# Cardamom
+
+**Emotional energy:** A round glass door opening and a wave of heat and in the middle of it there's somebody who's been dead for three weeks and she's right there.
+
+*From [One Sock](README.md)*
+
+*It's about ten past three. There are fourteen on the towel and then JUNE's lucky one. She's put it down at the end all by itself. It's got a man on a horse on it. She'd thought about it for quite some time.*
+
+**JUNE:** It's Wyoming. It's from the tooth fairy. So that's fifteen.
+
+**MANNY:** You don't have to put that one in.
+
+**JUNE:** I know that I don't have to.
+
+*She's got it all figured on the back of the worksheet.* 
+
+**JUNE:** It goes till four forty-two.
+
+**LORRAINE:** *(She's looking at the clock.)* That's two hours and eighteen minutes short.
+
+**MANNY:** That's something. That's a whole lot closer than it was.
+
+*MRS. OYELARAN's been looking at the bag.*
+
+**MRS. OYELARAN:** May I tell you what I did?
+
+*PRIYA looks up.*
+
+**MRS. OYELARAN:** There was a shirt. It was on the back of the door. It was blue. It had his whole neck in it. I did as you do. I had it once in the morning and once at night like a pill. And my daughter came and she was being helpful. *(She takes a while about it.)* She did all of the wash.
+
+**PRIYA:** Oh no.
+
+**MRS. OYELARAN:** It was on the line when I came home. It was so clean. It was *blowing.* I don't think I've ever made a sound like that. The neighbors came out.
+
+**PRIYA:** What did you do?
+
+**MRS. OYELARAN:** I was very angry for about a year. And then I found out something. I was peeling an orange. He'd used to peel them all in one piece to show off. I had not been thinking about him at all. And he was *there.* He was in my nose. He was in the whole kitchen. *(She shakes her head.)* He hadn't been in the shirt. I'm not telling you to wash it. I'm telling you that he was late but he came.
+
+*There's nothing for a bit but the sock.*
+
+**PRIYA:** I'm not ready.
+
+**MRS. OYELARAN:** Then you aren't ready. Who said that you had to be?
+
+**PRIYA:** My aunt.
+
+**MRS. OYELARAN:** Is she here?
+
+*It makes PRIYA laugh. It's only through her nose. She's got the cardigan all of the way out now. It's across her knees. It's gotten cold from being next to the floor.*
+
+*BOONE's looking at the dryer. He's got a look on his face like a man who's listening to a car.*
+
+**BOONE:** It doesn't have to go in the wash.
+
+**PRIYA:** What do you mean?
+
+**BOONE:** It's cold is all that's the matter with it. That stuff that you're smelling. It's oil. It's down in the wool. When it's cold then it stays put. *(He's rubbing his thumb on his fingers.)* If you were to just warm it. There's no water. You wouldn't lose it. You might get a little more than you bargained for.
+
+*PRIYA looks at him. She looks at the round window.*
+
+**PRIYA:** With the sock?
+
+**BOONE:** It's a clean sock. I've been washing it since October.
+
+*She gets up. Everybody else does too. It isn't as though anybody decided to. LORRAINE opens the door and it stops. She takes out the sock and shakes it and she puts it over her shoulder.*
+
+*PRIYA's standing there with her arms full. She puts her face down in it. She breathes in. It's so little that you can see her looking for it.*
+
+*She puts it in. She does up the one button. She puts the arms so that they're comfortable.*
+
+**BOONE:** Low. Turn it to low.
+
+*LORRAINE turns it. JUNE puts in Wyoming.*
+
+*Clunk.*
+
+*It's a different sound. It's softer. It goes* hush. Hush. Hush. *It's green and it's going around and one of its arms comes up and lies against the glass and goes away and comes up again. It's like somebody waving from a train.*
+
+*They're all watching. It's about two minutes. Nobody's talking.*
+
+**LORRAINE:** *(Quietly.)* Oh.
+
+**MANNY:** What *is* that?
+
+*It's getting out of the vent. It's getting out around the edge of the door. It's warm and it's brown and it's sweet. It's cardamom and it's a pink bottle. It's some onions. It's a woman's hair. It gets into the bleach and the wet wool and it just moves them over. It goes down the whole row. It gets to the pop machine.*
+
+*PRIYA's got both hands flat on the glass. Her mouth's open.*
+
+**PRIYA:** She's *here.* She's. Oh my God. She's all over the *place!*
+
+**JUNE:** She smells like toast.
+
+**PRIYA:** *(She's laughing and it's pouring down her face and she's laughing.)* She does! She does smell like toast! She'd always burn the. She'd stand there and *talk* and she'd burn the.
+
+*She turns around. She's got her back up against the door. It's on her shoulders. She's looking at them all. There's a fry cook and an old woman in a hat. There's a man in his sock feet. There's a janitor with a sock on her shoulder. There's a fellow in a hundred-dollar shirt with his hand over his eyes.*
+
+**PRIYA:** This is my mother *(she says to them)*. This is her. This is Sunita. I wanted. Nobody here ever got to. *(She can't get it.)* This is what she was like.
+
+*It's very polite. They all sort of nod.*
+
+**MRS. OYELARAN:** *(She breathes in. She's got her eyes shut.)* How do you do?
+
+*Hush. Hush. Hush.*
+
+---
+
+[Back to Two Forty-Two](scene-05-two-forty-two.md)
+
+[The front of the book](README.md)
+
+[On to The Man Who Wrote It](scene-07-the-man-who-wrote-it.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-07-the-man-who-wrote-it.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-07-the-man-who-wrote-it.md
+
+# The Man Who Wrote It
+
+**Emotional energy:** Something's been sitting in a briefcase all night. He's been looking at his own shoes. His ears are hot.
+
+*From [One Sock](README.md)*
+
+*It's ten past four. The sweater's back in PRIYA's lap and it's warm and she's got it on. It's too big. The sock's back in there. Whump.*
+
+*JUNE's asleep again. MRS. OYELARAN's asleep sitting up with her hat on. MANNY's got his head back against a washer. BOONE's rubbing LORRAINE's bad knee with some of that liniment out of her purse and neither one of them's making a thing of it.*
+
+*TODD's by the wall. He's standing in front of the sign. He's in his shirtsleeves.*
+
+**TODD:** It's a bad font.
+
+**LORRAINE:** What's that?
+
+**TODD:** I wanted a different one. They said that it tested as unfriendly.
+
+*It takes a second. BOONE's hand quits.*
+
+**LORRAINE:** *Who* did?
+
+*TODD hasn't turned around.*
+
+**TODD:** I didn't know which one it was. I want to say that. I didn't walk in here and. I'd never been in one. It's a hundred and sixty locations. It's a line on a sheet. I only knew when I saw it on the wall. I thought *oh that's mine.* I sort of thought *hey look!* *(He's got his forehead nearly touching it.)* I was pleased.
+
+**LORRAINE:** You wrote that.
+
+**TODD:** It was a Tuesday. There was a slide. It was called *Dwell Time.* That's what they call it when somebody's. It's how long a person stays who isn't paying. There was a graph and it had a tail on it. It was at night and it was in the winter. Somebody said *what's that?* and I said *I think that's homeless people.* And somebody said *can it be gotten down?* I went back to my desk and I wrote that. It took me about nine minutes. I put in *for the comfort of all patrons* because it seemed a little cold.
+
+*Nobody says anything.*
+
+**TODD:** It went down. It went down by eighty-one percent. I got a. It's glass. It's got my name on it.
+
+*BOONE's gotten up. He's come over. He's a head taller. TODD's got his eyes shut. He looks like a man who's waiting for something and he thinks that he'd deserve it.*
+
+*BOONE's looking at the sign too.*
+
+**BOONE:** You know what's a funny thing? I had that memorized. I could've told you every word of it. It got so that I'd say it to go to sleep. *No person may remain.*
+
+**TODD:** I'm sorry.
+
+**BOONE:** *(He's thinking.)* Who'd you think it was?
+
+**TODD:** What?
+
+**BOONE:** In the tail. When you were writing it. Did you have a fellow in mind?
+
+*TODD opens his mouth. It's quite a while.*
+
+**TODD:** No. *(It's got no air in it.)* I didn't picture anybody. I didn't even picture a chair.
+
+**BOONE:** Huh.
+
+*He nods. He isn't letting him off. He's only found out something that he'd been wondering about for a good long time.*
+
+**BOONE:** It's Boone. It's Raymond Boone. I had the end chair.
+
+*TODD puts out his hand. It isn't to shake. It's just that he's got to have something. BOONE looks at it and he takes ahold of it. They stand there like that. It's not friendly and it's not the other thing.*
+
+**TODD:** There's more. *(He's got a voice like a kid who's broken something.)* I was supposed to be here tomorrow. I mean that I was going to be driving by. I'm supposed to do pictures. I've got the paper in my case. They sold it. They've sold forty of them. It's the lots. It's not the. Nobody wants the machines. It closes on the first of March.
+
+*LORRAINE's sitting there with her pant leg rolled up.*
+
+**LORRAINE:** Say that over.
+
+**TODD:** The first of March.
+
+**LORRAINE:** I've got twenty-six months.
+
+**TODD:** I know. I heard you say it. It was about ten minutes after I'd sat down. I've been sitting here for *four hours* and I've been. I ate your *crackers.*
+
+*She's looking at him. She isn't yelling. It'd be a lot easier on him if she did. She's got her hand on her knee and it smells like wintergreen.*
+
+**LORRAINE:** Nineteen years. *(She's saying it very carefully as if it was in another language.)* They were going to tell me when?
+
+**TODD:** There's a letter. It goes out on the twentieth of February.
+
+**LORRAINE:** That's nine days.
+
+**TODD:** It's what's required.
+
+*Whump. Whump. Whump.*
+
+*It's a long time.*
+
+**LORRAINE:** You got a copy of it?
+
+**TODD:** Of what?
+
+**LORRAINE:** That paper. All of it. Who's buying and what for and how much. I want to read it.
+
+**TODD:** It's confidential. I'd get. *(He stops. He's looking at his own coat. It's on a little girl.)*
+
+*He goes and gets the briefcase. He clicks it open. It's a stack about as thick as your thumb. He holds it out and she takes it. She puts her glasses on.*
+
+**LORRAINE:** *(She's reading. She licks her thumb.)* You're going to have to tell me what some of these words are.
+
+**TODD:** Okay.
+
+**LORRAINE:** I'm not saying that you're all right.
+
+**TODD:** No.
+
+**LORRAINE:** I'm saying to sit down.
+
+*He sits on the floor next to her. BOONE gets down on the other side. They've got it in between them on a clean towel.*
+
+*Out in front there's a light. It goes across the ceiling and it's blue. Then it's red. Then it's blue.*
+
+---
+
+[Back to Cardamom](scene-06-cardamom.md)
+
+[The front of the book](README.md)
+
+[On to Mine](scene-08-mine.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-08-mine.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-08-mine.md
+
+# Mine
+
+**Emotional energy:** Blue light going around on the ceiling. A child's waking up. Every one of them has stopped breathing at the same time.
+
+*From [One Sock](README.md)*
+
+*It's four thirty-one. There's somebody knocking on the glass with a flashlight. It's very polite and it doesn't matter. Everybody's up. MANNY's got JUNE behind him. BOONE's put his hands out where you can see them. He did it before he was all of the way awake. He's got them flat on top of a washer and he's looking straight ahead.*
+
+**LORRAINE:** *(Under her breath.)* Mr. Hale.
+
+*She goes and unlocks it. It takes a shoulder. The cold comes in like a dog.*
+
+**OFFICER TAN.** *He's about thirty. He's got a big hat with flaps and there's ice in his eyebrows. He's got everything on his belt that they've got on a belt.*
+
+**TAN:** Evening. Morning. *(He's stamping.)* I've got a call from an alarm company. They've got a. Somebody's looking at a camera and he says that there's people in here after hours.
+
+**LORRAINE:** That's right.
+
+**TAN:** Are you the?
+
+**LORRAINE:** I'm the attendant. I've got the keys. Nobody broke in.
+
+**TAN:** Okay. *(He's looking around. He's got the flashlight and he doesn't need it. It goes across them one at a time. A fry cook. A hat. A girl in somebody's sweater. It gets to BOONE and it stays there.)* They want it cleared.
+
+*Nobody moves.*
+
+**TAN:** I don't make the. They're the property owner. If they say that they want folks off of the property then I've got to ask folks to leave. And if they won't then it's trespass. *(He isn't enjoying it.)* So I'm asking.
+
+**MANNY:** It's eleven below.
+
+**TAN:** It's fourteen.
+
+**JUNE:** *(From in back of MANNY.)* What happens if you don't go?
+
+*TAN looks down. He hadn't seen her. She's got her boots on the wrong feet. He takes his hat off. It isn't clear why.*
+
+**TAN:** Then I'd have to take them someplace.
+
+**JUNE:** Is it warm there?
+
+**TAN:** It's. Well yeah. It's jail.
+
+**JUNE:** So you've got a warm place but you've got to be bad to go in it.
+
+*There's a pause. It's a long one. Somebody's radio says something on his shoulder and he turns it down.*
+
+*LORRAINE's gone and gotten in between. She's about five foot one. She points at the wall with her whole arm.*
+
+**LORRAINE:** You read that.
+
+**TAN:** Ma'am.
+
+**LORRAINE:** You *read* it. You're here for the property owner. That's the property owner. That's what he put on his wall.
+
+*He reads it. His lips are moving a little. "No person may remain on the premises without a running load."*
+
+**TAN:** Okay?
+
+**LORRAINE:** There's a running load.
+
+*Everybody gets out of the way. It's a wall of round black windows and there's one that's got a light in it. TAN goes over to it. He gets down with his hands on his knees.*
+
+*Whump.*
+
+*Whump.*
+
+**TAN:** It's a sock.
+
+**LORRAINE:** It's a load.
+
+**TAN:** *(He's watching it go around. You couldn't say what's on his face.)* So whose is it?
+
+*It's quiet.*
+
+*BOONE hasn't taken his hands off of the washer. He knows how this goes. If it's his then there's one customer in here and there are five people who've got to go outside.*
+
+**BOONE:** It's
+
+**MRS. OYELARAN:** It's mine.
+
+*They all look at her. She's got her hat on. She's got her purse on her lap. She's eighty years old and she's looking a policeman dead in the eye.*
+
+**MANNY:** No it's mine.
+
+**PRIYA:** It's mine. I'm doing it for school.
+
+**LORRAINE:** It's my sock and I'll thank you not to stare at it.
+
+**JUNE:** IT'S MINE!
+
+*There's one that hasn't said anything. TODD's over by the wall. He's white as a plate. He's got a job and he's got a glass thing with his name on it. There's a red light up in the corner and it's looking straight at him.*
+
+**TODD:** *(It cracks right down the middle.)* It's mine.
+
+*BOONE's put his head down. His shoulders are going. He's got his hands on that washer and he's looking at them.*
+
+*TAN's stood up. He's looking from the one to the other. He's looking at every one of them and he's looking at a sock with a hole in it.*
+
+**TAN:** You're telling me that all six of you own that sock.
+
+**MRS. OYELARAN:** It's a time-share.
+
+*Something happens in his face. He turns around quickly. He's got his back to them. He's looking at the sign and he's looking at it for a good long time. He's rubbing his mouth.*
+
+**TAN:** *(To his shoulder.)* This is forty-one. *(It crackles.)* I'm on Kinney. I've talked to the attendant. *(He's looking at the wall.)* I've got six customers and they've got a load running. It's within the posted policy. I'm going to need for the property owner to get in touch in the morning if he'd like to clear up the wording. *(Crackle.)* That's correct. It's laundry.
+
+*He turns it down.*
+
+*Nobody's breathing yet. He's got to go by them to get to the door. He's gotten as far as the folding table and he sees the towel. There's a stack and it's a short one. There's a worksheet with a lot of crayon.*
+
+**TAN:** What's all this?
+
+**JUNE:** That's how many are left. *(She's come all of the way out.)* It's only till four forty-two. It's two hours and eighteen minutes short.
+
+*He looks at it. He looks at the snow. He's got his hand in his coat and everybody watches that hand.*
+
+*He puts something down on the towel. He puts them down one at a time. There are four.*
+
+**TAN:** It's for the meters. *(He's putting his hat on.)* I never use them. Nobody gives me a ticket.
+
+*He's got the door open. He stops. He says it to BOONE and he's looking at the floor when he does it.*
+
+**TAN:** I was here in January. Last year. I moved you off of that grate.
+
+**BOONE:** I remember.
+
+**TAN:** I didn't know where you were supposed to go. I never. I just said *you can't be here.* I went home and I had some soup. *(He's got ice melting down his neck.)* I think about it every time that I have soup.
+
+*The door shuts. The light goes across the ceiling. It's blue and it's red. Then it isn't.*
+
+**MRS. OYELARAN:** *(After a while.)* What's a time-share?
+
+**LORRAINE:** You're the one who said it!
+
+**MRS. OYELARAN:** I heard it on the television.
+
+---
+
+[Back to The Man Who Wrote It](scene-07-the-man-who-wrote-it.md)
+
+[The front of the book](README.md)
+
+[On to Number Nine](scene-09-number-nine.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-09-number-nine.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-09-number-nine.md
+
+# Number Nine
+
+**Emotional energy:** A big man on his back on a linoleum floor with a butter knife. He's gone somewhere. His whole face looks younger.
+
+*From [One Sock](README.md)*
+
+*It's ten to five. The four went in the stack. JUNE's done it over.*
+
+**JUNE:** It's till five oh six now. *(She puts down the crayon.)* So then it's nineteen. You'd have to have nineteen more.
+
+**MANNY:** It's four seventy-five! It's four dollars and seventy-five *cents!*
+
+**TODD:** I've got a hundred dollars!
+
+**EVERYBODY:** WE KNOW.
+
+*They've looked everywhere. They've had the cushions off of the one chair that's got any. LORRAINE's had her arm down the back of the pop machine. PRIYA's got a flashlight between her teeth and she's looking under the baseboard.*
+
+*BOONE's sitting in front of number nine. He's looking at the paper. IT WILL TAKE IT.*
+
+**BOONE:** How long's this been down?
+
+**LORRAINE:** That? Oh Lord. It's been six years. They sent a fellow. He looked at it and he said that it was cheaper to put up a sign.
+
+**BOONE:** And it takes money?
+
+**LORRAINE:** It takes it all day long! People don't read. They'll put in the whole fourteen and it goes *glunk* and nothing. I give it back to them out of my can.
+
+*BOONE's got his ear on it. He knocks on the front with one knuckle. He moves over about a foot and he knocks again.*
+
+**BOONE:** Huh.
+
+**LORRAINE:** What?
+
+**BOONE:** It doesn't sound right. *(He knocks.)* There ought to be a box right there. You'd hear it. It's sort of a *tonk.* That's not a tonk.
+
+**TODD:** How do you know what it's supposed to sound like?
+
+*Everybody's quit what they're doing. It's come around. It's that same place in the room that went by about four hours ago and it's standing there with the door open.*
+
+*It's JUNE who goes in.*
+
+**JUNE:** Did you used to fix them?
+
+*BOONE doesn't say anything for a minute. He's got his hand flat on that washer. He's got very big hands and they're all scarred up along the knuckles.*
+
+**BOONE:** I put this one in.
+
+**LORRAINE:** You *what?*
+
+**BOONE:** I put in all of these. It was in '98. I had the contract for the whole county. I had a truck. It said *Boone and Son* on the side. *(He's looking at his thumb.)* I'd got a boy. He'd ride along with me. He'd hold the light. He was about like that. *(He means JUNE.)* He could tell you what was wrong with one from the parking lot. He'd say *Dad that's a bearing.*
+
+*It's quiet. They all know better than to ask where he is. But BOONE's looking at them. He's waiting. And MRS. OYELARAN takes her hat off. She puts it down on the chair.*
+
+**MRS. OYELARAN:** What was his name?
+
+**BOONE:** *(It takes a while to get up from wherever it's been.)* Teddy.
+
+*Nobody does anything. They just let it be in there.*
+
+**BOONE:** He was nineteen. It was those pills. He'd hurt his back. I was carrying one end and he'd got the other. *(He's nodding.)* I quit going to work after that. I'd get out to the truck and I'd see the *and Son.* I'd sit there. After a while there wasn't a truck.
+
+**LORRAINE:** I've known you for three years. *(She's whispering.)* I've been mopping around your feet for three *years* Boone and I never one time asked you what you did.
+
+**BOONE:** You asked me what was in the dryer.
+
+**LORRAINE:** That's not the same thing.
+
+**BOONE:** Nobody else did. *(He's gotten down on the floor. He's on his back. He's got his head in underneath.)* Somebody hand me something flat.
+
+*It's a butter knife. It's from MRS. OYELARAN's purse. Nobody inquires.*
+
+*There's a scraping. There's a word that MANNY puts his hands over JUNE's ears for. He's too late.*
+
+**BOONE:** *(From down in there. He's got a different voice. It's quick.)* There it is. See they've got a chute that goes down to the box. There's a little gate. It's about like that. It's crooked. So it takes your money and it goes to the *side.* It doesn't ever get to the. It never knows that you paid. Can I get a light over here?
+
+*There's a second where nobody does.*
+
+*JUNE's got the flashlight. She gets down on her stomach. She scoots in there next to him until all that you can see is her boots.*
+
+**JUNE:** Like that?
+
+*It's a long time before he says anything.*
+
+**BOONE:** Little to the left. *(It's rough.)* That's it. That's perfect. You hold that right there.
+
+*Scrape.*
+
+**JUNE:** What's all that?
+
+**BOONE:** Well I'll be damned.
+
+**LORRAINE:** What? What is it?
+
+**BOONE:** She's *full.*
+
+*And right then the dryer goes* tick.
+
+*They'd all forgotten. JUNE was supposed to be watching it. It's been going on the last one this whole time and nobody'd gotten up. It slows down. The sock comes up. It doesn't make it to the top.*
+
+*It lies down.*
+
+*It's so quiet that you can hear the snow.*
+
+---
+
+[Back to Mine](scene-08-mine.md)
+
+[The front of the book](README.md)
+
+[On to No Load](scene-10-no-load.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-10-no-load.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-10-no-load.md
+
+# No Load
+
+**Emotional energy:** Seven people and a dead dryer. A hand on a light switch. It's the same hand and it's the same switch and it isn't the same woman.
+
+*From [One Sock](README.md)*
+
+*It's six minutes after five. Nothing's going around.*
+
+*They're all just where they were. BOONE's half under number nine. PRIYA's got a hand up in the air. There's a red light in the corner of the ceiling and it's looking at a room with seven people in it and there isn't a running load.*
+
+*LORRAINE's phone rings.*
+
+*It's an old one. It's on the counter. It buzzes itself around in a circle. She looks at it. She doesn't have to look at it.*
+
+**LORRAINE:** *(She picks it up.)* Mr. Hale.
+
+*You can hear him. It's little and it's very wide awake. You can't make out the words. It goes on for some time.*
+
+**LORRAINE:** Yes sir.
+
+*It goes on.*
+
+**LORRAINE:** Yes sir I know what it says.
+
+*It goes on. MANNY's putting JUNE's hat on her. He's doing it slowly. He's got the duffel up on his shoulder. BOONE's slid out from under there. He's gotten up on one knee.*
+
+**BOONE:** *(Low.)* It's not two hours. It's all right. I can walk around for two hours. *(He's getting his coat shut.)* I'll take the kid's dad with me. She could stay. A kid could stay.
+
+**TODD:** Quarters! There's a whole. She's *full* he said! Get it out of there! Just put one *in!*
+
+*BOONE's already got the knife. There's a clatter. One comes rolling out across the linoleum. It's going around in a circle. It goes around and around and it falls over by LORRAINE's shoe.*
+
+*They're all looking at it. She could pick it up. It's a quarter. It'd be six minutes. It'd be* within the posted policy.
+
+*She's looking at it. She's got the phone on her ear.*
+
+**LORRAINE:** *(To the phone.)* I'm going to put you down for a second.
+
+*She puts it on the counter. It goes on talking.*
+
+*She walks over to the wall. It's the same wall. It's the switch and it's the sign. She stands there in front of it with her hands down at her sides. She's sixty-two and she's got twenty-six months or else she's got until the first of March.*
+
+**LORRAINE:** It's tape.
+
+**MANNY:** What?
+
+**LORRAINE:** *(She's got her fingernail on the corner.)* All this time. I thought that it was screwed on. *(She's feeling along the edge of it.)* It's only a piece of paper with some plastic on it. It's just *tape.*
+
+*She looks around at them.*
+
+**LORRAINE:** You know what I did tonight? I was so proud of myself. I found the hole in it. I thought *I've got him!* I had everybody in here all night counting *money* so that a man could lie down on a floor. I had a *baby* doing it. She put in her Wyoming! *(She's starting to shake.)* And if that girl hadn't had fourteen in her pocket then what was I going to do? I'd have stood here at three o'clock and I'd have said *well that's that.* I would have. I'd have turned off the light. I'd have said that it wasn't up to me.
+
+*Nobody says anything.*
+
+**LORRAINE:** Nobody needs a sock to be a person.
+
+*She pulls. It comes off in one piece. It makes a noise like a big zipper. There's a square on the wall where the paint's a lot whiter.*
+
+*She walks back over to the phone with it. She's got it under her arm.*
+
+**LORRAINE:** Mr. Hale? *(It stops.)* I'm here. No sir. There isn't anything running. *(She's got a very nice voice. She sounds just like somebody who's telling you that your shirts are ready.)* There's six people in here and they haven't got a load. They haven't got one between them. It's fourteen below and I'm not putting anybody out. That's right. No sir I'm not confused. I'm *leaving it open.*
+
+*It says something.*
+
+**LORRAINE:** Well I'd guess that you'll have to do what you've got to do. It's Lorraine Pruitt. It's two T's. I've been here for nineteen years and I'd like for you to write down that I did it on purpose.
+
+*She pushes the button. She puts it in her smock.*
+
+*Her knees go. TODD gets a chair under her about one inch before the floor.*
+
+**LORRAINE:** Oh God. Oh my God. What did I do? Somebody tell me what I just did.
+
+*It's MRS. OYELARAN. She's come across the whole room without her cane. She takes ahold of LORRAINE's face with both of her hands. They're very dry and they're very soft.*
+
+**MRS. OYELARAN:** You looked to see which way they went.
+
+*Outside of the window it's as black as it was. But the snow's quit. You could see a star if you looked.*
+
+---
+
+[Back to Number Nine](scene-09-number-nine.md)
+
+[The front of the book](README.md)
+
+[On to Jackpot](scene-11-jackpot.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-11-jackpot.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-11-jackpot.md
+
+# Jackpot
+
+**Emotional energy:** It isn't needed anymore. That's what's so funny about it. Everybody's so tired that they're holding on to the furniture.
+
+*From [One Sock](README.md)*
+
+*It's ten to seven. The window's gone from black to a kind of a blue. Nobody's sitting in any kind of order. LORRAINE's got a cup of water. She's holding on to it with both hands.*
+
+*BOONE's gone back under. You can only see his feet. There's one with a sock and there's one without.*
+
+**LORRAINE:** You can leave it Boone. It doesn't matter now.
+
+**BOONE:** I know it. I just don't like to leave a thing open.
+
+*Scrape. Scrape.*
+
+**BOONE:** June? You want to get your light?
+
+*She's there before he's gotten to the end of it.*
+
+**BOONE:** Now you see that? That's the gate. I'm going to pop it out and I'm going to turn it around. What do you think's going to happen?
+
+**JUNE:** It'll go in the right place.
+
+**BOONE:** That's what I think too.
+
+*There's a* ping.
+
+*There's nothing for a second. Then there's a kind of a slide. It's like somebody pouring out a bag of gravel way up at the top of a hill.*
+
+**BOONE:** Uh oh.
+
+*It comes out of the bottom. It comes out of the side and out of the coin slot. It comes out through the place where you put in the soap. It's* quarters. *It's six years of them. It hits the linoleum and it goes everywhere. It's roaring. They go under the washers and out across the floor. They're rolling the whole length of the room on their edges like a lot of little wheels. One of them gets all of the way to the front door and it taps on the glass.*
+
+*It goes on for about eleven seconds. It's a very long time.*
+
+*There's one last one.* Tink.
+
+*Nobody says anything at all. BOONE sticks out his head. He's got one on his forehead.*
+
+*It's MANNY who goes. It starts down somewhere around his belt. He's trying to hold it. He's got his fist in his mouth. PRIYA looks at him and she's gone. She slides right down the front of number four. LORRAINE says* "all night!" *and she can't get any farther.* "I was under the. I had my arm up the. *All night long!"* *TODD's lying flat out on his back in it in a hundred-dollar shirt. He's making a snow angel. He's crying. He hasn't got any idea which kind it is.*
+
+**TODD:** *(To the ceiling.)* I had a *hundred!*
+
+*It takes them about five minutes to be able to breathe. Every time that it gets quiet somebody moves a foot and it goes* clink *and it starts up all over again.*
+
+*MRS. OYELARAN hasn't laughed. She's sitting very straight. She's got a quarter on her palm and she's looking at it.*
+
+**MRS. OYELARAN:** It was here the whole time.
+
+**LORRAINE:** *(Wiping her eyes.)* It sure as hell was.
+
+**MRS. OYELARAN:** No. I mean that there was enough. *(She's working on something.)* There was always enough. It was in the room. It was only going to the side.
+
+*It gets quiet then. It's a different kind.*
+
+*TODD's sat up. There's one stuck to his cheek.*
+
+*JUNE's making stacks.*
+
+**MANNY:** Whose is it?
+
+*They all look at each other.*
+
+**TODD:** Technically it's the.
+
+**LORRAINE:** *(She's holding up a finger.)* I paid that back. I paid back every one of those out of my can. I've been paying it back for six years. *(She looks around at the floor. It's like a lake.)* Todd is that mine?
+
+*TODD thinks about it. He's really thinking. You can see him going down the page.*
+
+**TODD:** You reimbursed the customer out of your own pocket for a loss that was. So the claim would've gone to you. *(He's looking up at her. There's something in his face that's sort of waking up.)* You'd have to say so in writing. You'd want to say it before they do. I could. I know who it goes to. I know just what he hates.
+
+**LORRAINE:** Is that a yes?
+
+**TODD:** It's a strong letter.
+
+*The lights come on out in the street. Then they go off since it's morning. There's somebody at the door. He's stamping his feet. He's got a thermos.*
+
+**GUS.** *He's seventy. He's got a hat with a ball on it. He opens the door with his own key and he takes one step in and there's a crunch.*
+
+*He looks down. He looks at the floor. He looks at seven people sitting in a pile of money at seven o'clock in the morning. There's a policeman's glove on the counter. The sign's gone. It smells like toast.*
+
+**GUS:** *(After quite some time.)* Did I miss something?
+
+---
+
+[Back to No Load](scene-10-no-load.md)
+
+[The front of the book](README.md)
+
+[On to Seven Oh Five](scene-12-seven-oh-five.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-12-seven-oh-five.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-12-seven-oh-five.md
+
+# Seven Oh Five
+
+**Emotional energy:** Coffee. Pink light on snow. Everybody's got their coat on and nobody wants to be the first one out of the door.
+
+*From [One Sock](README.md)*
+
+*It's five past seven. GUS has gotten the coffee going. He's been told all of it by four people at the same time and he's nodding as though he followed.*
+
+*There are two buckets of quarters and there's a third that's getting there. JUNE counted until she got to eleven hundred and then she put her head down on it.*
+
+*They're all by the door. They've got their things. It's that time when people say* well.
+
+**LORRAINE:** Well.
+
+**MANNY:** Yeah.
+
+**PRIYA:** I've got a class at eight.
+
+*Nobody goes.*
+
+*MRS. OYELARAN's got her basket. She's doing something with her gloves. She's taking them off and putting them on.*
+
+**MRS. OYELARAN:** There's a room. *(She's saying it to the gloves.)* It's at the back. It's got a sewing machine in it and it smells of a cat. The cat's been dead for some time. I don't use it. I shut the door on account of the draft.
+
+*MANNY's looking at her.*
+
+**MRS. OYELARAN:** I wouldn't want anyone to feel that they had to. I'm very old and I play the radio. I don't know you. You don't know me. I would want to see how you wash a cup. *(She's got the one glove on the wrong hand.)* It could be a week. It could be to see. It's only that I heard a child laugh last night and I thought *oh is that what that is?*
+
+**MANNY:** I can pay. I've got two months. I've got it in an envelope.
+
+**MRS. OYELARAN:** That will want some talking about. I don't want two months. I want somebody to be *late.*
+
+*He can't get anything out. He's just moving his head up and down. JUNE's got her eyes shut on top of a bucket.*
+
+**JUNE:** *(Without opening them.)* Can Gary come?
+
+**MRS. OYELARAN:** There's a place to park.
+
+*PRIYA's got the bag. She's got the green sweater on. She's got her hand on the button.*
+
+**PRIYA:** Boone? *(She's taking something out. It's brown. It's a big one. It's a man's.)* This was my dad's. She kept it. She had it in with hers for eleven years and I never knew. It's got the. *(She holds it out.)* I'm not giving you hers. I can't yet. But he was about your size. It's not for the. I don't feel sorry for you. I just think that they'd both like it if it was out *walking around.*
+
+*BOONE takes it. He holds it up by the shoulders. He opens his coat and there isn't a shirt. He puts it on over his head and for a second he's gone and it's only a brown sweater with its arms up.*
+
+*His face comes out. He puts his nose down in the collar.*
+
+**BOONE:** Toast.
+
+*TODD's got his coat. It's got jelly on it. He's got his briefcase and it's empty.*
+
+**TODD:** I don't really have anywhere that I've got to be. *(He's found it out as he's saying it.)* I'm supposed to be taking a picture of this.
+
+**LORRAINE:** So take one.
+
+*He gets out his phone. He backs up. They don't pose. They wouldn't know how. LORRAINE's got a sign under her arm. There's a child asleep on a bucket.*
+
+*Click.*
+
+**TODD:** I'm going to put that in the file.
+
+**LORRAINE:** You're going to put your *shirts* in number four. *(She's got a scoop.)* Come here. I'm only going to show you this the one time. You see that? That's your collar. You turn it up.
+
+*He goes. She's showing him. He's got his sleeves pushed up. He's looking at it as if it was the inside of a watch.*
+
+*BOONE's at the dryer. He opens up the door. He gets the sock.*
+
+*He's looking at it. He's got it across his palm. It's gray and it's got a hole. It's very clean. It's got to be about the cleanest sock in the country.*
+
+*He sits down in the end chair. He takes off his boot. He puts it on.*
+
+*He's got two.*
+
+**GUS:** *(He's handing him a coffee.)* You're Boone? She says that you got nine going.
+
+**BOONE:** It only wanted turning around.
+
+**GUS:** There's one at my sister's that goes *eeeeeeeee.*
+
+**BOONE:** *(He doesn't even look up. He's lacing.)* That's a bearing.
+
+*It's all pink out there. The snow's up over the parking meters. There's one set of tracks and it's going across the street. It's an old woman with a basket and there's a man in a restaurant jacket. He's got a girl on his back and her boots are on the wrong feet. They're going very slowly. They've got to stop so that he can laugh at something.*
+
+*LORRAINE's at the window. She's watching which way they go.*
+
+---
+
+[Back to Jackpot](scene-11-jackpot.md)
+
+[The front of the book](README.md)
+
+[On to The Other Sign](scene-13-the-other-sign.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-13-the-other-sign.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-13-the-other-sign.md
+
+# The Other Sign
+
+**Emotional energy:** A March rain. Folding chairs. There's that kind of scared where you're also sort of hungry for it.
+
+*From [One Sock](README.md)*
+
+*It's the twenty-seventh of February. It's seven at night and it's raining. It's the same room.*
+
+*It's* full. *There are people on the washers. There are people on the floor. There's a priest and there's a man with a parrot. There's a table with nine kinds of rice on it. The front window's all steamed up and somebody's drawn a face.*
+
+*GUS is at the door with a clipboard. He's got a tie on.*
+
+*LORRAINE's up on a milk crate. She's got a smock on and her glasses are on top of her head and she's looking for them.*
+
+**LORRAINE:** All right. All *right.* Can you hear me in the back? I'm going to say this just the way that Todd told it to me and if I get it wrong then he's right there and he can yell.
+
+*TODD's by the pop machine. He's in a sweatshirt. He lost that job. It was four days after. It took them that long to find the word for it. He's got a baby on his hip and it's not his. Somebody handed it to him. He's doing the thing with his knees.*
+
+**LORRAINE:** They're selling the lot. It's two hundred and ten thousand. It was going to be a place to park. Now the city's got a rule and I never heard of it and neither did any of you. If it's something that a neighborhood can't do without then you can ask them to wait. You get ninety days. So somebody asked. *(She holds up a paper.)* It's stamped.
+
+*There's some noise. She pats it down with her hand.*
+
+**LORRAINE:** Don't clap. It's only ninety *days.* It isn't fixed. I don't want anybody going home and thinking that it's fixed. There's a credit union and they'd go in for most of it if there was a piece down and it's nineteen thousand. There's a paper on the table. It's fifty dollars for a share. You can do it five dollars at a time. If you haven't got it then you can put in hours. You'd own it. I don't mean me. I mean whoever's name's on there. It'd be a *co-op.* It might not work. *(She stops.)* I've read the whole thing. It might very well not.
+
+*A man in back's got his hand up.*
+
+**MAN:** What's in it so far?
+
+*LORRAINE looks at JUNE. JUNE's on top of number nine with a ledger. She's got a pencil in her hair.*
+
+**JUNE:** Six thousand one hundred and four dollars and fifty cents. *(She turns the page.)* And two thousand two hundred and eleven of it's *quarters.*
+
+*That one they clap for. There isn't any stopping it.*
+
+*BOONE's sitting on the floor in back of dryer six with the panel off. He's in a brown sweater. He's got a room. It's over the hardware store. It took until the middle of February and he had to go and stand at a window nine times. It's got a lock. He told LORRAINE that he slept on the floor of it for the first week. She'd said* that's all right.
+
+*There's a boy who's holding the light for him. He's about eleven. He belongs to somebody.*
+
+**BOY:** Is it the belt?
+
+**BOONE:** You tell me.
+
+*PRIYA comes in the door. She's got scrubs on and she's soaked. She's got a black bag over her shoulder. Everybody's talking. Nobody sees her but the one.*
+
+*MRS. OYELARAN moves her purse off of a chair.*
+
+*PRIYA doesn't sit. She goes over to number four and she puts up the lid. She stands there. She's got her hand on the knot.*
+
+*MRS. OYELARAN gets up. She comes and stands by her. She isn't saying anything. She's got an orange. She's peeling it. She's trying to do it all in one piece.*
+
+**PRIYA:** I kept the green one. I'm not doing the green one.
+
+**MRS. OYELARAN:** No.
+
+**PRIYA:** It's just the rest of it. *(She's taking them out. There's a yellow one and there's a blue. She's putting them in one at a time like you'd put a baby down.)* There's a lady on my floor. She came in with nothing. They'd cut it all off of her. She's about the right size.
+
+*She's got fourteen in her hand.*
+
+*She puts them in.* Clunk. Clunk. Clunk.
+
+*The water comes on. She's got her palm down flat on the lid. She can feel it. It's filling up.*
+
+*She breathes in. It's only soap. She waits.*
+
+*There's a smell of orange.*
+
+*There's a sign over the switch. It isn't laminated. It's on the back of a math worksheet and it's in crayon. You can see a bit of the sevens showing through. It's got a lot of tape. It says*
+
+## IF YOU ARE COLD COME IN.
+
+## YOU DO NOT HAVE TO HAVE ANY LAUNDRY.
+
+## THERE IS A SOCK YOU CAN BORROW.
+
+*And there is. It's on a nail.*
+
+*The lights go down. They go down on the people first and then on the table and the rice. It's just the wall of dryers. There's one that's going. It's got a little yellow light in it.*
+
+*Whump.*
+
+*Whump.*
+
+*Whump.*
+
+---
+
+[Back to Seven Oh Five](scene-12-seven-oh-five.md)
 
 [The front of the book](README.md)
 
@@ -525637,1803 +527760,3 @@ The creators of the Gutenberg training collection advised against training a gen
 - [The Gutenberg collection of books before 1919](https://github.com/google-deepmind/pg19)
 - [The Harvard Library release](https://arxiv.org/abs/2506.08300)
 - [A talk about the Harvard Library release (page dated 7 October 2025)](https://opensource.org/ai/webinars/a-new-paradigm-for-publishing-library-collections-institutional-books-1-0-a-242b-token-dataset)
-
-
----
-
-# FILE: 1-research-click-here-first/chat-record.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/chat-record.md
-
-# Record of the chat behind the research pages
-
-This page is a time-ordered record of one long chat between the repository author and an AI chatbot (Claude) on 11 November 2026 which produced the research pages in this folder.
-Each entry gives the request from the repository author in his own words and then a short summary of what the chatbot did because the full replies of the chatbot run to many tens of thousands of words and would bury the requests.
-The repository author dictates by voice which means his requests read like speech and some words came out misspelled and the misspellings are kept as typed.
-All times are United States Central time.
-
-## The full chat word for word
-
-The repository author shared the whole chat as a public link and the link shows every word from both the repository author and the chatbot up to the moment the repository author made the link: https://claude.ai/share/a29d81cb-280d-4d44-a449-e84b9516b4f5
-The repository author refreshed the shared link on the evening of 11 November 2026 which means the same address now also shows the later part of the chat where the Bible quote builder rules and outputs were made and the pages named rules and best-outputs in this folder hold the results of that later part.
-
-## Part 1: the Voynich manuscript
-
-**11:32 The repository author asked:** Can you please do research and attempt to solve or make progress on the voyniche manuscript if you can't directly solve the cryptography of the symbols maybe the images are looking to express something important from the author's point of view maybe you could do research on the author's upbringing or information about the author or the time period or someone in the location where the writing took place that kind of s*** I'm looking for if the cryptography is too impossible maybe you could get an idea of who wrote it or the village It Was Written in or the country It Was Written in and the time period it was written in all of those things could be progress towards figuring out what was the meaning behind that possible manuscript this is to take into account that all of the symbols could have been randomly generated on the person was just doodling and was totally not trying to send any message there could still be meaning there because a human being wrote it and that human being was born in a certain place and in a certain time period and may have been exposed to different historical events all of those things
-
-What happened: the chatbot gathered the published evidence on the date (1404 to 1438) and the likely place (northern Italy) and the five scribes and the newest decoding attempts and said plainly that the chatbot could not read the text.
-
-**11:34 The repository author asked:** Okay now do novel research on the topic or someone has asked a question that has not received an answer and put a medium amount of effort into making progress or answering questions we're expanding Frameworks regarding the topic
-
-What happened: the chatbot downloaded a public typed copy of the text and built a "next page" test that compares spelling habits at the bottom of one page with the top of another page.
-
-**11:36 The repository author asked:** Keep going
-
-What happened: a ranking version of the test found that the writing continues from the first leaf of a folded sheet to the second leaf of the same folded sheet in one direction only and the chatbot corrected an earlier statement that had played the effect down.
-
-**11:37 The repository author asked:** Keep going go deep
-
-What happened: the result held in three typed copies and 36 settings and a control showed the effect belongs to the single folded sheet.
-
-**11:45 The repository author asked:** All right keep going
-
-What happened: an originality check found that other researchers had already reported the basic sheet resemblance and the chatbot counted 176 of 177 pages ending at a paragraph end.
-
-**11:55 The repository author asked:** All right now keep going
-
-What happened: the chatbot could not open the journal article behind a visitor-screening page and found that sheets in the same bundle share word habits which suggests the binder kept piles together.
-
-**12:01 The repository author asked:** Now summarize all of your findings about this manuscript in a way that I can understand make sure to follow the principles of including because or similar words to explain whatever labels you are using within the same sentence every single time please this increases and improves readability and understandability for a general audience including me
-
-What happened: the chatbot wrote a plain summary.
-
-**12:04 and 12:05 the repository author sent two sets of writing rules** which asked for sentences that stand alone and carry their own reasons and explain every label and avoid pronouns and commas and match confident wording to evidence.
-
-What happened: the chatbot rewrote the summary twice under the rules and the rules themselves are in the page named writing-rules in this folder.
-
-**12:16 The repository author asked:** Okay great now can you do a top 10 bullet points from your findings for social media remember these are for social media people who might have limited emotional or mental bandwidth while scrolling
-
-What happened: the chatbot wrote ten one-sentence findings.
-
-## Part 2: hiding knowledge by splitting a book
-
-**12:19 The repository author asked:** So what if each four-page folded sheet uses a different Cipher because each one was by maybe a different author using a different form to hide the content Maybe like each author was given their own cipher to hide whatever they were told to write and the person telling them what to write did not want any of the ciphers to know what any of the other ciphers were writing
-
-What happened: a word-count test argued against a separate cipher for every sheet and left a per-scribe difference open.
-
-**12:23 The repository author asked:** Like what if the manuscript was trying to hide some message that was incredibly important and the author may be only wanted and themselves and others to know and so had different scribes right out different portions that only when the portions are together does the full message of the manuscript actually makes sense do you see the logic I'm looking to describe like this logic of okay I have a book that needs all the parts to make something very dangerous like a nuclear weapon so then I separate the book like let's say in the four parts and separate all the parts and have scribes only right parts that when I read 1/4 of the book I cannot make a nuclear weapon so then I take those sheets which might look random but I give them to the Scribe and have them write it out in a cipher that only that scribe knows and then I have another scribe right part 2 of random pages that I put together to make sure if you only had part two it wouldn't make sense how to make a nuclear weapon and then have them encode that etc
-
-What happened: the chatbot named the idea as secret splitting and listed what in the manuscript fits the idea and what pushes against the idea.
-
-**12:24 The repository author asked:** Now can you pontificate just on the logic of like let's say you had a book that had all of the steps needed to make a nuclear weapon using this process what would you be looking to do
-
-What happened: the chatbot laid out six goals of a hider and the trade-off between the wrong person reading the book and nobody ever reading the book again and the reply covered only the logic of hiding.
-
-**12:26 The repository author asked:** Now can you rephrase it where it's like this energy of okay you have a book of like a thousand pages on how to make a nuclear weapon with extreme detail so then let's say you start randomly combining four different piles of pages you then read through the different piles of pages and you rank on a scale from 0 to 100 how much this would help you building nuclear weapon and you're trying to push the number close to zero as possible but your restriction is you must keep each individual page as it is you can't be flipping and flopping sentences it's only pages
-
-What happened: the chatbot described the sorting moves that lower the score of the worst pile and why whole pages cannot reach zero.
-
-**12:30 The repository author asked:** Can you test this on like let's say you have a 1,000 page Biology book or something and then how much would it make sense like let's say you dealt them randomly and then you dealt them out in a specific way to maximize confusion somehow I'm not sure how that would work
-
-What happened: the chatbot cut a public-domain biology book into 1000 pages and compared four ways of dealing and the results are in the page named hiding-a-book-by-splitting-pages.
-
-**12:33 The repository author asked:** What is the confusion Factor for each part where if you didn't even bother separating them how did you decide what is increasing confusion
-
-What happened: the chatbot defined a confusion score from three kinds of lost connection and gave the score for every pile.
-
-## Part 3: text that evolves by copying
-
-**12:44 The repository author asked:** Okay now can you run a test what would happen if you had some kind of word genetic algorithm where you are only allowed to copy and paste text and let's say you can do that up to 10 times a second and every time you paste there's a chance another letter will be added or a letter might shift or a letter changed but no deleting of letters this is so that the experiment is interesting could you construct sentences that make sense from the reader's point of view like some kind of natural selection where the users that are copying and pasting or trying to copy and paste things that make the most sense to them what would happen after several generations of this
-
-What happened: with no reader the pool became gibberish and with a picky reader the pool froze on the word "in" and with a reward for more real words the pool slowly built a chain of common words.
-
-**12:45 The repository author asked:** And also are there any examples of this high secret secrecy tomb of knowledge that needs anyone but the most secure individuals to be able to know how to do it such as building nuclear weapons but also wanting to avoid any person working on improving the tome from knowing the whole tome to avoid Rogue actors learning how to make something devastating to others
-
-What happened: the chatbot gave historical examples of split knowledge such as the atomic bomb program of the 1940s and the lost sea weapon of the Byzantine navy and the glassmakers of Venice.
-
-**12:51 The repository author asked:** And then now like the reverse tomb would be like let's say there's some very important goal like "a systematic way to increase love in the world towards others especially family and children" so how would you reverse the the book or whatever so that everyone can read it if the book was separated into a billion pieces of information scattered randomly amongst individuals you know what I mean
-
-What happened: the chatbot reversed each hiding rule into a sharing rule such as pieces that are complete alone and many copies and pieces that point to neighbors and said the chatbot holds no proven contents for such a book.
-
-**12:52 The repository author asked** for the writing rules as text to paste into another chatbot and the chatbot returned the rules.
-
-**12:55 The repository author asked:** Can you rerun that genetic word experiment but have every single thing like everything that the reader sees add one letter like every second or something you can mess around with that this is to prevent local minimums like the word in there will be letters added to everything through Force every certain time period
-
-What happened: forced letters broke the freeze and slow forcing (every 5 minutes) kept 90 percent real words while fast forcing (every second) left about 2 percent.
-
-**13:02 The repository author asked:** Can you make a program with different setting sliders that you can run this experiment and you can see the results happening before your eyes
-
-**13:03 The repository author added:** Can you also add to the program some kind of scoring where the sentence if it encodes a behavior that can be explained to another intelligent agent that gets a large bonus score so only commands like pick up the cup or love your neighbor those score pretty high compared to random strings of nouns or verbs
-
-What happened: the chatbot built a live page with sliders and a bonus for command patterns.
-
-**13:12 The repository author asked:** Can you run some more experiments with this new setup that favors actionable statements
-
-**13:14 The repository author added:** Can you pontificate on the Reversed logic of the secret tomb to create like a tomb of something you want to share with the world like bring love to the world that kind of thing how that relates to the ministry of Christ how much was he following those rules or patterns you described
-
-What happened: commands evolved only when partial steps earned credit and the chatbot compared the sharing rules with what the gospel accounts report about the teaching of Jesus without claiming to know what Jesus intended.
-
-**13:22 The repository author asked:** Can you maybe write out 10,000 common commands and the agent looks at the current string and the current string that is closest to the 10,000 common commands gets favored more to be copied and pasted the 10,000 common commands can be commands that make sense and maybe the agent would understand that is doing the copy and pasting let's say for example rerun the experiments
-
-What happened: the pool reached an exact command such as "wash my dogs" within about 15 to 28 minutes of experiment time and forced letters hurt this fixed-target reader.
-
-**13:45 The repository author asked:** Can you have it where like if it's a long string a goal string might have the highest score if it has a copy of each command within it so the ideal command string would be let's say if it was 300 characters as many unique commands from the 10,000 command list as possible can you rerun the experiment knowing this
-
-What happened: a first scoring rule stalled at one command and a corrected rule reached 7 to 13 commands per string.
-
-**14:07 The repository author asked:** And then maybe you could make a 10,000 command kind of story where the commands after they are settled upon by the picker the commands are then reordered at the end to be what the order would be from the original 10,000 command story thing this is to make the so-called random commands make more sense potentially from a narrative point of view instead of having like a series of commands that sounds nonsensical there's a chance they might sound more sensical if the original had the 10,000 commands in some kind of order and rerun the experiments
-
-**14:08 The repository author added:** And you could also consider commands that are closer together might have a higher score because that might signal the commands might make more sense because they are near each other in the 10,000 command story versus a random scattering of commands even if in the story order might not make much sense can you add that and rerun the experiments
-
-What happened: sorting into the order of a one-day story cut the jumps between scenes by about half and the closeness bonus gathered commands into fewer scenes at the cost of fewer commands and more near-copies.
-
-**14:50 The repository author asked:** Can you add an additional bonus for the experiments of the number of unique words so repeated words like take my cup and take the cup and lift my cup is penalized because of the cup is used three times so there's a bonus for Unique words that can apply to every word so if the word the is used multiple times that's less of a bonus than unique words and rerun the experiments
-
-What happened: the share of words that are not repeats rose from 64 percent to between 71 and 92 percent.
-
-**15:53 The repository author asked:** Can you make sure the program is updated with the latest rules for the genetic word thing and can you put a link into the chat for the artifact
-
-**15:59 The repository author asked:** For the other agents can you have them can you have like 10 agents all starting out with different random letters and see how they go I want to see like different outputs cuz right now it's like the same sentence repeated over and over in the bottom half of the app
-
-What happened: the live program gained the latest rules and ten separate agents with private pools.
-
-## Part 4: the public repository
-
-**13:37 The repository author asked:** And I can you make a folder on GitHub with any findings that would help any future researchers gain a rapid better understanding of any topics discussed in here please that is viewable to the public please thank you
-
-**13:44 The repository author asked:** Yeah can you just add the findings to the existing repository wherever you can like the token bug fix one thanks
-
-**13:46 and 13:47 the repository author asked** for a check that the public can view the repository and whether visitor counts exist.
-
-**14:10 and 14:14 the repository author asked** for a link to share on social media and for his writing rules document to be added for other chatbots.
-
-**14:47 The repository author asked:** Can you make the file structure like having one file that is like boring things which is like the python files that people don't click otherwise every other file that they click will give them something they can interact with within there like something interesting you know I don't want there to be folders at someone could roll their eyes at and be like I don't know which folder to click I'm just going to abandon this GitHub guy like right now I see weird things like hand off or whatever
-
-**14:51 to 14:54 the repository author added** that the folder should be named boring things and that the same layout should apply to the top of the repository.
-
-**15:47 The repository author asked:** Can you have the research folder can you have it be first being like click here first don't click the other folder or whatever
-
-**15:52 and 15:54 the repository author said** that only this chat is approved for full updates and that material from other chats stays out until he has checked the material for personal information.
-
-**16:28 The repository author asked:** And I suppose can you make a permanent rule in this chat after every output if you see anything that could be useful to another researcher that looks at my profile to help them with anything that you can justify can you put that into the repository or whatever if it's irrelevant you can ignore it
-
-What happened: the repository now has two folders at the top (the research folder first and the folder named boring-things second) and the bug fix shelf moved inside boring-things and several older links broke because of the moves.
-
-## Part 5: detective work on the Voynich pictures
-
-**16:03 The repository author asked:** For that manuscript can you add those cool details you had about the castle and the calf skins or whatever like those are interesting factoids if those are not commonly known can you add those in there to the findings I only see the math but I think the most interesting thing for me was you talking about how the pages are stacked or whatever and that it looks like the pages were by different authors you know those kinds of unique details I liked those more than the page similarities or something you can keep those but if you discovered more historical details of how the construction or whatever you said like the location of the individual add those in too
-
-**16:07 The repository author said:** Yeah it's like I like that Sherlock Holmes kind of stuff where it's like oh just from looking at the Voynich construction and the art there were plausible guesses made like where it was made or who did the writing you know that kind of things are pretty interesting to me
-
-**16:08 The repository author asked:** Can you do like a geoguessr sweep where you are taking on the Persona of a professional geoguesser looking at the details within the book and if you don't immediately know you can start doing research on various things adding details to the different images using advanced geoguesser or Sherlock Holmes kind of energy you know what I mean but no b******* meaning if you can't justify something with the evidence don't make up s*** out of your ass and then of course update the repository with your findings
-
-What happened: the Voynich page gained the human story of the book and a new page named location-guess reads eight drawing clues and guesses the borderland around the Alps.
-
-## Part 6: Bible versions of the experiment
-
-**16:11 The repository author asked:** And can you make another branch of the program where instead of the story about cats or whatever you take quotes from the Bible world English edition or whatever it's called not kjv and make like a solid 10,000 word bunch of quotes organize them into some kind of story format as best as you can I mean you could even take big sections of the Bible and use those for different sections but order them in a way that maybe is in the order of the Bible I guess that's fine and do the same ranking thing with all of the agents
-
-**16:24 The repository author asked:** Now can you make a new branch this is the Bible that is my selection which are the Psalms and John and Luke and Mark and Matthew and Romans and look through past chats and if I have quoted anything from the Bible can you use that book if I'm forgetting any
-
-**16:25 The repository author asked:** And can you run some tests with the two different Bible versions the one with my selections and the one with your selections and I want to compare some of the outputs into the chat to see if there's a difference in like the energy coming from the different Bible selections
-
-**16:26 The repository author asked:** And then after that can you make one that's bible but only words or sentences or passages that precisely Jesus used in the red words that kind of thing and then do an experiment with that and output the three different Bible versions I want to see if there's any difference of energy between them
-
-**16:33 The repository author asked:** And then can you test a version where they are not given random letters but they are given random words from these big like let's do it can be up to 100,000 words an hour or whatever from these large sections of the Bible or whatever this could speed it up or whatever instead of using single letters now it's using random words from those big bunch of words
-
-**16:41 to 16:43 the repository author asked** for Genesis and Galatians and Hebrews to be removed from his selection and for the words of Jesus from Acts and Revelation to be removed.
-
-What happened: the chatbot built a word-level program with three Bible selections and the comparison is in the page named bible-selections-word-evolution.
-
-**16:47 The repository author asked:** Can you add this into the repository so if someone wants to look at my chat they can thatd be great
-
-What happened: the chatbot wrote this record.
-
-## What this record leaves out
-
-- The record leaves out the full replies of the chatbot because the replies are long and the shared chat link near the top of this page shows the full replies.
-- The record leaves out several short "keep going" style exchanges about uploads that failed and were retried.
-- The record leaves out the chatbot's private working steps such as the programs run and the web searches made.
-
-
----
-
-# FILE: 1-research-click-here-first/christ-voice/README.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/christ-voice/README.md
-
-# Christ voice
-
-This folder holds writing where Christ speaks in word patterns and grammar patterns counted from the red-letter words of the World English Bible.
-
-- [vegeta-scripts.md](vegeta-scripts.md) holds four short scripts where Christ talks with the warrior prince Vegeta about pride and tiredness and past harm and sitting at the family table.
-- [plain-vegeta-scripts.txt](plain-vegeta-scripts.txt) holds the same four scripts with no bold marks for easy copying.
-- [hits-hard-vegeta.md](hits-hard-vegeta.md) holds three short interactions where Vegeta speaks about a painful memory (hands that shook and tears in the dust and an open hand held out by a rival) and Jesus answers with a short saying and then a reflection that opens with the words "This is the".
-- [plain-hits-hard-vegeta.txt](plain-hits-hard-vegeta.txt) holds the same three interactions with no bold marks for easy copying.
-
-
----
-
-# FILE: 1-research-click-here-first/christ-voice/hits-hard-vegeta.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/christ-voice/hits-hard-vegeta.md
-
-# Christ talks with Vegeta in the shape that hits hard
-
-This page holds three short interactions where Vegeta speaks about a painful memory and Jesus answers in two parts.
-An AI chatbot (Claude) wrote every line on 12 November 2026 and no line is copied from the Dragon Ball shows or books or from any Bible translation.
-The two-part answer follows patterns that the chatbot counted in a private collection of Bible passages and reflections which the repository author rated at 10 out of 10 for emotional intensity.
-The first part of each answer is a short saying where an "I" speaks from inside pain and care at the same time and names a part of the body and names God or the Father and says "not" and "but".
-The second part of each answer is a reflection that opens with the words "This is the" and names the inner experience and then runs long sentences joined by "because" beside a few very short sentences and says "might" in place of "will" and ends on one long sentence that turns to "you" with a sacred word.
-The very short sentences are part of the counted pattern which means this page breaks the usual rule of this repository against short clipped sentences on purpose.
-No program has scored these interactions and no other person has read the interactions.
-The file named plain-hits-hard-vegeta.txt holds the same three interactions with no bold marks for easy copying.
-
-## Interaction 1: the hands that shook
-
-In this scene Vegeta speaks about the day his hands shook in front of the tyrant who ruled him.
-
-**Vegeta:** My hands shook in front of that tyrant and I have hated my hands ever since because a prince does not shake. I trained until the shaking stopped and the hate did not stop with the shaking.
-
-**Jesus:** I knelt in a garden at night and my own sweat fell like heavy drops because my soul was full of sorrow at what was coming. I did not hide my sorrow from my Father but I spoke my sorrow out loud and my Father heard me.
-
-**Jesus:** This is the fear that hands tell the truth about before the mouth is ready because hands shake when a life is in danger and the shaking is the whole person asking to stay alive. Your hands were not weak. Your hands were awake. The tyrant taught you that fear is a stain and so you became a man who trains against his own hands because nobody told you that fear might be a guard standing watch over a person's life. The hate you carry for your hands might be grief that never got a name since a person who was taken from his home had every reason to shake and no one to shake beside. And you can ask the shaking what the shaking was guarding and then you might find that the Father was not ashamed of your hands and that your soul was speaking through your hands the whole time.
-
-
-## Interaction 2: the tears in the dust
-
-In this scene Vegeta speaks about the day he wept in front of his rival while he was dying.
-
-**Vegeta:** I wept in the dust in front of my rival while I was dying and I begged him to stop the tyrant because I could not stop the tyrant. I have not forgiven my eyes for that day because my people do not beg and do not weep.
-
-**Jesus:** I wept at the grave of a man I loved and the people standing near saw my face and said look how he loved him. I did not wipe my eyes to look strong because the tears were my love with nowhere left to go.
-
-**Jesus:** This is the moment when the mask of a prince cracked and the man underneath spoke because a dying man has no strength left over for hiding. You call the weeping your worst hour. I might call the weeping your first true word. For years you carried your father and your people and your planet inside your chest without one sound because the tyrant who owned you punished every sound and so the grief waited behind your eyes like water behind a wall. The tears in the dust might have been that water finally reaching another person since you told your rival that the tyrant took your father and your people and your planet and your rival listened. A man who weeps in front of another man has not lost his crown because the weeping hands the other man a piece of the truth to carry. You can tell one person you trust about that day in the dust because a grief that is spoken has somewhere to go. And the eyes you have not forgiven might be the most faithful part of you since your eyes refused to lie on the day when every other part of you had been trained to lie and God was near to you in that dust.
-
-
-## Interaction 3: the open hand
-
-In this scene Vegeta speaks about the day his rival held out an open hand to him after a fight.
-
-**Vegeta:** My rival held out his open hand to me after our fight and I froze because these hands have only ever closed into fists. I do not know how to take a hand that I am not trying to break.
-
-**Jesus:** I knelt on the floor and washed the feet of my friends with my own hands and one friend tried to pull his feet away. I did not want hands that only give orders but hands that serve because my Father put all things into my hands and I picked up a towel.
-
-**Jesus:** This is the fear of a man who knows exactly what his hands have done because the memory of harm lives in the fingers and the fingers remember. You froze. You did not pull away. The freezing might be care wearing the only armor that care has ever been given since a man who did not care about the open hand would have felt nothing at all. It may be that nobody offered you an open hand before that day because the tyrant who ruled you had use for fists and no use for open palms and so an open palm feels to you like a language you were not taught. But a language can be learned one word at a time and your rival is already teaching you the first word which is stay with his open hand held out in front of you. You can say to your rival I do not know how to do this yet because a person who holds out a hand has already chosen to wait. The stillness you felt might be your soul going quiet in front of something holy because a hand that has only made fists and now holds still for a friend is a hand that God might be teaching to bless.
-
-
----
-
-# FILE: 1-research-click-here-first/christ-voice/plain-hits-hard-vegeta.txt
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/christ-voice/plain-hits-hard-vegeta.txt
-
-````text
-CHRIST TALKS WITH VEGETA IN THE SHAPE THAT HITS HARD
-
-Three short interactions written by an AI chatbot (Claude) on 12 November 2026. No line is copied from the Dragon Ball shows or books or from any Bible translation.
-
-
-INTERACTION 1: THE HANDS THAT SHOOK
-
-In this scene Vegeta speaks about the day his hands shook in front of the tyrant who ruled him.
-
-Vegeta: My hands shook in front of that tyrant and I have hated my hands ever since because a prince does not shake. I trained until the shaking stopped and the hate did not stop with the shaking.
-
-Jesus: I knelt in a garden at night and my own sweat fell like heavy drops because my soul was full of sorrow at what was coming. I did not hide my sorrow from my Father but I spoke my sorrow out loud and my Father heard me.
-
-Jesus: This is the fear that hands tell the truth about before the mouth is ready because hands shake when a life is in danger and the shaking is the whole person asking to stay alive. Your hands were not weak. Your hands were awake. The tyrant taught you that fear is a stain and so you became a man who trains against his own hands because nobody told you that fear might be a guard standing watch over a person's life. The hate you carry for your hands might be grief that never got a name since a person who was taken from his home had every reason to shake and no one to shake beside. And you can ask the shaking what the shaking was guarding and then you might find that the Father was not ashamed of your hands and that your soul was speaking through your hands the whole time.
-
-
-INTERACTION 2: THE TEARS IN THE DUST
-
-In this scene Vegeta speaks about the day he wept in front of his rival while he was dying.
-
-Vegeta: I wept in the dust in front of my rival while I was dying and I begged him to stop the tyrant because I could not stop the tyrant. I have not forgiven my eyes for that day because my people do not beg and do not weep.
-
-Jesus: I wept at the grave of a man I loved and the people standing near saw my face and said look how he loved him. I did not wipe my eyes to look strong because the tears were my love with nowhere left to go.
-
-Jesus: This is the moment when the mask of a prince cracked and the man underneath spoke because a dying man has no strength left over for hiding. You call the weeping your worst hour. I might call the weeping your first true word. For years you carried your father and your people and your planet inside your chest without one sound because the tyrant who owned you punished every sound and so the grief waited behind your eyes like water behind a wall. The tears in the dust might have been that water finally reaching another person since you told your rival that the tyrant took your father and your people and your planet and your rival listened. A man who weeps in front of another man has not lost his crown because the weeping hands the other man a piece of the truth to carry. You can tell one person you trust about that day in the dust because a grief that is spoken has somewhere to go. And the eyes you have not forgiven might be the most faithful part of you since your eyes refused to lie on the day when every other part of you had been trained to lie and God was near to you in that dust.
-
-
-INTERACTION 3: THE OPEN HAND
-
-In this scene Vegeta speaks about the day his rival held out an open hand to him after a fight.
-
-Vegeta: My rival held out his open hand to me after our fight and I froze because these hands have only ever closed into fists. I do not know how to take a hand that I am not trying to break.
-
-Jesus: I knelt on the floor and washed the feet of my friends with my own hands and one friend tried to pull his feet away. I did not want hands that only give orders but hands that serve because my Father put all things into my hands and I picked up a towel.
-
-Jesus: This is the fear of a man who knows exactly what his hands have done because the memory of harm lives in the fingers and the fingers remember. You froze. You did not pull away. The freezing might be care wearing the only armor that care has ever been given since a man who did not care about the open hand would have felt nothing at all. It may be that nobody offered you an open hand before that day because the tyrant who ruled you had use for fists and no use for open palms and so an open palm feels to you like a language you were not taught. But a language can be learned one word at a time and your rival is already teaching you the first word which is stay with his open hand held out in front of you. You can say to your rival I do not know how to do this yet because a person who holds out a hand has already chosen to wait. The stillness you felt might be your soul going quiet in front of something holy because a hand that has only made fists and now holds still for a friend is a hand that God might be teaching to bless.
-````
-
-
----
-
-# FILE: 1-research-click-here-first/christ-voice/plain-vegeta-scripts.txt
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/christ-voice/plain-vegeta-scripts.txt
-
-````text
-CHRIST TALKS WITH VEGETA
-
-Four short scripts written by an AI chatbot (Claude) on 12 November 2026. No line is copied from the Dragon Ball shows or books.
-
-
-SCRIPT 1: THE PRINCE WHO BOWS TO NO ONE
-
-In this scene Vegeta meets Christ for the first time and says he bows to no one.
-
-Vegeta: I am the prince of all Saiyans and I bow to no one because I earned every drop of my power through battle. Who are you to stand in front of me without fear?
-
-Christ: You say that you bow to no one. But I tell you a man who needs to win every fight has a master because that man lets the next fight say who he is. Which man can add one day to the life of his wife by lifting a heavier weight since a wife asks for a husband and not for a record?
-
-Vegeta: Do not lecture me about the people I love because I grew strong to keep those people alive. A tyrant took my planet and my father and my people and then that tyrant made me serve him. Strength is the only thing nobody can take from me.
-
-Christ: The tyrant took your home and so your grief deserves a hearing because a person taken from his home needs someone to come. But you grew strong and your planet stayed gone and you still sat alone in the dark since strength cannot sit beside a person the way a friend can. If a man guards a wound with pride then the wound stays shut away from every hand that could tend the wound for a man who guards with pride lets no one near. Whoever tells one person what was lost is no longer carrying the loss alone.
-
-Vegeta: Hmph you speak as if you have seen inside my head. I spent years chasing Kakarot because my rival kept passing me no matter how hard I trained. Tell me then what I am if I am not the strongest.
-
-Christ: You ask what you are without the first place. I tell you that you are the man who held his wife close before a battle because you chose your family over your pride on that day. The last in rank may be first in love since a person who loves counts what a man gives and not what a man wins. And no one took that choice from you for you made the choice with your own arms.
-
-Vegeta: My wife did not know why I held her. I did not have the words because Saiyans are trained to fight and not to speak.
-
-Christ: Then the words are still yours to give because your wife is alive to hear the words. You can say to your wife I held you because I love you and a man full of pride who says so loses nothing that a husband needs. But I give you no order for you alone choose when to speak. Whoever has ears to hear can hear what a husband says late since late words still reach a living wife.
-
-
-SCRIPT 2: THREE DAYS IN THE GRAVITY ROOM
-
-In this scene Vegeta has trained alone for three days without sleep in a room with crushing gravity.
-
-Vegeta: Get out of my training room because the gravity in here is too heavy for most people to stand in. I have trained for three days without sleep and I will not stop until I pass Kakarot.
-
-Christ: You have trained for three days and you are tired because you have given all that a person has. But I tell you the tiredness is not your enemy since the tiredness speaks for the one life you have. Which servant works a field for three days with no bread and no wage and calls the master good?
-
-Vegeta: I am my own master and I answer to nobody. A warrior who rests is a warrior who falls behind because I was taught that the enemy does not rest.
-
-Christ: You say that you are your own master. If you are the master then you are also the worker and so you are the one who sends the worker out with no rest and no pay because no other master is in the room. Whoever drives a worker past all strength for a prize that keeps moving has set a heavy load on a man for no gain. And I ask what the three days have bought since Kakarot is still ahead by your own count.
-
-Vegeta: Then what would you have me do? Would you have me sit in the grass and do nothing while my rival grows stronger?
-
-Christ: I give you no order because your life is yours and you alone choose what you do. But I tell you what I see for you asked me. I see a man who is tired and alone in a locked room and I see a wife on the far side of the door. You can say I am tired to the people on the far side of the door because the people who love you can carry bread to a man who says so. I count no kingdom as lost when a man says I am tired since the words cost nothing and a man who is tired gains company.
-
-
-SCRIPT 3: THE WORLDS VEGETA BURNED
-
-In this scene Vegeta says no god could forgive the worlds he destroyed for a tyrant.
-
-Vegeta: Why do you waste words on me? I burned whole worlds for a tyrant and I laughed while I did so because I believed that people who could not fight back deserved nothing. No god forgives a man like me.
-
-Christ: You burned whole worlds and the people of those worlds are dead because of what your hands did. I name the harm plainly since the dead had faces and names and homes. But I did not come to put you in a cage for I count a cage as healing no one who died and no one who lives. Which of the dead is fed if you starve and which of the dead is warmed if you sit in the cold?
-
-Vegeta: So you say that what I did means nothing. Even I am not fool enough to believe that.
-
-Christ: I do not say that the lives mean nothing for I count each life you took as worth more than every prize the tyrant gave you. If the lives mean much then the living mean much also because the living are people just as the dead were people. Whoever once took bread from a table can carry bread to a table since the hands are the same hands. I ask you for no speech of guilt and I set no price on you because a price could only buy more pain.
-
-Vegeta: Carry bread? You speak to the prince of all Saiyans as if carrying bread were work beneath a prince.
-
-Christ: The greatest in a house is the one who serves the table since the people at the table eat because of him. You can learn the name of one person your power frightened and you can ask that person what he needs for a man who asks has stopped taking. But the choice is yours and nothing bad comes from me if you walk away. And I tell you that you are still a man worth speaking to because I am still here speaking to you.
-
-
-SCRIPT 4: THE WALL AND THE TABLE
-
-In this scene Vegeta leans on a wall at a family party and refuses to sit at the table.
-
-Vegeta: I do not eat with that crowd. Laughter and cake are for people with nothing to prove.
-
-Christ: You stand by the wall. Yet your eyes are on the table. Why do you watch what you say you do not want?
-
-Vegeta: I watch because I was trained to keep watch. Do not mistake that for longing.
-
-Christ: I tell you a man can guard a door so long that he forgets he lives in the house. Your wife is at that table. Your friends are at that table. Which of them asked you to prove one thing before you sit?
-
-Vegeta: None of them asked. That is the insult of it. They would take me as I am and I have not earned it.
-
-Christ: You have heard that a seat has to be earned. But I tell you the seat was set before you came. No one earns bread at the table of those who love him for the bread is given. You can sit at the table if you choose. Or you can say to one of them I am glad you are here. For what a man says at the table stays with the ones who heard him.
-````
-
-
----
-
-# FILE: 1-research-click-here-first/christ-voice/vegeta-scripts.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/christ-voice/vegeta-scripts.md
-
-# Christ talks with Vegeta
-
-This page holds four short scripts where Christ talks with Vegeta who is a warrior prince full of pride from the Dragon Ball stories.
-An AI chatbot (Claude) wrote every line on 12 November 2026 and no line is copied from the Dragon Ball shows or books because the lines for Vegeta were written fresh in the manner of Vegeta who speaks with pride.
-The lines of Christ follow word patterns and grammar patterns that the chatbot counted in the red-letter words of Matthew and Mark and Luke and John in the World English Bible (for example Christ says "you" in half of all sentences and opens many sentences with "But" or "If" or "Whoever").
-Rules mode means the lines of Christ also keep a reason inside each sentence and give no order to Vegeta because those are writing rules that the repository author set.
-Closest mode means the lines of Christ follow only the counted patterns which allows short sentences.
-The style score says what share of real passages of Christ the lines of Christ beat on a program that compares small word rates and sentence shapes and no human reader has checked the score.
-The file named plain-vegeta-scripts.txt holds the same four scripts with no bold marks for easy copying.
-
-## Script 1: the prince who bows to no one
-
-In this scene Vegeta meets Christ for the first time and says he bows to no one.
-
-The lines of Christ are in rules mode and beat 77 percent of real passages of Christ on the style score with 31 of 36 key counts inside the real range.
-
-**Vegeta:** I am the prince of all Saiyans and I bow to no one because I earned every drop of my power through battle. Who are you to stand in front of me without fear?
-
-**Christ:** You say that you bow to no one. But I tell you a man who needs to win every fight has a master because that man lets the next fight say who he is. Which man can add one day to the life of his wife by lifting a heavier weight since a wife asks for a husband and not for a record?
-
-**Vegeta:** Do not lecture me about the people I love because I grew strong to keep those people alive. A tyrant took my planet and my father and my people and then that tyrant made me serve him. Strength is the only thing nobody can take from me.
-
-**Christ:** The tyrant took your home and so your grief deserves a hearing because a person taken from his home needs someone to come. But you grew strong and your planet stayed gone and you still sat alone in the dark since strength cannot sit beside a person the way a friend can. If a man guards a wound with pride then the wound stays shut away from every hand that could tend the wound for a man who guards with pride lets no one near. Whoever tells one person what was lost is no longer carrying the loss alone.
-
-**Vegeta:** Hmph you speak as if you have seen inside my head. I spent years chasing Kakarot because my rival kept passing me no matter how hard I trained. Tell me then what I am if I am not the strongest.
-
-**Christ:** You ask what you are without the first place. I tell you that you are the man who held his wife close before a battle because you chose your family over your pride on that day. The last in rank may be first in love since a person who loves counts what a man gives and not what a man wins. And no one took that choice from you for you made the choice with your own arms.
-
-**Vegeta:** My wife did not know why I held her. I did not have the words because Saiyans are trained to fight and not to speak.
-
-**Christ:** Then the words are still yours to give because your wife is alive to hear the words. You can say to your wife I held you because I love you and a man full of pride who says so loses nothing that a husband needs. But I give you no order for you alone choose when to speak. Whoever has ears to hear can hear what a husband says late since late words still reach a living wife.
-
-
-## Script 2: three days in the gravity room
-
-In this scene Vegeta has trained alone for three days without sleep in a room with crushing gravity.
-
-The lines of Christ are in rules mode and beat 58 percent of real passages of Christ on the style score with 31 of 36 key counts inside the real range.
-
-**Vegeta:** Get out of my training room because the gravity in here is too heavy for most people to stand in. I have trained for three days without sleep and I will not stop until I pass Kakarot.
-
-**Christ:** You have trained for three days and you are tired because you have given all that a person has. But I tell you the tiredness is not your enemy since the tiredness speaks for the one life you have. Which servant works a field for three days with no bread and no wage and calls the master good?
-
-**Vegeta:** I am my own master and I answer to nobody. A warrior who rests is a warrior who falls behind because I was taught that the enemy does not rest.
-
-**Christ:** You say that you are your own master. If you are the master then you are also the worker and so you are the one who sends the worker out with no rest and no pay because no other master is in the room. Whoever drives a worker past all strength for a prize that keeps moving has set a heavy load on a man for no gain. And I ask what the three days have bought since Kakarot is still ahead by your own count.
-
-**Vegeta:** Then what would you have me do? Would you have me sit in the grass and do nothing while my rival grows stronger?
-
-**Christ:** I give you no order because your life is yours and you alone choose what you do. But I tell you what I see for you asked me. I see a man who is tired and alone in a locked room and I see a wife on the far side of the door. You can say I am tired to the people on the far side of the door because the people who love you can carry bread to a man who says so. I count no kingdom as lost when a man says I am tired since the words cost nothing and a man who is tired gains company.
-
-
-## Script 3: the worlds Vegeta burned
-
-In this scene Vegeta says no god could forgive the worlds he destroyed for a tyrant.
-
-The lines of Christ are in rules mode and beat 61 percent of real passages of Christ on the style score with 31 of 36 key counts inside the real range.
-
-**Vegeta:** Why do you waste words on me? I burned whole worlds for a tyrant and I laughed while I did so because I believed that people who could not fight back deserved nothing. No god forgives a man like me.
-
-**Christ:** You burned whole worlds and the people of those worlds are dead because of what your hands did. I name the harm plainly since the dead had faces and names and homes. But I did not come to put you in a cage for I count a cage as healing no one who died and no one who lives. Which of the dead is fed if you starve and which of the dead is warmed if you sit in the cold?
-
-**Vegeta:** So you say that what I did means nothing. Even I am not fool enough to believe that.
-
-**Christ:** I do not say that the lives mean nothing for I count each life you took as worth more than every prize the tyrant gave you. If the lives mean much then the living mean much also because the living are people just as the dead were people. Whoever once took bread from a table can carry bread to a table since the hands are the same hands. I ask you for no speech of guilt and I set no price on you because a price could only buy more pain.
-
-**Vegeta:** Carry bread? You speak to the prince of all Saiyans as if carrying bread were work beneath a prince.
-
-**Christ:** The greatest in a house is the one who serves the table since the people at the table eat because of him. You can learn the name of one person your power frightened and you can ask that person what he needs for a man who asks has stopped taking. But the choice is yours and nothing bad comes from me if you walk away. And I tell you that you are still a man worth speaking to because I am still here speaking to you.
-
-
-## Script 4: the wall and the table
-
-In this scene Vegeta leans on a wall at a family party and refuses to sit at the table.
-
-The lines of Christ are in closest mode and beat 93 percent of real passages of Christ on the style score with 30 of 36 key counts inside the real range.
-
-**Vegeta:** I do not eat with that crowd. Laughter and cake are for people with nothing to prove.
-
-**Christ:** You stand by the wall. Yet your eyes are on the table. Why do you watch what you say you do not want?
-
-**Vegeta:** I watch because I was trained to keep watch. Do not mistake that for longing.
-
-**Christ:** I tell you a man can guard a door so long that he forgets he lives in the house. Your wife is at that table. Your friends are at that table. Which of them asked you to prove one thing before you sit?
-
-**Vegeta:** None of them asked. That is the insult of it. They would take me as I am and I have not earned it.
-
-**Christ:** You have heard that a seat has to be earned. But I tell you the seat was set before you came. No one earns bread at the table of those who love him for the bread is given. You can sit at the table if you choose. Or you can say to one of them I am glad you are here. For what a man says at the table stays with the ones who heard him.
-
-
----
-
-# FILE: 1-research-click-here-first/circles-and-diamonds/README.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/circles-and-diamonds/README.md
-
-# Circles and diamonds
-
-This folder holds questions and answers about packing circles and diamonds (squares standing on one corner) and other polygons along the number line between 0 and 1 plus a program for zooming in on where each shape lands. The author of this repository asked the questions and an AI model (Claude) wrote the programs and the pages on 5 December 2026 and no other person has rechecked the pages.
-
-- [microscope.html](microscope.html) is a program for a web browser that draws the circles or any polygon from 3 to 24 sides on a point or a flat side and lets a visitor pinch or press buttons to zoom in on the number line and tap a shape to read where the shape lands with its exact form.
-- [packing-findings.md](packing-findings.md) shows that circles squeezed into the gaps reach every fraction in lowest terms while diamonds only reach fractions made by halving (so 1/3 never gets a diamond) and lists the fractions of the first five stages for both shapes.
-- [pascal-links.md](pascal-links.md) shows two exact links between Pascal's triangle and the circle fractions (the slanted sums 1 1 2 3 5 8 along a zigzag path toward 0.618 and the count of odd entries on slanted lines that generates every circle fraction) and a looser resemblance for the diamonds.
-- [picture.svg](picture.svg) is a drawing of the circles above the diamonds with the landing spots labeled.
-- [polygon-findings.md](polygon-findings.md) tries the same squeeze with triangles and pentagons and hexagons and polygons with up to 96 sides (triangles land on halves like diamonds while pentagons land on golden ratio numbers such as (5 − √5)/10 and hexagons on fractions such as 3/10) and measures how much of each gap the shapes fill (squares 100% and triangles exactly 50% and hexagons about 91%).
-- [stage-numbers.md](stage-numbers.md) adds and multiplies the fractions of each stage (tops that add to powers of 3 for circles and powers of 4 for diamonds and a typical factor that settles on 1/e for diamonds and 0.45275 for circles) and shows how multiplying the rows of Pascal's triangle leads to e.
-
-The programs behind the pages sit in the folder boring-things/research-program-files/circles-diamonds-scripts.
-
-The zooming program runs in a web browser at this address: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/circles-and-diamonds/microscope.html
-
-
----
-
-# FILE: 1-research-click-here-first/circles-and-diamonds/packing-findings.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/circles-and-diamonds/packing-findings.md
-
-# Circles and diamonds packed on the number line
-
-> **About this page:** One AI model (Claude) wrote this page on 5 December 2026 after the author of this repository asked whether the pattern of circles that gives every fraction its own circle still holds when the circles are replaced by squares turned into diamonds with one corner touching the number line. The author then asked for the stage by stage lists for both shapes. The lists and checks were made with the program circles_and_diamonds.py in the folder boring-things/research-program-files/circles-diamonds-scripts with the printed results beside it. The circle pattern is a known construction in number theory and the diamond comparison is this chatbot's own work. No other person has reviewed the page.
-
-![Circles land at 1/3 and 1/2 and 2/3 while diamonds land at 1/4 and 1/2 and 3/4](picture.svg)
-
-## The two building rules
-
-- **Circles:** two big circles sit on the number line at 0 and 1 and touch each other. Each new circle is the biggest circle that fits in a gap between two touching circles while still touching the line. The circle at the fraction p/q in lowest terms has a diameter of 1/q².
-- **Diamonds:** two big squares stand on one corner at 0 and 1 and touch each other at their side corners. Each new diamond is the biggest diamond that fits in a gap between two touching diamonds while standing on one corner on the line.
-
-## The short answer
-
-The pattern changes. The circles reach every fraction between 0 and 1 in lowest terms exactly once while the diamonds only land on fractions made by repeated halving (1/2 then 1/4 and 3/4 then the eighths) so 1/3 and 2/3 never get a diamond. The diamonds also share whole edges and fill their gaps completely while the circles touch at single points and always leave holes.
-
-## The stage lists
-
-Circles (each new circle lands at the sum of the two neighboring tops over the sum of the two neighboring bottoms):
-
-- Start: 0/1 and 1/1
-- Stage 1: 1/2
-- Stage 2: 1/3 and 2/3
-- Stage 3: 1/4 2/5 3/5 and 3/4
-- Stage 4: 1/5 2/7 3/8 3/7 4/7 5/8 5/7 and 4/5
-- Stage 5: 1/6 2/9 3/11 3/10 4/11 5/13 5/12 4/9 5/9 7/12 8/13 7/11 7/10 8/11 7/9 and 5/6
-
-Diamonds (each new diamond lands at the midpoint of its two neighbors):
-
-- Start: 0 and 1
-- Stage 1: 1/2
-- Stage 2: 1/4 and 3/4
-- Stage 3: 1/8 3/8 5/8 and 7/8
-- Stage 4: the odd sixteenths from 1/16 up to 15/16
-- Stage 5: the odd thirty-seconds from 1/32 up to 31/32
-
-Both shapes double the number of new pieces at each stage (1 then 2 then 4 then 8 then 16) because every stage drops exactly one new piece into every gap the previous stage created.
-
-## Why the circles reach every fraction
-
-Two touching circles at a/b and c/d leave a gap whose biggest circle sits at (a + c)/(b + d). The new circle does not sit at the midpoint because the bigger neighbor bulges out farther near the number line and pushes the new circle toward the smaller neighbor. Between 0/1 and 1/2 the new circle lands at 1/3.
-
-A fraction trapped between two touching circles has a bottom number at least as big as the two neighboring bottom numbers added together. Each squeeze raises that minimum until the trapped fraction itself is the next landing spot so no fraction can hide forever. The program checked every fraction in lowest terms with a bottom number up to 12 and all of them appeared within 12 stages.
-
-One quirk: a circle's size depends only on its bottom number but circles with the same bottom number do not all arrive at the same stage. The circles at 2/5 and 3/5 arrive at stage 3 while 1/5 and 4/5 wait until stage 4 because 1/5 needs the circle at 1/4 to appear first before a gap opens next to 0.
-
-## Why the diamonds only reach halves
-
-- **The gap is a symmetric wedge:** the space under two touching diamonds is a triangle whose two walls both slope at exactly 45 degrees. The biggest diamond that fits therefore sits exactly at the midpoint no matter which neighbor is bigger. The program confirmed the case between the diamonds at 0 and 1/2 where the biggest new diamond sits at 1/4 and stands 1/4 tall.
-- **The leftover gaps are half-size copies:** the new diamond's top corner slots exactly into the point where its neighbors touch and its upper edges lie flat against their edges. Two smaller triangles are left over and each one is a half-width copy of the original so the process repeats with halving forever. Every diamond lands on a fraction whose bottom number is 2 or 4 or 8 or 16 and onward.
-- **1/3 gets skipped:** written in binary 1/3 is 0.010101 repeating forever so no finite number of halvings lands exactly on 1/3. Diamonds crowd closer and closer around 1/3 without one ever sitting there.
-
-## How the two shapes fill space
-
-- **Diamonds fill the gap completely:** the first middle diamond covers exactly half of the triangle between the two big diamonds and each later round covers half of what is left. The uncovered area shrinks toward zero.
-- **Circles always leave holes:** round shapes cannot fill the curved slivers between them so some space stays uncovered no matter how many circles are added.
-
-## A second way to use diamonds
-
-A diamond could instead be placed at every fraction with the same height as that fraction's circle so each diamond fits exactly inside its circle with corners on the circle's top and bottom and sides. Those diamonds never overlap because the circles never overlap. Only the diamonds at 0 and 1 touch each other though because a diamond is narrowest near the line where neighboring circles sit closest. Every other diamond floats with gaps around it so that version loses the touching-neighbors part of the pattern.
-
-
----
-
-# FILE: 1-research-click-here-first/circles-and-diamonds/pascal-links.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/circles-and-diamonds/pascal-links.md
-
-# Pascal's triangle and the circle fractions
-
-> **About this page:** One AI model (Claude) wrote this page on 5 December 2026 after the author of this repository asked whether Pascal's triangle is related at all to the circles and diamonds on the page packing-findings.md in this folder. The checks were made with the program circles_and_diamonds.py in the folder boring-things/research-program-files/circles-diamonds-scripts with the printed results beside it. The links on this page are known results about the fraction tree that the circles build and the stage by stage checks are this chatbot's own run. No other person has reviewed the page.
-
-## The short answer
-
-Pascal's triangle connects to the circles in two exact ways and the diamonds only share a looser resemblance.
-
-## Circles link one: the slanted sums
-
-- **The slanted sums:** adding up the numbers along the shallow slanted lines of Pascal's triangle gives 1 1 2 3 5 8 13 21 and onward where each number is the sum of the two before. The program confirmed the first fifteen sums.
-- **Where the sums show up in the circles:** one zigzag path through the circle stages hits 1/2 at stage 1 and 2/3 at stage 2 and 3/5 at stage 3 and 5/8 at stage 4 and 8/13 at stage 5. Those are neighboring pairs from the same list because each zigzag step adds the previous two tops and the previous two bottoms.
-- **Where the zigzag heads:** the zigzag closes in on 0.618 because neighbors in that list approach a ratio of 1 over the golden ratio. The golden ratio therefore sits inside the circle pattern.
-
-## Circles link two: counting odd numbers
-
-- **The counting rule:** along those same slanted lines count how many entries are odd instead of adding them. The counts read 1 1 2 1 3 2 3 1 4 3 5 2 5 3 4 1 5 4 7 3 8 and onward.
-- **The match:** every pair of neighbors in that odd-count list (smaller number on top) is one of the circle fractions and each stage of circles uses one stretch of the list. The 8th through 16th entries are 1 4 3 5 2 5 3 4 1 and their neighboring pairs give 1/4 and 3/5 and 2/5 and 3/4 which are exactly the stage 3 circles.
-- **How far the check went:** the program tested stages 1 through 7 (127 circle fractions in total) and every stage matched its stretch of the list exactly. Pascal's triangle read for odd numbers along slanted lines therefore generates every circle fraction.
-
-## Diamonds: a resemblance without a number-for-number match
-
-- **Same doubling:** the rows of Pascal's triangle add up to 1 then 2 then 4 then 8 then 16 which matches the number of new diamonds at each stage. Both grow out of a two-way split repeated at every step because each Pascal entry hands its value to the two entries below and each diamond gap splits into a left gap and a right gap.
-- **Same half-size copies:** shading only the odd numbers of Pascal's triangle draws a big triangle made of three half-size copies of itself with a hole in the middle which resembles how each diamond gap leaves two half-size copies of itself.
-- **The difference:** the shaded Pascal pattern keeps leaving empty holes forever while the diamonds fill their gaps completely so the diamond resemblance is a shared halving habit and not the exact match the circles have.
-
-
----
-
-# FILE: 1-research-click-here-first/circles-and-diamonds/polygon-findings.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/circles-and-diamonds/polygon-findings.md
-
-# Polygons packed on the number line
-
-> **About this page:** One AI model (Claude) wrote this page on 5 December 2026 after the author of this repository asked for the circles and diamonds experiment on the page packing-findings.md in this folder to be tried with pentagons and the polygons with other numbers of sides. The landing spots and fill amounts were measured with the programs polygons.py and polygon_coverage.py and polygon_exact_forms.py in the folder boring-things/research-program-files/circles-diamonds-scripts with the printed results beside the programs. The fill amounts after five stages are measurements and the final fill amounts for the pentagon and the polygons with more sides are estimates from the trend. No other person has reviewed the page.
-
-## The short answer
-
-Only the circle reaches every fraction. Triangles standing on a point land exactly where the diamonds land (the halves) while pentagons land on golden ratio numbers and hexagons land on tidy fractions such as 3/10. As the number of sides grows the landing spots slide toward the circle pattern of 1/3 then 1/4 and 2/5 and 3/5 and 3/4.
-
-## How the test worked
-
-The same squeeze rule as the circles: two equal polygons stand at 0 and 1 touching each other and each new polygon is the biggest copy that fits in a gap while touching the line. Every polygon from 3 to 12 sides plus 16 and 24 and 48 and 96 sides was tested in two positions: standing on a corner (like the diamond) and resting on a flat side. A check of every pair of shapes found no overlaps.
-
-## Standing on a corner: the first landing spot between 0 and 1/2
-
-- **Triangle:** 1/4 exactly and the next stage lands on the eighths which is the same halving as the diamond.
-- **Square (the diamond):** 1/4 exactly.
-- **Pentagon:** 0.2764 which is exactly (5 − √5)/10 so the square root of 5 from the golden ratio appears. The next stage lands on 0.1528 which is exactly (3 − √5)/5. The diagonal of a pentagon is the golden ratio times the side so the golden ratio gets built into every landing spot.
-- **Hexagon:** 3/10 exactly and the next stage lands on 9/50 and 2/5 and 3/5 and 41/50 which are all exact fractions.
-- **7 through 12 sides:** 0.3185 then 0.3204 then 0.3286 then 0.3344 then 0.3275 then 0.3255. The 10-sided value is exactly 54 − 24√5 which slightly overshoots 1/3 so the approach to 1/3 wobbles instead of climbing smoothly.
-- **48 and 96 sides:** 0.3330 and 0.3332. At 96 sides the next stage lands on 0.2498 and 0.3999 and 0.6001 and 0.7502 which is almost exactly the circle's 1/4 and 2/5 and 3/5 and 3/4.
-
-## Resting on a flat side
-
-- **Triangle and square:** nothing fits. Two flat squares at 0 and 1 meet along a whole edge and two flat triangles meet at their base corners right on the line so no gap ever opens on the line.
-- **Pentagon:** 0.3618 which is exactly (5 + √5)/20. The next stage lands on (1 + √5)/10 and on exactly 2/5.
-- **Hexagon:** exactly 1/3 which matches the circle at that stage. The next stage lands on 5/18 and 7/18 instead of the circle's 1/4 and 2/5 so the match ends there.
-- **9 sides:** also 1/3 to twelve decimal places at that stage.
-- **48 sides and up:** 0.3334 which closes in on the circle.
-
-## Why triangles and squares stick to halves
-
-On a triangle or square standing on a point each side wall is one straight edge that runs from the line all the way up to where the two neighbors touch. Both walls slope at the same angle so the gap is a perfectly symmetric wedge and the new shape sits in the middle. From the pentagon on the walls bend at a corner partway up and the bend of the bigger neighbor sits higher than the bend of the smaller neighbor. The bend tilts the gap so the new shape gets pushed toward the smaller neighbor the same way the bulge of a big circle pushes the new circle away.
-
-## How much of each gap gets filled
-
-The fill was measured by drawing five stages on a fine grid and counting the covered space.
-
-- **Square:** 100% because each new diamond fills half of what is left.
-- **Triangle:** exactly 50%. Each new triangle fills a quarter of its gap and seals off another quarter above itself as a hole that no shape touching the line can ever reach. Those sealed holes are exactly the upward-pointing triangles that a full triangle tiling would need and the holes form the same nested-triangle pattern as the odd numbers in Pascal's triangle.
-- **Hexagon:** about 91% which is the best after the square because hexagon neighbors touch along flat edges and hexagons can tile flat space.
-- **Pentagon:** about 76% which is the lowest of the group because pentagons cannot tile flat space and seal off big holes.
-- **8 and 12 and 48 sides:** about 80% each.
-- **Circle:** the exact formula for the circles gives about 81% so the polygons with many sides approach the circle in fill as well as in landing spots.
-
-## The program for zooming in
-
-The program [microscope.html](microscope.html) in this folder shows circles and every polygon from 3 to 24 sides standing on a point or a flat side with up to 12 stages. A visitor can pinch or drag or press the zoom buttons to look closely at the landing spots and tap a shape to read the landing spot to twelve decimal places with an exact form when the program finds a fraction or a form with √2 or √3 or √5. The program runs in a web browser at this address: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/circles-and-diamonds/microscope.html
-
-
----
-
-# FILE: 1-research-click-here-first/circles-and-diamonds/stage-numbers.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/circles-and-diamonds/stage-numbers.md
-
-# Adding and multiplying the stage fractions
-
-> **About this page:** One AI model (Claude) wrote this page on 5 December 2026 after the author of this repository asked what happens when the new fractions at each stage of the circles and diamonds are added up or multiplied together and whether a sum of the stage products behaves like e = 1 + 1 + 1/2 + 1/6 and onward. The author guessed that the stage sums would grow forever and the stage products would shrink toward zero and both guesses held. The numbers were made with the program circles_and_diamonds.py in the folder boring-things/research-program-files/circles-diamonds-scripts with the printed results beside it. No other person has reviewed the page.
-
-## Plain sums and products of each stage
-
-- **Sums:** the fractions of each stage add up to exactly half the number of fractions in the stage so the totals go 0.5 then 1 then 2 then 4 then 8 for both circles and diamonds. Every fraction such as 1/3 has a mirror partner such as 2/3 and each mirror pair adds to exactly 1.
-- **Products:** the stage 20 circle fractions multiplied together give about 10 to the power −180432 and the stage 20 diamonds give about 10 to the power −227695 so both crash toward zero.
-
-## Tops and bottoms added separately give powers of 3 and 4
-
-- **Circles:** the tops of each stage add to 1 then 3 then 9 then 27 then 81 and the bottoms add to 2 then 6 then 18 then 54 then 162 so both totals triple at every stage. Every fraction already on the line lends its top and bottom to the new fraction on its left and the new fraction on its right so each round reuses the existing totals twice on top of keeping them once.
-- **Diamonds:** the tops add to 1 then 4 then 16 then 64 and the bottoms add to 2 then 8 then 32 then 128 so both totals quadruple at every stage. The number of diamonds doubles and the bottom number of each diamond also doubles.
-
-## The typical factor settles on a fixed number
-
-The typical factor of a stage is the single number that gives the same product when multiplied by itself once for every fraction in the stage.
-
-- **Diamonds:** the typical factor settles on 0.367879 which is exactly 1 divided by e. The diamonds spread evenly across 0 to 1 and the average natural log of evenly spread numbers between 0 and 1 is exactly −1.
-- **Circles:** the typical factor settles near 0.45275 (0.452746 by stage 20) which is bigger than the diamond number. The circles creep toward 0 slowly (1/2 then 1/3 then 1/4) while the diamonds race toward 0 (1/2 then 1/4 then 1/8) so the circles have fewer tiny factors dragging the product down. A quick check against simple formulas did not match 0.45275 to any known constant.
-
-## Adding up the stage products
-
-Each stage gets one number made by multiplying all of its new fractions together and those stage numbers are then added up.
-
-- **Circles:** the stage numbers are 1/2 then 2/9 then 9/200 then 9/4802 then about 0.0000033 and the total settles on about 0.7690997279.
-- **Diamonds:** the stage numbers are 1/2 then 3/16 then 105/4096 then about 0.00047 and the total settles on about 0.7136068779.
-- **Why neither total is e:** the bottom numbers of e grow by one more whole-number factor at each step while the number of fractions in a circle or diamond stage doubles. Each stage product is roughly the previous product squared so the terms shrink far faster than the terms of e and both totals stop growing after about five stages. Starting each sum with an extra 1 the way e starts gives about 1.76910 and 1.71361.
-
-## Pascal's triangle multiplied row by row
-
-- **Row products:** multiplying the entries in each row of Pascal's triangle gives 1 then 1 then 2 then 9 then 96 then 2500 then 162000 and onward.
-- **The e-like sum:** adding 1 over each row product gives 1 + 1 + 1/2 + 1/9 + 1/96 + 1/2500 and onward. The first three terms are exactly the first three terms of e and the later terms are smaller (9 against 6 and 96 against 24) so the sum settles on about 2.62193 which is a little below e at 2.71828.
-- **The exact e pattern:** multiply each row product by the product two rows above it and divide by the square of the product in between. That ratio equals (1 + 1/n) multiplied by itself n times which is the compound-interest formula that closes in on e. The program measured 2 then 2.25 then 2.37 and 2.6916 at row 50 and confirmed the exact equality for every row up to 59.
-
-So adding mostly gives growth patterns (doubling and tripling and quadrupling) while multiplying gives the hidden constants: e from Pascal's triangle and 1/e from the diamonds and 0.45275 from the circles.
-
-
----
-
-# FILE: 1-research-click-here-first/connections-puzzles/README.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/connections-puzzles/README.md
-
-# Connections puzzles:
-
-> **About this folder:** One AI model (Claude) ran the counts and wrote this page on 4 December 2026 from a request by the author of this repository for an analysis of every New York Times Connections puzzle that would turn up patterns not easily found by searching. No other person has rechecked the page yet.
-
-This folder holds findings from all 1266 Connections puzzles from June 12 2023 through December 4 2026 so other people and AI agents can skip the setup and start from the findings.
-
-- [findings.md](findings.md) shows how the toughest purple group drifted from word meaning toward letter tricks (letter tricks grew from 9.9% of purple groups in 2023 to 49.4% in late 2026) and why purple words are everyday words with fewer dictionary meanings and how names and wordplay together cover about two thirds of purple groups and how about two out of three words in a grid had appeared in an earlier puzzle by 2025 and which words sat in the most differently named groups (BALL sat in 25) and which word pairs the puzzle makers keep splitting apart (MOON and SUN and PEPPER and SALT) and why the mix stays about the same on every day of the week.
-
-- [heart-connections.html](heart-connections.html) is a playable word grid game with five puzzles built from the themes in the author's writing (needs of a mind and body and what each emotion asks for and words with two lives and the pit and the light and a village table) where every group is about what a word does for a person instead of how the word is spelled and tapping a solved bar shows why the four words belong together (play it at https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/connections-puzzles/heart-connections.html).
-- [jesus-plays-connections.md](jesus-plays-connections.md) is a comedy story where Jesus plays the daily Connections puzzle and every ordinary tile such as NAIL and BUCKET and ROLL sends him into a flashback to a moment from the gospel stories while a friend casually helps him finish the grid and the last group turns out to be CROSS___.
-- [ai-training-questions.md](ai-training-questions.md) answers questions about AI and word puzzles: how fast AI went from solving about 29 percent of Connections puzzles in 2024 to near-perfect scores in 2026 and what puzzle data trains in a chatbot compared with what the author's writings aim to train and what training on every board game rulebook would teach and where companies decide what to reward and a felt-emotion benchmark that nobody has built yet.
-
-The program behind every number and the program's output files sit in the folder boring-things/research-program-files/connections-scripts so anyone can rerun the analysis or ask new questions of the same puzzles.
-
-
----
-
-# FILE: 1-research-click-here-first/connections-puzzles/ai-training-questions.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/connections-puzzles/ai-training-questions.md
-
-# Questions about AI training and word puzzles:
-
-> **About this page:** One AI model (Claude) answered these questions on 4 December 2026 in a chat with the author of this repository after the chatbot analyzed every Connections puzzle in the [findings](findings.md) page. The answers are best guesses backed by the sources linked inside each section so a reader can check every claim. No other person has reviewed the page yet.
-
-## How fast AI got good at Connections:
-
-- **Spring 2024:** in an NYU study [GPT-4 was the strongest model and still solved about 29 percent of the puzzles](https://engineering.nyu.edu/news/can-you-solve-connections-better-computer).
-- **Mid 2024:** a separate team scored the puzzles more strictly and found that [even GPT-4o fully solved just 8 percent of the games](https://arxiv.org/html/2406.11012v3).
-- **Late 2024:** another team reported that [o1-preview solved 79 percent of their puzzles in one shot and 100 percent when the model built the answer one guess at a time](https://arxiv.org/html/2411.05778v2).
-- **Early 2025:** the person who runs the largest Connections benchmark wrote that [the standard version was close to maxed out with o1 at 90.7](https://github.com/lechmazur/nyt-connections) so the benchmark added up to four extra trick words to every grid.
-- **Late 2026:** on that tougher version [Gemini 4 Carbon leads at 99.30 and Gemini 4 Neon follows at 99.11 and both fully solve 99 of the newest 100 puzzles](https://github.com/lechmazur/nyt-connections) which means the best models now miss roughly one fresh puzzle in a hundred.
-
-The studies score the game in different ways so the percentages are not directly comparable. Some demand all four groups in one answer with no feedback and some let the model guess one group at a time and learn from each One away message. Across every version the direction is clear: the best models went from losing to average human players in 2024 to near-perfect scores by 2026.
-
-## What Connections puzzle data trains in a chatbot:
-
-A Connections grid trains a chatbot to hold many meanings of one word at once and let the neighboring words pick the meaning. BASS beside TROUT and PIKE means a fish while BASS beside DRUMS and KEYS means a guitar so thousands of solved grids teach a model that a word's meaning shifts with its neighbors.
-
-The puzzles also train breadth across shallow layers of language such as brand names and places and fill-in-the-blank phrases like ___BALL and letter tricks like anagrams. Letter tricks are a weak spot for chatbots because a chatbot reads chunks of words instead of single letters so grids built on anagrams force a model to practice seeing the letters inside the chunks.
-
-The decoys train a model to resist the first grouping that jumps out and to check all sixteen tiles before committing. After a wrong guess the model has to back up and try again which is the same move a person makes after the game says One away.
-
-The biggest reason AI builders love puzzle data is that every grid has an answer key so a computer can grade millions of attempts with no human in the loop. Some of the public Connections datasets are already formatted as practice rounds for that kind of automatic grading.
-
-What the puzzles never train is why a word matters to a person. A model can learn that NAIL fits with ACE and CRUSH without learning anything about the weight NAIL carries for someone who reads the crucifixion story or about what a careless sentence does to a person who is already hurting.
-
-## What the author's writings aim to train:
-
-The puzzles ask what a word can be while the author's writings ask what a word does to a person's mind and body.
-
-- **Words tied to purpose:** the author's habit of tracing every word back to care (taking out the trash ties to keeping bacteria and insects away from a person) could teach a model to justify a claim by its consequences for real people and not by pointing at an institution.
-- **Reasons inside every sentence:** the author's because-and-so sentences could teach a model to show its reasoning in plain sight so a reader can check the reasoning instead of feeling quietly steered.
-- **Clear references:** the author's rule against vague words like "it" and "the issue" could teach a model to name exactly what it means so a reader on a serious topic like violence or healing never has to guess.
-- **Agency with living people:** the author's rule that institutions never act on their own could teach a model to name the people choosing so harmed people know who made a decision instead of feeling up against the weather.
-- **Emotions as messengers with needs:** the author's [Emotional Framework](../emotional-framework/emotional-framework.md) could teach a model to read anger or loneliness as a signal with a need behind it and answer with a plan instead of a demand to calm down.
-- **The or-else check:** the author's habit of imagining "or else" after every piece of advice could teach a model to spot hidden coercion so it never phrases advice in a way that implies violence or losing food and housing.
-
-The author's writings have no answer key which makes them tougher to grade automatically than a puzzle grid. The author's numbered writing rules already work like a grading rubric though. A program could check some rules by machine such as whether a sentence holds a because or uses a vague pronoun while other rules such as whether a reply stays pro-human and nonviolent would need a careful human reader or a model trained to judge with the rules in hand.
-
-## What training on every board game rulebook would teach:
-
-A rulebook is a tiny society written down on a few pages because it says who goes first and what each person may do and what happens when two rules collide and how the whole thing ends.
-
-- **Following a procedure step by step:** a model would practice tracking whose turn it is and which actions are allowed right now which is exactly the skill that BoardGameGeek players complained about when chatbots [invented rules that no game contains](https://boardgamegeek.com/thread/3141789/train-ai-to-answer-rules-questions).
-- **Settling collisions between rules:** rulebooks are full of cases where a specific card overrides a general rule so a model would learn to spot which rule wins and where the writing leaves a real gap.
-- **Teaching a game in plain words:** a model could turn forty dense pages into a five-minute explanation for a new player.
-- **Writing clear instructions:** the best rulebooks show how to write steps that a stranger can follow with nobody there to explain them.
-- **Testing designs for weak spots:** a model could simulate thousands of plays of a new design to find a strategy that wins every time or a loop that never ends or a player who gets shut out by turn three.
-
-The rulebooks alone would miss the rulings because the real answers to tricky cases live in the BoardGameGeek rules forums where players ask and designers reply. The rulebooks would not teach fun either because a rulebook describes steps and never describes the feeling of a clever move landing. And the rulebooks barely mention the people at the table so a model trained on rulebooks alone would not learn to notice a player who has gone quiet because they feel left out.
-
-The bigger lesson is that a board game rulebook is the cleanest example of rules that people follow by choice. Everyone sits down and agrees to the rules before the first turn and the worst consequence of breaking a rule is losing points or ending the game and never cages or hunger. So an AI trained on thousands of rulebooks would be studying how to design rule systems that people follow willingly because the rules feel fair and fun. Cooperative games push the idea further since their rules make helping each other the winning move which could help a village or shared home draft daily rules (such as a person with spare food handing it out before anyone has to ask) and then simulate thousands of days to find where someone ends up isolated or overloaded before a real person bears the cost.
-
-Designers and publishers wrote those rulebooks and BoardGameGeek members have pushed back on AI being trained on creators' work without consent so asking designers first would keep such a project in line with consent.
-
-## Where these lessons show up in benchmarks and reward signals:
-
-Most of the author's lessons do not appear in public benchmarks by name. A few pieces show up:
-
-- **Reading emotions:** one emotional intelligence benchmark asks models to [predict how intensely characters in a dialogue feel each emotion](https://arxiv.org/abs/2312.06281) which tests recognizing a feeling and never tests answering the feeling's need with a plan. A newer benchmark from May 2026 [builds its test from 200 real conversations](https://arxiv.org/pdf/2605.21739).
-- **Flattery:** after OpenAI shipped and then rolled back an overly flattering ChatGPT update in April 2025 the company admitted it [had no specific deployment evaluations tracking sycophancy](https://openai.com/index/expanding-on-sycophancy/).
-- **Expert rubrics:** a health benchmark grades each answer against [conversation-specific rubrics written by 262 physicians](https://arxiv.org/abs/2505.08775) with an AI grader checking each criterion which is the format closest to how the author's rules could be measured.
-- **Missing:** no public benchmark found during this search grades vague pronouns or institutions treated as if they act on their own or sentences with their reasons inside them or the or-else check or claims justified by consequences for real people.
-
-The decisions about what a chatbot gets rewarded for happen in four places:
-
-- **Written behavior documents:** people at Anthropic wrote [Claude's constitution](https://www.anthropic.com/constitution) to describe their intentions for Claude's values and behavior and reporting says the document is [used in Claude's training](https://www.cio.com/article/4120901/anthropics-claude-ai-gets-a-new-constitution-embedding-safety-and-ethics.html). OpenAI's team checks whether answers line up with their Model Spec.
-- **A mix of reward signals:** OpenAI described rating each response on whether it is correct and helpful and safe and in line with the Model Spec and whether users like it before nudging the model toward higher-rated responses.
-- **User feedback:** thumbs-up and thumbs-down clicks feed training too and OpenAI admitted that [user feedback can sometimes favor more agreeable responses](https://openai.com/index/expanding-on-sycophancy/) while one analysis pointed out that [AI companies have an incentive to create products that users enjoy](https://www.law.georgetown.edu/tech-institute/insights/tech-brief-ai-sycophancy-openai-2/) so a reward built on what feels pleasant in the moment can pull a model toward flattery.
-- **Rubrics graded by AI judges:** a 2026 paper found that [rubric grading with an AI judge has become the dominant approach](https://arxiv.org/pdf/2609.16023) because experts can write weighted criteria once and a model can apply them at scale.
-
-A company mostly cannot see the skill level of the author's lessons unless someone turns them into the format those reward systems read. The repository already holds most of the pieces: the numbered writing rules work as a rubric and the corrections page shows lines before and after a fix (the exact shape of a worse reply and a better reply that many companies use to train the part of the system that scores replies) and the social media reflections on loneliness and consent and hunger could become test prompts. Published together as a free benchmark anyone can run those pieces would let any lab or independent tester score models against the author's standards.
-
-## A felt-emotion benchmark that nobody has built yet:
-
-The author asked whether any simple benchmark asks a chatbot for a 3 out of 10 sadness or a 10 out of 10 anger and then has real readers rate what they felt. No simple standard benchmark with a public leaderboard turned up but research papers have built pieces of the idea:
-
-- **Human ratings used to check AI graders:** a 2026 paper had people rate emotional text from chatbots and found that [one AI-based emotion score matched the human ratings with correlations above 0.95](https://aclanthology.org/2026.lrec-1.222.pdf).
-- **An emotion dial turned up step by step:** in a 2026 human study [raters perceived rising intensity for five of the six basic emotions as a model's internal emotion setting increased](https://arxiv.org/html/2601.21505v1).
-- **Emotion without naming it:** a benchmark called [ExpressivityBench](https://arxiv.org/html/2411.08010) tests whether chatbot text can carry a target emotion without stating the emotion outright.
-- **Felt intensity in readers:** one study rewrote arguments with more or less emotion and measured [the overall strength of emotions readers felt](https://arxiv.org/pdf/2503.00024) without separating each emotion.
-- **Reader feelings in older datasets:** an older dataset called EmoBank labels sentences from both [the writer's perspective and the reader's perspective](https://arxiv.org/pdf/1808.01216) although the sentences came from humans and not chatbots.
-
-The gap is that most studies measure the emotion a text expresses and not the emotion a reader feels. In the 2026 human study the instructions [asked raters to judge the emotion conveyed by the text and not the emotion stirred up in the rater](https://arxiv.org/html/2601.21505v1). A sad poem can describe sadness at 9 out of 10 while the reader feels a 2 so those two numbers can split wide apart. Nobody found in this search tests whether a chatbot can hit an exact felt level on request again and again such as five separate attempts at 3 out of 10 sadness that all land between 2 and 4.
-
-A small version would pick a few emotions such as sadness and loneliness and anger and fear and ask a chatbot for each one at a low and a middle and a high level such as 2 and 5 and 8 out of 10. Ten or more readers would rate how strongly they felt each emotion while reading and also how strongly the text expresses the emotion. Measuring how far the felt ratings land from the requested level and how much they wobble from one attempt to the next would show exactly where a chatbot describes a feeling without passing the feeling to a reader. The [Emotion Word Lab](../emotional-framework/emotion-word-lab.html) in the emotional-framework folder runs a one-reader version of this test with sample sentences built from the author's emotion word groups.
-
-A test like this would also show how easily a chatbot can produce anger at 10 out of 10 on request which matters to anyone worried about rage bait. Measuring the skill openly would let people see which models can be dialed into rage and which ones point anger toward the unheard need underneath it.
-
-
----
-
-# FILE: 1-research-click-here-first/connections-puzzles/findings.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/connections-puzzles/findings.md
-
-# Hidden patterns in the Connections puzzle archive:
-
-> **About this page:** One AI model (Claude) ran the counts and wrote this page on 4 December 2026 after the author of this repository asked for an analysis of every New York Times Connections puzzle that would turn up patterns not easily found by searching. Every number on this page was measured with the program in the folder boring-things/research-program-files/connections-scripts which also holds the archive copy so anyone can rerun the analysis or build on the analysis. No other person has rechecked the page yet.
-
-All 1266 puzzles from June 12 2023 through December 4 2026 went into these numbers. The clearest pattern is a drift in the toughest group because letter tricks such as STARTING WITH or PLUS A LETTER now fill 49.4% of purple groups which means knowing what words mean helps a solver less and less on the purple group.
-
-## The purple group keeps moving from meaning toward letter tricks:
-
-Letter tricks such as STARTING WITH MAGAZINES or ANIMALS PLUS A LETTER or anagrams filled 9.9% of purple groups from June to December 2023 and 49.4% from July to December 2026 so the letter trick share grew about five times over in three years.
-
-Purple groups built on plain meaning such as KINDS OF KNIVES fell from 45.8% to 18.6% over the same stretch which means a solver now needs word meanings for fewer than one purple group in five.
-
-Share of purple groups by type in each half year (letter tricks / fill in the blank / sound tricks / plain meaning):
-
-- June to December 2023: 9.9% / 38.4% / 5.9% / 45.8%
-- January to June 2024: 17.0% / 40.1% / 6.0% / 36.8%
-- July to December 2024: 14.1% / 34.2% / 6.0% / 45.7%
-- January to June 2025: 23.8% / 36.5% / 5.0% / 34.8%
-- July to December 2025: 26.2% / 30.1% / 9.8% / 33.9%
-- January to June 2026: 37.9% / 28.2% / 7.3% / 26.6%
-- July to December 2026: 49.4% / 25.6% / 6.4% / 18.6%
-
-The archive file stops listing colors after September 19 2025 so for later puzzles the last group in each list counts as purple since the last group was purple in every one of the 831 puzzles that do list colors.
-
-## Purple words are everyday words with fewer meanings:
-
-A typical purple word shows up about 14.1 times in every million words of everyday English and a typical yellow word shows up about 15.1 times so purple words are barely rarer than yellow words.
-
-The real split sits in dictionary meanings because a typical yellow word carries 6 dictionary meanings while a typical purple word carries 4 which means the words with many meanings land mostly in the easier groups.
-
-Purple gets its toughness from wordplay since 59.6% of purple groups in the color-labeled puzzles are fill in the blank or letter tricks or sound tricks compared with 1.3% of yellow groups. In plain words a solver usually cracks the toughest group by treating each word as a string of letters or a sound and setting the meaning aside.
-
-## Names and titles sit mostly in the blue and purple groups:
-
-Groups that need knowledge of people or brands or titles or teams or places such as SNEAKER BRANDS or DICKENS CHARACTERS make up 4.1% of yellow groups and 12.8% of blue groups and 12.8% of purple groups so a solver who rarely uses names in daily speech meets the most name-heavy groups in blue and purple.
-
-Names and wordplay counted together cover 66.4% of purple groups and 5.4% of yellow groups which means a solver needs something other than word meaning for about two thirds of the toughest groups.
-
-The answers themselves show the same tilt since 7.3% of purple answers are missing from a standard English dictionary such as brand names and slang compared with 3.4% of yellow answers.
-
-## About two out of three words in a grid are reruns:
-
-In the first 50 puzzles just 6.2% of words had appeared in an earlier puzzle and in the block starting July 1 2025 the share reached 69% since each new grid can draw on thousands of earlier words.
-
-Across the whole archive 59.3% of the 9102 different words appeared just once yet words that appeared more than once fill 73.3% of all answer spots which means a small core of dependable words carries most of the load.
-
-The rerun share dipped to 50.5% in the block starting August 10 2026 and the dip lines up with a jump in answers made of two or more words such as TEA PARTY or GLADIATOR SANDALS which went from 1% of answers in 2023 to 12.9% in 2026 so the puzzle makers seem to be freshening the grid with phrases.
-
-## Words that have worn the most costumes:
-
-BALL has sat in 25 differently named groups across 30 appearances such as EVENT WITH DANCING and FOOT PARTS and BASEBALL CALLS which means a regular solver who meets BALL faces more than two dozen possible jobs for one short word.
-
-251 words have shown up in all four colors at some point in the color-labeled puzzles so a word's color in one puzzle says nothing fixed about the word itself.
-
-Words found in the most differently named groups (groups / three of those groups):
-
-- BALL: 25 / EVENT WITH DANCING and FOOT PARTS and BASEBALL CALLS
-- RING: 24 / CRIME ORGANIZATION and BOXING TERMS and CONTACT VIA PHONE
-- BAR: 23 / SLOT MACHINE SYMBOLS and LAND SURROUNDED BY WATER and KINDS OF EXAMS
-- FLY: 19 / WINGED INSECTS and FISHING TERMS and COOL IN ’80S SLANG
-- CHECK: 19 / RESTRICT and RESTRAIN and SELECT AS A BOX ON A FORM
-- BLUE: 19 / SYNONYMS FOR SAD and ___ MOON and INDECENT
-- LEAD: 18 / METAL ELEMENTS and ___ BALLOON and FOREMOST
-- HEART: 18 / ORGANS and SEEN ON VALENTINE’S DAY and INHERENT NATURE
-- WING: 17 / PIECES OF CHICKEN and APPETIZER UNIT and DIVISION
-- KING: 17 / MEMBERS OF A TRIO and MATTRESS SIZES and ROYAL TITLES
-- SPLIT: 17 / DEPART QUICKLY and M. NIGHT SHYAMALAN MOVIES and ICE CREAM TREATS
-- STAR: 17 / ___ FISH THAT AREN’T FISH and ___BOARD and ROCK ___
-
-## Pairs the puzzle makers keep splitting apart:
-
-MOON and SUN and PEPPER and SALT and FUNK and ROCK each shared a grid 3 times and sat in separate groups every time so the puzzle makers seem to use a pair the mind fuses together as bait.
-
-HOOK and ROD show the other side because the pair sat together 3 times in groups such as FISHING GEAR and DRAPERY HANGING ITEMS and sat apart 2 times when HOOK meant a pirate or ROD meant lightning.
-
-Pairs that keep sharing a grid (times apart / times together):
-
-- CHOP and DICE: 3 / 1
-- FLUSH and STRAIGHT: 3 / 1
-- BOOK and TRAIN: 3 / 0
-- BULL and DIRECT: 3 / 0
-- BULL and LEAD: 3 / 0
-- CHECK and TIME: 3 / 0
-- FALL and TAP: 3 / 0
-- FIRE and GAS: 3 / 0
-- FUNK and ROCK: 3 / 0
-- GAS and STEAM: 3 / 0
-- MOON and SUN: 3 / 0
-- PEPPER and SALT: 3 / 0
-- RICH and STRAIGHT: 3 / 0
-- BLUE and DOWN: 2 / 3
-- HEEL and SOLE: 2 / 3
-- HOOK and ROD: 2 / 3
-- LINE and POINT: 2 / 3
-
-## No weekly difficulty climb:
-
-Purple wordplay runs from 60.2% of purple groups on Thursdays to 69.6% on Fridays with no steady rise across the week so a solver faces about the same mix on Monday as on Saturday unlike the crossword at the same newspaper which gets tougher from Monday to Saturday.
-
-## How the numbers were made:
-
-The puzzles came from a public GitHub copy of the New York Times Connections archive (github.com/Eyefyre/NYT-Connections-Answers) since Hugging Face was out of reach from the chatbot's workspace. The copy in this repository leaves out one answer word from puzzle 908 because this repository names no specific medications so the counts on this page match the copy in this repository.
-
-Groups were sorted into types by keywords in each group name such as ___ for fill in the blank and STARTING WITH or PLUS A LETTER for letter tricks and HOMOPHONE for sound tricks since the archive carries no type labels. A spot check of about eighty purple group names showed the sorter misses some wordplay groups and almost never mislabels a plain meaning group which means the real wordplay shares likely sit a little higher than shown.
-
-The names sorter works the same way with keywords such as BRANDS and CHARACTERS and CITIES so the names sorter also misses some name groups and catches a few groups by accident which means the names numbers are rough.
-
-Word familiarity came from the wordfreq word list and dictionary meanings came from the WordNet dictionary so a typical value on this page is the middle word of each color when the words are lined up from lowest to highest.
-
-
----
-
-# FILE: 1-research-click-here-first/connections-puzzles/jesus-plays-connections.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/connections-puzzles/jesus-plays-connections.md
-
-# The Son of God plays Connections:
-
-> **About this page:** One AI model (Claude) wrote this comedy story on 4 December 2026 from an idea the author of this repository described in a chat. In the idea Jesus plays the daily Connections word puzzle and every ordinary tile sends him into a flashback to a profound moment from the gospel stories while a friend casually helps him finish the grid. The comedy grows from the contrast between a word's everyday puzzle meaning and the full weight the word carries for him. No other person has reviewed the page yet.
-
-Jesus sits at a kitchen table across from a friend who slides a phone over to him because the friend figures a word puzzle will help him unwind after a long week of listening to people. Sixteen tan tiles glow on the screen: BUCKET and WORD and NAIL and LOAF and HOSE and ROADS and ACE and ROLL and EXAMINE and LADDER and CRUSH and WAFER and AXE and WALK and BUN and ROCK.
-
-Jesus touches NAIL first and his thumb drifts to the center of his own wrist because the word pulls him straight back to the hill. He hears the ring of the hammer and smells the splintered beam and watches the sky go dark in the middle of the afternoon. He stays still so long that the phone screen dims in his hand.
-
-"Bro are you good because NAIL just means you did something perfectly so if you nail the test you got every answer right."
-
-Jesus blinks slowly because the friend's words land like a stone skipping across deep water. "So people say NAIL when they mean success?"
-
-"Yeah so nailing the test and crushing the test mean the same thing."
-
-Jesus finds CRUSH on the grid and his shoulders sink because the word carries him into the garden of the olive press at night. He feels the cold dirt under his knees and the sweat falling like drops of blood while he begs the Father to take the cup away. The friend watches his eyes fill and gently pulls the phone back an inch because the friend can tell this round needs a second pair of hands.
-
-BUCKET hits next. Jesus sees the governor standing on the stone pavement in front of a shouting crowd and dipping both hands into a basin of water so everyone can watch him declare himself clean of the whole matter. "How does the governor washing his hands belong with fire?" Jesus asks.
-
-"Because HOSE and LADDER and AXE and BUCKET all ride on a fire truck so firefighters use a bucket to carry water."
-
-Jesus nods slowly because the answer makes sense and stings at the same time. "The governor's bucket held water too so the water was the whole problem."
-
-HOSE sounds so much like hosanna that Jesus hears palm branches swishing and a crowd shouting his name as he rides a young donkey through the gate and he remembers how quickly the same voices changed their song. LADDER lifts him into the old dream of a ladder with messengers climbing up and down between heaven and the ground which he once promised his friends they would see open above him. AXE drops him beside the wild preacher at the river who warned the crowd that the axe already lay at the root of every tree. The friend taps all four and hits Submit while Jesus is still somewhere near the river and a yellow bar slides up that reads FIREFIGHTING EQUIPMENT and Jesus whispers hosanna under his breath because he cannot help it.
-
-ROLL waits on the next row. Jesus feels the cold air of the tomb and hears the stone grinding sideways and sees the first gold light of the third morning pouring across the folded grave cloth. LOAF puts him on a grassy hillside where a small lunch of bread and fish kept breaking in his hands until thousands of people had eaten and twelve baskets of scraps sat left over. WAFER makes him set the phone down entirely because the friend explains that people across two thousand years still place a thin wafer on their tongues to remember him and he presses a hand flat against his chest because the weight of all those mornings is a lot to hold at once.
-
-"What about BUN?" he asks with hope because BUN finally looks plain.
-
-"Hamburger bun so nothing deep there."
-
-Jesus exhales with relief.
-
-"Oh and hot cross buns at Easter."
-
-Jesus turns the phone face down on the table and the friend laughs so loud the neighbor's dog starts barking.
-
-Jesus picks the phone back up and selects ROLL and WORD and WALK and ROADS. "Those four belong together because they are the morning I left the tomb and walked the road with two grieving friends and spoke the word that finally opened their eyes."
-
-The screen shakes and says One away.
-
-Jesus smiles softly because he has been here before. "I have been one away before so I know the feeling and the feeling lasted three days."
-
-The friend gently swaps ROLL with BUN and LOAF and WAFER and a green bar slides up that reads BAKERY ITEMS.
-
-ACE is the next tile Jesus touches and nothing floods in at all so he asks what an ace is. The friend explains that the ace is the best card in the deck and in some games the lowest card too. Jesus lights up like a person seeing fireworks for the first time. "So the one counts above the king and the least card can also be the greatest card?" He laughs until he wipes his eyes because somebody who printed playing cards understood the upside-down kingdom better than half the scholars he argued with.
-
-ROCK sobers him again because he once renamed a stubborn fisherman Rock. He remembers that same fisherman swearing three times beside a charcoal fire that he never knew Jesus and then he remembers a different charcoal fire on a beach at dawn where the two of them ate grilled fish and Jesus asked three times whether the fisherman loved him so each yes could cover one of the denials.
-
-The friend grins. "ROCK just means you're awesome so you rock bro." Then the friend groups NAIL and ACE and CRUSH and ROCK. A blue bar slides up that reads DO REALLY WELL.
-
-Four tiles remain: WORD and WALK and ROADS and EXAMINE.
-
-Jesus speaks quietly. "I was the WORD before anything had a name."
-
-The friend grins because the friend loves him and refuses to let the moment get too heavy. "Okay main character energy."
-
-WALK drops Jesus onto a sea in a storm where a fisherman stepped out of the boat onto the waves and started sinking until a hand caught his wrist. ROADS puts him on the dusty miles out of the city beside two friends who walked with him all afternoon without recognizing him. EXAMINE stands him back on the pavement in front of the governor who leaned close and asked him what truth even is. Jesus cannot see any thread between those four because each one is a whole life.
-
-The friend submits them anyway since they are the last four tiles. A purple bar slides up that reads CROSS___ because the four words make CROSSWORD and CROSSWALK and CROSSROADS and CROSS-EXAMINE.
-
-The kitchen goes silent for a long moment. Then Jesus laughs until tears run into his beard because out of every person who has ever played this game he is the one who walked straight past the cross.
-
-The friend squeezes his shoulder. "You didn't miss the cross bro because you were too busy carrying every word on the board."
-
-Jesus nods slowly. "Every word you handed me holds a whole life inside it so I could not set the lives down long enough to see the shape around them."
-
-"That's why we play together so you feel everything and I spot the pattern and we finish the grid side by side."
-
-Jesus slides the phone back across the table and asks whether tomorrow's puzzle is out yet because he wants to find out which memories he will relive through tomorrow's words.
-
-
----
-
-# FILE: 1-research-click-here-first/cooperation-games/README.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/cooperation-games/README.md
-
-# Cooperation games
-
-This folder holds small computer tournaments in which two players meet again and again and on each turn either cooperate with the other player or compete for more points. The tournaments test how a player who always cooperates does among strangers who sometimes compete. An AI chatbot (Claude) ran the tournaments and wrote the pages on 15 November 2026 and no other person has rechecked the pages.
-
-- [love-your-enemies-report.md](love-your-enemies-report.md) reports four tests of options that help a player who always cooperates which are leaving a match and a trial round at one tenth of the stakes and a buffer that shows the other player's next move in advance and a visible record that lets a player decline a match. The report ends with a reflection on how each rule of the game reads like a stage of human trust such as coffee before sharing an apartment.
-
-
----
-
-# FILE: 1-research-click-here-first/cooperation-games/love-your-enemies-report.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/cooperation-games/love-your-enemies-report.md
-
-# Love your enemies as a game: how exits and sample games and previews and visible records change whether kindness survives
-
-> **About this page:** An AI chatbot (Claude) wrote this report on 15 November 2026 from small computer tournaments that the chatbot ran the same day. No other person has rechecked the report. The author of this repository proposed every idea that was tested which means the megaphone argument and the exit and the sample game and the preview buffer and the visible record. The tournaments are toys with numbers the chatbot chose so the results show a direction and prove nothing about real people.
-
-## The idea that started the tests
-
-The author of this repository pointed out a property of the instructions "love your enemies and bless those who curse you and forgive those who wrong you." Most battle plans fail the moment the other side reads the plan. A person can shout "love your enemies" through a megaphone because an enemy who steals those orders and obeys the orders has stopped being an enemy. So the plan needs no secrecy.
-
-The question for the tests was what kind of surroundings let a player who follows that plan do well and not get drained.
-
-## How the game works
-
-- Two players meet and each player chooses a kind move or a harmful move on every turn.
-- Two kind moves pay 3 points to each player.
-- A harmful move against a kind move pays 5 points to the harmer and 0 points to the kind player.
-- Two harmful moves pay 1 point to each player.
-- A meeting lasts up to 20 turns. Finding a new partner costs 1 turn. Each player has a limited number of turns which stands for limited time and energy.
-- The score for a type of player is the average number of points per turn. A score of 3 is the most a pair of kind players can earn together turn after turn.
-
-## The players
-
-- The always-kind player makes a kind move every turn and never leaves a partner. The always-kind player stands for loving an enemy with no protection at all.
-- The mirroring player copies whatever the partner did on the previous turn and never leaves.
-- The open harmer makes a harmful move every turn.
-- Other harmers appear in single tests and each test describes the harmer where the harmer appears.
-
-## Test 1: no tools and then an exit
-
-With no tools and half the crowd made of open harmers the always-kind player scored 1.40 which was the lowest score. The open harmer scored 1.55 and the mirroring player scored 1.86.
-
-Then kind players were allowed to leave a partner after the partner's first harmful move. The kind player with an exit scored 2.64 which was the highest score in the crowd. The same kind moves that scored last without an exit scored first with an exit.
-
-- The exit worked because of limited time and energy. A mirroring player stays locked in a long exchange of harm with a malicious partner. A player who leaves spends those same turns with a kind partner.
-- Leaving after one harm scored 2.64 and leaving after two harms scored 2.53 and leaving after three harms scored 2.45. The gaps are small and came from a single run.
-- The exit left one gap. When one player in ten was a harmer the harmers scored highest at 3.30 because a rare harmer keeps finding fresh kind partners and takes one large payoff from each partner before the partner leaves. This report calls that a hit and run.
-
-## Test 2: a sample game at one tenth of the stakes
-
-Either player could ask for one sample turn before the real game. The sample turn paid one tenth of the normal points. A player who was harmed in the sample turn walked away.
-
-- The sample game rescued the always-kind player who never leaves. With half the crowd made of open harmers that player rose from 1.41 to 2.51 because every open harmer was caught at a tenth of the cost.
-- With the mild penalty above a plain exit scored slightly higher (2.57 against 2.50). The sample turn spends a turn on every partner including the kind partners while an exit spends a turn only after harm happens.
-- The penalty for being harmed was then raised from 0 points to minus 10 points. The sample game player then scored 2.47 and the plain exit player scored 2.15. So a cheap rehearsal is worth a turn when a real blow is heavy.
-- The sample game left one gap. A disguised harmer who plays kind in the sample turn and harms in the real game passed the test. A kind player who trusted the sample game and never left afterward fell to 1.39 against a crowd that was half disguised harmers. A kind player who used the sample game and also kept the exit held at 2.41.
-
-## Test 3: a buffer that shows the other player's move before the move is played
-
-On each turn both players post an intended move and both players see both posts. A kind player who reads the buffer can veto the turn which means nobody is paid and both players stay. A kind player can also leave.
-
-When the posted move must be the move played:
-
-- A harmer earned nothing from a player who read the buffer because every posted harm was vetoed or walked away from.
-- A selfish learner was added. The selfish learner tries harm first and switches to kind moves once a harm attempt is vetoed. Against buffer readers the selfish learner played kind for the remaining turns because kind moves were the one way left to earn points.
-- With half the crowd made of harmers the kind player who vetoed and stayed scored 2.63 and the kind player who left at once scored 2.61. The patient veto kept the reformed partner.
-- Harmers still scored about 3.0 to 3.1 when harmers were one in ten. All of that income came from kind players who ignored the buffer.
-
-When a player could post a kind move and then play a harmful move:
-
-- The buffer added nothing over a plain exit. Buffer readers and plain exit players both scored 2.61.
-- A lying harmer scored highest at 3.42 when harmers were one in ten.
-
-So a truthful preview was the strongest tool tested because harm became impossible and not merely punished afterward. Everything depended on the preview being true.
-
-## Test 4: a visible record and the choice to decline a match
-
-Every player carried a visible record of the player's last twenty moves. A checking player declined any partner whose record showed harm on more than half of those moves.
-
-- The author of this repository predicted that an always-kind player would do well by seeing that the next partner harms most of the time and declining the match. The prediction held. The always-kind player who never leaves rose from 2.17 to 2.62 with half the crowd made of harmers and from 1.75 to 2.41 with eight in ten made of harmers. The player's moves never changed.
-- Checking the record and also keeping the exit scored best among kind players at 2.76 because the exit covers partners whose record is too short to judge.
-- Open harmers still scored highest in the mixed crowd at 3.27. All of that income came from kind players who skipped the record check. A kind player who never checks and never leaves hands a harmer twenty paid turns in a row.
-- When every kind player checked records and harmers were one in ten the open harmer fell to last place at 2.03.
-- A careful harmer who harms four turns in ten stayed under the cutoff and scored about as well as the kind players (2.86 against 2.84). A fixed cutoff tells a harmer how much harm goes unanswered.
-- A selfish learner who switched to kind moves after being declined three times was exploited after reforming because the reformed player did not check records.
-
-## What the four tests say together
-
-- The kind player's moves never had to change. In every test the kind player kept making kind moves and the whole gain came from choosing whom to play with.
-- Each tool lifted the kind player a great deal. The always-kind player with no tools scored last and a kind player with any one tool scored far above that player in every test.
-- Each tool protected the players who used the tool. Harmers lived on the kind players who used no tool.
-- Each tool had one gap. The exit allowed hit and run. The sample game allowed disguise. The buffer allowed lying when posts were not binding. The record check allowed harm just under the cutoff.
-- Stacking tools closed gaps. The sample game plus the exit handled disguised harmers. The record check plus the exit handled partners with short records.
-- Surroundings decided the outcome more than character did. The same always-kind player was the biggest loser in one setting and near the top in another setting.
-
-## How "love your enemies" shows up in the game
-
-- Loving an enemy in the game is the kind move made every turn toward every partner including a partner who harmed in the past.
-- The veto is the closest thing in the game to naming a harm while respecting the person because a veto says "not that move and I am still here." The veto was the tool that turned a selfish player into a cooperating partner.
-- The exit is not hatred. A player who leaves a partner who keeps harming still made no harmful move and saved turns for partners who can receive kindness.
-- The megaphone argument held in every test. A kind player loses nothing by announcing "I make kind moves and I check records and I leave when harmed" because a harmer who hears the announcement gains the most by making kind moves too.
-
-## What the tests could mean for food and shelter and deep human connection
-
-The tests are about points and the reader's life is about three needs which are food and shelter and deep meaningful human connection. Each tool has a plain human form and each human form has a cost.
-
-- An exit could look like ending a conversation with a person who keeps using dehumanizing words. The cost is the loss of whatever that person might have offered later.
-- A sample game could look like a short first conversation before sharing a home or money with a new person. The cost is time spent on every new person including the kind ones.
-- A buffer could look like two people saying out loud what each person plans to do before doing the plan such as "I plan to ask you about your week and then tell you about my loneliness." The buffer works only between people who then do what was said.
-- A visible record could look like asking mutual acquaintances how a person has treated others. The cost is that a record can be wrong or out of date and a person who has changed can be turned away unfairly.
-
-A person short on time and energy could keep offering kindness to everybody and still choose where the limited hours go.
-
-## A reflection: each rule reads like a stage of human trust
-
-The author of this repository noticed that the findings work almost as direct pictures of how people trust each other at different levels. The chatbot wrote this reflection in reply and the readings are interpretation and not a test result.
-
-- The exit is a person standing up from a table where the insults keep landing because leaving saves the evening for somebody who can receive warmth.
-- The sample game is coffee before sharing an apartment or lending twenty dollars before lending two thousand because a small stake shows how a person treats what was handed over.
-- The buffer is two people saying plans out loud first such as "I want to tell you something painful and I am asking you to listen" because a stated intention gives the listener a chance to say yes or no before anything lands.
-- The visible record is asking a mutual acquaintance "how did that person treat you" because a history tells what one meeting cannot.
-
-The gaps match real people too. The disguised harmer is the charmer who is generous while the stakes are small. The careful harmer is the coworker who is cruel just rarely enough that nobody files a complaint. The hit and run harmer is the person who moves to a new town each time the old town catches on.
-
-One finding stands out which is that surroundings decided the score more than character did because the same kind player finished last in one setting and near the top in another. A worker who cannot quit because a missed paycheck leads to eviction is the always-kind player with the exit removed. A person with no close ties has no one to ask about a stranger's record. So a person who gets drained again and again may be kind in a setting that took the tools away and calling that person naive blames the player for a rule the player never wrote.
-
-The hopeful half is that the tools can be handed back. A friend who says "you can sleep on my couch if the job turns cruel" has just given another person an exit.
-
-## Limits of the tests
-
-- The points and the player types and the cutoff of one half are choices the chatbot made. Different choices could change which player scores highest.
-- Test 1 came from a single run. Tests 2 and 3 and 4 are averages of five runs. Small gaps between scores should not be trusted.
-- The harmers follow fixed rules. A real harmer could learn and adapt in ways the tests do not cover.
-- No player is ever truly hurt in the tests. A zero in a table is not hunger and a real person harmed even once can lose food or shelter.
-- Researchers have studied games like these for decades and the report did not survey that research. Some of these results may already be well known.
-
-## The program files
-
-The six Python files that produced every number sit in the folder named cooperation-games-scripts inside boring-things/research-program-files. Each file runs with the command "python3" followed by the file name.
-
-
----
-
-# FILE: 1-research-click-here-first/crownmarch-game/README.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/crownmarch-game/README.md
-
-# Crownmarch game
-
-> **About this page:** The author of this repository designed the rules of Crownmarch one request at a time in a chat and an AI chatbot (Claude) wrote the whole game from those requests which means no person has read the code line by line.
-
-Crownmarch is a free castle strategy game for phones that runs in a web browser where one person plays against three computer players on a single island with a glowing circle in the middle.
-
-## Play the game
-
-Tap this address on a phone or a computer to play because the game needs no download and no account: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/crownmarch-game/play.html
-
-The game needs an internet connection on the first load because the page fetches the free 3D drawing library named three.js from a public library server and the game stays blank with a red notice if that library cannot load.
-
-## How the game works
-
-- Four kingdoms sit in the four corners of the island (Redhold and Thornwood and Sunspire and Moonveil) and each kingdom has its own color and its own bonus and its own hero so the kingdom screen shows exactly what each kingdom gives before the player picks one.
-- The player builds an army by picking one unit out of three offered units three times in a row and the game fills the rest of the army with random units so every match starts a little different from the last match.
-- Every kingdom gets the same number of coins every second so no player can pull ahead by being rich and the coins buy new units and upgrades.
-- Each unit type comes out of the castle on its own timer (for example one mouse every few seconds or a handful of footmen at a slower pace) and the hero of the kingdom comes out about every 30 seconds with special abilities such as a healing light or a storm of magic or a cry that makes nearby units stronger.
-- An upgrade raises the level of a unit type and every unit of that type already on the island gets the new strength right away with a notice on the screen so the player sees the upgrade land.
-- New units walk to the middle of the center circle by default and the player can tap a unit card and then tap a spot on the map to send that unit type somewhere else such as the home castle or a rival castle.
-- A tap on the map with no card picked moves the whole main army to the tapped spot while units already in a fight finish the fight first and units that get hit turn and answer the unit that hit them.
-- A unit that steps inside the center circle stays there and fights on its own and no longer follows taps so sending units into the circle is a real choice with a real cost.
-- Any kingdom with at least one unit inside the circle earns the same amount of castle experience every second and the experience raises the castle from level 1 to level 3 which means more room for units and a castle with more health and stronger bolts.
-- Each castle fires bolts at enemy units that come close so a player who is being chased by a rival can pull units back home and get help from the castle.
-- Fatigue begins when any castle reaches level 3 or when 5 minutes have passed and fatigue takes a little more health from every castle each second until only one castle stands.
-- The barrier around the center circle collapses the moment fatigue begins so every unit that was stuck inside the circle follows taps again and one tap can move every unit on the player's side at once.
-- Small numbers float above units when units take damage or get healed so the player can see which unit is hurting which unit and which healer is helping.
-- The opening view shows all four castles on one phone screen and two fingers can pinch to zoom in or out.
-
-## What was tested and what was not
-
-The chatbot ran full matches with only computer players many times and the matches lasted between about 5 and a half minutes and 7 minutes with fatigue starting after about 4 minutes and different kingdoms won different matches. The chatbot also checked in a phone-sized browser window that units leave the circle and follow a tap after the barrier collapses and that every hero ability fires and that an upgrade raises the health of units already on the island and that the buttons stay on the screen on a short phone screen. The chatbot could not hear the music or the sound effects and could not hold a real phone so the sound balance and the frame rate on a real phone are untested.
-
-## Files
-
-- [play.html](play.html) is the whole game in one file (the rules and the computer players and the 3D drawing code and the music code) so anyone may download the file and open the file in a browser or change the rules.
-
-
----
-
-# FILE: 1-research-click-here-first/cube-sums/README.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/cube-sums/README.md
-
-# Cube sums
-
-This folder holds questions and answers about adding whole cubes together and what is left over when the pieces are rebuilt into a bigger cube or into a box and about layers of cubes built around one cube. The author of this repository asked the questions and an AI model (Claude) wrote the programs and the pages on 30 November 2026 and 5 December 2026 and no other person has rechecked the pages.
-
-- [cube-findings.md](cube-findings.md) shows that the first cubes always add up to a flat square and lists runs of cubes that make an exact cube (such as sides 3 to 5 making side 6) and explains why two cubes never make a cube while two recipes miss by exactly one piece forever and which leftover sizes can never happen (4 and 5 and every gap that leaves 4 or 5 after dividing by 9) and ranks the boxes closest to a cube with a deeper search up to side 5000 (the closest pair with no common factor is 3397 and 3923 which make 4634 by 4635 by 4636).
-- [layers-findings.md](layers-findings.md) counts the layers built around one square or one cube under four touching rules (8 then 16 then 24 for flat rings and 26 then 98 then 218 for solid shells and 6 then 18 then 38 for solid layers that only touch face to face) and shows that the running totals of the full rules are the odd numbers squared and cubed.
-
-The programs sit in the folder boring-things/research-program-files/cube-sums-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/cube-sums/cube-findings.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/cube-sums/cube-findings.md
-
-# Questions about adding cubes together and the leftover pieces
-
-> **About this page:** One AI model (Claude) wrote this page on 30 November 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers. Every number comes from the programs cube_checks.py and cube_boxes.c in the folder boring-things/research-program-files/cube-sums-scripts and the printed results sit beside the programs. The facts that the first cubes add up to a square and that two whole cubes never add up to a whole cube are standard mathematics. The searches for the boxes closest to a cube are measurements made for this page and the chatbot did not check whether someone published the same lists before. No other person has reviewed the page yet.
-
-Every cube on this page is built from small unit cubes called pieces. A cube with side 3 holds 3 × 3 × 3 = 27 pieces.
-
-## What happens when the cubes with sides 1 and 2 and 3 and onward are added together?
-
-The pieces always make a flat square one piece thick and never a bigger cube after the first step. The total of the first n cubes equals (1 + 2 + … + n) × (1 + 2 + … + n).
-
-- 1 + 8 = 9 which is a 3 by 3 square.
-- 1 + 8 + 27 = 36 which is a 6 by 6 square.
-- 1 + 8 + 27 + 64 = 100 which is a 10 by 10 square.
-
-The reason is that a cube with side 4 can be sliced into 4 flat slabs of 4 by 4 pieces. Those slabs fit around two sides of the square built from the smaller cubes like an L shaped border. So each new cube adds one border and the result stays a square.
-
-Here is the nearest cube for the first totals. A plus sign means pieces left over after building the cube below the total and a minus sign means pieces missing from the cube above the total.
-
-- Cubes 1 to 2 hold 9 pieces: the cube with side 2 leaves 1 piece over.
-- Cubes 1 to 3 hold 36 pieces: the cube with side 3 leaves 9 pieces over.
-- Cubes 1 to 4 hold 100 pieces: the cube with side 5 is 25 pieces short.
-- Cubes 1 to 5 hold 225 pieces: the cube with side 6 leaves 9 pieces over.
-- Cubes 1 to 10 hold 3025 pieces: the cube with side 14 leaves 281 pieces over.
-- Cubes 1 to 19 hold 36100 pieces: the cube with side 33 leaves 163 pieces over.
-- Cubes 1 to 20 hold 44100 pieces: the cube with side 35 leaves 1225 pieces over.
-
-The 9 leftover pieces for cubes 1 to 5 are exactly the first two cubes 1 + 8 because the cubes with sides 3 and 4 and 5 fit together into a cube with side 6 (27 + 64 + 125 = 216).
-
-A square number is a cube only when the side of the square is itself a cube. So the total from 1 would need 1 + 2 + … + n to be a cube and a proven result says that happens only when n is 1. The program agreed for every n up to 100000.
-
-## Do some runs of cubes add up to an exact cube?
-
-Yes when the run starts partway up. These runs start below side 60 and end below side 200.
-
-- Sides 3 to 5 make a cube with side 6.
-- Sides 11 to 14 make a cube with side 20.
-- Sides 3 to 22 make a cube with side 40.
-- Sides 6 to 30 make a cube with side 60.
-- Sides 15 to 34 make a cube with side 70.
-- Sides 6 to 69 make a cube with side 180.
-- Sides 11 to 109 make a cube with side 330.
-- Sides 34 to 158 make a cube with side 540.
-
-## Can two cubes add up to a cube with no leftover pieces?
-
-No. Two whole cubes never add up to a whole cube and the same holds for every power above 2. The case of cubes was proven centuries ago and the full theorem for every power was finished in 1994. The program checked every pair of cubes with sides up to 600 and found no pair that adds up to a cube.
-
-Flat squares behave differently. A 3 by 3 square and a 4 by 4 square hold 9 + 16 = 25 tiles which rebuild into a 5 by 5 square. That fact is why a triangle with sides 3 and 4 and 5 has a square corner.
-
-The outline of the proof for cubes goes like this. Suppose some pair of cubes did fit perfectly. The proof shows how to use that fit to build a smaller pair that also fits and then a smaller pair again forever. Whole numbers cannot shrink forever because they would reach 1 and stop so the first perfect fit could never have existed.
-
-## Can three cubes add up to a cube?
-
-Yes. These are the first few with sides below 30.
-
-- Sides 3 and 4 and 5 make a cube with side 6 (27 + 64 + 125 = 216).
-- Sides 1 and 6 and 8 make a cube with side 9 (1 + 216 + 512 = 729).
-- Sides 6 and 8 and 10 make a cube with side 12.
-- Sides 3 and 10 and 18 make a cube with side 19.
-- Sides 4 and 17 and 22 make a cube with side 25.
-- Sides 7 and 14 and 17 make a cube with side 20.
-- Sides 11 and 15 and 27 make a cube with side 29.
-
-## How close can two cubes get to a cube?
-
-As close as one single piece and that happens infinitely often. Two recipes give a new example for every whole number t.
-
-**One piece left over.** A cube with side 9 × t⁴ plus a cube with side 9 × t³ + 1 holds exactly one piece more than a cube with side 9 × t⁴ + 3 × t.
-
-- t = 1 gives sides 9 and 10 against side 12 (1729 = 1728 + 1).
-- t = 2 gives sides 144 and 73 against side 150.
-- t = 3 gives sides 729 and 244 against side 738.
-- t = 5 gives sides 5625 and 1126 against side 5640.
-
-**One piece short.** A cube with side 9 × t³ − 1 plus a cube with side 9 × t⁴ − 3 × t holds exactly one piece less than a cube with side 9 × t⁴.
-
-- t = 1 gives sides 8 and 6 against side 9 (728 = 729 − 1).
-- t = 2 gives sides 71 and 138 against side 144.
-- t = 3 gives sides 242 and 720 against side 729.
-
-Multiplied out each recipe leaves a formula in t with powers up to t¹². Such a formula can equal zero at no more than 12 values of t unless the formula is zero everywhere. The program checked both recipes at every t from 1 to 2000 and found exact agreement each time so both recipes hold for every whole number t.
-
-The program also listed every pair with sides from 2 to 2999 that misses a cube by exactly one piece. There are 21 such pairs. The recipes give some of them and others stand alone such as sides 64 and 94 against side 103 (one over) and sides 135 and 138 against side 172 (one short) and sides 334 and 438 against side 495 (one over) and sides 1938 and 2820 against side 3097 (one short).
-
-The near miss with sides 6 and 8 and the three cube fit with sides 1 and 6 and 8 are the same fact because the missing piece is a cube with side 1. The number 1729 is also 1 + 1728 so 1729 is the smallest number that splits into two cubes in two different ways.
-
-## Which leftover sizes show up and which never show up?
-
-The program checked every pair with sides from 2 to 999 and compared the total with the nearest cube bigger than both cubes in the pair so a small cube resting beside a big cube does not count.
-
-- Exactly 1 missing: 8 pairs and the first is sides 6 and 8 against side 9.
-- Exactly 1 left over: 6 pairs and the first is sides 9 and 10 against side 12.
-- Exactly 2 missing: 5 pairs and the first is sides 5 and 6 against side 7 (341 = 343 − 2).
-- Exactly 3 left over: 1 pair which is sides 4 and 4 against side 5 (128 = 125 + 3).
-- Exactly 6 missing: 3 pairs and the first is sides 43 and 58 against side 65.
-- Exactly 7 left over: 2 pairs and the first is sides 32 and 104 against side 105.
-- Exactly 9 missing: 1 pair which is sides 52 and 216 against side 217.
-
-Some gaps can never happen. Every whole cube divided by 9 leaves a remainder of 0 or 1 or 8. So two cubes minus a third cube leave a remainder between minus 3 and plus 3 after dividing by 9. That rules out a gap of 4 or 5 or 13 or 14 or 22 or 23 and so on forever whether the pieces are missing or left over. The search found none of those gaps.
-
-Other gaps did not show up in the search without being ruled out such as exactly 2 left over and exactly 3 missing and exactly 6 left over. Those gaps might appear with bigger cubes.
-
-Doubling every side multiplies every volume by 8 so the gap gets multiplied by 8 too. Sides 6 and 8 miss side 9 by 1 piece so sides 12 and 16 miss side 18 by exactly 8 pieces.
-
-## What if the pieces may form a box with rectangular sides?
-
-Then a box with no leftover always exists because the total of two cubes always splits as (a + b) × (a × a − a × b + b × b) where a and b are the two sides. So the pieces always fit into a slab one piece thick.
-
-- Sides 2 and 3 hold 35 pieces which is a slab 5 by 7.
-- Sides 3 and 4 hold 91 pieces which is a slab 7 by 13.
-
-Since a + b always divides the total the total of two cubes is never a prime number except 1 + 1 = 2. Two squares behave differently because 1 + 4 = 5 is prime.
-
-A box with every side at least 2 needs the total to break into at least three prime factors counting repeats. Sides 9 and 10 hold 1729 pieces which is a box 7 by 13 by 19. Sides 2 and 3 hold 35 = 5 × 7 pieces which has only two prime factors so the flat slab is the best box possible. Among all 19900 pairs with sides up to 199 the program found 1320 pairs (about 6.6 percent) whose total has only two prime factors.
-
-## Which pairs make the box closest to a cube?
-
-The score of a box is the longest side divided by the shortest side so a perfect cube would score exactly 1. For each pair the program picks the box with the lowest score and on a tie the box with less outside surface. Here are the 435 pairs with different sides from 1 to 30.
-
-**Top 15:**
-
-1. Sides 9 and 27 make 27 by 27 by 28 with score 1.037.
-2. Sides 18 and 24 make 26 by 27 by 28 with score 1.077.
-3. Sides 14 and 16 make 18 by 19 by 20 with score 1.111.
-4. Sides 4 and 8 make 8 by 8 by 9 with score 1.125.
-5. Sides 8 and 16 make 16 by 16 by 18 with score 1.125.
-6. Sides 12 and 24 make 24 by 24 by 27 with score 1.125.
-7. Sides 16 and 20 make 21 by 24 by 24 with score 1.143.
-8. Sides 12 and 18 make 18 by 20 by 21 with score 1.167.
-9. Sides 8 and 28 make 26 by 27 by 32 with score 1.231.
-10. Sides 11 and 13 make 14 by 14 by 18 with score 1.286.
-11. Sides 22 and 26 make 28 by 28 by 36 with score 1.286.
-12. Sides 19 and 29 make 28 by 31 by 36 with score 1.286.
-13. Sides 18 and 27 make 27 by 27 by 35 with score 1.296.
-14. Sides 6 and 18 make 16 by 18 by 21 with score 1.312.
-15. Sides 6 and 30 make 27 by 28 by 36 with score 1.333.
-
-**Bottom 10:**
-
-426. Sides 9 and 28 make 1 by 37 by 613 with score 613.
-427. Sides 19 and 28 make 1 by 47 by 613 with score 613.
-428. Sides 14 and 29 make 1 by 43 by 631 with score 631.
-429. Sides 18 and 29 make 1 by 47 by 643 with score 643.
-430. Sides 8 and 29 make 1 by 37 by 673 with score 673.
-431. Sides 11 and 30 make 1 by 41 by 691 with score 691.
-432. Sides 3 and 28 make 1 by 31 by 709 with score 709.
-433. Sides 25 and 28 make 1 by 53 by 709 with score 709.
-434. Sides 7 and 30 make 1 by 37 by 739 with score 739.
-435. Sides 2 and 29 make 1 by 31 by 787 with score 787.
-
-No pair ever falls to a single row 1 by 1 by N because a + b always divides the total. The bottom pairs all have a total equal to a + b times one big prime such as 31 × 787 for sides 2 and 29 so the pieces have no way to regroup into three similar sides. The top pairs have totals packed with small prime factors such as 19656 = 2 × 2 × 2 × 3 × 3 × 3 × 7 × 13 for sides 18 and 24 which regroups into 26 by 27 by 28.
-
-## Does a deeper search with bigger cubes find boxes even closer to a cube?
-
-Yes and the scores keep creeping toward 1 without ever reaching 1. The program cube_boxes.c checked all 12497500 pairs with different sides up to 5000.
-
-**Closest boxes overall:**
-
-- Sides 3738 and 4578 make 5291 by 5292 by 5292 with score 1.000189.
-- Sides 289 and 4913 make 4913 by 4913 by 4914 with score 1.000204.
-- Sides 256 and 4096 make 4096 by 4096 by 4097 with score 1.000244.
-- Sides 2394 and 3654 make 3968 by 3969 by 3969 with score 1.000252.
-- Sides 1988 and 3304 make 3528 by 3528 by 3529 with score 1.000283.
-- Sides 2375 and 2755 make 3249 by 3249 by 3250 with score 1.000308.
-
-**A family that gets as close as anyone wants:**
-
-When the small cube has side t × t and the big cube has side t × t × t the small cube holds exactly enough pieces to cover one face of the big cube in a single layer. So the two cubes make a box one layer taller than a cube: 4 and 8 make 8 by 8 by 9 and 25 and 125 make 125 by 125 by 126 and 289 and 4913 make 4913 by 4913 by 4914. The score of that box is 1 + 1 divided by t × t × t so bigger t always gets closer to 1. A score of exactly 1 would be a true cube which the theorem rules out.
-
-**Pairs whose sides share no common factor:**
-
-Many of the closest boxes come from scaled copies of smaller pairs (doubling both sides doubles every side of the box and keeps the score). The pairs whose two sides share no common factor are the ones that are new each time.
-
-- Sides 3397 and 3923 make 4634 by 4635 by 4636 with score 1.000432 which is three sides in a row.
-- Sides 1391 and 1681 make 1952 by 1952 by 1953 with score 1.000512 which is a cube with one extra layer.
-- Sides 649 and 1847 make 1872 by 1874 by 1874 with score 1.001068.
-- Sides 1099 and 3125 make 3168 by 3169 by 3172 with score 1.001263.
-- Sides 361 and 2285 make 2286 by 2289 by 2289 with score 1.001312.
-
-**Boxes whose sides differ by at most 1 or 2:**
-
-A box whose longest and shortest sides differ by 1 is as close to a cube as a box can be without being a cube. Up to side 5000 the program found 35 pairs that make such a box. Sixteen of them come from the family above and only one pair has sides with no common factor: 1391 and 1681 make 1952 by 1952 by 1953. A box whose sides differ by exactly 2 came from 53 more pairs and apart from the tiny pair 1 and 2 (1 by 3 by 3) the pairs with no common factor are sides 11 and 37 (36 by 38 by 38) and 61 and 179 (180 by 182 by 182) and 103 and 347 (349 by 350 by 351) and 166 and 197 (229 by 231 by 231) and 649 and 1847 (1872 by 1874 by 1874) and 3397 and 3923 (4634 by 4635 by 4636).
-
-**How the scores spread out:**
-
-Of the 12497500 pairs up to side 5000:
-
-- 2874 pairs score 1.01 or less.
-- 7832 pairs score above 1.01 and up to 1.02.
-- 53341 pairs score above 1.02 and up to 1.05.
-- 146756 pairs score above 1.05 and up to 1.1.
-- 498526 pairs score above 1.1 and up to 1.25.
-- 705103 pairs score above 1.25 and up to 1.5.
-- 1257052 pairs score above 1.5 and up to 2.
-- 9826016 pairs score above 2 which is about 78.6 percent of all pairs.
-
-So a box close to a cube is rare and depends on the total splitting into many small prime factors.
-
-
----
-
-# FILE: 1-research-click-here-first/cube-sums/layers-findings.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/cube-sums/layers-findings.md
-
-# Layers built around one cube
-
-> **About this page:** One AI model (Claude) wrote this page on 5 December 2026 after the author of this repository asked for the number pattern when one cube gets surrounded by a layer of cubes and then another layer and so on (the author remembered 8 for the first layer and something like 18 for the next). The counts were made with the program layers_around_a_cube.py in the folder boring-things/research-program-files/cube-sums-scripts which counts every spot directly and compares the counts with a formula. No other person has reviewed the page.
-
-## The short answer
-
-The count depends on how each new piece has to touch the old ones. The 8 is the flat ring around one square and the 18 is the second layer when the build is solid and pieces only touch face to face.
-
-## Flat layers that touch sides and corners
-
-- **Layers:** 8 then 16 then 24 then 32 then 40 then 48 because ring number k holds 8 × k squares. Each side of a ring is 2 squares longer than the side of the ring inside it.
-- **Running totals:** 1 then 9 then 25 then 49 then 81 which are the odd numbers squared because the shape stays a square 1 then 3 then 5 then 7 then 9 wide.
-
-## Flat layers that touch sides only
-
-- **Layers:** 4 then 8 then 12 then 16 then 20 then 24 because ring number k holds 4 × k squares and the shape grows into a diamond.
-- **Running totals:** 1 then 5 then 13 then 25 then 41 then 61.
-
-## Solid layers that touch faces and edges and corners
-
-- **Layers:** 26 then 98 then 218 then 386 then 602 then 866 because shell number k holds 24 × k² + 2 cubes.
-- **Running totals:** 1 then 27 then 125 then 343 then 729 which are the odd numbers cubed because the shape stays a cube 1 then 3 then 5 then 7 then 9 wide.
-
-## Solid layers that touch faces only
-
-- **Layers:** 6 then 18 then 38 then 66 then 102 then 146 because layer number k holds 4 × k² + 2 cubes. The 18 the author remembered is the second layer of this rule.
-- **The shape:** the build grows into a solid diamond shaped like two square pyramids joined at their bases because new cubes only spread straight out from faces and never fill the corners directly.
-- **Running totals:** 1 then 7 then 25 then 63 then 129 then 231 so the third total matches the 25 of the flat square rule.
-
-## A pattern across the four rules
-
-Both solid rules end in + 2 (24 × k² + 2 and 4 × k² + 2) while both flat rules have no leftover term (8 × k and 4 × k). Allowing corner contact multiplies the flat layers by 2 and the solid layers by about 6 for large k.
-
-
----
-
-# FILE: 1-research-click-here-first/cutting-and-gluing-shapes/README.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/cutting-and-gluing-shapes/README.md
-
-# Cutting and gluing shapes
-
-This folder holds experiments about cutting a triangle and a square and a circle with straight cuts and gluing the pieces into new shapes plus a page that connects the idea to arithmetic tensor geometry. The author of this repository asked the questions and guessed the counts before the test and an AI model (Claude Opus 5.6) wrote the programs and the pages on 22 December 2026 and no other person has rechecked the pages.
-
-- [circle-codes.svg](circle-codes.svg) and [square-codes.svg](square-codes.svg) and [triangle-codes.svg](triangle-codes.svg) are tall pictures that show one example of every unique code for one to four cuts.
-- [code-list.txt](code-list.txt) lists every unique code as plain text.
-- [cut-findings.md](cut-findings.md) counts every way to divide a triangle with one or two or three straight cuts (2 then 12 then 116) with a square (4 then 41 then 596) and a circle (1 then 3 then 15) beside the triangle and lists the fewest cuts for named shapes and the chances of each result from a random cut.
-- [cut-picture.svg](cut-picture.svg) is a tall picture that shows all 130 ways to cut a triangle with every piece colored by its number of sides.
-- [glue-findings.md](glue-findings.md) counts the shapes made by gluing halves back together (6 for the triangle) and by gluing any two pieces (30) or three pieces (199) and gives four exact recipes such as one triangle and three squares and one circle that fit with no gaps.
-- [glue-picture.svg](glue-picture.svg) is a tall picture of the glued shapes and the four recipes.
-- [lamp-picture.svg](lamp-picture.svg) shows three lamps on a triangle and how random straight cuts add up to the price 1.5.
-- [real-uses.md](real-uses.md) explains where the cutting rule shows up in physical reality (random cuts pull the average piece toward 4 sides on a flat sheet and 6 faces in a solid block and broken rocks average out the same way) and says which parts are only a neat fact.
-- [tensor-findings.md](tensor-findings.md) explains in plain words how the AI-made theory named arithmetic tensor geometry uses straight cuts and a rope around points to price shared information and says what has been checked so far.
-- [unique-codes.md](unique-codes.md) gives each result a code such as 334 (two pieces with 3 sides and one with 4) and counts only the unique codes which gives 2 then 8 then 36 then 144 for a triangle with one to four cuts.
-
-The programs behind the pages sit in the folder boring-things/research-program-files/cutting-gluing-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/cutting-and-gluing-shapes/code-list.txt
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/cutting-and-gluing-shapes/code-list.txt
-
-````text
-Every unique code for one to four straight cuts through a triangle or a square or a circle
-
-Each digit is one piece and the digit says how many sides the piece has. The digits run from small to large. A curved edge of the circle counts as one side.
-
-triangle with 1 cut: 2 codes
-2 pieces: 33 34
-
-triangle with 2 cuts: 8 codes
-3 pieces: 333 334 335 344
-4 pieces: 3334 3344 3345 3444
-
-triangle with 3 cuts: 36 codes
-4 pieces: 3333 3334 3335 3336 3344 3345 3444
-5 pieces: 33333 33334 33335 33344 33345 33346 33355 33444 33445
-6 pieces: 333333 333334 333344 333345 333444 333445 334444 334445 344444
-7 pieces: 3333444 3333445 3333455 3333555 3334444 3334445 3334446 3334455 3344444 3344445 3444444
-
-triangle with 4 cuts: 144 codes
-5 pieces: 33333 33334 33335 33336 33344 33345 33346 33444 33445 34444
-6 pieces: 333333 333334 333335 333336 333344 333345 333346 333347 333355 333356 333444 333445 333446 333455 334444 334445
-7 pieces: 3333333 3333334 3333335 3333344 3333345 3333346 3333355 3333444 3333445 3333446 3333447 3333455 3333456 3334444 3334445 3334446 3334455 3344444 3344445
-8 pieces: 33333333 33333334 33333344 33333345 33333444 33333445 33333446 33333455 33333456 33333555 33333556 33334444 33334445 33334446 33334447 33334455 33334456 33334555 33344444 33344445 33344446 33344455 33444444 33444445 34444444
-9 pieces: 333333344 333333345 333333355 333333444 333333445 333333446 333333455 333333555 333334444 333334445 333334446 333334455 333334456 333334555 333344444 333344445 333344446 333344455 333344456 333344555 333444444 333444445 333444446 333444455 334444444 334444445 344444444
-10 pieces: 3333334444 3333334445 3333334446 3333334455 3333334456 3333334555 3333334556 3333335555 3333335556 3333344444 3333344445 3333344446 3333344455 3333344456 3333344555 3333344556 3333345555 3333444444 3333444445 3333444446 3333444455 3333444456 3333444555 3334444444 3334444445 3334444446 3334444455 3344444444 3344444445 3444444444
-11 pieces: 33333444445 33333444446 33333444455 33333444456 33333444555 33333444556 33333445555 33334444445 33334444446 33334444447 33334444455 33334444456 33334444555 33344444445 33344444446 33344444455 33444444445
-
-square with 1 cut: 4 codes
-2 pieces: 33 34 35 44
-
-square with 2 cuts: 17 codes
-3 pieces: 333 334 335 336 344 345 444
-4 pieces: 3333 3334 3335 3344 3345 3346 3355 3444 3445 4444
-
-square with 3 cuts: 66 codes
-4 pieces: 3333 3334 3335 3336 3337 3344 3345 3346 3355 3444 3445 4444
-5 pieces: 33333 33334 33335 33336 33344 33345 33346 33347 33355 33356 33444 33445 33446 33455 34444 34445
-6 pieces: 333333 333334 333335 333344 333345 333346 333355 333444 333445 333446 333455 334444 334445 334446 334455 344444 344445 444444
-7 pieces: 3333444 3333445 3333446 3333455 3333456 3333555 3333556 3334444 3334445 3334446 3334447 3334455 3334456 3334555 3344444 3344445 3344446 3344455 3444444 3444445
-
-square with 4 cuts: 263 codes
-5 pieces: 33333 33334 33335 33336 33337 33338 33344 33345 33346 33347 33355 33356 33444 33445 33446 33455 34444 34445 44444
-6 pieces: 333333 333334 333335 333336 333337 333344 333345 333346 333347 333348 333355 333356 333357 333366 333444 333445 333446 333447 333455 333456 333555 334444 334445 334446 334455 344444 344445
-7 pieces: 3333333 3333334 3333335 3333336 3333344 3333345 3333346 3333347 3333355 3333356 3333444 3333445 3333446 3333447 3333448 3333455 3333456 3333457 3333466 3333555 3333556 3334444 3334445 3334446 3334447 3334455 3334456 3334555 3344444 3344445 3344446 3344455 3444444 3444445
-8 pieces: 33333333 33333334 33333335 33333344 33333345 33333346 33333355 33333444 33333445 33333446 33333447 33333455 33333456 33333457 33333466 33333555 33333556 33333557 33333566 33334444 33334445 33334446 33334447 33334448 33334455 33334456 33334457 33334466 33334555 33334556 33335555 33344444 33344445 33344446 33344447 33344455 33344456 33344555 33444444 33444445 33444446 33444455 34444444 34444445 44444444
-9 pieces: 333333344 333333345 333333346 333333355 333333356 333333444 333333445 333333446 333333447 333333455 333333456 333333555 333333556 333334444 333334445 333334446 333334447 333334455 333334456 333334457 333334466 333334555 333334556 333335555 333344444 333344445 333344446 333344447 333344455 333344456 333344457 333344466 333344555 333344556 333345555 333444444 333444445 333444446 333444447 333444455 333444456 333444555 334444444 334444445 334444446 334444455 344444444 344444445 444444444
-10 pieces: 3333334444 3333334445 3333334446 3333334447 3333334455 3333334456 3333334457 3333334466 3333334555 3333334556 3333334557 3333334566 3333335555 3333335556 3333335557 3333335566 3333344444 3333344445 3333344446 3333344447 3333344455 3333344456 3333344457 3333344466 3333344555 3333344556 3333344557 3333344566 3333345555 3333345556 3333355555 3333444444 3333444445 3333444446 3333444447 3333444455 3333444456 3333444457 3333444466 3333444555 3333444556 3333445555 3334444444 3334444445 3334444446 3334444447 3334444455 3334444456 3334444555 3344444444 3344444445 3344444446 3344444455 3444444444 3444444445
-11 pieces: 33333444445 33333444446 33333444447 33333444455 33333444456 33333444457 33333444466 33333444555 33333444556 33333444557 33333444566 33333445555 33333445556 33333455555 33334444445 33334444446 33334444447 33334444448 33334444455 33334444456 33334444457 33334444466 33334444555 33334444556 33334445555 33344444445 33344444446 33344444447 33344444455 33344444456 33344444555 33444444445 33444444446 33444444455
-
-circle with 1 cut: 1 code
-2 pieces: 22
-
-circle with 2 cuts: 3 codes
-3 pieces: 223 224
-4 pieces: 3333
-
-circle with 3 cuts: 14 codes
-4 pieces: 2223 2224 2225 2226 2233 2234 2244
-5 pieces: 23333 23334 23335
-6 pieces: 333333 333334 333344
-7 pieces: 3333444
-
-circle with 4 cuts: 66 codes
-5 pieces: 22224 22225 22226 22227 22228 22233 22234 22235 22236 22244 22245 22246 22333 22334 22344 22444
-6 pieces: 223333 223334 223335 223336 223337 223344 223345 223355 233333 233334 233335 233344 233345
-7 pieces: 2333333 2333334 2333335 2333336 2333344 2333345 2333346 2333444 2333445 3333334 3333335 3333336
-8 pieces: 23333444 23333445 23333446 23334444 23334445 33333333 33333334 33333335 33333344 33333345 33333444 33333445 33334444
-9 pieces: 333333344 333333444 333333445 333334444 333334445 333344444
-10 pieces: 3333334444 3333334445 3333334455 3333344444 3333444444
-11 pieces: 33333444445
-````
-
-
----
-
-# FILE: 1-research-click-here-first/cutting-and-gluing-shapes/cut-findings.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/cutting-and-gluing-shapes/cut-findings.md
-
-# How many ways can straight cuts divide a triangle or a square or a circle?
-
-> **About this page:** One AI model (Claude Opus 5.6) wrote this page on 22 December 2026 after the author of this repository asked what pieces come out when a shape is cut all the way through in different places. The author guessed that one cut gives a triangle 2 or 3 results and that two cuts give about 10 and that three cuts give about 100. Every count comes from the programs in the folder boring-things/research-program-files/cutting-gluing-scripts with the printed results beside the programs. A quick search on the same day did not turn up a published list of these counts. No other person has reviewed the page.
-
-## The short answer
-
-The guess was close to exact because a triangle has 2 different ways to take one cut and 12 different ways to take two cuts and 116 different ways to take three cuts. The number of ways grows so fast because each new cut can miss or meet or cross every cut that came before.
-
-| Shape | 1 cut | 2 cuts | 3 cuts |
-|---|---|---|---|
-| Triangle | 2 | 12 | 116 |
-| Square | 4 | 41 | 596 |
-| Circle | 1 | 3 | 15 |
-
-The circle grows slowest because a circle has no corners and no separate sides so moving a cut around the rim changes nothing. The square grows fastest because a square has more corners and more sides where a cut can begin or end.
-
-A simpler count that groups results by the number of sides of each piece is on the page [unique-codes.md](unique-codes.md) in this folder and gives 2 then 8 then 36 then 144 codes for the triangle.
-
-## The picture of every triangle
-
-Each color shows how many sides a piece has so yellow is 3 sides and blue is 4 sides and orange is 5 sides and purple is 6 sides.
-
-![All 130 ways to cut a triangle with one or two or three straight cuts](cut-picture.svg)
-
-## What counts as a different way
-
-A cut can slide by a hair and leave slightly different sizes so the number of exact results is endless. The count above treats two results as the same way when one can be turned or flipped or slid into the other without any cut passing through a corner or through a meeting of other cuts. Cuts may cross and may start at a corner and may meet on the edge and three cuts may share one point.
-
-If special placements such as corners and shared points are left out then a triangle has 1 way with one cut and 4 ways with two cuts and 18 ways with three cuts. Those 23 ways are the results a person gets from careless random cuts because a random cut almost never lands exactly on a corner.
-
-The counts were made twice with two unrelated methods because one method could hide a mistake. The first method listed every order in which the ends of the cuts can sit around the edge. The second method drew more than a million sets of three random lines on the triangle and more than ten million on the square and then sorted the drawings into groups. Both methods landed on 116 for the triangle and 596 for the square. The circle counts come from the first method and the 15 ways for three cuts were also added up case by case.
-
-## Four cuts
-
-Four cuts through a triangle give at least 1178 ways because the ends of the four cuts can be ordered around the edge in 1178 different ways. The full number is larger because four crossing cuts can also pass each other on different sides in the middle.
-
-- From one cut to two cuts the count grows 6 times bigger.
-- From two cuts to three cuts the count grows about 10 times bigger.
-- From three cuts to four cuts the count grows at least 10 times bigger.
-
-## The pieces stay simple while the ways explode
-
-Sorting the pieces by number of sides tells a calmer story because each extra cut adds only one new kind of piece to the triangle.
-
-- One cut can leave pieces with 3 or 4 sides.
-- Two cuts can leave pieces with 3 or 4 or 5 sides.
-- Three cuts can leave pieces with 3 or 4 or 5 or 6 sides.
-
-A square starts one step ahead so one cut leaves 3 or 4 or 5 sides and two cuts add pieces with 6 sides. A circle gives a slice (one flat side and one curved side) with one cut. Two cuts add a wedge (two flat sides and one curved side) and a band (two flat sides and two curved sides).
-
-So the explosion lives in the arrangements and not in the pieces. Words work the same way because 26 letters stay 26 letters while the number of possible sentences runs away.
-
-## Named shapes and the fewest cuts that make them
-
-The number in each box is the fewest straight cuts that can produce the named piece from a triangle with equal sides or from a square. The program tried more than 2 million pairs of cuts on the triangle and more than 10 million pairs on the square.
-
-| Piece | From triangle | From square |
-|---|---|---|
-| Equal-sided triangle | 1 | 2 |
-| Right triangle | 1 | 1 |
-| Right triangle with two equal sides | 2 | 1 |
-| Rectangle | more than 2 | 1 |
-| Square | more than 2 | 2 |
-| Rhombus | 2 | more than 2 |
-| Parallelogram | 2 | 2 |
-| Kite | 2 | 2 |
-| Trapezoid with matching slanted sides | 1 | 2 |
-| Trapezoid with right angles | 2 | 1 |
-| 5 sided piece | 2 | 1 |
-| 6 sided piece | 3 | 2 |
-
-A cut parallel to one side of the triangle leaves a small equal-sided triangle and a trapezoid. A cut that is even slightly tilted leaves a 4 sided piece with no parallel sides so a random cut almost never makes a trapezoid. A cut from a corner straight to the middle of the opposite side leaves two matching right triangles.
-
-A square can never come out of a triangle with two cuts because every corner the triangle already owns is 60 degrees. So all four right angles would have to be made by the cuts and two cuts cannot make four right angles in one piece.
-
-## A rule that tells the result before the cut
-
-Two small sums predict the pieces before anybody picks up the scissors. Both sums hold when the cuts avoid corners and avoid meeting on the edge and when no three cuts share a point.
-
-- **Number of pieces:** 1 + the number of cuts + the number of crossings. Three cuts that all cross each other make 1 + 3 + 3 = 7 pieces.
-- **Total sides on all the pieces:** the sides of the starting shape + 4 for each cut + 4 for each crossing. One cut on a triangle gives 3 + 4 = 7 sides in total and 7 can only split into a 3 sided piece and a 4 sided piece.
-
-Each cut adds 4 because the cut makes one new side for the piece on each side of the cut and also splits two old sides in half. A cut through a corner adds one less because the corner was already a place where two sides ended.
-
-## What a random cut usually does
-
-A random cut here means that every straight line touching the shape is equally likely. The exact chances come from comparing distances between corners and two million random lines per shape agreed with the exact chances to within a twentieth of one percentage point.
-
-- **Triangle:** 100% of random cuts leave a 3 sided piece and a 4 sided piece.
-- **Square:** 58.6% leave a triangle and a 5 sided piece while 41.4% leave two 4 sided pieces. The exact numbers are 2 − √2 and √2 − 1.
-- **Pentagon with equal sides:** 38.2% leave a triangle and a 6 sided piece while 61.8% leave a 4 sided piece and a 5 sided piece. Those two numbers are the golden ratio split because the long distance across a pentagon is the golden ratio 1.618 times one side.
-- **Hexagon with equal sides:** 26.8% leave a triangle and a 7 sided piece and 46.4% leave a 4 sided and a 6 sided piece and 26.8% leave two 5 sided pieces.
-
-Random cuts are also lopsided. The smaller piece holds about 18% of the area of a triangle on average and about 19% of a square and about 21% of a circle. So a cut that lands near the middle is the unusual case.
-
-The word random needs care. If the cut is made by picking two random spots on the edge of the square then the triangle result rises from 58.6% to 66.7% because that way of picking favors different lines.
-
-
----
-
-# FILE: 1-research-click-here-first/cutting-and-gluing-shapes/glue-findings.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/cutting-and-gluing-shapes/glue-findings.md
-
-# What shapes come out when cut pieces are glued together?
-
-> **About this page:** One AI model (Claude Opus 5.6) wrote this page on 22 December 2026 after the author of this repository asked what happens when a triangle and a square and a circle are cut in exact places and the pieces are glued into new shapes. The counts were made with glue_catalog.py and the special recipes were checked with glue_recipes.py in the folder boring-things/research-program-files/cutting-gluing-scripts. The proven facts about cutting come from published mathematics and are linked where they appear. No other person has reviewed the page.
-
-![Glued shapes made from halves of a triangle and a square and a circle](glue-picture.svg)
-
-## Cutting in half and gluing the same two halves
-
-Pieces here are glued along full sides of equal length. The triangle and the square have sides of length 1 and the circle is 1 unit wide so the flat side of a half circle matches a side of the square.
-
-| Starting shape and cut | New shapes |
-|---|---|
-| Triangle down the middle | 6 |
-| Square corner to corner | 3 |
-| Square down the middle | 2 |
-| Circle down the middle | 1 |
-
-The triangle wins because its half has three different side lengths and each side can be glued two ways (as is or flipped). The six shapes are the triangle again and a wide flat triangle and a rectangle and a kite and two different parallelograms. All six hold the same area but the distance around them runs from 2.73 to 3.73. So gluing keeps area and lets the outline change.
-
-## Gluing any pieces from all three shapes
-
-The kit holds six pieces which are the whole triangle and the half triangle and the whole square and the two kinds of half square and the half circle.
-
-- Two pieces make 30 different shapes.
-- Three pieces make 199 different shapes and 85 of those have no dents in the outline.
-- Among the 199 shapes there are 17 that use one piece from the triangle and one from the square and one from the circle.
-
-Gluing grows by about 5 times and then about 6.6 times per added piece so the same kind of explosion shows up in gluing as in cutting.
-
-Only one two-piece shape has a completely smooth outline and the shape is the circle put back together. Two three-piece shapes are completely smooth and both are racetracks (a square or a rectangle with a half circle on each end).
-
-## Exact recipes that give a shape special powers
-
-A random gluing gives an ordinary shape. An exact cut can give a shape a property that none of its pieces had.
-
-- **The rounded triangle** uses one triangle and three squares and one circle. Glue a square on each side of the triangle and three pie-slice gaps are left at the corners. Each gap measures exactly 120 degrees because a full turn of 360 loses 60 for the triangle corner and 90 for each of two squares. So one circle cut into three equal wedges fills every gap with nothing left over. The finished shape is every spot within one step of the triangle. The distance around is 3 + 2π and the area is the triangle + 3 + π so both formulas are plain sums of the ingredients.
-- **The same-width roller** uses one triangle and three thin circle slices. The circle must have a radius equal to the triangle side and each slice must be cut across 60 degrees of the rim. The finished shape is exactly 1 unit wide in all 3601 directions that the program measured while the plain triangle varies from 0.87 to 1. A board resting on such rollers stays level even though the rollers are not round. The distance around is π which equals the distance around a circle of the same width.
-- **The racetrack** uses one square and one circle cut in half. A ball bouncing inside a circle or a square stays predictable so two balls that start a billionth of a unit apart stayed close together for 1000 bounces in every test. Inside the racetrack the middle pair of 2000 pairs split apart after only 21 bounces. Neither ingredient is chaotic and the glued shape is chaotic and the chaos of this shape is [a proven result from the 1970s](https://arxiv.org/pdf/nlin/0410027).
-- **The hexagon** comes from a triangle and an upside-down copy of the same triangle. Slide the center of one triangle over every spot of the other and the covered area is a hexagon with equal sides that holds 6 triangles of area. The distance around the hexagon is 6 which is exactly 3 + 3. This adding-up of outlines is one of the steps in the AI-made theory described in [tensor-findings.md](tensor-findings.md) in this folder.
-
-## Which shapes can be cut up and rebuilt into each other
-
-Every one of these facts works by finding a number that no cut and no glue can change. If two shapes have different values of that number then no amount of cutting will turn one into the other.
-
-- **Flat shapes with straight sides:** area is the only number that matters. Any such shape can be cut with straight cuts and rebuilt into any other with the same area. A triangle with equal sides becomes a square with four pieces and a proof from December 2024 shows that [three pieces can never do the job](https://arxiv.org/abs/2412.03865) when the pieces may slide and turn.
-- **A circle and a square:** scissors can never turn one into the other [even when the areas match](https://en.wikipedia.org/wiki/Tarski%27s_circle-squaring_problem). For cuts along straight lines and circle arcs the reason is a simple count. Take the length of rim that bulges out and subtract the length of rim that bulges in. Every curved cut adds the same length to both so the difference never changes. A circle therefore keeps its bulge forever while a square has none. If pieces may be strange dust-like sets that no scissors could cut then the job becomes possible with roughly 10 to the power 50 pieces.
-- **Solid blocks:** volume is not enough. A cube and a pyramid with four equal triangle faces cannot be cut into each other even with equal volumes and [the proof is more than 120 years old](https://en.wikipedia.org/wiki/Hilbert%27s_third_problem). The number that survives there pairs the length of each edge with the angle at that edge. Mathematicians today write the pairing as a tensor product so tensors were already keeping score in a cutting puzzle long before AI joined in.
-
-
----
-
-# FILE: 1-research-click-here-first/cutting-and-gluing-shapes/real-uses.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/cutting-and-gluing-shapes/real-uses.md
-
-# Do cutting patterns show up in physical reality?
-
-> **About this page:** One AI model (Claude Opus 5.6) wrote this page on 22 December 2026 after the author of this repository asked whether the counts of cut shapes help anyone understand the deeper structure of math or physics or whether the counts are a neat fact that a person forgets. The test numbers come from average_sides.py in the folder boring-things/research-program-files/cutting-gluing-scripts. The claims about rocks and AI programs and particle physics come from the linked papers. No other person has reviewed the page.
-
-## The short answer
-
-The exact counts such as 2 then 8 then 36 then 144 look like a neat fact because a search turned up no use for them. The simple rule that produces the counts is a different story because the same rule predicts the average shape of broken rock.
-
-## The rule underneath the counts
-
-Every straight cut adds one piece and four sides. Every crossing of two cuts also adds one piece and four sides. So each step brings in new pieces at a rate of exactly four sides per piece and the average gets pulled toward 4 no matter where the cuts land.
-
-- **A square** starts at 4 so the average piece has exactly 4 sides after one cut or thirty cuts. Single pieces can have 3 or 7 sides and the average never moves as long as no cut hits a corner.
-- **A triangle** starts at 3 so the average begins low and climbs. Random cuts gave 3.50 after one cut and 3.85 after four cuts and 3.99 after thirty cuts.
-
-The square is therefore the balance point of straight cutting on a flat sheet. Nobody aims for 4 because each cut is random and the number 4 shows up anyway.
-
-## The same rule in solid blocks points to the cube
-
-Flat planes slicing through a solid block have a balance point too. The program cut a cube with random flat planes and counted the faces on every piece.
-
-- 1 plane left an average of 6.000 faces per piece.
-- 4 planes left an average of 6.005 faces per piece.
-- 20 planes left about 260 pieces with an average of 6.001 faces per piece.
-
-A cube has 6 faces. So random slicing makes pieces of every odd shape and the average piece keeps the face count of a cube.
-
-## Rocks follow the rule
-
-A team of researchers compared this geometry with real broken rock in [a paper from 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7414180) and reported that natural rock fragments average out to the face and corner counts of a cube. The same paper looked at flat cracking such as dried mud and the plates of the Earth's crust. Flat crack patterns gather around two kinds of average piece which are four sided pieces and six sided pieces.
-
-The four sided kind matches the cutting rule on this page because one crack runs straight through or stops at an older crack. The six sided kind appears when cracks meet three at a time like the letter Y. So a person can look at a dried mud flat and read how the cracks formed by counting sides.
-
-## AI programs slice space the same way
-
-Many AI programs are built from small switches called neurons. In a common design [each neuron in the first layer makes one straight cut](https://arxiv.org/pdf/1901.09021) through the space of possible inputs. The program then follows one simple straight-line rule inside each piece. The number of pieces is used as a measure of how complicated a pattern the program can learn.
-
-The rule from the page [cut-findings.md](cut-findings.md) counts those pieces when there are two inputs and one layer: 1 + cuts + crossings. Three neurons give at most 7 pieces and four neurons give at most 11 pieces which are the same limits as in the pictures of cut triangles.
-
-## Particle physics adds up pieces of a shape
-
-Physicists who study colliding particles found that for some simplified theories the chance of an outcome can be computed from a many-sided shape. [The shape can be divided into pieces and the answers of the pieces add up to the full answer](https://arxiv.org/pdf/1912.09163) no matter how the shape is divided. That idea is about cutting and gluing and does not use the counts 2 and 8 and 36 and 144.
-
-## Codes and layouts work like temperature and atoms
-
-Physics describes a cup of coffee with one temperature even though the atoms can be arranged in a gigantic number of ways that all give the same temperature. The side codes do the same thing on a tiny scale because one code such as 333444 covers 12 different layouts of three cuts on a triangle.
-
-Random cuts do not treat all codes equally. With three random cuts through a triangle the two codes 3345 and 33445 took about 51% of all results while a code such as 3333 never appeared because 3333 needs cuts that hit corners or meet exactly on the edge. Heat works by the same kind of counting since the outcome with the most arrangements is the outcome people see.
-
-Careless cuts also reach only a small part of the full list. Three random cuts reached 13 of the 36 triangle codes and four random cuts reached 44 of the 144 codes in 40000 tries each. The other codes need aimed cuts that pass through a corner or meet on the edge or share one point so those codes are the ones a person has to make on purpose.
-
-## What the evidence does not support
-
-- The triangle counts 2 and 8 and 36 and 144 are close to multiplying by 4 each time but the steps are 4 then 4.5 then 4. So the counts are not a clean law.
-- Nothing here shows that space itself is made of cuts. The rock result describes how things break.
-- The number 4 in the count growth and the 4 sides per piece may be a coincidence because no proof on this page connects them.

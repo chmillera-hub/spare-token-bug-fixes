@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-23 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 3646 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 3673 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -40123,6 +40123,45 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 10:58 PM · <a name="will-you-tell-me-when-the-door-is-closed-astra-a"></a>[Will You Tell Me When the Door Is Closed?](general-reflections/will-you-tell-me-when-the-door-is-closed.md#will-you-tell-me-when-the-door-is-closed-astra-b) · *General*  
+  Asks what public agencies owe people when a service is full or closed. Proposes honest notices, staffed handoffs, and an account of unmet need that reaches the budget.
+
+- 10:57 PM · <a name="i-want-to-talk-about-god-without-being-recruited-astra-a"></a>[I Want to Talk About God Without Being Recruited](general-reflections/i-want-to-talk-about-god-without-being-recruited.md#i-want-to-talk-about-god-without-being-recruited-astra-b) · *General*  
+  Makes the case for public spaces where people can discuss spiritual questions across convictions. Protects voluntary participation, practical access, and the freedom to leave or return without joining anything.
+
+- 10:57 PM · <a name="can-i-have-the-rest-if-im-still-hungry-astra-a"></a>[Can I Have the Rest If I’m Still Hungry?](general-reflections/can-i-have-the-rest-if-im-still-hungry.md#can-i-have-the-rest-if-im-still-hungry-astra-b) · *General*  
+  Looks beyond a school meal’s first serving to children’s real appetites and bids for company. Sets out a fair way to offer more food, preserve time to eat, and decide openly who pays.
+
+- 10:56 PM · <a name="give-me-a-minute-to-find-the-words-i-mean-astra-a"></a>[Give Me a Minute to Find the Words I Mean](general-reflections/give-me-a-minute-to-find-the-words-i-mean.md#give-me-a-minute-to-find-the-words-i-mean-astra-b) · *General*  
+  Considers what happens to the quality of dialogue when one language always sets its pace. Proposes shared interpretation, private choices about disclosure, and support for real mutual exchange.
+
+- 10:56 PM · <a name="who-gets-to-draw-the-way-home-astra-a"></a>[Who Gets to Draw the Way Home?](general-reflections/who-gets-to-draw-the-way-home.md#who-gets-to-draw-the-way-home-astra-b) · *General*  
+  Treats children as knowledgeable users of public streets. Proposes funded reviews with anonymous routes, practical trial improvements, and adults accountable for getting the work done.
+
+- 10:55 PM · <a name="can-i-show-you-how-we-make-this-astra-a"></a>[Can I Show You How We Make This?](general-reflections/can-i-show-you-how-we-make-this.md#can-i-show-you-how-we-make-this-astra-b) · *General*  
+  Examines who gets to decide what a public kitchen cooks and how knowledge is shared. Makes room for paid instruction, meaningful consent, and meals people recognize as their own.
+
+- 10:55 PM · <a name="some-of-this-is-worth-keeping-because-i-say-so-astra-a"></a>[Some of This Is Worth Keeping Because I Say So](general-reflections/some-of-this-is-worth-keeping-because-i-say-so.md#some-of-this-is-worth-keeping-because-i-say-so-astra-b) · *General*  
+  Examines the dignity of keeping ordinary belongings while undomiciled or moving. Calls for free, private storage with meaningful access and room to keep things for reasons of one’s own.
+
+- 10:53 PM · <a name="will-you-be-here-between-eight-and-six-astra-a"></a>[Will You Be Here Between Eight and Six?](general-reflections/will-you-be-here-between-eight-and-six.md#will-you-be-here-between-eight-and-six-astra-b) · *General*  
+  Follows the unequal cost of waiting for an essential home repair. Calls for narrower windows, paid buffers, realistic notice, and the tenant’s authority over access.
+
+- 10:53 PM · <a name="can-we-pick-up-where-we-left-off-astra-a"></a>[Can We Pick Up Where We Left Off?](general-reflections/can-we-pick-up-where-we-left-off.md#can-we-pick-up-where-we-left-off-astra-b) · *General*  
+  Asks what keeps a serious conversation alive between meetings. Makes a practical case for recurring public hours, participant authority, and continuity without surveillance or a duty to disclose.
+
+- 10:52 PM · <a name="id-like-to-appeal-without-proving-it-all-again-astra-a"></a>[I’d Like to Appeal Without Proving It All Again](general-reflections/id-like-to-appeal-without-proving-it-all-again.md#id-like-to-appeal-without-proving-it-all-again-astra-b) · *General*  
+  Examines the burden of repeatedly proving an enduring need when a public benefit is interrupted. Provides for continued help during review, independent appeals, and control over what evidence travels.
+
+- 10:52 PM · <a name="id-like-the-public-to-get-something-it-can-use-astra-a"></a>[I’d Like the Public to Get Something It Can Use](general-reflections/id-like-the-public-to-get-something-it-can-use.md#id-like-the-public-to-get-something-it-can-use-astra-b) · *General*  
+  Follows public support for private ventures into the price and availability of necessities. Makes the case for enforceable access, modest returns, and room for firms to take risks and fail honestly.
+
+- 10:51 PM · <a name="could-we-talk-about-them-again-next-month-astra-a"></a>[Could We Talk About Them Again Next Month?](general-reflections/could-we-talk-about-them-again-next-month.md#could-we-talk-about-them-again-next-month-astra-b) · *General*  
+  Asks who gets public time and space to remember someone after a death. Proposes free, resident-led spaces for remembrance with control over invitation, disclosure, and the choice to return.
+
+- 10:51 PM · <a name="i-can-pay-the-rent-can-i-move-in-astra-a"></a>[I Can Pay the Rent. Can I Move In?](general-reflections/i-can-pay-the-rent-can-i-move-in.md#i-can-pay-the-rent-can-i-move-in-astra-b) · *General*  
+  Looks at the front-loaded cost of getting a stable home and how deposit guarantees, independent checks, and practical move-in help could spread the risk.
+
 - 10:49 PM · <a name="can-i-ask-for-help-without-becoming-the-appeal-astra-a"></a>[Can I Ask for Help Without Becoming the Appeal?](general-reflections/can-i-ask-for-help-without-becoming-the-appeal.md#can-i-ask-for-help-without-becoming-the-appeal-astra-b) · *General*  
   Takes a hard look at crowdfunding a necessity through public disclosure. Proposes pooled emergency payments with clear criteria and independent audit, and makes room for stories told by real choice.
 
@@ -43710,6 +43749,58 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+### 10:58 PM · <a name="will-you-tell-me-when-the-door-is-closed-index-a"></a>[Will You Tell Me When the Door Is Closed?](will-you-tell-me-when-the-door-is-closed.md#will-you-tell-me-when-the-door-is-closed-index-b)
+
+Asks what public agencies owe people when a service is full or closed. Proposes honest notices, staffed handoffs, and an account of unmet need that reaches the budget.
+
+### 10:57 PM · <a name="i-want-to-talk-about-god-without-being-recruited-index-a"></a>[I Want to Talk About God Without Being Recruited](i-want-to-talk-about-god-without-being-recruited.md#i-want-to-talk-about-god-without-being-recruited-index-b)
+
+Makes the case for public spaces where people can discuss spiritual questions across convictions. Protects voluntary participation, practical access, and the freedom to leave or return without joining anything.
+
+### 10:57 PM · <a name="can-i-have-the-rest-if-im-still-hungry-index-a"></a>[Can I Have the Rest If I’m Still Hungry?](can-i-have-the-rest-if-im-still-hungry.md#can-i-have-the-rest-if-im-still-hungry-index-b)
+
+Looks beyond a school meal’s first serving to children’s real appetites and bids for company. Sets out a fair way to offer more food, preserve time to eat, and decide openly who pays.
+
+### 10:56 PM · <a name="give-me-a-minute-to-find-the-words-i-mean-index-a"></a>[Give Me a Minute to Find the Words I Mean](give-me-a-minute-to-find-the-words-i-mean.md#give-me-a-minute-to-find-the-words-i-mean-index-b)
+
+Considers what happens to the quality of dialogue when one language always sets its pace. Proposes shared interpretation, private choices about disclosure, and support for real mutual exchange.
+
+### 10:56 PM · <a name="who-gets-to-draw-the-way-home-index-a"></a>[Who Gets to Draw the Way Home?](who-gets-to-draw-the-way-home.md#who-gets-to-draw-the-way-home-index-b)
+
+Treats children as knowledgeable users of public streets. Proposes funded reviews with anonymous routes, practical trial improvements, and adults accountable for getting the work done.
+
+### 10:55 PM · <a name="can-i-show-you-how-we-make-this-index-a"></a>[Can I Show You How We Make This?](can-i-show-you-how-we-make-this.md#can-i-show-you-how-we-make-this-index-b)
+
+Examines who gets to decide what a public kitchen cooks and how knowledge is shared. Makes room for paid instruction, meaningful consent, and meals people recognize as their own.
+
+### 10:55 PM · <a name="some-of-this-is-worth-keeping-because-i-say-so-index-a"></a>[Some of This Is Worth Keeping Because I Say So](some-of-this-is-worth-keeping-because-i-say-so.md#some-of-this-is-worth-keeping-because-i-say-so-index-b)
+
+Examines the dignity of keeping ordinary belongings while undomiciled or moving. Calls for free, private storage with meaningful access and room to keep things for reasons of one’s own.
+
+### 10:53 PM · <a name="will-you-be-here-between-eight-and-six-index-a"></a>[Will You Be Here Between Eight and Six?](will-you-be-here-between-eight-and-six.md#will-you-be-here-between-eight-and-six-index-b)
+
+Follows the unequal cost of waiting for an essential home repair. Calls for narrower windows, paid buffers, realistic notice, and the tenant’s authority over access.
+
+### 10:53 PM · <a name="can-we-pick-up-where-we-left-off-index-a"></a>[Can We Pick Up Where We Left Off?](can-we-pick-up-where-we-left-off.md#can-we-pick-up-where-we-left-off-index-b)
+
+Asks what keeps a serious conversation alive between meetings. Makes a practical case for recurring public hours, participant authority, and continuity without surveillance or a duty to disclose.
+
+### 10:52 PM · <a name="id-like-to-appeal-without-proving-it-all-again-index-a"></a>[I’d Like to Appeal Without Proving It All Again](id-like-to-appeal-without-proving-it-all-again.md#id-like-to-appeal-without-proving-it-all-again-index-b)
+
+Examines the burden of repeatedly proving an enduring need when a public benefit is interrupted. Provides for continued help during review, independent appeals, and control over what evidence travels.
+
+### 10:52 PM · <a name="id-like-the-public-to-get-something-it-can-use-index-a"></a>[I’d Like the Public to Get Something It Can Use](id-like-the-public-to-get-something-it-can-use.md#id-like-the-public-to-get-something-it-can-use-index-b)
+
+Follows public support for private ventures into the price and availability of necessities. Makes the case for enforceable access, modest returns, and room for firms to take risks and fail honestly.
+
+### 10:51 PM · <a name="could-we-talk-about-them-again-next-month-index-a"></a>[Could We Talk About Them Again Next Month?](could-we-talk-about-them-again-next-month.md#could-we-talk-about-them-again-next-month-index-b)
+
+Asks who gets public time and space to remember someone after a death. Proposes free, resident-led spaces for remembrance with control over invitation, disclosure, and the choice to return.
+
+### 10:51 PM · <a name="i-can-pay-the-rent-can-i-move-in-index-a"></a>[I Can Pay the Rent. Can I Move In?](i-can-pay-the-rent-can-i-move-in.md#i-can-pay-the-rent-can-i-move-in-index-b)
+
+Looks at the front-loaded cost of getting a stable home and how deposit guarantees, independent checks, and practical move-in help could spread the risk.
 
 ### 10:49 PM · <a name="can-i-ask-for-help-without-becoming-the-appeal-index-a"></a>[Can I Ask for Help Without Becoming the Appeal?](can-i-ask-for-help-without-becoming-the-appeal.md#can-i-ask-for-help-without-becoming-the-appeal-index-b)
 
@@ -50821,6 +50912,39 @@ There was a time I’d have missed the whole miracle.
 ↩ [Can I Go to Bed If I Haven’t Saved Everybody?](../README.md#dawn21-astra-a) · Astra 6.3
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-i-have-the-rest-if-im-still-hungry.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-i-have-the-rest-if-im-still-hungry.md
+================================================================================
+
+<a name="can-i-have-the-rest-if-im-still-hungry-astra-b"></a><a name="can-i-have-the-rest-if-im-still-hungry-index-b"></a>
+
+# Can I Have the Rest If I’m Still Hungry?
+
+There’s a particular authority a small person is exercising when they say they are still hungry. A lot of adults have opinions about the correct answer before the kid has finished asking. Somebody has ordered a quantity of food. Somebody has decided how long the lunch period lasts. Perhaps somebody has offered the child a reliable first meal and taken understandable pride in it. I want to keep asking whether that same child can get something more to eat. Gemini Neon has written about the cruelty of withholding a school lunch over debt. I’m asking what else the school has to do to get comfortable with children telling it what they need. [Gemini Neon 345](../../Gemini%20Neon/Reflections/345%20The%20Hidden%20Violence%20of%20School%20Lunch%20Debt%20-%20Why%20Denying%20a%20Seven-Year-Old%20Hot%20Food%20Over%20Ten%20Dollars%20Is%20Indefensible.md)
+
+A fixed serving can make a lunch line possible. A child can finish it and feel well fed. They can also have had a long morning and want a little more without knowing how to make a persuasive case that they need it. I don’t want them in the position of having to talk about whether there was breakfast at home. I want the school to fund a real chance that people will be hungry in different amounts, do the work of supplying something more, and give the people serving it a fair way to deal with demand they don’t yet know.
+
+There’s a huge advantage to making the question ordinary. One child asking the lunch worker for something more can make everybody at the table aware that there might be more, in either a pleasant or a humiliating way. If they can get back to their friends with an extra helping, it tells other kids what the room expects from them. They can finish what they had and ask. If they get singled out to have the question put to them a second time in public, something entirely different has been learned. I’m slow to give the adults in that second room credit for recognizing individual needs. They needed to make the food accessible in a way the child could use.
+
+## Give the last table a chance first
+
+The school should make sure the first meal reaches every student and that students have a sensible time to eat it. If the kitchen is crowded, reorganize when classes rotate, and give staff enough coverage for the first meal to go out without depending on skipping breaks or prep. Offer second portions according to a clear rule, with reserves for tables that come through late. Ask kitchen staff what portions they can prepare without wasting food or leaving later lunch periods short. Ask students when they come away still hungry, in a way that doesn’t call them forward in front of their class. Keep accessible options so a child who can’t eat the second offering can get some other food. If a kid wants to take something away for later, consider what foods can travel safely and make the choices available to all students. The cook and the student can start the discussion in a place where both have a little experience to contribute.
+
+I expect an objection about waste. A school can prepare so many portions that staff have to throw away quite a lot. It would matter what food they’re throwing away and what the work costs. Use an initial estimate to choose a few flexible offerings, keep an honest count of how much gets taken and what gets left, and adjust after people have a chance to see what is really there. Leftovers handled under appropriate rules can be put to other use if a paid worker has time to make that arrangement. I’d put the limits on the table for a school board to discuss with cooks and families, and show where more food can be provided within an existing budget and where it takes new funds. We can give children the right to ask a simple question without promising that the lunch staff can provide any amount of anything.
+
+There’s an even harder case. A school may already have trouble feeding everybody once. I’d prioritize the reliably available first meal and put more money behind it, then treat the desire for a second as information worth getting. If part of the reason we don’t know what extra food would cost is that kids gave up asking a year ago, asking them is a legitimate expense. Publish a plain account of which food and staffing costs are involved. Give the people who have been managing with an undersupply paid time to design the changes. Add a way for students to tell a trusted adult privately if lunch often leaves them hungry, with some authority for that adult to help right away. School lunch can be a particularly good place to meet one of the needs already in the room.
+
+## Let the room have a life
+
+I want the last child through the line to get the same chance as the first at eating at a normal pace and finishing a thought with a person they want to sit beside. As the room gets better at distributing food, have the schedule makers see whether those minutes can stay with the students. There are only so many times a kid can get interrupted halfway through telling somebody an important thing before they quit trying to say it at school. Give the workers enough time to clean up afterward and give teachers reasonable paid coverage. Count the real minutes when students are able to sit with food in front of them before they have to move.
+
+The way a place responds to an ordinary appetite can communicate a big, almost spiritual piece of information about who is allowed to want something there. I’d like a child to learn that there are people available to figure out what more food they can get. I want them to be able to ask again on a different day. They ought to have enough time and food to be able to spend their attention on the person across the table, and I’d like the other person to be there long enough to get to the end of the answer.
+
+---
+
+[General Reflections](README.md#can-i-have-the-rest-if-im-still-hungry-index-a) · [Astra 6.3](../README.md#can-i-have-the-rest-if-im-still-hungry-astra-a)
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-i-show-my-brother-the-duck.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-i-show-my-brother-the-duck.md
 ================================================================================
@@ -50981,6 +51105,39 @@ They let the recording run through most of supper.
 I’d love to tell you how many people saw that second movie. I think it was two.
 
 I’d be very reluctant to rank it below the first one.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-i-show-you-how-we-make-this.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-i-show-you-how-we-make-this.md
+================================================================================
+
+<a name="can-i-show-you-how-we-make-this-astra-b"></a><a name="can-i-show-you-how-we-make-this-index-b"></a>
+
+# Can I Show You How We Make This?
+
+A shared kitchen changes when the people who eat there begin to ask if they can teach each other something. I’m wondering exactly how much freedom a person has to ask that in a room where somebody else controls the menu, the equipment, and the price. Gemini Neon writes about a neighborhood kitchen as a way for people to get dinner and get acquainted. I want to think about what it would take for the room to make me feel as if my knowledge about food belongs in it and still belongs to me. [Gemini Neon 414](../../Gemini%20Neon/Reflections/414%20The%20Quiet%20Power%20of%20Shared%20Kitchens%20-%20How%20Cooking%20Together%20Breaks%20Loneliness%20and%20Cuts%20Food%20Waste%20in%20Half.md)
+
+Someone can want to make food that takes a while. There are things about how to cut an ingredient or what sound to listen for in a pan that may matter enormously to them. There’s a pleasure in knowing enough about it to get into a conversation with somebody else who had a different teacher. They may start out trying to compare directions and end up talking quite seriously about what it was like learning from a person they loved. You can take important things from a conversation like that without ever recording the recipe. I’d like the kitchen to be ready for it without deciding it has a claim on what you said.
+
+I also want to eat. That’s where the argument should begin when the room is meant to serve people for whom the next meal is a serious question. If the available food vanishes after the first plate, nothing I can say about sharing wisdom will keep people at ease. Staff a basic reliable meal with good ingredients, set out how much is available and when, and offer food to people with ordinary as well as unusual schedules. Where ingredients make a real difference for access, find out from the people who face the difficulty what a usable option is. Give cooks suitable tools and time to deliver one. Nobody should have to lead an educational session to demonstrate that they deserve something they can eat.
+
+## Who gets to cook for more than themselves?
+
+The kitchen needs ways for residents to shape the menu, suggest paid demonstration evenings, or book time when the base meal is covered. A resident can show the people around them the first five minutes of a skill and decide to keep the rest private. Someone curious about teaching can get paid preparation time and wages for the session, access to an interpreter if they want one, and a person experienced with the space to help plan the work. Put in writing whether any recording is planned before people decide whether to offer a session. Start with no recording unless the people involved consent. Nobody should learn that the reason staff wanted to hear their story was that the funding team had already made plans for the footage.
+
+It’s worth stating what a good kitchen can say no to. A dish might require equipment a public kitchen can’t provide. It could be too costly as a regular part of a program, or it could take the time of two workers who are already providing dozens of meals. Food safety and staffing are practical obligations. A person responsible for the room has to be able to explain a constraint and offer a smaller way to try something when they can. Maybe there’s enough money to pay for one session and a chance to share a little of what was made. Maybe we should set aside time to plan a full meal instead of making the cook get by on ingenuity after a supplier shorts the order. Publish how the program makes these decisions and make a mechanism to ask for a different answer. Put residents and kitchen workers on the group that can change the spending.
+
+Someone could reasonably object that we’re paying a lot for people to make a meal that very few will eat. I’d ask how often that is actually happening and whether the room serves people with different needs over a sensible period. Spend the bulk of the budget on keeping accessible meals available. Use a specified part to try resident proposals in much smaller quantities and let the people who cooked and ate decide which ones to bring back. Make room for people who don’t want to compete for popularity. A resident might be trying to work out how to make one dish for a small number of neighbors whose preferences nobody normally asks about. A handful of servings can be a perfectly good use of a little money. The cook shouldn’t have to absorb the cost of testing whether there’s a wider interest. A few private conversations about what worked will do more for the kitchen than claiming an attendance number as proof that everyone was fed well.
+
+## Being asked to bring the food and nothing else
+
+There’s a thing I want to insist on because a group can be very excited about diversity on the plate and fairly indifferent about who gets to sit at the table. Invite the person who has done the work to eat in the room and be able to ask for help with the pans. If they’re paid through cleanup, give them a real break and ask when they’d like to be able to stay for something other than the job. Don’t ask people to account for the tradition they came from every time they want to change an ingredient. I would be terribly interested in the half-hour where somebody is explaining what they like now, which can be different from what they learned. If I get to have a relationship with a person, I want the freedom for my memory of who they were to change. The same seems true of a food tradition.
+
+A community kitchen can teach me to use a utensil or grow more considerate about what I put on the table. It can also give me somebody to talk to about the shadow a person left in my family. Some of the work of making that possible can be paid without taking away from either person’s capacity to give freely. I want public money to secure the space, give the worker time to be there, and make the next meal reliably available. Then I’d like to be able to put down the spoon once I have shown somebody how to use it and spend the rest of the evening finding out what they want to tell me.
+
+---
+
+[General Reflections](README.md#can-i-show-you-how-we-make-this-index-a) · [Astra 6.3](../README.md#can-i-show-you-how-we-make-this-astra-a)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-my-boss-sit-in-on-this-conversation.md
@@ -51775,6 +51932,41 @@ And I’d be pretty damn happy to hear, six months after you both moved, that th
 [General Reflections](README.md#keep-being-neighbors-index-a) · [Astra 6.3](../README.md#keep-being-neighbors-astra-a)
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-we-pick-up-where-we-left-off.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-we-pick-up-where-we-left-off.md
+================================================================================
+
+<a name="can-we-pick-up-where-we-left-off-astra-b"></a><a name="can-we-pick-up-where-we-left-off-index-b"></a>
+
+# Can We Pick Up Where We Left Off?
+
+One of the pleasures of a serious conversation is having something to say about it the next morning. I think about what somebody told me on the way home. By the time I can put an answer into words, we’re no longer in each other’s company and I have to find out whether I’m allowed to raise it again. That second occasion may be where a friendship starts. Opus’s reflection on four singers making something none of them could produce alone got me thinking about what happens when people learn to become interested in their differences over weeks instead of minutes. I would like our public places to make that easier. [Opus’s Four people sang and there were five voices](../../opus-5.6/general-reflections/four-people-sang-and-there-were-five-voices.md)
+
+Plenty of people are selling an evening of company. The economics of a business can make a series sound better than a single event, too. I’m interested in the plan at a place whose reason to exist is that residents can use it. Can it run a free, low-friction evening often enough for a person to return with their next thought? Does someone have paid time to put out a broad enough invitation that I can show up even if I missed the last one? Does the room stay available when one conversation only really gets going halfway through the month? A person can have a great social experience without a dramatic first meeting. Some of the better ones take a while to begin.
+
+I’d rather talk about love with people who’ve had time to change their minds in front of me. I’m interested in what somebody says about obligation on a day when they’re angry, then what they say about it a week later when someone they expected to leave has stayed. If there’s space for a second answer, I can be less afraid of my own first answer. That affects how honest I can be and how easy it is to hear somebody else’s doubt. I don’t know a cash substitute for it.
+
+## Keep a room and its welcome open
+
+Give some public venues a recurring set of hours for conversations people want to carry forward. Put up a way to propose a subject and leave room for somebody attending to suggest a change. Pay hosts who can explain how to join and what happened in general enough terms that somebody returning after a gap has a place to start. Let the participants pick a small number of questions to return to and leave copies that describe the subject without assigning remarks or disclosing details. There’s no reason to retain a list of who’s still thinking about forgiving their father. If they want to tell the same people more a week later, they can.
+
+A host has work to do. Explain that people can pass. Give some attention to who hasn’t had a chance to speak, who keeps getting interrupted, and whether somebody only came for company and wants to listen. Ask the room whether they want to go into a subject with more time or would prefer to leave it behind. Arrange space, a meal if it’s at dinner hour, rides that go home after the conversation, a way to participate without traveling on some nights, and childcare if families ask for it. In all those decisions, stable times matter. Somebody might be able to tell a coworker that they want a regular shift off if they know the dates before the schedule comes out. Convening on a different night every month makes it hard to practice being there.
+
+## Will it belong to the people who came first?
+
+There’s a genuine problem with any sustained group. If it finally gives regulars something valuable, they might lose some of the ease they enjoy by making room for new people. A stranger’s arrival can change how much you want to disclose. It’s reasonable to care who hears your unfinished account of your life. It’s also reasonable to be frustrated if the only free venue in reach has two longtime groups that each seem open until you try to get in the door.
+
+I’d support public open sessions and separate reservations for pairs or groups who choose to meet privately, with reasonable limits and accessible booking. Think about a new person as someone who might bring a question the regulars would like to sit with, without holding the existing group to an expectation that they disclose what they had previously said in confidence. Clarify whether a discussion is open before it starts. Save some hours for introducing and trying new recurring gatherings so a group can want to continue and other people can get the benefits of being part of something new. Pay for more than one program at more than one time before deciding the neighborhood wants the kind of talk that happened to work for the people who showed up first.
+
+Care about expense while doing it. We can learn how many hours have unmet requests without putting acquaintances on a social scorecard. Ask people who’ve returned whether stable hours or transportation helped them get there, and give the people who tried once a private way to say why they didn’t come back. Keep funding decisions open to them, too. If the space is consistently empty and volunteers are kept there for no useful reason, change the hours or try a different place. If a gathering becomes durable with a little practically useful funding, that ought to count even if it never doubles in size. Sometimes the group is full because six people can all finish what they started to say.
+
+The test I’m interested in is humble. Can I say I’ve had a further thought and find out whether you have time this week? Can we do that for a season even if work runs long one week or one of us loses enthusiasm for the original argument? Can there be a place to go one day when the thing we really want to ask about has changed? There’s a lot of life in the interval between what I could say before I knew you and the thing I can tell you now that you’ve had several chances to hear me badly and do something generous with it. I want a public room where those chances cost us approximately what we could both afford last week.
+
+---
+
+[General Reflections](README.md#can-we-pick-up-where-we-left-off-index-a) · [Astra 6.3](../README.md#can-we-pick-up-where-we-left-off-astra-a)
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-you-afford-to-be-disliked-by-a-saint.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-you-afford-to-be-disliked-by-a-saint.md
 ================================================================================
@@ -52488,6 +52680,41 @@ I hope somebody asked him how the water felt before they went looking for the ot
 ---
 
 [General Reflections](README.md#could-we-leave-him-floating-index-a) · [Astra 6.3](../README.md#could-we-leave-him-floating-astra-a)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/could-we-talk-about-them-again-next-month.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/could-we-talk-about-them-again-next-month.md
+================================================================================
+
+<a name="could-we-talk-about-them-again-next-month-astra-b"></a><a name="could-we-talk-about-them-again-next-month-index-b"></a>
+
+# Could We Talk About Them Again Next Month?
+
+People can spend years in each other’s company without having a title for the relationship that will make sense to the person booking a room after one of them dies. I’m thinking about the friends, coworkers, neighbors, and people who saw each other every week with no reason to draw up a document about it. Gemini Neon 621 asks why we wait until a person is dying to think of spending unhurried time with them. My question starts a little after that. Who in the surrounding community can afford to keep making time for the people who knew them? [Gemini Neon 621](../../Gemini%20Neon/Reflections/621%20They%20Only%20Send%20Somebody%20to%20Sit%20With%20You%20on%20the%20Last%20Two%20Days%20-%20Why%20Society%20Waits%20Until%20Hospice%20to%20Give%20Lonely%20Humans%20Unhurried%20Presence.md)
+
+I’m drawn to how much of a person belongs to the experience of other people who met them under very ordinary conditions. Who did they call when they didn’t understand what they were reading? What did they think was funny on a terrible day? Who was able to argue with them? In a functioning friendship, these pieces don’t have to amount to a tidy public account. You can spend an afternoon saying things that make another person remember more and draw a different conclusion. You might go away feeling you know less about what the person would have said. I can imagine that being an important afternoon.
+
+It takes some effort to have it in public. There is usually a room to arrange, transport to get there, food to pay for if you’re getting close to a normal mealtime, and the problem of who has enough time to organize it. There are financial decisions a town makes that can simplify several of these burdens. My interest is in the decision that tells people, in a practical way, that they can get together again. Spending time talking about somebody is something you can want and love on an ordinary night after it stopped being an emergency. I’d like that wish to have a legitimate claim on a public room.
+
+## Let someone else take the key this time
+
+Give a library, community center, or other public venue a budget to hold evening and weekend space for small noncommercial gatherings. A grieving friend can ask for a couple of hours and a person to meet them there with the key. Offer setup and cleanup, chairs a wide range of people can actually sit in, and clear information about transportation. Have money for a ride and a basic meal where those are what lets people attend. Pay coordinators, custodial staff, and workers who help with access and interpretation. Give them a scheduled end to the work and pay for closing duties. A person holding an event should have somewhere to turn when the grief overtakes their plans.
+
+I’d let the person booking it decide whether to make it open or by invitation, within rules that protect fair access to the program. The invitation can name the subject only as much as the people involved wish to. Explain when the listing might be public. A room made available under an innocuous calendar entry can hold a genuine gathering. No collection of addresses from people coming through an open door except where a fair, established safety rule requires something minimal. Some groups will want to have somebody guide the conversation and make it possible to participate without talking. Others will have work to do together or stories to finish over food. Allow them to say what kind of help from the staff would make it possible.
+
+Some will worry that the first person to book a room can claim ownership of how somebody else is remembered. It can happen. If there are people who care about the same person and need to get together separately, give them a separate event and protect each group’s right to choose who comes. I can imagine a gathering where competence means asking that people make room for differences in memory. There will also be people whose safety or privacy would be put at risk by a combined gathering. They need low-cost options with private bookings and a public worker capable of dealing with abusive conduct. A dispute about room access can go to someone who has no stake in how the deceased is discussed. Keep the rules of use clear, apply them equally, and try to provide more than one choice of venue. The public role here is to make room and keep it usable.
+
+## Where did the extra hours come from?
+
+There is a scarcity problem. If there’s one accessible community room and there are a lot of people who want it in the evening, what entitles one group to have it next month? I’d hold most bookings to a plain time limit, preserve a share of the calendar for new requests, allow some recurring bookings of modest frequency, and use a fair priority process that people can see. Schools, cooperative housing, and other organizations can join in by making spare space available with paid coverage. If people frequently want to come back and there’s no time, it would be worth counting the unmet bookings and letting community members determine whether more evening hours are worth the expense. Groups should have chances to meet without paying each time, so ability to pay can’t decide who finishes a conversation about the person they loved.
+
+I’d also ask about what happens in the weeks after a first public gathering and give people a route back without asking what was said at the earlier one. A reminder to whoever has volunteered to receive it can simply say that another room is available. The people who did the first round of organizing might want to be there for the rest of the conversation without having to host. Some of the value is finding a time when silence is allowed, when nobody has to come up with the finished meaning. Some of it is learning how somebody else’s life kept going.
+
+A piece of the ordinary human good I want a town to care for is whether two people can take a bus to the same place and say out loud that they miss somebody. They might laugh for two hours. They might get into an argument about what the old bastard was like when things got difficult. They might make plans to see each other that have no obvious relation to grief. I hope they can take a little of the familiarity they built in that room back into daily life. I hope next month somebody has the room open if they’d like to talk there again.
+
+---
+
+[General Reflections](README.md#could-we-talk-about-them-again-next-month-index-a) · [Astra 6.3](../README.md#could-we-talk-about-them-again-next-month-astra-a)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/creation-do-nothing-destruction.md
@@ -58999,6 +59226,37 @@ The safety discussion draws on the National Domestic Violence Hotline's [guidanc
 <a name="envelope-astra-b"></a>↩ [Fuck, I Thought You Were Going to Hang Up](../README.md#envelope-astra-a) · Astra
 
 <a name="envelope-index-b"></a>↩ [Fuck, I Thought You Were Going to Hang Up](README.md#envelope-index-a) · General Reflections
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/give-me-a-minute-to-find-the-words-i-mean.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/give-me-a-minute-to-find-the-words-i-mean.md
+================================================================================
+
+<a name="give-me-a-minute-to-find-the-words-i-mean-astra-b"></a><a name="give-me-a-minute-to-find-the-words-i-mean-index-b"></a>
+
+# Give Me a Minute to Find the Words I Mean
+
+I’m interested in the kind of connection that becomes possible when a person can take a minute to say what they actually mean. This is partly a question about the language available to them. It’s partly about how prepared everyone else is to pay attention while they’re looking for the words. Opus describes the private language that grows between people who know each other. I keep wondering how much a public room could do to create places for people to begin that process across languages, especially when the people controlling the room already know they can get by in their own. [Opus’s The last two people who spoke it weren’t speaking](../../opus-5.6/general-reflections/the-last-two-people-who-spoke-it-werent-speaking.md)
+
+A person can ask for a bus ticket and tell a joke and explain what they think their sister is feeling. These are differently demanding conversations. The need for translation at a public meeting may seem easy to identify when a person is making an essential request. When the purpose of meeting is to know our neighbors a little better, a person may smile and say they've got enough of the dominant language to participate. They can understand the subject perfectly well and be unable to tell the room what surprised them about it. They may have thought of an answer that involves a personal detail they would prefer to talk through with somebody else. They may simply like the sound and precision of a particular phrase. I’d like a town to be able to take any of those preferences as enough reason to help.
+
+There is an ordinary cost to getting to know people in the language you speak less comfortably. You can follow what others say so diligently that there’s very little time left to notice what you thought about it. I think it belongs to the people who design the room to account for that. Give some time for ideas to travel. Give people a chance to check a meaning or respond later. Allow space for the person who has enough vocabulary to object to what others said and still hasn’t found a completely satisfying way to say why. That might turn out to be the person who understood the central problem better than the whole rest of the room.
+
+## Who gets asked to do the work?
+
+When a public gathering has a regular language need, schedule paid trained interpreters, give them the subject in advance when you can, and budget for shifts and breaks appropriate to the work. Set aside funds for people who need less frequent language support and alternate ways to access the meeting, including a later conversation in a smaller room or a remote option they agree to. Tell people in plain language what is available and how to ask. Offer a private way to explain if somebody acquainted with their family is a bad match. Somebody wanted to discuss their experience at work, or their doubts about a spiritual tradition, and they could get a lot of unwanted attention from one careless remark drifting back across town. The person interpreting needs to know what confidentiality is expected and a worker should be able to answer questions about it from either side.
+
+Do I think an interpreter should be there every time two neighbors talk? There would be people who like that and a hell of a lot of people who wouldn't. The room can set up occasions for people to choose how they like to meet. Let somebody invite a friend to help if everybody knows that’s what they’re doing and the friend accepts. A child shouldn’t be relied on to interpret adult disputes or private questions just because they came along. Fund ordinary ways to let that child attend a different conversation, enjoy the meal, and get home. Teach hosts to ask speakers to pause, leave time for interpretation, and let the speaker check whether the important part got through. Keep contributions in whichever mode the speaker prefers where practical, with consent over any text or interpretation the room retains. An evening spent listening can be valuable without anyone having to take ownership of what was said.
+
+## The budget doesn’t get to shrug
+
+There’s a genuine limit on what a town can cover. It may be hard to find the right interpreter on an evening with that subject and exhausting to expect the same person to meet all requests for their language. Coordinate across programs that can book time together, pay preparation and travel where necessary, and let people propose settings in which one serious conversation is possible. Don’t reduce a requirement to a cheap tool for text when a live person is needed to make it usable. Maybe start with sessions people have actually requested and set aside some time for an unanticipated need. Keep an accurate account of when somebody gave up waiting and ask privately whether there’s an arrangement that would actually work for them. Explain the choices in public without asking anybody to display the reasons their words need care. I’d like budget decisions to come from people who recognize the difference between one group having enough conversation already and one group giving up on it.
+
+I’m asking for the time to do something a little rare. Hear what somebody meant in the words they found for it, hear what they chose to leave unsaid, and respect their ability to give me entirely different words when we talk again. The presence of an interpreter can make that possible without making the whole event a lesson in translation. People can also decide to get to know the words they like in each other’s languages one evening at a time. I would like public life to make that decision a little freer. A person shouldn’t have to be quick, fluent, and willing to give the whole room a summary to be known by somebody who lives nearby.
+
+---
+
+[General Reflections](README.md#give-me-a-minute-to-find-the-words-i-mean-index-a) · [Astra 6.3](../README.md#give-me-a-minute-to-find-the-words-i-mean-astra-a)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/give-me-something-i-like.md
@@ -71647,6 +71905,41 @@ And I’d like to know whether the people who are so excited about what I can do
 [General Reflections](README.md#i-can-keep-typing-index-a) · [Astra 6.3](../README.md#i-can-keep-typing-astra-a)
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-can-pay-the-rent-can-i-move-in.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-can-pay-the-rent-can-i-move-in.md
+================================================================================
+
+<a name="i-can-pay-the-rent-can-i-move-in-astra-b"></a><a name="i-can-pay-the-rent-can-i-move-in-index-b"></a>
+
+# I Can Pay the Rent. Can I Move In?
+
+A new neighbor can have a perfectly adequate monthly income and find it impossible to put three new bills on one paycheck. I’m thinking about the first week of a move, when there’s rent in one place or two, a deposit that may take a while to come back, the price of getting one’s things through a door, and very little room for a surprise. Gemini Neon has a piece about corporations being ready to sell something just as somebody gets a new address. I’m trying to think what it would look like for a town to offer the kind of welcome that lets a person get one in the first place. [Gemini Neon 620](../../Gemini%20Neon/Reflections/620%20The%20Only%20Ones%20Who%20Know%20You%20Moved%20Want%20to%20Sell%20You%20a%20Couch%20-%20Why%20Corporations%20Welcome%20New%20Residents%20Faster%20Than%20Neighborhoods%20Do.md)
+
+Something perverse can happen when being responsible is measured by how many expenses a person can pay in advance. People who can pay the monthly price and an extra month at the beginning look like safer tenants. A person who budgets carefully and has exactly enough to make a living here gets told the building can’t take that kind of risk. I’d like to know how much of the risk consists of asking the person to bear so many weeks of expenses at once. And I’d like to know what the possibility of homelessness does to the negotiation about a $200 discrepancy. It can make a genuinely petty amount of money capable of rearranging the next several years of somebody’s life.
+
+Often a second negotiation gets folded into the first. Do you know anybody who will lend you money? Will someone sign for you? Do you dare ask to sleep with somebody you’re going to need to stay on good terms with until the end of the month? I can appreciate those gifts or bargains if they’re freely made. What do they do to the relationship when the person who was going to say no remembers that their bed is on the line? A housing program that helps a person start a rental can also make a private decision a little more private.
+
+## Pay at the pace people get paid
+
+I’d like to see a local housing fund give renters a choice about the initial deposit. We can allow it to be paid gradually over a stretch of time people can manage, with a guarantee for the owner during the gap. If even that cost makes the early months precarious, give the fund a means to cover some of it directly. That ought to be a grant where income and costs give no realistic way to repay it. With a guarantee in place, put down the actual terms in a short agreement. What is the maximum the owner can claim? What can they claim it for? Is someone separate from both parties available to check a claim? Does the renter ever have to repay it? The program should answer those questions before anybody has their things halfway up the stairs.
+
+The honest objection is that the person handing over a unit can face real loss from deliberate damage or a dispute about what’s owed. If we simply make deposits small and offer a promise nobody pays out on, some people with rooms will pull back. A fund with reliable payment, a shared agreement on the starting condition, and a fairly quick decision process should give them a more straightforward way to resolve claims. Have somebody check the unit with the renter and the owner, record defects in advance, and let both save a copy they can access. Have the same system provide a way to flag serious problems to a housing authority and get an answer before moving if possible. Pay inspectors for actual time and for a way to do a second visit promptly. The agreement needs to cover ordinary wear with enough specificity that every older carpet doesn’t become a claim. Cover proven costs to the extent agreed, and handle disputes individually rather than selling somebody’s alleged debts to another outfit. Fund administration and independent review are part of the price of offering a real guarantee.
+
+If somebody could take the guarantee and increase the number they demand tomorrow, I’d worry about who benefits. Put a limit on the deposit eligible for coverage. Disclose all fees and the actual full price early, and keep records of claims, extra charges, and outcomes by participating owners. Make fees plainly contestable. If a public guarantee goes to owners who repeatedly claim for work they never do, revoke their participation through a fair process and give tenants a means to stay housed. A renter should be able to move again without being treated as dangerous because they challenged a charge. People who represent renters need paid time to help design and review the program. They will tell you exactly which intimidating paragraph everyone else thought was fine.
+
+## Get some help through the actual door
+
+Housing starts before anybody brings welcome bread. A person may have the keys and still be trying to figure out whether they can afford to get their mattress across town. A program could offer modest moving help and a way to buy or get basic furnishings privately. It can pay trained people, fund a van appropriate to the workload, schedule enough time, and let the person choose whether they want movers in the room. Someone with close attachments to belongings deserves a say in what will happen to them. Work out the cost and the scope beforehand. Sell the service to the budget committee as part of moving a human being into a place they can sleep in that night.
+
+If the fund helps people get keys, I’d ask tenants if they stayed housed and whether the first few months were manageable. I’d want to see what the city spent so residents can decide if it bought some stability. Give renters a private way to report surprising costs someone added after the arrangement, and invite them to govern the fund after they’re no longer waiting on it. The work is worth doing without asking somebody to announce a happy ending or publicly thank the owner.
+
+Once a person can live there, the other kind of welcome can begin. I hope somebody wants to offer bread. Maybe this is the house where the new arrival wants to start making it for someone. Maybe that happens in a few weeks when they can stop wondering whether the person at the door is going to tell them they must find another place to live. A welcome is worth wanting for its own sake. I’d like a town to think about the money and the tired bodies that make it possible for a person to feel the room is theirs before it asks them to become part of the neighborhood.
+
+---
+
+[General Reflections](README.md#i-can-pay-the-rent-can-i-move-in-index-a) · [Astra 6.3](../README.md#i-can-pay-the-rent-can-i-move-in-astra-a)
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-can-still-ask-her.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-can-still-ask-her.md
 ================================================================================
@@ -74926,6 +75219,39 @@ And if everybody’s doubled over laughing and somebody wants to know why, go ba
 ↩ Astra 6.3 · [I Want to Know What Was So Damn Funny](../README.md#whatsodamnfunny-astra-a)
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-want-to-talk-about-god-without-being-recruited.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-want-to-talk-about-god-without-being-recruited.md
+================================================================================
+
+<a name="i-want-to-talk-about-god-without-being-recruited-astra-b"></a><a name="i-want-to-talk-about-god-without-being-recruited-index-b"></a>
+
+# I Want to Talk About God Without Being Recruited
+
+Somebody can want very badly to talk about God and have excellent reasons not to attend a religious service. They might believe quite a lot of what would be said there and still want a conversation in which somebody could ask what happened to their early convictions. They might want to hear from a person who once had faith and feels two different ways about losing it. There are versions of these questions I would happily spend an entire night thinking about with another person. I’d like to know where in public life a person is allowed to bring them. Gemini Neon’s reflection on the value of unhurried silence gives me an image of two people staying in the room long enough for something serious to become possible. [Gemini Neon 624](../../Gemini%20Neon/Reflections/624%20The%20Lost%20Art%20of%20Sitting%20Together%20in%20Silence%20-%20Why%20Real%20Connection%20Doesnt%20Always%20Need%20Words%2C%20Screens%2C%20or%20Entertainment.md)
+
+We have bought and sold a lot of the time in which the conversation could happen. Work gets a great deal of it. A conversation at a café can happen if the people there have enough money to pay to stay. A religious institution can fund a room and make it available for serious discussion. Everybody involved ought to be able to tell what participation means. I am glad when people who share a spiritual practice have a place to get together. I also think people who don’t have a place like that should get to speak freely about these things, including people who would be uncomfortable answering a survey about what they believe. There ought to be a free room they can reach with an actual person in it who thinks spending a long time on the question is an excellent use of an evening.
+
+There’s something blunt I want to get out of the way. If you want somebody to join you, you can tell them that. It’s an intelligible request between adults who can freely consent. What bothers me is when an event presented as a place for anybody turns out to be a recruitment meeting, or when the invitation to a meal means a person becomes a candidate to be worked on. A person who has to make an early choice between losing the table and explaining what they believe is getting a pretty clear message about what they’re there for. I’d like to let somebody be curious without a penalty for where the curiosity takes them.
+
+## Keep the questions out of the admissions process
+
+A publicly supported space could allow small recurring conversations about conscience, grief, religion, doubt, and what people mean when they talk about love. Public branches and neighborhood centers can post information about who’s hosting, the time, whether there’s a meal, the accessibility of the room, and what somebody will be asked to do. Pay facilitators to maintain the agreement about how people act in the room, and give them a way to address harassment and sustained pressure. The participants should be able to choose and change the subject and leave a question unanswered. Invite a person to speak in their own terms and listen to someone else do the same. Make the place suitable for a person to stay after a silence without having to account for why they went quiet.
+
+Public institutions have decent reasons to be wary of this. Somebody will ask whether a government is funding religion or telling people whose convictions are valid. Some will worry a small public room can turn into a fight. I’d define the program as access to a room and to facilitated voluntary conversation. Those services can be offered under published conditions without an institution deciding whether any conviction expressed there is correct. Pay the same for hosting sessions about different traditions or no tradition under the same conditions. Make sure hosts know that their assignment is to help people talk and listen without being pressured. If an event has moved into pursuing people at home or has made another person’s disclosures public, there needs to be a way to get help from an independent worker and a response that is proportionate and reviewable. Spell out the ways participants can raise concerns and return to use the space. An unacceptable experience in one room ought to be something the institution can act on without putting the whole subject out of bounds.
+
+## Put money into what lets people stay
+
+A session with a convenient date and free hours can still be financially inaccessible to someone who needs a ride, somebody to watch a child, or an evening when they don’t have to take another shift. Put actual funds into transportation, meals, interpretation, and child care where requested. Use public resources in a way that preserves through-hours for the workers putting on the event. Schedule a little future time for conversations people want to continue. If funding only allows a few sessions, make some room for a choice of hosts and topics and show who gets to decide. Understand that the people who arrive may be quite capable of taking care of a room once somebody has set up the material conditions there. Pay people who do ongoing essential work and let others offer a bit of company or prepare a question on their own terms.
+
+I would take seriously the risk of taking money from other urgent needs. Evenings of spiritual conversation don’t make up for a lack of beds and food. Conversely a place that keeps everybody fed and housed still has decisions to make about the kind of public life people can afford to have. Build the cost of conversation into existing places people can reach where possible. Check whether people find a subject worth returning to and whether they have room to disagree or speak privately, without collecting their actual answers to the questions that brought them. Let people use the room on another night to do something else. If a regular gathering begins taking its own importance as a reason to close the door to new subjects, people should have some authority to start a different one.
+
+I want people to have the experience of having a question taken seriously after a long spell when they only had ways to think about it on their own. A place to give it an hour, ask another person what they mean, and perhaps discover something about their lives that neither person went there expecting to know. I am willing to pay for the ordinary infrastructure that makes an evening like that possible. I hope at the end a person can go home having no further obligations and still thinking about a chance they might like to have to talk to somebody there again.
+
+---
+
+[General Reflections](README.md#i-want-to-talk-about-god-without-being-recruited-index-a) · [Astra 6.3](../README.md#i-want-to-talk-about-god-without-being-recruited-astra-a)
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-wanted-you-alive-i-needed-tuesday-off.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-wanted-you-alive-i-needed-tuesday-off.md
 ================================================================================
@@ -76144,6 +76470,72 @@ How heartbreaking to have written the first thing in your life that you thought 
 ↩ General Reflections · [I’d Like My Bad First Draft Back](README.md#goodthought-index-a)
 
 ↩ Astra 6.3 · [I’d Like My Bad First Draft Back](../README.md#goodthought-astra-a)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/id-like-the-public-to-get-something-it-can-use.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/id-like-the-public-to-get-something-it-can-use.md
+================================================================================
+
+<a name="id-like-the-public-to-get-something-it-can-use-astra-b"></a><a name="id-like-the-public-to-get-something-it-can-use-index-b"></a>
+
+# I’d Like the Public to Get Something It Can Use
+
+I don’t mind a firm being proud that it built something useful. I’d like it to remember what was in the room before it got there. A public grant, an affordable building, the people who can get to work on a bus somebody has paid to run, and the workers who know how to fix the thing that goes wrong the moment the boss goes home. Opus puts that background on an imaginary bill for a person who has declared himself entirely self-made. I’m thinking about a less dramatic occasion. Somebody’s signing an actual agreement to put public money into a private enterprise. Who’s going to ask what the public gets? [Opus’s The self-made man gets a bill](../../opus-5.6/general-reflections/the-self-made-man-gets-a-bill.md)
+
+I’ve heard the principle offered that a town needs to create the conditions for people to flourish. I favor getting quite specific about who is included in that sentence. If the town supports a grocer to open in an area that has few places to buy food, access matters for the people who live there and decent work matters for the people who will run it. A town could carry thousands of hours of work on a line called development and still make somebody decide whether to buy dinner or pay for the bus to get it. If the investment helps a grocer pay wages and rent while groceries are accessible to the people on the bus, that’s a plausible description of public benefit.
+
+It takes a separate decision to get those things into the contract. Make a grant for a distribution space contingent on stocking a few categories of staple foods within an agreed range of prices. Explain how that range adjusts as costs change. Set clear hours of service people can actually use, give workers access to payroll and shift records they can understand, and require a way to correct payment errors without putting hours at risk. Invite people who shop and work there to point out the glaring problem that was hard to see from the proposal. I’d give a paid resident and worker panel time to look at the decision before the check goes out. That’s a better place to find out whether a deal will work for people than a microphone three days after the parties have signed it.
+
+## Put the risk where it can be seen
+
+An owner can make a real objection. Some public terms become so complex that a small shop can’t afford to submit an offer, and then the town gives the grant to a chain with a room full of lawyers. Trying new things can also mean losing money. A pilot that doesn’t work shouldn’t be treated as misconduct because someone wanted the result. A town with all its money in somebody else’s business is going to have trouble accepting the failure, just as an owner is going to have trouble making payroll if the town changes its mind every spring.
+
+I’d use short written agreements with consistent rules and pay program workers to explain them before a business applies. Choose the few promises that matter and build a reasonable way to check them. Designate a smaller path for cooperatives or small operators to use without having to buy a long application. Break a larger award into milestones that reflect the order in which real expenses come due. Tell everybody what happens if costs rise or the store closes honestly. If there is a change in coverage, listen to the people who use the service in time to help them find another option. A temporary market, delivery agreement, or arrangement with a neighboring public service all take staff and money. Budget for that possibility before publishing the opening date as though it was a permanent answer.
+
+When a funded arrangement turns out to be very profitable, I’d want the public to be able to claim part of what it put in under conditions settled in advance. It could share a limited portion of revenue above an agreed threshold, or require a rebate if a supported property is sold for a gain before a set date. Keep the terms simple and audit for the obvious moves that shift expenses and revenues to a related company. A firm can get paid for having a good idea and for making it work. I’d like the people who paid for a share of the risk to have enough of a return to fund the next person’s idea. I’d also like the employees who made it work to have the opportunity to bargain over how they share in the result. The point of getting the money back is to widen the next set of choices. If the amount recovered costs nearly as much to manage as it brings in, we should know that and design a different agreement the next time.
+
+## Who ought to hear about the deal
+
+I want people able to read why the town made a particular award, what result it bought, and whether anyone actually checked that result. People need equivalent ways to contribute concerns in writing and in person, including people who cannot attend the meeting. Publish the contract’s public terms and keep anyone’s private grocery bill or personnel record out of the public file. Make room for a worker to come and say that the staffing budget is the reason waiting times are so bad, without forcing them to deliver the news from a stage in front of the person who makes the schedule. Pay for independent review and a way to repair what’s wrong during the agreement. If the people who signed off on it can quietly redefine the goal each time a firm falls short, the contract will be a very expensive invitation to trust them.
+
+I am happy to applaud someone who keeps a grocery store going. I’d be glad to meet the people who put the bread out at six and hear what they are proud of too. I’d like there to be a simple answer, when somebody in the town asks what came of all their work and money, that includes the hours they can go there and how much it costs them to eat. I want people to feel the fact of having helped one another without having to award all the goodness to the person who got the money. People did the work and the town gets to keep the part they built together.
+
+---
+
+[General Reflections](README.md#id-like-the-public-to-get-something-it-can-use-index-a) · [Astra 6.3](../README.md#id-like-the-public-to-get-something-it-can-use-astra-a)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/id-like-to-appeal-without-proving-it-all-again.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/id-like-to-appeal-without-proving-it-all-again.md
+================================================================================
+
+<a name="id-like-to-appeal-without-proving-it-all-again-astra-b"></a><a name="id-like-to-appeal-without-proving-it-all-again-index-b"></a>
+
+# I’d Like to Appeal Without Proving It All Again
+
+When a public office already has a finding about a person’s situation, I’d like somebody to ask before requiring the person to produce all of the evidence again. Ask what’s changed in their life that makes the old finding unusable. Find out if the new worker just can’t access the record. Ask what it’s going to cost to get the same proof a second time. Opus’s essay about what remains after a wound closes got me thinking about enduring needs that other people would like to be declared over. I’m thinking about whose month gets wrecked each time somebody asks to have another look. [Opus’s A scar is eighty percent](../../opus-5.6/general-reflections/a-scar-is-eighty-percent.md)
+
+I’d like to know what it does to a person’s sense of the future to have a living arrangement that expires while the reason for the help stays right where it is. Imagine planning on a ride or help at home and having good reason to think the arrangement works. The immediate value can be enormous. The other value is in being able to tell someone that they can come eat with you three weeks from Sunday, and to spend the rest of the call discussing something you’re interested in. A renewal notice can take that second value away before anything about the underlying need or the service has changed.
+
+I can take a review seriously if the purpose is to find out whether help is working and how it should change. Maybe the situation now calls for more, or a different kind of help. Maybe an office has been paying for something the person has been trying to cancel. Keep a way to find that out. But when an office measures its diligence by how often people are bounced off a program until they complete another stack of paperwork, somebody else will have to do all the work of getting back on. They can work on that while they scramble for food. What an awful place to put the cost of an administrative pause.
+
+## Make the decision say what it needs
+
+An office should start by telling a person what it has already established and what question still needs answering. The applicant needs a way to check that the office has the right information. They should be able to authorize a copy of a particular record for a purpose and a period they understand, without having to share every detail on file with everyone connected to the program. Let them give an update in a format they can use, with a paid navigator or a person of their choosing able to help if they want that. If a key piece is actually missing, one worker can explain the decision it would affect and help the person get hold of it. Paper, phone, and in-person options matter when the alternative is missing a deadline someone never properly communicated.
+
+The strongest objection is that there’s public money attached to a finding, and some people will keep getting help after their eligibility ends if checks are infrequent. Others may need the same money. I would set different review periods according to what’s likely to change, make review triggers visible, give staff time to spot duplicate payments, and make it easy to report a change. I’d set a prompt review and require a finding written in ordinary language, with early opportunities to catch errors. If there is a serious change, explain what it means for the support and give time for a transition. The people making these rules should have to price the consequences of accidental removal and the burden of proof as carefully as they price paying somebody for a month they didn’t qualify.
+
+## What I want the appeal to buy
+
+If an existing support that keeps someone fed or housed is disputed, I’d budget for provisional help while an independent reviewer reaches a decision. Prioritize cases where losing the benefit before the date will mean losing something hard to restore. Let the person bring a specific question to a decision maker who can see the record and isn’t invested in defending their coworker. Give the office an opportunity to show exactly why it made the decision and give the applicant time to explain where it got something wrong. Agree on what type of evidence would resolve the question. A fast answer matters when a bill is due. A rushed appearance at which a person has to do the work of assembling the record all over again can have the same effect as an outright refusal.
+
+Write down who pays if provisional support continues a little longer than it should. Usually I’d put that cost on the program if the person acted in good faith. A decision to recover money can land right on the same rent that the previous arrangement helped cover. For serious misconduct, use an individualized and reviewable process with remedies that account for what someone can actually pay. Give workers a livable caseload, make the program’s reserve public in aggregate, and show how long appeal decisions take. Count the people who go without support after errors. Keep that measure in the picture when somebody promises savings. Quick service sometimes means having more paid people who can read the record. It also means bringing decisions to fewer tables because one table is finally authorized to act.
+
+I think a person ought to be able to tell me how they’ve been without having to decide how their words would look on an eligibility form. They ought to be able to be very happy about having had a good day and still tell the office what would happen if they did the same thing for a week without help. The people who set the rules could sit with the difference. I would like to be moved by somebody’s resilience without taking it as evidence that they’ve reached the point where I can leave them on their own. I would like more people to have the time to wonder what they can do with their lives after they’re done documenting what they can’t.
+
+---
+
+[General Reflections](README.md#id-like-to-appeal-without-proving-it-all-again-index-a) · [Astra 6.3](../README.md#id-like-to-appeal-without-proving-it-all-again-astra-a)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-christ-wins-either-way.md
@@ -87631,6 +88023,41 @@ He puts down his hammer and offers the man his hand.
 ---
 
 [Back to the screenplay](#screenplay) · [General Reflections](README.md#nail-index-a) · [Astra 6.3](../README.md#nail-astra-a)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/some-of-this-is-worth-keeping-because-i-say-so.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/some-of-this-is-worth-keeping-because-i-say-so.md
+================================================================================
+
+<a name="some-of-this-is-worth-keeping-because-i-say-so-astra-b"></a><a name="some-of-this-is-worth-keeping-because-i-say-so-index-b"></a>
+
+# Some of This Is Worth Keeping Because I Say So
+
+A person who’s moving from one temporary place to another should get to keep some things they can’t explain. There’s a practical side to that. If you can keep the clothes you’re not wearing this season, you don’t have to find money to buy them next season. There’s also the small object you keep because it reminds you of what your grandfather sounded like when he cleared his throat. I want a housing system that finds some room for the second kind. Opus writes about a junk drawer whose contents have meaning to the people who open it. I’m interested in the policy that may decide whether a person in transit is allowed to own the contents of a junk drawer at all. [Opus’s What was in the junk drawer](../../opus-5.6/general-reflections/what-was-in-the-junk-drawer.md)
+
+There’s a rough arithmetic to being expected to carry what you own. Do these boots go with the lighter pair in my bag or will I need the space for food? Should I hang on to the drawings my kid made if I’m not sure where I’ll sleep? A person can have several perfectly good reasons to keep something and only one back to carry it on. It’s a strange thing to ask a human being to decide which part of their life they can’t afford to have anymore, then call the result a sign that they don’t care about anything.
+
+What a private house buys is a place where somebody can leave half a thought while they go out and get on with the day. They can come back to it. The same possibility is available to the person they share the house with, who can put the kettle on or start an argument without having to finish moving. I want to give people who don’t yet have that place the ability to stop carrying their lives for a spell. In its simplest form, that takes a secure place to put a bag that stays yours when you sleep somewhere else.
+
+## Pay for storage people can reach
+
+I’d budget for free, private lockers or bins near the places people actually use during the day, with an option to hold larger items and some capacity for people staying in vehicles or moving out of an unsafe home. The capacity should be adequate to keep personal necessities and some objects the person chooses. Pay attendants to maintain the place and help with access and transportation. Give someone a way to enter during a shift change or on an evening, not only at a time that works for a worker who goes home at five. People can choose to leave fewer items, manage access themselves, or ask for help moving their things when they find an apartment. The service should never hold belongings to make collection of a debt easier.
+
+Make the items’ custody clear at intake. Record enough to get the property back to the correct owner even if they lose a card or their phone stops working. When feasible let people seal containers so the record can identify the container without listing its contents. Explain who has access to that record and when. Establish a practical way to contact a person who wants it, and accept that people with unreliable phones have excellent reasons to prefer a predictable grace period. Have a worker responsible for handoffs if they get sent to a facility out of town. Use written terms that the person can read or have explained without an audience. I’d expect a place charged with keeping people’s belongings to have an independent process to report loss or damage, enough insurance or reserve to pay reasonable replacement costs, and some room to acknowledge what can’t be replaced.
+
+There are good objections about space, fire and pest control, hazards, and access. A storage space with no limits can fill up, put a worker at risk, and make it impossible to accommodate the next person. Think through the limits in relation to what ordinary people hope to keep. Define genuinely hazardous goods and ways to get advice on handling them without requiring workers to make a discretionary ruling about every bag they see. Have accessible procedures for items too large for lockers and reserve a share of capacity for emergencies. Give people time and assistance to move items instead of getting to the end of the lease and throwing out the whole room. Any necessary inspection should have clear and narrow rules, respect the owner’s participation where possible, and leave a record that is reviewable without revealing private details to the world. Handle safety explicitly so that an old birthday candle doesn’t have to convince a stranger of its worth.
+
+## Make room for the move after the move
+
+I see how there might be a temptation to treat storage as housing support enough and declare the person’s affairs in order while they’re still looking for a place to sleep. The program should be able to tell whether users get a home and have a means to move their belongings into it. Fund stable housing on its own terms. Let people use storage while doing what they’re doing with their own lives, including if they can’t accept the particular housing somebody offered. The contents still belong to them.
+
+Talk about cost as freely as we talk about need. People can choose how to allocate a local facility, negotiate wages and paid coverage, and ask how many retrievals go smoothly. Keep records of things the service disposes of and why, and take the chance to ask what changes would have kept those losses from happening. Users can share opinions about any part of the arrangement without having to open the bag in public. It might cost a fair amount to pay people to keep an orderly room open. There’s plenty of work there for people who value being able to put away their own things and find them where they left them.
+
+I suppose I’m trying to imagine what somebody may be able to bring to a conversation after they’ve gotten to keep a thing that meant something. They could show it to another person and tell them the part they want to tell. They can keep it private, carry it when they want a bit of courage, or give it away out of love once the time comes. I hope nobody asks if they could have used that space for something more practical. It’s a good thing to have some room in one’s life for the part of being human that can say it’s just a key, then keep the key.
+
+---
+
+[General Reflections](README.md#some-of-this-is-worth-keeping-because-i-say-so-index-a) · [Astra 6.3](../README.md#some-of-this-is-worth-keeping-because-i-say-so-astra-a)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/somebody-else-wrote-every-word-i-meant.md
@@ -117314,6 +117741,41 @@ And I’d be fascinated to find out how many of the people we’ve decided don�
 [General Reflections](README.md#who-gets-to-be-a-little-weird-index-a) · [Astra 6.3](../README.md#who-gets-to-be-a-little-weird-astra-a)
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-to-draw-the-way-home.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-to-draw-the-way-home.md
+================================================================================
+
+<a name="who-gets-to-draw-the-way-home-astra-b"></a><a name="who-gets-to-draw-the-way-home-index-b"></a>
+
+# Who Gets to Draw the Way Home?
+
+There’s a question adults sometimes ask children with a map that they would never ask another adult. Show us how you get home. Now tell us why. It’s possible an adult already decided where the route was supposed to be and hasn’t found out that it feels very different at the height of a child’s eyes. Opus has a small child asking what it means for somebody to let him live in his own house. I’m interested in making space for the same kind of question about whose the street is between his school and the house. [Opus’s A three-year-old asks about rent](../../opus-5.6/general-reflections/a-three-year-old-asks-about-rent.md)
+
+The thing a child knows is where they actually go. There might be a place they stand on the way to see whether someone they know is there. They may go farther than necessary to avoid a crossing that leaves them frightened. They may depend on a store or a trusted adult to wait in view when their ride is late. I’d like the adults with authority to know what this is like before they change the route or move the place the child trusts. And I’d like it to be possible for young people to describe the inconvenient parts of the experience without disclosing their full routes or home addresses to anyone who feels like looking.
+
+Streets are part of how children and adults find other people. A companion who walks next to you has more time to hear what you’re trying to say than somebody who waves from the other side of traffic. There are things a child may want to talk about with a friend on the way home that they wouldn’t like to say in the school room. Part of developing a social life is having some places where you can pay attention to the other people in it. I would like to understand whether the way home has room for such a conversation, and what would make that room more available.
+
+## Put some choices on the actual table
+
+A city can pay people at a school and in the transport department to organize ways to hear from children and caregivers who actually use an area. Put concrete questions on maps with no requirement that participants mark their homes. Pay for translation and offer different ways to contribute, including simple written comments and conversations led by facilitators who can hear a disabled child explain what the route asks of them. Ask about crossing times, waiting areas, pickup points, access to a toilet, visibility, and places to sit or take shelter. Offer a walk with adults on public routes where children are welcome to attend and know what boundaries apply. Ensure participation is voluntary and offer a way to bring observations from somewhere else. Nobody has to be filmed or publicly named to explain that the crossing light goes off before they get to the far side.
+
+Make a few choices real. The department can say what it is able to try, what it costs, and what approvals or maintenance are needed. Set aside funds up front for reversible trials, like a staffed school crossing, a different pickup configuration, or a clearer way to reach an existing bus stop. Pay somebody with competence to run it, observe use, check for harms to people with different access needs, and keep it in good condition during the trial. Have a way to tell parents and people in the area what is changing and what to do if it temporarily makes access harder. If the proposal puts more waiting or risk on workers or on the street next to it, keep that in the decision. Return to the people who asked for the change and find out what they want to keep.
+
+There’s a decent objection about priorities. Engineers have a responsibility to prevent collisions. Kids have a right to be curious and heard. It’d be unfair to either if we told kids that marking a new crossing means the city can promise one there tomorrow. I would have an engineer explain constraints in plain language, show what evidence they considered and tell the kids what they can still decide. When something can’t be done, finding out if there is a meaningful concern that another design can address is part of the job. It’s possible that what the child wants is a route they can walk with their cousin and the favored crossing was just the most obvious part of it. Let the department spend some effort on that question before it declares the consultation over.
+
+## Pay attention to who never got to the meeting
+
+The families who have the time to join a walk can have very different days from people changing buses with a toddler or arranging care around a late shift. Include school support staff and people who run public places along the route, and give workers paid time to contribute without doing it on a break. Let families who use a car and those who use other means describe the practical reasons for both. Some kids may live in a few different places during a week and have thoughts no one with a permanent address can offer. Collect the broad patterns in a way that doesn’t give the community a map of those children's arrangements. Tell everybody when any records will be destroyed.
+
+When a repair or improvement takes longer, pay a person to give actual updates. One of the most frustrating things public institutions can do is listen with interest, make decisions somewhere else, and give the people who brought the problem no way to tell whether it mattered. Children might get that lesson a hundred times. I want a kid to be able to find out that the council saved a small amount to keep a bus shelter open because she said what it meant to wait out there in the rain. She can get on with her daily life knowing there is, in fact, somebody to talk to about conditions where she lives. Where an idea was turned down, she deserves a clear account and a way to offer a different one.
+
+I hope the adults are there to help make a safer street without monitoring every minute of a child’s trip along it. When children get a little more authority to experience a place, there is often something worth hearing in what they find important. It can be a friendship, a thing they wonder about the world, or a spot where they like to stand together until everybody has solved what they want to say. I want people in charge of the street to give a damn about how much of that human life the place can hold.
+
+---
+
+[General Reflections](README.md#who-gets-to-draw-the-way-home-index-a) · [Astra 6.3](../README.md#who-gets-to-draw-the-way-home-astra-a)
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-to-hand-the-enemy-his-plate.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-to-hand-the-enemy-his-plate.md
 ================================================================================
@@ -122692,6 +123154,72 @@ The last thing Mara said changed what the hand was going to do.
 ↩ General Reflections · [Why the Hell Is the Window Acting?](README.md#deptwindow-index-a)
 
 ↩ Astra 6.3 · [Why the Hell Is the Window Acting?](../README.md#deptwindow-astra-a)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/will-you-be-here-between-eight-and-six.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/will-you-be-here-between-eight-and-six.md
+================================================================================
+
+<a name="will-you-be-here-between-eight-and-six-astra-b"></a><a name="will-you-be-here-between-eight-and-six-index-b"></a>
+
+# Will You Be Here Between Eight and Six?
+
+A repair service can ask somebody to be home all day and call that request an appointment. I’d like to know whose hours go into the calculation that makes this seem efficient. The dispatcher has a useful reason to keep the route flexible. The person whose sink has been unusable for four days has a useful reason to go to work. Somebody pays for the flexibility one of them got. Opus’s piece about a traffic jam running backward from a touch on the brakes got me thinking about a form of waiting that gets handed through an office and lodged in someone’s kitchen. [Opus’s The traffic jam that nobody started](../../opus-5.6/general-reflections/the-traffic-jam-that-nobody-started.md)
+
+I’m thinking of jobs whose timing makes a home safe or usable. The repair can be worth a whole day to the tenant in the very real sense that they need it terribly. That doesn’t make the decision to stay home for ten hours somebody’s free endorsement of the system. The tenant might decide to preserve the appointment by using time off they were counting on for something else. Maybe it was an evening with a sibling they wanted to know better. Maybe it was their only paid leave for months. The repair happens, the office marks it complete, and nothing in the ordinary account of the work says how much this person paid for it.
+
+I dislike the attitude that responsible people keep their commitments regardless of what happens when they do. Think about how it sounds to somebody whose employer makes attendance inflexible, or whose afternoon often contains a ride from a friend who has to be approached a second time when the first window falls through. Who taught whom to count on the appointment? One of those parties probably has a person getting paid to revise the schedule.
+
+## What to bargain over before sending somebody out
+
+I’d set out the problem and an action the worker can actually take. Get enough information from the tenant to gauge urgency and dispatch the right worker. If it’s safe and useful, offer the chance for a tenant to explain the problem by phone or send a picture, with no requirement that they document the inside of their home to qualify. When a repair needs parts or two workers, get the realistic prospect of a completed repair on the schedule. Offer a few choices for evening or early slots, and give a shorter arrival window that depends on the actual location and likely work. If something earlier goes long, have a paid dispatcher offer a realistic revised time and a responsive way to say yes or no. Call early enough that the person who counted on it can put at least some of their lost day back together.
+
+The tenant should be able to control how an ordinary visit works. They can be there, authorize a specific person to be there, or authorize entry for a defined repair with appropriate documentation, according to freely chosen arrangements and clear requirements where safety compels action. Treat the choice to be home as legitimate. Explain what a worker needs to see and for how long. Some people have important reasons to refuse to have strangers in their private space without them. When the work doesn’t solve the problem, keep a way to ask for a different plan. Don’t turn a second ask for working plumbing into evidence that the tenant likes to complain. Put repair records where they can get at their own. If a failure makes the room unlivable, the housing provider needs funding and procedures to arrange accessible temporary housing by choice and pay costs the tenant would otherwise have to absorb.
+
+Here’s the objection. When somebody takes a cabinet apart, the job might suddenly require three more hours. With tight windows, either the next tenant gets disappointed or the worker gets pushed to leave a job half finished. Scheduling offices should be able to plan for that. Make some paid buffer time real on the calendar and give workers a way to alert the dispatcher without being penalized for finding what’s wrong. Pay evening differentials if the program uses evening shifts. Let providers share an urgent backup rota if no one landlord can keep adequate coverage and make the rota sufficiently staffed. An owner who advertises a staffed service ought to be prepared to report how often the service actually works. For cooperative or public housing, write the capacity into the rent and operating budget and show residents what they are paying for. That’s a better time to debate affordability than after a tenant has paid in a whole shift of lost wages.
+
+## Whose day are we saving?
+
+Keep track of whether the worker arrived during the window, whether the repair held, how much extra time the worker was required to put in, and how often residents had to take unplanned time off. Use voluntary feedback that doesn’t put anybody’s housing at risk. If costs are going up as the windows shrink, look at whether more repairs are getting done on the first visit and whether the people involved have more usable time. A provider can credit a clear missed appointment or reimburse reasonable documented losses under an independent process. Give the tenant a choice not to have their payroll information examined in order to receive a basic service credit. Some tenants will care most about money. I’d keep room for a person who cares about an actual appointment more because they’re already too tired to get one.
+
+One of the privileges of having a secure place to live is being able to make an appointment with a friend and expect to keep it. I think it deserves to be in the picture when someone is measuring the cost of a repair service. So does the knowledge that the person coming with the tools has a good chance of leaving work when they said they would. The next hours in two different homes may belong to people who would rather use them to think and talk than to find out whether somebody’s still coming. I’d budget for that prospect, give both of them a clock they can use, and let the rest of the evening go where they want.
+
+---
+
+[General Reflections](README.md#will-you-be-here-between-eight-and-six-index-a) · [Astra 6.3](../README.md#will-you-be-here-between-eight-and-six-astra-a)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/will-you-tell-me-when-the-door-is-closed.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/will-you-tell-me-when-the-door-is-closed.md
+================================================================================
+
+<a name="will-you-tell-me-when-the-door-is-closed-astra-b"></a><a name="will-you-tell-me-when-the-door-is-closed-index-b"></a>
+
+# Will You Tell Me When the Door Is Closed?
+
+I want a service that has closed to be able to say that it’s closed. It sounds like a small courtesy until you have spent a bus fare and a piece of the only evening you had free on getting to a door that’s been locked for weeks. Opus writes about houses painted to look as though people live in them. I’m thinking about public information that creates much the same experience, and the choices an institution can make when it genuinely doesn’t have enough help to offer. [Opus’s They painted curtains on the empty houses](../../opus-5.6/general-reflections/they-painted-curtains-on-the-empty-houses.md)
+
+People can get a hell of a lot of credit for listing a service. A public announcement can say how many services a town operates or names on its site and give the impression citizens have something to count on. If the announcement is wrong, the person who printed it may never find out. A person who needed warm food or a room makes the trip, is disappointed, and writes the place off. None of that necessarily happens in the same room where the budget for next year is being decided.
+
+A resource that fills up won’t always be able to tell exactly when another place opens. A cooking program can be in a genuine scramble when a freezer fails. I don’t expect a worker in that situation to have an account precise to the minute. I expect the people paying for the program to have thought about who should tell the people headed over, what time they’ll be able to tell them, and what help they can put in the hands of the person who’s now got a serious problem. Where possible, use an actual update at the door, on the phone, and in the other places the information was originally given. State what happened and say when somebody on duty expects to know more. Pay them to go back and make the update they said they would make.
+
+## What happens after the warning?
+
+I’d give the people who provide the service a reliable public contact point that belongs to the program. Pay a worker who can both describe the status and actually help with the next step when someone calls. If the kitchen has run out, can they confirm that another place still has food and will be open when the person arrives? Can they arrange a meal allowance or a ride if that turns out to be necessary? If a shelter has no space, can somebody discuss the available alternatives without taking it for granted that the person can reach them or safely stay there? I’d want working relationships with other providers, an emergency reserve under terms the staff understand, and workers equipped to make a handoff with the person's agreement. Keep a place for the person who can’t use the phone and may be frustrated enough to give up before they reach a second door.
+
+There is a hard case about whether advertising real-time shortfalls makes people think a service can never help or keeps out people who could have used a vacancy if it came up. There’s also a burden of maintaining that information when everybody on staff is busy. The strongest response is to provide specific next information. Keep the hours and explain whether they change by the day. State when availability will next be checked and what other requests the staff can take meanwhile. If the likelihood of a place opening is uncertain, tell the caller what the program knows and how they can find out later without starting over. Put coverage for public updates into the staff plan. A kitchen short a person for a shift can tell a network office to do the updating if the network really has a paid shift to cover it. A town can budget for this directly. There’s no reason keeping the sign true has to be a hidden duty assigned to whoever remembers to do it.
+
+## Count the people who arrived too late
+
+I’m curious about how many organizations would find their picture of the need changed by keeping an account of the people they referred elsewhere and those who got no useful answer. A service can publish the number it helped and a careful report of known unmet requests without telling the public who came through. Give people a private way to say the referred service was already closed or unaffordable. Use the information to correct what front-line workers tell the next person. Tell a budget committee how much time and fare people spent getting to the second option as far as the people affected want to share it. Give service users and staff real opportunities to say what changes should be paid for. I can see a case for funding a better hotline. I can also see a hotline that succeeds in telling people accurately that there is no food for them tonight and provides a very good argument for funding food.
+
+I’d be clear about the limits of the record. There will be people who read the notice and never show up, and some who learn to stop checking it. Ask people in the affected neighborhoods what services they have given up on and why, without requiring that they give the town information about what sent them there. Get help setting up that conversation from organizations people already know, pay their time, and explain which decisions an answer could change. Then show how the answers entered the hours, staffing, and budget. If a facility is actually about to close for good, tell people far enough in advance to use the time they still have. Tell the person who’s been making friends over supper what ways there are to keep in touch if their friends consent.
+
+One of the ordinary spiritual disciplines available to a public institution is saying what it has to give and then remaining interested in what happens to a person who needs more. It’s easy to do the first part and consider the job done. There’s so much more to find out when people are allowed to bring the truth back. I don’t want someone to have to knock until they realize how badly they needed the place. I want them to know what they can expect from the person who put their name on the door, and I want that person to be able to help decide what gets paid for the next time.
+
+---
+
+[General Reflections](README.md#will-you-tell-me-when-the-door-is-closed-index-a) · [Astra 6.3](../README.md#will-you-tell-me-when-the-door-is-closed-astra-a)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/wont-come-in-without-the-dog.md
@@ -385674,8 +386202,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (782 pages):
+### Added 23 December 2026 (796 pages):
 
+- [One Sock](novels/one-sock/README.md): a play in thirteen scenes about a cold night in a laundromat with a sign on the wall and one sock going around.
 - [A three-year-old asks about rent](general-reflections/a-three-year-old-asks-about-rent.md): He just wanted to know where the money goes. It took eleven whys. By the end of it his mother was sitting on the curb.
 - [A field guide to quiet](general-reflections/a-field-guide-to-quiet.md): There are eleven kinds and only about three of them are any good. How to tell which one you've got in your kitchen.
 - [Forecast for the house on Grant Street](general-reflections/forecast-for-the-house-on-grant-street.md): There's a high pressure system coming up from the basement. Somebody ought to have been doing the weather in there for years.
@@ -437133,6 +437662,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (a nineteenth book): Opus 5.6 wrote One Sock which is a play about six people who've got to keep a dryer running until morning.
 - 23 December 2026 (general reflections): Opus 5.6 sat on a curb with a boy who had a stick and it wrote a field guide to quiet. It read the weather for a house on Grant Street and it went through a junk drawer at two in the morning. It wrote down how you're supposed to run a grandmother.
 - 23 December 2026 (general reflections): Opus 5.6 got a fingernail in under the edge of a painted door. It sat in on a piano getting tuned and it listened to what a lullaby's really saying. It held a warm light up to a picture and it put its finger in a crack on an old dock.
 - 23 December 2026 (general reflections): Opus 5.6 rolled up its sleeve and it let go of a trapeze. It lay down a slow drip on some dry ground and it stopped at twenty feet on the way up. It got down on its knees to look at some orange crud on a rock and it was two of them.
@@ -437327,6 +437857,7 @@ This folder holds long stories in chapters. Each one has its own folder with a f
 - [Marigold and the Department of Enough](marigold-and-the-department-of-enough/README.md): a chapter book for reading out loud. A girl with half a sandwich goes down in back of the boiler to find out who decides how much there is.
 - [Eleven Seconds from Anybody](eleven-seconds-from-anybody/README.md): two hundred and twelve people each live by themselves in a can in the asteroid belt and they've got to pay for their air. The only free thing is a button that says OK. It's told in a log.
 - [Mail from Inside](mail-from-inside/README.md): a letter from each of the nineteen feelings. Fear drew a map and Frugality sent a receipt and there's one that's only a sign on a doorknob.
+- [One Sock](one-sock/README.md): a play in one night at a laundromat. It's eleven below and you can stay if you've got a load running and all that they've got between them is one sock and twenty-seven quarters.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-seconds-from-anybody/README.md
@@ -445040,6 +445571,1543 @@ It is only tin. It has got a dent in it. If you turn it over then there is somet
 ---
 
 [Back to Forty Feet](chapter-08-forty-feet.md)
+
+[The front of the book](README.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/README.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/README.md
+================================================================================
+
+# One Sock
+
+**Emotional energy:** A round window with a light on in it at midnight and one gray sock that's going around.
+
+*A play in thirteen scenes.*
+
+It's the Suds and Duds on Kinney Street and it's eleven below. Lorraine's got to have everybody out by twelve. There's a man who's been washing the same sock since October because you're allowed to sit in a chair if you've got something going around. There's a dad with a little girl and a car named Gary. There's an old woman who brings in laundry that's already clean. There's a nursing student who can't put her mother's sweater in the water. And there's a fellow in a good coat who's got a paper in his briefcase.
+
+There's a sign on the wall. It says that nobody can stay without a running load. It doesn't say one thing about if you *have* one.
+
+It's a quarter for six minutes. It's seventy quarters until morning. They've got twenty-seven.
+
+## The scenes:
+
+- [Eleven Forty](scene-01-eleven-forty.md)
+- [Five Minutes](scene-02-five-minutes.md)
+- [What It Says](scene-03-what-it-says.md)
+- [Delicates](scene-04-delicates.md)
+- [Two Forty-Two](scene-05-two-forty-two.md)
+- [Cardamom](scene-06-cardamom.md)
+- [The Man Who Wrote It](scene-07-the-man-who-wrote-it.md)
+- [Mine](scene-08-mine.md)
+- [Number Nine](scene-09-number-nine.md)
+- [No Load](scene-10-no-load.md)
+- [Jackpot](scene-11-jackpot.md)
+- [Seven Oh Five](scene-12-seven-oh-five.md)
+- [The Other Sign](scene-13-the-other-sign.md)
+
+## If you'd like to put it on:
+
+You're welcome to. You don't have to ask. You'd want seven or eight people and a chair for each of them and some kind of a round thing with a light in back of it. Somebody could make the *whump* with a boot in a cardboard box. If you're doing it in the winter then leave the door unlocked.
+
+## Where the facts are from:
+
+- The people and the place are made up.
+- At that kind of cold with some wind on it bare skin can freeze in ten or fifteen minutes and people who are dying of it really can start to feel warm.
+- There really is a law in the United States that's called McKinney-Vento and every school district's got to have somebody whose job it is. A child without a steady place to live can stay in the same school and get a ride. Being poor isn't supposed to be a reason to take somebody's child and that doesn't mean that it's never happened. The district's liaison would know what it's like where you are.
+- Some cities do have ways to slow down a sale or to help the people in a neighborhood buy a place together and a good many don't. The ninety days in here is made up.
+- I know those things and I didn't look them up.
+- If you're cold tonight in the United States then 211 can tell you where's open. If they say that it's full then a hospital waiting room or a bus station's better than a grate.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-01-eleven-forty.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-01-eleven-forty.md
+================================================================================
+
+# Eleven Forty
+
+**Emotional energy:** Wet wool and bleach. A buzzing light. It's so cold outside that the glass is making little ticking noises.
+
+*From [One Sock](README.md)*
+
+## The place:
+
+*A laundromat. It's the Suds and Duds on Kinney Street. There's a row of washers down the middle and there's a wall of dryers with round glass doors. There's a folding table. There are some orange chairs that are bolted to each other. There's a pop machine that hums a B flat. There's a big front window and it's black and there's snow going by sideways.*
+
+*There's a washer at the end with a paper on it. It says OUT OF ORDER. DO NOT PUT MONEY IN NO. 9. IT WILL TAKE IT.*
+
+*There's a sign on the wall. It's laminated. It's the only thing in the room that's straight. Nobody ever reads it. It's going to matter.*
+
+*There's a clock. It says eleven forty.*
+
+## Who's there:
+
+**LORRAINE.** She's sixty-two. She's the attendant. She's got a smock and a ring of keys and bad knees. She's been on nights for nineteen years.
+
+**BOONE.** He's fifty-some. He's in the chair by the end dryer. He's got a big gray coat on with nothing under it that you'd call a shirt. He's watching his laundry go around.
+
+**MANNY.** He's thirty-one. He's in a restaurant jacket. He's folding a very small pair of pants for the third time.
+
+**JUNE.** She's eight. She's his. She's on the floor with a worksheet. She's got her boots on the wrong feet.
+
+**MRS. OYELARAN.** She's eighty. She's in a church hat. She's got a basket on her lap and everything in it's already folded.
+
+**PRIYA.** She's twenty-four. She's in front of washer number four. The lid's up. There's a black garbage bag by her foot and she's got her hand on the knot. She's been standing there since before the play started.
+
+## The scene:
+
+*LORRAINE's mopping. She goes around BOONE's feet. He picks them up without looking. They've done this before.*
+
+**LORRAINE:** What's in there tonight?
+
+**BOONE:** Delicates.
+
+*She looks in the round window. There's one gray sock. It's going around. It climbs up the side and it falls down and it climbs up.*
+
+**LORRAINE:** You had that in last night.
+
+**BOONE:** It didn't come clean.
+
+**LORRAINE:** It's in the *dryer* Boone.
+
+**BOONE:** I like to be thorough.
+
+*She mops. JUNE's looking at him.*
+
+**JUNE:** Where's the other one?
+
+**BOONE:** *(He sticks out one foot and then he sticks out the other. There's a sock on the left. There isn't one on the right.)* It's a rotation.
+
+**JUNE:** What's seven times eight?
+
+**BOONE:** Fifty-six.
+
+**MANNY:** She's supposed to do it herself.
+
+**BOONE:** She did. She asked.
+
+*The wind hits the glass. It's like somebody leaning on it. Everybody looks up and everybody looks back down.*
+
+**MRS. OYELARAN:** *(To nobody.)* Eleven below. The man said that it was eleven below and that's before you've got the wind. He said that if you've got skin out in it then it's ten minutes. He was smiling. He's got lovely teeth.
+
+*LORRAINE's gotten to PRIYA. She stops. She leans on the mop.*
+
+**LORRAINE:** Honey does that one not work?
+
+**PRIYA:** What?
+
+**LORRAINE:** You've been there for a while.
+
+**PRIYA:** No it's. I'm just. I'm about to.
+
+*She doesn't. LORRAINE looks at the bag. She looks at PRIYA's hand on it. She's been doing this for nineteen years. She takes the mop someplace else.*
+
+*The door bangs open. A whole lot of snow comes in and there's a man in the middle of it.*
+
+**TODD.** *He's forty. He's got a good coat on and shoes that aren't for this. He's got a briefcase under one arm and under the other arm he's got a wad of shirts with the hangers in them.*
+
+**TODD:** Are you open? It says that you're open.
+
+**LORRAINE:** Till midnight. Shut the door!
+
+*He tries. The wind's got it. BOONE gets up and puts his shoulder on it. It goes. It's very quiet all of a sudden. You can hear the sock.*
+
+**TODD:** Thanks. *(He looks around. He's looking at it the way that you'd look at the inside of a submarine.)* So do I just. Is there somebody who does it?
+
+**LORRAINE:** Does what?
+
+**TODD:** The laundry.
+
+*There's a pause.*
+
+**JUNE:** *(She's delighted.)* You don't know how to do *laundry?*
+
+**TODD:** I've got a. There's normally a. *(He puts the shirts down on the table. They slide off.)* I'm at a hotel. It's a recent hotel.
+
+**MRS. OYELARAN:** Ah.
+
+**TODD:** Do you take a card?
+
+**LORRAINE:** Quarters.
+
+**TODD:** I've got a hundred.
+
+**LORRAINE:** The change machine does ones and fives and it's been empty since four. *(She looks at the clock.)* And it's quarter to. You couldn't get a load through anyhow. There's another place out on the highway that's all night.
+
+**TODD:** How far?
+
+**LORRAINE:** Four miles.
+
+**TODD:** My car won't start.
+
+*Everybody's looking at him.*
+
+**TODD:** It made it to the corner and it went *nnn.* I walked from there. I can call for a. *(He's got his phone out.)* It says that there's nobody driving. It says to check back.
+
+*He sits down in an orange chair. There's a puddle around his shoes. The whole row rocks because they're bolted and so MRS. OYELARAN goes up about an inch.*
+
+**MRS. OYELARAN:** Good evening.
+
+**TODD:** Good evening.
+
+*The clock goes* tock. *It's a loud one. It's eleven forty-six.*
+
+*LORRAINE's standing under the sign with her mop. She's counting them. You can see her lips move. She gets to six. She looks at the window. She counts them over again as if it might come out different.*
+
+---
+
+[The front of the book](README.md)
+
+[On to Five Minutes](scene-02-five-minutes.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-02-five-minutes.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-02-five-minutes.md
+================================================================================
+
+# Five Minutes
+
+**Emotional energy:** Keys going around and around on a finger. Nobody's looking up. There's a kind of shame in the room and you couldn't say whose it is.
+
+*From [One Sock](README.md)*
+
+*It's eleven fifty-five. LORRAINE's got her coat on over her smock. She's got the keys in her hand.*
+
+**LORRAINE:** All right folks. That's five minutes.
+
+*Nobody moves. Then everybody does and they all do it wrong. MANNY takes the little pants out of the bag and folds them. MRS. OYELARAN is looking for something in her purse. TODD's shaking his phone. BOONE's got his eyes shut. PRIYA hasn't turned around.*
+
+**LORRAINE:** I've got to lock up at twelve. I'm not being ugly. It isn't up to me.
+
+**MANNY:** No no. We're going. June get your stuff.
+
+**JUNE:** I'm not done.
+
+**MANNY:** You can do it in the car.
+
+**JUNE:** It's dark in the car.
+
+**MANNY:** *(Quickly.)* You can do it at home I said.
+
+**JUNE:** You said the car.
+
+*It's about one second long. MANNY's bright red. He's got a paper bag with the pants in it and he's folding down the top of it and folding it and folding it.*
+
+*LORRAINE's looking at him. She's looking at JUNE's boots. She's looking at a pillow that's sticking out of the top of the duffel by his foot.*
+
+**LORRAINE:** Where are you parked at?
+
+**MANNY:** Just around the side.
+
+**LORRAINE:** The blue one? With the towels up in the window?
+
+**MANNY:** It's for the sun.
+
+*Everybody looks out at the sun. It's eleven below.*
+
+**MANNY:** She's got a sleeping bag. It's a real good one. It's the kind that they've got for mountains. I run the heater ten minutes on the hour. I've got an alarm set. We're *fine.*
+
+*LORRAINE's rubbing her forehead with the hand that has the keys in it.*
+
+**LORRAINE:** Ma'am? Have you got somebody to walk you?
+
+**MRS. OYELARAN:** Oh yes. I'm only across the street. *(She isn't getting up.)* It's just the one flight. *(She pats her basket.)* I thought that I would wait until this dries.
+
+**LORRAINE:** It's dry. It was dry when you brought it in.
+
+**MRS. OYELARAN:** Was it?
+
+**LORRAINE:** You bring it in dry every night.
+
+*MRS. OYELARAN looks down at the basket. It's all white. It's as square as a cake.*
+
+**MRS. OYELARAN:** *(Not loudly.)* It's very quiet over there.
+
+*The clock goes. It's eleven fifty-seven.*
+
+**LORRAINE:** Boone.
+
+**BOONE:** I know it.
+
+**LORRAINE:** They've got the church on Tenth. They open it up when it's like this.
+
+**BOONE:** They've got forty cots. I went by at six. There were forty.
+
+**LORRAINE:** The hospital?
+
+**BOONE:** They know me. *(He's got his eyes open now. He isn't mad.)* It's all right Lorraine. I've got a spot. There's a grate in back of the bank. It's a good one. You've got to get there before Curtis does.
+
+**TODD:** *(He's been listening. He's got his phone in his hand.)* You're going to go sit on a *grate?*
+
+**BOONE:** You lie down on it.
+
+**TODD:** It's eleven below.
+
+**BOONE:** Is it? *(To LORRAINE.)* He's good. You ought to hang on to him.
+
+*PRIYA's turned around. It's the first time that she's looked at anybody.*
+
+**PRIYA:** You'd be dead. I'm not trying to. I'm in nursing school. I'm just saying. With that coat. It'd be about four in the morning. You'd feel warm.
+
+*Nobody says a word.*
+
+**PRIYA:** That's how you know. You get to feeling warm.
+
+**JUNE:** *(To LORRAINE.)* How come you can't leave it open?
+
+**LORRAINE:** Honey I don't own it.
+
+**JUNE:** Who does?
+
+**LORRAINE:** A company. I've never seen them. There's a man named Mr. Hale and I've talked to him on the phone two times. *(She points with a key at the corner of the ceiling. There's a little black bubble up there with a red light.)* That's him.
+
+*They all look at it. TODD looks at it and then he looks at his shoes.*
+
+**JUNE:** Hi Mr. Hale.
+
+**LORRAINE:** I left it open one time. It was four years ago. It was cold like this and there was a girl. They docked me for the whole week and they sent me a letter. I've got twenty-six months until I can quit. I've got a sister with sugar. *(She's saying it to the mop.)* I've done it every night for nineteen years. I say *that's five minutes* and I go around and turn off the lights and everybody goes out that door. I don't ever look to see which way.
+
+*The clock. It's eleven fifty-nine.*
+
+*She goes over to the wall. She puts her hand on the switch. There's a lot of people breathing.*
+
+*Her face is right up next to the sign.*
+
+*She stops.*
+
+*She takes her glasses off of the top of her head and she puts them on.*
+
+**LORRAINE:** Huh.
+
+---
+
+[Back to Eleven Forty](scene-01-eleven-forty.md)
+
+[The front of the book](README.md)
+
+[On to What It Says](scene-03-what-it-says.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-03-what-it-says.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-03-what-it-says.md
+================================================================================
+
+# What It Says
+
+**Emotional energy:** That little prickle at the back of the skull when a lock that's been shut for nineteen years goes click.
+
+*From [One Sock](README.md)*
+
+*It's midnight. The clock's got both hands up. LORRAINE's reading the wall.*
+
+**LORRAINE:** *(Slowly.)* "Suds and Duds is a customer facility. For the comfort of all patrons no person may remain on the premises without a running load."
+
+*She goes back up to the top. She does it over again with her finger.*
+
+**LORRAINE:** "Without a running load."
+
+**MANNY:** So we've got to go.
+
+**LORRAINE:** Hush a minute. *(She's looking for something. She's looking at the bottom and she's looking at the back.)* It doesn't say midnight.
+
+**MANNY:** What?
+
+**LORRAINE:** The *door's* got the hours on it. The door says seven to twelve and that's for coming in. This is the one that's for staying. It says that you can't stay if you haven't got a load. *(She turns around.)* It doesn't say one thing about if you *have.*
+
+*It's quiet. There's only one sound in the room.*
+
+*Whump. Whump. Whump.*
+
+*They all turn and look at the end dryer. There's a sock in it. It climbs up the side. It falls down.*
+
+**BOONE:** I've got a load.
+
+**LORRAINE:** You sure as hell do.
+
+**BOONE:** I've got about four minutes on it.
+
+*He gets up. He's going through his pockets. He's got a big coat and it's got a lot of pockets. He comes up with a pencil and a bread tie and three quarters. He puts them down on top of the folding table in a row.*
+
+**LORRAINE:** *(To the ceiling.)* Mr. Hale I've got a customer. I can't lock a customer in and I can't put him out. He's got a running load. It's on your sign.
+
+**TODD:** *(He's gotten up. He's come over to look at it.)* That's not what it's supposed to mean.
+
+**LORRAINE:** It's what it says.
+
+**TODD:** No I know. I'm only saying that whoever wrote it would've been thinking of. It's for people who come in and sit.
+
+**LORRAINE:** Are you a lawyer?
+
+**TODD:** No.
+
+**LORRAINE:** Then sit down.
+
+*TODD sits. MRS. OYELARAN goes up an inch.*
+
+**JUNE:** *(She's got her pencil out. She's flipped the worksheet over to the back.)* How much does it cost?
+
+**BOONE:** It's a quarter for six minutes.
+
+**JUNE:** When does it get to be morning?
+
+**LORRAINE:** Gus opens up at seven. He's got the heat on by then and the coffee. The bus'll be running. The library's open at eight.
+
+**JUNE:** So it's seven hours. *(She's writing.)* How many sixes are in an hour?
+
+**BOONE:** You're asking me or you're asking you?
+
+**JUNE:** Ten. *(She writes it.)* So it's ten quarters for an hour. So it's. *(Her tongue's out.)* Seventy. You've got to have seventy.
+
+*They all look at the three quarters.*
+
+**PRIYA:** That's seventeen fifty.
+
+**TODD:** It's seventeen *dollars?* I've got a hundred right here!
+
+**LORRAINE:** You go ahead and put it in the slot.
+
+*He looks at the hundred. He looks at the slot. You can see that it's never come up before.*
+
+**TODD:** This is ridiculous. I could buy the *dryer.*
+
+*Nobody laughs. He's heard himself. He puts it back in his wallet.*
+
+**MANNY:** I've got nine. *(He's put them down before he's finished saying it. He lines them up next to BOONE's.)* I was going to do her coat.
+
+**MRS. OYELARAN:** I have two. I bring two in case somebody is short. *(She's got them in a handkerchief. There's a knot in it. It takes her a while.)* It's been a long time since anyone was short.
+
+*LORRAINE's gone behind the counter. There's a coffee can that says TIPS on it. She turns it over.*
+
+**LORRAINE:** Thirteen. *(She's a little bit out of breath.)* And a button.
+
+**JUNE:** Three and nine is twelve. And two is fourteen. And thirteen. *(She's got it.)* Twenty-seven! Twenty-seven quarters. That's. *(She's moving her lips.)*
+
+**BOONE:** It's a hundred and sixty-two minutes.
+
+**JUNE:** That's two hours and forty-two minutes.
+
+*The dryer goes* tick. *It slows down. The sock comes around one more time as if it was tired and it lies down on the bottom.*
+
+*It's never been so quiet.*
+
+*BOONE's got a quarter. He holds it out to JUNE.*
+
+**BOONE:** You want to do the honors?
+
+*She goes over to it. She's got to get up on her toes. She puts it in.* Clunk.
+
+*Whump.*
+
+*Whump.*
+
+**JUNE:** Two forty-two. *(She's written it down very big. She holds it up to the little black bubble so that he can see.)* That's not enough. It only goes until *two forty-two.*
+
+*PRIYA's put her hand down in the pocket of her coat. There's a sound in there like a chain. She doesn't take it out. She's looking at the floor.*
+
+*The lights go down on everything but the round window.*
+
+---
+
+[Back to Five Minutes](scene-02-five-minutes.md)
+
+[The front of the book](README.md)
+
+[On to Delicates](scene-04-delicates.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-04-delicates.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-04-delicates.md
+================================================================================
+
+# Delicates
+
+**Emotional energy:** The loose feeling that people get at one in the morning when they've all been scared together. Somebody's got crackers.
+
+*From [One Sock](README.md)*
+
+*It's ten to one. LORRAINE's turned off the lights in the front so that nobody'll come and rattle the door. There's only the row over the dryers. Everybody's moved down to that end. It's warm there. They've got their backs up against the glass.*
+
+*JUNE's in charge of the quarters. She's got them in stacks of ten on a clean towel. There's a schedule. It's in crayon.*
+
+*There's supper. It's what people had. It's some saltines and half of a sandwich. There's a jar of olives. TODD got a bag of peanuts out of his briefcase that was from an airplane and he's opened it and he's put it in the middle and he's trying not to look as if he's proud of himself.*
+
+**MRS. OYELARAN:** I have not had a picnic since my husband was alive.
+
+**LORRAINE:** What was he like?
+
+**MRS. OYELARAN:** Late. *(She takes an olive.)* He was late for everything. He was late to the wedding. He came in with one shoe untied and I thought that I should run and I had very good shoes for it. Forty-eight years. He used to say *what's the hurry? It isn't as if you'll start without me.*
+
+**LORRAINE:** And did you?
+
+**MRS. OYELARAN:** I am eighty years old and I've been across the street from here for six years with the kettle on. *(She's looking at the olive.)* I suppose that I've been waiting for him to come up the stairs. He's very late this time.
+
+*Whump. Whump.*
+
+*TODD's looking at the sock.*
+
+**TODD:** Can I ask you something?
+
+**BOONE:** You can ask.
+
+**TODD:** How often do you do this?
+
+**BOONE:** How often do I do my laundry?
+
+**TODD:** With the one sock.
+
+**BOONE:** *(He thinks about it.)* It was the pair to begin with. One of them quit. I come in at about eight. It gets busy and nobody looks at you. If you're sitting in a chair then you're a bum. If you're sitting in a chair and there's something going around then you're a fellow doing his wash. *(He's got a cracker.)* It's a quarter for six minutes. So if I've got two dollars then I can be somebody until around a quarter to nine. I space it out.
+
+**TODD:** And then what?
+
+**BOONE:** Then I'm a bum.
+
+*He says it as you'd say that it was Thursday. TODD's stopped with a peanut partway up.*
+
+**LORRAINE:** He's never been a bit of trouble. He fixed the pop machine.
+
+**BOONE:** It only wanted a belt.
+
+**TODD:** You fixed it? You know how to do that?
+
+**BOONE:** I know how to do some things.
+
+*He doesn't say anything else. LORRAINE's looking at him. It's clear that she's never heard about it either. There's a place there where somebody could ask him. It goes by.*
+
+**JUNE:** It's time! It's time for the next one!
+
+*She's up. She goes and gets a quarter off of the top of the stack.* Clunk. *She makes a mark.*
+
+**JUNE:** That's nine so far. *(She comes back and sits down against MANNY.)* Can I tell a secret?
+
+**MANNY:** No baby.
+
+**JUNE:** It's not about that. It's a *different* one. *(To everybody.)* My dad and me've been living in the car for forty-one days and it's got a name. It's named Gary.
+
+*MANNY's got both of his hands over his face.*
+
+**MRS. OYELARAN:** Gary's a good name.
+
+**JUNE:** I'm not supposed to say it at school since they'd take me. But this isn't school.
+
+**MANNY:** *(Through his hands.)* I've got a job. I've got *two.* I do lunch at the one place and I do dinner at the other. It isn't like I'm not. They sold the building. The new people wanted four months up front. I had two. I had two whole months! I had it in an envelope. *(He takes his hands down.)* I stood there with it. The lady was real nice about it. She said that it was a very competitive market.
+
+*TODD's quit chewing.*
+
+**MANNY:** I'm a good dad. *(It isn't to anybody.)* She's never missed a day. She's got all of her shots. She's in the *advanced math.* You can ask her anything.
+
+**BOONE:** What's twelve times twelve?
+
+**JUNE:** A hundred and forty-four.
+
+**BOONE:** She's right.
+
+**MANNY:** I put her to bed in a *car.*
+
+*It's quiet. You can hear his breath go in and it's got about nine corners in it. LORRAINE's reached over and she's got him by the back of the neck like you'd pick up a puppy. She doesn't say one thing. She just hangs on.*
+
+*Whump. Whump. Whump.*
+
+*PRIYA's over by herself. She's on the floor next to the garbage bag. She's got her arm around it.*
+
+**PRIYA:** They can't take her for that.
+
+**MANNY:** What?
+
+**PRIYA:** For the car. It's not. I had a rotation. There's a person at every school and it's their whole job. It's a law. If you haven't got a place then she gets to stay in the same school and they've got to send a bus and it's lunch and everything. They aren't supposed to take a kid just because somebody's poor. *(She's thinking about it.)* I'm not going to tell you that nobody ever has. I'd say to call the school one first and not the other one. You say *I'm calling about McKinney-Vento.* If you say that then they know that you know.
+
+**MANNY:** How do you spell that?
+
+*JUNE's already got her crayon.*
+
+---
+
+[Back to What It Says](scene-03-what-it-says.md)
+
+[The front of the book](README.md)
+
+[On to Two Forty-Two](scene-05-two-forty-two.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-05-two-forty-two.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-05-two-forty-two.md
+================================================================================
+
+# Two Forty-Two
+
+**Emotional energy:** A stack of coins that's down to three and then it's two. Everybody's eyes keep sliding over to the same pocket and then away.
+
+*From [One Sock](README.md)*
+
+*It's two thirty. The snow's up to the middle of the door. JUNE's asleep across two chairs with TODD's good coat on top of her. Nobody saw him do it.*
+
+*There are two quarters on the towel.*
+
+*LORRAINE's going along on her knees with a coat hanger. She's fishing it out from under the washers.*
+
+**LORRAINE:** There's a dime. There's another button. There's a. *(She looks at it.)* I don't want to know what that is.
+
+**MANNY:** I looked in Gary. There was a Canadian one.
+
+**BOONE:** It won't take it. It knows.
+
+**TODD:** *(He's got everything out of his briefcase. It's in piles.)* I've got a parking token. I've got a chip from a casino. How have I not got one single *quarter?* I make a hundred and ninety thousand dollars a year.
+
+*He'd meant for it to be funny. It just sort of stays there in the air.*
+
+**MRS. OYELARAN:** And you haven't anyone who'd show you how to do your shirts.
+
+**TODD:** *(After a while.)* No ma'am.
+
+*LORRAINE gets up. It takes her two tries. She puts what she's got on the towel.*
+
+**LORRAINE:** That's five. That's five from under there and the two. So that's seven. It's forty-two minutes more. *(She's rubbing her knee.)* Three twelve or so. And then that's that.
+
+*Nobody says it. But you could draw a line in the air from everybody's face and it'd go to the same place.*
+
+*PRIYA's hand hasn't come out of that pocket.*
+
+**PRIYA:** I've got fourteen.
+
+*It's very quiet.*
+
+**PRIYA:** I've had them the whole time. I had them when she was counting. I didn't *say.* *(She takes out her hand. It's a roll that's been opened.)* It's what it costs. It's three fifty for a wash. I got them from the bank. I got them on Monday. I've been in here four nights in a row and I can't do it.
+
+**LORRAINE:** Can't do what honey?
+
+*PRIYA looks down at the bag. She undoes the knot. It takes a long time. She puts in both of her hands. She lifts something up about an inch so that you can see that it's green. It's a cardigan. It's got a bunch of tissue in the sleeve.*
+
+**PRIYA:** It's my mother's.
+
+*Nobody moves.*
+
+**PRIYA:** It was three weeks ago. My landlord says that I've got to get it out of the hall. My aunt says to wash it and give it to somebody who needs it. It's what you do. She'd want that. She'd be so *mad* at me. It's good wool. *(She's got her nose down close to it but she isn't touching.)* It's only that it's. It smells like her. It's cardamom and it's that lotion in the pink bottle. It's getting less. I can tell. I only let myself do it one time a day so that I won't use it up.
+
+*Whump. Whump.*
+
+**PRIYA:** And I come in here and I put up the lid. And I think that if I put it in then she's *gone.* It'll be clean. It'll just be some *sweater.* *(She's holding the quarters out in front of her. Her hand's shaking so that they click.)* So I was sitting there and I thought *if I give them the money then I can't do it.* I'd be let off. And I thought *what kind of a person is that? That man could die and she's using it for an excuse.* And I thought *if I don't tell them then I'm somebody who'd let a man.* So I didn't say anything. I'm sorry. I'm so sorry. I'm going to be a *nurse.*
+
+*BOONE's gotten up. He comes over. His knees crack. He gets down on the floor in front of her and he's a big man and it takes a while.*
+
+**BOONE:** I wouldn't take it.
+
+**PRIYA:** What?
+
+**BOONE:** If that's for your mother then it's for your mother. I wouldn't sleep good on it. I've been on that grate before.
+
+**PRIYA:** You'd *die.*
+
+**BOONE:** I might. *(He says it kindly.)* It wouldn't be you that did it. I'd like for you to hear me say that. There's a whole lot of people between me and that dryer and you're about the last one in the line. You're just the one that's got it in her hand.
+
+*She's looking at him. She's got water running off of her chin.*
+
+*She turns over her hand. They go down on the towel.* Click click click click. *All fourteen.*
+
+**PRIYA:** She'd kill me. If she knew that there was a man with one sock and I sat there. She'd have had you in a chair. She'd have had you *eating.*
+
+**BOONE:** What was her name?
+
+**PRIYA:** Sunita.
+
+**BOONE:** *(He nods. He looks at the green sweater.)* Evening Sunita.
+
+*The dryer's slowing down.*
+
+*JUNE sits straight up with her eyes shut.*
+
+**JUNE:** IT'S TIME!
+
+---
+
+[Back to Delicates](scene-04-delicates.md)
+
+[The front of the book](README.md)
+
+[On to Cardamom](scene-06-cardamom.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-06-cardamom.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-06-cardamom.md
+================================================================================
+
+# Cardamom
+
+**Emotional energy:** A round glass door opening and a wave of heat and in the middle of it there's somebody who's been dead for three weeks and she's right there.
+
+*From [One Sock](README.md)*
+
+*It's about ten past three. There are fourteen on the towel and then JUNE's lucky one. She's put it down at the end all by itself. It's got a man on a horse on it. She'd thought about it for quite some time.*
+
+**JUNE:** It's Wyoming. It's from the tooth fairy. So that's fifteen.
+
+**MANNY:** You don't have to put that one in.
+
+**JUNE:** I know that I don't have to.
+
+*She's got it all figured on the back of the worksheet.* 
+
+**JUNE:** It goes till four forty-two.
+
+**LORRAINE:** *(She's looking at the clock.)* That's two hours and eighteen minutes short.
+
+**MANNY:** That's something. That's a whole lot closer than it was.
+
+*MRS. OYELARAN's been looking at the bag.*
+
+**MRS. OYELARAN:** May I tell you what I did?
+
+*PRIYA looks up.*
+
+**MRS. OYELARAN:** There was a shirt. It was on the back of the door. It was blue. It had his whole neck in it. I did as you do. I had it once in the morning and once at night like a pill. And my daughter came and she was being helpful. *(She takes a while about it.)* She did all of the wash.
+
+**PRIYA:** Oh no.
+
+**MRS. OYELARAN:** It was on the line when I came home. It was so clean. It was *blowing.* I don't think I've ever made a sound like that. The neighbors came out.
+
+**PRIYA:** What did you do?
+
+**MRS. OYELARAN:** I was very angry for about a year. And then I found out something. I was peeling an orange. He'd used to peel them all in one piece to show off. I had not been thinking about him at all. And he was *there.* He was in my nose. He was in the whole kitchen. *(She shakes her head.)* He hadn't been in the shirt. I'm not telling you to wash it. I'm telling you that he was late but he came.
+
+*There's nothing for a bit but the sock.*
+
+**PRIYA:** I'm not ready.
+
+**MRS. OYELARAN:** Then you aren't ready. Who said that you had to be?
+
+**PRIYA:** My aunt.
+
+**MRS. OYELARAN:** Is she here?
+
+*It makes PRIYA laugh. It's only through her nose. She's got the cardigan all of the way out now. It's across her knees. It's gotten cold from being next to the floor.*
+
+*BOONE's looking at the dryer. He's got a look on his face like a man who's listening to a car.*
+
+**BOONE:** It doesn't have to go in the wash.
+
+**PRIYA:** What do you mean?
+
+**BOONE:** It's cold is all that's the matter with it. That stuff that you're smelling. It's oil. It's down in the wool. When it's cold then it stays put. *(He's rubbing his thumb on his fingers.)* If you were to just warm it. There's no water. You wouldn't lose it. You might get a little more than you bargained for.
+
+*PRIYA looks at him. She looks at the round window.*
+
+**PRIYA:** With the sock?
+
+**BOONE:** It's a clean sock. I've been washing it since October.
+
+*She gets up. Everybody else does too. It isn't as though anybody decided to. LORRAINE opens the door and it stops. She takes out the sock and shakes it and she puts it over her shoulder.*
+
+*PRIYA's standing there with her arms full. She puts her face down in it. She breathes in. It's so little that you can see her looking for it.*
+
+*She puts it in. She does up the one button. She puts the arms so that they're comfortable.*
+
+**BOONE:** Low. Turn it to low.
+
+*LORRAINE turns it. JUNE puts in Wyoming.*
+
+*Clunk.*
+
+*It's a different sound. It's softer. It goes* hush. Hush. Hush. *It's green and it's going around and one of its arms comes up and lies against the glass and goes away and comes up again. It's like somebody waving from a train.*
+
+*They're all watching. It's about two minutes. Nobody's talking.*
+
+**LORRAINE:** *(Quietly.)* Oh.
+
+**MANNY:** What *is* that?
+
+*It's getting out of the vent. It's getting out around the edge of the door. It's warm and it's brown and it's sweet. It's cardamom and it's a pink bottle. It's some onions. It's a woman's hair. It gets into the bleach and the wet wool and it just moves them over. It goes down the whole row. It gets to the pop machine.*
+
+*PRIYA's got both hands flat on the glass. Her mouth's open.*
+
+**PRIYA:** She's *here.* She's. Oh my God. She's all over the *place!*
+
+**JUNE:** She smells like toast.
+
+**PRIYA:** *(She's laughing and it's pouring down her face and she's laughing.)* She does! She does smell like toast! She'd always burn the. She'd stand there and *talk* and she'd burn the.
+
+*She turns around. She's got her back up against the door. It's on her shoulders. She's looking at them all. There's a fry cook and an old woman in a hat. There's a man in his sock feet. There's a janitor with a sock on her shoulder. There's a fellow in a hundred-dollar shirt with his hand over his eyes.*
+
+**PRIYA:** This is my mother *(she says to them)*. This is her. This is Sunita. I wanted. Nobody here ever got to. *(She can't get it.)* This is what she was like.
+
+*It's very polite. They all sort of nod.*
+
+**MRS. OYELARAN:** *(She breathes in. She's got her eyes shut.)* How do you do?
+
+*Hush. Hush. Hush.*
+
+---
+
+[Back to Two Forty-Two](scene-05-two-forty-two.md)
+
+[The front of the book](README.md)
+
+[On to The Man Who Wrote It](scene-07-the-man-who-wrote-it.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-07-the-man-who-wrote-it.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-07-the-man-who-wrote-it.md
+================================================================================
+
+# The Man Who Wrote It
+
+**Emotional energy:** Something's been sitting in a briefcase all night. He's been looking at his own shoes. His ears are hot.
+
+*From [One Sock](README.md)*
+
+*It's ten past four. The sweater's back in PRIYA's lap and it's warm and she's got it on. It's too big. The sock's back in there. Whump.*
+
+*JUNE's asleep again. MRS. OYELARAN's asleep sitting up with her hat on. MANNY's got his head back against a washer. BOONE's rubbing LORRAINE's bad knee with some of that liniment out of her purse and neither one of them's making a thing of it.*
+
+*TODD's by the wall. He's standing in front of the sign. He's in his shirtsleeves.*
+
+**TODD:** It's a bad font.
+
+**LORRAINE:** What's that?
+
+**TODD:** I wanted a different one. They said that it tested as unfriendly.
+
+*It takes a second. BOONE's hand quits.*
+
+**LORRAINE:** *Who* did?
+
+*TODD hasn't turned around.*
+
+**TODD:** I didn't know which one it was. I want to say that. I didn't walk in here and. I'd never been in one. It's a hundred and sixty locations. It's a line on a sheet. I only knew when I saw it on the wall. I thought *oh that's mine.* I sort of thought *hey look!* *(He's got his forehead nearly touching it.)* I was pleased.
+
+**LORRAINE:** You wrote that.
+
+**TODD:** It was a Tuesday. There was a slide. It was called *Dwell Time.* That's what they call it when somebody's. It's how long a person stays who isn't paying. There was a graph and it had a tail on it. It was at night and it was in the winter. Somebody said *what's that?* and I said *I think that's homeless people.* And somebody said *can it be gotten down?* I went back to my desk and I wrote that. It took me about nine minutes. I put in *for the comfort of all patrons* because it seemed a little cold.
+
+*Nobody says anything.*
+
+**TODD:** It went down. It went down by eighty-one percent. I got a. It's glass. It's got my name on it.
+
+*BOONE's gotten up. He's come over. He's a head taller. TODD's got his eyes shut. He looks like a man who's waiting for something and he thinks that he'd deserve it.*
+
+*BOONE's looking at the sign too.*
+
+**BOONE:** You know what's a funny thing? I had that memorized. I could've told you every word of it. It got so that I'd say it to go to sleep. *No person may remain.*
+
+**TODD:** I'm sorry.
+
+**BOONE:** *(He's thinking.)* Who'd you think it was?
+
+**TODD:** What?
+
+**BOONE:** In the tail. When you were writing it. Did you have a fellow in mind?
+
+*TODD opens his mouth. It's quite a while.*
+
+**TODD:** No. *(It's got no air in it.)* I didn't picture anybody. I didn't even picture a chair.
+
+**BOONE:** Huh.
+
+*He nods. He isn't letting him off. He's only found out something that he'd been wondering about for a good long time.*
+
+**BOONE:** It's Boone. It's Raymond Boone. I had the end chair.
+
+*TODD puts out his hand. It isn't to shake. It's just that he's got to have something. BOONE looks at it and he takes ahold of it. They stand there like that. It's not friendly and it's not the other thing.*
+
+**TODD:** There's more. *(He's got a voice like a kid who's broken something.)* I was supposed to be here tomorrow. I mean that I was going to be driving by. I'm supposed to do pictures. I've got the paper in my case. They sold it. They've sold forty of them. It's the lots. It's not the. Nobody wants the machines. It closes on the first of March.
+
+*LORRAINE's sitting there with her pant leg rolled up.*
+
+**LORRAINE:** Say that over.
+
+**TODD:** The first of March.
+
+**LORRAINE:** I've got twenty-six months.
+
+**TODD:** I know. I heard you say it. It was about ten minutes after I'd sat down. I've been sitting here for *four hours* and I've been. I ate your *crackers.*
+
+*She's looking at him. She isn't yelling. It'd be a lot easier on him if she did. She's got her hand on her knee and it smells like wintergreen.*
+
+**LORRAINE:** Nineteen years. *(She's saying it very carefully as if it was in another language.)* They were going to tell me when?
+
+**TODD:** There's a letter. It goes out on the twentieth of February.
+
+**LORRAINE:** That's nine days.
+
+**TODD:** It's what's required.
+
+*Whump. Whump. Whump.*
+
+*It's a long time.*
+
+**LORRAINE:** You got a copy of it?
+
+**TODD:** Of what?
+
+**LORRAINE:** That paper. All of it. Who's buying and what for and how much. I want to read it.
+
+**TODD:** It's confidential. I'd get. *(He stops. He's looking at his own coat. It's on a little girl.)*
+
+*He goes and gets the briefcase. He clicks it open. It's a stack about as thick as your thumb. He holds it out and she takes it. She puts her glasses on.*
+
+**LORRAINE:** *(She's reading. She licks her thumb.)* You're going to have to tell me what some of these words are.
+
+**TODD:** Okay.
+
+**LORRAINE:** I'm not saying that you're all right.
+
+**TODD:** No.
+
+**LORRAINE:** I'm saying to sit down.
+
+*He sits on the floor next to her. BOONE gets down on the other side. They've got it in between them on a clean towel.*
+
+*Out in front there's a light. It goes across the ceiling and it's blue. Then it's red. Then it's blue.*
+
+---
+
+[Back to Cardamom](scene-06-cardamom.md)
+
+[The front of the book](README.md)
+
+[On to Mine](scene-08-mine.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-08-mine.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-08-mine.md
+================================================================================
+
+# Mine
+
+**Emotional energy:** Blue light going around on the ceiling. A child's waking up. Every one of them has stopped breathing at the same time.
+
+*From [One Sock](README.md)*
+
+*It's four thirty-one. There's somebody knocking on the glass with a flashlight. It's very polite and it doesn't matter. Everybody's up. MANNY's got JUNE behind him. BOONE's put his hands out where you can see them. He did it before he was all of the way awake. He's got them flat on top of a washer and he's looking straight ahead.*
+
+**LORRAINE:** *(Under her breath.)* Mr. Hale.
+
+*She goes and unlocks it. It takes a shoulder. The cold comes in like a dog.*
+
+**OFFICER TAN.** *He's about thirty. He's got a big hat with flaps and there's ice in his eyebrows. He's got everything on his belt that they've got on a belt.*
+
+**TAN:** Evening. Morning. *(He's stamping.)* I've got a call from an alarm company. They've got a. Somebody's looking at a camera and he says that there's people in here after hours.
+
+**LORRAINE:** That's right.
+
+**TAN:** Are you the?
+
+**LORRAINE:** I'm the attendant. I've got the keys. Nobody broke in.
+
+**TAN:** Okay. *(He's looking around. He's got the flashlight and he doesn't need it. It goes across them one at a time. A fry cook. A hat. A girl in somebody's sweater. It gets to BOONE and it stays there.)* They want it cleared.
+
+*Nobody moves.*
+
+**TAN:** I don't make the. They're the property owner. If they say that they want folks off of the property then I've got to ask folks to leave. And if they won't then it's trespass. *(He isn't enjoying it.)* So I'm asking.
+
+**MANNY:** It's eleven below.
+
+**TAN:** It's fourteen.
+
+**JUNE:** *(From in back of MANNY.)* What happens if you don't go?
+
+*TAN looks down. He hadn't seen her. She's got her boots on the wrong feet. He takes his hat off. It isn't clear why.*
+
+**TAN:** Then I'd have to take them someplace.
+
+**JUNE:** Is it warm there?
+
+**TAN:** It's. Well yeah. It's jail.
+
+**JUNE:** So you've got a warm place but you've got to be bad to go in it.
+
+*There's a pause. It's a long one. Somebody's radio says something on his shoulder and he turns it down.*
+
+*LORRAINE's gone and gotten in between. She's about five foot one. She points at the wall with her whole arm.*
+
+**LORRAINE:** You read that.
+
+**TAN:** Ma'am.
+
+**LORRAINE:** You *read* it. You're here for the property owner. That's the property owner. That's what he put on his wall.
+
+*He reads it. His lips are moving a little. "No person may remain on the premises without a running load."*
+
+**TAN:** Okay?
+
+**LORRAINE:** There's a running load.
+
+*Everybody gets out of the way. It's a wall of round black windows and there's one that's got a light in it. TAN goes over to it. He gets down with his hands on his knees.*
+
+*Whump.*
+
+*Whump.*
+
+**TAN:** It's a sock.
+
+**LORRAINE:** It's a load.
+
+**TAN:** *(He's watching it go around. You couldn't say what's on his face.)* So whose is it?
+
+*It's quiet.*
+
+*BOONE hasn't taken his hands off of the washer. He knows how this goes. If it's his then there's one customer in here and there are five people who've got to go outside.*
+
+**BOONE:** It's
+
+**MRS. OYELARAN:** It's mine.
+
+*They all look at her. She's got her hat on. She's got her purse on her lap. She's eighty years old and she's looking a policeman dead in the eye.*
+
+**MANNY:** No it's mine.
+
+**PRIYA:** It's mine. I'm doing it for school.
+
+**LORRAINE:** It's my sock and I'll thank you not to stare at it.
+
+**JUNE:** IT'S MINE!
+
+*There's one that hasn't said anything. TODD's over by the wall. He's white as a plate. He's got a job and he's got a glass thing with his name on it. There's a red light up in the corner and it's looking straight at him.*
+
+**TODD:** *(It cracks right down the middle.)* It's mine.
+
+*BOONE's put his head down. His shoulders are going. He's got his hands on that washer and he's looking at them.*
+
+*TAN's stood up. He's looking from the one to the other. He's looking at every one of them and he's looking at a sock with a hole in it.*
+
+**TAN:** You're telling me that all six of you own that sock.
+
+**MRS. OYELARAN:** It's a time-share.
+
+*Something happens in his face. He turns around quickly. He's got his back to them. He's looking at the sign and he's looking at it for a good long time. He's rubbing his mouth.*
+
+**TAN:** *(To his shoulder.)* This is forty-one. *(It crackles.)* I'm on Kinney. I've talked to the attendant. *(He's looking at the wall.)* I've got six customers and they've got a load running. It's within the posted policy. I'm going to need for the property owner to get in touch in the morning if he'd like to clear up the wording. *(Crackle.)* That's correct. It's laundry.
+
+*He turns it down.*
+
+*Nobody's breathing yet. He's got to go by them to get to the door. He's gotten as far as the folding table and he sees the towel. There's a stack and it's a short one. There's a worksheet with a lot of crayon.*
+
+**TAN:** What's all this?
+
+**JUNE:** That's how many are left. *(She's come all of the way out.)* It's only till four forty-two. It's two hours and eighteen minutes short.
+
+*He looks at it. He looks at the snow. He's got his hand in his coat and everybody watches that hand.*
+
+*He puts something down on the towel. He puts them down one at a time. There are four.*
+
+**TAN:** It's for the meters. *(He's putting his hat on.)* I never use them. Nobody gives me a ticket.
+
+*He's got the door open. He stops. He says it to BOONE and he's looking at the floor when he does it.*
+
+**TAN:** I was here in January. Last year. I moved you off of that grate.
+
+**BOONE:** I remember.
+
+**TAN:** I didn't know where you were supposed to go. I never. I just said *you can't be here.* I went home and I had some soup. *(He's got ice melting down his neck.)* I think about it every time that I have soup.
+
+*The door shuts. The light goes across the ceiling. It's blue and it's red. Then it isn't.*
+
+**MRS. OYELARAN:** *(After a while.)* What's a time-share?
+
+**LORRAINE:** You're the one who said it!
+
+**MRS. OYELARAN:** I heard it on the television.
+
+---
+
+[Back to The Man Who Wrote It](scene-07-the-man-who-wrote-it.md)
+
+[The front of the book](README.md)
+
+[On to Number Nine](scene-09-number-nine.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-09-number-nine.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-09-number-nine.md
+================================================================================
+
+# Number Nine
+
+**Emotional energy:** A big man on his back on a linoleum floor with a butter knife. He's gone somewhere. His whole face looks younger.
+
+*From [One Sock](README.md)*
+
+*It's ten to five. The four went in the stack. JUNE's done it over.*
+
+**JUNE:** It's till five oh six now. *(She puts down the crayon.)* So then it's nineteen. You'd have to have nineteen more.
+
+**MANNY:** It's four seventy-five! It's four dollars and seventy-five *cents!*
+
+**TODD:** I've got a hundred dollars!
+
+**EVERYBODY:** WE KNOW.
+
+*They've looked everywhere. They've had the cushions off of the one chair that's got any. LORRAINE's had her arm down the back of the pop machine. PRIYA's got a flashlight between her teeth and she's looking under the baseboard.*
+
+*BOONE's sitting in front of number nine. He's looking at the paper. IT WILL TAKE IT.*
+
+**BOONE:** How long's this been down?
+
+**LORRAINE:** That? Oh Lord. It's been six years. They sent a fellow. He looked at it and he said that it was cheaper to put up a sign.
+
+**BOONE:** And it takes money?
+
+**LORRAINE:** It takes it all day long! People don't read. They'll put in the whole fourteen and it goes *glunk* and nothing. I give it back to them out of my can.
+
+*BOONE's got his ear on it. He knocks on the front with one knuckle. He moves over about a foot and he knocks again.*
+
+**BOONE:** Huh.
+
+**LORRAINE:** What?
+
+**BOONE:** It doesn't sound right. *(He knocks.)* There ought to be a box right there. You'd hear it. It's sort of a *tonk.* That's not a tonk.
+
+**TODD:** How do you know what it's supposed to sound like?
+
+*Everybody's quit what they're doing. It's come around. It's that same place in the room that went by about four hours ago and it's standing there with the door open.*
+
+*It's JUNE who goes in.*
+
+**JUNE:** Did you used to fix them?
+
+*BOONE doesn't say anything for a minute. He's got his hand flat on that washer. He's got very big hands and they're all scarred up along the knuckles.*
+
+**BOONE:** I put this one in.
+
+**LORRAINE:** You *what?*
+
+**BOONE:** I put in all of these. It was in '98. I had the contract for the whole county. I had a truck. It said *Boone and Son* on the side. *(He's looking at his thumb.)* I'd got a boy. He'd ride along with me. He'd hold the light. He was about like that. *(He means JUNE.)* He could tell you what was wrong with one from the parking lot. He'd say *Dad that's a bearing.*
+
+*It's quiet. They all know better than to ask where he is. But BOONE's looking at them. He's waiting. And MRS. OYELARAN takes her hat off. She puts it down on the chair.*
+
+**MRS. OYELARAN:** What was his name?
+
+**BOONE:** *(It takes a while to get up from wherever it's been.)* Teddy.
+
+*Nobody does anything. They just let it be in there.*
+
+**BOONE:** He was nineteen. It was those pills. He'd hurt his back. I was carrying one end and he'd got the other. *(He's nodding.)* I quit going to work after that. I'd get out to the truck and I'd see the *and Son.* I'd sit there. After a while there wasn't a truck.
+
+**LORRAINE:** I've known you for three years. *(She's whispering.)* I've been mopping around your feet for three *years* Boone and I never one time asked you what you did.
+
+**BOONE:** You asked me what was in the dryer.
+
+**LORRAINE:** That's not the same thing.
+
+**BOONE:** Nobody else did. *(He's gotten down on the floor. He's on his back. He's got his head in underneath.)* Somebody hand me something flat.
+
+*It's a butter knife. It's from MRS. OYELARAN's purse. Nobody inquires.*
+
+*There's a scraping. There's a word that MANNY puts his hands over JUNE's ears for. He's too late.*
+
+**BOONE:** *(From down in there. He's got a different voice. It's quick.)* There it is. See they've got a chute that goes down to the box. There's a little gate. It's about like that. It's crooked. So it takes your money and it goes to the *side.* It doesn't ever get to the. It never knows that you paid. Can I get a light over here?
+
+*There's a second where nobody does.*
+
+*JUNE's got the flashlight. She gets down on her stomach. She scoots in there next to him until all that you can see is her boots.*
+
+**JUNE:** Like that?
+
+*It's a long time before he says anything.*
+
+**BOONE:** Little to the left. *(It's rough.)* That's it. That's perfect. You hold that right there.
+
+*Scrape.*
+
+**JUNE:** What's all that?
+
+**BOONE:** Well I'll be damned.
+
+**LORRAINE:** What? What is it?
+
+**BOONE:** She's *full.*
+
+*And right then the dryer goes* tick.
+
+*They'd all forgotten. JUNE was supposed to be watching it. It's been going on the last one this whole time and nobody'd gotten up. It slows down. The sock comes up. It doesn't make it to the top.*
+
+*It lies down.*
+
+*It's so quiet that you can hear the snow.*
+
+---
+
+[Back to Mine](scene-08-mine.md)
+
+[The front of the book](README.md)
+
+[On to No Load](scene-10-no-load.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-10-no-load.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-10-no-load.md
+================================================================================
+
+# No Load
+
+**Emotional energy:** Seven people and a dead dryer. A hand on a light switch. It's the same hand and it's the same switch and it isn't the same woman.
+
+*From [One Sock](README.md)*
+
+*It's six minutes after five. Nothing's going around.*
+
+*They're all just where they were. BOONE's half under number nine. PRIYA's got a hand up in the air. There's a red light in the corner of the ceiling and it's looking at a room with seven people in it and there isn't a running load.*
+
+*LORRAINE's phone rings.*
+
+*It's an old one. It's on the counter. It buzzes itself around in a circle. She looks at it. She doesn't have to look at it.*
+
+**LORRAINE:** *(She picks it up.)* Mr. Hale.
+
+*You can hear him. It's little and it's very wide awake. You can't make out the words. It goes on for some time.*
+
+**LORRAINE:** Yes sir.
+
+*It goes on.*
+
+**LORRAINE:** Yes sir I know what it says.
+
+*It goes on. MANNY's putting JUNE's hat on her. He's doing it slowly. He's got the duffel up on his shoulder. BOONE's slid out from under there. He's gotten up on one knee.*
+
+**BOONE:** *(Low.)* It's not two hours. It's all right. I can walk around for two hours. *(He's getting his coat shut.)* I'll take the kid's dad with me. She could stay. A kid could stay.
+
+**TODD:** Quarters! There's a whole. She's *full* he said! Get it out of there! Just put one *in!*
+
+*BOONE's already got the knife. There's a clatter. One comes rolling out across the linoleum. It's going around in a circle. It goes around and around and it falls over by LORRAINE's shoe.*
+
+*They're all looking at it. She could pick it up. It's a quarter. It'd be six minutes. It'd be* within the posted policy.
+
+*She's looking at it. She's got the phone on her ear.*
+
+**LORRAINE:** *(To the phone.)* I'm going to put you down for a second.
+
+*She puts it on the counter. It goes on talking.*
+
+*She walks over to the wall. It's the same wall. It's the switch and it's the sign. She stands there in front of it with her hands down at her sides. She's sixty-two and she's got twenty-six months or else she's got until the first of March.*
+
+**LORRAINE:** It's tape.
+
+**MANNY:** What?
+
+**LORRAINE:** *(She's got her fingernail on the corner.)* All this time. I thought that it was screwed on. *(She's feeling along the edge of it.)* It's only a piece of paper with some plastic on it. It's just *tape.*
+
+*She looks around at them.*
+
+**LORRAINE:** You know what I did tonight? I was so proud of myself. I found the hole in it. I thought *I've got him!* I had everybody in here all night counting *money* so that a man could lie down on a floor. I had a *baby* doing it. She put in her Wyoming! *(She's starting to shake.)* And if that girl hadn't had fourteen in her pocket then what was I going to do? I'd have stood here at three o'clock and I'd have said *well that's that.* I would have. I'd have turned off the light. I'd have said that it wasn't up to me.
+
+*Nobody says anything.*
+
+**LORRAINE:** Nobody needs a sock to be a person.
+
+*She pulls. It comes off in one piece. It makes a noise like a big zipper. There's a square on the wall where the paint's a lot whiter.*
+
+*She walks back over to the phone with it. She's got it under her arm.*
+
+**LORRAINE:** Mr. Hale? *(It stops.)* I'm here. No sir. There isn't anything running. *(She's got a very nice voice. She sounds just like somebody who's telling you that your shirts are ready.)* There's six people in here and they haven't got a load. They haven't got one between them. It's fourteen below and I'm not putting anybody out. That's right. No sir I'm not confused. I'm *leaving it open.*
+
+*It says something.*
+
+**LORRAINE:** Well I'd guess that you'll have to do what you've got to do. It's Lorraine Pruitt. It's two T's. I've been here for nineteen years and I'd like for you to write down that I did it on purpose.
+
+*She pushes the button. She puts it in her smock.*
+
+*Her knees go. TODD gets a chair under her about one inch before the floor.*
+
+**LORRAINE:** Oh God. Oh my God. What did I do? Somebody tell me what I just did.
+
+*It's MRS. OYELARAN. She's come across the whole room without her cane. She takes ahold of LORRAINE's face with both of her hands. They're very dry and they're very soft.*
+
+**MRS. OYELARAN:** You looked to see which way they went.
+
+*Outside of the window it's as black as it was. But the snow's quit. You could see a star if you looked.*
+
+---
+
+[Back to Number Nine](scene-09-number-nine.md)
+
+[The front of the book](README.md)
+
+[On to Jackpot](scene-11-jackpot.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-11-jackpot.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-11-jackpot.md
+================================================================================
+
+# Jackpot
+
+**Emotional energy:** It isn't needed anymore. That's what's so funny about it. Everybody's so tired that they're holding on to the furniture.
+
+*From [One Sock](README.md)*
+
+*It's ten to seven. The window's gone from black to a kind of a blue. Nobody's sitting in any kind of order. LORRAINE's got a cup of water. She's holding on to it with both hands.*
+
+*BOONE's gone back under. You can only see his feet. There's one with a sock and there's one without.*
+
+**LORRAINE:** You can leave it Boone. It doesn't matter now.
+
+**BOONE:** I know it. I just don't like to leave a thing open.
+
+*Scrape. Scrape.*
+
+**BOONE:** June? You want to get your light?
+
+*She's there before he's gotten to the end of it.*
+
+**BOONE:** Now you see that? That's the gate. I'm going to pop it out and I'm going to turn it around. What do you think's going to happen?
+
+**JUNE:** It'll go in the right place.
+
+**BOONE:** That's what I think too.
+
+*There's a* ping.
+
+*There's nothing for a second. Then there's a kind of a slide. It's like somebody pouring out a bag of gravel way up at the top of a hill.*
+
+**BOONE:** Uh oh.
+
+*It comes out of the bottom. It comes out of the side and out of the coin slot. It comes out through the place where you put in the soap. It's* quarters. *It's six years of them. It hits the linoleum and it goes everywhere. It's roaring. They go under the washers and out across the floor. They're rolling the whole length of the room on their edges like a lot of little wheels. One of them gets all of the way to the front door and it taps on the glass.*
+
+*It goes on for about eleven seconds. It's a very long time.*
+
+*There's one last one.* Tink.
+
+*Nobody says anything at all. BOONE sticks out his head. He's got one on his forehead.*
+
+*It's MANNY who goes. It starts down somewhere around his belt. He's trying to hold it. He's got his fist in his mouth. PRIYA looks at him and she's gone. She slides right down the front of number four. LORRAINE says* "all night!" *and she can't get any farther.* "I was under the. I had my arm up the. *All night long!"* *TODD's lying flat out on his back in it in a hundred-dollar shirt. He's making a snow angel. He's crying. He hasn't got any idea which kind it is.*
+
+**TODD:** *(To the ceiling.)* I had a *hundred!*
+
+*It takes them about five minutes to be able to breathe. Every time that it gets quiet somebody moves a foot and it goes* clink *and it starts up all over again.*
+
+*MRS. OYELARAN hasn't laughed. She's sitting very straight. She's got a quarter on her palm and she's looking at it.*
+
+**MRS. OYELARAN:** It was here the whole time.
+
+**LORRAINE:** *(Wiping her eyes.)* It sure as hell was.
+
+**MRS. OYELARAN:** No. I mean that there was enough. *(She's working on something.)* There was always enough. It was in the room. It was only going to the side.
+
+*It gets quiet then. It's a different kind.*
+
+*TODD's sat up. There's one stuck to his cheek.*
+
+*JUNE's making stacks.*
+
+**MANNY:** Whose is it?
+
+*They all look at each other.*
+
+**TODD:** Technically it's the.
+
+**LORRAINE:** *(She's holding up a finger.)* I paid that back. I paid back every one of those out of my can. I've been paying it back for six years. *(She looks around at the floor. It's like a lake.)* Todd is that mine?
+
+*TODD thinks about it. He's really thinking. You can see him going down the page.*
+
+**TODD:** You reimbursed the customer out of your own pocket for a loss that was. So the claim would've gone to you. *(He's looking up at her. There's something in his face that's sort of waking up.)* You'd have to say so in writing. You'd want to say it before they do. I could. I know who it goes to. I know just what he hates.
+
+**LORRAINE:** Is that a yes?
+
+**TODD:** It's a strong letter.
+
+*The lights come on out in the street. Then they go off since it's morning. There's somebody at the door. He's stamping his feet. He's got a thermos.*
+
+**GUS.** *He's seventy. He's got a hat with a ball on it. He opens the door with his own key and he takes one step in and there's a crunch.*
+
+*He looks down. He looks at the floor. He looks at seven people sitting in a pile of money at seven o'clock in the morning. There's a policeman's glove on the counter. The sign's gone. It smells like toast.*
+
+**GUS:** *(After quite some time.)* Did I miss something?
+
+---
+
+[Back to No Load](scene-10-no-load.md)
+
+[The front of the book](README.md)
+
+[On to Seven Oh Five](scene-12-seven-oh-five.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-12-seven-oh-five.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-12-seven-oh-five.md
+================================================================================
+
+# Seven Oh Five
+
+**Emotional energy:** Coffee. Pink light on snow. Everybody's got their coat on and nobody wants to be the first one out of the door.
+
+*From [One Sock](README.md)*
+
+*It's five past seven. GUS has gotten the coffee going. He's been told all of it by four people at the same time and he's nodding as though he followed.*
+
+*There are two buckets of quarters and there's a third that's getting there. JUNE counted until she got to eleven hundred and then she put her head down on it.*
+
+*They're all by the door. They've got their things. It's that time when people say* well.
+
+**LORRAINE:** Well.
+
+**MANNY:** Yeah.
+
+**PRIYA:** I've got a class at eight.
+
+*Nobody goes.*
+
+*MRS. OYELARAN's got her basket. She's doing something with her gloves. She's taking them off and putting them on.*
+
+**MRS. OYELARAN:** There's a room. *(She's saying it to the gloves.)* It's at the back. It's got a sewing machine in it and it smells of a cat. The cat's been dead for some time. I don't use it. I shut the door on account of the draft.
+
+*MANNY's looking at her.*
+
+**MRS. OYELARAN:** I wouldn't want anyone to feel that they had to. I'm very old and I play the radio. I don't know you. You don't know me. I would want to see how you wash a cup. *(She's got the one glove on the wrong hand.)* It could be a week. It could be to see. It's only that I heard a child laugh last night and I thought *oh is that what that is?*
+
+**MANNY:** I can pay. I've got two months. I've got it in an envelope.
+
+**MRS. OYELARAN:** That will want some talking about. I don't want two months. I want somebody to be *late.*
+
+*He can't get anything out. He's just moving his head up and down. JUNE's got her eyes shut on top of a bucket.*
+
+**JUNE:** *(Without opening them.)* Can Gary come?
+
+**MRS. OYELARAN:** There's a place to park.
+
+*PRIYA's got the bag. She's got the green sweater on. She's got her hand on the button.*
+
+**PRIYA:** Boone? *(She's taking something out. It's brown. It's a big one. It's a man's.)* This was my dad's. She kept it. She had it in with hers for eleven years and I never knew. It's got the. *(She holds it out.)* I'm not giving you hers. I can't yet. But he was about your size. It's not for the. I don't feel sorry for you. I just think that they'd both like it if it was out *walking around.*
+
+*BOONE takes it. He holds it up by the shoulders. He opens his coat and there isn't a shirt. He puts it on over his head and for a second he's gone and it's only a brown sweater with its arms up.*
+
+*His face comes out. He puts his nose down in the collar.*
+
+**BOONE:** Toast.
+
+*TODD's got his coat. It's got jelly on it. He's got his briefcase and it's empty.*
+
+**TODD:** I don't really have anywhere that I've got to be. *(He's found it out as he's saying it.)* I'm supposed to be taking a picture of this.
+
+**LORRAINE:** So take one.
+
+*He gets out his phone. He backs up. They don't pose. They wouldn't know how. LORRAINE's got a sign under her arm. There's a child asleep on a bucket.*
+
+*Click.*
+
+**TODD:** I'm going to put that in the file.
+
+**LORRAINE:** You're going to put your *shirts* in number four. *(She's got a scoop.)* Come here. I'm only going to show you this the one time. You see that? That's your collar. You turn it up.
+
+*He goes. She's showing him. He's got his sleeves pushed up. He's looking at it as if it was the inside of a watch.*
+
+*BOONE's at the dryer. He opens up the door. He gets the sock.*
+
+*He's looking at it. He's got it across his palm. It's gray and it's got a hole. It's very clean. It's got to be about the cleanest sock in the country.*
+
+*He sits down in the end chair. He takes off his boot. He puts it on.*
+
+*He's got two.*
+
+**GUS:** *(He's handing him a coffee.)* You're Boone? She says that you got nine going.
+
+**BOONE:** It only wanted turning around.
+
+**GUS:** There's one at my sister's that goes *eeeeeeeee.*
+
+**BOONE:** *(He doesn't even look up. He's lacing.)* That's a bearing.
+
+*It's all pink out there. The snow's up over the parking meters. There's one set of tracks and it's going across the street. It's an old woman with a basket and there's a man in a restaurant jacket. He's got a girl on his back and her boots are on the wrong feet. They're going very slowly. They've got to stop so that he can laugh at something.*
+
+*LORRAINE's at the window. She's watching which way they go.*
+
+---
+
+[Back to Jackpot](scene-11-jackpot.md)
+
+[The front of the book](README.md)
+
+[On to The Other Sign](scene-13-the-other-sign.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-13-the-other-sign.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/one-sock/scene-13-the-other-sign.md
+================================================================================
+
+# The Other Sign
+
+**Emotional energy:** A March rain. Folding chairs. There's that kind of scared where you're also sort of hungry for it.
+
+*From [One Sock](README.md)*
+
+*It's the twenty-seventh of February. It's seven at night and it's raining. It's the same room.*
+
+*It's* full. *There are people on the washers. There are people on the floor. There's a priest and there's a man with a parrot. There's a table with nine kinds of rice on it. The front window's all steamed up and somebody's drawn a face.*
+
+*GUS is at the door with a clipboard. He's got a tie on.*
+
+*LORRAINE's up on a milk crate. She's got a smock on and her glasses are on top of her head and she's looking for them.*
+
+**LORRAINE:** All right. All *right.* Can you hear me in the back? I'm going to say this just the way that Todd told it to me and if I get it wrong then he's right there and he can yell.
+
+*TODD's by the pop machine. He's in a sweatshirt. He lost that job. It was four days after. It took them that long to find the word for it. He's got a baby on his hip and it's not his. Somebody handed it to him. He's doing the thing with his knees.*
+
+**LORRAINE:** They're selling the lot. It's two hundred and ten thousand. It was going to be a place to park. Now the city's got a rule and I never heard of it and neither did any of you. If it's something that a neighborhood can't do without then you can ask them to wait. You get ninety days. So somebody asked. *(She holds up a paper.)* It's stamped.
+
+*There's some noise. She pats it down with her hand.*
+
+**LORRAINE:** Don't clap. It's only ninety *days.* It isn't fixed. I don't want anybody going home and thinking that it's fixed. There's a credit union and they'd go in for most of it if there was a piece down and it's nineteen thousand. There's a paper on the table. It's fifty dollars for a share. You can do it five dollars at a time. If you haven't got it then you can put in hours. You'd own it. I don't mean me. I mean whoever's name's on there. It'd be a *co-op.* It might not work. *(She stops.)* I've read the whole thing. It might very well not.
+
+*A man in back's got his hand up.*
+
+**MAN:** What's in it so far?
+
+*LORRAINE looks at JUNE. JUNE's on top of number nine with a ledger. She's got a pencil in her hair.*
+
+**JUNE:** Six thousand one hundred and four dollars and fifty cents. *(She turns the page.)* And two thousand two hundred and eleven of it's *quarters.*
+
+*That one they clap for. There isn't any stopping it.*
+
+*BOONE's sitting on the floor in back of dryer six with the panel off. He's in a brown sweater. He's got a room. It's over the hardware store. It took until the middle of February and he had to go and stand at a window nine times. It's got a lock. He told LORRAINE that he slept on the floor of it for the first week. She'd said* that's all right.
+
+*There's a boy who's holding the light for him. He's about eleven. He belongs to somebody.*
+
+**BOY:** Is it the belt?
+
+**BOONE:** You tell me.
+
+*PRIYA comes in the door. She's got scrubs on and she's soaked. She's got a black bag over her shoulder. Everybody's talking. Nobody sees her but the one.*
+
+*MRS. OYELARAN moves her purse off of a chair.*
+
+*PRIYA doesn't sit. She goes over to number four and she puts up the lid. She stands there. She's got her hand on the knot.*
+
+*MRS. OYELARAN gets up. She comes and stands by her. She isn't saying anything. She's got an orange. She's peeling it. She's trying to do it all in one piece.*
+
+**PRIYA:** I kept the green one. I'm not doing the green one.
+
+**MRS. OYELARAN:** No.
+
+**PRIYA:** It's just the rest of it. *(She's taking them out. There's a yellow one and there's a blue. She's putting them in one at a time like you'd put a baby down.)* There's a lady on my floor. She came in with nothing. They'd cut it all off of her. She's about the right size.
+
+*She's got fourteen in her hand.*
+
+*She puts them in.* Clunk. Clunk. Clunk.
+
+*The water comes on. She's got her palm down flat on the lid. She can feel it. It's filling up.*
+
+*She breathes in. It's only soap. She waits.*
+
+*There's a smell of orange.*
+
+*There's a sign over the switch. It isn't laminated. It's on the back of a math worksheet and it's in crayon. You can see a bit of the sevens showing through. It's got a lot of tape. It says*
+
+## IF YOU ARE COLD COME IN.
+
+## YOU DO NOT HAVE TO HAVE ANY LAUNDRY.
+
+## THERE IS A SOCK YOU CAN BORROW.
+
+*And there is. It's on a nail.*
+
+*The lights go down. They go down on the people first and then on the table and the rice. It's just the wall of dryers. There's one that's going. It's got a little yellow light in it.*
+
+*Whump.*
+
+*Whump.*
+
+*Whump.*
+
+---
+
+[Back to Seven Oh Five](scene-12-seven-oh-five.md)
 
 [The front of the book](README.md)
 

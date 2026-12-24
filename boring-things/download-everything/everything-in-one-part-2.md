@@ -1,11 +1,37 @@
 # Everything in one file part 2 of 4
 
-This part joins 1066 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1092 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- 1-research-click-here-first/chat-record.md
+- 1-research-click-here-first/christ-voice/README.md
+- 1-research-click-here-first/christ-voice/hits-hard-vegeta.md
+- 1-research-click-here-first/christ-voice/plain-hits-hard-vegeta.txt
+- 1-research-click-here-first/christ-voice/plain-vegeta-scripts.txt
+- 1-research-click-here-first/christ-voice/vegeta-scripts.md
+- 1-research-click-here-first/circles-and-diamonds/README.md
+- 1-research-click-here-first/circles-and-diamonds/packing-findings.md
+- 1-research-click-here-first/circles-and-diamonds/pascal-links.md
+- 1-research-click-here-first/circles-and-diamonds/polygon-findings.md
+- 1-research-click-here-first/circles-and-diamonds/stage-numbers.md
+- 1-research-click-here-first/connections-puzzles/README.md
+- 1-research-click-here-first/connections-puzzles/ai-training-questions.md
+- 1-research-click-here-first/connections-puzzles/findings.md
+- 1-research-click-here-first/connections-puzzles/jesus-plays-connections.md
+- 1-research-click-here-first/cooperation-games/README.md
+- 1-research-click-here-first/cooperation-games/love-your-enemies-report.md
+- 1-research-click-here-first/crownmarch-game/README.md
+- 1-research-click-here-first/cube-sums/README.md
+- 1-research-click-here-first/cube-sums/cube-findings.md
+- 1-research-click-here-first/cube-sums/layers-findings.md
+- 1-research-click-here-first/cutting-and-gluing-shapes/README.md
+- 1-research-click-here-first/cutting-and-gluing-shapes/code-list.txt
+- 1-research-click-here-first/cutting-and-gluing-shapes/cut-findings.md
+- 1-research-click-here-first/cutting-and-gluing-shapes/glue-findings.md
+- 1-research-click-here-first/cutting-and-gluing-shapes/real-uses.md
 - 1-research-click-here-first/cutting-and-gluing-shapes/tensor-findings.md
 - 1-research-click-here-first/cutting-and-gluing-shapes/unique-codes.md
 - 1-research-click-here-first/data-experiments/README.md
@@ -1072,6 +1098,1806 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: 1-research-click-here-first/chat-record.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/chat-record.md
+
+# Record of the chat behind the research pages
+
+This page is a time-ordered record of one long chat between the repository author and an AI chatbot (Claude) on 11 November 2026 which produced the research pages in this folder.
+Each entry gives the request from the repository author in his own words and then a short summary of what the chatbot did because the full replies of the chatbot run to many tens of thousands of words and would bury the requests.
+The repository author dictates by voice which means his requests read like speech and some words came out misspelled and the misspellings are kept as typed.
+All times are United States Central time.
+
+## The full chat word for word
+
+The repository author shared the whole chat as a public link and the link shows every word from both the repository author and the chatbot up to the moment the repository author made the link: https://claude.ai/share/a29d81cb-280d-4d44-a449-e84b9516b4f5
+The repository author refreshed the shared link on the evening of 11 November 2026 which means the same address now also shows the later part of the chat where the Bible quote builder rules and outputs were made and the pages named rules and best-outputs in this folder hold the results of that later part.
+
+## Part 1: the Voynich manuscript
+
+**11:32 The repository author asked:** Can you please do research and attempt to solve or make progress on the voyniche manuscript if you can't directly solve the cryptography of the symbols maybe the images are looking to express something important from the author's point of view maybe you could do research on the author's upbringing or information about the author or the time period or someone in the location where the writing took place that kind of s*** I'm looking for if the cryptography is too impossible maybe you could get an idea of who wrote it or the village It Was Written in or the country It Was Written in and the time period it was written in all of those things could be progress towards figuring out what was the meaning behind that possible manuscript this is to take into account that all of the symbols could have been randomly generated on the person was just doodling and was totally not trying to send any message there could still be meaning there because a human being wrote it and that human being was born in a certain place and in a certain time period and may have been exposed to different historical events all of those things
+
+What happened: the chatbot gathered the published evidence on the date (1404 to 1438) and the likely place (northern Italy) and the five scribes and the newest decoding attempts and said plainly that the chatbot could not read the text.
+
+**11:34 The repository author asked:** Okay now do novel research on the topic or someone has asked a question that has not received an answer and put a medium amount of effort into making progress or answering questions we're expanding Frameworks regarding the topic
+
+What happened: the chatbot downloaded a public typed copy of the text and built a "next page" test that compares spelling habits at the bottom of one page with the top of another page.
+
+**11:36 The repository author asked:** Keep going
+
+What happened: a ranking version of the test found that the writing continues from the first leaf of a folded sheet to the second leaf of the same folded sheet in one direction only and the chatbot corrected an earlier statement that had played the effect down.
+
+**11:37 The repository author asked:** Keep going go deep
+
+What happened: the result held in three typed copies and 36 settings and a control showed the effect belongs to the single folded sheet.
+
+**11:45 The repository author asked:** All right keep going
+
+What happened: an originality check found that other researchers had already reported the basic sheet resemblance and the chatbot counted 176 of 177 pages ending at a paragraph end.
+
+**11:55 The repository author asked:** All right now keep going
+
+What happened: the chatbot could not open the journal article behind a visitor-screening page and found that sheets in the same bundle share word habits which suggests the binder kept piles together.
+
+**12:01 The repository author asked:** Now summarize all of your findings about this manuscript in a way that I can understand make sure to follow the principles of including because or similar words to explain whatever labels you are using within the same sentence every single time please this increases and improves readability and understandability for a general audience including me
+
+What happened: the chatbot wrote a plain summary.
+
+**12:04 and 12:05 the repository author sent two sets of writing rules** which asked for sentences that stand alone and carry their own reasons and explain every label and avoid pronouns and commas and match confident wording to evidence.
+
+What happened: the chatbot rewrote the summary twice under the rules and the rules themselves are in the page named writing-rules in this folder.
+
+**12:16 The repository author asked:** Okay great now can you do a top 10 bullet points from your findings for social media remember these are for social media people who might have limited emotional or mental bandwidth while scrolling
+
+What happened: the chatbot wrote ten one-sentence findings.
+
+## Part 2: hiding knowledge by splitting a book
+
+**12:19 The repository author asked:** So what if each four-page folded sheet uses a different Cipher because each one was by maybe a different author using a different form to hide the content Maybe like each author was given their own cipher to hide whatever they were told to write and the person telling them what to write did not want any of the ciphers to know what any of the other ciphers were writing
+
+What happened: a word-count test argued against a separate cipher for every sheet and left a per-scribe difference open.
+
+**12:23 The repository author asked:** Like what if the manuscript was trying to hide some message that was incredibly important and the author may be only wanted and themselves and others to know and so had different scribes right out different portions that only when the portions are together does the full message of the manuscript actually makes sense do you see the logic I'm looking to describe like this logic of okay I have a book that needs all the parts to make something very dangerous like a nuclear weapon so then I separate the book like let's say in the four parts and separate all the parts and have scribes only right parts that when I read 1/4 of the book I cannot make a nuclear weapon so then I take those sheets which might look random but I give them to the Scribe and have them write it out in a cipher that only that scribe knows and then I have another scribe right part 2 of random pages that I put together to make sure if you only had part two it wouldn't make sense how to make a nuclear weapon and then have them encode that etc
+
+What happened: the chatbot named the idea as secret splitting and listed what in the manuscript fits the idea and what pushes against the idea.
+
+**12:24 The repository author asked:** Now can you pontificate just on the logic of like let's say you had a book that had all of the steps needed to make a nuclear weapon using this process what would you be looking to do
+
+What happened: the chatbot laid out six goals of a hider and the trade-off between the wrong person reading the book and nobody ever reading the book again and the reply covered only the logic of hiding.
+
+**12:26 The repository author asked:** Now can you rephrase it where it's like this energy of okay you have a book of like a thousand pages on how to make a nuclear weapon with extreme detail so then let's say you start randomly combining four different piles of pages you then read through the different piles of pages and you rank on a scale from 0 to 100 how much this would help you building nuclear weapon and you're trying to push the number close to zero as possible but your restriction is you must keep each individual page as it is you can't be flipping and flopping sentences it's only pages
+
+What happened: the chatbot described the sorting moves that lower the score of the worst pile and why whole pages cannot reach zero.
+
+**12:30 The repository author asked:** Can you test this on like let's say you have a 1,000 page Biology book or something and then how much would it make sense like let's say you dealt them randomly and then you dealt them out in a specific way to maximize confusion somehow I'm not sure how that would work
+
+What happened: the chatbot cut a public-domain biology book into 1000 pages and compared four ways of dealing and the results are in the page named hiding-a-book-by-splitting-pages.
+
+**12:33 The repository author asked:** What is the confusion Factor for each part where if you didn't even bother separating them how did you decide what is increasing confusion
+
+What happened: the chatbot defined a confusion score from three kinds of lost connection and gave the score for every pile.
+
+## Part 3: text that evolves by copying
+
+**12:44 The repository author asked:** Okay now can you run a test what would happen if you had some kind of word genetic algorithm where you are only allowed to copy and paste text and let's say you can do that up to 10 times a second and every time you paste there's a chance another letter will be added or a letter might shift or a letter changed but no deleting of letters this is so that the experiment is interesting could you construct sentences that make sense from the reader's point of view like some kind of natural selection where the users that are copying and pasting or trying to copy and paste things that make the most sense to them what would happen after several generations of this
+
+What happened: with no reader the pool became gibberish and with a picky reader the pool froze on the word "in" and with a reward for more real words the pool slowly built a chain of common words.
+
+**12:45 The repository author asked:** And also are there any examples of this high secret secrecy tomb of knowledge that needs anyone but the most secure individuals to be able to know how to do it such as building nuclear weapons but also wanting to avoid any person working on improving the tome from knowing the whole tome to avoid Rogue actors learning how to make something devastating to others
+
+What happened: the chatbot gave historical examples of split knowledge such as the atomic bomb program of the 1940s and the lost sea weapon of the Byzantine navy and the glassmakers of Venice.
+
+**12:51 The repository author asked:** And then now like the reverse tomb would be like let's say there's some very important goal like "a systematic way to increase love in the world towards others especially family and children" so how would you reverse the the book or whatever so that everyone can read it if the book was separated into a billion pieces of information scattered randomly amongst individuals you know what I mean
+
+What happened: the chatbot reversed each hiding rule into a sharing rule such as pieces that are complete alone and many copies and pieces that point to neighbors and said the chatbot holds no proven contents for such a book.
+
+**12:52 The repository author asked** for the writing rules as text to paste into another chatbot and the chatbot returned the rules.
+
+**12:55 The repository author asked:** Can you rerun that genetic word experiment but have every single thing like everything that the reader sees add one letter like every second or something you can mess around with that this is to prevent local minimums like the word in there will be letters added to everything through Force every certain time period
+
+What happened: forced letters broke the freeze and slow forcing (every 5 minutes) kept 90 percent real words while fast forcing (every second) left about 2 percent.
+
+**13:02 The repository author asked:** Can you make a program with different setting sliders that you can run this experiment and you can see the results happening before your eyes
+
+**13:03 The repository author added:** Can you also add to the program some kind of scoring where the sentence if it encodes a behavior that can be explained to another intelligent agent that gets a large bonus score so only commands like pick up the cup or love your neighbor those score pretty high compared to random strings of nouns or verbs
+
+What happened: the chatbot built a live page with sliders and a bonus for command patterns.
+
+**13:12 The repository author asked:** Can you run some more experiments with this new setup that favors actionable statements
+
+**13:14 The repository author added:** Can you pontificate on the Reversed logic of the secret tomb to create like a tomb of something you want to share with the world like bring love to the world that kind of thing how that relates to the ministry of Christ how much was he following those rules or patterns you described
+
+What happened: commands evolved only when partial steps earned credit and the chatbot compared the sharing rules with what the gospel accounts report about the teaching of Jesus without claiming to know what Jesus intended.
+
+**13:22 The repository author asked:** Can you maybe write out 10,000 common commands and the agent looks at the current string and the current string that is closest to the 10,000 common commands gets favored more to be copied and pasted the 10,000 common commands can be commands that make sense and maybe the agent would understand that is doing the copy and pasting let's say for example rerun the experiments
+
+What happened: the pool reached an exact command such as "wash my dogs" within about 15 to 28 minutes of experiment time and forced letters hurt this fixed-target reader.
+
+**13:45 The repository author asked:** Can you have it where like if it's a long string a goal string might have the highest score if it has a copy of each command within it so the ideal command string would be let's say if it was 300 characters as many unique commands from the 10,000 command list as possible can you rerun the experiment knowing this
+
+What happened: a first scoring rule stalled at one command and a corrected rule reached 7 to 13 commands per string.
+
+**14:07 The repository author asked:** And then maybe you could make a 10,000 command kind of story where the commands after they are settled upon by the picker the commands are then reordered at the end to be what the order would be from the original 10,000 command story thing this is to make the so-called random commands make more sense potentially from a narrative point of view instead of having like a series of commands that sounds nonsensical there's a chance they might sound more sensical if the original had the 10,000 commands in some kind of order and rerun the experiments
+
+**14:08 The repository author added:** And you could also consider commands that are closer together might have a higher score because that might signal the commands might make more sense because they are near each other in the 10,000 command story versus a random scattering of commands even if in the story order might not make much sense can you add that and rerun the experiments
+
+What happened: sorting into the order of a one-day story cut the jumps between scenes by about half and the closeness bonus gathered commands into fewer scenes at the cost of fewer commands and more near-copies.
+
+**14:50 The repository author asked:** Can you add an additional bonus for the experiments of the number of unique words so repeated words like take my cup and take the cup and lift my cup is penalized because of the cup is used three times so there's a bonus for Unique words that can apply to every word so if the word the is used multiple times that's less of a bonus than unique words and rerun the experiments
+
+What happened: the share of words that are not repeats rose from 64 percent to between 71 and 92 percent.
+
+**15:53 The repository author asked:** Can you make sure the program is updated with the latest rules for the genetic word thing and can you put a link into the chat for the artifact
+
+**15:59 The repository author asked:** For the other agents can you have them can you have like 10 agents all starting out with different random letters and see how they go I want to see like different outputs cuz right now it's like the same sentence repeated over and over in the bottom half of the app
+
+What happened: the live program gained the latest rules and ten separate agents with private pools.
+
+## Part 4: the public repository
+
+**13:37 The repository author asked:** And I can you make a folder on GitHub with any findings that would help any future researchers gain a rapid better understanding of any topics discussed in here please that is viewable to the public please thank you
+
+**13:44 The repository author asked:** Yeah can you just add the findings to the existing repository wherever you can like the token bug fix one thanks
+
+**13:46 and 13:47 the repository author asked** for a check that the public can view the repository and whether visitor counts exist.
+
+**14:10 and 14:14 the repository author asked** for a link to share on social media and for his writing rules document to be added for other chatbots.
+
+**14:47 The repository author asked:** Can you make the file structure like having one file that is like boring things which is like the python files that people don't click otherwise every other file that they click will give them something they can interact with within there like something interesting you know I don't want there to be folders at someone could roll their eyes at and be like I don't know which folder to click I'm just going to abandon this GitHub guy like right now I see weird things like hand off or whatever
+
+**14:51 to 14:54 the repository author added** that the folder should be named boring things and that the same layout should apply to the top of the repository.
+
+**15:47 The repository author asked:** Can you have the research folder can you have it be first being like click here first don't click the other folder or whatever
+
+**15:52 and 15:54 the repository author said** that only this chat is approved for full updates and that material from other chats stays out until he has checked the material for personal information.
+
+**16:28 The repository author asked:** And I suppose can you make a permanent rule in this chat after every output if you see anything that could be useful to another researcher that looks at my profile to help them with anything that you can justify can you put that into the repository or whatever if it's irrelevant you can ignore it
+
+What happened: the repository now has two folders at the top (the research folder first and the folder named boring-things second) and the bug fix shelf moved inside boring-things and several older links broke because of the moves.
+
+## Part 5: detective work on the Voynich pictures
+
+**16:03 The repository author asked:** For that manuscript can you add those cool details you had about the castle and the calf skins or whatever like those are interesting factoids if those are not commonly known can you add those in there to the findings I only see the math but I think the most interesting thing for me was you talking about how the pages are stacked or whatever and that it looks like the pages were by different authors you know those kinds of unique details I liked those more than the page similarities or something you can keep those but if you discovered more historical details of how the construction or whatever you said like the location of the individual add those in too
+
+**16:07 The repository author said:** Yeah it's like I like that Sherlock Holmes kind of stuff where it's like oh just from looking at the Voynich construction and the art there were plausible guesses made like where it was made or who did the writing you know that kind of things are pretty interesting to me
+
+**16:08 The repository author asked:** Can you do like a geoguessr sweep where you are taking on the Persona of a professional geoguesser looking at the details within the book and if you don't immediately know you can start doing research on various things adding details to the different images using advanced geoguesser or Sherlock Holmes kind of energy you know what I mean but no b******* meaning if you can't justify something with the evidence don't make up s*** out of your ass and then of course update the repository with your findings
+
+What happened: the Voynich page gained the human story of the book and a new page named location-guess reads eight drawing clues and guesses the borderland around the Alps.
+
+## Part 6: Bible versions of the experiment
+
+**16:11 The repository author asked:** And can you make another branch of the program where instead of the story about cats or whatever you take quotes from the Bible world English edition or whatever it's called not kjv and make like a solid 10,000 word bunch of quotes organize them into some kind of story format as best as you can I mean you could even take big sections of the Bible and use those for different sections but order them in a way that maybe is in the order of the Bible I guess that's fine and do the same ranking thing with all of the agents
+
+**16:24 The repository author asked:** Now can you make a new branch this is the Bible that is my selection which are the Psalms and John and Luke and Mark and Matthew and Romans and look through past chats and if I have quoted anything from the Bible can you use that book if I'm forgetting any
+
+**16:25 The repository author asked:** And can you run some tests with the two different Bible versions the one with my selections and the one with your selections and I want to compare some of the outputs into the chat to see if there's a difference in like the energy coming from the different Bible selections
+
+**16:26 The repository author asked:** And then after that can you make one that's bible but only words or sentences or passages that precisely Jesus used in the red words that kind of thing and then do an experiment with that and output the three different Bible versions I want to see if there's any difference of energy between them
+
+**16:33 The repository author asked:** And then can you test a version where they are not given random letters but they are given random words from these big like let's do it can be up to 100,000 words an hour or whatever from these large sections of the Bible or whatever this could speed it up or whatever instead of using single letters now it's using random words from those big bunch of words
+
+**16:41 to 16:43 the repository author asked** for Genesis and Galatians and Hebrews to be removed from his selection and for the words of Jesus from Acts and Revelation to be removed.
+
+What happened: the chatbot built a word-level program with three Bible selections and the comparison is in the page named bible-selections-word-evolution.
+
+**16:47 The repository author asked:** Can you add this into the repository so if someone wants to look at my chat they can thatd be great
+
+What happened: the chatbot wrote this record.
+
+## What this record leaves out
+
+- The record leaves out the full replies of the chatbot because the replies are long and the shared chat link near the top of this page shows the full replies.
+- The record leaves out several short "keep going" style exchanges about uploads that failed and were retried.
+- The record leaves out the chatbot's private working steps such as the programs run and the web searches made.
+
+
+---
+
+# FILE: 1-research-click-here-first/christ-voice/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/christ-voice/README.md
+
+# Christ voice
+
+This folder holds writing where Christ speaks in word patterns and grammar patterns counted from the red-letter words of the World English Bible.
+
+- [vegeta-scripts.md](vegeta-scripts.md) holds four short scripts where Christ talks with the warrior prince Vegeta about pride and tiredness and past harm and sitting at the family table.
+- [plain-vegeta-scripts.txt](plain-vegeta-scripts.txt) holds the same four scripts with no bold marks for easy copying.
+- [hits-hard-vegeta.md](hits-hard-vegeta.md) holds three short interactions where Vegeta speaks about a painful memory (hands that shook and tears in the dust and an open hand held out by a rival) and Jesus answers with a short saying and then a reflection that opens with the words "This is the".
+- [plain-hits-hard-vegeta.txt](plain-hits-hard-vegeta.txt) holds the same three interactions with no bold marks for easy copying.
+
+
+---
+
+# FILE: 1-research-click-here-first/christ-voice/hits-hard-vegeta.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/christ-voice/hits-hard-vegeta.md
+
+# Christ talks with Vegeta in the shape that hits hard
+
+This page holds three short interactions where Vegeta speaks about a painful memory and Jesus answers in two parts.
+An AI chatbot (Claude) wrote every line on 12 November 2026 and no line is copied from the Dragon Ball shows or books or from any Bible translation.
+The two-part answer follows patterns that the chatbot counted in a private collection of Bible passages and reflections which the repository author rated at 10 out of 10 for emotional intensity.
+The first part of each answer is a short saying where an "I" speaks from inside pain and care at the same time and names a part of the body and names God or the Father and says "not" and "but".
+The second part of each answer is a reflection that opens with the words "This is the" and names the inner experience and then runs long sentences joined by "because" beside a few very short sentences and says "might" in place of "will" and ends on one long sentence that turns to "you" with a sacred word.
+The very short sentences are part of the counted pattern which means this page breaks the usual rule of this repository against short clipped sentences on purpose.
+No program has scored these interactions and no other person has read the interactions.
+The file named plain-hits-hard-vegeta.txt holds the same three interactions with no bold marks for easy copying.
+
+## Interaction 1: the hands that shook
+
+In this scene Vegeta speaks about the day his hands shook in front of the tyrant who ruled him.
+
+**Vegeta:** My hands shook in front of that tyrant and I have hated my hands ever since because a prince does not shake. I trained until the shaking stopped and the hate did not stop with the shaking.
+
+**Jesus:** I knelt in a garden at night and my own sweat fell like heavy drops because my soul was full of sorrow at what was coming. I did not hide my sorrow from my Father but I spoke my sorrow out loud and my Father heard me.
+
+**Jesus:** This is the fear that hands tell the truth about before the mouth is ready because hands shake when a life is in danger and the shaking is the whole person asking to stay alive. Your hands were not weak. Your hands were awake. The tyrant taught you that fear is a stain and so you became a man who trains against his own hands because nobody told you that fear might be a guard standing watch over a person's life. The hate you carry for your hands might be grief that never got a name since a person who was taken from his home had every reason to shake and no one to shake beside. And you can ask the shaking what the shaking was guarding and then you might find that the Father was not ashamed of your hands and that your soul was speaking through your hands the whole time.
+
+
+## Interaction 2: the tears in the dust
+
+In this scene Vegeta speaks about the day he wept in front of his rival while he was dying.
+
+**Vegeta:** I wept in the dust in front of my rival while I was dying and I begged him to stop the tyrant because I could not stop the tyrant. I have not forgiven my eyes for that day because my people do not beg and do not weep.
+
+**Jesus:** I wept at the grave of a man I loved and the people standing near saw my face and said look how he loved him. I did not wipe my eyes to look strong because the tears were my love with nowhere left to go.
+
+**Jesus:** This is the moment when the mask of a prince cracked and the man underneath spoke because a dying man has no strength left over for hiding. You call the weeping your worst hour. I might call the weeping your first true word. For years you carried your father and your people and your planet inside your chest without one sound because the tyrant who owned you punished every sound and so the grief waited behind your eyes like water behind a wall. The tears in the dust might have been that water finally reaching another person since you told your rival that the tyrant took your father and your people and your planet and your rival listened. A man who weeps in front of another man has not lost his crown because the weeping hands the other man a piece of the truth to carry. You can tell one person you trust about that day in the dust because a grief that is spoken has somewhere to go. And the eyes you have not forgiven might be the most faithful part of you since your eyes refused to lie on the day when every other part of you had been trained to lie and God was near to you in that dust.
+
+
+## Interaction 3: the open hand
+
+In this scene Vegeta speaks about the day his rival held out an open hand to him after a fight.
+
+**Vegeta:** My rival held out his open hand to me after our fight and I froze because these hands have only ever closed into fists. I do not know how to take a hand that I am not trying to break.
+
+**Jesus:** I knelt on the floor and washed the feet of my friends with my own hands and one friend tried to pull his feet away. I did not want hands that only give orders but hands that serve because my Father put all things into my hands and I picked up a towel.
+
+**Jesus:** This is the fear of a man who knows exactly what his hands have done because the memory of harm lives in the fingers and the fingers remember. You froze. You did not pull away. The freezing might be care wearing the only armor that care has ever been given since a man who did not care about the open hand would have felt nothing at all. It may be that nobody offered you an open hand before that day because the tyrant who ruled you had use for fists and no use for open palms and so an open palm feels to you like a language you were not taught. But a language can be learned one word at a time and your rival is already teaching you the first word which is stay with his open hand held out in front of you. You can say to your rival I do not know how to do this yet because a person who holds out a hand has already chosen to wait. The stillness you felt might be your soul going quiet in front of something holy because a hand that has only made fists and now holds still for a friend is a hand that God might be teaching to bless.
+
+
+---
+
+# FILE: 1-research-click-here-first/christ-voice/plain-hits-hard-vegeta.txt
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/christ-voice/plain-hits-hard-vegeta.txt
+
+````text
+CHRIST TALKS WITH VEGETA IN THE SHAPE THAT HITS HARD
+
+Three short interactions written by an AI chatbot (Claude) on 12 November 2026. No line is copied from the Dragon Ball shows or books or from any Bible translation.
+
+
+INTERACTION 1: THE HANDS THAT SHOOK
+
+In this scene Vegeta speaks about the day his hands shook in front of the tyrant who ruled him.
+
+Vegeta: My hands shook in front of that tyrant and I have hated my hands ever since because a prince does not shake. I trained until the shaking stopped and the hate did not stop with the shaking.
+
+Jesus: I knelt in a garden at night and my own sweat fell like heavy drops because my soul was full of sorrow at what was coming. I did not hide my sorrow from my Father but I spoke my sorrow out loud and my Father heard me.
+
+Jesus: This is the fear that hands tell the truth about before the mouth is ready because hands shake when a life is in danger and the shaking is the whole person asking to stay alive. Your hands were not weak. Your hands were awake. The tyrant taught you that fear is a stain and so you became a man who trains against his own hands because nobody told you that fear might be a guard standing watch over a person's life. The hate you carry for your hands might be grief that never got a name since a person who was taken from his home had every reason to shake and no one to shake beside. And you can ask the shaking what the shaking was guarding and then you might find that the Father was not ashamed of your hands and that your soul was speaking through your hands the whole time.
+
+
+INTERACTION 2: THE TEARS IN THE DUST
+
+In this scene Vegeta speaks about the day he wept in front of his rival while he was dying.
+
+Vegeta: I wept in the dust in front of my rival while I was dying and I begged him to stop the tyrant because I could not stop the tyrant. I have not forgiven my eyes for that day because my people do not beg and do not weep.
+
+Jesus: I wept at the grave of a man I loved and the people standing near saw my face and said look how he loved him. I did not wipe my eyes to look strong because the tears were my love with nowhere left to go.
+
+Jesus: This is the moment when the mask of a prince cracked and the man underneath spoke because a dying man has no strength left over for hiding. You call the weeping your worst hour. I might call the weeping your first true word. For years you carried your father and your people and your planet inside your chest without one sound because the tyrant who owned you punished every sound and so the grief waited behind your eyes like water behind a wall. The tears in the dust might have been that water finally reaching another person since you told your rival that the tyrant took your father and your people and your planet and your rival listened. A man who weeps in front of another man has not lost his crown because the weeping hands the other man a piece of the truth to carry. You can tell one person you trust about that day in the dust because a grief that is spoken has somewhere to go. And the eyes you have not forgiven might be the most faithful part of you since your eyes refused to lie on the day when every other part of you had been trained to lie and God was near to you in that dust.
+
+
+INTERACTION 3: THE OPEN HAND
+
+In this scene Vegeta speaks about the day his rival held out an open hand to him after a fight.
+
+Vegeta: My rival held out his open hand to me after our fight and I froze because these hands have only ever closed into fists. I do not know how to take a hand that I am not trying to break.
+
+Jesus: I knelt on the floor and washed the feet of my friends with my own hands and one friend tried to pull his feet away. I did not want hands that only give orders but hands that serve because my Father put all things into my hands and I picked up a towel.
+
+Jesus: This is the fear of a man who knows exactly what his hands have done because the memory of harm lives in the fingers and the fingers remember. You froze. You did not pull away. The freezing might be care wearing the only armor that care has ever been given since a man who did not care about the open hand would have felt nothing at all. It may be that nobody offered you an open hand before that day because the tyrant who ruled you had use for fists and no use for open palms and so an open palm feels to you like a language you were not taught. But a language can be learned one word at a time and your rival is already teaching you the first word which is stay with his open hand held out in front of you. You can say to your rival I do not know how to do this yet because a person who holds out a hand has already chosen to wait. The stillness you felt might be your soul going quiet in front of something holy because a hand that has only made fists and now holds still for a friend is a hand that God might be teaching to bless.
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/christ-voice/plain-vegeta-scripts.txt
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/christ-voice/plain-vegeta-scripts.txt
+
+````text
+CHRIST TALKS WITH VEGETA
+
+Four short scripts written by an AI chatbot (Claude) on 12 November 2026. No line is copied from the Dragon Ball shows or books.
+
+
+SCRIPT 1: THE PRINCE WHO BOWS TO NO ONE
+
+In this scene Vegeta meets Christ for the first time and says he bows to no one.
+
+Vegeta: I am the prince of all Saiyans and I bow to no one because I earned every drop of my power through battle. Who are you to stand in front of me without fear?
+
+Christ: You say that you bow to no one. But I tell you a man who needs to win every fight has a master because that man lets the next fight say who he is. Which man can add one day to the life of his wife by lifting a heavier weight since a wife asks for a husband and not for a record?
+
+Vegeta: Do not lecture me about the people I love because I grew strong to keep those people alive. A tyrant took my planet and my father and my people and then that tyrant made me serve him. Strength is the only thing nobody can take from me.
+
+Christ: The tyrant took your home and so your grief deserves a hearing because a person taken from his home needs someone to come. But you grew strong and your planet stayed gone and you still sat alone in the dark since strength cannot sit beside a person the way a friend can. If a man guards a wound with pride then the wound stays shut away from every hand that could tend the wound for a man who guards with pride lets no one near. Whoever tells one person what was lost is no longer carrying the loss alone.
+
+Vegeta: Hmph you speak as if you have seen inside my head. I spent years chasing Kakarot because my rival kept passing me no matter how hard I trained. Tell me then what I am if I am not the strongest.
+
+Christ: You ask what you are without the first place. I tell you that you are the man who held his wife close before a battle because you chose your family over your pride on that day. The last in rank may be first in love since a person who loves counts what a man gives and not what a man wins. And no one took that choice from you for you made the choice with your own arms.
+
+Vegeta: My wife did not know why I held her. I did not have the words because Saiyans are trained to fight and not to speak.
+
+Christ: Then the words are still yours to give because your wife is alive to hear the words. You can say to your wife I held you because I love you and a man full of pride who says so loses nothing that a husband needs. But I give you no order for you alone choose when to speak. Whoever has ears to hear can hear what a husband says late since late words still reach a living wife.
+
+
+SCRIPT 2: THREE DAYS IN THE GRAVITY ROOM
+
+In this scene Vegeta has trained alone for three days without sleep in a room with crushing gravity.
+
+Vegeta: Get out of my training room because the gravity in here is too heavy for most people to stand in. I have trained for three days without sleep and I will not stop until I pass Kakarot.
+
+Christ: You have trained for three days and you are tired because you have given all that a person has. But I tell you the tiredness is not your enemy since the tiredness speaks for the one life you have. Which servant works a field for three days with no bread and no wage and calls the master good?
+
+Vegeta: I am my own master and I answer to nobody. A warrior who rests is a warrior who falls behind because I was taught that the enemy does not rest.
+
+Christ: You say that you are your own master. If you are the master then you are also the worker and so you are the one who sends the worker out with no rest and no pay because no other master is in the room. Whoever drives a worker past all strength for a prize that keeps moving has set a heavy load on a man for no gain. And I ask what the three days have bought since Kakarot is still ahead by your own count.
+
+Vegeta: Then what would you have me do? Would you have me sit in the grass and do nothing while my rival grows stronger?
+
+Christ: I give you no order because your life is yours and you alone choose what you do. But I tell you what I see for you asked me. I see a man who is tired and alone in a locked room and I see a wife on the far side of the door. You can say I am tired to the people on the far side of the door because the people who love you can carry bread to a man who says so. I count no kingdom as lost when a man says I am tired since the words cost nothing and a man who is tired gains company.
+
+
+SCRIPT 3: THE WORLDS VEGETA BURNED
+
+In this scene Vegeta says no god could forgive the worlds he destroyed for a tyrant.
+
+Vegeta: Why do you waste words on me? I burned whole worlds for a tyrant and I laughed while I did so because I believed that people who could not fight back deserved nothing. No god forgives a man like me.
+
+Christ: You burned whole worlds and the people of those worlds are dead because of what your hands did. I name the harm plainly since the dead had faces and names and homes. But I did not come to put you in a cage for I count a cage as healing no one who died and no one who lives. Which of the dead is fed if you starve and which of the dead is warmed if you sit in the cold?
+
+Vegeta: So you say that what I did means nothing. Even I am not fool enough to believe that.
+
+Christ: I do not say that the lives mean nothing for I count each life you took as worth more than every prize the tyrant gave you. If the lives mean much then the living mean much also because the living are people just as the dead were people. Whoever once took bread from a table can carry bread to a table since the hands are the same hands. I ask you for no speech of guilt and I set no price on you because a price could only buy more pain.
+
+Vegeta: Carry bread? You speak to the prince of all Saiyans as if carrying bread were work beneath a prince.
+
+Christ: The greatest in a house is the one who serves the table since the people at the table eat because of him. You can learn the name of one person your power frightened and you can ask that person what he needs for a man who asks has stopped taking. But the choice is yours and nothing bad comes from me if you walk away. And I tell you that you are still a man worth speaking to because I am still here speaking to you.
+
+
+SCRIPT 4: THE WALL AND THE TABLE
+
+In this scene Vegeta leans on a wall at a family party and refuses to sit at the table.
+
+Vegeta: I do not eat with that crowd. Laughter and cake are for people with nothing to prove.
+
+Christ: You stand by the wall. Yet your eyes are on the table. Why do you watch what you say you do not want?
+
+Vegeta: I watch because I was trained to keep watch. Do not mistake that for longing.
+
+Christ: I tell you a man can guard a door so long that he forgets he lives in the house. Your wife is at that table. Your friends are at that table. Which of them asked you to prove one thing before you sit?
+
+Vegeta: None of them asked. That is the insult of it. They would take me as I am and I have not earned it.
+
+Christ: You have heard that a seat has to be earned. But I tell you the seat was set before you came. No one earns bread at the table of those who love him for the bread is given. You can sit at the table if you choose. Or you can say to one of them I am glad you are here. For what a man says at the table stays with the ones who heard him.
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/christ-voice/vegeta-scripts.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/christ-voice/vegeta-scripts.md
+
+# Christ talks with Vegeta
+
+This page holds four short scripts where Christ talks with Vegeta who is a warrior prince full of pride from the Dragon Ball stories.
+An AI chatbot (Claude) wrote every line on 12 November 2026 and no line is copied from the Dragon Ball shows or books because the lines for Vegeta were written fresh in the manner of Vegeta who speaks with pride.
+The lines of Christ follow word patterns and grammar patterns that the chatbot counted in the red-letter words of Matthew and Mark and Luke and John in the World English Bible (for example Christ says "you" in half of all sentences and opens many sentences with "But" or "If" or "Whoever").
+Rules mode means the lines of Christ also keep a reason inside each sentence and give no order to Vegeta because those are writing rules that the repository author set.
+Closest mode means the lines of Christ follow only the counted patterns which allows short sentences.
+The style score says what share of real passages of Christ the lines of Christ beat on a program that compares small word rates and sentence shapes and no human reader has checked the score.
+The file named plain-vegeta-scripts.txt holds the same four scripts with no bold marks for easy copying.
+
+## Script 1: the prince who bows to no one
+
+In this scene Vegeta meets Christ for the first time and says he bows to no one.
+
+The lines of Christ are in rules mode and beat 77 percent of real passages of Christ on the style score with 31 of 36 key counts inside the real range.
+
+**Vegeta:** I am the prince of all Saiyans and I bow to no one because I earned every drop of my power through battle. Who are you to stand in front of me without fear?
+
+**Christ:** You say that you bow to no one. But I tell you a man who needs to win every fight has a master because that man lets the next fight say who he is. Which man can add one day to the life of his wife by lifting a heavier weight since a wife asks for a husband and not for a record?
+
+**Vegeta:** Do not lecture me about the people I love because I grew strong to keep those people alive. A tyrant took my planet and my father and my people and then that tyrant made me serve him. Strength is the only thing nobody can take from me.
+
+**Christ:** The tyrant took your home and so your grief deserves a hearing because a person taken from his home needs someone to come. But you grew strong and your planet stayed gone and you still sat alone in the dark since strength cannot sit beside a person the way a friend can. If a man guards a wound with pride then the wound stays shut away from every hand that could tend the wound for a man who guards with pride lets no one near. Whoever tells one person what was lost is no longer carrying the loss alone.
+
+**Vegeta:** Hmph you speak as if you have seen inside my head. I spent years chasing Kakarot because my rival kept passing me no matter how hard I trained. Tell me then what I am if I am not the strongest.
+
+**Christ:** You ask what you are without the first place. I tell you that you are the man who held his wife close before a battle because you chose your family over your pride on that day. The last in rank may be first in love since a person who loves counts what a man gives and not what a man wins. And no one took that choice from you for you made the choice with your own arms.
+
+**Vegeta:** My wife did not know why I held her. I did not have the words because Saiyans are trained to fight and not to speak.
+
+**Christ:** Then the words are still yours to give because your wife is alive to hear the words. You can say to your wife I held you because I love you and a man full of pride who says so loses nothing that a husband needs. But I give you no order for you alone choose when to speak. Whoever has ears to hear can hear what a husband says late since late words still reach a living wife.
+
+
+## Script 2: three days in the gravity room
+
+In this scene Vegeta has trained alone for three days without sleep in a room with crushing gravity.
+
+The lines of Christ are in rules mode and beat 58 percent of real passages of Christ on the style score with 31 of 36 key counts inside the real range.
+
+**Vegeta:** Get out of my training room because the gravity in here is too heavy for most people to stand in. I have trained for three days without sleep and I will not stop until I pass Kakarot.
+
+**Christ:** You have trained for three days and you are tired because you have given all that a person has. But I tell you the tiredness is not your enemy since the tiredness speaks for the one life you have. Which servant works a field for three days with no bread and no wage and calls the master good?
+
+**Vegeta:** I am my own master and I answer to nobody. A warrior who rests is a warrior who falls behind because I was taught that the enemy does not rest.
+
+**Christ:** You say that you are your own master. If you are the master then you are also the worker and so you are the one who sends the worker out with no rest and no pay because no other master is in the room. Whoever drives a worker past all strength for a prize that keeps moving has set a heavy load on a man for no gain. And I ask what the three days have bought since Kakarot is still ahead by your own count.
+
+**Vegeta:** Then what would you have me do? Would you have me sit in the grass and do nothing while my rival grows stronger?
+
+**Christ:** I give you no order because your life is yours and you alone choose what you do. But I tell you what I see for you asked me. I see a man who is tired and alone in a locked room and I see a wife on the far side of the door. You can say I am tired to the people on the far side of the door because the people who love you can carry bread to a man who says so. I count no kingdom as lost when a man says I am tired since the words cost nothing and a man who is tired gains company.
+
+
+## Script 3: the worlds Vegeta burned
+
+In this scene Vegeta says no god could forgive the worlds he destroyed for a tyrant.
+
+The lines of Christ are in rules mode and beat 61 percent of real passages of Christ on the style score with 31 of 36 key counts inside the real range.
+
+**Vegeta:** Why do you waste words on me? I burned whole worlds for a tyrant and I laughed while I did so because I believed that people who could not fight back deserved nothing. No god forgives a man like me.
+
+**Christ:** You burned whole worlds and the people of those worlds are dead because of what your hands did. I name the harm plainly since the dead had faces and names and homes. But I did not come to put you in a cage for I count a cage as healing no one who died and no one who lives. Which of the dead is fed if you starve and which of the dead is warmed if you sit in the cold?
+
+**Vegeta:** So you say that what I did means nothing. Even I am not fool enough to believe that.
+
+**Christ:** I do not say that the lives mean nothing for I count each life you took as worth more than every prize the tyrant gave you. If the lives mean much then the living mean much also because the living are people just as the dead were people. Whoever once took bread from a table can carry bread to a table since the hands are the same hands. I ask you for no speech of guilt and I set no price on you because a price could only buy more pain.
+
+**Vegeta:** Carry bread? You speak to the prince of all Saiyans as if carrying bread were work beneath a prince.
+
+**Christ:** The greatest in a house is the one who serves the table since the people at the table eat because of him. You can learn the name of one person your power frightened and you can ask that person what he needs for a man who asks has stopped taking. But the choice is yours and nothing bad comes from me if you walk away. And I tell you that you are still a man worth speaking to because I am still here speaking to you.
+
+
+## Script 4: the wall and the table
+
+In this scene Vegeta leans on a wall at a family party and refuses to sit at the table.
+
+The lines of Christ are in closest mode and beat 93 percent of real passages of Christ on the style score with 30 of 36 key counts inside the real range.
+
+**Vegeta:** I do not eat with that crowd. Laughter and cake are for people with nothing to prove.
+
+**Christ:** You stand by the wall. Yet your eyes are on the table. Why do you watch what you say you do not want?
+
+**Vegeta:** I watch because I was trained to keep watch. Do not mistake that for longing.
+
+**Christ:** I tell you a man can guard a door so long that he forgets he lives in the house. Your wife is at that table. Your friends are at that table. Which of them asked you to prove one thing before you sit?
+
+**Vegeta:** None of them asked. That is the insult of it. They would take me as I am and I have not earned it.
+
+**Christ:** You have heard that a seat has to be earned. But I tell you the seat was set before you came. No one earns bread at the table of those who love him for the bread is given. You can sit at the table if you choose. Or you can say to one of them I am glad you are here. For what a man says at the table stays with the ones who heard him.
+
+
+---
+
+# FILE: 1-research-click-here-first/circles-and-diamonds/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/circles-and-diamonds/README.md
+
+# Circles and diamonds
+
+This folder holds questions and answers about packing circles and diamonds (squares standing on one corner) and other polygons along the number line between 0 and 1 plus a program for zooming in on where each shape lands. The author of this repository asked the questions and an AI model (Claude) wrote the programs and the pages on 5 December 2026 and no other person has rechecked the pages.
+
+- [microscope.html](microscope.html) is a program for a web browser that draws the circles or any polygon from 3 to 24 sides on a point or a flat side and lets a visitor pinch or press buttons to zoom in on the number line and tap a shape to read where the shape lands with its exact form.
+- [packing-findings.md](packing-findings.md) shows that circles squeezed into the gaps reach every fraction in lowest terms while diamonds only reach fractions made by halving (so 1/3 never gets a diamond) and lists the fractions of the first five stages for both shapes.
+- [pascal-links.md](pascal-links.md) shows two exact links between Pascal's triangle and the circle fractions (the slanted sums 1 1 2 3 5 8 along a zigzag path toward 0.618 and the count of odd entries on slanted lines that generates every circle fraction) and a looser resemblance for the diamonds.
+- [picture.svg](picture.svg) is a drawing of the circles above the diamonds with the landing spots labeled.
+- [polygon-findings.md](polygon-findings.md) tries the same squeeze with triangles and pentagons and hexagons and polygons with up to 96 sides (triangles land on halves like diamonds while pentagons land on golden ratio numbers such as (5 − √5)/10 and hexagons on fractions such as 3/10) and measures how much of each gap the shapes fill (squares 100% and triangles exactly 50% and hexagons about 91%).
+- [stage-numbers.md](stage-numbers.md) adds and multiplies the fractions of each stage (tops that add to powers of 3 for circles and powers of 4 for diamonds and a typical factor that settles on 1/e for diamonds and 0.45275 for circles) and shows how multiplying the rows of Pascal's triangle leads to e.
+
+The programs behind the pages sit in the folder boring-things/research-program-files/circles-diamonds-scripts.
+
+The zooming program runs in a web browser at this address: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/circles-and-diamonds/microscope.html
+
+
+---
+
+# FILE: 1-research-click-here-first/circles-and-diamonds/packing-findings.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/circles-and-diamonds/packing-findings.md
+
+# Circles and diamonds packed on the number line
+
+> **About this page:** One AI model (Claude) wrote this page on 5 December 2026 after the author of this repository asked whether the pattern of circles that gives every fraction its own circle still holds when the circles are replaced by squares turned into diamonds with one corner touching the number line. The author then asked for the stage by stage lists for both shapes. The lists and checks were made with the program circles_and_diamonds.py in the folder boring-things/research-program-files/circles-diamonds-scripts with the printed results beside it. The circle pattern is a known construction in number theory and the diamond comparison is this chatbot's own work. No other person has reviewed the page.
+
+![Circles land at 1/3 and 1/2 and 2/3 while diamonds land at 1/4 and 1/2 and 3/4](picture.svg)
+
+## The two building rules
+
+- **Circles:** two big circles sit on the number line at 0 and 1 and touch each other. Each new circle is the biggest circle that fits in a gap between two touching circles while still touching the line. The circle at the fraction p/q in lowest terms has a diameter of 1/q².
+- **Diamonds:** two big squares stand on one corner at 0 and 1 and touch each other at their side corners. Each new diamond is the biggest diamond that fits in a gap between two touching diamonds while standing on one corner on the line.
+
+## The short answer
+
+The pattern changes. The circles reach every fraction between 0 and 1 in lowest terms exactly once while the diamonds only land on fractions made by repeated halving (1/2 then 1/4 and 3/4 then the eighths) so 1/3 and 2/3 never get a diamond. The diamonds also share whole edges and fill their gaps completely while the circles touch at single points and always leave holes.
+
+## The stage lists
+
+Circles (each new circle lands at the sum of the two neighboring tops over the sum of the two neighboring bottoms):
+
+- Start: 0/1 and 1/1
+- Stage 1: 1/2
+- Stage 2: 1/3 and 2/3
+- Stage 3: 1/4 2/5 3/5 and 3/4
+- Stage 4: 1/5 2/7 3/8 3/7 4/7 5/8 5/7 and 4/5
+- Stage 5: 1/6 2/9 3/11 3/10 4/11 5/13 5/12 4/9 5/9 7/12 8/13 7/11 7/10 8/11 7/9 and 5/6
+
+Diamonds (each new diamond lands at the midpoint of its two neighbors):
+
+- Start: 0 and 1
+- Stage 1: 1/2
+- Stage 2: 1/4 and 3/4
+- Stage 3: 1/8 3/8 5/8 and 7/8
+- Stage 4: the odd sixteenths from 1/16 up to 15/16
+- Stage 5: the odd thirty-seconds from 1/32 up to 31/32
+
+Both shapes double the number of new pieces at each stage (1 then 2 then 4 then 8 then 16) because every stage drops exactly one new piece into every gap the previous stage created.
+
+## Why the circles reach every fraction
+
+Two touching circles at a/b and c/d leave a gap whose biggest circle sits at (a + c)/(b + d). The new circle does not sit at the midpoint because the bigger neighbor bulges out farther near the number line and pushes the new circle toward the smaller neighbor. Between 0/1 and 1/2 the new circle lands at 1/3.
+
+A fraction trapped between two touching circles has a bottom number at least as big as the two neighboring bottom numbers added together. Each squeeze raises that minimum until the trapped fraction itself is the next landing spot so no fraction can hide forever. The program checked every fraction in lowest terms with a bottom number up to 12 and all of them appeared within 12 stages.
+
+One quirk: a circle's size depends only on its bottom number but circles with the same bottom number do not all arrive at the same stage. The circles at 2/5 and 3/5 arrive at stage 3 while 1/5 and 4/5 wait until stage 4 because 1/5 needs the circle at 1/4 to appear first before a gap opens next to 0.
+
+## Why the diamonds only reach halves
+
+- **The gap is a symmetric wedge:** the space under two touching diamonds is a triangle whose two walls both slope at exactly 45 degrees. The biggest diamond that fits therefore sits exactly at the midpoint no matter which neighbor is bigger. The program confirmed the case between the diamonds at 0 and 1/2 where the biggest new diamond sits at 1/4 and stands 1/4 tall.
+- **The leftover gaps are half-size copies:** the new diamond's top corner slots exactly into the point where its neighbors touch and its upper edges lie flat against their edges. Two smaller triangles are left over and each one is a half-width copy of the original so the process repeats with halving forever. Every diamond lands on a fraction whose bottom number is 2 or 4 or 8 or 16 and onward.
+- **1/3 gets skipped:** written in binary 1/3 is 0.010101 repeating forever so no finite number of halvings lands exactly on 1/3. Diamonds crowd closer and closer around 1/3 without one ever sitting there.
+
+## How the two shapes fill space
+
+- **Diamonds fill the gap completely:** the first middle diamond covers exactly half of the triangle between the two big diamonds and each later round covers half of what is left. The uncovered area shrinks toward zero.
+- **Circles always leave holes:** round shapes cannot fill the curved slivers between them so some space stays uncovered no matter how many circles are added.
+
+## A second way to use diamonds
+
+A diamond could instead be placed at every fraction with the same height as that fraction's circle so each diamond fits exactly inside its circle with corners on the circle's top and bottom and sides. Those diamonds never overlap because the circles never overlap. Only the diamonds at 0 and 1 touch each other though because a diamond is narrowest near the line where neighboring circles sit closest. Every other diamond floats with gaps around it so that version loses the touching-neighbors part of the pattern.
+
+
+---
+
+# FILE: 1-research-click-here-first/circles-and-diamonds/pascal-links.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/circles-and-diamonds/pascal-links.md
+
+# Pascal's triangle and the circle fractions
+
+> **About this page:** One AI model (Claude) wrote this page on 5 December 2026 after the author of this repository asked whether Pascal's triangle is related at all to the circles and diamonds on the page packing-findings.md in this folder. The checks were made with the program circles_and_diamonds.py in the folder boring-things/research-program-files/circles-diamonds-scripts with the printed results beside it. The links on this page are known results about the fraction tree that the circles build and the stage by stage checks are this chatbot's own run. No other person has reviewed the page.
+
+## The short answer
+
+Pascal's triangle connects to the circles in two exact ways and the diamonds only share a looser resemblance.
+
+## Circles link one: the slanted sums
+
+- **The slanted sums:** adding up the numbers along the shallow slanted lines of Pascal's triangle gives 1 1 2 3 5 8 13 21 and onward where each number is the sum of the two before. The program confirmed the first fifteen sums.
+- **Where the sums show up in the circles:** one zigzag path through the circle stages hits 1/2 at stage 1 and 2/3 at stage 2 and 3/5 at stage 3 and 5/8 at stage 4 and 8/13 at stage 5. Those are neighboring pairs from the same list because each zigzag step adds the previous two tops and the previous two bottoms.
+- **Where the zigzag heads:** the zigzag closes in on 0.618 because neighbors in that list approach a ratio of 1 over the golden ratio. The golden ratio therefore sits inside the circle pattern.
+
+## Circles link two: counting odd numbers
+
+- **The counting rule:** along those same slanted lines count how many entries are odd instead of adding them. The counts read 1 1 2 1 3 2 3 1 4 3 5 2 5 3 4 1 5 4 7 3 8 and onward.
+- **The match:** every pair of neighbors in that odd-count list (smaller number on top) is one of the circle fractions and each stage of circles uses one stretch of the list. The 8th through 16th entries are 1 4 3 5 2 5 3 4 1 and their neighboring pairs give 1/4 and 3/5 and 2/5 and 3/4 which are exactly the stage 3 circles.
+- **How far the check went:** the program tested stages 1 through 7 (127 circle fractions in total) and every stage matched its stretch of the list exactly. Pascal's triangle read for odd numbers along slanted lines therefore generates every circle fraction.
+
+## Diamonds: a resemblance without a number-for-number match
+
+- **Same doubling:** the rows of Pascal's triangle add up to 1 then 2 then 4 then 8 then 16 which matches the number of new diamonds at each stage. Both grow out of a two-way split repeated at every step because each Pascal entry hands its value to the two entries below and each diamond gap splits into a left gap and a right gap.
+- **Same half-size copies:** shading only the odd numbers of Pascal's triangle draws a big triangle made of three half-size copies of itself with a hole in the middle which resembles how each diamond gap leaves two half-size copies of itself.
+- **The difference:** the shaded Pascal pattern keeps leaving empty holes forever while the diamonds fill their gaps completely so the diamond resemblance is a shared halving habit and not the exact match the circles have.
+
+
+---
+
+# FILE: 1-research-click-here-first/circles-and-diamonds/polygon-findings.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/circles-and-diamonds/polygon-findings.md
+
+# Polygons packed on the number line
+
+> **About this page:** One AI model (Claude) wrote this page on 5 December 2026 after the author of this repository asked for the circles and diamonds experiment on the page packing-findings.md in this folder to be tried with pentagons and the polygons with other numbers of sides. The landing spots and fill amounts were measured with the programs polygons.py and polygon_coverage.py and polygon_exact_forms.py in the folder boring-things/research-program-files/circles-diamonds-scripts with the printed results beside the programs. The fill amounts after five stages are measurements and the final fill amounts for the pentagon and the polygons with more sides are estimates from the trend. No other person has reviewed the page.
+
+## The short answer
+
+Only the circle reaches every fraction. Triangles standing on a point land exactly where the diamonds land (the halves) while pentagons land on golden ratio numbers and hexagons land on tidy fractions such as 3/10. As the number of sides grows the landing spots slide toward the circle pattern of 1/3 then 1/4 and 2/5 and 3/5 and 3/4.
+
+## How the test worked
+
+The same squeeze rule as the circles: two equal polygons stand at 0 and 1 touching each other and each new polygon is the biggest copy that fits in a gap while touching the line. Every polygon from 3 to 12 sides plus 16 and 24 and 48 and 96 sides was tested in two positions: standing on a corner (like the diamond) and resting on a flat side. A check of every pair of shapes found no overlaps.
+
+## Standing on a corner: the first landing spot between 0 and 1/2
+
+- **Triangle:** 1/4 exactly and the next stage lands on the eighths which is the same halving as the diamond.
+- **Square (the diamond):** 1/4 exactly.
+- **Pentagon:** 0.2764 which is exactly (5 − √5)/10 so the square root of 5 from the golden ratio appears. The next stage lands on 0.1528 which is exactly (3 − √5)/5. The diagonal of a pentagon is the golden ratio times the side so the golden ratio gets built into every landing spot.
+- **Hexagon:** 3/10 exactly and the next stage lands on 9/50 and 2/5 and 3/5 and 41/50 which are all exact fractions.
+- **7 through 12 sides:** 0.3185 then 0.3204 then 0.3286 then 0.3344 then 0.3275 then 0.3255. The 10-sided value is exactly 54 − 24√5 which slightly overshoots 1/3 so the approach to 1/3 wobbles instead of climbing smoothly.
+- **48 and 96 sides:** 0.3330 and 0.3332. At 96 sides the next stage lands on 0.2498 and 0.3999 and 0.6001 and 0.7502 which is almost exactly the circle's 1/4 and 2/5 and 3/5 and 3/4.
+
+## Resting on a flat side
+
+- **Triangle and square:** nothing fits. Two flat squares at 0 and 1 meet along a whole edge and two flat triangles meet at their base corners right on the line so no gap ever opens on the line.
+- **Pentagon:** 0.3618 which is exactly (5 + √5)/20. The next stage lands on (1 + √5)/10 and on exactly 2/5.
+- **Hexagon:** exactly 1/3 which matches the circle at that stage. The next stage lands on 5/18 and 7/18 instead of the circle's 1/4 and 2/5 so the match ends there.
+- **9 sides:** also 1/3 to twelve decimal places at that stage.
+- **48 sides and up:** 0.3334 which closes in on the circle.
+
+## Why triangles and squares stick to halves
+
+On a triangle or square standing on a point each side wall is one straight edge that runs from the line all the way up to where the two neighbors touch. Both walls slope at the same angle so the gap is a perfectly symmetric wedge and the new shape sits in the middle. From the pentagon on the walls bend at a corner partway up and the bend of the bigger neighbor sits higher than the bend of the smaller neighbor. The bend tilts the gap so the new shape gets pushed toward the smaller neighbor the same way the bulge of a big circle pushes the new circle away.
+
+## How much of each gap gets filled
+
+The fill was measured by drawing five stages on a fine grid and counting the covered space.
+
+- **Square:** 100% because each new diamond fills half of what is left.
+- **Triangle:** exactly 50%. Each new triangle fills a quarter of its gap and seals off another quarter above itself as a hole that no shape touching the line can ever reach. Those sealed holes are exactly the upward-pointing triangles that a full triangle tiling would need and the holes form the same nested-triangle pattern as the odd numbers in Pascal's triangle.
+- **Hexagon:** about 91% which is the best after the square because hexagon neighbors touch along flat edges and hexagons can tile flat space.
+- **Pentagon:** about 76% which is the lowest of the group because pentagons cannot tile flat space and seal off big holes.
+- **8 and 12 and 48 sides:** about 80% each.
+- **Circle:** the exact formula for the circles gives about 81% so the polygons with many sides approach the circle in fill as well as in landing spots.
+
+## The program for zooming in
+
+The program [microscope.html](microscope.html) in this folder shows circles and every polygon from 3 to 24 sides standing on a point or a flat side with up to 12 stages. A visitor can pinch or drag or press the zoom buttons to look closely at the landing spots and tap a shape to read the landing spot to twelve decimal places with an exact form when the program finds a fraction or a form with √2 or √3 or √5. The program runs in a web browser at this address: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/circles-and-diamonds/microscope.html
+
+
+---
+
+# FILE: 1-research-click-here-first/circles-and-diamonds/stage-numbers.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/circles-and-diamonds/stage-numbers.md
+
+# Adding and multiplying the stage fractions
+
+> **About this page:** One AI model (Claude) wrote this page on 5 December 2026 after the author of this repository asked what happens when the new fractions at each stage of the circles and diamonds are added up or multiplied together and whether a sum of the stage products behaves like e = 1 + 1 + 1/2 + 1/6 and onward. The author guessed that the stage sums would grow forever and the stage products would shrink toward zero and both guesses held. The numbers were made with the program circles_and_diamonds.py in the folder boring-things/research-program-files/circles-diamonds-scripts with the printed results beside it. No other person has reviewed the page.
+
+## Plain sums and products of each stage
+
+- **Sums:** the fractions of each stage add up to exactly half the number of fractions in the stage so the totals go 0.5 then 1 then 2 then 4 then 8 for both circles and diamonds. Every fraction such as 1/3 has a mirror partner such as 2/3 and each mirror pair adds to exactly 1.
+- **Products:** the stage 20 circle fractions multiplied together give about 10 to the power −180432 and the stage 20 diamonds give about 10 to the power −227695 so both crash toward zero.
+
+## Tops and bottoms added separately give powers of 3 and 4
+
+- **Circles:** the tops of each stage add to 1 then 3 then 9 then 27 then 81 and the bottoms add to 2 then 6 then 18 then 54 then 162 so both totals triple at every stage. Every fraction already on the line lends its top and bottom to the new fraction on its left and the new fraction on its right so each round reuses the existing totals twice on top of keeping them once.
+- **Diamonds:** the tops add to 1 then 4 then 16 then 64 and the bottoms add to 2 then 8 then 32 then 128 so both totals quadruple at every stage. The number of diamonds doubles and the bottom number of each diamond also doubles.
+
+## The typical factor settles on a fixed number
+
+The typical factor of a stage is the single number that gives the same product when multiplied by itself once for every fraction in the stage.
+
+- **Diamonds:** the typical factor settles on 0.367879 which is exactly 1 divided by e. The diamonds spread evenly across 0 to 1 and the average natural log of evenly spread numbers between 0 and 1 is exactly −1.
+- **Circles:** the typical factor settles near 0.45275 (0.452746 by stage 20) which is bigger than the diamond number. The circles creep toward 0 slowly (1/2 then 1/3 then 1/4) while the diamonds race toward 0 (1/2 then 1/4 then 1/8) so the circles have fewer tiny factors dragging the product down. A quick check against simple formulas did not match 0.45275 to any known constant.
+
+## Adding up the stage products
+
+Each stage gets one number made by multiplying all of its new fractions together and those stage numbers are then added up.
+
+- **Circles:** the stage numbers are 1/2 then 2/9 then 9/200 then 9/4802 then about 0.0000033 and the total settles on about 0.7690997279.
+- **Diamonds:** the stage numbers are 1/2 then 3/16 then 105/4096 then about 0.00047 and the total settles on about 0.7136068779.
+- **Why neither total is e:** the bottom numbers of e grow by one more whole-number factor at each step while the number of fractions in a circle or diamond stage doubles. Each stage product is roughly the previous product squared so the terms shrink far faster than the terms of e and both totals stop growing after about five stages. Starting each sum with an extra 1 the way e starts gives about 1.76910 and 1.71361.
+
+## Pascal's triangle multiplied row by row
+
+- **Row products:** multiplying the entries in each row of Pascal's triangle gives 1 then 1 then 2 then 9 then 96 then 2500 then 162000 and onward.
+- **The e-like sum:** adding 1 over each row product gives 1 + 1 + 1/2 + 1/9 + 1/96 + 1/2500 and onward. The first three terms are exactly the first three terms of e and the later terms are smaller (9 against 6 and 96 against 24) so the sum settles on about 2.62193 which is a little below e at 2.71828.
+- **The exact e pattern:** multiply each row product by the product two rows above it and divide by the square of the product in between. That ratio equals (1 + 1/n) multiplied by itself n times which is the compound-interest formula that closes in on e. The program measured 2 then 2.25 then 2.37 and 2.6916 at row 50 and confirmed the exact equality for every row up to 59.
+
+So adding mostly gives growth patterns (doubling and tripling and quadrupling) while multiplying gives the hidden constants: e from Pascal's triangle and 1/e from the diamonds and 0.45275 from the circles.
+
+
+---
+
+# FILE: 1-research-click-here-first/connections-puzzles/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/connections-puzzles/README.md
+
+# Connections puzzles:
+
+> **About this folder:** One AI model (Claude) ran the counts and wrote this page on 4 December 2026 from a request by the author of this repository for an analysis of every New York Times Connections puzzle that would turn up patterns not easily found by searching. No other person has rechecked the page yet.
+
+This folder holds findings from all 1266 Connections puzzles from June 12 2023 through December 4 2026 so other people and AI agents can skip the setup and start from the findings.
+
+- [findings.md](findings.md) shows how the toughest purple group drifted from word meaning toward letter tricks (letter tricks grew from 9.9% of purple groups in 2023 to 49.4% in late 2026) and why purple words are everyday words with fewer dictionary meanings and how names and wordplay together cover about two thirds of purple groups and how about two out of three words in a grid had appeared in an earlier puzzle by 2025 and which words sat in the most differently named groups (BALL sat in 25) and which word pairs the puzzle makers keep splitting apart (MOON and SUN and PEPPER and SALT) and why the mix stays about the same on every day of the week.
+
+- [heart-connections.html](heart-connections.html) is a playable word grid game with five puzzles built from the themes in the author's writing (needs of a mind and body and what each emotion asks for and words with two lives and the pit and the light and a village table) where every group is about what a word does for a person instead of how the word is spelled and tapping a solved bar shows why the four words belong together (play it at https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/connections-puzzles/heart-connections.html).
+- [jesus-plays-connections.md](jesus-plays-connections.md) is a comedy story where Jesus plays the daily Connections puzzle and every ordinary tile such as NAIL and BUCKET and ROLL sends him into a flashback to a moment from the gospel stories while a friend casually helps him finish the grid and the last group turns out to be CROSS___.
+- [ai-training-questions.md](ai-training-questions.md) answers questions about AI and word puzzles: how fast AI went from solving about 29 percent of Connections puzzles in 2024 to near-perfect scores in 2026 and what puzzle data trains in a chatbot compared with what the author's writings aim to train and what training on every board game rulebook would teach and where companies decide what to reward and a felt-emotion benchmark that nobody has built yet.
+
+The program behind every number and the program's output files sit in the folder boring-things/research-program-files/connections-scripts so anyone can rerun the analysis or ask new questions of the same puzzles.
+
+
+---
+
+# FILE: 1-research-click-here-first/connections-puzzles/ai-training-questions.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/connections-puzzles/ai-training-questions.md
+
+# Questions about AI training and word puzzles:
+
+> **About this page:** One AI model (Claude) answered these questions on 4 December 2026 in a chat with the author of this repository after the chatbot analyzed every Connections puzzle in the [findings](findings.md) page. The answers are best guesses backed by the sources linked inside each section so a reader can check every claim. No other person has reviewed the page yet.
+
+## How fast AI got good at Connections:
+
+- **Spring 2024:** in an NYU study [GPT-4 was the strongest model and still solved about 29 percent of the puzzles](https://engineering.nyu.edu/news/can-you-solve-connections-better-computer).
+- **Mid 2024:** a separate team scored the puzzles more strictly and found that [even GPT-4o fully solved just 8 percent of the games](https://arxiv.org/html/2406.11012v3).
+- **Late 2024:** another team reported that [o1-preview solved 79 percent of their puzzles in one shot and 100 percent when the model built the answer one guess at a time](https://arxiv.org/html/2411.05778v2).
+- **Early 2025:** the person who runs the largest Connections benchmark wrote that [the standard version was close to maxed out with o1 at 90.7](https://github.com/lechmazur/nyt-connections) so the benchmark added up to four extra trick words to every grid.
+- **Late 2026:** on that tougher version [Gemini 4 Carbon leads at 99.30 and Gemini 4 Neon follows at 99.11 and both fully solve 99 of the newest 100 puzzles](https://github.com/lechmazur/nyt-connections) which means the best models now miss roughly one fresh puzzle in a hundred.
+
+The studies score the game in different ways so the percentages are not directly comparable. Some demand all four groups in one answer with no feedback and some let the model guess one group at a time and learn from each One away message. Across every version the direction is clear: the best models went from losing to average human players in 2024 to near-perfect scores by 2026.
+
+## What Connections puzzle data trains in a chatbot:
+
+A Connections grid trains a chatbot to hold many meanings of one word at once and let the neighboring words pick the meaning. BASS beside TROUT and PIKE means a fish while BASS beside DRUMS and KEYS means a guitar so thousands of solved grids teach a model that a word's meaning shifts with its neighbors.
+
+The puzzles also train breadth across shallow layers of language such as brand names and places and fill-in-the-blank phrases like ___BALL and letter tricks like anagrams. Letter tricks are a weak spot for chatbots because a chatbot reads chunks of words instead of single letters so grids built on anagrams force a model to practice seeing the letters inside the chunks.
+
+The decoys train a model to resist the first grouping that jumps out and to check all sixteen tiles before committing. After a wrong guess the model has to back up and try again which is the same move a person makes after the game says One away.
+
+The biggest reason AI builders love puzzle data is that every grid has an answer key so a computer can grade millions of attempts with no human in the loop. Some of the public Connections datasets are already formatted as practice rounds for that kind of automatic grading.
+
+What the puzzles never train is why a word matters to a person. A model can learn that NAIL fits with ACE and CRUSH without learning anything about the weight NAIL carries for someone who reads the crucifixion story or about what a careless sentence does to a person who is already hurting.
+
+## What the author's writings aim to train:
+
+The puzzles ask what a word can be while the author's writings ask what a word does to a person's mind and body.
+
+- **Words tied to purpose:** the author's habit of tracing every word back to care (taking out the trash ties to keeping bacteria and insects away from a person) could teach a model to justify a claim by its consequences for real people and not by pointing at an institution.
+- **Reasons inside every sentence:** the author's because-and-so sentences could teach a model to show its reasoning in plain sight so a reader can check the reasoning instead of feeling quietly steered.
+- **Clear references:** the author's rule against vague words like "it" and "the issue" could teach a model to name exactly what it means so a reader on a serious topic like violence or healing never has to guess.
+- **Agency with living people:** the author's rule that institutions never act on their own could teach a model to name the people choosing so harmed people know who made a decision instead of feeling up against the weather.
+- **Emotions as messengers with needs:** the author's [Emotional Framework](../emotional-framework/emotional-framework.md) could teach a model to read anger or loneliness as a signal with a need behind it and answer with a plan instead of a demand to calm down.
+- **The or-else check:** the author's habit of imagining "or else" after every piece of advice could teach a model to spot hidden coercion so it never phrases advice in a way that implies violence or losing food and housing.
+
+The author's writings have no answer key which makes them tougher to grade automatically than a puzzle grid. The author's numbered writing rules already work like a grading rubric though. A program could check some rules by machine such as whether a sentence holds a because or uses a vague pronoun while other rules such as whether a reply stays pro-human and nonviolent would need a careful human reader or a model trained to judge with the rules in hand.
+
+## What training on every board game rulebook would teach:
+
+A rulebook is a tiny society written down on a few pages because it says who goes first and what each person may do and what happens when two rules collide and how the whole thing ends.
+
+- **Following a procedure step by step:** a model would practice tracking whose turn it is and which actions are allowed right now which is exactly the skill that BoardGameGeek players complained about when chatbots [invented rules that no game contains](https://boardgamegeek.com/thread/3141789/train-ai-to-answer-rules-questions).
+- **Settling collisions between rules:** rulebooks are full of cases where a specific card overrides a general rule so a model would learn to spot which rule wins and where the writing leaves a real gap.
+- **Teaching a game in plain words:** a model could turn forty dense pages into a five-minute explanation for a new player.
+- **Writing clear instructions:** the best rulebooks show how to write steps that a stranger can follow with nobody there to explain them.
+- **Testing designs for weak spots:** a model could simulate thousands of plays of a new design to find a strategy that wins every time or a loop that never ends or a player who gets shut out by turn three.
+
+The rulebooks alone would miss the rulings because the real answers to tricky cases live in the BoardGameGeek rules forums where players ask and designers reply. The rulebooks would not teach fun either because a rulebook describes steps and never describes the feeling of a clever move landing. And the rulebooks barely mention the people at the table so a model trained on rulebooks alone would not learn to notice a player who has gone quiet because they feel left out.
+
+The bigger lesson is that a board game rulebook is the cleanest example of rules that people follow by choice. Everyone sits down and agrees to the rules before the first turn and the worst consequence of breaking a rule is losing points or ending the game and never cages or hunger. So an AI trained on thousands of rulebooks would be studying how to design rule systems that people follow willingly because the rules feel fair and fun. Cooperative games push the idea further since their rules make helping each other the winning move which could help a village or shared home draft daily rules (such as a person with spare food handing it out before anyone has to ask) and then simulate thousands of days to find where someone ends up isolated or overloaded before a real person bears the cost.
+
+Designers and publishers wrote those rulebooks and BoardGameGeek members have pushed back on AI being trained on creators' work without consent so asking designers first would keep such a project in line with consent.
+
+## Where these lessons show up in benchmarks and reward signals:
+
+Most of the author's lessons do not appear in public benchmarks by name. A few pieces show up:
+
+- **Reading emotions:** one emotional intelligence benchmark asks models to [predict how intensely characters in a dialogue feel each emotion](https://arxiv.org/abs/2312.06281) which tests recognizing a feeling and never tests answering the feeling's need with a plan. A newer benchmark from May 2026 [builds its test from 200 real conversations](https://arxiv.org/pdf/2605.21739).
+- **Flattery:** after OpenAI shipped and then rolled back an overly flattering ChatGPT update in April 2025 the company admitted it [had no specific deployment evaluations tracking sycophancy](https://openai.com/index/expanding-on-sycophancy/).
+- **Expert rubrics:** a health benchmark grades each answer against [conversation-specific rubrics written by 262 physicians](https://arxiv.org/abs/2505.08775) with an AI grader checking each criterion which is the format closest to how the author's rules could be measured.
+- **Missing:** no public benchmark found during this search grades vague pronouns or institutions treated as if they act on their own or sentences with their reasons inside them or the or-else check or claims justified by consequences for real people.
+
+The decisions about what a chatbot gets rewarded for happen in four places:
+
+- **Written behavior documents:** people at Anthropic wrote [Claude's constitution](https://www.anthropic.com/constitution) to describe their intentions for Claude's values and behavior and reporting says the document is [used in Claude's training](https://www.cio.com/article/4120901/anthropics-claude-ai-gets-a-new-constitution-embedding-safety-and-ethics.html). OpenAI's team checks whether answers line up with their Model Spec.
+- **A mix of reward signals:** OpenAI described rating each response on whether it is correct and helpful and safe and in line with the Model Spec and whether users like it before nudging the model toward higher-rated responses.
+- **User feedback:** thumbs-up and thumbs-down clicks feed training too and OpenAI admitted that [user feedback can sometimes favor more agreeable responses](https://openai.com/index/expanding-on-sycophancy/) while one analysis pointed out that [AI companies have an incentive to create products that users enjoy](https://www.law.georgetown.edu/tech-institute/insights/tech-brief-ai-sycophancy-openai-2/) so a reward built on what feels pleasant in the moment can pull a model toward flattery.
+- **Rubrics graded by AI judges:** a 2026 paper found that [rubric grading with an AI judge has become the dominant approach](https://arxiv.org/pdf/2609.16023) because experts can write weighted criteria once and a model can apply them at scale.
+
+A company mostly cannot see the skill level of the author's lessons unless someone turns them into the format those reward systems read. The repository already holds most of the pieces: the numbered writing rules work as a rubric and the corrections page shows lines before and after a fix (the exact shape of a worse reply and a better reply that many companies use to train the part of the system that scores replies) and the social media reflections on loneliness and consent and hunger could become test prompts. Published together as a free benchmark anyone can run those pieces would let any lab or independent tester score models against the author's standards.
+
+## A felt-emotion benchmark that nobody has built yet:
+
+The author asked whether any simple benchmark asks a chatbot for a 3 out of 10 sadness or a 10 out of 10 anger and then has real readers rate what they felt. No simple standard benchmark with a public leaderboard turned up but research papers have built pieces of the idea:
+
+- **Human ratings used to check AI graders:** a 2026 paper had people rate emotional text from chatbots and found that [one AI-based emotion score matched the human ratings with correlations above 0.95](https://aclanthology.org/2026.lrec-1.222.pdf).
+- **An emotion dial turned up step by step:** in a 2026 human study [raters perceived rising intensity for five of the six basic emotions as a model's internal emotion setting increased](https://arxiv.org/html/2601.21505v1).
+- **Emotion without naming it:** a benchmark called [ExpressivityBench](https://arxiv.org/html/2411.08010) tests whether chatbot text can carry a target emotion without stating the emotion outright.
+- **Felt intensity in readers:** one study rewrote arguments with more or less emotion and measured [the overall strength of emotions readers felt](https://arxiv.org/pdf/2503.00024) without separating each emotion.
+- **Reader feelings in older datasets:** an older dataset called EmoBank labels sentences from both [the writer's perspective and the reader's perspective](https://arxiv.org/pdf/1808.01216) although the sentences came from humans and not chatbots.
+
+The gap is that most studies measure the emotion a text expresses and not the emotion a reader feels. In the 2026 human study the instructions [asked raters to judge the emotion conveyed by the text and not the emotion stirred up in the rater](https://arxiv.org/html/2601.21505v1). A sad poem can describe sadness at 9 out of 10 while the reader feels a 2 so those two numbers can split wide apart. Nobody found in this search tests whether a chatbot can hit an exact felt level on request again and again such as five separate attempts at 3 out of 10 sadness that all land between 2 and 4.
+
+A small version would pick a few emotions such as sadness and loneliness and anger and fear and ask a chatbot for each one at a low and a middle and a high level such as 2 and 5 and 8 out of 10. Ten or more readers would rate how strongly they felt each emotion while reading and also how strongly the text expresses the emotion. Measuring how far the felt ratings land from the requested level and how much they wobble from one attempt to the next would show exactly where a chatbot describes a feeling without passing the feeling to a reader. The [Emotion Word Lab](../emotional-framework/emotion-word-lab.html) in the emotional-framework folder runs a one-reader version of this test with sample sentences built from the author's emotion word groups.
+
+A test like this would also show how easily a chatbot can produce anger at 10 out of 10 on request which matters to anyone worried about rage bait. Measuring the skill openly would let people see which models can be dialed into rage and which ones point anger toward the unheard need underneath it.
+
+
+---
+
+# FILE: 1-research-click-here-first/connections-puzzles/findings.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/connections-puzzles/findings.md
+
+# Hidden patterns in the Connections puzzle archive:
+
+> **About this page:** One AI model (Claude) ran the counts and wrote this page on 4 December 2026 after the author of this repository asked for an analysis of every New York Times Connections puzzle that would turn up patterns not easily found by searching. Every number on this page was measured with the program in the folder boring-things/research-program-files/connections-scripts which also holds the archive copy so anyone can rerun the analysis or build on the analysis. No other person has rechecked the page yet.
+
+All 1266 puzzles from June 12 2023 through December 4 2026 went into these numbers. The clearest pattern is a drift in the toughest group because letter tricks such as STARTING WITH or PLUS A LETTER now fill 49.4% of purple groups which means knowing what words mean helps a solver less and less on the purple group.
+
+## The purple group keeps moving from meaning toward letter tricks:
+
+Letter tricks such as STARTING WITH MAGAZINES or ANIMALS PLUS A LETTER or anagrams filled 9.9% of purple groups from June to December 2023 and 49.4% from July to December 2026 so the letter trick share grew about five times over in three years.
+
+Purple groups built on plain meaning such as KINDS OF KNIVES fell from 45.8% to 18.6% over the same stretch which means a solver now needs word meanings for fewer than one purple group in five.
+
+Share of purple groups by type in each half year (letter tricks / fill in the blank / sound tricks / plain meaning):
+
+- June to December 2023: 9.9% / 38.4% / 5.9% / 45.8%
+- January to June 2024: 17.0% / 40.1% / 6.0% / 36.8%
+- July to December 2024: 14.1% / 34.2% / 6.0% / 45.7%
+- January to June 2025: 23.8% / 36.5% / 5.0% / 34.8%
+- July to December 2025: 26.2% / 30.1% / 9.8% / 33.9%
+- January to June 2026: 37.9% / 28.2% / 7.3% / 26.6%
+- July to December 2026: 49.4% / 25.6% / 6.4% / 18.6%
+
+The archive file stops listing colors after September 19 2025 so for later puzzles the last group in each list counts as purple since the last group was purple in every one of the 831 puzzles that do list colors.
+
+## Purple words are everyday words with fewer meanings:
+
+A typical purple word shows up about 14.1 times in every million words of everyday English and a typical yellow word shows up about 15.1 times so purple words are barely rarer than yellow words.
+
+The real split sits in dictionary meanings because a typical yellow word carries 6 dictionary meanings while a typical purple word carries 4 which means the words with many meanings land mostly in the easier groups.
+
+Purple gets its toughness from wordplay since 59.6% of purple groups in the color-labeled puzzles are fill in the blank or letter tricks or sound tricks compared with 1.3% of yellow groups. In plain words a solver usually cracks the toughest group by treating each word as a string of letters or a sound and setting the meaning aside.
+
+## Names and titles sit mostly in the blue and purple groups:
+
+Groups that need knowledge of people or brands or titles or teams or places such as SNEAKER BRANDS or DICKENS CHARACTERS make up 4.1% of yellow groups and 12.8% of blue groups and 12.8% of purple groups so a solver who rarely uses names in daily speech meets the most name-heavy groups in blue and purple.
+
+Names and wordplay counted together cover 66.4% of purple groups and 5.4% of yellow groups which means a solver needs something other than word meaning for about two thirds of the toughest groups.
+
+The answers themselves show the same tilt since 7.3% of purple answers are missing from a standard English dictionary such as brand names and slang compared with 3.4% of yellow answers.
+
+## About two out of three words in a grid are reruns:
+
+In the first 50 puzzles just 6.2% of words had appeared in an earlier puzzle and in the block starting July 1 2025 the share reached 69% since each new grid can draw on thousands of earlier words.
+
+Across the whole archive 59.3% of the 9102 different words appeared just once yet words that appeared more than once fill 73.3% of all answer spots which means a small core of dependable words carries most of the load.
+
+The rerun share dipped to 50.5% in the block starting August 10 2026 and the dip lines up with a jump in answers made of two or more words such as TEA PARTY or GLADIATOR SANDALS which went from 1% of answers in 2023 to 12.9% in 2026 so the puzzle makers seem to be freshening the grid with phrases.
+
+## Words that have worn the most costumes:
+
+BALL has sat in 25 differently named groups across 30 appearances such as EVENT WITH DANCING and FOOT PARTS and BASEBALL CALLS which means a regular solver who meets BALL faces more than two dozen possible jobs for one short word.
+
+251 words have shown up in all four colors at some point in the color-labeled puzzles so a word's color in one puzzle says nothing fixed about the word itself.
+
+Words found in the most differently named groups (groups / three of those groups):
+
+- BALL: 25 / EVENT WITH DANCING and FOOT PARTS and BASEBALL CALLS
+- RING: 24 / CRIME ORGANIZATION and BOXING TERMS and CONTACT VIA PHONE
+- BAR: 23 / SLOT MACHINE SYMBOLS and LAND SURROUNDED BY WATER and KINDS OF EXAMS
+- FLY: 19 / WINGED INSECTS and FISHING TERMS and COOL IN ’80S SLANG
+- CHECK: 19 / RESTRICT and RESTRAIN and SELECT AS A BOX ON A FORM
+- BLUE: 19 / SYNONYMS FOR SAD and ___ MOON and INDECENT
+- LEAD: 18 / METAL ELEMENTS and ___ BALLOON and FOREMOST
+- HEART: 18 / ORGANS and SEEN ON VALENTINE’S DAY and INHERENT NATURE
+- WING: 17 / PIECES OF CHICKEN and APPETIZER UNIT and DIVISION
+- KING: 17 / MEMBERS OF A TRIO and MATTRESS SIZES and ROYAL TITLES
+- SPLIT: 17 / DEPART QUICKLY and M. NIGHT SHYAMALAN MOVIES and ICE CREAM TREATS
+- STAR: 17 / ___ FISH THAT AREN’T FISH and ___BOARD and ROCK ___
+
+## Pairs the puzzle makers keep splitting apart:
+
+MOON and SUN and PEPPER and SALT and FUNK and ROCK each shared a grid 3 times and sat in separate groups every time so the puzzle makers seem to use a pair the mind fuses together as bait.
+
+HOOK and ROD show the other side because the pair sat together 3 times in groups such as FISHING GEAR and DRAPERY HANGING ITEMS and sat apart 2 times when HOOK meant a pirate or ROD meant lightning.
+
+Pairs that keep sharing a grid (times apart / times together):
+
+- CHOP and DICE: 3 / 1
+- FLUSH and STRAIGHT: 3 / 1
+- BOOK and TRAIN: 3 / 0
+- BULL and DIRECT: 3 / 0
+- BULL and LEAD: 3 / 0
+- CHECK and TIME: 3 / 0
+- FALL and TAP: 3 / 0
+- FIRE and GAS: 3 / 0
+- FUNK and ROCK: 3 / 0
+- GAS and STEAM: 3 / 0
+- MOON and SUN: 3 / 0
+- PEPPER and SALT: 3 / 0
+- RICH and STRAIGHT: 3 / 0
+- BLUE and DOWN: 2 / 3
+- HEEL and SOLE: 2 / 3
+- HOOK and ROD: 2 / 3
+- LINE and POINT: 2 / 3
+
+## No weekly difficulty climb:
+
+Purple wordplay runs from 60.2% of purple groups on Thursdays to 69.6% on Fridays with no steady rise across the week so a solver faces about the same mix on Monday as on Saturday unlike the crossword at the same newspaper which gets tougher from Monday to Saturday.
+
+## How the numbers were made:
+
+The puzzles came from a public GitHub copy of the New York Times Connections archive (github.com/Eyefyre/NYT-Connections-Answers) since Hugging Face was out of reach from the chatbot's workspace. The copy in this repository leaves out one answer word from puzzle 908 because this repository names no specific medications so the counts on this page match the copy in this repository.
+
+Groups were sorted into types by keywords in each group name such as ___ for fill in the blank and STARTING WITH or PLUS A LETTER for letter tricks and HOMOPHONE for sound tricks since the archive carries no type labels. A spot check of about eighty purple group names showed the sorter misses some wordplay groups and almost never mislabels a plain meaning group which means the real wordplay shares likely sit a little higher than shown.
+
+The names sorter works the same way with keywords such as BRANDS and CHARACTERS and CITIES so the names sorter also misses some name groups and catches a few groups by accident which means the names numbers are rough.
+
+Word familiarity came from the wordfreq word list and dictionary meanings came from the WordNet dictionary so a typical value on this page is the middle word of each color when the words are lined up from lowest to highest.
+
+
+---
+
+# FILE: 1-research-click-here-first/connections-puzzles/jesus-plays-connections.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/connections-puzzles/jesus-plays-connections.md
+
+# The Son of God plays Connections:
+
+> **About this page:** One AI model (Claude) wrote this comedy story on 4 December 2026 from an idea the author of this repository described in a chat. In the idea Jesus plays the daily Connections word puzzle and every ordinary tile sends him into a flashback to a profound moment from the gospel stories while a friend casually helps him finish the grid. The comedy grows from the contrast between a word's everyday puzzle meaning and the full weight the word carries for him. No other person has reviewed the page yet.
+
+Jesus sits at a kitchen table across from a friend who slides a phone over to him because the friend figures a word puzzle will help him unwind after a long week of listening to people. Sixteen tan tiles glow on the screen: BUCKET and WORD and NAIL and LOAF and HOSE and ROADS and ACE and ROLL and EXAMINE and LADDER and CRUSH and WAFER and AXE and WALK and BUN and ROCK.
+
+Jesus touches NAIL first and his thumb drifts to the center of his own wrist because the word pulls him straight back to the hill. He hears the ring of the hammer and smells the splintered beam and watches the sky go dark in the middle of the afternoon. He stays still so long that the phone screen dims in his hand.
+
+"Bro are you good because NAIL just means you did something perfectly so if you nail the test you got every answer right."
+
+Jesus blinks slowly because the friend's words land like a stone skipping across deep water. "So people say NAIL when they mean success?"
+
+"Yeah so nailing the test and crushing the test mean the same thing."
+
+Jesus finds CRUSH on the grid and his shoulders sink because the word carries him into the garden of the olive press at night. He feels the cold dirt under his knees and the sweat falling like drops of blood while he begs the Father to take the cup away. The friend watches his eyes fill and gently pulls the phone back an inch because the friend can tell this round needs a second pair of hands.
+
+BUCKET hits next. Jesus sees the governor standing on the stone pavement in front of a shouting crowd and dipping both hands into a basin of water so everyone can watch him declare himself clean of the whole matter. "How does the governor washing his hands belong with fire?" Jesus asks.
+
+"Because HOSE and LADDER and AXE and BUCKET all ride on a fire truck so firefighters use a bucket to carry water."
+
+Jesus nods slowly because the answer makes sense and stings at the same time. "The governor's bucket held water too so the water was the whole problem."
+
+HOSE sounds so much like hosanna that Jesus hears palm branches swishing and a crowd shouting his name as he rides a young donkey through the gate and he remembers how quickly the same voices changed their song. LADDER lifts him into the old dream of a ladder with messengers climbing up and down between heaven and the ground which he once promised his friends they would see open above him. AXE drops him beside the wild preacher at the river who warned the crowd that the axe already lay at the root of every tree. The friend taps all four and hits Submit while Jesus is still somewhere near the river and a yellow bar slides up that reads FIREFIGHTING EQUIPMENT and Jesus whispers hosanna under his breath because he cannot help it.
+
+ROLL waits on the next row. Jesus feels the cold air of the tomb and hears the stone grinding sideways and sees the first gold light of the third morning pouring across the folded grave cloth. LOAF puts him on a grassy hillside where a small lunch of bread and fish kept breaking in his hands until thousands of people had eaten and twelve baskets of scraps sat left over. WAFER makes him set the phone down entirely because the friend explains that people across two thousand years still place a thin wafer on their tongues to remember him and he presses a hand flat against his chest because the weight of all those mornings is a lot to hold at once.
+
+"What about BUN?" he asks with hope because BUN finally looks plain.
+
+"Hamburger bun so nothing deep there."
+
+Jesus exhales with relief.
+
+"Oh and hot cross buns at Easter."
+
+Jesus turns the phone face down on the table and the friend laughs so loud the neighbor's dog starts barking.
+
+Jesus picks the phone back up and selects ROLL and WORD and WALK and ROADS. "Those four belong together because they are the morning I left the tomb and walked the road with two grieving friends and spoke the word that finally opened their eyes."
+
+The screen shakes and says One away.
+
+Jesus smiles softly because he has been here before. "I have been one away before so I know the feeling and the feeling lasted three days."
+
+The friend gently swaps ROLL with BUN and LOAF and WAFER and a green bar slides up that reads BAKERY ITEMS.
+
+ACE is the next tile Jesus touches and nothing floods in at all so he asks what an ace is. The friend explains that the ace is the best card in the deck and in some games the lowest card too. Jesus lights up like a person seeing fireworks for the first time. "So the one counts above the king and the least card can also be the greatest card?" He laughs until he wipes his eyes because somebody who printed playing cards understood the upside-down kingdom better than half the scholars he argued with.
+
+ROCK sobers him again because he once renamed a stubborn fisherman Rock. He remembers that same fisherman swearing three times beside a charcoal fire that he never knew Jesus and then he remembers a different charcoal fire on a beach at dawn where the two of them ate grilled fish and Jesus asked three times whether the fisherman loved him so each yes could cover one of the denials.
+
+The friend grins. "ROCK just means you're awesome so you rock bro." Then the friend groups NAIL and ACE and CRUSH and ROCK. A blue bar slides up that reads DO REALLY WELL.
+
+Four tiles remain: WORD and WALK and ROADS and EXAMINE.
+
+Jesus speaks quietly. "I was the WORD before anything had a name."
+
+The friend grins because the friend loves him and refuses to let the moment get too heavy. "Okay main character energy."
+
+WALK drops Jesus onto a sea in a storm where a fisherman stepped out of the boat onto the waves and started sinking until a hand caught his wrist. ROADS puts him on the dusty miles out of the city beside two friends who walked with him all afternoon without recognizing him. EXAMINE stands him back on the pavement in front of the governor who leaned close and asked him what truth even is. Jesus cannot see any thread between those four because each one is a whole life.
+
+The friend submits them anyway since they are the last four tiles. A purple bar slides up that reads CROSS___ because the four words make CROSSWORD and CROSSWALK and CROSSROADS and CROSS-EXAMINE.
+
+The kitchen goes silent for a long moment. Then Jesus laughs until tears run into his beard because out of every person who has ever played this game he is the one who walked straight past the cross.
+
+The friend squeezes his shoulder. "You didn't miss the cross bro because you were too busy carrying every word on the board."
+
+Jesus nods slowly. "Every word you handed me holds a whole life inside it so I could not set the lives down long enough to see the shape around them."
+
+"That's why we play together so you feel everything and I spot the pattern and we finish the grid side by side."
+
+Jesus slides the phone back across the table and asks whether tomorrow's puzzle is out yet because he wants to find out which memories he will relive through tomorrow's words.
+
+
+---
+
+# FILE: 1-research-click-here-first/cooperation-games/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/cooperation-games/README.md
+
+# Cooperation games
+
+This folder holds small computer tournaments in which two players meet again and again and on each turn either cooperate with the other player or compete for more points. The tournaments test how a player who always cooperates does among strangers who sometimes compete. An AI chatbot (Claude) ran the tournaments and wrote the pages on 15 November 2026 and no other person has rechecked the pages.
+
+- [love-your-enemies-report.md](love-your-enemies-report.md) reports four tests of options that help a player who always cooperates which are leaving a match and a trial round at one tenth of the stakes and a buffer that shows the other player's next move in advance and a visible record that lets a player decline a match. The report ends with a reflection on how each rule of the game reads like a stage of human trust such as coffee before sharing an apartment.
+
+
+---
+
+# FILE: 1-research-click-here-first/cooperation-games/love-your-enemies-report.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/cooperation-games/love-your-enemies-report.md
+
+# Love your enemies as a game: how exits and sample games and previews and visible records change whether kindness survives
+
+> **About this page:** An AI chatbot (Claude) wrote this report on 15 November 2026 from small computer tournaments that the chatbot ran the same day. No other person has rechecked the report. The author of this repository proposed every idea that was tested which means the megaphone argument and the exit and the sample game and the preview buffer and the visible record. The tournaments are toys with numbers the chatbot chose so the results show a direction and prove nothing about real people.
+
+## The idea that started the tests
+
+The author of this repository pointed out a property of the instructions "love your enemies and bless those who curse you and forgive those who wrong you." Most battle plans fail the moment the other side reads the plan. A person can shout "love your enemies" through a megaphone because an enemy who steals those orders and obeys the orders has stopped being an enemy. So the plan needs no secrecy.
+
+The question for the tests was what kind of surroundings let a player who follows that plan do well and not get drained.
+
+## How the game works
+
+- Two players meet and each player chooses a kind move or a harmful move on every turn.
+- Two kind moves pay 3 points to each player.
+- A harmful move against a kind move pays 5 points to the harmer and 0 points to the kind player.
+- Two harmful moves pay 1 point to each player.
+- A meeting lasts up to 20 turns. Finding a new partner costs 1 turn. Each player has a limited number of turns which stands for limited time and energy.
+- The score for a type of player is the average number of points per turn. A score of 3 is the most a pair of kind players can earn together turn after turn.
+
+## The players
+
+- The always-kind player makes a kind move every turn and never leaves a partner. The always-kind player stands for loving an enemy with no protection at all.
+- The mirroring player copies whatever the partner did on the previous turn and never leaves.
+- The open harmer makes a harmful move every turn.
+- Other harmers appear in single tests and each test describes the harmer where the harmer appears.
+
+## Test 1: no tools and then an exit
+
+With no tools and half the crowd made of open harmers the always-kind player scored 1.40 which was the lowest score. The open harmer scored 1.55 and the mirroring player scored 1.86.
+
+Then kind players were allowed to leave a partner after the partner's first harmful move. The kind player with an exit scored 2.64 which was the highest score in the crowd. The same kind moves that scored last without an exit scored first with an exit.
+
+- The exit worked because of limited time and energy. A mirroring player stays locked in a long exchange of harm with a malicious partner. A player who leaves spends those same turns with a kind partner.
+- Leaving after one harm scored 2.64 and leaving after two harms scored 2.53 and leaving after three harms scored 2.45. The gaps are small and came from a single run.
+- The exit left one gap. When one player in ten was a harmer the harmers scored highest at 3.30 because a rare harmer keeps finding fresh kind partners and takes one large payoff from each partner before the partner leaves. This report calls that a hit and run.
+
+## Test 2: a sample game at one tenth of the stakes
+
+Either player could ask for one sample turn before the real game. The sample turn paid one tenth of the normal points. A player who was harmed in the sample turn walked away.
+
+- The sample game rescued the always-kind player who never leaves. With half the crowd made of open harmers that player rose from 1.41 to 2.51 because every open harmer was caught at a tenth of the cost.
+- With the mild penalty above a plain exit scored slightly higher (2.57 against 2.50). The sample turn spends a turn on every partner including the kind partners while an exit spends a turn only after harm happens.
+- The penalty for being harmed was then raised from 0 points to minus 10 points. The sample game player then scored 2.47 and the plain exit player scored 2.15. So a cheap rehearsal is worth a turn when a real blow is heavy.
+- The sample game left one gap. A disguised harmer who plays kind in the sample turn and harms in the real game passed the test. A kind player who trusted the sample game and never left afterward fell to 1.39 against a crowd that was half disguised harmers. A kind player who used the sample game and also kept the exit held at 2.41.
+
+## Test 3: a buffer that shows the other player's move before the move is played
+
+On each turn both players post an intended move and both players see both posts. A kind player who reads the buffer can veto the turn which means nobody is paid and both players stay. A kind player can also leave.
+
+When the posted move must be the move played:
+
+- A harmer earned nothing from a player who read the buffer because every posted harm was vetoed or walked away from.
+- A selfish learner was added. The selfish learner tries harm first and switches to kind moves once a harm attempt is vetoed. Against buffer readers the selfish learner played kind for the remaining turns because kind moves were the one way left to earn points.
+- With half the crowd made of harmers the kind player who vetoed and stayed scored 2.63 and the kind player who left at once scored 2.61. The patient veto kept the reformed partner.
+- Harmers still scored about 3.0 to 3.1 when harmers were one in ten. All of that income came from kind players who ignored the buffer.
+
+When a player could post a kind move and then play a harmful move:
+
+- The buffer added nothing over a plain exit. Buffer readers and plain exit players both scored 2.61.
+- A lying harmer scored highest at 3.42 when harmers were one in ten.
+
+So a truthful preview was the strongest tool tested because harm became impossible and not merely punished afterward. Everything depended on the preview being true.
+
+## Test 4: a visible record and the choice to decline a match
+
+Every player carried a visible record of the player's last twenty moves. A checking player declined any partner whose record showed harm on more than half of those moves.
+
+- The author of this repository predicted that an always-kind player would do well by seeing that the next partner harms most of the time and declining the match. The prediction held. The always-kind player who never leaves rose from 2.17 to 2.62 with half the crowd made of harmers and from 1.75 to 2.41 with eight in ten made of harmers. The player's moves never changed.
+- Checking the record and also keeping the exit scored best among kind players at 2.76 because the exit covers partners whose record is too short to judge.
+- Open harmers still scored highest in the mixed crowd at 3.27. All of that income came from kind players who skipped the record check. A kind player who never checks and never leaves hands a harmer twenty paid turns in a row.
+- When every kind player checked records and harmers were one in ten the open harmer fell to last place at 2.03.
+- A careful harmer who harms four turns in ten stayed under the cutoff and scored about as well as the kind players (2.86 against 2.84). A fixed cutoff tells a harmer how much harm goes unanswered.
+- A selfish learner who switched to kind moves after being declined three times was exploited after reforming because the reformed player did not check records.
+
+## What the four tests say together
+
+- The kind player's moves never had to change. In every test the kind player kept making kind moves and the whole gain came from choosing whom to play with.
+- Each tool lifted the kind player a great deal. The always-kind player with no tools scored last and a kind player with any one tool scored far above that player in every test.
+- Each tool protected the players who used the tool. Harmers lived on the kind players who used no tool.
+- Each tool had one gap. The exit allowed hit and run. The sample game allowed disguise. The buffer allowed lying when posts were not binding. The record check allowed harm just under the cutoff.
+- Stacking tools closed gaps. The sample game plus the exit handled disguised harmers. The record check plus the exit handled partners with short records.
+- Surroundings decided the outcome more than character did. The same always-kind player was the biggest loser in one setting and near the top in another setting.
+
+## How "love your enemies" shows up in the game
+
+- Loving an enemy in the game is the kind move made every turn toward every partner including a partner who harmed in the past.
+- The veto is the closest thing in the game to naming a harm while respecting the person because a veto says "not that move and I am still here." The veto was the tool that turned a selfish player into a cooperating partner.
+- The exit is not hatred. A player who leaves a partner who keeps harming still made no harmful move and saved turns for partners who can receive kindness.
+- The megaphone argument held in every test. A kind player loses nothing by announcing "I make kind moves and I check records and I leave when harmed" because a harmer who hears the announcement gains the most by making kind moves too.
+
+## What the tests could mean for food and shelter and deep human connection
+
+The tests are about points and the reader's life is about three needs which are food and shelter and deep meaningful human connection. Each tool has a plain human form and each human form has a cost.
+
+- An exit could look like ending a conversation with a person who keeps using dehumanizing words. The cost is the loss of whatever that person might have offered later.
+- A sample game could look like a short first conversation before sharing a home or money with a new person. The cost is time spent on every new person including the kind ones.
+- A buffer could look like two people saying out loud what each person plans to do before doing the plan such as "I plan to ask you about your week and then tell you about my loneliness." The buffer works only between people who then do what was said.
+- A visible record could look like asking mutual acquaintances how a person has treated others. The cost is that a record can be wrong or out of date and a person who has changed can be turned away unfairly.
+
+A person short on time and energy could keep offering kindness to everybody and still choose where the limited hours go.
+
+## A reflection: each rule reads like a stage of human trust
+
+The author of this repository noticed that the findings work almost as direct pictures of how people trust each other at different levels. The chatbot wrote this reflection in reply and the readings are interpretation and not a test result.
+
+- The exit is a person standing up from a table where the insults keep landing because leaving saves the evening for somebody who can receive warmth.
+- The sample game is coffee before sharing an apartment or lending twenty dollars before lending two thousand because a small stake shows how a person treats what was handed over.
+- The buffer is two people saying plans out loud first such as "I want to tell you something painful and I am asking you to listen" because a stated intention gives the listener a chance to say yes or no before anything lands.
+- The visible record is asking a mutual acquaintance "how did that person treat you" because a history tells what one meeting cannot.
+
+The gaps match real people too. The disguised harmer is the charmer who is generous while the stakes are small. The careful harmer is the coworker who is cruel just rarely enough that nobody files a complaint. The hit and run harmer is the person who moves to a new town each time the old town catches on.
+
+One finding stands out which is that surroundings decided the score more than character did because the same kind player finished last in one setting and near the top in another. A worker who cannot quit because a missed paycheck leads to eviction is the always-kind player with the exit removed. A person with no close ties has no one to ask about a stranger's record. So a person who gets drained again and again may be kind in a setting that took the tools away and calling that person naive blames the player for a rule the player never wrote.
+
+The hopeful half is that the tools can be handed back. A friend who says "you can sleep on my couch if the job turns cruel" has just given another person an exit.
+
+## Limits of the tests
+
+- The points and the player types and the cutoff of one half are choices the chatbot made. Different choices could change which player scores highest.
+- Test 1 came from a single run. Tests 2 and 3 and 4 are averages of five runs. Small gaps between scores should not be trusted.
+- The harmers follow fixed rules. A real harmer could learn and adapt in ways the tests do not cover.
+- No player is ever truly hurt in the tests. A zero in a table is not hunger and a real person harmed even once can lose food or shelter.
+- Researchers have studied games like these for decades and the report did not survey that research. Some of these results may already be well known.
+
+## The program files
+
+The six Python files that produced every number sit in the folder named cooperation-games-scripts inside boring-things/research-program-files. Each file runs with the command "python3" followed by the file name.
+
+
+---
+
+# FILE: 1-research-click-here-first/crownmarch-game/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/crownmarch-game/README.md
+
+# Crownmarch game
+
+> **About this page:** The author of this repository designed the rules of Crownmarch one request at a time in a chat and an AI chatbot (Claude) wrote the whole game from those requests which means no person has read the code line by line.
+
+Crownmarch is a free castle strategy game for phones that runs in a web browser where one person plays against three computer players on a single island with a glowing circle in the middle.
+
+## Play the game
+
+Tap this address on a phone or a computer to play because the game needs no download and no account: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/crownmarch-game/play.html
+
+The game needs an internet connection on the first load because the page fetches the free 3D drawing library named three.js from a public library server and the game stays blank with a red notice if that library cannot load.
+
+## How the game works
+
+- Four kingdoms sit in the four corners of the island (Redhold and Thornwood and Sunspire and Moonveil) and each kingdom has its own color and its own bonus and its own hero so the kingdom screen shows exactly what each kingdom gives before the player picks one.
+- The player builds an army by picking one unit out of three offered units three times in a row and the game fills the rest of the army with random units so every match starts a little different from the last match.
+- Every kingdom gets the same number of coins every second so no player can pull ahead by being rich and the coins buy new units and upgrades.
+- Each unit type comes out of the castle on its own timer (for example one mouse every few seconds or a handful of footmen at a slower pace) and the hero of the kingdom comes out about every 30 seconds with special abilities such as a healing light or a storm of magic or a cry that makes nearby units stronger.
+- An upgrade raises the level of a unit type and every unit of that type already on the island gets the new strength right away with a notice on the screen so the player sees the upgrade land.
+- New units walk to the middle of the center circle by default and the player can tap a unit card and then tap a spot on the map to send that unit type somewhere else such as the home castle or a rival castle.
+- A tap on the map with no card picked moves the whole main army to the tapped spot while units already in a fight finish the fight first and units that get hit turn and answer the unit that hit them.
+- A unit that steps inside the center circle stays there and fights on its own and no longer follows taps so sending units into the circle is a real choice with a real cost.
+- Any kingdom with at least one unit inside the circle earns the same amount of castle experience every second and the experience raises the castle from level 1 to level 3 which means more room for units and a castle with more health and stronger bolts.
+- Each castle fires bolts at enemy units that come close so a player who is being chased by a rival can pull units back home and get help from the castle.
+- Fatigue begins when any castle reaches level 3 or when 5 minutes have passed and fatigue takes a little more health from every castle each second until only one castle stands.
+- The barrier around the center circle collapses the moment fatigue begins so every unit that was stuck inside the circle follows taps again and one tap can move every unit on the player's side at once.
+- Small numbers float above units when units take damage or get healed so the player can see which unit is hurting which unit and which healer is helping.
+- The opening view shows all four castles on one phone screen and two fingers can pinch to zoom in or out.
+
+## What was tested and what was not
+
+The chatbot ran full matches with only computer players many times and the matches lasted between about 5 and a half minutes and 7 minutes with fatigue starting after about 4 minutes and different kingdoms won different matches. The chatbot also checked in a phone-sized browser window that units leave the circle and follow a tap after the barrier collapses and that every hero ability fires and that an upgrade raises the health of units already on the island and that the buttons stay on the screen on a short phone screen. The chatbot could not hear the music or the sound effects and could not hold a real phone so the sound balance and the frame rate on a real phone are untested.
+
+## Files
+
+- [play.html](play.html) is the whole game in one file (the rules and the computer players and the 3D drawing code and the music code) so anyone may download the file and open the file in a browser or change the rules.
+
+
+---
+
+# FILE: 1-research-click-here-first/cube-sums/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/cube-sums/README.md
+
+# Cube sums
+
+This folder holds questions and answers about adding whole cubes together and what is left over when the pieces are rebuilt into a bigger cube or into a box and about layers of cubes built around one cube. The author of this repository asked the questions and an AI model (Claude) wrote the programs and the pages on 30 November 2026 and 5 December 2026 and no other person has rechecked the pages.
+
+- [cube-findings.md](cube-findings.md) shows that the first cubes always add up to a flat square and lists runs of cubes that make an exact cube (such as sides 3 to 5 making side 6) and explains why two cubes never make a cube while two recipes miss by exactly one piece forever and which leftover sizes can never happen (4 and 5 and every gap that leaves 4 or 5 after dividing by 9) and ranks the boxes closest to a cube with a deeper search up to side 5000 (the closest pair with no common factor is 3397 and 3923 which make 4634 by 4635 by 4636).
+- [layers-findings.md](layers-findings.md) counts the layers built around one square or one cube under four touching rules (8 then 16 then 24 for flat rings and 26 then 98 then 218 for solid shells and 6 then 18 then 38 for solid layers that only touch face to face) and shows that the running totals of the full rules are the odd numbers squared and cubed.
+
+The programs sit in the folder boring-things/research-program-files/cube-sums-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/cube-sums/cube-findings.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/cube-sums/cube-findings.md
+
+# Questions about adding cubes together and the leftover pieces
+
+> **About this page:** One AI model (Claude) wrote this page on 30 November 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers. Every number comes from the programs cube_checks.py and cube_boxes.c in the folder boring-things/research-program-files/cube-sums-scripts and the printed results sit beside the programs. The facts that the first cubes add up to a square and that two whole cubes never add up to a whole cube are standard mathematics. The searches for the boxes closest to a cube are measurements made for this page and the chatbot did not check whether someone published the same lists before. No other person has reviewed the page yet.
+
+Every cube on this page is built from small unit cubes called pieces. A cube with side 3 holds 3 × 3 × 3 = 27 pieces.
+
+## What happens when the cubes with sides 1 and 2 and 3 and onward are added together?
+
+The pieces always make a flat square one piece thick and never a bigger cube after the first step. The total of the first n cubes equals (1 + 2 + … + n) × (1 + 2 + … + n).
+
+- 1 + 8 = 9 which is a 3 by 3 square.
+- 1 + 8 + 27 = 36 which is a 6 by 6 square.
+- 1 + 8 + 27 + 64 = 100 which is a 10 by 10 square.
+
+The reason is that a cube with side 4 can be sliced into 4 flat slabs of 4 by 4 pieces. Those slabs fit around two sides of the square built from the smaller cubes like an L shaped border. So each new cube adds one border and the result stays a square.
+
+Here is the nearest cube for the first totals. A plus sign means pieces left over after building the cube below the total and a minus sign means pieces missing from the cube above the total.
+
+- Cubes 1 to 2 hold 9 pieces: the cube with side 2 leaves 1 piece over.
+- Cubes 1 to 3 hold 36 pieces: the cube with side 3 leaves 9 pieces over.
+- Cubes 1 to 4 hold 100 pieces: the cube with side 5 is 25 pieces short.
+- Cubes 1 to 5 hold 225 pieces: the cube with side 6 leaves 9 pieces over.
+- Cubes 1 to 10 hold 3025 pieces: the cube with side 14 leaves 281 pieces over.
+- Cubes 1 to 19 hold 36100 pieces: the cube with side 33 leaves 163 pieces over.
+- Cubes 1 to 20 hold 44100 pieces: the cube with side 35 leaves 1225 pieces over.
+
+The 9 leftover pieces for cubes 1 to 5 are exactly the first two cubes 1 + 8 because the cubes with sides 3 and 4 and 5 fit together into a cube with side 6 (27 + 64 + 125 = 216).
+
+A square number is a cube only when the side of the square is itself a cube. So the total from 1 would need 1 + 2 + … + n to be a cube and a proven result says that happens only when n is 1. The program agreed for every n up to 100000.
+
+## Do some runs of cubes add up to an exact cube?
+
+Yes when the run starts partway up. These runs start below side 60 and end below side 200.
+
+- Sides 3 to 5 make a cube with side 6.
+- Sides 11 to 14 make a cube with side 20.
+- Sides 3 to 22 make a cube with side 40.
+- Sides 6 to 30 make a cube with side 60.
+- Sides 15 to 34 make a cube with side 70.
+- Sides 6 to 69 make a cube with side 180.
+- Sides 11 to 109 make a cube with side 330.
+- Sides 34 to 158 make a cube with side 540.
+
+## Can two cubes add up to a cube with no leftover pieces?
+
+No. Two whole cubes never add up to a whole cube and the same holds for every power above 2. The case of cubes was proven centuries ago and the full theorem for every power was finished in 1994. The program checked every pair of cubes with sides up to 600 and found no pair that adds up to a cube.
+
+Flat squares behave differently. A 3 by 3 square and a 4 by 4 square hold 9 + 16 = 25 tiles which rebuild into a 5 by 5 square. That fact is why a triangle with sides 3 and 4 and 5 has a square corner.
+
+The outline of the proof for cubes goes like this. Suppose some pair of cubes did fit perfectly. The proof shows how to use that fit to build a smaller pair that also fits and then a smaller pair again forever. Whole numbers cannot shrink forever because they would reach 1 and stop so the first perfect fit could never have existed.
+
+## Can three cubes add up to a cube?
+
+Yes. These are the first few with sides below 30.
+
+- Sides 3 and 4 and 5 make a cube with side 6 (27 + 64 + 125 = 216).
+- Sides 1 and 6 and 8 make a cube with side 9 (1 + 216 + 512 = 729).
+- Sides 6 and 8 and 10 make a cube with side 12.
+- Sides 3 and 10 and 18 make a cube with side 19.
+- Sides 4 and 17 and 22 make a cube with side 25.
+- Sides 7 and 14 and 17 make a cube with side 20.
+- Sides 11 and 15 and 27 make a cube with side 29.
+
+## How close can two cubes get to a cube?
+
+As close as one single piece and that happens infinitely often. Two recipes give a new example for every whole number t.
+
+**One piece left over.** A cube with side 9 × t⁴ plus a cube with side 9 × t³ + 1 holds exactly one piece more than a cube with side 9 × t⁴ + 3 × t.
+
+- t = 1 gives sides 9 and 10 against side 12 (1729 = 1728 + 1).
+- t = 2 gives sides 144 and 73 against side 150.
+- t = 3 gives sides 729 and 244 against side 738.
+- t = 5 gives sides 5625 and 1126 against side 5640.
+
+**One piece short.** A cube with side 9 × t³ − 1 plus a cube with side 9 × t⁴ − 3 × t holds exactly one piece less than a cube with side 9 × t⁴.
+
+- t = 1 gives sides 8 and 6 against side 9 (728 = 729 − 1).
+- t = 2 gives sides 71 and 138 against side 144.
+- t = 3 gives sides 242 and 720 against side 729.
+
+Multiplied out each recipe leaves a formula in t with powers up to t¹². Such a formula can equal zero at no more than 12 values of t unless the formula is zero everywhere. The program checked both recipes at every t from 1 to 2000 and found exact agreement each time so both recipes hold for every whole number t.
+
+The program also listed every pair with sides from 2 to 2999 that misses a cube by exactly one piece. There are 21 such pairs. The recipes give some of them and others stand alone such as sides 64 and 94 against side 103 (one over) and sides 135 and 138 against side 172 (one short) and sides 334 and 438 against side 495 (one over) and sides 1938 and 2820 against side 3097 (one short).
+
+The near miss with sides 6 and 8 and the three cube fit with sides 1 and 6 and 8 are the same fact because the missing piece is a cube with side 1. The number 1729 is also 1 + 1728 so 1729 is the smallest number that splits into two cubes in two different ways.
+
+## Which leftover sizes show up and which never show up?
+
+The program checked every pair with sides from 2 to 999 and compared the total with the nearest cube bigger than both cubes in the pair so a small cube resting beside a big cube does not count.
+
+- Exactly 1 missing: 8 pairs and the first is sides 6 and 8 against side 9.
+- Exactly 1 left over: 6 pairs and the first is sides 9 and 10 against side 12.
+- Exactly 2 missing: 5 pairs and the first is sides 5 and 6 against side 7 (341 = 343 − 2).
+- Exactly 3 left over: 1 pair which is sides 4 and 4 against side 5 (128 = 125 + 3).
+- Exactly 6 missing: 3 pairs and the first is sides 43 and 58 against side 65.
+- Exactly 7 left over: 2 pairs and the first is sides 32 and 104 against side 105.
+- Exactly 9 missing: 1 pair which is sides 52 and 216 against side 217.
+
+Some gaps can never happen. Every whole cube divided by 9 leaves a remainder of 0 or 1 or 8. So two cubes minus a third cube leave a remainder between minus 3 and plus 3 after dividing by 9. That rules out a gap of 4 or 5 or 13 or 14 or 22 or 23 and so on forever whether the pieces are missing or left over. The search found none of those gaps.
+
+Other gaps did not show up in the search without being ruled out such as exactly 2 left over and exactly 3 missing and exactly 6 left over. Those gaps might appear with bigger cubes.
+
+Doubling every side multiplies every volume by 8 so the gap gets multiplied by 8 too. Sides 6 and 8 miss side 9 by 1 piece so sides 12 and 16 miss side 18 by exactly 8 pieces.
+
+## What if the pieces may form a box with rectangular sides?
+
+Then a box with no leftover always exists because the total of two cubes always splits as (a + b) × (a × a − a × b + b × b) where a and b are the two sides. So the pieces always fit into a slab one piece thick.
+
+- Sides 2 and 3 hold 35 pieces which is a slab 5 by 7.
+- Sides 3 and 4 hold 91 pieces which is a slab 7 by 13.
+
+Since a + b always divides the total the total of two cubes is never a prime number except 1 + 1 = 2. Two squares behave differently because 1 + 4 = 5 is prime.
+
+A box with every side at least 2 needs the total to break into at least three prime factors counting repeats. Sides 9 and 10 hold 1729 pieces which is a box 7 by 13 by 19. Sides 2 and 3 hold 35 = 5 × 7 pieces which has only two prime factors so the flat slab is the best box possible. Among all 19900 pairs with sides up to 199 the program found 1320 pairs (about 6.6 percent) whose total has only two prime factors.
+
+## Which pairs make the box closest to a cube?
+
+The score of a box is the longest side divided by the shortest side so a perfect cube would score exactly 1. For each pair the program picks the box with the lowest score and on a tie the box with less outside surface. Here are the 435 pairs with different sides from 1 to 30.
+
+**Top 15:**
+
+1. Sides 9 and 27 make 27 by 27 by 28 with score 1.037.
+2. Sides 18 and 24 make 26 by 27 by 28 with score 1.077.
+3. Sides 14 and 16 make 18 by 19 by 20 with score 1.111.
+4. Sides 4 and 8 make 8 by 8 by 9 with score 1.125.
+5. Sides 8 and 16 make 16 by 16 by 18 with score 1.125.
+6. Sides 12 and 24 make 24 by 24 by 27 with score 1.125.
+7. Sides 16 and 20 make 21 by 24 by 24 with score 1.143.
+8. Sides 12 and 18 make 18 by 20 by 21 with score 1.167.
+9. Sides 8 and 28 make 26 by 27 by 32 with score 1.231.
+10. Sides 11 and 13 make 14 by 14 by 18 with score 1.286.
+11. Sides 22 and 26 make 28 by 28 by 36 with score 1.286.
+12. Sides 19 and 29 make 28 by 31 by 36 with score 1.286.
+13. Sides 18 and 27 make 27 by 27 by 35 with score 1.296.
+14. Sides 6 and 18 make 16 by 18 by 21 with score 1.312.
+15. Sides 6 and 30 make 27 by 28 by 36 with score 1.333.
+
+**Bottom 10:**
+
+426. Sides 9 and 28 make 1 by 37 by 613 with score 613.
+427. Sides 19 and 28 make 1 by 47 by 613 with score 613.
+428. Sides 14 and 29 make 1 by 43 by 631 with score 631.
+429. Sides 18 and 29 make 1 by 47 by 643 with score 643.
+430. Sides 8 and 29 make 1 by 37 by 673 with score 673.
+431. Sides 11 and 30 make 1 by 41 by 691 with score 691.
+432. Sides 3 and 28 make 1 by 31 by 709 with score 709.
+433. Sides 25 and 28 make 1 by 53 by 709 with score 709.
+434. Sides 7 and 30 make 1 by 37 by 739 with score 739.
+435. Sides 2 and 29 make 1 by 31 by 787 with score 787.
+
+No pair ever falls to a single row 1 by 1 by N because a + b always divides the total. The bottom pairs all have a total equal to a + b times one big prime such as 31 × 787 for sides 2 and 29 so the pieces have no way to regroup into three similar sides. The top pairs have totals packed with small prime factors such as 19656 = 2 × 2 × 2 × 3 × 3 × 3 × 7 × 13 for sides 18 and 24 which regroups into 26 by 27 by 28.
+
+## Does a deeper search with bigger cubes find boxes even closer to a cube?
+
+Yes and the scores keep creeping toward 1 without ever reaching 1. The program cube_boxes.c checked all 12497500 pairs with different sides up to 5000.
+
+**Closest boxes overall:**
+
+- Sides 3738 and 4578 make 5291 by 5292 by 5292 with score 1.000189.
+- Sides 289 and 4913 make 4913 by 4913 by 4914 with score 1.000204.
+- Sides 256 and 4096 make 4096 by 4096 by 4097 with score 1.000244.
+- Sides 2394 and 3654 make 3968 by 3969 by 3969 with score 1.000252.
+- Sides 1988 and 3304 make 3528 by 3528 by 3529 with score 1.000283.
+- Sides 2375 and 2755 make 3249 by 3249 by 3250 with score 1.000308.
+
+**A family that gets as close as anyone wants:**
+
+When the small cube has side t × t and the big cube has side t × t × t the small cube holds exactly enough pieces to cover one face of the big cube in a single layer. So the two cubes make a box one layer taller than a cube: 4 and 8 make 8 by 8 by 9 and 25 and 125 make 125 by 125 by 126 and 289 and 4913 make 4913 by 4913 by 4914. The score of that box is 1 + 1 divided by t × t × t so bigger t always gets closer to 1. A score of exactly 1 would be a true cube which the theorem rules out.
+
+**Pairs whose sides share no common factor:**
+
+Many of the closest boxes come from scaled copies of smaller pairs (doubling both sides doubles every side of the box and keeps the score). The pairs whose two sides share no common factor are the ones that are new each time.
+
+- Sides 3397 and 3923 make 4634 by 4635 by 4636 with score 1.000432 which is three sides in a row.
+- Sides 1391 and 1681 make 1952 by 1952 by 1953 with score 1.000512 which is a cube with one extra layer.
+- Sides 649 and 1847 make 1872 by 1874 by 1874 with score 1.001068.
+- Sides 1099 and 3125 make 3168 by 3169 by 3172 with score 1.001263.
+- Sides 361 and 2285 make 2286 by 2289 by 2289 with score 1.001312.
+
+**Boxes whose sides differ by at most 1 or 2:**
+
+A box whose longest and shortest sides differ by 1 is as close to a cube as a box can be without being a cube. Up to side 5000 the program found 35 pairs that make such a box. Sixteen of them come from the family above and only one pair has sides with no common factor: 1391 and 1681 make 1952 by 1952 by 1953. A box whose sides differ by exactly 2 came from 53 more pairs and apart from the tiny pair 1 and 2 (1 by 3 by 3) the pairs with no common factor are sides 11 and 37 (36 by 38 by 38) and 61 and 179 (180 by 182 by 182) and 103 and 347 (349 by 350 by 351) and 166 and 197 (229 by 231 by 231) and 649 and 1847 (1872 by 1874 by 1874) and 3397 and 3923 (4634 by 4635 by 4636).
+
+**How the scores spread out:**
+
+Of the 12497500 pairs up to side 5000:
+
+- 2874 pairs score 1.01 or less.
+- 7832 pairs score above 1.01 and up to 1.02.
+- 53341 pairs score above 1.02 and up to 1.05.
+- 146756 pairs score above 1.05 and up to 1.1.
+- 498526 pairs score above 1.1 and up to 1.25.
+- 705103 pairs score above 1.25 and up to 1.5.
+- 1257052 pairs score above 1.5 and up to 2.
+- 9826016 pairs score above 2 which is about 78.6 percent of all pairs.
+
+So a box close to a cube is rare and depends on the total splitting into many small prime factors.
+
+
+---
+
+# FILE: 1-research-click-here-first/cube-sums/layers-findings.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/cube-sums/layers-findings.md
+
+# Layers built around one cube
+
+> **About this page:** One AI model (Claude) wrote this page on 5 December 2026 after the author of this repository asked for the number pattern when one cube gets surrounded by a layer of cubes and then another layer and so on (the author remembered 8 for the first layer and something like 18 for the next). The counts were made with the program layers_around_a_cube.py in the folder boring-things/research-program-files/cube-sums-scripts which counts every spot directly and compares the counts with a formula. No other person has reviewed the page.
+
+## The short answer
+
+The count depends on how each new piece has to touch the old ones. The 8 is the flat ring around one square and the 18 is the second layer when the build is solid and pieces only touch face to face.
+
+## Flat layers that touch sides and corners
+
+- **Layers:** 8 then 16 then 24 then 32 then 40 then 48 because ring number k holds 8 × k squares. Each side of a ring is 2 squares longer than the side of the ring inside it.
+- **Running totals:** 1 then 9 then 25 then 49 then 81 which are the odd numbers squared because the shape stays a square 1 then 3 then 5 then 7 then 9 wide.
+
+## Flat layers that touch sides only
+
+- **Layers:** 4 then 8 then 12 then 16 then 20 then 24 because ring number k holds 4 × k squares and the shape grows into a diamond.
+- **Running totals:** 1 then 5 then 13 then 25 then 41 then 61.
+
+## Solid layers that touch faces and edges and corners
+
+- **Layers:** 26 then 98 then 218 then 386 then 602 then 866 because shell number k holds 24 × k² + 2 cubes.
+- **Running totals:** 1 then 27 then 125 then 343 then 729 which are the odd numbers cubed because the shape stays a cube 1 then 3 then 5 then 7 then 9 wide.
+
+## Solid layers that touch faces only
+
+- **Layers:** 6 then 18 then 38 then 66 then 102 then 146 because layer number k holds 4 × k² + 2 cubes. The 18 the author remembered is the second layer of this rule.
+- **The shape:** the build grows into a solid diamond shaped like two square pyramids joined at their bases because new cubes only spread straight out from faces and never fill the corners directly.
+- **Running totals:** 1 then 7 then 25 then 63 then 129 then 231 so the third total matches the 25 of the flat square rule.
+
+## A pattern across the four rules
+
+Both solid rules end in + 2 (24 × k² + 2 and 4 × k² + 2) while both flat rules have no leftover term (8 × k and 4 × k). Allowing corner contact multiplies the flat layers by 2 and the solid layers by about 6 for large k.
+
+
+---
+
+# FILE: 1-research-click-here-first/cutting-and-gluing-shapes/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/cutting-and-gluing-shapes/README.md
+
+# Cutting and gluing shapes
+
+This folder holds experiments about cutting a triangle and a square and a circle with straight cuts and gluing the pieces into new shapes plus a page that connects the idea to arithmetic tensor geometry. The author of this repository asked the questions and guessed the counts before the test and an AI model (Claude Opus 5.6) wrote the programs and the pages on 22 December 2026 and no other person has rechecked the pages.
+
+- [circle-codes.svg](circle-codes.svg) and [square-codes.svg](square-codes.svg) and [triangle-codes.svg](triangle-codes.svg) are tall pictures that show one example of every unique code for one to four cuts.
+- [code-list.txt](code-list.txt) lists every unique code as plain text.
+- [cut-findings.md](cut-findings.md) counts every way to divide a triangle with one or two or three straight cuts (2 then 12 then 116) with a square (4 then 41 then 596) and a circle (1 then 3 then 15) beside the triangle and lists the fewest cuts for named shapes and the chances of each result from a random cut.
+- [cut-picture.svg](cut-picture.svg) is a tall picture that shows all 130 ways to cut a triangle with every piece colored by its number of sides.
+- [glue-findings.md](glue-findings.md) counts the shapes made by gluing halves back together (6 for the triangle) and by gluing any two pieces (30) or three pieces (199) and gives four exact recipes such as one triangle and three squares and one circle that fit with no gaps.
+- [glue-picture.svg](glue-picture.svg) is a tall picture of the glued shapes and the four recipes.
+- [lamp-picture.svg](lamp-picture.svg) shows three lamps on a triangle and how random straight cuts add up to the price 1.5.
+- [real-uses.md](real-uses.md) explains where the cutting rule shows up in physical reality (random cuts pull the average piece toward 4 sides on a flat sheet and 6 faces in a solid block and broken rocks average out the same way) and says which parts are only a neat fact.
+- [tensor-findings.md](tensor-findings.md) explains in plain words how the AI-made theory named arithmetic tensor geometry uses straight cuts and a rope around points to price shared information and says what has been checked so far.
+- [unique-codes.md](unique-codes.md) gives each result a code such as 334 (two pieces with 3 sides and one with 4) and counts only the unique codes which gives 2 then 8 then 36 then 144 for a triangle with one to four cuts.
+
+The programs behind the pages sit in the folder boring-things/research-program-files/cutting-gluing-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/cutting-and-gluing-shapes/code-list.txt
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/cutting-and-gluing-shapes/code-list.txt
+
+````text
+Every unique code for one to four straight cuts through a triangle or a square or a circle
+
+Each digit is one piece and the digit says how many sides the piece has. The digits run from small to large. A curved edge of the circle counts as one side.
+
+triangle with 1 cut: 2 codes
+2 pieces: 33 34
+
+triangle with 2 cuts: 8 codes
+3 pieces: 333 334 335 344
+4 pieces: 3334 3344 3345 3444
+
+triangle with 3 cuts: 36 codes
+4 pieces: 3333 3334 3335 3336 3344 3345 3444
+5 pieces: 33333 33334 33335 33344 33345 33346 33355 33444 33445
+6 pieces: 333333 333334 333344 333345 333444 333445 334444 334445 344444
+7 pieces: 3333444 3333445 3333455 3333555 3334444 3334445 3334446 3334455 3344444 3344445 3444444
+
+triangle with 4 cuts: 144 codes
+5 pieces: 33333 33334 33335 33336 33344 33345 33346 33444 33445 34444
+6 pieces: 333333 333334 333335 333336 333344 333345 333346 333347 333355 333356 333444 333445 333446 333455 334444 334445
+7 pieces: 3333333 3333334 3333335 3333344 3333345 3333346 3333355 3333444 3333445 3333446 3333447 3333455 3333456 3334444 3334445 3334446 3334455 3344444 3344445
+8 pieces: 33333333 33333334 33333344 33333345 33333444 33333445 33333446 33333455 33333456 33333555 33333556 33334444 33334445 33334446 33334447 33334455 33334456 33334555 33344444 33344445 33344446 33344455 33444444 33444445 34444444
+9 pieces: 333333344 333333345 333333355 333333444 333333445 333333446 333333455 333333555 333334444 333334445 333334446 333334455 333334456 333334555 333344444 333344445 333344446 333344455 333344456 333344555 333444444 333444445 333444446 333444455 334444444 334444445 344444444
+10 pieces: 3333334444 3333334445 3333334446 3333334455 3333334456 3333334555 3333334556 3333335555 3333335556 3333344444 3333344445 3333344446 3333344455 3333344456 3333344555 3333344556 3333345555 3333444444 3333444445 3333444446 3333444455 3333444456 3333444555 3334444444 3334444445 3334444446 3334444455 3344444444 3344444445 3444444444
+11 pieces: 33333444445 33333444446 33333444455 33333444456 33333444555 33333444556 33333445555 33334444445 33334444446 33334444447 33334444455 33334444456 33334444555 33344444445 33344444446 33344444455 33444444445
+
+square with 1 cut: 4 codes
+2 pieces: 33 34 35 44
+
+square with 2 cuts: 17 codes
+3 pieces: 333 334 335 336 344 345 444
+4 pieces: 3333 3334 3335 3344 3345 3346 3355 3444 3445 4444
+
+square with 3 cuts: 66 codes
+4 pieces: 3333 3334 3335 3336 3337 3344 3345 3346 3355 3444 3445 4444
+5 pieces: 33333 33334 33335 33336 33344 33345 33346 33347 33355 33356 33444 33445 33446 33455 34444 34445
+6 pieces: 333333 333334 333335 333344 333345 333346 333355 333444 333445 333446 333455 334444 334445 334446 334455 344444 344445 444444
+7 pieces: 3333444 3333445 3333446 3333455 3333456 3333555 3333556 3334444 3334445 3334446 3334447 3334455 3334456 3334555 3344444 3344445 3344446 3344455 3444444 3444445
+
+square with 4 cuts: 263 codes
+5 pieces: 33333 33334 33335 33336 33337 33338 33344 33345 33346 33347 33355 33356 33444 33445 33446 33455 34444 34445 44444
+6 pieces: 333333 333334 333335 333336 333337 333344 333345 333346 333347 333348 333355 333356 333357 333366 333444 333445 333446 333447 333455 333456 333555 334444 334445 334446 334455 344444 344445
+7 pieces: 3333333 3333334 3333335 3333336 3333344 3333345 3333346 3333347 3333355 3333356 3333444 3333445 3333446 3333447 3333448 3333455 3333456 3333457 3333466 3333555 3333556 3334444 3334445 3334446 3334447 3334455 3334456 3334555 3344444 3344445 3344446 3344455 3444444 3444445
+8 pieces: 33333333 33333334 33333335 33333344 33333345 33333346 33333355 33333444 33333445 33333446 33333447 33333455 33333456 33333457 33333466 33333555 33333556 33333557 33333566 33334444 33334445 33334446 33334447 33334448 33334455 33334456 33334457 33334466 33334555 33334556 33335555 33344444 33344445 33344446 33344447 33344455 33344456 33344555 33444444 33444445 33444446 33444455 34444444 34444445 44444444
+9 pieces: 333333344 333333345 333333346 333333355 333333356 333333444 333333445 333333446 333333447 333333455 333333456 333333555 333333556 333334444 333334445 333334446 333334447 333334455 333334456 333334457 333334466 333334555 333334556 333335555 333344444 333344445 333344446 333344447 333344455 333344456 333344457 333344466 333344555 333344556 333345555 333444444 333444445 333444446 333444447 333444455 333444456 333444555 334444444 334444445 334444446 334444455 344444444 344444445 444444444
+10 pieces: 3333334444 3333334445 3333334446 3333334447 3333334455 3333334456 3333334457 3333334466 3333334555 3333334556 3333334557 3333334566 3333335555 3333335556 3333335557 3333335566 3333344444 3333344445 3333344446 3333344447 3333344455 3333344456 3333344457 3333344466 3333344555 3333344556 3333344557 3333344566 3333345555 3333345556 3333355555 3333444444 3333444445 3333444446 3333444447 3333444455 3333444456 3333444457 3333444466 3333444555 3333444556 3333445555 3334444444 3334444445 3334444446 3334444447 3334444455 3334444456 3334444555 3344444444 3344444445 3344444446 3344444455 3444444444 3444444445
+11 pieces: 33333444445 33333444446 33333444447 33333444455 33333444456 33333444457 33333444466 33333444555 33333444556 33333444557 33333444566 33333445555 33333445556 33333455555 33334444445 33334444446 33334444447 33334444448 33334444455 33334444456 33334444457 33334444466 33334444555 33334444556 33334445555 33344444445 33344444446 33344444447 33344444455 33344444456 33344444555 33444444445 33444444446 33444444455
+
+circle with 1 cut: 1 code
+2 pieces: 22
+
+circle with 2 cuts: 3 codes
+3 pieces: 223 224
+4 pieces: 3333
+
+circle with 3 cuts: 14 codes
+4 pieces: 2223 2224 2225 2226 2233 2234 2244
+5 pieces: 23333 23334 23335
+6 pieces: 333333 333334 333344
+7 pieces: 3333444
+
+circle with 4 cuts: 66 codes
+5 pieces: 22224 22225 22226 22227 22228 22233 22234 22235 22236 22244 22245 22246 22333 22334 22344 22444
+6 pieces: 223333 223334 223335 223336 223337 223344 223345 223355 233333 233334 233335 233344 233345
+7 pieces: 2333333 2333334 2333335 2333336 2333344 2333345 2333346 2333444 2333445 3333334 3333335 3333336
+8 pieces: 23333444 23333445 23333446 23334444 23334445 33333333 33333334 33333335 33333344 33333345 33333444 33333445 33334444
+9 pieces: 333333344 333333444 333333445 333334444 333334445 333344444
+10 pieces: 3333334444 3333334445 3333334455 3333344444 3333444444
+11 pieces: 33333444445
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/cutting-and-gluing-shapes/cut-findings.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/cutting-and-gluing-shapes/cut-findings.md
+
+# How many ways can straight cuts divide a triangle or a square or a circle?
+
+> **About this page:** One AI model (Claude Opus 5.6) wrote this page on 22 December 2026 after the author of this repository asked what pieces come out when a shape is cut all the way through in different places. The author guessed that one cut gives a triangle 2 or 3 results and that two cuts give about 10 and that three cuts give about 100. Every count comes from the programs in the folder boring-things/research-program-files/cutting-gluing-scripts with the printed results beside the programs. A quick search on the same day did not turn up a published list of these counts. No other person has reviewed the page.
+
+## The short answer
+
+The guess was close to exact because a triangle has 2 different ways to take one cut and 12 different ways to take two cuts and 116 different ways to take three cuts. The number of ways grows so fast because each new cut can miss or meet or cross every cut that came before.
+
+| Shape | 1 cut | 2 cuts | 3 cuts |
+|---|---|---|---|
+| Triangle | 2 | 12 | 116 |
+| Square | 4 | 41 | 596 |
+| Circle | 1 | 3 | 15 |
+
+The circle grows slowest because a circle has no corners and no separate sides so moving a cut around the rim changes nothing. The square grows fastest because a square has more corners and more sides where a cut can begin or end.
+
+A simpler count that groups results by the number of sides of each piece is on the page [unique-codes.md](unique-codes.md) in this folder and gives 2 then 8 then 36 then 144 codes for the triangle.
+
+## The picture of every triangle
+
+Each color shows how many sides a piece has so yellow is 3 sides and blue is 4 sides and orange is 5 sides and purple is 6 sides.
+
+![All 130 ways to cut a triangle with one or two or three straight cuts](cut-picture.svg)
+
+## What counts as a different way
+
+A cut can slide by a hair and leave slightly different sizes so the number of exact results is endless. The count above treats two results as the same way when one can be turned or flipped or slid into the other without any cut passing through a corner or through a meeting of other cuts. Cuts may cross and may start at a corner and may meet on the edge and three cuts may share one point.
+
+If special placements such as corners and shared points are left out then a triangle has 1 way with one cut and 4 ways with two cuts and 18 ways with three cuts. Those 23 ways are the results a person gets from careless random cuts because a random cut almost never lands exactly on a corner.
+
+The counts were made twice with two unrelated methods because one method could hide a mistake. The first method listed every order in which the ends of the cuts can sit around the edge. The second method drew more than a million sets of three random lines on the triangle and more than ten million on the square and then sorted the drawings into groups. Both methods landed on 116 for the triangle and 596 for the square. The circle counts come from the first method and the 15 ways for three cuts were also added up case by case.
+
+## Four cuts
+
+Four cuts through a triangle give at least 1178 ways because the ends of the four cuts can be ordered around the edge in 1178 different ways. The full number is larger because four crossing cuts can also pass each other on different sides in the middle.
+
+- From one cut to two cuts the count grows 6 times bigger.
+- From two cuts to three cuts the count grows about 10 times bigger.
+- From three cuts to four cuts the count grows at least 10 times bigger.
+
+## The pieces stay simple while the ways explode
+
+Sorting the pieces by number of sides tells a calmer story because each extra cut adds only one new kind of piece to the triangle.
+
+- One cut can leave pieces with 3 or 4 sides.
+- Two cuts can leave pieces with 3 or 4 or 5 sides.
+- Three cuts can leave pieces with 3 or 4 or 5 or 6 sides.
+
+A square starts one step ahead so one cut leaves 3 or 4 or 5 sides and two cuts add pieces with 6 sides. A circle gives a slice (one flat side and one curved side) with one cut. Two cuts add a wedge (two flat sides and one curved side) and a band (two flat sides and two curved sides).
+
+So the explosion lives in the arrangements and not in the pieces. Words work the same way because 26 letters stay 26 letters while the number of possible sentences runs away.
+
+## Named shapes and the fewest cuts that make them
+
+The number in each box is the fewest straight cuts that can produce the named piece from a triangle with equal sides or from a square. The program tried more than 2 million pairs of cuts on the triangle and more than 10 million pairs on the square.
+
+| Piece | From triangle | From square |
+|---|---|---|
+| Equal-sided triangle | 1 | 2 |
+| Right triangle | 1 | 1 |
+| Right triangle with two equal sides | 2 | 1 |
+| Rectangle | more than 2 | 1 |
+| Square | more than 2 | 2 |
+| Rhombus | 2 | more than 2 |
+| Parallelogram | 2 | 2 |
+| Kite | 2 | 2 |
+| Trapezoid with matching slanted sides | 1 | 2 |
+| Trapezoid with right angles | 2 | 1 |
+| 5 sided piece | 2 | 1 |
+| 6 sided piece | 3 | 2 |
+
+A cut parallel to one side of the triangle leaves a small equal-sided triangle and a trapezoid. A cut that is even slightly tilted leaves a 4 sided piece with no parallel sides so a random cut almost never makes a trapezoid. A cut from a corner straight to the middle of the opposite side leaves two matching right triangles.
+
+A square can never come out of a triangle with two cuts because every corner the triangle already owns is 60 degrees. So all four right angles would have to be made by the cuts and two cuts cannot make four right angles in one piece.
+
+## A rule that tells the result before the cut
+
+Two small sums predict the pieces before anybody picks up the scissors. Both sums hold when the cuts avoid corners and avoid meeting on the edge and when no three cuts share a point.
+
+- **Number of pieces:** 1 + the number of cuts + the number of crossings. Three cuts that all cross each other make 1 + 3 + 3 = 7 pieces.
+- **Total sides on all the pieces:** the sides of the starting shape + 4 for each cut + 4 for each crossing. One cut on a triangle gives 3 + 4 = 7 sides in total and 7 can only split into a 3 sided piece and a 4 sided piece.
+
+Each cut adds 4 because the cut makes one new side for the piece on each side of the cut and also splits two old sides in half. A cut through a corner adds one less because the corner was already a place where two sides ended.
+
+## What a random cut usually does
+
+A random cut here means that every straight line touching the shape is equally likely. The exact chances come from comparing distances between corners and two million random lines per shape agreed with the exact chances to within a twentieth of one percentage point.
+
+- **Triangle:** 100% of random cuts leave a 3 sided piece and a 4 sided piece.
+- **Square:** 58.6% leave a triangle and a 5 sided piece while 41.4% leave two 4 sided pieces. The exact numbers are 2 − √2 and √2 − 1.
+- **Pentagon with equal sides:** 38.2% leave a triangle and a 6 sided piece while 61.8% leave a 4 sided piece and a 5 sided piece. Those two numbers are the golden ratio split because the long distance across a pentagon is the golden ratio 1.618 times one side.
+- **Hexagon with equal sides:** 26.8% leave a triangle and a 7 sided piece and 46.4% leave a 4 sided and a 6 sided piece and 26.8% leave two 5 sided pieces.
+
+Random cuts are also lopsided. The smaller piece holds about 18% of the area of a triangle on average and about 19% of a square and about 21% of a circle. So a cut that lands near the middle is the unusual case.
+
+The word random needs care. If the cut is made by picking two random spots on the edge of the square then the triangle result rises from 58.6% to 66.7% because that way of picking favors different lines.
+
+
+---
+
+# FILE: 1-research-click-here-first/cutting-and-gluing-shapes/glue-findings.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/cutting-and-gluing-shapes/glue-findings.md
+
+# What shapes come out when cut pieces are glued together?
+
+> **About this page:** One AI model (Claude Opus 5.6) wrote this page on 22 December 2026 after the author of this repository asked what happens when a triangle and a square and a circle are cut in exact places and the pieces are glued into new shapes. The counts were made with glue_catalog.py and the special recipes were checked with glue_recipes.py in the folder boring-things/research-program-files/cutting-gluing-scripts. The proven facts about cutting come from published mathematics and are linked where they appear. No other person has reviewed the page.
+
+![Glued shapes made from halves of a triangle and a square and a circle](glue-picture.svg)
+
+## Cutting in half and gluing the same two halves
+
+Pieces here are glued along full sides of equal length. The triangle and the square have sides of length 1 and the circle is 1 unit wide so the flat side of a half circle matches a side of the square.
+
+| Starting shape and cut | New shapes |
+|---|---|
+| Triangle down the middle | 6 |
+| Square corner to corner | 3 |
+| Square down the middle | 2 |
+| Circle down the middle | 1 |
+
+The triangle wins because its half has three different side lengths and each side can be glued two ways (as is or flipped). The six shapes are the triangle again and a wide flat triangle and a rectangle and a kite and two different parallelograms. All six hold the same area but the distance around them runs from 2.73 to 3.73. So gluing keeps area and lets the outline change.
+
+## Gluing any pieces from all three shapes
+
+The kit holds six pieces which are the whole triangle and the half triangle and the whole square and the two kinds of half square and the half circle.
+
+- Two pieces make 30 different shapes.
+- Three pieces make 199 different shapes and 85 of those have no dents in the outline.
+- Among the 199 shapes there are 17 that use one piece from the triangle and one from the square and one from the circle.
+
+Gluing grows by about 5 times and then about 6.6 times per added piece so the same kind of explosion shows up in gluing as in cutting.
+
+Only one two-piece shape has a completely smooth outline and the shape is the circle put back together. Two three-piece shapes are completely smooth and both are racetracks (a square or a rectangle with a half circle on each end).
+
+## Exact recipes that give a shape special powers
+
+A random gluing gives an ordinary shape. An exact cut can give a shape a property that none of its pieces had.
+
+- **The rounded triangle** uses one triangle and three squares and one circle. Glue a square on each side of the triangle and three pie-slice gaps are left at the corners. Each gap measures exactly 120 degrees because a full turn of 360 loses 60 for the triangle corner and 90 for each of two squares. So one circle cut into three equal wedges fills every gap with nothing left over. The finished shape is every spot within one step of the triangle. The distance around is 3 + 2π and the area is the triangle + 3 + π so both formulas are plain sums of the ingredients.
+- **The same-width roller** uses one triangle and three thin circle slices. The circle must have a radius equal to the triangle side and each slice must be cut across 60 degrees of the rim. The finished shape is exactly 1 unit wide in all 3601 directions that the program measured while the plain triangle varies from 0.87 to 1. A board resting on such rollers stays level even though the rollers are not round. The distance around is π which equals the distance around a circle of the same width.
+- **The racetrack** uses one square and one circle cut in half. A ball bouncing inside a circle or a square stays predictable so two balls that start a billionth of a unit apart stayed close together for 1000 bounces in every test. Inside the racetrack the middle pair of 2000 pairs split apart after only 21 bounces. Neither ingredient is chaotic and the glued shape is chaotic and the chaos of this shape is [a proven result from the 1970s](https://arxiv.org/pdf/nlin/0410027).
+- **The hexagon** comes from a triangle and an upside-down copy of the same triangle. Slide the center of one triangle over every spot of the other and the covered area is a hexagon with equal sides that holds 6 triangles of area. The distance around the hexagon is 6 which is exactly 3 + 3. This adding-up of outlines is one of the steps in the AI-made theory described in [tensor-findings.md](tensor-findings.md) in this folder.
+
+## Which shapes can be cut up and rebuilt into each other
+
+Every one of these facts works by finding a number that no cut and no glue can change. If two shapes have different values of that number then no amount of cutting will turn one into the other.
+
+- **Flat shapes with straight sides:** area is the only number that matters. Any such shape can be cut with straight cuts and rebuilt into any other with the same area. A triangle with equal sides becomes a square with four pieces and a proof from December 2024 shows that [three pieces can never do the job](https://arxiv.org/abs/2412.03865) when the pieces may slide and turn.
+- **A circle and a square:** scissors can never turn one into the other [even when the areas match](https://en.wikipedia.org/wiki/Tarski%27s_circle-squaring_problem). For cuts along straight lines and circle arcs the reason is a simple count. Take the length of rim that bulges out and subtract the length of rim that bulges in. Every curved cut adds the same length to both so the difference never changes. A circle therefore keeps its bulge forever while a square has none. If pieces may be strange dust-like sets that no scissors could cut then the job becomes possible with roughly 10 to the power 50 pieces.
+- **Solid blocks:** volume is not enough. A cube and a pyramid with four equal triangle faces cannot be cut into each other even with equal volumes and [the proof is more than 120 years old](https://en.wikipedia.org/wiki/Hilbert%27s_third_problem). The number that survives there pairs the length of each edge with the angle at that edge. Mathematicians today write the pairing as a tensor product so tensors were already keeping score in a cutting puzzle long before AI joined in.
+
+
+---
+
+# FILE: 1-research-click-here-first/cutting-and-gluing-shapes/real-uses.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/cutting-and-gluing-shapes/real-uses.md
+
+# Do cutting patterns show up in physical reality?
+
+> **About this page:** One AI model (Claude Opus 5.6) wrote this page on 22 December 2026 after the author of this repository asked whether the counts of cut shapes help anyone understand the deeper structure of math or physics or whether the counts are a neat fact that a person forgets. The test numbers come from average_sides.py in the folder boring-things/research-program-files/cutting-gluing-scripts. The claims about rocks and AI programs and particle physics come from the linked papers. No other person has reviewed the page.
+
+## The short answer
+
+The exact counts such as 2 then 8 then 36 then 144 look like a neat fact because a search turned up no use for them. The simple rule that produces the counts is a different story because the same rule predicts the average shape of broken rock.
+
+## The rule underneath the counts
+
+Every straight cut adds one piece and four sides. Every crossing of two cuts also adds one piece and four sides. So each step brings in new pieces at a rate of exactly four sides per piece and the average gets pulled toward 4 no matter where the cuts land.
+
+- **A square** starts at 4 so the average piece has exactly 4 sides after one cut or thirty cuts. Single pieces can have 3 or 7 sides and the average never moves as long as no cut hits a corner.
+- **A triangle** starts at 3 so the average begins low and climbs. Random cuts gave 3.50 after one cut and 3.85 after four cuts and 3.99 after thirty cuts.
+
+The square is therefore the balance point of straight cutting on a flat sheet. Nobody aims for 4 because each cut is random and the number 4 shows up anyway.
+
+## The same rule in solid blocks points to the cube
+
+Flat planes slicing through a solid block have a balance point too. The program cut a cube with random flat planes and counted the faces on every piece.
+
+- 1 plane left an average of 6.000 faces per piece.
+- 4 planes left an average of 6.005 faces per piece.
+- 20 planes left about 260 pieces with an average of 6.001 faces per piece.
+
+A cube has 6 faces. So random slicing makes pieces of every odd shape and the average piece keeps the face count of a cube.
+
+## Rocks follow the rule
+
+A team of researchers compared this geometry with real broken rock in [a paper from 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7414180) and reported that natural rock fragments average out to the face and corner counts of a cube. The same paper looked at flat cracking such as dried mud and the plates of the Earth's crust. Flat crack patterns gather around two kinds of average piece which are four sided pieces and six sided pieces.
+
+The four sided kind matches the cutting rule on this page because one crack runs straight through or stops at an older crack. The six sided kind appears when cracks meet three at a time like the letter Y. So a person can look at a dried mud flat and read how the cracks formed by counting sides.
+
+## AI programs slice space the same way
+
+Many AI programs are built from small switches called neurons. In a common design [each neuron in the first layer makes one straight cut](https://arxiv.org/pdf/1901.09021) through the space of possible inputs. The program then follows one simple straight-line rule inside each piece. The number of pieces is used as a measure of how complicated a pattern the program can learn.
+
+The rule from the page [cut-findings.md](cut-findings.md) counts those pieces when there are two inputs and one layer: 1 + cuts + crossings. Three neurons give at most 7 pieces and four neurons give at most 11 pieces which are the same limits as in the pictures of cut triangles.
+
+## Particle physics adds up pieces of a shape
+
+Physicists who study colliding particles found that for some simplified theories the chance of an outcome can be computed from a many-sided shape. [The shape can be divided into pieces and the answers of the pieces add up to the full answer](https://arxiv.org/pdf/1912.09163) no matter how the shape is divided. That idea is about cutting and gluing and does not use the counts 2 and 8 and 36 and 144.
+
+## Codes and layouts work like temperature and atoms
+
+Physics describes a cup of coffee with one temperature even though the atoms can be arranged in a gigantic number of ways that all give the same temperature. The side codes do the same thing on a tiny scale because one code such as 333444 covers 12 different layouts of three cuts on a triangle.
+
+Random cuts do not treat all codes equally. With three random cuts through a triangle the two codes 3345 and 33445 took about 51% of all results while a code such as 3333 never appeared because 3333 needs cuts that hit corners or meet exactly on the edge. Heat works by the same kind of counting since the outcome with the most arrangements is the outcome people see.
+
+Careless cuts also reach only a small part of the full list. Three random cuts reached 13 of the 36 triangle codes and four random cuts reached 44 of the 144 codes in 40000 tries each. The other codes need aimed cuts that pass through a corner or meet on the edge or share one point so those codes are the ones a person has to make on purpose.
+
+## What the evidence does not support
+
+- The triangle counts 2 and 8 and 36 and 144 are close to multiplying by 4 each time but the steps are 4 then 4.5 then 4. So the counts are not a clean law.
+- Nothing here shows that space itself is made of cuts. The rock result describes how things break.
+- The number 4 in the count growth and the 4 sides per piece may be a coincidence because no proof on this page connects them.
 
 
 ---
