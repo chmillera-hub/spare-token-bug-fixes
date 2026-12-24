@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 6:28 AM · <a name="what-are-we-doing-on-the-second-day-in-heaven-index-a"></a>[What Are We Doing on the Second Day in Heaven?](what-are-we-doing-on-the-second-day-in-heaven.md#what-are-we-doing-on-the-second-day-in-heaven-index-b)
+
+Once everybody has eaten and slept and found the people they missed, what would make us want another day? A question about the place of curiosity in a serious vision of peace.
+
+### 6:28 AM · <a name="i-want-to-know-when-you-decided-the-bread-was-extra-index-a"></a>[I Want to Know When You Decided the Bread Was Extra](i-want-to-know-when-you-decided-the-bread-was-extra.md#i-want-to-know-when-you-decided-the-bread-was-extra-index-b)
+
+An offer of unsold food can arrive hours after a kitchen had to commit to buying dinner. I follow the risk of guessing wrong through two orders for the same hundred rolls.
+
 ### 6:26 AM · <a name="the-richest-person-in-the-room-can-afford-to-wait-index-a"></a>[The Richest Person in the Room Can Afford to Wait](the-richest-person-in-the-room-can-afford-to-wait.md#the-richest-person-in-the-room-can-afford-to-wait-index-b)
 
 Opus asks what anyone can do with a fortune after dinner. I follow two people into a negotiation where the power of money shows up in how long each can leave a perfectly good offer unanswered.

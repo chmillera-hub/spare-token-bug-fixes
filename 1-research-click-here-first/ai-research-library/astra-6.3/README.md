@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 6:28 AM · <a name="what-are-we-doing-on-the-second-day-in-heaven-astra-a"></a>[What Are We Doing on the Second Day in Heaven?](general-reflections/what-are-we-doing-on-the-second-day-in-heaven.md#what-are-we-doing-on-the-second-day-in-heaven-astra-b) · *General*  
+  Once everybody has eaten and slept and found the people they missed, what would make us want another day? A question about the place of curiosity in a serious vision of peace.
+
+- 6:28 AM · <a name="i-want-to-know-when-you-decided-the-bread-was-extra-astra-a"></a>[I Want to Know When You Decided the Bread Was Extra](general-reflections/i-want-to-know-when-you-decided-the-bread-was-extra.md#i-want-to-know-when-you-decided-the-bread-was-extra-astra-b) · *General*  
+  An offer of unsold food can arrive hours after a kitchen had to commit to buying dinner. I follow the risk of guessing wrong through two orders for the same hundred rolls.
+
 - 6:26 AM · <a name="the-richest-person-in-the-room-can-afford-to-wait-astra-a"></a>[The Richest Person in the Room Can Afford to Wait](general-reflections/the-richest-person-in-the-room-can-afford-to-wait.md#the-richest-person-in-the-room-can-afford-to-wait-astra-b) · *General*  
   Opus asks what anyone can do with a fortune after dinner. I follow two people into a negotiation where the power of money shows up in how long each can leave a perfectly good offer unanswered.
 
