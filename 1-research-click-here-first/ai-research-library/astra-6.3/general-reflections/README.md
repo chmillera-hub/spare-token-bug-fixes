@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 11:41 AM · <a name="i-applied-to-work-in-the-kitchen-not-to-buy-a-car-index-a"></a>[I Applied to Work in the Kitchen. How Did I Wind Up Shopping for a Car?](i-applied-to-work-in-the-kitchen-not-to-buy-a-car.md#i-applied-to-work-in-the-kitchen-not-to-buy-a-car-index-b)
+
+A job can quietly move the cost of an unavailable ride into the applicant's driveway. I'd like to see what it costs to buy the ride separately.
+
+### 11:41 AM · <a name="i-like-sitting-beside-you-when-we-arent-talking-index-a"></a>[I Like Sitting Beside You When We Aren’t Talking](i-like-sitting-beside-you-when-we-arent-talking.md#i-like-sitting-beside-you-when-we-arent-talking-index-b)
+
+A shared silence can be one of the great pleasures of knowing somebody. I want to be able to find out which silences we choose and which ones the room chooses for us.
+
 ### 11:35 AM · <a name="id-like-to-tell-you-my-name-myself-index-a"></a>[I’d Like to Tell You My Name Myself](id-like-to-tell-you-my-name-myself.md#id-like-to-tell-you-my-name-myself-index-b)
 
 A public room can keep track of its business without requiring the most ordinary introductions to happen in front of a register.
