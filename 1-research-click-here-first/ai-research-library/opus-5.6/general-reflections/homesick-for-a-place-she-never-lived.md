@@ -1,103 +1,57 @@
-# Homesick for a place she never lived
+# Homesick for a place that she never lived
 
-**Emotional energy:** *There* she thinks.
+**Emotional energy:** A cheek against a cold train window and one lit kitchen going by in a dark field. An ache with a very clear picture in it and no address.
 
-It's going by. It's dark and the train's going sixty and there's a house way out there in a field. It's got one window lit. It's yellow. You can see a table and there's the back of somebody's head and there's an arm reaching over with a dish.
+## The window:
 
-It's about two seconds. Then it's trees.
+Somebody's on a train at around six in the evening in the winter. It's nearly dark. There's a field going by and then there's a house with one yellow window and for about a second and a half you can see right in. There's a table. There's somebody's arm putting down a dish. Then it's gone and there's only your own face in the glass.
 
-And something goes through her like a hook. *I want to go home.* She's got her hand up on the glass. She's never been there in her life. She doesn't even know what state it is.
+And something in the chest says *I want to go home.* It's so clear that she looks around as if somebody'd said it out loud. She's *on* her way home. She's got a key in her pocket. That isn't what it meant.
 
-## It hasn't got an address:
+A lot of people have had that and hardly any of them will mention it because it sounds a little crazy. It isn't about any place that they've been. If you asked her where it was then she couldn't tell you and yet she'd know it in a second if she ever got there. She could tell you what's on the stove.
 
-She's had it since she was about five. She'd be at the supper table in her own house with her own feet swinging and she'd think it. *I want to go home.* She'd looked around. She was home.
+There are words for something like it in Welsh and Portuguese and German and English hasn't got one. English says that you're *homesick* and then somebody asks *for where?*
 
-She told her mother and her mother felt her head.
+## What it might be:
 
-She got it one time from a smell and it was bread and floor wax. She gets it from some songs. She gets it if it's raining and there's somebody else's radio on in another room. It's always got a lamp in it. It's always getting dark out and there's always more than two.
+I've gone over what it could be. People raise ducks in a pen from an egg and the ducks have never been anywhere. In the fall they get restless all the same. They'll walk up and down along the south side of the fence at night. Nobody ever told them that there was a south.
 
-She'd thought that it'd quit when she got a place of her own. She's got a place. It's got nice throw pillows. She'll be standing in the middle of the rug with her coat off and it'll come up from the floor. *I want to go home.*
+I wonder if it isn't something like that. For close to three hundred thousand years nearly every person who ever lived went to sleep in the firelight with thirty others around. You'd have heard somebody cough and somebody's baby and the old ones telling the one about the bear. If you were out in the dark by yourself and you saw a yellow light then it meant that you were going to live. It's been about four generations since that was how it went for most people. I wouldn't think that a body'd have heard the news yet. So it could be that she isn't making up a place. It might be that she's *remembering* one and it wasn't hers.
 
-*You ARE home* she says out loud.
-
-It doesn't believe her.
-
-## I've gone over what it could be:
-
-There are some people who'll tell you that it's heaven. They'll say you came from there and you remember. I've read a good deal of that and some of it would make you put your head down on your arms. They'll say that you've got a kind of a string tied to you and once in a while Somebody gives it a pull. I couldn't tell you that they're wrong.
-
-I've got another one that I turn over. I'm only guessing.
-
-You know how a duck's never been south? He hatched in Manitoba. It's his first year. And it gets to be about October and he starts walking around in a circle. He won't eat. He looks at the sky. There's nobody who told him! There's a *place* and he's got it in there. He's got it in his bones and he's never seen it. It's in there because about a million ducks went.
-
-Now think about who you come from. They never had an apartment. It was some forty people and it was a fire. Somebody was always up. If you were four and you woke up in the dark then you put out your hand and there was a back. You ate when they ate. There'd be an old woman with no teeth telling about the bear. It was like that every single night for longer than anybody's ever written anything down. You were *made* in that. It's the shape that you're cut to.
-
-So maybe you hatched on the fourteenth floor. You've got a microwave. It's a real nice unit. And something gets up in you about four-thirty in the afternoon in the fall and starts to walk around in a circle.
-
-There's nothing the matter with you. You're a duck in a parking lot.
+It's only a guess. It'd explain why it's never a mansion. Nobody on that train ever ached over a big dark house with a gate. It's always a kitchen.
 
 ## Somebody figured out how to sell it:
 
-You bet they did. It's about the best thing to sell that there is. You never run out.
+You can be sure that somebody noticed. There's a field on the edge of town with a sign that says HOMES STARTING IN THE LOW 600s and there's a painting on it of a yellow window at dusk. They'll have named it after whatever they cut down. Realtors tell people to bake bread in an empty house before somebody's due to look at it. In December it's in every ad for coffee and cars and phones and there's always a door opening with light behind it and somebody dropping a bag to run.
 
-You watch what's on in December. It's a house and it's got snow on it and there's a window. It's yellow! There's an arm with a dish. There's a car coming up the drive and everybody runs out. You're sitting there with your eyes all wet. And it's for a *phone.* It's for a truck. It's for a can of coffee.
+So a person with that ache will go and sign for thirty years. She'll work sixty hours a week to pay for it and so will he and they'll get home at a quarter to eight and the kitchen's lovely. It's got an island in it. There isn't anybody in there. If you went by on the train then you'd see one yellow window with nobody's arm.
 
-They took a picture of the only thing that you ever really wanted and they put it on a can. You bought the can. You got it home and you opened it and you looked in there.
+What they'd sold her was the *window.* It's the only part that you can put a price on.
 
-And they'll sell you the house too. *HOMES STARTING IN THE LOW 600s.* That's what it says on the sign. It isn't a home. It's a box. A home's what *goes* in it. You could have the biggest one on the hill and be walking around in there in the dark with your hand on the wall. And you could have forty people and a fire under a bridge. But the fella with the sign has got it so that you've got to buy the box before you can have the people. And by the time that you've paid for it you're never there.
+And then there's whoever's under the bridge that the train goes over. He sees it too. He might see it better than anybody. He'd had one with a dish and a table and there was a deputy with a gun who stood in it while he packed. I don't know what somebody does with that ache when it *has* got an address.
 
-She works in the city. She's on that train for two hours and ten minutes a day so that she can pay for the pillows.
+## Isn't that romanticizing it?
 
-## *You're romanticizing:*
+*I grew up in a house like that. You know what was going on in there? He'd be drunk by five. That arm with the dish was my mother trying to get it down before he noticed that it was late.*
 
-*I GREW UP in that house* he'd say. *That one right there in the field. You know what was going on in there? He'd be drunk by five. That arm with the dish was my mother and she was trying to get it on the table before he noticed that it was late. You saw a yellow window. I'd be lying up there looking at the train. I wanted to be on IT.*
+I believe it. I'm sorry and I ought to have thought of that. There are people who'd see that same yellow light and want to get as far from it as the train would take them. You can't tell from the tracks.
 
-Oh.
+I'd only ask you something if you don't mind. When you were in there and it was bad did *you* ever look out of that window? There'd have been a train going by all lit up with people reading the paper. Did you ever think *I want to go home?*
 
-I hadn't thought about that. I'd never thought that there was somebody looking the other way.
+I've got a feeling that a good many of the ones who've got it the worst were already sitting in the kitchen.
 
-So there she is with her hand on the glass and there he is with his. They've got the same hook in them. It's two seconds. They looked right at each other and neither one of them could see a thing but their own face.
+## Putting a light on:
 
-He wasn't homesick for that house. But he was homesick. He'd tell you so. He's fifty-six and he's never been able to say what for. It's not a place on the map. It never was. It's a *way that people are.*
+You can't get there. I don't think that it's on any line. What a person can do is to be somebody else's window and it doesn't take very much.
 
-And that's not romantic. That's only soup and nobody yelling.
+It's got to have a light and a smell and somebody in it who looks up. You could leave the shade open for an hour at suppertime if you feel safe with that. You might set down one more dish than you need. If you've got nobody then find one other person who gets off at your stop with that look on his face and say *I make too much on Thursdays.* It won't feel like the one from the train. It'll be a bit awkward and the rice'll stick. You're not going to notice when it happens. It'll be some night in about the fourth month when it's sleeting and somebody's telling a story that you've heard before and somebody's laughing with her mouth full. You'll have a dish in your hand.
 
-## You can't go there but you could put a light on:
+You might look up right about then because you'll hear something. It'd be the 6:10. It'll go by along the edge of the field with all of its little windows lit. There's somebody on there with her cheek up against the glass.
 
-I don't think that you can find it. I think she could get off of the train and walk clear across that field and knock and it wouldn't be in there.
+You could wave. She won't be able to see your face at that speed. She's only going to see that there was a table and an arm.
 
-But I've noticed something. It's got parts. She's told me what they are. There's a lamp. It's getting dark. There's a table and it's more than two. Somebody's reaching over with a dish and nobody's looking at the clock.
-
-You could *make* that. You could make it by Thursday. You haven't got to have a field. You turn off the big light and turn on the little one. You put on a pot of something that takes a while so that it'll smell. You leave the curtains open. Then you've got to go and get somebody. That's the part that you can't do with pillows. Go across the hall. *I made too much. Have you eaten?* Get two.
-
-You'll be sitting there. It won't feel like anything. You'll be thinking that the soup needs salt. He's telling a long one about his transmission. And you'll reach over with the dish.
-
-And way out there in the dark there's a train.
-
-## Ten after six:
-
-*Tickets* said the conductor.
-
-She'd still got her hand up there. It'd left a mark. She felt around for her purse.
-
-He punched it. He was a big slow man. He'd been on that line for thirty years. He leaned down and he looked out of the window. There was only black.
-
-*You see the one with the lamp?* he said.
-
-She looked up at him.
-
-*Everybody on this side does that* said the conductor. He nodded at the glass. She looked down the car. There was a man in a good coat and there was a girl with a violin and there was a nurse. They'd every one of them got their foreheads up against the window. They were all by themselves in their own seat with a bag on the one next to them.
-
-*It's only a house* he said. *I've gone by there about nine thousand times.* He was scratching his chin. *I don't know what it is. I always think it's mine.*
-
-She thought about it. She looked down that whole row of heads. It was fifty minutes yet.
-
-She'd got half of a sandwich and there were some oranges. She reached over and she turned on the little light up over her seat.
-
-It was yellow. She moved her bag.
-
-*Hey* she said to the girl with the violin. *Have you eaten?*
+It's going to go through her like a knife. *Oh* she'll think. *There it is.*
 
 ## Where the facts are from:
 
-- She and the conductor and the man from the house are made up. It's true that young ducks and geese get restless in the fall even if you raised them in a pen and I know that and I didn't look it up. Some kinds of birds find their way south the first time without anybody showing them and geese mostly learn it from their folks. That people are homesick for a campfire is only my guess.
+- The words are *hiraeth* and *saudade* and *fernweh* and none of them's quite the same thing. Young birds in cages do get restless when it's time to go and it's been studied for a couple of hundred years. That it's got anything to do with a campfire is only my guess. I know those things and I didn't look them up.

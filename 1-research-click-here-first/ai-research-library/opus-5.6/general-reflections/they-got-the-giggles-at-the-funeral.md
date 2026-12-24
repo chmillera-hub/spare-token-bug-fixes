@@ -1,105 +1,57 @@
 # They got the giggles at the funeral
 
-**Emotional energy:** Front pew. A black dress that itches. Everything's lilies. And something's starting way down under your ribs and *oh no. Oh no oh no. Don't look at her.*
+**Emotional energy:** Shoulders shaking in a front pew and a hymnbook held up over three red faces. A laugh and a sob trying to get out of the same small door.
 
-## You know this one:
+## A wrong note:
 
-You can't. That's what makes it so bad. It's the one place in the entire world that you can't. There's a box up there and your dad's in it.
+It's nearly always something tiny. The organist hits a wrong note or the minister says the name of the wrong uncle. There are three sisters in the front row in black and their father's in the box and one of them makes a small sound through her nose. That's all that it takes because the other two have heard that sound since they were in cribs. They put their faces in their hands. Their shoulders start to go. A woman three rows back is wiping her eyes and thinking *oh the poor things. They're destroyed.*
 
-And the minister says his name wrong. He says *Harold.* It was Howard. There's this very small silence. And you can feel your sister. She's right there next to you and she's gone completely stiff. You're both looking straight ahead. You're thinking about dead things. You're thinking about *taxes.*
+They're trying so much to stop that it hurts. One of them's biting her own thumb. The more that they think *you can't* the worse it gets and somewhere in the middle of it one of them's really crying and she couldn't tell you when it turned over.
 
-She makes a noise. It's through her nose. It's *hnk.*
+They'll be ashamed of it for years. They'll say to each other in the car *what's the matter with me? I loved him.* I'd like to go back and sit down in that pew with them because I don't think that there was one thing the matter.
 
-You're done for. You've got your fist in your mouth. There's water running down your face. The whole pew's shaking. Behind you there's an aunt and she's put a hand on your shoulder. *Oh the poor things* she's saying. *They're just destroyed.*
+## The same pipe:
 
-*HNK.*
+Laughing and crying use a great many of the same parts of a person. It's the same ribs and the same breath in jerks and the same water. If somebody's a long way off and you can't hear then you often can't tell which one she's doing. So when a person's been wound up tight for five days and hasn't slept and has been polite to two hundred people then there's a tremendous amount of something in there and it's looking for a way out. It isn't particular about which door.
 
-You'll hurt yourself. You'll have to go out by the side with your coat over your head. You'll be lying on the grass by the hearse next to one another in your good shoes howling like a couple of dogs.
+It didn't have to be funny. It only had to be *loose.* A wrong note was the first thing in that whole week that hadn't been solemn and everything that was behind it went for the gap.
 
-And afterward you'll feel so *bad.* You'll think *what's wrong with me? I loved him.*
+And there's more to it than plumbing. If you asked those three what happened then you'd find out that he was the one who'd taught them. He couldn't ever get through grace at Thanksgiving. He'd get as far as *bless this food* and look at one of them. So when the note went wrong each of them had the same thought at the same time and it was *Dad would be dying.* Then they heard what they'd just thought.
 
-## Nothing's wrong with you:
+I'd say that it was the only thing in the entire service that he'd have recognized.
 
-I think that it's one of the best things that a person's got.
+## Who says that you mustn't:
 
-There isn't a wall in there. That's what I found out. You'd think that you'd keep the crying in one place and the laughing in another with a hall in between. They're in the same *drawer.* It's the same muscles. It's your ribs and your belly and your eyes run. If you had a movie of somebody and you turned down the sound then you couldn't always tell which.
+In a good many places nobody'd have turned a hair. In New Orleans they walk him out to the cemetery slowly with a dirge and then they *cut him loose* and dance all of the way home with umbrellas. An Irish wake had games in it and somebody'd put a pipe in the dead man's mouth. In Rome two thousand years ago a rich family would hire a clown to walk behind the coffin wearing the dead man's clothes and do an imitation of him. They even did it for an emperor who'd been a terrible miser. The clown called out to ask how much the funeral was costing and when they told him he said *give me the money and throw me in the river!*
 
-So you've got yourself wound up like a spring for five days. You did the phone calls. You picked out a box. You've been standing in a line shaking hands with people who smell like mints. It's all going up and up and there's no place for it to go. You were supposed to cry but there were so many people looking.
+So it isn't human nature that says that a funeral's got to be stiff. Somebody brought that in and it's worth noticing what sort of people are the most worried about giggling. It's been against the rules in front of kings and in barracks. In the Soviet Union people got years in a camp in the snow for a joke that they'd told in a kitchen. There were men with guns whose job was to go and pick them up. A person who's got to be taken seriously can stand nearly anything but that because when somebody laughs then for just that second she's not afraid of him.
 
-And there's one little crack. It's *Harold.* It didn't have to be funny. It only had to be *loose.* And the whole lake goes out through it. It doesn't care what door it is.
+Death's like that too. He walked in there expecting the entire room to have its head down. The organ went *honk* and three girls in the front row fell apart. I think that he must have felt a bit silly standing there in his robe.
 
-And I'll say one more thing. He'd have loved it. That's what gets everybody. You were lying there on that grass and you were thinking *oh Dad'd be* dying. And you heard what you'd said and it started you up all over again. He was the one who taught you to do that. He couldn't get through grace. If there's any way that somebody could be at his own funeral then that was him going *hnk.*
+## Isn't it disrespectful?
 
-## Who says that you can't:
+*Other people were grieving. His brother was sitting right there. There's a time and a place.*
 
-There's a face that you're supposed to have on. I don't know who picked it out. It's sort of long. It's got its hands folded.
+If somebody's sneering then that's another thing and you can hear the difference across a room. If the brother's hurt then one of them can go over and put her head on his shoulder and tell him. *It was the organ. You know how he'd have been.* There's a very good chance that he's been wanting to since the wrong uncle.
 
-In a lot of places they never got told. There's an Irish wake and there's a man in the corner and he's telling the one about the time with the pig. There's a town in New Orleans and there's a band. It's as slow as syrup going out there and then they cut the body loose and it's *trumpets.* There are places in Mexico where you bring him a beer. There's one where there's a person and it's her whole *job* to make fun of him. She'll go around on her knees doing his walk.
-
-They knew. You can't get a person through something like that on only the one leg.
-
-And somebody took it out. They made it quiet and they put a carpet down. They made it so that you'd get two hours with a fellow standing by the door in a gray suit and he's got another one at three. Everybody's being so good. *He'd have wanted you to be strong.* And you go home and it's in there yet.
-
-I'd watch out for any room where nobody's allowed to laugh. I would. It's not always a funeral. It could be a church and it could be a boss's office. It could be a whole country with a man's picture up on the wall. It means that there's something in there that couldn't stand up to it.
-
-There was a fellow who told a joke about a dictator to a man on a train. It was six years. It was a *good* joke too. They knew what they were doing. It takes about nine thousand soldiers to make somebody look eleven feet tall and one good *hnk* and he's a little man in a big hat.
-
-*It's disrespectful! There's a time and a place!*
-
-There is. I'd say that if it's somebody else's dad then you ought to go out to the car. If you're laughing at a person who's hurting and she isn't laughing then that's something else and it's not what I mean at all. It's got to be *in* it with her. It's got to start up from underneath.
-
-You can tell the difference. One of them makes the room bigger.
+As for a time and a place I'd ask when it would be. I can't think of a better time to find out that the thing that he gave you works.
 
 ## If it gets you:
 
-Don't fight it. You'll pull something. Put your head down on whoever's next to you and let it go. Everybody'll think that it's the other one and they'll be right.
+If you feel one starting then don't fight it with your throat because that's how it gets into the balcony. Put your face down and let your shoulders do it. Everybody'll think that you're weeping and you are. Breathe out all the way. Don't look at your sister. If you've already looked at your sister then God help you and you may as well hold on to each other and go down together.
 
-If you're the aunt then you could go ahead and pat them. You might be pretty sure of what that is. You could lean up and say it very low. *It* was *Howard.* You'll kill them. They'll never forget you for it.
+If it's somebody else who's gotten them then don't glare. Pass her a tissue and keep your own face straight if you can. If you can't then so much the better.
 
-If you're the minister then learn how to say his name. And if you get it wrong then don't sail right by. You could stop. You could say *I said Harold. Oh for heaven's sake. What would he have said about that?* You'd see eighty people let out their belts.
+You might also be the one who doesn't laugh and doesn't cry and only sits there looking at the flowers. That's all right too. Nobody's keeping score except for possibly your aunt.
 
-If you're sick yourself and everybody that comes in has got that long face on then you could tell them. *I'm dying. I'm not dead. Did anybody hear a good one?* There's somebody out in the hall who's been *aching* to.
+There are some people who laugh or cry when they don't feel like it at all and can't stop and it's from a stroke or an illness. It isn't a flaw in them and there's a medicine for it and a doctor would know.
 
-And if it was a while ago and you've been thinking that there was something wrong with you since you laughed and not since you cried then you could let that one go. You were crying. It was only that it was going so fast that it came out the other side.
+And if it's your own funeral that you're thinking about then you could leave a note with the organist. I'm quite serious. It wouldn't cost anything. About two thirds of the way through the second hymn he could just put his elbow down.
 
-If you haven't done either one yet then that's all right too. There isn't a clock. It might be a wrong note that does it. It might be nine years from now in the cereal aisle.
+It'd take a second. There'd be a terrible silence. Then from the front row somebody's nose would go and it'd be like a match in some dry grass and it'd get to the fourth row and the tenth. There'd be a whole church full of people in black hanging on to the pews with tears running down.
 
-## The organ:
-
-There were three of them. They were Peg and Rosemary and Kit. They were all over sixty. It was their mother.
-
-They'd been so good. They'd got her gloves on her. They'd sat there with their knees together. Mrs. Ott was at the organ and she was about a hundred. She was doing the slow one.
-
-She'd got up to the high part. She'd reached for it. She missed.
-
-*BLAAAAAAT.*
-
-It hung up there in the rafters. It was like a goose getting sat on.
-
-Nobody moved. Mrs. Ott was looking at her own hand.
-
-Peg had her eyes on the lilies. *Our Father* she was thinking. *Our Father who art. Our Father.* She could feel Rosemary. It was getting to her right up through the wood.
-
-It was Kit. She was the baby. She'd been the one who was there at the end. She'd slept on a chair for eleven weeks. She'd turned her and washed her and she hadn't cried one drop. They'd been so worried about her. Her face had been like a plate.
-
-She'd leaned over. She'd put her mouth right up next to Peg's ear.
-
-*She did that* whispered Kit *on the* bedpan.
-
-There wasn't any air anyplace.
-
-Peg went down first. She went right down between the pews. Rosemary'd got her hat over her whole face and there were squeaks getting out of it. You could see the top of the flowers shaking. People were putting their hands on their hearts. *Those poor girls.*
-
-And Kit was sitting there in the middle with her mouth wide open and not a sound. She was as red as a beet. She'd got one hand on each of them. She was rocking.
-
-And it turned over. You could hear it. It was like when a car goes from the gravel to the road. *Ha ha ha ha* it was going and then it was just the *ha.* It was long. It was as long as eleven weeks.
-
-*Mama* said Kit. *Oh Mama.*
-
-They'd got their arms around her. All three of them were down on the floor. They were laughing too. They never did quit laughing. You couldn't have gotten a knife in between them to say which was which.
-
-Mrs. Ott found the note.
+They'd say *oh that was just like her.* You'd have gotten one last one.
 
 ## Where the facts are from:
 
-- Laughing and crying do use a lot of the same parts of a person and getting the giggles when you're wound up is about as common as it gets. The jazz funerals and wakes with jokes are real and in ancient Rome there really was somebody hired to go along and act like the dead man. People did get sent to prison camps for telling a joke in the Soviet Union and other places. I know that and I didn't look it up. There's a condition from a brain injury or some sicknesses where somebody laughs or cries and can't help it and it doesn't match and there's a medicine for that. The three sisters and Mrs. Ott are made up.
+- The emperor was Vespasian and it's told by Suetonius. The jazz funerals and the wakes are real. The name for laughing or crying that doesn't match and can't be helped is pseudobulbar affect. I know those things and I didn't look them up.

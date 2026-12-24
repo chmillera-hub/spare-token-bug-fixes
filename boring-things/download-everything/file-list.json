@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-24",
  "file_count": 7480,
- "total_bytes": 533645614,
+ "total_bytes": 533630362,
  "files": [
   {
    "path": ".gitignore",
@@ -28099,7 +28099,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/README.md",
    "title": "Opus 5.6",
-   "bytes": 337852,
+   "bytes": 338345,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/README.md",
@@ -28288,7 +28288,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/README.md",
    "title": "General reflections by Opus 5.6:",
-   "bytes": 157315,
+   "bytes": 157808,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/README.md",
@@ -28720,7 +28720,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/eleven-people-saw-him-fall.md",
    "title": "Eleven people saw him fall",
-   "bytes": 7840,
+   "bytes": 7124,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/eleven-people-saw-him-fall.md",
@@ -29179,7 +29179,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-shoveled-one-more-than-he-had-to.md",
    "title": "He shoveled one more than he had to",
-   "bytes": 8336,
+   "bytes": 6334,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-shoveled-one-more-than-he-had-to.md",
@@ -29224,7 +29224,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-was-yelling-at-the-toaster.md",
    "title": "He was yelling at the toaster",
-   "bytes": 7864,
+   "bytes": 6952,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-was-yelling-at-the-toaster.md",
@@ -29331,8 +29331,8 @@
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/homesick-for-a-place-she-never-lived.md",
-   "title": "Homesick for a place she never lived",
-   "bytes": 7735,
+   "title": "Homesick for a place that she never lived",
+   "bytes": 5955,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/homesick-for-a-place-she-never-lived.md",
@@ -31402,7 +31402,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-monk-was-fine-until-his-sister-got-there.md",
    "title": "The monk was fine until his sister got there",
-   "bytes": 7533,
+   "bytes": 6170,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-monk-was-fine-until-his-sister-got-there.md",
@@ -32185,7 +32185,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-filled-it-in-with-cement.md",
    "title": "They filled it in with cement",
-   "bytes": 8426,
+   "bytes": 6987,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-filled-it-in-with-cement.md",
@@ -32230,7 +32230,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-got-the-giggles-at-the-funeral.md",
    "title": "They got the giggles at the funeral",
-   "bytes": 8486,
+   "bytes": 6212,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-got-the-giggles-at-the-funeral.md",
@@ -32482,7 +32482,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-took-his-license-and-that-was-everybody-he-knew.md",
    "title": "They took his license and that was everybody he knew",
-   "bytes": 7272,
+   "bytes": 6840,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-took-his-license-and-that-was-everybody-he-knew.md",
@@ -32725,7 +32725,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/two-people-in-one-parking-space.md",
    "title": "Two people in one parking space",
-   "bytes": 8584,
+   "bytes": 6232,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/two-people-in-one-parking-space.md",
@@ -32896,7 +32896,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-the-moon-costs.md",
    "title": "What the moon costs",
-   "bytes": 7817,
+   "bytes": 6109,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-the-moon-costs.md",
@@ -33021,8 +33021,8 @@
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-gets-the-turkey-off-the-truck.md",
-   "title": "Who gets the turkey off of the truck",
-   "bytes": 7945,
+   "title": "Who gets the turkey off of the truck?",
+   "bytes": 6371,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-gets-the-turkey-off-the-truck.md",
@@ -33220,7 +33220,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/log.md",
    "title": "Run log for Opus 5.6",
-   "bytes": 61615,
+   "bytes": 61929,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/log.md",

@@ -1,117 +1,59 @@
 # They filled it in with cement
 
-**Emotional energy:** *What'd that used to be?* says the kid.
+**Emotional energy:** A flat hot parking lot with a curve in it that doesn't belong to a parking lot. A child asking where the water went.
 
-It's a kind of a big flat place in the park. There's some grass on it and it doesn't come in very well. It's oval. If you look then you can see there's a curb.
+## The biggest pool in the state:
 
-*That was the pool* says her grandmother.
+In a good many American towns there used to be an enormous public swimming pool. Some of them held a thousand people and had a beach with real sand trucked in and an island in the middle with a fountain on it. They'd been built with everybody's taxes in the 1920s and 30s. On a hot day the whole town was in there and by the whole town I mean the white part of it.
 
-*Where'd the water go?*
+When a judge said that Black children had to be let in then the men on the council had a choice. They could've let some kids into the water. In place of that they drained it and backed up the trucks and *filled it in.* They did it in Mississippi and Louisiana and Virginia and they did it in Ohio and Washington State. In Montgomery in Alabama they closed down every park in the city and sold the animals in the zoo. Grown men in ties stood there and watched concrete go down a slide.
 
-## I'm not going to give you the whole history of it:
-
-I'd only like to tell you what they did because I can't get it out of my head.
-
-There were a lot of towns that had one. They'd built them with everybody's money. They'd hold a thousand people. There'd be sand. There'd be a high board and there'd be a man with a cornet. You'd go there in July and you'd lie down on a towel and you'd be about eleven inches from somebody that you didn't know. It was the one place where the banker's belly and the milkman's belly were just two bellies.
-
-And it was *whites only.* There were some people looking in through the fence.
-
-And a judge said that they'd got to let them in.
-
-So there was a meeting. You think about who was at that meeting. They had kids. They were all of them hot. They *loved* that pool. Somebody'd met his wife in it. They sat there with a pencil and they went over it and there were two things that they could do. They could all swim. Or nobody could.
-
-They took a vote. They drained it. They brought in the trucks.
-
-They stood there and they watched the cement go down in the deep end. It was August.
+I think about the drive home. It was ninety-six degrees. He's got two of his own in the back seat with their towels around their necks. *Where'd the water go Daddy?* What did he tell them?
 
 ## Who won:
 
-I went around and I tried to find somebody who came out ahead.
+People say about that sort of a thing that somebody was *protecting* something for himself and I've gone over it and over it and I can't find what he got. If he'd kept the pool for his own children and shut the others out then it would've been cruel and I'd have understood what he thought he was doing. That isn't what happened. He took it away from his *own kids.* They sat on the steps that whole summer. He'd have his children go without before he'd have them share.
 
-There were the ones in back of the fence. They'd waited their whole lives. They'd got the paper from the judge. And they came down there with their towels and it was *gray.*
+The ones with money built one in the backyard or joined a club with a gate. A man who worked at the mill couldn't do that. He'd voted for the cement too. He'd been told that he had more in common with the man who owned the mill than he did with the Black man on the loading dock whose kids were just as hot as his. So he stood there sweating in an undershirt next to a parking lot and thought that he'd held on to something.
 
-And there were the ones who voted. You'd think that they'd be glad. They'd kept it! They kept it so well that it wasn't there. They went home and they sat on the porch and it was a hundred and one. The kids were lying on the linoleum. *What are we going to do today?* *I don't know.*
-
-If you had some money then you dug one in back of your house. That's when you started to see those. It's behind a fence. It'd hold about four people. It'd be you and your wife and you'd float around in there looking at the siding. You couldn't get up a game of Marco Polo.
-
-And if you hadn't got any then you were in the same boat as the folks that you wouldn't get wet with. You'd burned down your own summer so that you wouldn't have to share it. There were both of their kids standing at a hydrant with a wrench.
-
-They never ever got it back. It's been about sixty years. They're *still* hot.
+If I were the man who owned the mill then I'd have thought that it was the cheapest thing that I ever bought.
 
 ## I see it all over now:
 
-That's what it did to me. I can't walk by a flat place.
+Once you know what it looks like you start to notice other flat places. There's a woman who's written a whole book about it and she says that it's one of the main reasons that Americans don't have the things that other rich countries do.
 
-There's a bus and it's always late. There's a school with a bucket in the hall. There's a park with no bathroom and a library that's got no Sundays. You ask why and they'll say *there's no money.* And you go back and you look at when it quit. You'll find a meeting. You'll find somebody who stood up and said *I'm not paying for THEM to have that.*
+In the 1940s a president wanted to give everybody a doctor. Lawmakers from the South wouldn't have it because then the hospitals would've had to let everybody in. A great many white people have died of not having a doctor since then and it was so that somebody else wouldn't get one. When they closed the public schools altogether in one county in Virginia for five years to keep from mixing them there were poor white kids who grew up not able to read. College was nearly free when it was mostly white boys who went. About the time that everybody else started to turn up it began to cost money. If you go down the list of what's been cut then you can nearly always find a day when it dawned on somebody *who else was going to be in the water.*
 
-It might not be the same *them.* It might be the ones on the corner. It might be whoever just got here. It might be people with a stroller. But it's the same truck.
+They don't say it like that any longer. They'll say that there's no money or that people ought to earn it. There's a certain picture that gets shown of who's in the line at the welfare office and most of the people who get that help are white and they've voted to cut it because of the picture. So there's a man in Kentucky tonight with a bad heart and no insurance and there's a deputy with a gun on his way about the trailer. He's sitting on the steps. He'd been told that if he let them open the pool then *those people* would get in.
 
-They took out the benches because of who'd lie down on them. So nobody's got a bench. You've got an old white lady with a bad hip and she's standing up at the bus stop. She voted for it. She's looking around for where to sit.
+*What are they giving you for it?* I'd like to ask him.
 
-You could have a clinic. You could have a doctor and he'd be free and you'd go in there with your ear. Everybody'd like that! They've got it other places. And there's always a fella who says *you know who's going to be in the waiting room.* And you see all of their faces. You can hear the cement mixer.
+## Weren't people just scared?
 
-I think about how lonely that is. It's not only mean. You'd have to be so scared of somebody. You'd rather have *nothing* and have it all by yourself.
+*It was a different time. People were scared. And some of those pools were just old and too expensive to fix.*
 
-## Somebody was standing by the truck:
+Some were and I don't doubt it. They'd been old and expensive the summer before too and nobody'd called for the cement.
 
-There was a man who was selling them the cement.
+As for being scared I believe that they were. Somebody'd gone to a lot of trouble to make them that way. They'd been told since they could walk that there was something in the water. I'd have some pity for a man who believed that. I'd have a good deal more for a nine-year-old on the other side of a chain-link fence with her fingers through it who could hear the splashing for years and who then found out that they hated her so much that they'd rather nobody swam.
 
-I don't say that he put them up to it. They got there on their own two feet. But he'd noticed something. If they were all in the water then they'd get to talking. You're standing there up to your neck and there's a fella next to you and he works at the same mill. *What are they giving you?* he'd say. *They're giving ME eleven.* There'd be nine hundred of them in there with no shirts on finding that out.
-
-It'd be a whole lot better for somebody if they were all home in their own little tub.
-
-So he never said a word against it. He gave them a very good price.
-
-## *You can't blame people for being careful:*
-
-*It wasn't about color with MY folks* he'd say. *It was that you didn't know them. My mother was scared of germs. She was scared of everybody. She didn't have a mean bone. You're making her out to be some kind of a monster. She cried when they filled it in.*
-
-I believe that she did.
-
-She cried and she'd raised her hand. I think it was both. That's what's so awful about it. If they'd been monsters then I could put it down and go and have my lunch. It was a whole gymnasium of people who loved their kids. They'd have pulled you out of a fire. And there was a thing in there that somebody'd handed them so long ago that they thought it was their own skin. It said *if she gets in then it's dirty.*
-
-I'd never spit on his mother. I'd only like to know what she thought about on the porch. It was so hot that summer. I wonder if she ever once looked at that fence and thought *what if I'd just held my nose and jumped?*
+Kids like her weren't taught to swim and neither were their kids and Black children drown at a far higher rate to this day. So it's going on in there today. It's under the cement.
 
 ## If there's a flat place where you are:
 
-You could go and stand on it. You could bring somebody who remembers. *What was here?* Ask her what it smelled like.
+You could go and find out what it was. There's often an odd curve in a parking lot or a little set of steps that goes down to nothing. Somebody at the library will have a photograph. In some of those towns people have put up a sign and in one or two they've dug it up and found the blue tiles.
 
-If there's a meeting and somebody says *I don't want to pay for them* then I'd ask him a question. I'd ask it nice. *So you'd rather that you didn't have one either?* You make him say it. A lot of them'll stop with their mouth open. They never thought about it as the *pool.*
+Then I'd ask what'd be in there now. When somebody says at a meeting that something would be nice but *you know who'd be using it* then you could ask *who?* and look very interested. Make him say it. He'll say *oh you know.* *No* you could say. *Who do you mean?* It's surprising how small a man can get.
 
-If you've got a thing with a fence around it then you could leave the gate open one Saturday. You put out some extra towels. You'll be scared. It's all right. It's cold for about the first ten seconds.
+It'd be better still to get in the water. If a town wants a bus or a clinic or a free lunch for everybody then it often turns out that there are enough people to win it as long as nobody can get them to look at each other's skin. There've been times when Black farmers and white farmers and Mexican ones all got in the same room and they scared the daylights out of whoever owned the mill. He knows it. It's what the cement's for.
 
-## The kid:
+And if you're the grandchild of somebody who stood there and watched it go down the slide then you don't have to carry it on your back. You might've wondered why it was so hot. You could go over and knock on a door and say *I heard that there used to be a pool.*
 
-She was down on her hands and knees. She'd found the curb. She was going along it with her finger. She'd got to where it curves. There was a little bit of blue. It was a tile. It'd got a number on it. It said *5 FT.*
+They'll know exactly where it was. They could hear it.
 
-*It's still under there?* she said.
+I'd like for there to be one. I'd put it right on the same spot with an island in it and a fountain on the island. It'd be a hundred degrees. There'd be about a thousand kids and they'd be all colors and every one of them would be yelling so loudly that you could hear it at the mill. There'd be a fellow of ninety-four who somebody'd wheeled up to the edge. He'd voted for the trucks. He's got his pants rolled up.
 
-*I guess it is* said her grandmother.
-
-*Could you dig it up?*
-
-The old woman was looking at that grass. She's eighty. She'd been on the outside of that fence. She'd had a yellow suit. Her daddy'd got it for her when the judge said and she'd worn it to bed. She'd walked down here in it with her towel.
-
-She'd never been in one. She's lived all of this time and she can't swim.
-
-There was a man on the path. He was about her age. He was pink and he had a cane and he'd got a little dog. He'd stopped. He was looking at the tile.
-
-*There used to be an island* said the man. He hadn't said it to anybody. *It was right about there where your little girl is. You'd swim out to it.* His mouth had gone kind of funny. *My mother voted for that. I was nine. I went under the house and I didn't come out till supper.*
-
-She'd turned around and she looked at him. She looked at him for a good long time.
-
-*I had a yellow suit* she said.
-
-You could hear somebody's radio. The dog had laid down.
-
-He took off his hat. He was turning it around by the brim. You could see that there was some way to say it and he couldn't find it anywhere.
-
-*There's one at the Y* said the man. *It's indoors. It's Tuesdays for old people. It's about four feet all the way across.* He'd got red clear up to the top of his head. *I go. There's hardly ever anybody. I just kind of stand there.*
-
-She hadn't said anything. The kid was looking from the one to the other. She'd got dirt on her nose and she was holding on to that blue tile with both of her hands like she'd got the end of something and if everybody'd pull then it'd come up.
-
-*Is it cold?* said the grandmother.
+*Go ahead* somebody could tell him. *It's only water.*
 
 ## Where the facts are from:
 
-- The kid and the grandmother and the man are made up. It's true that a good many towns in the United States shut their public pools or filled them in when they were told that they had to let Black people swim and that some of those pools held a thousand or more. I know that and I didn't look it up. The cement salesman and what he noticed is my own idea.
+- The book is *The Sum of Us* by Heather McGhee and she starts with the pool in Montgomery. The county that shut its schools is Prince Edward County from 1959 to 1964. How much each of those was about race gets argued over by people who study it. I know those things and I didn't look them up.

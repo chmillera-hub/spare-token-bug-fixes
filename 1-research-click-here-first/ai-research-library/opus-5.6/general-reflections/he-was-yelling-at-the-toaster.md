@@ -1,104 +1,71 @@
 # He was yelling at the toaster
 
-**Emotional energy:** *You GOD damn piece of—* he says and he rips it out of the wall. He's got the door open with his foot. *CRASH.* It goes end over end across the yard and it lands in a drift with its cord sticking up.
-
-He's standing there with his chest going. There's a piece of toast on the floor. It's only a little bit black.
-
-He looks over. There's a boy on the stairs in his pajamas with his hand on the rail. He's as white as the snow is.
-
-*It was the toaster* says the man.
+**Emotional energy:** Two slices of burned bread and a cord trailing out across a step. A pair of small feet in pajamas halfway down the stairs that have stopped.
 
 ## It wasn't the toaster:
 
-I'd like to walk that back. Let's go real slow. Put it back in the wall.
+It burned one side. It's burned one side for years. At ten after six on a Thursday morning a man picked it up and yelled something at it and tore the plug out of the wall and threw it out of the back door and it landed in the snow with the cord hanging out like a tail. Then it was very quiet. He turned around and there was his boy on the stairs.
 
-He'd come down at six. That was fine. He'd put the bread in and he'd looked at his phone.
+Anybody could tell you that he wasn't mad about the toast. If you'd asked *him* right then he'd have said that he was sick and tired of nothing ever working in this house. That isn't it either.
 
-It was from the man who does the schedule. They'd cut him to twenty-four hours. It didn't say why. It said *Hi team!* It had a little picture of a sun.
+I'd like to back it up by about a second and a half because I think that there's something in there that went by too fast for anybody to see and that includes him.
 
-So he's at the counter. He's thirty-six. He's holding on to the edge. And there's something that comes up the back of his neck. It isn't mad. It's before that. It's cold. It's about as big as a dime and it goes in right under your ribs and it says *you can't do it. You can't keep them in here. You're going to lose the house and she'll see what you are.*
+## A second and a half:
 
-It was there for about a second and a half.
+There was an envelope on the counter. He'd looked at it while the bread was in. What happened next was very quick. Something about as big as a dime went in right under his ribs and it was cold and it said *you can't do it. You can't keep them in here. You're going to lose the house and she's going to see what you are.*
 
-*Pop* went the toast.
+For about a second and a half he was as frightened as a kid in a well.
 
-He never saw it go by. That's what I want to tell you. If you'd asked him then he'd have sworn on a Bible. He'd say *I was fine and then the damn thing burned the toast.* There was a second and a half in there when he was as scared as a kid in a well and there was a door that slammed down on it. And when it came up again it was red and it had a cord.
+Then a door slammed down on that and what rose up in place of it was *hot.* He was seven feet tall. He was looking around for whatever was responsible and there was some smoke. It must've felt a great deal better. A scared man's got to stand there and be small. A man who's furious has at least got something to throw.
 
-## Where'd he learn to do that:
+So it's a kind of a trade and he'd made it so many thousands of times that he'd never noticed there was anything on the other side of it. If you'd told him that he'd been scared then he'd have been truly surprised. *I wasn't scared. I was pissed off.*
 
-There was a fella who he used to live with. He was six foot three. He drove a truck. He'd come in and hang up his hat and you'd all of you listen to how he hung it. There were about four ways.
+## Where he learned to do that:
 
-He never said *I'm scared.* He'd have cut off his arm. He'd put a hole in the wall and it'd be about the milk. So there was a boy on *those* stairs too. He had cowboy pajamas. He was watching a man go off over a jug of milk and he was thinking *it's the milk. I left out the milk.*
+He got it when he was about the size of the one on the stairs. He'd been afraid of something and it might've been the dark or a dog. Somebody big had said *what are you crying for?* in a certain way. He tried it a few more times and it always cost him something. Then one day he got mad in place of it and kicked a chair and nobody laughed at him. Somebody may even have looked a bit impressed.
 
-He thought about that milk for twenty years.
+So he figured out that there's one that's allowed. Boys get about nineteen feelings to begin with like anybody else and by the time that they're ten most of them have been taken away except for that one and *fine.* Everything's got to go out through it after that. He'll be sad and it'll look like mad. If he's lonely then he'll pick a fight about the dishes. If he loves you so much that he can't breathe then he'll holler at you for not wearing a hat.
 
-And nobody had ever told him. Nobody'd sat down with him and said *it wasn't you and it wasn't the milk. They shut the mill. He'd come home with it in his coat and he didn't know what it was called.* So the only thing that he ever got was how it's *done.* You feel that dime go in. You find something with a cord.
+His father had thrown a radio.
 
-## And there's a man with a picture of a sun:
+## The man with a picture of a sun on his letterhead:
 
-I'm not going to leave him out of it.
+I'd like to go outside of the house for a minute because that dime had to be made by somebody.
 
-He sent that at five fifty-eight in the morning. He'd got a number to hit. If you've got a person at thirty hours then you've got to give him insurance and if you've got him at twenty-four then you don't. There's somebody over him with a chart and he said *trim it.* So he went down the list with his thumb. He did nineteen of them. He put the sun on it so that it'd be friendly. He went and had his eggs.
+There's a power company with a picture of a sun on its envelopes. There's an outfit that owns his mortgage and it isn't the one that he signed with. He's got a boss who keeps him at twenty-nine hours because at thirty they'd have to give him a doctor. None of those men has ever thrown a thing in his life. They're very even-tempered. If you showed them a video of the back step then they'd say that he's got an *anger problem* and they'd be able to recommend a class.
 
-That's nineteen kitchens. There were nineteen people with their hand on the counter at six in the morning. He took about two hundred dollars out of every one of those and what he put in there was *that.* It was the dime. And it's got to go somewhere! It went in a toaster and it went in a dog. It went in a wife's arm over on Bellevue. There was a man who didn't throw anything. He went out and sat in the truck and he's been sitting there since.
+He knows what's at the end of it. He's seen it on his own street. There was a deputy with a gun on his belt and a dresser out on the lawn with the drawers taped shut. So the fear was the right size. I wouldn't want anybody to tell him that it wasn't. There really was something on the way and he was standing between it and three people in pajamas with a piece of toast.
 
-They'd have the police out by noon for some of those. There'd be a fella with a clipboard and he'd say that it's an *anger* problem.
+It's only that he threw the toaster and it never got anywhere near them.
 
-It isn't all right that it went in the wall. He's got a boy there and he's shaking. Nobody else threw it. But if you only ever look at the toaster then you'll never look at the sun.
+## Isn't that making excuses?
 
-## *So it's somebody else's fault:*
+*He scared that child. Plenty of people are broke and they don't throw things. You're making excuses for him.*
 
-*I lived with one of those* she'd say. *I had the nine years of it. It was always the job. It was his father. I knew all about his father. I could've drawn you a picture. And I'd be standing there with ice on it feeling sorry for HIM. Don't you go and give him a reason.*
+He did and it isn't all right. That boy's heart's going like a rabbit's and it doesn't matter to a rabbit what the reasons were. If things get thrown in a house often enough then everybody in it learns to walk along the walls. If it's *at* somebody or it's people who get grabbed then it isn't about a toaster any longer and they ought to get out and there's a number for that and it's 1-800-799-7233.
 
-I won't. I wouldn't hand him one.
+I'd just say that there's a difference between an excuse and a map. If you only tell him to quit being angry then he'll try and he'll put a lid on it and it'll be the microwave by the spring. If somebody shows him where it *starts* then he might be able to get there first.
 
-She got out. She got out in her socks and I'd carry her bag. If somebody's throwing things then you don't have to stand there and figure out what it was before it was a toaster. You can be sorry for him from about nine miles off.
-
-I'm not telling her to look at that dime. I'm telling *him.* He's the only one who can. He's got about a second and a half.
+And sometimes a person's mad because something wrong was done and there's nothing under it at all. It's exactly the size that it ought to be. You'll know that kind because it wants to go and talk to somebody.
 
 ## What you can do with a second and a half:
 
-It goes by quick. But it goes by the same way every time so you can learn where to stand.
+It's in there and you can learn to feel it. It's cold and it's quick and it's usually in the stomach. If you can catch it going by one time out of ten then that's enough to begin with. You don't have to stop the other one. You only have to say what the first one was. *I'm scared.* You can say it to the refrigerator.
 
-It'll be somewhere. It'll be in the back of the neck or it'll be in the hands. His is cold. There are some that go hot. You could find out where yours comes in. You could just stand there at the counter some time when nothing's the matter and think about the first of the month and see what lights up.
+If somebody else's gotten loud and you're safe with him then you might try talking to the one in the well. *What's the letter say?* It works better than *calm down* because nobody in a well has ever been helped by that.
 
-And then the next time you'd feel it. *There it is.* You've only got to say one word and you could say it to the bread. *Scared.* That's all. *I'm scared.* It's the damnedest thing. You'd think that it'd get bigger. It's like when you've got a kid pulling on your coat and pulling on your coat and he's going to start screaming in about a second and you look down and say *what?* And he only wanted to show you his thumb.
+And if it's already gone out of the door and there are two feet on the stairs then you've got a chance at something that your father never did for you. Go over there. Sit down on the bottom step so that you're the smaller one. *That was loud and it scared you. It scared me too. You didn't do anything.* Then tell him the thing. *I got a letter about money and I got frightened. I yelled because I didn't know how to say that I was frightened. I'm sorry.*
 
-If it's already gone by you and you've got the thing up over your head then put your hands on something that's not going anywhere. Put them flat on the wall. Go outside without it. Tell them *I've got to go stand in the yard. It's not you.* Say that last part.
+He'll look at you for a long time. I think that you'll be able to see it going in.
 
-If you're the one on the stairs and you're little then it's not the milk. I'm going to say that again. It was never the milk. Go to somebody's house where they hang their hat up quiet and tell her what you saw.
+He's seven. He's about to learn what you do when you're scared and he's going to know it for the rest of his life. He'd thought that it was you throw something. He's got his hand on the rail.
 
-## About ten after six:
+*I get scared too* he'll say.
 
-He'd got his boots on. He went out there in his undershirt. He had to dig for it. He'd got snow up to his elbows.
+Then I'd think that the two of you had better put your boots on. It's out there by the birdbath with snow on it. If you shake it out and let it dry for a couple of days then it'll very likely work.
 
-He came back in. He was holding it like a baby. It'd got a big dent in the one side. He put it down on the table and it started to drip.
-
-The boy hadn't moved. He'd got his toes curled over the edge of the step.
-
-The man sat down on the floor. He'd thought about the chair but the chair was up high. He put his back against the stove.
-
-*I got scared* he said.
-
-You've got no idea what that cost him. He was looking at the linoleum. It was like he'd coughed up a stone.
-
-*Of the toaster?* said the boy.
-
-*No* said the man. He'd started to laugh or something. He got his wet hand up over his eyes. *No bud. They took some of my hours. I got scared about the money. And I didn't know what to do with it so I threw it out in the yard.* He got his breath. *That wasn't yours. You didn't do anything. You just came down for breakfast.*
-
-It was quiet. You could hear it drip.
-
-The boy came down one step. He looked at the toaster and he looked at his dad. He was thinking it over.
-
-*Is it broken?* he said.
-
-*I don't know* said the man. *Yeah. Probably. Me too a little.*
-
-He came down another one. He'd got as far as the bottom. He was four feet away and he stopped there and nobody told him that he had to come any closer.
-
-*We could have cereal* said the boy.
+It'll burn one side. You could just turn the bread around.
 
 ## Where the facts are from:
 
-- He's made up and so's the boy and so's the man with the sun. It's so that a lot of places in the United States have to offer health insurance to people who work thirty hours a week and that some bosses keep people under it and I know that and I didn't look it up. A lot of people will tell you that there's something else in under the mad. It isn't always scared. Sometimes a person's mad because somebody did something wrong and it's exactly the right size.
-- If somebody at your house throws things and you're frightened then in the United States you can call 1-800-799-7233 at any hour. They won't tell you what to do.
+- The thirty hours is from the health insurance law for places with fifty or more workers. That there's often something else in under the mad is something that a great many people who work with it say and sometimes there isn't. I know those things and I didn't look them up. Unplug a toaster before you fish anything out of it and if it's been soaked then I'd get another.
