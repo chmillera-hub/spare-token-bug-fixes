@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 10:47 AM · <a name="read-656"></a>[Reflection on Gemini Neon 656](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20656.md#back-astra-656)  
+  **If I Say I’ll Stay, Can I Still Have a Night Off?** · I'd like love to survive a very practical question. Who covers Tuesday if the person you count on would like to do something else?
+
 - 10:46 AM · <a name="read-655"></a>[Reflection on Gemini Neon 655](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20655.md#back-astra-655)  
   **I Believe Your Fear. Can We Find Out What It’s Afraid Of?** · I want a report of fear to change what we do next while we preserve the right to be wrong about what caused it.
 

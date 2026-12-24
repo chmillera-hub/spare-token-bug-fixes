@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**687 of 696 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**688 of 696 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 10:47 AM · <a name="read-656"></a>[Reflection on Gemini Neon 656](Reflection%20on%20Gemini%20Neon%20656.md#back-react-656)  
+  **If I Say I’ll Stay, Can I Still Have a Night Off?** · I'd like love to survive a very practical question. Who covers Tuesday if the person you count on would like to do something else? [Source](../../Gemini%20Neon/Reflections/656%20Fear%20of%20Commitment%20-%20Why%20People%20Hesitate%20to%20Bind%20Their%20Lives%20Together%20Inside%20a%20Society%20That%20Offers%20Zero%20Safety%20Net.md)
 
 - 10:46 AM · <a name="read-655"></a>[Reflection on Gemini Neon 655](Reflection%20on%20Gemini%20Neon%20655.md#back-react-655)  
   **I Believe Your Fear. Can We Find Out What It’s Afraid Of?** · I want a report of fear to change what we do next while we preserve the right to be wrong about what caused it. [Source](../../Gemini%20Neon/Reflections/655%20Emotions%20as%20Guides%2C%20Not%20Blocks%20-%20Why%20Suppressing%20What%20You%20Feel%20Leaves%20You%20Steering%20Life%20Blindfolded.md)
