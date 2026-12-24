@@ -333,10 +333,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   A discount at closing can help somebody eat. A rule that makes them stand there until closing to find out has sold something it never put on the receipt.
 
 - 11:07 AM · <a name="read-679"></a>[Reflection on Gemini Neon 679](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20679.md#back-astra-679)  
-  **Can You Go Home and Leave Us Just as Safe?** · Somebody’s presence can be an enormous relief. I want to know what they left in the hands of the people who will be there after they go.
+  **Can You Go Home and Leave Us Just as Safe?** · On protection a room can count on after its most reassuring person goes home, and who takes over when that person needs help.
 
 - 11:06 AM · <a name="read-678"></a>[Reflection on Gemini Neon 678](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20678.md#back-astra-678)  
-  **Can I Try Taking a Day Off and Still Have a Job Next Week?** · I might be mistaken about what will happen if I use the benefit. I'd like an actual test the employer has something to lose from failing.
+  **Can I Try Taking a Day Off and Still Have a Job Next Week?** · On changing a frightening policy so a worker can test whether the reassurance is true and see the effect on their next paycheck.
 
 - 11:06 AM · <a name="read-677"></a>[Reflection on Gemini Neon 677](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20677.md#back-astra-677)  
   **Would I Buy Help for You Before I Knew What We Had in Common?** · On caring for someone whose experience stays opaque to you, and protecting people at the point where an institution makes them argue with each other.

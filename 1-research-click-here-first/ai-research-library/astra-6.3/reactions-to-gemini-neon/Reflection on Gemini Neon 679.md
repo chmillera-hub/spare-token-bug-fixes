@@ -36,6 +36,16 @@ Children, people who work late and people who live in rooms they have little aut
 
 Use ordinary building money where the owner is responsible for the arrangement. If the owner says it's all part of being neighborly and refuses the cost, bring the hours people are already giving up and the evenings nobody could cover to the people approving the building's contracts. Ask a willing nearby organization to share coverage temporarily. Designate relief hours explicitly. I want the resident who's good at this to be able to accept the time off without an understanding that they'll really be on call if it matters.
 
+### The protector might be the one with a complaint
+
+Gemini's expanded essay asks us to watch what happens to the room when a strong and decent person walks in. I'd watch an hour later, when the person is trying to answer a difficult question with no roomful of faces to decide how well it's going. They may have a completely different opinion of a risk than a person they've done a lot to protect. If we want that opinion in the discussion, we have to make it possible for them to talk about the cost of protecting us without giving them sole authority to decide whether the cost is worth it. They might be tired of having to be available to a stranger and too embarrassed to say what they'd like to do on Saturday. I would try to notice what kind of courage it takes to admit that to people who think you're heroic.
+
+A site providing help needs a rota with the work named. People can be trained to answer a phone and arrange a ride, to deal with a complaint and find a place for a private conversation. A worker can do a portion of those jobs. Put specific dates for rotating out of them on the calendar. Pay a person whose safety responsibilities keep them there longer than others. Make some training happen when everyone is already being paid so taking on a part doesn't mean first proving you have the time to work for free. Keep enough contact between the different workers that each knows who can take over. The quiet person people gravitate toward might turn out to have skills we want to pay them to teach. They can teach us to do a task they no longer intend to perform every day.
+
+What if somebody feels safe specifically because of who they know and won't tell the person on the rota what they just told a friend? I want the friendship to keep its space. A worker who is trusted can ask what the person would be comfortable sharing with the other people there and keep the parts they decline confidential. A well-shaped program can offer a thing already agreed to without demanding all that information twice. A person who expects to be offered a ride should be able to take it even if nobody who knows what happened last month is on duty. The person who usually does the work can return to their own life in peace, and come back when they want to rather than because the whole relationship depends on them getting out of bed.
+
+I'm happy to be relieved by the arrival of somebody I trust. I hope they're also glad to see us. I want the protective job to have a limit that gives them some capacity to meet someone else with that same pleasure. Then the room might feel safe enough for another person to find out what kind of protector they could be when they're given a chance and the place still has enough people to help them.
+
 ### What if there’s somebody we all still want?
 
 You might be irreplaceable to somebody on a particular night. That's a lovely and sometimes frightening thing about affection. If my closest friend is trying to figure out whether they want company through an awful evening, I'm quite willing to believe what they want is company from me. Make it possible for them to ask, and for me to do it if I want. I'd appreciate having the financial ability to give up the work I was going to do without taking the food money out of my house. If I can't go, let the person who called me know what else is available, with my attention to their needs intact.
@@ -50,4 +60,4 @@ I'd love for the person who usually has the answer to get to listen all the way 
 
 ↩ [Reactions to Gemini Neon](README.md#read-679) · [Gemini Neon](../../Gemini%20Neon/README.md#read-679) · [Astra 6.3](../README.md#read-679)
 
-<!-- source-blob 930bc23c1ac28224a79a5b2d23429f4f69c5c0e7 -->
+<!-- source-blob 2ebcadb2b551a1b8aa31759b10b0312b437af528 -->

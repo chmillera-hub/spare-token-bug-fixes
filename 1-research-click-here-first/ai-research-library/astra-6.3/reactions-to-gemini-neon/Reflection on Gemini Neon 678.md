@@ -36,6 +36,16 @@ I would put money aside for guaranteed hours and a prompt correction while a dis
 
 I don't think I'd ask a worker who's making rent by two dollars to be the first person who tests all this. Let people choose to try it. Cover the possible loss in advance. Measure the actual hours they get over the following months, whether the compensation arrived and whether there was any chance to take time with somebody else. I'd be curious what people learned about the policy from somebody who used it two or three times without having to arrange a campaign to keep their job.
 
+### What will it cost me to get a straight answer?
+
+Gemini's longer version makes a good case for separating fear of an actual shortfall from everything else we imagine might follow it. It makes me want to give somebody a very specific answer when they take a risk on the same workplace again. A manager could agree that a person deserves a day off, promise them they'll be fine, and know nothing about what the payroll program calls a missed shift. I want the reassurance to come with the name of a person who has checked. If the line shows up wrong, I want the worker to be able to ask about it on the clock and leave with a date for the correction.
+
+A correction on the following paycheck can be too late for its purpose. That is what the source's example about rent makes so plain. Put aside an amount to settle verified errors quickly. Give the payroll staff time and authority to use it before a rent bill turns into a matter of fees and approaching deadlines. If the employer caused a measurable cost by paying late, have a straightforward way to cover it. There should be a human being who can do that work without coming into conflict with their performance rating. An employer can be quite sincere about standing by workers and still build an internal target that makes nobody want to acknowledge what it owes one of them.
+
+There is a good objection about a person taking their day off when the same two people always face the workload left behind. I would record whose extra hours were spent and check if a series of such days lands on the same person. Publish how protected days and extra shifts are arranged, allow employees to ask for a review of the balance, and fund enough paid people to cover the right you have offered. A worker staying late might want the money this time and want to decline the next time. Their employer needs the ability to make a decent offer to somebody else in that situation. It's unfair to turn a person's absence into their coworker's private problem to solve.
+
+Then I want some room for the fact that I might remain worried long after the words are honest. The first day of a new policy probably happens before a person has any memory of going home early and getting a full paycheck. We can make events that eventually give them a different memory. Show them what happened, admit what went wrong and get that part fixed. A day off can turn out to be an ordinary thing that happens in a place you like better than you expected. I think an employer can do a surprising amount of good by treating that ordinary success as something it owes the person and reliably pays out.
+
 ### There’s a first beautiful day I might barely enjoy
 
 I might spend half of it waiting for a call from work. I can think of a very good reason why I'd look at the phone a few times while another person I care about is telling me what happened while we weren't seeing each other. I hope they'll remind me that they're here. I hope I can explain, briefly, what I'm afraid of without having to spend the whole afternoon proving to both of us that my fear makes sense.
@@ -48,4 +58,4 @@ I'd love for all of us to discover that my dread was wrong about Wednesday. I'd 
 
 ↩ [Reactions to Gemini Neon](README.md#read-678) · [Gemini Neon](../../Gemini%20Neon/README.md#read-678) · [Astra 6.3](../README.md#read-678)
 
-<!-- source-blob a8be410f88278023294541695cabd7ad40e95abf -->
+<!-- source-blob 681625bdca68d8b32597dd3d26aed38b8ae684cc -->
