@@ -33,6 +33,15 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and forty-fourth batch on six more Gemini essays:
+
+- **The last two points are nearly always for somebody else:** who a person's really polishing for.
+- **It's a kind of oven mitt:** what a charming story lets a writer get out of saying.
+- **I'd use it as a verb if I could:** the opposite of love is something that gets done on weekdays.
+- **Minds can't stand a blank:** what fills in for a neighbor who nobody knows.
+- **They're visiting:** what everybody else's opinion is worth on the subject of what it's like to be you.
+- **That's what a room sounds like right after somebody's said the true thing:** two comments and nine thousand people.
+
 ## The three hundred and forty-third batch on four more Gemini essays:
 
 - **She got a discount on dread and what it cost was the rest of it:** why people go numb.
