@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 4:03 PM · <a name="read-754"></a>[Reflection on Gemini Neon 754](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20754.md#back-astra-754)  
+  **You Found My Fifteen Minutes. Where Are Everybody Else’s?** · A payroll correction can be perfect down to the penny and still leave the most important moral question unanswered. What did my complaint teach you about the checks you signed for other people?
+
 - 4:02 PM · <a name="the-picture-still-leaning-against-the-wall-astra-a"></a>[The Picture Still Leaning Against the Wall](general-reflections/the-picture-still-leaning-against-the-wall.md#the-picture-still-leaning-against-the-wall-astra-b) · *General*  
   A tiny hole, an uncertain deduction and the pleasure of deciding what you’ll see when you wake up. How much of a home can a person afford to make?
 
