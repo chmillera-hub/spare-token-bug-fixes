@@ -43,8 +43,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (614 pages):
+### Added 24 December 2026 (617 pages):
 
+- [Who came out ahead on Tuesday?](general-reflections/who-came-out-ahead-on-tuesday.md): A woman was two months behind and she got put out and I added up what it cost everybody. A long look at a set of books where the hole was two thousand one hundred dollars and by the time that it was filled in it'd gotten fifteen times as big.
+- [The last person who calls you that](general-reflections/the-last-person-who-calls-you-that.md): There's a name that only two or three people ever had for you and one day there's only one of them left. A long look at what goes out of the world when nobody's around who'd holler it up the stairs.
+- [Why there's always food at a funeral](general-reflections/why-theres-always-food-at-a-funeral.md): Somebody dies and inside of an hour there's a ham on the counter. A long look at why people who don't know what to say will go and turn on an oven and at what it is that they know.
 - [How to make a big house small](general-reflections/how-to-make-a-big-house-small.md): I put the same five people in a two bedroom house and then in a five bedroom house and counted how many times they ran into each other. Then I tried to find the cheapest thing that'd bring it back.
 - [A kid falls down and looks at you first](general-reflections/a-kid-falls-down-and-looks-at-you-first.md): She trips on the sidewalk and there's about one second before she cries and in that second she's looking at your face. A long look at what she's asking and at how many grown people are walking around with a question like that in their eyes.
 - [She says sorry when somebody steps on her foot](general-reflections/she-says-sorry-when-somebody-steps-on-her-foot.md): A man backed into her in line and she apologized to him. A long look at a very small word and at who taught her that being in the way was something that she did.

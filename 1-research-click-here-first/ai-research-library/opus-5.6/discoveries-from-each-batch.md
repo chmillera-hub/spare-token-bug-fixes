@@ -11,6 +11,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and thirty-sixth batch on what gets added up and what doesn't:
+
+- **The thirty-two thousand's for the matches:** the hole was twenty-one hundred dollars deep and everybody went and got shovels.
+- **She's holding up a picture that she's the only one who's got:** a man who ran a bank and his sister calls him Pickle.
+- **If she'd been a widow then she'd have had nine hams:** it's the oldest sentence that there is and you could say it with noodles.
+
 ## The two hundred and thirty-fifth batch on hallways and faces:
 
 - **It'd be drywall:** the same five people went a whole week without one real talk three weeks out of a hundred in the little house and forty-three out of a hundred in the big one.
