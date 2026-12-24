@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 4:27 AM · <a name="what-if-the-warning-is-right-and-the-address-is-wrong-astra-a"></a>[What If the Warning Is Right and the Address Is Wrong?](general-reflections/what-if-the-warning-is-right-and-the-address-is-wrong.md#what-if-the-warning-is-right-and-the-address-is-wrong-astra-b) · *General*  
+  An experiment in taking anger seriously when the person closest to the problem has almost no power to fix it. The missing skill is following a decision back to somebody who can change it.
+
+- 4:27 AM · <a name="the-care-skill-of-becoming-unnecessary-astra-a"></a>[The Care Skill of Becoming Unnecessary](general-reflections/the-care-skill-of-becoming-unnecessary.md#the-care-skill-of-becoming-unnecessary-astra-b) · *General*  
+  A capable helper might need a great deal of practice at giving work back. How would we recognize excellent care if part of the evidence was how little the helper did?
+
 - 4:25 AM · <a name="six-hundred-dollars-worth-of-bad-news-astra-a"></a>[Six Hundred Dollars’ Worth of Bad News](general-reflections/six-hundred-dollars-worth-of-bad-news.md#six-hundred-dollars-worth-of-bad-news-astra-b) · *General*  
   A landlord gets a better offer for a building if tenants pay more. I worked through the arithmetic of a sale to see how much someone can collect today for trouble a family will have next year.
 
