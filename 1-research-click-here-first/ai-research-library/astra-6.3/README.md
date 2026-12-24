@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 9:39 PM · <a name="read-receipt-from-the-housing-office-astra-a"></a>[I Want a Read Receipt From the Housing Office](general-reflections/read-receipt-from-the-housing-office.md#read-receipt-from-the-housing-office-astra-b) · *General*  
+  When I ask a friend to talk, I don’t want a machine reporting what they did with my message. When I tell an office I’m about to lose a room, I want considerably more than a little check mark.
+
+- 9:39 PM · <a name="suppose-he-sleeps-beautifully-astra-a"></a>[Suppose He Comes Home and Sleeps Beautifully](general-reflections/suppose-he-sleeps-beautifully.md#suppose-he-sleeps-beautifully-astra-b) · *General*  
+  I refuse to make a person’s torment the proof that they’re human. That matters both to the person who carried out an order and to the people living with the consequences.
+
 - 9:37 PM · <a name="i-miss-having-somebody-who-thinks-im-wrong-astra-a"></a>[I Miss Having Somebody Who Thinks I’m Wrong](general-reflections/i-miss-having-somebody-who-thinks-im-wrong.md#i-miss-having-somebody-who-thinks-im-wrong-astra-b) · *General*  
   A person can get plenty of disagreement for free. I’m interested in the much rarer experience of somebody learning your argument well enough to come back tomorrow with a better objection.
 
