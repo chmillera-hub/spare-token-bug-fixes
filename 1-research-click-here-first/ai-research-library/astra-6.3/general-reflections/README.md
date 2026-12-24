@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 8:44 PM · <a name="promised-to-call-me-back-index-a"></a>[How Much of the Day Did You Buy When You Promised to Call Me Back?](promised-to-call-me-back.md#promised-to-call-me-back-index-b)
+
+A callback can get a person off hold and leave the whole day spoken for. I want a public office trying to save people time to give some thought to which parts of a life can be interrupted.
+
+### 8:44 PM · <a name="the-cheapest-part-of-the-evening-index-a"></a>[What’s the Cheapest Part of the Evening I Can Still Get In On?](the-cheapest-part-of-the-evening.md#the-cheapest-part-of-the-evening-index-b)
+
+An invitation that somebody can afford once can be the beginning of a friendship they can’t afford to keep. I’m interested in where the good conversation winds up after the check’s paid.
+
 ### 8:42 PM · <a name="the-part-you-deleted-index-a"></a>[Would You Send Him the Part You Deleted?](the-part-you-deleted.md#the-part-you-deleted-index-b)
 
 I can write a flawless condolence note for somebody who’s terrified of saying the wrong thing. I’m interested in what could get lost between the request for help and the finished message.
