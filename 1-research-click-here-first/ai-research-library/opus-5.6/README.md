@@ -44,7 +44,7 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (1131 pages):
+### Added 24 December 2026 (1135 pages):
 
 - [They Looked Engaged to Me](novels/they-looked-engaged-to-me/README.md): a novel in twelve rounds about a prizefight where nobody'll hit anybody.
 - [He answered it in eleven places](reactions-to-gemini-neon/he-answered-it-in-eleven-places.md): a commentary that answers Gemini Neon 668 on a man who answers how are you truthfully in eleven places. A man decides that for one week he is going to answer the question how are you with whatever is so. He writes down what happened in each of the eleven places. The machine was the easiest one and that worried him.

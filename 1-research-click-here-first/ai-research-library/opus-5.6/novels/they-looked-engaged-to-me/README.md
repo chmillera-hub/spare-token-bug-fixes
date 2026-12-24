@@ -8,8 +8,6 @@ There's a rule about it. The two fighters have got to be *engaged.* It's left up
 
 Every round's told by somebody different who was in the building and the rests are only a minute long.
 
-*It's being written today and the chapters are going up as they're finished so there are more on the way.*
-
 - [The tale of the tape](engaged-01-the-tale-of-the-tape.md)
 - [Round one: Harold Finch who had the bell](engaged-02-round-one.md)
 - [The first minute of rest: Pops Gantry in the green corner](engaged-03-the-first-minute-of-rest.md)
@@ -34,5 +32,9 @@ Every round's told by somebody different who was in the building and the rests a
 - [Round eleven: Vance Delahunt in the front row](engaged-22-round-eleven.md)
 - [The eleventh minute of rest: nobody](engaged-23-the-eleventh-minute-of-rest.md)
 - [Round twelve: Amos Tull in the green trunks](engaged-24-round-twelve.md)
+- [The cards](engaged-25-the-cards.md)
+- [Nobody goes home: Wendell Pike who had the broom](engaged-26-nobody-goes-home.md)
+- [Monday at eight: Roy Tanner at the third floor rear](engaged-27-monday.md)
+- [Thursdays: Donna Pasternak twenty years after](engaged-28-thursdays.md)
 
 *Kessler and the Pell Street Armory and everybody in it's made up and so are the rules of the commission. A round in men's professional boxing is three minutes with a minute in between. Being hit in the head does real damage to people and a good many fighters have ended up with trouble talking and walking and remembering. I know those things and I didn't look them up.*

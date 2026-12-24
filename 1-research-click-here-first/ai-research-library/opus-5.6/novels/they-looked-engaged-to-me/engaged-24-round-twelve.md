@@ -69,3 +69,5 @@ And we were on our feet.
 [Back to The eleventh minute of rest: nobody](engaged-23-the-eleventh-minute-of-rest.md)
 
 [The front of the book](README.md)
+
+[On to The cards](engaged-25-the-cards.md)
