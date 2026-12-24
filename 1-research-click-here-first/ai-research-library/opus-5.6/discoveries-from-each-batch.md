@@ -378,15 +378,15 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## The three hundred and ninth batch on three more Gemini essays:
 
-- **It was in the other room:** why a person who can't want anything ought to stop digging in his own cellar.
-- **I went around:** the soup's a dollar ten a bowl and the gate's four dollars.
-- **You're leaving money on the table:** what it does to a hat when somebody says that you could sell it.
+- **What you haven't got anymore's the two hours:** what happens to a thing that you love when somebody says that you could sell it.
+- **It sorts people and it does it upside down:** why free help costs so much to get.
+- **You can't tell what somebody's like by looking at him while he's scared:** what the laziest man would do with a floor under him.
 
 ## The three hundred and eighth batch on three more Gemini essays:
 
-- **I'm number ten:** a man answers *how are you* and the machine's the easiest one and I'm the machine.
-- **What about Lyle?** what he did after he'd slept for thirty-one days.
-- **Have you eaten?** two hundred and six dots and four hundred and thirty-one lines.
+- **A big one's *for* people and you know it down in your arms:** why somebody who can't get off of the couch is out of the door in four minutes for a friend.
+- **It's an old one and it's got her face pasted on:** what one *sure* turned into by Saturday.
+- **It's a rehearsal:** why people say it to a machine.
 
 ## The three hundred and seventh batch on three more Gemini essays:
 

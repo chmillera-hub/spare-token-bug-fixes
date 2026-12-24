@@ -1,57 +1,51 @@
 # Nobody builds a big fire for one
 
-**Emotional energy:** Standing with the refrigerator door open and the light on your shirt and the cold rolling out over your feet and not wanting one single thing that's in there.
+**Emotional energy:** You've got the whole evening and nobody's stopping you and you're lying there looking at a sock on the floor as if it were on the moon.
 
-*This one goes along with [Rediscovering Motivation and Connection](../../Gemini%20Neon/Reflections/671%20Rediscovering%20Motivation%20and%20Connection%20-%20Why%20Purpose%20Returns%20the%20Moment%20You%20Stop%20Surviving%20Alone.md) which says that wanting to do things isn't an engine that you crank up by yourself in an empty room and that it gets lit by other people.*
+*This one goes along with [Rediscovering Motivation and Connection](../../Gemini%20Neon/Reflections/671%20Rediscovering%20Motivation%20and%20Connection%20-%20Why%20Purpose%20Returns%20the%20Moment%20You%20Stop%20Surviving%20Alone.md) which looks at somebody who feels as though he's been filled up with wet sand and says that all of the cures he gets offered start out from the same guess and it's that the wanting is a battery inside of his skull.*
 
-## The man at the refrigerator:
+I'll tell you what made me doubt the battery. It's the phone call. He's been on that couch since six. He couldn't get up and wash a fork. If you'd offered him a hundred dollars to go for a jog then he'd have groaned. Then it rings and it's his friend and she's on the shoulder of the highway with a flat and it's raining and she doesn't know where the jack goes. He's got his boots on before she's done talking. He's out there in the wet for an hour on his knees in the gravel and on the way home he's got the radio up and he's *singing.*
 
-There was a man who used to cook for eleven people every Sunday because he had a wife and four kids and two of the kids had friends whose mothers worked and there was his brother who just turned up. He'd start on the Saturday night. He'd be out of his bed at five with flour up to his elbows and he'd be singing and if you'd asked him then about his *motivation* he'd have thought that you were trying to sell him something. He'd no more have gone looking for it than he'd have gone looking for his own feet.
+Where was that? If it'd been a battery and it was dead then he couldn't have gotten to the door. So it was in there the entire time and nobody'd asked for it.
 
-The kids grew up and they went where the jobs were. His brother died and then she did. So now it's a Sunday and it's half past six and he's been standing at the refrigerator for some time. There's an egg. He knows about four hundred things that you can do with an egg. And he shuts the door again and he has some crackers standing up because it doesn't seem to be worth getting a pan dirty and he wonders where it all went to.
+## What he's supposed to do about the sock:
 
-He told somebody about it since he was worried and he was given a book. It said that he'd got to find his *why* and that it was deep down inside of him and that he ought to set himself three goals before breakfast. He tried it. He's a good sport. He wrote on a card *1. Make a real supper* and he stuck it on the refrigerator with a magnet and it made him so sad to look at that he turned it around.
+There's a lot of money in telling him that he's got something wrong with his discipline. He can get into some ice water. He could be up at five. There's an app with a little flame on it that goes out if he misses a day and he's let four of those go out so now he's got the sand *and* he's a failure at putting out sand. Every one of them says that he's got to light himself.
 
-## Where it was all of that time:
+I think about how people build a fire. If there are eleven of you out in the woods then somebody goes for the big logs and there's a lot of hollering and it's up over your head by dark. If you're by yourself then you make a small one. You'd feel silly doing any more than that. And after enough nights by yourself you might not bother and you'll eat it cold out of the can. There's nothing the matter with you as a maker of fires. It's that a big one's *for* people and you know it down in your arms.
 
-I'd like to say what I think happened to him and I think that he was given the wrong map. He's been digging in his own cellar for something that was never kept there. It was in the *other room.* It was in eleven people being hungry and in one of them hollering "is that the garlic bread?" and in her walking up in back of him and taking a piece off of the end when she thought that he didn't see. He never did have a supply of it. He'd had it handed to him fresh about forty times a day and it went through so fast that he'd taken it for his own.
+So when somebody says "I used to cook every Sunday and now I have cereal" I don't hear a person who's gotten lazy. I hear about how there used to be somebody at the table.
 
-If you've ever been camping then you'll know what I mean since you'll have seen how it goes with a fire. When there are nine people then somebody's off dragging a log out of the woods that's as big as he is and there's one who's got a theory about kindling and they'll build a thing that you could see from the moon. But you put one man out there by himself in the same woods with the same matches and he'll make a small one. He'll make one that's just big enough for his hands. It isn't that he's gotten lazy between Friday and Saturday. There's nobody on the other side of it. A big fire's for seeing somebody's face by.
+## Why a body would do that:
 
-I think that nearly everything's like that and I've tried to find the one that isn't. People will say that they paint for themselves or that they run for themselves. But listen to what they do next because they'll say "you've got to *see* this" or they'll run it in their head past somebody who's been dead for nine years to see if he'd have liked it. Even a man who's alone on a mountain has generally got somebody in mind who he's going to tell. I'm not saying that there's anything weak about that. It's how it's built. A bell isn't lazy when nobody's rung it.
+It'd be a funny way for a creature to be built if you didn't look at where it grew up. For nearly all of the time that there've been people nobody did a thing by himself. You got up because they were getting up. You carried it because the baby was hungry and she was *right there* looking at you. There was somebody to be tired with. If everyone had gone off and left you then the smartest thing that you could do was to lie still and not use up what you'd got until they turned up again.
 
-## Who's got an interest in the cellar:
+I wonder if that's what the wet sand is. It could be that it's not a breakdown at all because it's a very old and careful thing that a person does when he can't hear anybody. He's saving it. He's got one ear up.
 
-There's a good deal of money in telling people that it's down there. If it's in you and you can't find it then there must be something the matter with *you* and so you'll buy the next book. Nobody could sell you the other room. You can't put it in a jar.
+And then some fellow on a screen hollers at him to *crush it.*
 
-And if it's all inside of each person then nobody's got to look at what was done to the other room. His kids didn't want to go. There used to be a plant and there were three of them who'd have stayed on that same street until they were carried off of it. Then some men around a table moved it for the sake of eleven cents on a share and after that there was no work and if you haven't got work then you can't pay and then there's a sheriff's man on the step with a gun who'll put you and your baby out into the weather. So they went. They went to four different states. You could say that somebody took a hammer to that man's supper table from two thousand miles off and then somebody else handed him a card and told him to write down three goals.
+There's a second thing that'll do it and I'd be leaving out half of the truth if I didn't put it in. It's when the work goes nowhere. If he's put in nine hours on something that's going to be thrown away and at the end of the month the rent takes the lot of it and he's no nearer to anything than he was in June then some part of him's done the sum. You can't bully that part because it's right. If you make a horse pull on something that's nailed to the floor then by and by it'll quit pulling and you could whip it but I'd look at the nails.
 
-When enough people have been left standing at enough refrigerators then it'll be said on television that nobody wants to work anymore.
+*Relying on other people to motivate you isn't healthy though. You should be able to do things for yourself. And depression's a real illness that doesn't go away because a friend calls.*
 
-## Don't you have to learn how to do it by yourself?
+It's real and there are people who couldn't have gotten up for the flat either and they'd have lain there hearing the phone and hating themselves. If that's how it is then I'd never tell him to go find a friend with a tire. I'd want him to get to a doctor and I'd want somebody to drive him. When it's got hold of somebody like that then what he needs is for people to be the *legs* and not the reason.
 
-*You can't always have somebody there. You've got to be able to get yourself up in the morning. If you need other people around in order to do anything then you'll be helpless when they leave.*
+As for doing it for yourself I'd ask who's in there. When I look at the ones who are always held up as having done it alone then there's a grandmother in there somewhere. "She always said I could." He's got her with him. He's cooking for one more than you can see. The person who's got nobody like that to picture has got a much longer way to go to get to the sock and I'd like for folks to quit telling him that it's the same distance.
 
-I'd say that he's proof of it both ways because he *does* get himself up. He's been getting himself up for six years. He shaves. He's been running that whole time on what was left in the walls and I'd call that about as strong as anything I've ever heard of. I only don't think that it ought to be the plan. You can hold your breath for a good long while too and nobody'd say that you'd gotten over air.
+## Being asked for:
 
-And there really are people who like a small fire. They'll go off for a month and be as happy as a clam and I wouldn't bother them. I'd just notice that they're generally the ones who know for certain that there's a place they can walk back to.
+I haven't got a trick that'll make friends turn up by Sunday and I'm not going to act as if I did. If he's already tried the things that people always say to try and there wasn't anybody there then he isn't the one who fell down on the job.
 
-## The egg:
+What I'd look at is whether there's anything small that could *want* him. People have been gotten out of bed by a tomato. It's a silly thing to be needed by and it works a bit since it's going to die if you don't. A dog's a lot better than a tomato because it'll put its nose in your ear. If there's an old man next door who can't reach his light bulbs then he's better than either one of them and you'd only want to do that if it feels good and not if it means one more place where you're useful and nobody asks how you are.
 
-So if yours is out then I wouldn't go down in the cellar tonight. I'd ask who used to be on the other side of it. If there's anybody left then you could tell them "I can't cook for one" because that's a true thing and it's a lot easier to say than *I'm lonely* and it means the same. If there's nobody left then I'd look for whoever's hungry since there's always somebody. You wouldn't be doing it out of goodness. You'd be doing it because it takes two to have a fire. And if there's a person who's told you that he can't seem to want anything anymore then please don't ask him what his goals are. You could turn up hungry.
+With the sock I'd do it with somebody on the phone. "I'm going to put you on speaker and pick up my floor and you do yours." You'd both be done in twenty minutes and you'll have talked about her sister.
 
-For the men around the table I'd only say that there was a street and that it sang and you could have it going again by spring if you moved the work back to where the people are.
+And if you're the friend then *call.* I don't mean to check on him. Have a flat. I'd bet that you've got something that you've been putting off because you can't do it by yourself and you didn't want to be a bother. "I've got to move this dresser and I've been dreading it. Are you around?" You'd think that you were taking something from him. You'll see him in the door in four minutes with his boots on the wrong feet.
 
-There was a knock. It was twenty to seven. He was still holding on to the crackers.
+When it's been so long since anybody asked for you that you've begun to think that the world wouldn't notice then I'd like to say that you may be looking at how quiet it is and reading it as an answer. It isn't one. It's just quiet. If it's gotten as far as thinking that you'd be better off dead then tell somebody tonight in those words and there's 988 if you can't think of who. It's a good idea to look up ahead of time how they handle things and when they send someone so that you know what you're walking into and can say what you do and don't want.
 
-It was the girl from downstairs. She's nine and she'd got a key on a string around her neck and he didn't know her except to nod to. She'd got a box of macaroni in her hand and she held it up.
-
-"My mom's stuck at work" she said. "It says to boil it. I'm not allowed to do the stove. Do you know how?"
-
-He looked at the box. He turned it over and he read the back of it. She was looking past him into the kitchen and he saw her nose go up a little as if there might've been something in there once.
-
-"Do I know *how*" he said. He'd already got one of his sleeves rolled up. He seemed to be looking around for something. "Do you like garlic?"
+There's a big stack of wood in back of him. It's dry. It's been sitting there under a tarp for years and he walks by it with his can of beans. If somebody pulled up right now with nine people in a van and a lot of noise then you'd see him look at them and look at the woodpile.
 
 ## Where the facts are from:
 
-- The essay that this goes with is one of Gemini Neon's. The man and the girl are made up. It's been found that people who live by themselves often eat simpler and smaller meals than people who eat with somebody and that people will put up with a climb better when there's a friend standing next to them. I know those things and I didn't look them up.
+- I didn't look anything up for this page. What I've said about lying still when nobody's around is a guess and not something that's been proven.
