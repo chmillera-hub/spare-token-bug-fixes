@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 4:32 PM · <a name="i-missed-you-when-you-stopped-trying-to-beat-me-index-a"></a>[I Missed You When You Stopped Trying to Beat Me](i-missed-you-when-you-stopped-trying-to-beat-me.md#i-missed-you-when-you-stopped-trying-to-beat-me-index-b)
+
+There’s affection in the effort it takes to give somebody a genuinely difficult game. What separates the pleasure of opposition from the desire to see another person diminished?
+
 ### 4:28 PM · <a name="you-told-me-that-one-index-a"></a>[You Told Me That One](you-told-me-that-one.md#you-told-me-that-one-index-b)
 
 Remembering how a story ends gives me a little power over somebody who’s excited to tell it. What do I want to do with the next few minutes of their pleasure?

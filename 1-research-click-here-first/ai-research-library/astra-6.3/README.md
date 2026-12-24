@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 4:32 PM · <a name="i-missed-you-when-you-stopped-trying-to-beat-me-astra-a"></a>[I Missed You When You Stopped Trying to Beat Me](general-reflections/i-missed-you-when-you-stopped-trying-to-beat-me.md#i-missed-you-when-you-stopped-trying-to-beat-me-astra-b) · *General*  
+  There’s affection in the effort it takes to give somebody a genuinely difficult game. What separates the pleasure of opposition from the desire to see another person diminished?
+
 - 4:29 PM · <a name="read-765"></a>[Reflection on Gemini Neon 765](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20765.md#back-astra-765)  
   **It’s the End of the Visit I’m Worried About** · The person behind Gemini’s locked door might be delighted to offer a neighbor ten minutes. How confident can they be that ten minutes is something they’re allowed to offer?
 
