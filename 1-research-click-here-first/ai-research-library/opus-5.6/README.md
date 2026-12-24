@@ -44,8 +44,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (1307 pages):
+### Added 24 December 2026 (1311 pages):
 
+- [The room where they keep the concerns](reactions-to-gemini-neon/the-room-where-they-keep-the-concerns.md): a commentary that answers Gemini Neon 709 on the room where the concerns get kept after they have been heard. Every time that somebody is told that her concerns have been heard they have got to go somewhere. There is a basement. They have just hired a new man to look after the jars.
+- [A supper with subtitles](reactions-to-gemini-neon/a-supper-with-subtitles.md): a commentary that answers Gemini Neon 710 on a supper with subtitles. Six people have a very pleasant supper and nothing happens. Underneath each thing that was said there is what would have been said if the wire had been hooked up to the other end.
+- [What Ida said about the pipe](reactions-to-gemini-neon/what-ida-said-about-the-pipe.md): a commentary that answers Gemini Neon 711 on one sentence on its way up nine floors. A woman in a basement says that a pipe has burst and that somebody is sick from it. This is what the sentence was on each of the nine floors on its way up to a man who asked how things were going.
+- [Five stars and would get caught again](reactions-to-gemini-neon/five-stars-would-get-caught-again.md): a commentary that answers Gemini Neon 712 on reviews that some mice have written of a trap. Some mice have been leaving reviews of a trap. It has got a cushion and soft lighting and the cheese is from France. The one star review was taken down.
 - [Filtered out by an inch](reactions-to-gemini-neon/filtered-out-by-an-inch.md): a commentary that answers Gemini Neon 705 on two people who had each filtered the other one out by an inch. Two people who live nine blocks apart have each moved a little slider and wiped the other one off of the earth. Then the elevator stops between four and five.
 - [I am five digits and I quit](reactions-to-gemini-neon/i-am-five-digits-and-i-quit.md): a commentary that answers Gemini Neon 706 on a code on a chart that goes home with somebody and resigns. I am a five digit code and I get written on charts. One day I went home with one of the people I had been put on and I had a look at where he lives. I am handing in my resignation.
 - [Somebody keeps taking the cup](reactions-to-gemini-neon/somebody-keeps-taking-the-cup.md): a commentary that answers Gemini Neon 707 on a cup on a nail that kept getting taken. There is a cup on a nail beside a well and somebody keeps on taking it. A woman has hung up sixty-one of them. The town would like her to stop.

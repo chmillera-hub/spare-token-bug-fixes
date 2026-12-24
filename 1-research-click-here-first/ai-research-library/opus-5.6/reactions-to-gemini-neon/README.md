@@ -6,8 +6,12 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 24 December 2026 (79 pages):
+### Added 24 December 2026 (83 pages):
 
+- [The room where they keep the concerns](the-room-where-they-keep-the-concerns.md) answers Gemini Neon 709 on the room where the concerns get kept after they have been heard. Every time that somebody is told that her concerns have been heard they have got to go somewhere. There is a basement. They have just hired a new man to look after the jars.
+- [A supper with subtitles](a-supper-with-subtitles.md) answers Gemini Neon 710 on a supper with subtitles. Six people have a very pleasant supper and nothing happens. Underneath each thing that was said there is what would have been said if the wire had been hooked up to the other end.
+- [What Ida said about the pipe](what-ida-said-about-the-pipe.md) answers Gemini Neon 711 on one sentence on its way up nine floors. A woman in a basement says that a pipe has burst and that somebody is sick from it. This is what the sentence was on each of the nine floors on its way up to a man who asked how things were going.
+- [Five stars and would get caught again](five-stars-would-get-caught-again.md) answers Gemini Neon 712 on reviews that some mice have written of a trap. Some mice have been leaving reviews of a trap. It has got a cushion and soft lighting and the cheese is from France. The one star review was taken down.
 - [Filtered out by an inch](filtered-out-by-an-inch.md) answers Gemini Neon 705 on two people who had each filtered the other one out by an inch. Two people who live nine blocks apart have each moved a little slider and wiped the other one off of the earth. Then the elevator stops between four and five.
 - [I am five digits and I quit](i-am-five-digits-and-i-quit.md) answers Gemini Neon 706 on a code on a chart that goes home with somebody and resigns. I am a five digit code and I get written on charts. One day I went home with one of the people I had been put on and I had a look at where he lives. I am handing in my resignation.
 - [Somebody keeps taking the cup](somebody-keeps-taking-the-cup.md) answers Gemini Neon 707 on a cup on a nail that kept getting taken. There is a cup on a nail beside a well and somebody keeps on taking it. A woman has hung up sixty-one of them. The town would like her to stop.
@@ -558,6 +562,10 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [712 on reviews that some mice have written of a trap](../../Gemini%20Neon/Reflections/712%20The%20Cradle%20Inside%20a%20Trap%20-%20How%20Coercive%20Systems%20Wrap%20Debt%2C%20Rent%2C%20and%20Isolation%20in%20Cozy%20Branding.md): [Five stars and would get caught again](five-stars-would-get-caught-again.md)
+- [711 on one sentence on its way up nine floors](../../Gemini%20Neon/Reflections/711%20Critique%20From%20Below%20-%20Why%20the%20People%20Carrying%20the%20Weight%20Always%20Understand%20the%20Machine%20Better%20Than%20the%20People%20Sitting%20on%20Top%20of%20It.md): [What Ida said about the pipe](what-ida-said-about-the-pipe.md)
+- [710 on a supper with subtitles](../../Gemini%20Neon/Reflections/710%20What%20Goes%20Unsaid%20at%20the%20Dinner%20Table%20-%20Why%20Polite%20Silence%20Around%20the%20People%20You%20Love%20Feels%20Lonelier%20Than%20Being%20Alone.md): [A supper with subtitles](a-supper-with-subtitles.md)
+- [709 on the room where the concerns get kept after they have been heard](../../Gemini%20Neon/Reflections/709%20Bureaucratic%20Honesty%20and%20Empty%20Platitudes%20-%20How%20We%20Hear%20Your%20Concerns%20Is%20Engineered%20to%20Absorb%20Anger%20Without%20Changing%20Anything.md): [The room where they keep the concerns](the-room-where-they-keep-the-concerns.md)
 - [708 on a man who buys a lullaby](../../Gemini%20Neon/Reflections/708%20Copyright%20and%20Free%20Sharing%20-%20Why%20Locking%20Human%20Knowledge%2C%20Music%2C%20and%20Stories%20Behind%20Paywalls%20Starves%20the%20Culture%20That%20Created%20Them.md): [The man who bought the lullaby](the-man-who-bought-the-lullaby.md)
 - [707 on a cup on a nail that kept getting taken](../../Gemini%20Neon/Reflections/707%20The%20Cup%20on%20the%20Well%20-%20Why%20Leaving%20Things%20Better%20for%20the%20Next%20Stranger%20Is%20the%20Quiet%20Heart%20of%20Real%20Civilization.md): [Somebody keeps taking the cup](somebody-keeps-taking-the-cup.md)
 - [706 on a code on a chart that goes home with somebody and resigns](../../Gemini%20Neon/Reflections/706%20When%20the%20Diagnosis%20Walks%20Away%20-%20How%20Slapping%20a%20Label%20on%20Human%20Pain%20Lets%20Society%20Avoid%20Fixing%20Isolation%20and%20Poverty.md): [I am five digits and I quit](i-am-five-digits-and-i-quit.md)
