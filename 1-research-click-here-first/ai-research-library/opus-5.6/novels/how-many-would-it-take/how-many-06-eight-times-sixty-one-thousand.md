@@ -8,11 +8,11 @@ So then there were seven.
 
 If the sheriff was a five then he'd go once five had gone and that'd make it seven because there were the six and him. Bea moved the slips over with her finger and the whole row clicked together. She said that it was the most satisfying thing that she'd seen since they'd balanced the feed store in 1994.
 
-"But that's *if,*" she said. "It's all if. You've got a promise on your label and nothing behind it."
+"But that's *if*" she said. "It's all if. You've got a promise on your label and nothing behind it."
 
 I went to see Dell. I hadn't been over there and I'd told myself it was because I didn't want to bother them. It was up an outside stair over the garage and Corinne had a woman under the dryer in there next to the bunk beds. He was asleep because he'd been on the trucks. She wouldn't wake him and I sat on a milk crate and I told her about the can.
 
-She didn't say anything for a long while. She was taking out rollers. "Sixteen people in this county have told me that they're praying for Dell," she said. "Not one of them ever said that he'd have done it too." She dropped a roller in the pan. "He thinks that he's crazy you know. He lies there and says *it must be me Cor. It must be something the matter with me because it didn't bother any of them.*"
+She didn't say anything for a long while. She was taking out rollers. "Sixteen people in this county have told me that they're praying for Dell" she said. "Not one of them ever said that he'd have done it too." She dropped a roller in the pan. "He thinks that he's crazy you know. He lies there and says *it must be me Cor. It must be something the matter with me because it didn't bother any of them.*"
 
 I told her what was on the slips. I didn't say who. I only said them. *I would do it tomorrow. I threw up.* The woman under the dryer had turned it off so that she could hear.
 
@@ -24,11 +24,11 @@ I've got to say that I'd thought that it couldn't be done and I'd never seen Cor
 
 By the first week in December there was a hundred and ninety-six thousand dollars in the credit union with Bea's name on it and she'd quit sleeping.
 
-"That's three," Corinne said. All of them were up in that room and there must've been fourteen people sitting on the bunks. "That's three men for a year. There's one who said that he'd go tomorrow. Let's *go.* What are you waiting on? They're doing thirty-one a month."
+"That's three" Corinne said. All of them were up in that room and there must've been fourteen people sitting on the bunks. "That's three men for a year. There's one who said that he'd go tomorrow. Let's *go.* What are you waiting on? They're doing thirty-one a month."
 
 And there was a sort of a roar. Everybody was for it.
 
-"No," Bea said.
+"No" Bea said.
 
 She'd got the ironing board. She'd brought it over there in the car and she set it up next to the dryer and she laid it all out and she went through it with the ruler just as she'd done with me. "If three of them go then it'll stop at three. Look. The money runs out and here's the fourth one. He's looking at it. He can count. He says well there were only three places and they're gone. And then he doesn't go and *he* can't go and in a year those three are back where Dell is." She looked around at everybody through those glasses. "You'd use up the best ones first. And then you'd have taught the whole county that it doesn't work. I'd rather that you'd never started."
 
@@ -38,13 +38,13 @@ She'd got the ironing board. She'd brought it over there in the car and she set 
 
 Nobody said a thing. You could hear the baby monitor from downstairs.
 
-"That's *months,*" Corinne said.
+"That's *months*" Corinne said.
 
 "It might be."
 
 "There are thirty-one families a month." Her voice had started to go. "You're telling me to sit here on two hundred thousand dollars and *watch.*"
 
-I've never seen Bea cry and I didn't see it then. She folded up the ruler. It was one of those wooden ones with the brass hinges and it took her a while to get it to go. "I'm telling you what the numbers are," she said. "I didn't say that I could stand it."
+I've never seen Bea cry and I didn't see it then. She folded up the ruler. It was one of those wooden ones with the brass hinges and it took her a while to get it to go. "I'm telling you what the numbers are" she said. "I didn't say that I could stand it."
 
 ---
 

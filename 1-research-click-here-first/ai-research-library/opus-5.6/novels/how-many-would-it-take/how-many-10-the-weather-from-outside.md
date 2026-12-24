@@ -22,7 +22,7 @@ There was some clapping. I'm sorry to say that there was a good bit of it.
 
 And Dell Amory got up. He'd been in the back and he'd been on the trucks all night and he still had his gloves on. I don't think that he'd ever talked to more than about four people at once in his life. He had to say it twice since nobody could hear him.
 
-"If anybody shows up with a gun on my account then I'm going to go and stand in front of whoever he's pointing it at," Dell said. He was looking at his gloves. "I've been the one on the porch. He's got a wife. He's about sick to his stomach. He was up at four and he couldn't eat. If you scare him then he'll do something and he'll have to be that for the rest of his life and so will you." It'd gotten very quiet. "I'd rather that you gave him some coffee."
+"If anybody shows up with a gun on my account then I'm going to go and stand in front of whoever he's pointing it at" Dell said. He was looking at his gloves. "I've been the one on the porch. He's got a wife. He's about sick to his stomach. He was up at four and he couldn't eat. If you scare him then he'll do something and he'll have to be that for the rest of his life and so will you." It'd gotten very quiet. "I'd rather that you gave him some coffee."
 
 He sat down. The fellow with the look stayed on his feet for a while. Then he sat down too.
 
@@ -42,11 +42,11 @@ A young man got out of the first car and he had the paper in his hand. He couldn
 
 The boy looked at him.
 
-"How many of you would have to say no," Ruiz said "before you would?"
+"How many of you would have to say no" Ruiz said "before you would?"
 
 He looked back at the cars. There were thirteen more of them with the engines going and in every one there was somebody behind the glass looking straight ahead. You could see him thinking about it. I don't believe that anybody'd ever put it to him like that. He'd thought that there were only the two things. He'd do it or he wouldn't.
 
-"I don't know," he said. "I've never asked them."
+"I don't know" he said. "I've never asked them."
 
 ---
 

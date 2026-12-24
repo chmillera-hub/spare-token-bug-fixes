@@ -14,7 +14,7 @@ One said *I threw up after the one on Tannery Rd.* It said *7.*
 
 When they were all down she stood back and folded her arms and I could see her adding.
 
-"Well there you are," she said.
+"Well there you are" she said.
 
 "There I am what?"
 
@@ -26,31 +26,31 @@ She got the ruler and she used it to point. "Here's your nothing. That's one per
 
 I looked. There was a space on the ironing board. It was just some of the blue cover with a scorch mark on it. And then on the other side of the space it was *7* and *7* and *7* and *7* and they went on and on like that and then it was the eights. They went clear off of the end of the board and she'd had to put some on the back of a chair.
 
-"Nobody said five or six," I said.
+"Nobody said five or six" I said.
 
 "Nobody said five or six." She put the ruler down in the gap and it just about fit. "So the six of them would go. And everybody else who's waiting to see seven will stand there and look at six. They'll look at it until they retire. How many are over there?"
 
-I counted. There were nineteen who'd put a seven or an eight. There were thirteen more after that who wanted ten or twelve or fifteen and one who'd put *39.*
+I counted. There were eighteen who'd put a seven or an eight. There were twelve more after that who wanted ten or twelve or fifteen and one who'd put *39.*
 
-"So what that is," said Bea "is thirty-eight people who'd quit doing it. Every one of them. They've only got a hole in the floor." She took off her glasses and rubbed her nose. "I had a feed store like that once. They had plenty of money and it was all in the wrong month."
+"So what that is" said Bea "is thirty-seven people who'd quit doing it. Every one of them who gave a number. They've only got a hole in the floor." She took off her glasses and rubbed her nose. "I had a feed store like that once. They had plenty of money and it was all in the wrong month."
 
 I had to sit down. I sat down on the hamper.
 
 I don't know if I can say what it was like. I'd been in that room with those people for twenty-six years. I'd thought that I was in there with a bunch of men who didn't mind. I'd thought that I was the soft one. I used to go home and be so lonely that I'd leave the radio on in the kitchen just so that there'd be a man's voice in there and I'd think that well that's what it is to work with people like that. And there they were on the ironing board. *I threw up. I think about it every day.* They'd been sitting next to each other in there and every single one of them had been thinking that he was me.
 
-"They ate *cake,*" I said to Bea.
+"They ate *cake*" I said to Bea.
 
-"So did you," she said.
+"So did you" she said.
 
 She cut the pie. It was for Thursday and she cut it anyhow. She's like that. You'll go for forty years and never get a hug out of her and then she'll ruin a pie. And while I was eating it she kept on going over to the board and straightening them. She got them so that the edges were all even. She'd put the one that said *my dad did this job* back in with the rest of them. She'd put it in the gap.
 
-"That isn't a number," I said.
+"That isn't a number" I said.
 
-"No," she said. "But it's somebody."
+"No" she said. "But it's somebody."
 
 I asked her what I ought to do and she said that she had no idea because she only did the books. Then I was getting my coat on and she was scraping the plates and she said something with her back to me.
 
-"You wrote on the label that he wouldn't lose his house," she said. "Is that so?"
+"You wrote on the label that he wouldn't lose his house" she said. "Is that so?"
 
 "Is what so?"
 

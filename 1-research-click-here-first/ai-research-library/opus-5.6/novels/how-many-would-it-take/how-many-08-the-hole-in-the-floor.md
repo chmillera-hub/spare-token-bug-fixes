@@ -12,15 +12,15 @@ He'd put it as "Can you put one down for me? I'm a *whatever Haskell is.*"
 
 On the sixth of January Bea called me up and said that there was four hundred and thirty-one thousand dollars. It wasn't enough. It was for seven.
 
-"I've been over it four times," she said. "I took out the dentist. I put him back. It's seven."
+"I've been over it four times" she said. "I took out the dentist. I put him back. It's seven."
 
-"Well there's the sheriff," I said. "He doesn't need anything. They can't fire him. He's elected."
+"Well there's the sheriff" I said. "He doesn't need anything. They can't fire him. He's elected."
 
-"I've counted him. He's in there." I could hear her tapping. "Here's how it goes. There's the nothing and now Noreen's a nothing too. That's two. There's your one and two twos. It's five. There's the sheriff. It's six. The three and the four'll go. It's *eight.* But they'll have only seen seven with money behind them. They're not stupid. They'll ask who's eighth and I'll have to say that I don't know. It only wants one more. I could sell the car."
+"I've counted him. He's in there." I could hear her tapping. "Here's how it goes. There's the nothing and now Noreen's a nothing too. That's two. There's your one and two twos. It's five. There's the sheriff. It's six. The three and the four'll go. It's eight. But they're not stupid. They'll say that the sheriff doesn't count because nobody can fire him. So it's *seven* who've got anything to lose. It only wants one more. I could sell the car."
 
 "You're not selling the car."
 
-"It's got to be somebody who'd do it and wouldn't need the sixty-one," Bea said. "And there isn't anybody."
+"It's got to be somebody who'd do it and wouldn't need the sixty-one" Bea said. "And there isn't anybody."
 
 I was at my desk. It was about four in the afternoon. The clerk had just been down and I had the stack in front of me for the Friday and I'd already started. I had Tannery in one pile and I had the two on Grover Street in the other. I'd got a rubber finger on. I looked at it there on the end of my hand.
 
@@ -32,17 +32,17 @@ Not one of those papers had ever gotten to a porch without going through my hand
 
 "Wanda?" said Bea. "Are you there?"
 
-"I've got nineteen thousand in the credit union," I said "and there's the pension if they don't take it. The house is paid for. I've got a sister who bakes."
+"I've got nineteen thousand in the credit union" I said "and there's the pension if they don't take it. The house is paid for. I've got a sister who bakes."
 
 It was so quiet on the line that I thought she'd hung up.
 
-"You *hate* change," said Bea.
+"You *hate* change" said Bea.
 
 "I know it."
 
 "You've had the same *haircut* since the Carter administration."
 
-"Bea," I said "I'm a six."
+"Bea" I said "I'm a six."
 
 I took off the rubber finger. It makes a little pop. I put it in the pencil tray and I squared up the edges on that stack because I couldn't help it. Then I opened up the bottom drawer where I keep my lunch and I put all of them in there and I shut it.
 

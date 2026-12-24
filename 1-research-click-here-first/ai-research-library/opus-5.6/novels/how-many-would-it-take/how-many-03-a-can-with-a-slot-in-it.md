@@ -16,7 +16,7 @@ It was my sister who got it started and she didn't mean to. Bea's four years old
 
 I told her that wasn't the point.
 
-"I'd say that it's about the entire point," she said. She was doing her crossword. "You've got forty people down there and you don't know what a one of them thinks. You're only guessing. I wouldn't do a payroll like that. Why don't you ask them?"
+"I'd say that it's about the entire point" she said. She was doing her crossword. "You've got forty people down there and you don't know what a one of them thinks. You're only guessing. I wouldn't do a payroll like that. Why don't you ask them?"
 
 "You can't *ask* a person a thing like that."
 
@@ -24,7 +24,7 @@ I told her that wasn't the point.
 
 "What number?"
 
-And Bea looked up and thought about it. She's got these glasses that make her eyes very large. "Ask them how many others it'd take," she said.
+And Bea looked up and thought about it. She's got these glasses that make her eyes very large. "Ask them how many others it'd take" she said.
 
 It took me until October. I'd like to say that I was planning. I was scared to death. Then one night I'd stayed late and there was an empty coffee can in the trash and it was one of the big red ones and I took it out and I washed it. I cut a slot in the lid with a box knife and I cut my thumb too. And I typed it up on a label because they all know my handwriting.
 
@@ -38,7 +38,7 @@ The next morning I got in at ten of seven and I could tell from the hall that ev
 
 "What's that supposed to be?" somebody said.
 
-"It's from the union probably," somebody else said.
+"It's from the union probably" somebody else said.
 
 "There isn't a union."
 

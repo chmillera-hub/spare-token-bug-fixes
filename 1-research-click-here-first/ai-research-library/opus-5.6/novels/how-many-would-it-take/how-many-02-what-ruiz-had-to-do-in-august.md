@@ -22,7 +22,7 @@ He told me about it a long time afterward and I'm going to put down what he said
 
 He said that he sat at the end of the street for a while. He'd figured out in the car what he'd say and it was going to be *hey man I'm sorry you know I've got to* and when he got up on the steps Dell opened the door before he could knock. He'd been watching for the car. He was in his sock feet. And he looked at who it was and Ruiz said that what went over his face was *relief.*
 
-"Oh good," Dell said. "I was scared they'd send somebody who I didn't know. Go around the side would you? Corinne's mother's asleep on the couch and she doesn't know yet."
+"Oh good" Dell said. "I was scared they'd send somebody who I didn't know. Go around the side would you? Corinne's mother's asleep on the couch and she doesn't know yet."
 
 So Ruiz went around the side.
 
@@ -32,7 +32,7 @@ When it was empty then he had to do the part where you say it. There are words. 
 
 Then Dell gave him the key and said "You all right to drive?"
 
-"He asked *me,*" Ruiz said.
+"He asked *me*" Ruiz said.
 
 They went to Corinne's sister's. It was five of them in a room over a garage. I found out that Dell was walking to the interchange at night to unload trucks for a man who paid in cash and didn't ask anybody questions and one of the girls was doing her schoolwork in the bathtub with a pillow because it was the only place with a door.
 

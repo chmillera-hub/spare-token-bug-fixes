@@ -26,7 +26,7 @@ I tell them that it is.
 
 Then there's a kind of a wait. I've learned to let it be. I pull out the kitchen chair and I sit down and I get my feet up on the other one because it's going to be a while. I can hear their clock sometimes.
 
-"I'm not calling to *do* anything," she'll say. "I only wondered how you did the label."
+"I'm not calling to *do* anything" she'll say. "I only wondered how you did the label."
 
 So I tell her. I say that you've got to put in the part about not losing his house and that you'd better mean it. I say to use a pencil on a string and that the first thing that you'll get's a button. You mustn't let that bother you. Somebody'll tell you to go to hell and you ought to turn that one over and look on the back. I tell her to find somebody who's good at arithmetic and has got no patience. I say not to begin with three.
 
@@ -44,7 +44,7 @@ And it goes on for the longest time. There'll be some dog barking in Nebraska. I
 
 And then she'll tell me. They always know. It's never once taken anybody more than about a minute because it's been in there the whole time waiting for somebody to ask.
 
-"Well now that's one," I say. "You can write that down."
+"Well now that's one" I say. "You can write that down."
 
 ---
 

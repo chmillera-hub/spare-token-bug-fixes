@@ -8,7 +8,7 @@ I kept on making the list. I want that to be in here.
 
 I knew all about it by then. I knew that there were thirty-eight slips in a shoebox and I knew that there was more money in the credit union every week. And I'd go in at seven and hang up my coat and the clerk would bring me the stack and I'd put them in order by road. I did it for all of December. I did it for the first part of January. There were fifty-three.
 
-People ask me about the day it all happened and I'll tell about it. But I'd rather that they asked me about that. Everybody likes the part where the wall falls over. I've got fifty-three addresses. There's a price for waiting until you've got enough and the ones who set the date aren't ever the ones who pay it and I was one of the people who set the date.
+People ask me about the day it all happened and I'll tell about it. But I'd rather that they asked me about that. Everybody likes the part where the wall falls over. I've got fifty-three addresses. There's a price for waiting until there's enough and the ones who set the date aren't ever the ones who pay it and I was one of the people who set the date.
 
 I'm going to tell you about one of them because I promised the boy that I'd never leave it out.
 
@@ -20,7 +20,7 @@ He wasn't crying. Noreen said that was what got her. He was *thinking.* He looke
 
 She said that she didn't.
 
-"I think that it's only about an hour," Curtis said "because of the air. I could put them in the snow. My friend said that it doesn't hurt them. It's like they just go to sleep." He looked at the pot. "But I don't think that he really knows."
+"I think that it's only about an hour" Curtis said "because of the air. I could put them in the snow. My friend said that it doesn't hurt them. It's like they just go to sleep." He looked at the pot. "But I don't think that he really knows."
 
 There's a rule that says you don't touch their things. There's a rule for how long that it's supposed to take. Noreen Vance had been a deputy for eleven years and she'd got a commendation for a thing on the interstate that I'm not going to tell you about. She took off her coat and her belt with the gun and all of it and she put it on top of the refrigerator. And she got down on that floor. The two of them bailed out twenty gallons into every pan and jar and bucket in that apartment. They carried the tank down the stairs with the last three inches in the bottom and the castle sliding around and they put it in the back seat of a county car with the seat belt on it. It took an hour and forty minutes. She called in and told me that she had *a complication.*
 
@@ -30,17 +30,17 @@ There was one that died. He'd named it Captain. She didn't know if she ought to 
 
 She walked into work at noon and went right up to my desk and I thought that she was going to hit me.
 
-"I put a seven," she said. She didn't care who heard. "In your can. I put a *seven.* I went back there at one in the morning so that nobody'd know that it was me. Well I've changed my mind. I want to change it." She'd got dirt all down the front of her. "I'm a *nothing.* You go and find it and you write that down. I'd do it if there wasn't anybody. How long are you people going to make me wait?"
+"I put a seven" she said. She didn't care who heard. "In your can. I put a *seven.* I went back there at one in the morning so that nobody'd know that it was me. Well I've changed my mind. I want to change it." She'd got dirt all down the front of her. "I'm a *nothing.* You go and find it and you write that down. I'd do it if there wasn't anybody. How long are you people going to make me wait?"
 
 And that whole room had gone quiet because she'd said *in your can* and she'd said her number.
 
 It was Ruiz who got up. He'd been over by the machine. He walked across there and it took about a year and he stood next to her and he had his thumbs in his belt and he was looking at the floor.
 
-"I'm a seven," he said.
+"I'm a seven" he said.
 
 Somebody over by the lockers said "Eight." I couldn't even see who it was.
 
-"Seven," said Haskell.
+"Seven" said Haskell.
 
 ---
 

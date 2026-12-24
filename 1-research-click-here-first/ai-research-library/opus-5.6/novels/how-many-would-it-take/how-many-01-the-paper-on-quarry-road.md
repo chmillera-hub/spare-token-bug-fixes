@@ -20,7 +20,7 @@ He walked in at about twenty to twelve and he still had it in his hand. It's a y
 
 "What's the matter with it?" I said.
 
-"Nothing's the matter with it," he said. "It's a good paper. I just can't do it."
+"Nothing's the matter with it" he said. "It's a good paper. I just can't do it."
 
 "They wouldn't let you in?"
 
@@ -28,7 +28,7 @@ He walked in at about twenty to twelve and he still had it in his hand. It's a y
 
 I said that I could send Haskell out there after lunch. I want to put that down because it's true. He'd said that to me and I was already looking for somebody who had the afternoon.
 
-"I wish you wouldn't," Dell said.
+"I wish you wouldn't" Dell said.
 
 "It's got to be done today. It's got the date on it."
 

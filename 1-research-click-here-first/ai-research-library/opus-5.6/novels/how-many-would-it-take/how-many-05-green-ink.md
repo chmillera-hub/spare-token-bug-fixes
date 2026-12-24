@@ -10,9 +10,9 @@ His name's Lyle Compton and he'd been elected four times and I'd known him since
 
 "Is this yours?" he said.
 
-I'd made up my mind that I was going to say that I'd never seen it. I'd practiced it in the car. "Yes," I said.
+I'd made up my mind that I was going to say that I'd never seen it. I'd practiced it in the car. "Yes" I said.
 
-He turned it around so that the label was facing him and he read it. I think that he'd read it a good many times. He's got a way of moving his lips. "*How many would you have to see,*" he said. "You typed this."
+He turned it around so that the label was facing him and he read it. I think that he'd read it a good many times. He's got a way of moving his lips. "*How many would you have to see*" he said. "You typed this."
 
 "I did."
 
@@ -20,7 +20,7 @@ He turned it around so that the label was facing him and he read it. I think tha
 
 I said that I tried to.
 
-Then he didn't say anything for a while and he looked out of his window at the parking lot and there's nothing out there but the flag and the dumpster. "Do you know what I'd have to do," he said "if a commissioner walked in here and saw that?"
+Then he didn't say anything for a while and he looked out of his window at the parking lot and there's nothing out there but the flag and the dumpster. "Do you know what I'd have to do" he said "if a commissioner walked in here and saw that?"
 
 "I expect that you'd have to let me go."
 
@@ -28,7 +28,7 @@ Then he didn't say anything for a while and he looked out of his window at the p
 
 I hadn't known that he knew about the dishes.
 
-"I had it from Haskell," he said.
+"I had it from Haskell" he said.
 
 I'd like to be fair to Lyle. I've heard people since then talk about him as though he was the villain of it and he wasn't. I don't know that it had one. He'd lost his wife two years before and he was eating his supper at the office out of a microwave and he had a bad hip and a list of eleven hundred things that were his fault. He believed every word of what he was telling me. I'd told it to myself. If it wasn't me then it'd be somebody worse. I've thought since that there must've been a hundred people in that county all holding the same door shut and every one of them thought that he was keeping out the wind.
 
@@ -38,7 +38,7 @@ I'd like to be fair to Lyle. I've heard people since then talk about him as thou
 
 "In the can. How many people put one in?"
 
-I ought to have said that it was none of his business. "Thirty-eight," I said.
+I ought to have said that it was none of his business. "Thirty-eight" I said.
 
 He's got one of those chairs that tips back and it had been tipped back and it went down flat. "*Thirty-eight?*"
 
@@ -58,7 +58,7 @@ Lyle didn't fire me. He put the can down on the floor behind his desk beside his
 
 He'd opened his top drawer. He signs everything in green. He's always done it because he read once that some general did and they tease him about it. He had a slip of paper off of that same pad and it had been folded and unfolded so many times that it'd gone soft like cloth. He held it out to me and he wasn't looking at me. He was looking at the flag.
 
-"I never got around to putting mine in," he said. "I kept on thinking that somebody'd see me."
+"I never got around to putting mine in" he said. "I kept on thinking that somebody'd see me."
 
 I didn't open it until I was in the ladies' room. It was in green ink. I'd figured that it'd be a big number. I was ready for it to say *all of them.*
 
