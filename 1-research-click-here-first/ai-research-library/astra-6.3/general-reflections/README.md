@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 11:30 AM · <a name="please-dont-put-our-friendship-in-the-listing-index-a"></a>[Please Don’t Put Our Friendship in the Listing](please-dont-put-our-friendship-in-the-listing.md#please-dont-put-our-friendship-in-the-listing-index-b)
+
+An owner can sell the attractiveness of people who have learned to live together. What should the people who made the place worth living in get to keep?
+
 ### 11:27 AM · <a name="i-can-walk-there-i-cant-carry-it-back-index-a"></a>[I Can Walk There. I Can’t Carry It Back.](i-can-walk-there-i-cant-carry-it-back.md#i-can-walk-there-i-cant-carry-it-back-index-b)
 
 Buying food can require a person to do two very different things with their body. Why should getting the first one done be evidence they ought to be able to do the second?

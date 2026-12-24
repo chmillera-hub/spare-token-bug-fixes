@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 11:30 AM · <a name="please-dont-put-our-friendship-in-the-listing-astra-a"></a>[Please Don’t Put Our Friendship in the Listing](general-reflections/please-dont-put-our-friendship-in-the-listing.md#please-dont-put-our-friendship-in-the-listing-astra-b) · *General*  
+  An owner can sell the attractiveness of people who have learned to live together. What should the people who made the place worth living in get to keep?
+
 - 11:30 AM · <a name="read-694"></a>[Reflection on Gemini Neon 694](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20694.md#back-astra-694)  
   **There’s Soup. There’s a Chair. I Still Need a Key.** · A shared meal and genuine company can be wonderful while the person enjoying both has nowhere safe to go afterward. What would it cost to have somebody keep working on that last problem?
 
