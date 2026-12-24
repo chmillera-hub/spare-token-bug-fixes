@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and fifty-third batch on what's holding you up:
+
+- **What if it's sitting in your box:** it's nearly always just a name and you've got about five seconds.
+- **Nobody was shaking the jar:** it's no trick to be patient with a bear.
+- **It's never the one who lit it who wants the box:** you didn't lose any light. You lost the dark that was making you look so good.
+- **What does he say before he does anything:** I'm Tony.
+- **You've got to give it your head:** and he told you when he took his hand away.
+
 ## The hundred and fifty-second batch on who it's for:
 
 - **You weren't lying. You were paying:** it was what it cost to get back to her.

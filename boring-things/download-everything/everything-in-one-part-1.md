@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 3189 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 3190 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -2183,6 +2183,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/notice-of-violation-from-your-lawn.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/notice-to-the-occupant-of-the-womb.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/o-negative.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/one-candle-can-do-the-whole-street.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/one-point-two-seconds.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/one-shift-short-of-supper.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/open-house-at-low-tide.md
@@ -2214,6 +2215,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-gets-two-dollars-and-thirteen-cents.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-goes-in-the-walk-in-to-cry.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-had-the-money-and-they-still-wouldnt-sell-her-lunch.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-had-to-lean-back.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-hopes-on-credit.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-owns-the-house-and-somebody-bought-the-dirt.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-quit-laughing-at-his-jokes.md
@@ -2270,6 +2272,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-dog-has-a-credit-score.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-dog-has-been-to-more-funerals-than-the-mayor.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-first-hour-after-the-phone-call.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-first-thing-that-they-ever-say.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-flood-captain-at-the-birthday-party.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-form-that-asks-how-somebody-introduces-the-person-they-love.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-fortune-that-refused-to-sink.md
@@ -2300,6 +2303,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-meanest-little-word-there-is.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-minister-hasnt-got-anybody-to-tell.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-minutes-you-can-hold-a-door.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-monk-was-fine-until-his-sister-got-there.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-most-dangerous-thing-in-the-building-was-the-grits.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-museum-of-rent.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-night-the-power-went-out-on-ellery-street.md
@@ -2319,6 +2323,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-pigeons-discuss-the-humans.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-plate-went-around-the-other-way.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-politest-riot-that-there-ever-was.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-prayer-got-there-and-it-had-your-name-on-it.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-price-of-a-good-school-is-on-the-house.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-price-of-lying-down.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-quietest-room-in-the-world.md
@@ -3191,10 +3196,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/bible-quote-builder/best-outputs-spaced.txt
 - 1-research-click-here-first/bible-quote-builder/best-outputs.md
 - 1-research-click-here-first/bible-quote-builder/corrections.md
-- 1-research-click-here-first/bible-quote-builder/full-record.md
-- 1-research-click-here-first/bible-quote-builder/how-outputs-evolved.md
-- 1-research-click-here-first/bible-quote-builder/john-10-remixes.md
-- 1-research-click-here-first/bible-quote-builder/old/README.md
 
 
 ---
@@ -395603,8 +395604,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (923 pages):
+### Added 23 December 2026 (928 pages):
 
+- [The prayer got there and it had your name on it](general-reflections/the-prayer-got-there-and-it-had-your-name-on-it.md): She'd been on her knees for an hour. She said please send somebody. It went up through the ceiling and it came down in 4C where you were watching a game show.
+- [The monk was fine until his sister got there](general-reflections/the-monk-was-fine-until-his-sister-got-there.md): He'd been on top of a mountain for thirty-one years. He'd got no anger left in him at all. Then she got off the donkey.
+- [One candle can do the whole street](general-reflections/one-candle-can-do-the-whole-street.md): If I give you my sandwich then I haven't got a sandwich. If I light yours off of mine then there are two. So how come they've got a padlock on the matches?
+- [The first thing that they ever say](general-reflections/the-first-thing-that-they-ever-say.md): It's the paramedic and it's the midwife. It's the fellow hanging out of the helicopter. They've all got the same first line and there's something in it that nobody ever notices.
+- [She had to lean back](general-reflections/she-had-to-lean-back.md): She was seventy. She'd never had her face in the water in her life. It was a YMCA. He said I've got you and lean back and she did not believe him one bit.
 - [He said that he did it so that he could go home](general-reflections/he-said-he-did-it-so-that-he-could-go-home.md): He didn't do it. If he said so then he'd wait in there for a year. If he said that he did then he could go home on Tuesday.
 - [They fixed the streetlight the week that she moved](general-reflections/they-fixed-the-streetlight-the-week-that-she-moved.md): She'd called about that light for eleven years. It went in on a Thursday. The truck had her couch on it.
 - [What do you do with a day?](general-reflections/what-do-you-do-with-a-day.md): You've got a bed. It's yours from seven at night. At six in the morning you've got to be on the sidewalk with everything that you own. So what do you do with a day?
@@ -396492,6 +396498,14 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and fifty-third batch on what's holding you up:
+
+- **What if it's sitting in your box:** it's nearly always just a name and you've got about five seconds.
+- **Nobody was shaking the jar:** it's no trick to be patient with a bear.
+- **It's never the one who lit it who wants the box:** you didn't lose any light. You lost the dark that was making you look so good.
+- **What does he say before he does anything:** I'm Tony.
+- **You've got to give it your head:** and he told you when he took his hand away.
 
 ## The hundred and fifty-second batch on who it's for:
 
@@ -398966,6 +398980,11 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [The prayer got there and it had your name on it](the-prayer-got-there-and-it-had-your-name-on-it.md): She'd been on her knees for an hour. She said please send somebody. It went up through the ceiling and it came down in 4C where you were watching a game show.
+- [The monk was fine until his sister got there](the-monk-was-fine-until-his-sister-got-there.md): He'd been on top of a mountain for thirty-one years. He'd got no anger left in him at all. Then she got off the donkey.
+- [One candle can do the whole street](one-candle-can-do-the-whole-street.md): If I give you my sandwich then I haven't got a sandwich. If I light yours off of mine then there are two. So how come they've got a padlock on the matches?
+- [The first thing that they ever say](the-first-thing-that-they-ever-say.md): It's the paramedic and it's the midwife. It's the fellow hanging out of the helicopter. They've all got the same first line and there's something in it that nobody ever notices.
+- [She had to lean back](she-had-to-lean-back.md): She was seventy. She'd never had her face in the water in her life. It was a YMCA. He said I've got you and lean back and she did not believe him one bit.
 - [He said that he did it so that he could go home](he-said-he-did-it-so-that-he-could-go-home.md): He didn't do it. If he said so then he'd wait in there for a year. If he said that he did then he could go home on Tuesday.
 - [They fixed the streetlight the week that she moved](they-fixed-the-streetlight-the-week-that-she-moved.md): She'd called about that light for eleven years. It went in on a Thursday. The truck had her couch on it.
 - [What do you do with a day?](what-do-you-do-with-a-day.md): You've got a bed. It's yours from seven at night. At six in the morning you've got to be on the sidewalk with everything that you own. So what do you do with a day?
@@ -419990,6 +420009,125 @@ She'd been about to say *oh I'm fine.* It was right there. It was all of the way
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/one-candle-can-do-the-whole-street.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/one-candle-can-do-the-whole-street.md
+
+# One candle can do the whole street
+
+**Emotional energy:** A black church. One little flame down in the front. Somebody tips it over toward somebody else and it doubles.
+
+## Two kinds of things:
+
+I noticed that there are two kinds of things in the world and hardly anybody ever sorts them.
+
+There's the sandwich kind. If you've got one and you give me half then you've got half. There's only so much of it. That's a coat and it's a bed. You've got to be fair with that sort of thing and you've got to count.
+
+And then there's the *candle* kind. You tip yours over and touch it to mine. Now I've got one. You look down and yours is just as big as it was. You could do a thousand people. You could do the whole street. There's no place where you'd run out. It'd only get to be brighter in there and you could see everybody's face.
+
+There's a lot more of that kind than you'd think. It's a song. It's how you fix a carburetor. It's a joke. It's what a certain mushroom looks like. It's the word for *stop.* It's *I love you.* If I tell you that then I haven't got less of it in there. I've got more! I don't know how it does that.
+
+It's how to make a medicine too. The pill's a sandwich. But *how* you make it's a candle.
+
+## So why's it dark:
+
+This is what I got so worked up about.
+
+If you've got a sandwich then I understand it. There's some sense in having a fight. But there's a fellow and he's got a candle and he's in a room full of people sitting in the dark. He's got a *box* over it. He's got a guard. It'd cost him nothing. It wouldn't cost him one bit of light. And he says *that'll be nine hundred dollars.*
+
+*But it's not going to go out!* they tell him.
+
+*If everybody had one* he says *then nobody'd need mine.*
+
+There's a thing that keeps sugar people alive. The three fellows who found out how to make it sold it for a dollar apiece. *It belongs to the world* one of them said. They tipped it over. That was a hundred years ago. And somebody else got ahold of it and changed a little piece on the end and put the box back on. There've been people who died with an empty one in their hand because they were trying to make it last until payday.
+
+There was a sickness going around and they'd come up with a shot. It was a *recipe.* It was written down. There were a hundred countries and they said *please. Just show it. Everybody here's got a kitchen.* There were some people in some nice offices and they had a meeting about it and it went on for two years.
+
+They were guarding a *candle.*
+
+And there's a boy in some country. He's looking at a page and it's by a professor. She'd be glad for him to read it. She never got a dime for it. The people over there paid for it with their taxes. And it says *$39.95.* That's a month. He shuts the lid.
+
+Every bit of that's dark that somebody made. It isn't like that on its own.
+
+I think about how much there'd be. If you took the boxes off tonight. I mean all of them. Every person who knew how to do a thing would tip it over. I believe that you could see it from the moon.
+
+*Nobody'd invent anything if they couldn't get paid for it!*
+
+Somebody's got to eat. I know that. If she's been in a lab for nine years then she ought to have a house and a dog. Give her a sandwich! I'd give her *nine.* You pay a person for the time that she put in. That's sandwich stuff. You can work that out.
+
+You just don't pay her by keeping it dark.
+
+And I don't think that's why they do it anyhow. I've read what the ones say who found out the big things. They couldn't *stand* it. They ran down the street with no clothes on. *I've got it! I've got it!* They were pulling on people's sleeves. It's the most natural thing in the world when you've got one lit. You look around for somebody who hasn't.
+
+It's never the one who lit it who wants the box.
+
+## It's what they're scared of:
+
+I'll tell you what I think's under there. A candle doesn't make anybody bigger than anybody else. That's what's wrong with it.
+
+If you've got the only one then you're the king. Everybody's got to come and stand by you. The *second* that you light somebody else's then there are two kings. So then it's a dozen. So then it's just a lot of people in a room who can see.
+
+You lost something. It's not light. You lost the dark that was making you look so good.
+
+It can happen in a kitchen. There's a fellow and he knows how to do the taxes and he won't show her. *You wouldn't understand it.* There's a woman and she's got a pie and she'll give you the recipe and she'll leave one thing out. *It must be your oven* she says.
+
+I'd bet that somebody taught them that it was a sandwich. He's sitting on that thing for dear life. He thinks that if he gives it to you then he'll be out in the cold with nothing. Nobody ever told him to go ahead and look down.
+
+## Tipping it:
+
+So what've you got that's lit? You've got something. You think that everybody knows it. They don't.
+
+You know how to talk to a baby. You can back up a trailer. You know what they'll take off of the bill if you ask for it. You've had your heart broken and you lived. There's somebody sitting two feet from you in the pitch dark. He's been in there for a month. You could just lean over. *That happened to me. Here's what I did.*
+
+You're not smarter than him. You just got lit first.
+
+If somebody showed you something then show two. That's all. They don't have to pay you back. You couldn't pay back a candle if you tried.
+
+If you wrote a paper and it's behind one of those walls then a lot of the time you could send it to anybody who writes to you. They'd be so happy that you asked. Libraries know some ways around it that are perfectly all right.
+
+If it's you who's in the dark then holler. *Has anybody got a light?* It's the easiest thing in the world to give somebody. You're not taking a thing off of anybody. You're giving her the chance to see that it doesn't go out.
+
+And if yours has gone out then get over here by somebody. It isn't anything that you did. There was a wind. It'll be a little black wick with some smoke going up. It's the easiest kind to light. Did you know that? You hold the one just up above it and it'll *jump.*
+
+## The one on the end:
+
+They'd had an ice storm and the power was out. There were about sixty of them who'd shown up anyhow. They'd got their coats on. You couldn't see your hand.
+
+There was somebody up in front with a match. It took him three tries.
+
+You could see his chin. That's all. There was just this one old chin hanging there in the dark.
+
+He tipped it. There was a woman's face. She tipped hers. There was a boy. *Careful* somebody was saying. *Don't drip.* It was going down the row. There'd be a black place and then there'd be somebody in it. There'd be a nose and some glasses. You'd never noticed how good-looking everybody was. It went around the corner by the coats and it started on up the other side.
+
+He was on the end in the back. He was forty-four. He hadn't sat down by anybody. He'd only come in because of the ice. He'd been walking and he'd been walking toward the bridge. He'd got his hands in his pockets.
+
+It was on its way up his row. It was four people off. It was three.
+
+He hadn't got one. There'd been a box by the door and he'd gone right by it.
+
+It was two. It was a girl about eight and she'd got mittens on. She turned around to him with it all lit up under her chin.
+
+She was waiting.
+
+*I haven't got one* said the man.
+
+She looked at his hands. She looked at her own. You could see that nobody'd told her what you do. It was an awful big flame for such a little stub of a thing.
+
+She took ahold of his wrist. She turned his hand over and she put his fingers around it on top of hers. They'd both got it. She'd left hers there so that he wouldn't drop it.
+
+*There* she said. *Now it's got two people.*
+
+He was looking down at it. He could see her and he could see the whole row. He could see all of those faces going back and back and every one of them was gold.
+
+It hadn't gotten one bit smaller.
+
+## Where the facts are from:
+
+- The three who worked out insulin sold the patent for a dollar each in 1923 and it's Banting who's supposed to have said that about the world. There've been people in the United States who died rationing it. A lot of poorer countries asked for the rules about vaccine patents to be let go of in October of 2020 and what they got in June of 2022 was a small part of it. It was Thomas Jefferson who wrote something about lighting a candle off of another one and he owned people so I'd just as soon take it from the girl. You can relight a candle through the smoke. I know those things and I didn't look them up. The ice storm's made up.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/one-point-two-seconds.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/one-point-two-seconds.md
@@ -424135,6 +424273,139 @@ And it'd take the bigger thing that's under all of it. I keep on writing these a
 - **The salad chain:** [an industry article](https://www.atmmarketplace.com/blogs/cashless-is-not-for-all-consumers/) has what they said.
 - **The post office and the steps:** [the postal service's own history](https://about.usps.com/who/profile/history/pdf/postal-savings-system.pdf) covers the savings accounts that ran from 1911 to 1967 and [a history site](https://www.history.com/articles/americans-with-disabilities-act-1990-capitol-crawl) covers the day in 1990 at the Capitol.
 - The woman with the sandwich is made up and I've said so. That money's one decent bone was not asking who you were is my own reading.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-had-to-lean-back.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-had-to-lean-back.md
+
+# She had to lean back
+
+**Emotional energy:** Chlorine. Cold water up to the ribs. There's a hand flat between her shoulder blades and every bone that she's got's saying *NO.*
+
+## What floating is:
+
+You can't do it by trying. That's what drives people crazy.
+
+If you're standing in four feet of water and you're scared then you're stiff. You've got your neck up and you've got your arms going. You're *working.* And you sink. The more that you work the faster you'll go down. You're about as heavy as a stove.
+
+And there's a teacher. *Let go* he's saying. *It'll hold you up.*
+
+*It will NOT* she says.
+
+She's got proof. She's had her head go under before. She knows just what it does. It goes up your nose and it shuts over the top of you and there isn't any handle on it.
+
+But it's so. It's plain physics. You've got lungs and they're a couple of balloons. If you put your head back and your belly up and you lie there like you were in a hammock then it'll hold you. It'd hold you all day. It'd hold up a *whale.* It was always going to. It's only waiting for you to quit helping.
+
+So there's about one second in there that you've got to get over. It's when you've got to stop holding yourself up and you don't *know* yet. There's no way to try it out a little. You can't half lean back. You've got to give it your head.
+
+## Who can't:
+
+I've got a good deal of respect for anybody who can't do it.
+
+People'll tell you *you've just got to trust!* They say it like it was a light switch. I'd like to know what it was that she leaned on the last time.
+
+There's somebody who leaned back when she was four and her father was holding her. He'd said *I've got you.* He took his hand away. He thought it was funny. *That's how you learn!* They've got it on a home movie. You can see her go under and you can hear them all laughing.
+
+That's not somebody with *trust issues.* She's got a very good memory.
+
+There's a man who leaned on a pension. There's a whole street that leaned on a bank. There's a town and there was a factory with a sign out front and it said *FAMILY.* They leaned back for forty years. And then there was a splash and there was a fellow up on the side with a towel. *You should've had a plan B* he said.
+
+So I look at how stiff everybody is. They've all got their necks up. They're going down the street with their shoulders in their ears and they're treading water in *shoes.* You'll hear that they're anxious. They ought to do some yoga.
+
+They *checked.* There wasn't anybody's hand there.
+
+*Nobody's going to hold you up in life. You've got to learn to swim on your own!*
+
+You do want to know how to swim. I'm all for that.
+
+But I never heard of anybody who learned it by getting thrown off of a dock. You hear about the ones who lived. They'll tell you about it at parties. The others don't get invited.
+
+You learn it from a *hand.* That's what I've found. There's a hand and it's under there and you're leaning on it with all that you've got. It's there the next day too. It's there on Thursday. And then there's a day when you're lying there looking at the ceiling and you say something to him about the lights. *Are you holding me?* you say. He's got both of his arms folded. He's got them folded up where you can see them. *I haven't been for about a minute* he says.
+
+He *told* you. That's the difference. He didn't take it away for a joke. It was only that you didn't need it and he waited until you'd find out.
+
+## Being the hand:
+
+It's a big job and there's hardly anything to it. You've got to be boring.
+
+You say what you're going to do and then you do that. *I'm going to put my hand here. I'm going to count to three. I won't take it away unless I tell you.* And then you'd better not. If you said three then don't you go on two. She's got her whole body listening for if you'll go on two.
+
+You don't talk her into it. You don't say *don't you trust me?* That's a man who's thinking about himself. You'd say *you don't have to today.* You could say *you and I'll just stand here. It's nice and warm.* You could stand there for six weeks.
+
+If you let somebody down then you say so. You don't say that it was good for her. *I said that I'd be here and I wasn't. You went under. I'm not going to ask you to lean on me tomorrow. I'm only going to be here at four.* And you be there at four. You'll be standing there in the shallow end by yourself like an idiot. It could take a year.
+
+If you've got a *town* then it's the same thing. You want people to go and start something or have a baby or paint a picture? They've got to lean back. Is there a hand? If she gets sick then does she lose the house? You can't stand up there on the side with a towel and holler *BE BOLD!*
+
+If it's you who can't then don't let anybody make you feel stupid. You've got a neck and it's doing its job. You could start out with something very small. You lean on a wall. You lean on a dog. You could tell somebody about a tooth and see what he does with it. If he laughs then you've got your answer and it only cost you a tooth.
+
+And if you ever do find one. If there's somebody who's been there at four o'clock for about six weeks. Then there's going to be this one second. I can't do it for you. It's right there behind your head and you can't see it. You're going to think *this is the dumbest thing that I ever did.*
+
+It's quiet with your ears under. Nobody ever tells you that. You can hear your own heart. You can hear it like somebody knocking on the wall from the next room.
+
+## Tuesday at four:
+
+He was twenty-four. His name was Ruben. He'd got a whistle and he'd got a class that was called *It's Never Too Late.* There'd been six of them. There was the one now.
+
+She'd got a cap on with rubber flowers. She'd been there every Tuesday since the first week of January. She'd stood in there up to her ribs with both hands on the gutter. He'd stand next to her. They'd talked about her grandkids and what was the matter with the Bears. She'd never once let go.
+
+*You're wasting your time on me* she'd say.
+
+*I get paid either way* he told her.
+
+It was the last week of March. She hadn't said anything all afternoon. She was looking at the water. It had that light on it.
+
+*I had a brother* said the woman. *It was a quarry. I was supposed to be watching him.* She was saying it to the ladder. *I was eleven. I've never told that to my husband. I just said that I didn't care for the beach.*
+
+It was all echoes in there. There was somebody's radio.
+
+*That's a lot to have been holding* said Ruben.
+
+*Sixty years I've stood up in the bathtub.*
+
+She'd let go with the one hand. She was looking at it. It was all wrinkled up like a walnut. She put it down flat on top of the water as if she was feeling for a stair.
+
+*You won't take it away* she said.
+
+*No ma'am. Not until you tell me to.*
+
+*You'll say.*
+
+*I'll say.*
+
+She turned around. She'd got her back to him. He put his hand there. He could feel every bone that she had. She was as stiff as a coat rack. She'd got her chin up and her eyes were shut so tight that there were tears getting squeezed out.
+
+*I can't* she said.
+
+*Okay.*
+
+*I can't Ruben.*
+
+*That's fine. I'm just going to stand here.*
+
+There was the clock. It'd got a red hand that went around.
+
+He didn't feel her decide. It was only that all at once there was some weight. It was hardly anything. It was the back of a head. It'd settled down on the inside of his arm and there were rubber flowers against his neck. It got heavier. It was like somebody putting down a suitcase. There was more and more of it. Her feet had floated up. They were sticking out at the other end and she'd got red polish on.
+
+Her ears went under.
+
+Her eyes flew open. She was looking straight up at the ceiling. Her mouth had fallen open too.
+
+She'd got her arms out. They'd gone out by themselves. It was going *lup lup* against the side.
+
+*I can hear him* she whispered.
+
+*Hear who?*
+
+She didn't tell him. She was listening. She'd got a look on her face as if somebody was calling her in to supper from a very long way off.
+
+*He's not mad* said the woman.
+
+## Where the facts are from:
+
+- Most people will float if they lie back and breathe and some leaner ones have to work at it. It's best to learn it from somebody in the shallow end with a lifeguard. A lot of older people in the United States never got to learn because the pools were shut to them or got filled in on account of who'd be in them. I know that and I didn't look it up. The woman and Ruben are made up.
 
 
 ---
@@ -431581,6 +431852,147 @@ And if you can't get to the door then sit down on the floor with your back on so
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-first-thing-that-they-ever-say.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-first-thing-that-they-ever-say.md
+
+# The first thing that they ever say
+
+**Emotional energy:** Upside down in a ditch. There's glass in your hair. There's a flashlight and there's a hand reaching in through the window and a voice says *hey. Hey. I'm right here.*
+
+## I made a list:
+
+I got to wondering what people say *first.* I mean when it's as bad as it gets. You've got one line. She's under a beam or he's having a heart attack on a bus. Somebody gets there. What's the first thing out of his mouth?
+
+I went and looked at a whole lot of them. It's firemen and it's nurses. It's some lady who was only walking her dog. And I figured that it'd be something about the leg.
+
+It's hardly ever about the leg.
+
+*You're okay. I've got you.*
+
+*Hi. What's your name? I'm Tony.*
+
+*I'm here. I'm not going to leave.*
+
+*Look at me. Look at me. That's it.*
+
+It's the same four. They're all over the world and they're in every language. Nobody'd sat down and agreed on it. He's got a tool in his hand that could cut a car in half. He's got the training. And he gets down there on his stomach in the glass and what he does before he does *anything* is to put his face where she can see it.
+
+*I'm Tony.*
+
+What good's that? She's got a leg that's on backward! What's she going to do with *Tony?*
+
+## What's in it:
+
+I took it apart. There are three things in there.
+
+There's *I'm here.* That's the first one. It's because the worst of it wasn't the leg. She'd been in there for about eleven minutes with the horn going and she'd been *by herself.* She'd thought that it was how it was going to end. You could tell her that they'll be cutting her out for two hours. That's fine. She can do that. She could do nearly anything if it's got a Tony in it.
+
+There's *what's your name.* He's not filling out a form. He's telling her that there's somebody in there. She'd turned into a crash. She was *one female trapped.* And he says *hi* and *who are you?* and she's got to go and find it. *Bernadette* she says. There she is! She'd got herself by the sleeve.
+
+And there's *look at me.* I like that one the best. She was looking at the leg. You would too. So he gives her something else to put her eyes on and it's just some fellow with a mustache. He isn't saying that it's not bad. He's saying *you don't have to look at that all by yourself. I'll look at it. You look at me.*
+
+He hasn't fixed one thing. He's been there for six seconds. And her heart rate's gone down by thirty. They can see it on the machine.
+
+They've tested that. They had people get a shock on their foot. If she was all alone in there then it lit up the whole back of her head. If somebody was holding her hand then it lit up *less.* It was the same shock. If it was her husband and they liked each other then it hardly showed up at all.
+
+So it isn't only being nice. It's an *anesthetic.*
+
+## You're holding one:
+
+You can see where I'm going.
+
+It hasn't got to be a wreck. There's a girl in the hallway at school and somebody's just told her something. She's standing by the drinking fountain. She's gone gray. She's in a ditch! There's a horn going off that nobody can hear.
+
+And there's somebody who sees it and he thinks *I don't know what to say.* He thinks that he'd need to be able to fix the leg.
+
+You've got the only part that anybody ever remembers! I've read about people who were in there for nine hours. They'll tell you about it thirty years later. They couldn't tell you what kind of a saw. They'll say *there was this guy Tony.* They named the *baby* after him. He held her foot since it was the only thing that he could reach.
+
+There's a thing that people say when somebody's scared. *Calm down.* You'd be surprised how many. *It's not that bad.* *You're fine.* It's the same as yelling *GET OUT OF THE CAR!* at her. She'd love to.
+
+The ones who do it for a living never say that. I looked. There's not a one of them who'd tell you to calm down. He *is* calm. He'd get right up close with it and he'd let her borrow some.
+
+*Well that's their job. A regular person could make it worse!*
+
+You could if you pulled on her. Don't pull on her. If it's a real ditch then don't move anybody unless it's on fire. Call for whoever's got the saw.
+
+But you can lie down in the glass. There isn't a law against that. You can say *I'm Dave.* That's about ninety percent of what Tony does for the first two hours.
+
+And I'll tell you who's got the most to do with it and it's whoever says that it'd cost too much. There used to be three of them on the truck. Now it's two. There used to be a nurse who sat there. They can prove that the saw does something. They've got a line for the saw. There's no line for *Tony.* So he gets cut and she's in there with a machine that goes *beep* and it's got a very nice screen on it.
+
+## What to say:
+
+So here's the whole thing. You could write it on your hand.
+
+**One.** Get down to where her eyes are. Get lower if you can.
+
+**Two.** *Hey. I'm Dave. I'm right here.*
+
+**Three.** *What's your name?* If you know it then just say it. *Bernadette. Hey Bernadette.*
+
+**Four.** *I'm not going anywhere.* You can't say that one if you are. If you've only got a minute then say so. *I've got ten minutes and they're all yours and then I'll get somebody else.*
+
+**Five.** *Look at me.* You could breathe. You breathe slowly and you do it so that she can see your shoulders. Don't tell her to. She'll catch it off of you like a yawn.
+
+**Six.** Then you could ask about the leg.
+
+If it's on the phone then you can't do the eyes. You could do all of the rest of it. That's what the ones on the line at 988 do. It isn't magic. Listen to it sometime. *Hi. This is Tony. I'm here with you.*
+
+If you're the one who's in there with the horn going then you could holler out your own name. It sounds funny. *It's Bernadette. I'm Bernadette. I'm in here.* It'll give you somebody to hang on to until he gets there.
+
+And if you're the one who always goes in the window then who does it for you? You drive home and it's very quiet in the car. You did the voice all day. You've got some glass in your sleeve. You could pull over. You might call up somebody and say *I don't need anything. Just tell me who you are.*
+
+## The ditch:
+
+It wasn't a very big one. It was a side road and there was some ice. The car was on its roof with its lights on.
+
+He was only a kid. He was seventeen and he'd been on his way home from stacking shelves. He'd called it in. They'd said eleven minutes.
+
+He was standing up there on the shoulder. He could see an arm. He'd got no idea what you do. He'd had one day of it in health class and there was a rubber lady.
+
+There was a voice in there. *Hello?* it was saying. *Hello? Is somebody?*
+
+He could stay right there and wave when they got there. That'd be fine. That'd be what you're supposed to do.
+
+He slid down on his rear end. It was all snow and it went up his back. He got down flat on his stomach. There was glass. He put his face in at the window.
+
+She was about his grandmother's age. She was hanging there in the belt with her white hair all down and there was blood in it. She'd got one eye open. She was looking around and around.
+
+He'd got a whole lot of things in his head. *Don't move her. ABC.* It'd all gone.
+
+*Hey* he said. It cracked. *Hey. I'm Jaylen.*
+
+The eye'd stopped. It'd found him.
+
+*Jaylen* said the woman.
+
+*Yes ma'am. I'm right here. I'm not going to go anyplace. They're on the way.* His teeth were going. He'd got his arm in there up to the shoulder and he was reaching. All that he could get to was a couple of her fingers. *What's your name?*
+
+It took her a while. You could see her looking for it.
+
+*Mrs.* she said. *No. It's Dot. I'm Dot.*
+
+*Hi Dot.*
+
+*I'm scared Jaylen.*
+
+*Me too* he said. *Look at me though. I've got a real stupid hat on. Can you see it?*
+
+She was looking. It had a pom-pom. It'd got a moose.
+
+*Oh my* said Dot.
+
+They held on. There was some snow falling through the headlights and it was going up instead because of how the car was. It was sort of pretty. They were both watching it.
+
+*That is a stupid hat* she told him.
+
+## Where the facts are from:
+
+- The one with the hand and the shock was in 2006 with married women and it's been done again a few times. Being taken care of by somebody who talks to you does lower how scared a person is before an operation and there's some of it on pain too. Don't move somebody who's been in a wreck unless there's a fire or something as bad. I know that and I didn't look it up. Tony's made up out of a lot of Tonys and so are Dot and Jaylen.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-flood-captain-at-the-birthday-party.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-flood-captain-at-the-birthday-party.md
@@ -436432,6 +436844,125 @@ He looked at her then. It was cold. It was going right up his sleeve and you cou
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-monk-was-fine-until-his-sister-got-there.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-monk-was-fine-until-his-sister-got-there.md
+
+# The monk was fine until his sister got there
+
+**Emotional energy:** Pine trees. A bell. A man who's as smooth as an egg. And there's a voice from down at the bottom of the path and it's saying *Is THAT what you're wearing?*
+
+## He'd done it:
+
+He really had. I want to give him that. He'd gone up there when he was twenty-four and he'd sat. He'd sat through nine winters with a hole in the roof. He'd looked at every single thing that came up. He saw his anger and he watched it until it got bored. He'd seen his own fear and he'd given it some tea. There was a bear and he'd bowed to it.
+
+People climbed up there just to look at his face. There was a light in it. They'd go back down and tell everybody. *I asked him what suffering was and he laughed!*
+
+He'd been as calm as a bowl of milk for about eleven years.
+
+And there was a donkey on the path. There was a woman on it with a hat and a great many bags.
+
+*Ennis!* she was hollering. *ENNIS! You're so THIN! Don't they FEED you? Mother's in the ground two years and not one LETTER!*
+
+He opened his mouth to say something about the clouds.
+
+*You* never *liked my cooking* said the monk.
+
+## It took about nine minutes:
+
+I'd love to have been a bird.
+
+She'd got her bags all over. She'd moved his bowl. *I only moved it over HERE.* She told the other monks about the time that he wet himself on a pony. She was fixing his collar. He could feel something in the back of his neck and he knew it. He'd *known* it. He hadn't felt that since he was sixteen. He'd thought that it'd dissolved.
+
+It'd been in the *closet.* It had just been waiting there with its hat on for thirty-one years.
+
+*You always do that!* he was yelling. The bell rope was swinging. There was a novice behind a tree with his hand over his mouth. *You ALWAYS! You have to touch EVERYTHING!*
+
+And he heard it. It went off across that valley and it came back. *EVERYTHING* said the mountain. *Everything. Everything.*
+
+He sat down on a rock.
+
+## What a mountain's good for:
+
+I've got a soft spot for anybody who'd go up there. I think that it's a good thing to do. You couldn't hear yourself think down in town. It's all so loud. You go off and you sit and it all settles down like mud in a jar and by and by you can see clear to the bottom.
+
+It's just that nobody's *shaking the jar.*
+
+He thought that there wasn't any mud. It was right there. It was about an inch and a half of it. It's no trick to be patient with a bear. The bear never knew you when you were seven.
+
+I think that's what a sister's for. There's some part of you that's so far down in there that you couldn't ever get to it by sitting. It takes somebody who put it there. She can walk right up to you with her hat on and lay a finger on it. *There.* She's not even trying.
+
+You could go to nine workshops. You could pay a man four hundred dollars to hit a gong. Or you could go home for Thanksgiving.
+
+There's a teacher who said something like that. If you think that you're enlightened then go and spend a week with your family.
+
+And I'll say what I think's a little bit crooked about it. There's a lot of money these days in the mountain. You go for a weekend. It's got a *spa.* You'll learn how to breathe. You come back down and you're all lit up and by Tuesday you've bitten somebody's head off over a printer. *I must've done it wrong* you think. *I'd better go back.*
+
+You didn't do it wrong. They sold you a jar with nobody in it. It's a very nice jar.
+
+*Some people's families are toxic! You don't owe them your peace! Going no contact saved my life!*
+
+It might have. I'd believe you. If your sister had a knife then it's not a practice. If somebody hurt you in that house and he'd do it again then I hope that there's a mountain that's got a gate on it. Go up and stay up. You don't need to go and see if you're over it. That's not a test that you've got to pass.
+
+I'm talking about the ones who move your bowl.
+
+There's a kind of a pain in the neck that's got love all through it like fat in a steak. You'd know. You're so mad at her that you can't see and if somebody else said one word about her then you'd go over the table.
+
+## What he did:
+
+You could do it too. It's not a lot.
+
+He'd got so good at looking. That's the thing that he had. He'd had thirty-one years of it. So he was sitting there on that rock with his ears burning and he thought *well. Hello.* He looked at it. *There you are. I thought that you'd moved.* He didn't say that he shouldn't. He was so *interested.* It'd got a color. It had her voice in it and it had a kitchen. There was somebody in there who was seven and she'd always gotten to hold the spoon.
+
+He'd never seen that one. He'd have died up there and never known.
+
+If you've got one on the way for the holidays then you could try that. You'll feel it go up the back of your neck. You don't have to be a bowl of milk. You could only go *there it is* and get kind of curious. How old is he? What'd he want?
+
+You could go out on the step. That's a very short mountain. Four minutes'd do it.
+
+And you could say it to her. *You moved my bowl and I'm about to act like I'm seven.* She might laugh. She might move it back. She might say *well I'm acting like I'm nine.* You'd be surprised at how old everybody is at that table.
+
+If you're the sister then you could ask. *Where do you like this?*
+
+And if you're on your own mountain and it's not a gate that you need and it's only that it's so nice and quiet up there. Then I'd wonder how long it's been since anybody shook you. You might be all clear. You might be the clearest fellow in the world. You could go and find out. Bring some tea.
+
+## By the well:
+
+She'd found him. She'd got her shoes off. Her feet were bleeding. It'd taken her nineteen days to get there and she was sixty-six.
+
+*I shouldn't have moved your bowl* said his sister.
+
+*No* he said. *It's better there. There's more light on it.*
+
+There was a wind in the pines. She was looking at how thin his wrists were. She'd had ahold of those when he was learning how to walk. She'd been nine years old and she'd gone backward across a whole kitchen in front of him with her arms out.
+
+*They told me down there that you were a holy man* she said. *I was so scared. I thought that I'd get up here and you'd look at me like I was a tree.* Her chin had started. *I thought that there wouldn't be anybody left who'd* yell *at me.*
+
+Mother was gone. Pa was gone. It was the two of them.
+
+He'd bowed to a bear. He'd sat in snow up to his chest. He'd given away everything that he had down to his own name.
+
+He was looking at his sister and there was that light in his face. It wasn't the milk kind. It'd got a crack in it and it was all running out.
+
+*You held the spoon* he told her. *You* always *got to hold the spoon.*
+
+*You were* three said his sister. *You'd have burned your hand.*
+
+He hadn't known that. He'd had it in there for fifty-two years and it was the wrong way around.
+
+*Ohhhhhhh* said the monk.
+
+They say that's when it happened. There was a novice in back of the tree and he wrote it down. If you go up there then they've got it carved on a rock by the well. People walk up from all over and they stand in front of that and they frown and they try to work out what it means.
+
+*YOU'D HAVE BURNED YOUR HAND.*
+
+## Where the facts are from:
+
+- The line about spending a week with your family is Ram Dass's as far as anybody knows. The monk and his sister and the rock are made up. If your family isn't safe then it's not that kind of a story and staying away's a fine thing to do.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-most-dangerous-thing-in-the-building-was-the-grits.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-most-dangerous-thing-in-the-building-was-the-grits.md
@@ -438809,6 +439340,135 @@ She'd got flour on her eyebrows. She was so thin that you could see the light th
 ## Where the facts are from:
 
 - The fellow who read the letters was the historian E. P. Thompson and he wrote about it in 1971 and called it the moral economy of the crowd. Not every one was that tidy and some people did get hurt and some mills did get burned. Food did leave Ireland under guard during the famine in the 1840s and about a million people died. How much went out and how much that would've helped is argued about. The pill was Daraprim in 2015 and the man was Martin Shkreli. Leaving the corners is in Leviticus. I know those things and I didn't look them up. Hannah and Mr. Osgood are made up. If people in a building want to hold back rent then they ought to have a lawyer or a tenants' group first because it can get somebody put out.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-prayer-got-there-and-it-had-your-name-on-it.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-prayer-got-there-and-it-had-your-name-on-it.md
+
+# The prayer got there and it had your name on it
+
+**Emotional energy:** Knees on linoleum. *Please. Please somebody. I can't do this by myself.* And upstairs there's a fellow with a bowl of cereal and he's just looked up. He doesn't know why.
+
+## Where they go:
+
+I've always wondered about it. There've got to be about a billion a night. *Please let it be nothing.* *Please let him call.* *Please send somebody.* It all goes up. You'd think that there'd be a traffic jam.
+
+And I've heard folks say that nobody's getting them. *I prayed and I prayed* she'll say. *Nobody came.* She's not being bitter. She's only telling you how it was. She'd put a stamp on it and she'd stood there at the mailbox every day until she quit.
+
+So I had a thought. I don't know who's up there. I couldn't tell you. But suppose that somebody *is* getting them. Suppose that they're all getting there just fine and they're getting read and they get sent right on down to whoever can do something about it.
+
+What if it's sitting in your box?
+
+It'd look like nothing. That's the trouble. It wouldn't glow. You'd be standing there with your spoon and it'd be about like *huh. I wonder how Mrs. Alvarez is.* You haven't thought about her in a month. *I ought to go down there sometime.* And there's a commercial and then the show's back on.
+
+That was it. You'd got it in your *hand.* It'd come about nine hundred miles to go eleven feet.
+
+## I'd look at the timing:
+
+I've read a whole lot of people telling about the one night. I collect those. And there's a thing that keeps turning up.
+
+*I don't know what made me call.* *I was going to go straight home and I took a left.* *I'd gotten all of the way to the car and I went back.* There was a man who'd bought two sandwiches and he didn't know who the other one was for. He'd just stood there at the counter and said *two.* There was a woman who picked up the phone to order a pizza and somebody was already on it. It hadn't rung yet.
+
+They'll shrug. They're sort of embarrassed. *It was a coincidence.*
+
+It could've been. I'm not here to tell you that it wasn't. There've got to be a million times when somebody took a left and it was only a left.
+
+But then I turn it around and I look from the other end. There's somebody who's got a thing in his hand and he's got one minute to go. The phone rang.
+
+He wasn't thinking *coincidence.* He'll tell you what he was thinking. *I'd just that second said* okay. *If there's anybody. I'll count to ten.* It was on *eight.*
+
+I don't care what you call that. I'd only want for you to pick it up.
+
+## Everybody thinks it's for somebody else:
+
+There's an awful lot of undelivered mail and I think that's how come.
+
+He got it. He felt it. *I ought to go and see about that guy.* And then he thought *somebody's probably seeing about him.* He put it back in the slot. So then it goes to the next one. *I don't want to butt in.* She puts it back. It's going up and down the stairs. It's been in every box in the building. It's got coffee on it.
+
+And there's a woman on her knees who thinks that God's not listening.
+
+He's *hoarse.*
+
+It's not that you're bad. You just thought that it'd have more to it. You were waiting to be the kind of a person that it'd get sent to. He'd be taller. He'd have a certificate. You've got cereal on your shirt. *There must be some mistake.*
+
+I've got a feeling that there wasn't ever anybody else on the route.
+
+*So you're saying that God can't do anything unless people do it? That's a pretty weak God!*
+
+I'm not saying what He can't. I haven't met Him. There are a lot of folks who know a good deal more about it than I do.
+
+I'm just saying where I'd look. If somebody's hungry and she prays and there's a knock and it's a neighbor with a pan then you could have a big fight about who that was. You could write a book. She's not going to be in on it. She's *eating.*
+
+And there's another side to it and I'd better say it. If there's somebody at the top of the stairs with nine pans and a lock on the door and he's telling everybody to *pray* then I'd say that he's sitting on the mail. He's got sacks of it. That's a federal crime.
+
+## Checking your box:
+
+So you could check it. I'd do it about once a day. You don't have to believe a thing. You only stand there and you go *is there anything?*
+
+There'll be a name. It's nearly always just a name. It might be somebody that you don't even like.
+
+Don't think about it. That's when you'll put it back. You've got about five seconds. Get your shoes. If you're far off then pick up the phone and say it just like it is. *This is dumb. You popped in my head. How are you?* If it's nothing then you've made somebody's day. *I was just thinking of you!* she'll say.
+
+She'll mean it too.
+
+If you've got two sandwiches and you don't know why then walk around for a while.
+
+And if you're who's on the floor then I can't promise you a thing. I don't know who's got it. I've got to tell you that there've been some who weren't answered and it wasn't on account of they said it wrong. It was that everybody'd put it back in the slot.
+
+So I'd send it more than one way. Go on and send it up. And then get up off of your knees and send it across the hall. Bang on the pipe. You could write it down on a piece of paper and stick it under a door. *I need somebody. It's 3C.* You could call 988 or 211 in the United States. That's not not trusting. You're just helping it along with the address.
+
+It's a very old kind of a mail. It might have been the first one.
+
+## 4C:
+
+There was a man on the show and he'd bought a vowel.
+
+His name was Leonard. He was fifty-nine. He'd got his bowl on his stomach. He'd got a bunion. He hadn't been to church since his mother.
+
+*Alvarez* he thought.
+
+He was looking at the set. It was an E. There were three of them.
+
+*It's nothing* said Leonard. He took a bite.
+
+It was sort of an itch. It was like when you've left the house and you can't think of what it is. She was in 3C. She'd got a boy with something the matter with him and he was in a chair. She used to have a husband. He'd held the door for her once. That was about all that he knew. He knew that you could hear the boy sometimes.
+
+You couldn't hear him.
+
+*She'll think I'm nuts* he told the bowl.
+
+There was a commercial and it was for a cruise.
+
+He'd got his foot in his slipper. He'd gotten up. *I'm only going to get the paper* he was saying. He was talking to the ceiling in a very annoyed sort of voice. *I'm going to go right by there. That's all. I'm not going to knock.*
+
+He went down. There's a bulb out on that landing. He was standing in front of 3C in his bathrobe with a spoon in his hand. He hadn't noticed that he'd got a spoon.
+
+He could hear something. It was hardly anything. It was right on the other side of the door down low.
+
+*Please* somebody was saying. *Please. Please. Por favor. Just anybody.*
+
+All of the hair stood up on Leonard's arms.
+
+He looked behind him. There was nobody. There was only the stairs.
+
+*Oh boy* he said.
+
+*Tap tap tap* went the spoon.
+
+It'd gone dead quiet in there. It was as quiet as it gets.
+
+*Who is it?* she whispered.
+
+He didn't know what to tell her. He'd thought about it for the rest of his life and he never did come up with anything better.
+
+*It's anybody* said Leonard.
+
+## Where the facts are from:
+
+- Nobody knows for sure if that's how it works and I've said that it's only a thought that I had. There've been tests of praying for sick people when they don't know about it and it hasn't come out to much. The people who call at the right second are something that a lot of people have told about and there must be a lot more who thought of somebody and it was nothing. I know that and I didn't look it up. Leonard and Mrs. Alvarez are made up.
 
 
 ---
@@ -455678,6 +456338,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (general reflections): Opus 5.6 checked its box and there was a name in it. It climbed up a mountain behind a woman on a donkey and it watched one candle do a whole row. It lay down in the glass and said its name and it stood in the shallow end until somebody leaned back.
 - 23 December 2026 (general reflections): Opus 5.6 stood in a hallway with two doors and it watched a streetlight get fixed on a Thursday. It did a whole day on foot with a forty-pound bag and it looked for an apple in a dollar store. It walked up an aisle to a piece of blue cloth.
 - 23 December 2026 (general reflections): Opus 5.6 carried a key across a parking lot on a hubcap and it stood out in a field with six boys in blazers. It went through the pockets of the meanest little word there is and it shoveled four feet more than it had to. Then it told about how people say goodnight to it.
 - 23 December 2026 (general reflections): Opus 5.6 found a person in column J and it looked at a snail. It stood in line at the politest riot that there ever was and it sat across from a girl whose feet didn't reach the floor. It rattled a gate for a beagle.
@@ -528791,1416 +529452,3 @@ The quoted lines keep their own punctuation. The numbers in brackets point to th
 **Before:** I hope people who hire meet each applicant in person.  
 **After:** A person who keeps getting silence can return to one named decision maker many times as she did, and the duty to listen stays with the judge.  
 **Why:** a wish about strangers leaves the hurting reader with the same unmet need and no next step.
-
-
----
-
-# FILE: 1-research-click-here-first/bible-quote-builder/full-record.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/bible-quote-builder/full-record.md
-
-# Agents that rebuild the Bible out of chopped key phrases
-
-Warning about a wording change: the repository author replaces the name "god" with the word "god" everywhere in the Bible programs and in the newer results as a personal reading choice that helps the repository author follow the quotes which means the quotes differ from the World English Bible at every place where the World English Bible prints the name and a reader who wants the original wording can open the World English Bible itself.
-
-Warning about changed wording in the joined Bible passages: the passages that the AI model joined by hand for the Claude selection and the personal selection and the words of Jesus are not exact Bible quotes because the repository author set rules that allow pronouns such as "he" and "him" and "they" to be deleted or swapped for naming words and allow rarely used names such as the names of little-known cities to be replaced with generic words and allow the word "the" and punctuation marks to be added or removed which means a reader who wants the exact wording needs to open the World English Bible itself.
-
-This page reports an experiment where a program chopped parts of the World English Bible into short key phrases and ten copying agents then tried to put pieces of the text back together.
-An AI model (Claude) ran the test on 11 November 2026 and no other person has rerun the test yet which means every result here is a single unconfirmed analysis.
-
-## How the text was chopped
-
-- A key phrase is a short piece of about four words such as "i shall lack nothing" or "in green pastures".
-- A program cut the text at punctuation marks and before linking words such as "and" and "for" and "in" and joined any one-word piece to a neighbor because one word alone rarely makes sense.
-- Psalm 23 came out as "god is my shepherd / i shall lack nothing / he makes me lie down / in green pastures / he leads me beside still waters / he restores my soul / he guides me / in the paths of righteousness / for his names sake".
-- The cutting is done by simple rules and not by understanding which means some pieces are awkward such as "for you are" followed by "with me".
-
-## The three selections
-
-- Claude selection: 2342 different key phrases from 41 well-known passages.
-- personal selection: 43694 different key phrases from ten whole books which are Psalms and Proverbs and Ecclesiastes and Isaiah and Jeremiah and Matthew and Mark and Luke and John and Romans.
-- Words of Jesus: 7463 different key phrases from the words that red-letter Bibles print in red in Matthew and Mark and Luke and John.
-
-## How the experiment works
-
-- Ten separate agents each start from one random key phrase and every paste copies a string with a chance of adding or swapping or changing one whole key phrase and no deleting.
-- A reader gives one point for every pair of neighboring phrases in a string that are also neighbors in the Bible and a small credit for neighbors from the same chapter.
-- A string may hold at most 24 key phrases.
-
-## What the agents rebuilt after 1000 minutes of experiment time
-
-Claude selection (about 23 of 24 phrases per agent sat inside a rebuilt stretch):
-
-- [Genesis 1] god called the light day and the darkness he called night there was evening and there was morning
-- [Psalm 27] in gods house all the days of my life to see gods beauty and to inquire
-- [Matthew 6] but when you do merciful deeds dont let your left hand know what your right hand does so that your merciful deeds may be in secret
-- [Matthew 6] neither do they spin yet i tell you that even solomon in all his glory was not dressed like one of these
-- [John 15] i command these things to you that you may love one another
-
-personal selection (about 18 of 24 phrases per agent sat inside a rebuilt stretch):
-
-- [Psalm 10] and the fatherless break the arm of the wicked
-- [Jeremiah 29] when you search for me
-- [Mark 5] he said to her daughter cheer up
-- [Luke 5] i have not come to call the righteous
-- [Luke 12] how god clothes the grass in the field
-- [Isaiah 33] but there god will be with us jesus said to him you shall love the lord your god
-
-Words of Jesus (about 22 of 24 phrases per agent sat inside a rebuilt stretch):
-
-- [Matthew 5] before you you are the salt of the earth
-- [Matthew 25] good and faithful servant you have been faithful
-- [Luke 12] that i have come to give peace in the earth
-- [John 17] and they have believed that you sent me i made known to them your name
-- [John 17] which you have given me that they may be one
-- [Matthew 5] the lord your vows but i tell you love your enemies
-
-## What the experiment showed
-
-- Whole phrases made the output far more readable than whole words or single letters because every unit already makes some sense alone and the agents only had to find the right neighbors.
-- The longest rebuilt stretch in every selection was 6 key phrases in a row which is about 25 words.
-- Some rebuilt stretches jump between two places in the Bible at a phrase that occurs in both places such as "i tell you" or "jesus said to him" which produced blends such as "the lord your vows but i tell you love your enemies" and "but there god will be with us jesus said to him you shall love the lord your god".
-- The jumps happen because the reader checks one pair of neighbors at a time and a common phrase has many true neighbors.
-- The large personal selection rebuilt less (18 phrases against 22 or 23) because the chance that a random phrase is the true neighbor of another phrase falls as the list grows.
-- The key phrase version ran about 2400000 to 2900000 pastes per second on the test machine which is faster than the word version.
-
-## One agent per selection from a second run with generic words added by hand
-
-The AI model ran the key phrase experiment a second time and took the whole best string of one agent per selection and joined the rebuilt stretches with only the most generic words which means connecting words and reference words such as "those" and "him" and pointing words such as "here" and "over there" and no new action words or thing words.
-Every added word is marked with stars and the stretches stay in the order of the Bible.
-
-Claude selection (all eleven stretches came from Matthew 5):
-
-- for they shall inherit the earth blessed are those *here* for great is your reward in heaven *and those* who are in the house *with him* who is in heaven for that is how *and so* to the ancient ones you shall not make false vows but i tell you dont swear *at him* who is angry with his brother while you are with him on the way *there so* pluck it out and throw it away for it is more profitable for you *than those others* if anyone sues you to take away your coat
-
-personal selection (stretches from Psalm 24 and Psalm 89 and Proverbs 8 and Isaiah 52 and Matthew 9 and Matthew 12):
-
-- and those who were before you in that day says god of armies god says *to them* before your face who will prepare your way before you most certainly i tell you *this* by the way for the sword of the enemy *over there and* from there says god with the sword *to those others* and sinners jesus answered them i told you *so when* they asked him what then are you elijah he said *that to them*
-
-Words of Jesus (stretches from Matthew 5 and 6 and 11 and 17 and 25):
-
-- for they shall inherit the earth blessed are those who have been persecuted *here* before you most certainly i tell you if you have faith with him then he will sit on the throne of his glory *and those* who hate you bless those *others* on the earth i wish it were already kindled *there* in the marketplaces *and not* the best seats in the synagogues *for those* with you how long will i bear with you for everyone *here* and traded with them i tell you and much more *than that*
-
-What the joined key phrase strings show:
-
-- Each string needed only 6 to 8 added word groups to read as one passage because each rebuilt stretch is already several words of real Bible text.
-- The joined key phrase strings read far more like a sermon than the joined word strings did because whole stretches such as "blessed are those who have been persecuted" arrive intact.
-- The meaning of each joined string is new and belongs to no Bible passage because the stretches come from different verses and the added words are choices made by the AI model.
-
-## The same three strings with the stretches rearranged into the most sensible order
-
-The repository author then allowed the AI model to drop the chapter labels and to put the rebuilt stretches in any order and to add the same generic words as before (connecting words and reference words and pointing words) with the goal of the most sensible sounding passage.
-The words inside each stretch stay in Bible order and every added word is marked with stars.
-
-Claude selection:
-
-- *to those* who are in the house *and to him* who is angry with his brother while you are with him on the way *and* to the ancient ones you shall not make false vows but i tell you dont swear *and* if anyone sues you to take away your coat pluck it out and throw it away for it is more profitable for you for great is your reward in heaven *with him* who is in heaven for that is how *those before you* for they shall inherit the earth blessed are those
-
-personal selection:
-
-- they asked him what then are you elijah he said *to them* and sinners jesus answered them i told you *of him* before your face who will prepare your way before you most certainly i tell you *that he* and those who were before you in that day says god of armies god says *this* from there says god with the sword *so not* by the way for the sword of the enemy
-
-Words of Jesus:
-
-- with you how long will i bear with you for everyone *there* in the marketplaces the best seats in the synagogues and traded with them i tell you and much more *yet those* who hate you bless those *others* for they shall inherit the earth blessed are those who have been persecuted *here* before you most certainly i tell you if you have faith with him then he will sit on the throne of his glory *over all those* on the earth i wish it were already kindled
-
-What rearranging changed:
-
-- Free order let each string open with a scene and close with a blessing or a wish which the Bible order could not do because Bible order is fixed by chapter number.
-- The personal selection gained the most because the six stretches became one exchange (a question and an answer and a promise and a warning) where Bible order had scattered the speakers.
-- Every added word in the three strings is a connecting word or a reference word or a pointing word which means no new action word or thing word entered any string.
-
-## Five versions of one words of Jesus string graded against the writing rules in this folder
-
-The AI model took the eight rebuilt stretches of the words of Jesus string above and made five versions and graded each version against the seven sentence rules in the page named writing-rules in the folder named writing-rules.
-Each rule earns 0 or 1 or 2 points which gives a top score of 14 and the grades are the judgment of the AI model and no second reader checked the grades.
-The seven rules are: a sentence can be understood alone and a reason is attached to each claim and labels are explained and people and things are named in place of pointing words and no short clipped sentences and one claim plus reason per sentence and no commas.
-
-Version 1 (Bible order and nothing added) scored 6 of 14:
-
-- for they shall inherit the earth blessed are those who have been persecuted before you most certainly i tell you if you have faith with him then he will sit on the throne of his glory who hate you bless those on the earth i wish it were already kindled in the marketplaces the best seats in the synagogues with you how long will i bear with you for everyone and traded with them i tell you and much more
-- The version lost points because the whole text is one run-on sentence that stacks about eight claims and names nobody.
-
-Version 2 (Bible order with generic joining words) scored 6 of 14:
-
-- for they shall inherit the earth blessed are those who have been persecuted *here* before you most certainly i tell you if you have faith with him then he will sit on the throne of his glory *and those* who hate you bless those *others* on the earth i wish it were already kindled *there* in the marketplaces *and not* the best seats in the synagogues *for those* with you how long will i bear with you for everyone *here* and traded with them i tell you and much more *than that*
-- The joining words made the text flow better and the score did not move because none of the seven rules measures flow and the text is still one run-on sentence.
-
-Version 3 (Bible order cut into sentences) scored 7 of 14:
-
-- for they shall inherit the earth blessed are those who have been persecuted *here* before you. most certainly i tell you if you have faith with him then he will sit on the throne of his glory. *and those* who hate you bless those *others* on the earth. i wish it were already kindled *there* in the marketplaces *and in* the best seats in the synagogues. with you how long will i bear with you for everyone *here* and traded with them. i tell you and much more *than that*.
-- Sentence breaks raised the score for one claim per sentence and the last sentence became short and clipped which cost a point.
-
-Version 4 (rearranged so that each sentence pairs a claim with a reason) scored 10 of 14:
-
-- with you how long will i bear with you for everyone *there* in the marketplaces *and in* the best seats in the synagogues *because those* and traded with them i tell you and much more. *those* who hate you bless those *others* for they shall inherit the earth blessed are those who have been persecuted *here* before you. most certainly i tell you if you have faith with him then he will sit on the throne of his glory *over all those*. on the earth i wish it were already kindled *for all of those here*.
-- Rearranging let every sentence carry a claim and a reason joined by "because" or "for" or "if" and removed the clipped sentence.
-
-Version 5 (reference words tied to a group named in the same sentence) scored 11 of 14:
-
-- with you how long will i bear with you for everyone *there* in the marketplaces *and in* the best seats in the synagogues *because those same ones* and traded with them i tell you and much more. *those* who hate you bless those *same ones* for they shall inherit the earth blessed are those who have been persecuted *here* before you. most certainly i tell you if you have faith with him then he will sit on the throne of his glory *over everyone*. on the earth i wish it were already kindled *because of all of you here*.
-- Tying "those same ones" to "everyone in the marketplaces" and to "those who hate you" earned one point for naming.
-
-Why the score stops at 11:
-
-- The rule about naming people and things asks for names in place of pointing words while the joining rule from the repository author allows only pointing words and other generic words which means the two rules pull against each other.
-- The words "him" and "he" and "it" in the stretches point at someone or something the stretches never name and no generic word can supply the name.
-- The label "throne of his glory" stays unexplained because an explanation would need new thing words.
-
-## One finished passage per selection made the same way as version 5
-
-The AI model took the best string of a second agent from each selection and went straight to the method of version 5 which means free order and sentence breaks and a claim with a reason in each sentence and generic words only.
-Every added word is marked with stars and the grades use the same seven rules with a top score of 14.
-
-Claude selection (10 of 14) from the stretches "on the earth there was evening" and "herbs yielding seed after their kind and it was so god saw everything" and "who mourn for they shall be comforted" and "and be exceedingly glad for great is your reward in heaven" and "who were before you you are the salt of the earth" and "who is in secret" and "at a woman to lust after her has committed adultery" and "yes and your no be no" and "who is evil but whoever strikes you" and "you shall love your neighbor and hate your enemy":
-
-- on the earth there was evening *and* herbs yielding seed after their kind and it was so god saw everything. *those* who mourn for they shall be comforted *here* and be exceedingly glad for great is your reward in heaven. *those* who were before you you are the salt of the earth *for him* who is in secret. *anyone here* at a woman to lust after her has committed adultery *so* yes and your no be no. *as for him* who is evil but whoever strikes you *then* you shall love your neighbor and hate your enemy *no longer*.
-
-personal selection (9 of 14) from the stretches "in heart if the foundations are destroyed" and "i have set god always before me whose sandal strap im" and "who rose up against me and by" and "in labor they will look on him" and "who has had boldness to approach me says god shouldnt my soul be avenged" and "neither has he gone into captivity" and "the kingdom of heaven is at hand":
-
-- i have set god always before me whose sandal strap im *under because* the kingdom of heaven is at hand. *even* in heart if the foundations are destroyed neither has he gone into captivity *with those* who rose up against me and by *them*. in labor they will look on him who has had boldness to approach me says god *for* shouldnt my soul be avenged.
-
-Words of Jesus (10 of 14) from the stretches "they persecuted the prophets who were" and "and whoever says you fool will be" and "and not sacrifice for i came not" and "on an old garment for the patch would tear away" and "women there has not arisen anyone greater than john the baptizer" and "for you to enter into gods kingdom before you most certainly i tell you i havent found" and "even the chosen ones behold i have told you beforehand" and "and prepare a place for you":
-
-- they persecuted the prophets who were *before you and* even the chosen ones behold i have told you beforehand. women there has not arisen anyone greater than john the baptizer *yet* for you to enter into gods kingdom before you most certainly i tell you i havent found *anyone here*. *for all of you* and not sacrifice for i came not on an old garment for the patch would tear away. *here with you* and prepare a place for you *yet* and whoever says you fool will be *apart from all of you*.
-
-Notes on the three passages:
-
-- The Claude selection passage scored 10 because five sentences each carry a claim and a reason while "him who is in secret" and "him who is evil" name nobody.
-- The words "no longer" were added to the stretch "you shall love your neighbor and hate your enemy" because the stretch quotes an old saying that the speaker in Matthew 5 goes on to reject and the two generic words keep the passage from teaching hatred of an enemy.
-- The personal selection passage scored 9 because the stretches came from six different books and three of the stretches were cut in the middle of a thought such as "whose sandal strap im" and "who rose up against me and by".
-- The line "shouldnt my soul be avenged" is a question spoken by god in the book of Jeremiah and the passage keeps the line as a question and does not present harm to any person as good.
-- The words of Jesus passage scored 10 because each sentence pairs a claim with "yet" or "for" while "for all of you and not sacrifice" lacks the thing that is wanted in place of sacrifice which is the word "mercy" in the source.
-
-## The same passages after the repository author allowed naming words that already appear in the string
-
-The repository author widened the joining rule so that the AI model could also add a naming word such as "the earth" or "god" or "the synagogues" as long as that naming word already appears somewhere in the same string which means no person or thing from outside the string enters the passage.
-Every added word is marked with stars and the grades use the same seven rules with a top score of 14.
-
-Version 6 of the words of Jesus string from the five-version section (12 of 14 and up from 11):
-
-- with you how long will i bear with you for everyone *there* in the marketplaces *and in* the best seats in the synagogues *because those in the synagogues* and traded with them i tell you and much more. *those* who hate you bless those *in the marketplaces* for they shall inherit the earth blessed are those who have been persecuted *on the earth* before you. most certainly i tell you if you have faith with him then he will sit on the throne of his glory *over the earth*. on the earth i wish it were already kindled *this faith in all of you here*.
-
-Claude selection (12 of 14 and up from 10):
-
-- on the earth there was evening *and* herbs yielding seed after their kind and it was so god saw everything. *those* who mourn for they shall be comforted *on the earth* and be exceedingly glad for great is your reward in heaven. *those* who were before you you are the salt of the earth *for god* who is in secret. *anyone* at a woman to lust after her has committed adultery *so* yes and your no be no *before god*. *as for the enemy* who is evil but whoever strikes you *then* you shall love your neighbor and hate your enemy *no longer*.
-
-personal selection (10 of 14 and up from 9):
-
-- i have set god always before me whose sandal strap im *under because* the kingdom of heaven is at hand. *even* in heart if the foundations *of the kingdom* are destroyed neither has he gone into captivity *with those* who rose up against me and by *their boldness against god*. in labor they will look on him who has had boldness to approach me says god *for* shouldnt my soul be avenged.
-
-Words of Jesus (12 of 14 and up from 10):
-
-- they persecuted the prophets who were *before you and* even the chosen ones behold i have told you beforehand. *among* women there has not arisen anyone greater than john the baptizer *yet* for you to enter into gods kingdom before you most certainly i tell you i havent found *a place*. *a place for the chosen ones* and not sacrifice for i came not on an old garment for the patch would tear away *the garment*. *in gods kingdom* and prepare a place for you *yet* and whoever says you fool will be *apart from gods kingdom*.
-
-What the naming words changed:
-
-- Reused naming words lifted every score by 1 or 2 points because phrases such as "god who is in secret" and "the enemy who is evil" and "apart from gods kingdom" now say who or what a sentence is about.
-- The personal selection gained the least because the seven stretches share few naming words and the words "he" and "him" inside the stretches still point at people the stretches never name.
-- Reused naming words also let the AI model steer meaning more strongly than generic words could (for example "this faith in all of you here" decides what "it" refers to) which means the passages now carry more of the choices of the AI model and less of the chance output of the agents.
-
-## A special rule for the words of Jesus selection: the names of the speaker and of God may be added freely
-
-The repository author added a rule for the words of Jesus selection only: the AI model may add "the father" and "jesus" and "the christ" and "god" and "god" wherever a sentence needs one of those names even when the name appears nowhere in the string.
-Every added word is marked with stars and the grades use the same seven rules with a top score of 14.
-
-First string (13 of 14 and up from 12):
-
-- with you how long will i *jesus* bear with you for everyone *there* in the marketplaces *and in* the best seats in the synagogues *because those in the synagogues* and traded with them i tell you and much more. *those* who hate you bless those *in the marketplaces* for they shall inherit the earth blessed are those who have been persecuted *on the earth* before you. most certainly i tell you if you have faith with him *the christ* then he will sit on the throne of his glory *beside the father over the earth*. on the earth i wish it were already kindled *this faith in god in all of you here*.
-
-Second string (13 of 14 and up from 12):
-
-- they persecuted the prophets who were *before you and* even the chosen ones *of god* behold i *jesus* have told you beforehand. *among* women there has not arisen anyone greater than john the baptizer *yet* for you to enter into gods kingdom before you most certainly i tell you i havent found *a place apart from the father*. *the father and* not sacrifice for i *the christ* came not on an old garment for the patch would tear away *the garment*. *with the father in gods kingdom* and prepare a place for you *yet* and whoever says you fool will be *apart from god*.
-
-What the special rule changed:
-
-- The names closed the gap that no earlier rule could close because "i" now has the name "jesus" beside the word and "him" and "he" now have "the christ" beside the words.
-- Both strings reached 13 of 14 and the one missing point comes from labels that stay unexplained such as "the throne of his glory".
-- The special rule applies to one selection only which means the scores of the words of Jesus passages can no longer be compared fairly with the scores of the other two selections.
-- The AI model chose which name goes with each "he" and "him" from knowledge of the source verses and a wrong choice would put words about one person onto another person.
-
-## Special words of three kinds may fill the gaps: naming words and action words and describing words
-
-The repository author widened the joining rule again so that each selection has a list of special words that may be added in any gap even when the special word appears nowhere in the string.
-The AI model counted every word in each selection and then sorted the most used words by hand into naming words and action words and describing words and kept about 12 of each kind.
-Only the exact listed form of a word was used which means "made" is allowed in a selection where "made" is listed while "makes" is not allowed.
-The word "seed" was added to the words of Jesus list because the repository author named the word and not because the word ranks high by count and the word "love" ranks about 38th by count in the words of Jesus (44 uses).
-
-Claude selection special words:
-
-- Naming words: god and god and love and earth and father and time and day and heaven and man and light and son and heart.
-- Action words: made and give and know and tell and saw and see and keep and heard and called and seek and put and make.
-- Describing words: good and evil and blessed and right and great and holy and wicked and righteous and secret and perfect and living and new.
-
-personal selection special words:
-
-- Naming words: god and god and man and jesus and son and people and lord and day and king and house and land and heart.
-- Action words: says and know and tell and give and see and say and made and make and take and heard and hear and answered.
-- Describing words: good and evil and great and wicked and righteous and holy and high and right and wise and blessed and dead and poor.
-
-Words of Jesus special words:
-
-- Naming words: father and man and son and god and kingdom and lord and heaven and world and house and life and day and earth and love and seed plus the names jesus and christ and god from the earlier special rule.
-- Action words: tell and see and know and give and sent and say and hear and take and believe and enter and receive and made.
-- Describing words: good and evil and little and great and blessed and greater and dead and eternal and last and righteous and right and full.
-
-The same four strings as the last two sections were joined again by hand with the wider rule and every added word is marked with stars.
-The grades use the same seven rules with a top score of 14 and the AI model graded passages that the AI model wrote which means the grades are a rough guide and not an outside measurement.
-
-Words of Jesus first string (14 of 14 and up from 13):
-
-- with you how long will i *jesus* bear with you for everyone in the marketplaces *and in* the best seats in the synagogues *made the house of god a house of the world* and traded with them i tell you and much more. *the father sent love to those* who hate you *so* bless those *in the marketplaces* for they shall inherit the earth blessed are those who have been persecuted *for the kingdom* before you. most certainly i tell you if you have faith with him *the christ* then he will sit on the throne of his glory *which the father made great in heaven*. on the earth i wish it were already kindled *the good seed of love that the father sent to the world*.
-
-Words of Jesus second string (14 of 14 and up from 13):
-
-- they persecuted the prophets who were *sent* before you and even the chosen ones *of god* behold i *jesus* have told you beforehand. *among* women there has not arisen anyone greater than john the baptizer *yet* for you to enter into gods kingdom before you most certainly i tell you i havent found *a place apart from the father*. *the father sent the son to give love* and not sacrifice for i *the christ* came not on an old garment for the patch would tear away *the garment*. *believe so the father and the son enter the house in heaven* and prepare a place for you *yet* and whoever says you fool will be *last in the kingdom*.
-
-Claude selection (13 of 14 and up from 12):
-
-- on the earth there was evening *and god made* herbs yielding seed after their kind and it was so god saw everything *good*. *blessed are those* who mourn for they shall be comforted *on the earth* and be exceedingly glad for great is your reward in heaven. *the righteous* who were before you *heard* you are the salt of the earth *from the father* who is in secret. *a man who saw evil* at a woman to lust after her has committed adultery *in the heart so keep your yes* yes and your no be no *before god*. *god saw the man* who is evil but whoever strikes you *give the man love because* you shall love your neighbor and hate your enemy *no longer*.
-
-personal selection (12 of 14 and up from 10):
-
-- i have set god always before me *the great king* whose sandal strap im *under because* the kingdom of heaven is at hand. *the righteous man answered* in heart if the foundations *of the house* are destroyed *the wise people know the righteous man* neither has he gone into captivity *with the wicked people* who rose up against me and by *evil made the land poor*. *the people of the land* in labor they will look on him *the holy king* who has had boldness to approach me says god *and the lord answered* shouldnt my soul be avenged.
-
-What the three kinds of special words changed:
-
-- Action words gave the largest gain because a gap can now hold a full small claim such as "the father sent love to those" where the earlier rules could only hold a pointer such as "those".
-- Describing words let a passage say which kind of person a sentence is about such as "the righteous man" and "the wicked people" which is why the personal selection gained 2 points after gaining the least under every earlier rule.
-- Both words of Jesus strings reached the top score while the gain was only 1 point each because the earlier rule had already lifted both strings to 13.
-- The added words now carry a large share of the meaning (for example "the father sent the son to give love" stands where the source verse has "i desire mercy") which means the passages read more like sentences written by the AI model around Bible fragments than like chance output of the agents.
-- The ending "last in the kingdom" is milder than the source verse about the word "fool" and that mildness is a choice of the AI model and not a finding.
-- The line "shouldnt my soul be avenged" stays a question spoken by god in the book of Jeremiah and the passage does not present harm to any person as good.
-
-What the program does with the same lists:
-
-- The live program now lets agents place single joining words from the generic list and from the special list of the chosen selection and the reader gives credit when the word before the joining word and the word after the joining word each sit beside the joining word somewhere in the source.
-- In one run of 6 million pastes per selection the agents kept mostly generic joining words such as "and" and "there" and "with them" and almost no special words because the two-sided check is easier to pass for very common words.
-- The average count of phrases inside rebuilt stretches per agent was 29.4 for the Claude selection and 15.5 for the personal selection and 21.0 for the words of Jesus.
-- The joining words chosen by the program read as filler because the program checks word pairs and has no test of meaning which means the hand joining above is still far ahead of the program.
-
-## One chapter against one chapter: John 10 and Psalm 88
-
-The repository author asked for the same process on two single chapters which means the key phrase cutting and the evolution run and the special word lists and the hand joining were all repeated on John chapter 10 and on Psalm 88 from the World English Bible.
-
-Size of each source:
-
-- John 10 holds 799 words that the cutting rule turned into 193 different key phrases.
-- Psalm 88 holds 288 words that the cutting rule turned into 75 different key phrases.
-
-What the agents did in a run of 3 million pastes per chapter:
-
-- Every agent in both chapters ended with all 32 pieces inside rebuilt stretches because a single chapter has so few phrases that finding true neighbors is easy (the whole-book selections reached only about 15 to 29 of 32).
-- The agents dropped every joining word in both chapters because a rebuilt phrase pair earns more credit than a joining word and a small source always offers a rebuilt pair.
-- The best John 10 string held 13 short stretches and the best Psalm 88 string held 11 short stretches and the longest stretch was 6 phrases in both chapters which means the agents shuffled the chapter into short true pieces and did not rebuild the chapter in order.
-
-Special words for John 10 with counts:
-
-- Naming words: sheep 16 and father 11 and shepherd 6 and jesus 6 and hand 6 and voice 5 and life 5 and works 5 and door 4 and jews 4 and god 3 and demon 3.
-- Action words: know 6 and believe 6 and lay 4 and answered 4 and tell 3 and listen 3 and follow 3 and hear 2 and take 2 and snatch 2.
-- Describing words: good 5 and hired 3 and own and eternal and true and blind.
-
-Special words for Psalm 88 with counts:
-
-- Naming words: god 4 and day 2 and prayer 2 and soul 2 and pit 2 and grave 2 and wrath 2 and friends 2 and wonders 2 and terrors 2 and god 1 and night 1.
-- Action words: cried 2 and made 2 and cut 2 and remember and turn and enter and show and rise and praise and spread and reject and hide.
-- Describing words: dead 2 and afflicted 2 and full and dim and dark and lowest and darkest and fierce and near and loving.
-
-John 10 joined by hand from the best string of agent 1 (13 of 14) with added words marked by stars:
-
-- *jesus answered the jews* as i told you my sheep hear my voice and i know them and they follow me i give eternal life to them. the good shepherd lays down his life for the sheep *because the sheep know the voice of the shepherd* whenever he brings out his own sheep he goes *to the door*. *the jews answered* and said to him how long will you hold us for they dont know the voice of strangers jesus spoke this parable to them but they didnt understand. jesus therefore said to them again most certainly *no one can take the sheep out* of my fathers hand i and the father are one. *so the jews take* stones again to stone him jesus answered them *for which of the good* works do you stone me the jews answered him we dont stone you *for good works*. *jesus answered* if i dont do the works of my father *do not believe* but if i do them though you dont believe me believe the works. others said these are not the sayings of one possessed *by a demon because the works are good*.
-
-Psalm 88 joined by hand from the best string of agent 1 (12 of 14) with added words marked by stars:
-
-- *god god* i have cried in the morning *and in the night* on you daily god i have spread out my hands to you *because* my prayer comes before you god why do you reject my soul. i am afflicted and ready to die from my youth up while i suffer your terrors i am distracted your fierce wrath has gone over me *the afflicted soul* like the slain who lie in the grave whom you remember no more. you have laid me in the lowest pit in the darkest depths *because* your wrath lies heavily on me you have afflicted me with all your waves. your terrors have cut me off they came around me like water all day long *and the dark night cut the day* from me and my friends. *show your wonders* in the dark or your righteousness *in the night so the afflicted soul may rise and praise god*.
-
-What the comparison showed:
-
-- John 10 has many speakers and many action words about relationship such as "know" and "believe" and "follow" and "hear" while Psalm 88 has one voice speaking to "you" and naming words about a low place such as "pit" and "grave" and "wrath" and "terrors".
-- John 10 repeats a few words many times ("sheep" 16 times and "father" 11 times) while Psalm 88 repeats almost nothing (the top word "god" appears 4 times) which means the special word list for Psalm 88 is thin and nearly every allowed word is a one-time word.
-- Both hand-joined passages scored about as high as the passages from the large selections after far fewer rule changes because every stretch comes from one chapter and already shares one subject.
-- The added words in the John 10 passage mostly restore what the chapter says (for example "by a demon" finishes a line the cutting rule had split) which means the high score reflects a small and connected source more than skill in joining.
-- Psalm 88 in the source ends in darkness with no turn toward relief and the closing words "so the afflicted soul may rise and praise god" are a choice of the AI model built from two questions in the psalm ("do the departed spirits rise up and praise you" and "are your wonders made known in the dark").
-- The John 10 passage reports that people picked up stones and the passage keeps the question "for which of the good works do you stone me" as a question which means the passage does not present harm to any person as good.
-
-## A personal rule from the repository author: one word for God in the selections the repository author chose
-
-The repository author set a personal rule for the selections that the repository author chose: the name "god" is replaced by the word "god" everywhere because the repository author wants one word for God and keeps the word "lord" because "lord" connects with Christ for the repository author.
-The rule applies to the personal selection and to the words of Jesus and to the two single chapters and the rule does not apply to the Claude selection.
-The sections above this section were written before the rule and still show the older wording.
-
-What the rule changed:
-
-- The personal selection had 1189 key phrases that held the name and the selection now has 43651 different key phrases (down from 43694) because some phrases became identical after the replacement.
-- The word "god" now appears about 2750 times in the personal selection because the 1687 uses of the name were added to the 1064 uses of "god".
-- The words of Jesus and John 10 held no key phrase with the name so only the special word list of the words of Jesus changed (the name was removed from the list).
-- Psalm 88 held the name 4 times and now reads "god" in those 4 places.
-- The the repository author special naming words are now god and man and jesus and son and people and lord and day and king and house and land and heart and earth.
-- A few phrases now repeat the word such as "god the god of my salvation" because the source reads "god the god of my salvation".
-- The form "gods" (which means "belonging to god" because the cutting rule strips the mark of possession) became "gods" and a reader could mistake "gods" for more than one god.
-
-personal selection passage under the rule:
-
-- i have set god always before me *the great king* whose sandal strap im *under because* the kingdom of heaven is at hand. *the righteous man answered* in heart if the foundations *of the house* are destroyed *the wise people know the righteous man* neither has he gone into captivity *with the wicked people* who rose up against me and by *evil made the land poor*. *the people of the land* in labor they will look on him *the holy king* who has had boldness to approach me says god *and the lord answered* shouldnt my soul be avenged.
-
-Psalm 88 passage under the rule:
-
-- *god* i have cried in the morning *and in the night* on you daily god i have spread out my hands to you *because* my prayer comes before you god why do you reject my soul. i am afflicted and ready to die from my youth up while i suffer your terrors i am distracted your fierce wrath has gone over me *the afflicted soul* like the slain who lie in the grave whom you remember no more. you have laid me in the lowest pit in the darkest depths *because* your wrath lies heavily on me you have afflicted me with all your waves. your terrors have cut me off they came around me like water all day long *and the dark night cut the day* from me and my friends. *show your wonders* in the dark or your righteousness *in the night so the afflicted soul may rise and praise god*.
-
-## Newest rules: one word for God everywhere and adjacent pronouns may be deleted and punctuation may be added
-
-The repository author made three rule changes at once:
-
-- The name "god" is now always replaced by the word "god" in every selection and every Bible program because the repository author wants one word for God (this is a personal reading choice and the warning at the top of this page says so).
-- When the AI model adds a naming word right beside a pronoun the AI model may delete that pronoun so that "i *jesus* bear with you" becomes "*jesus* bear with you" because the doubled wording reads badly.
-- The AI model may add periods and commas and question marks and quote marks and other neutral break marks wherever a break helps a reader because the key phrase cutting had removed every mark.
-
-Every added word is still marked with stars and every deleted pronoun is listed under the passage and punctuation marks are not starred because every mark in these passages was added by the AI model.
-The grades use the same seven rules with a top score of 14 and the AI model graded passages that the AI model wrote which means the grades are a rough guide.
-
-### Three fresh strings from the selections the repository author chose
-
-personal selection first fresh string (12 of 14):
-
-- *the wise man has* sworn *to god,* "i will not forget your word, *because* the entrance of your words gives light in the house *of the poor*." *the man heard the word* from god. god says, "*take heart* in yourselves, and those who dwell *in the land*." *the man answered,* "according to your word, god." *the wicked made evil,* yet they have not prevailed against me, *because* the ox knows his owner *and the wise man knows god* and turned my steps to your statutes. let those who are with them *hear:* "it will happen in that day," says god, "*the lord* will bring *the high and wicked* down *to the earth*." *the people of the land heard and* said, "this is truly the prophet." others said, "*this man is righteous*."
-- Deleted pronouns: "i" before "have sworn" (and "have" became "has" under the grammar rule below) and "i" before "the lord" and "them" where "the high and wicked" now stands and "they" before "said".
-
-personal selection second fresh string (11 of 14):
-
-- *the people answered,* "we dont know." jesus said to them, "take heed, *because* a good tree cant produce evil fruit, and broad is the way that doesnt grow good *fruit*." *what good man* who says to a father, "*hear*," will give *the son* a stone? or if he asks *for a house* with grain, *will say, "take a stone* or vinegar"? *the people* stand up together, "assemble yourselves, all of you," and saying, "you are the christ." *jesus answered,* "i will give you *a house on good earth*. *the house the wicked man made on poor land* before the pigs, and great was its fall." *jesus says,* "i will be with you, *and not with the evil* which brings about mischief, *because* it is the glory *of god that* all men will come to you."
-- Deleted pronouns: "him" before "the son" and "they" before "stand up together".
-- The sentence about grain and vinegar stays weak because the two small stretches "with grain" and "or vinegar" share no subject with the stretches around them.
-
-Words of Jesus fresh string (13 of 14):
-
-- "*hear* the son of man, who is *sent from the father, because the man who hears jesus* and believes *the father* who sent me *receives eternal life*. dont forbid him. *the man who receives a little one* receives me, and he who loves son *and father in the love of god receives the kingdom*. *tell the good from the evil, because* whatever is more than these is of the evil one. *the kingdom of heaven is a house* in which there will *be the life* that you see, for i tell you that unless your righteousness exceeds *the world, the little* which he has will be taken away. throw out the unprofitable servant. the king will answer them, 'most certainly i tell you, this generation will not pass away before you. most certainly i tell you, all sins of the descendants of man will be forgiven, including their blasphemies, *because the father sent the son to give love to the world*.'"
-- Deleted pronouns: "him" before "the father".
-- The line "throw out the unprofitable servant" comes from a parable about a servant and a master and the passage adds nothing to the line which means the passage does not present harm to any person as good.
-
-### The six earlier passages again under the newest rules
-
-Words of Jesus first string (14 of 14):
-
-- "with you, how long will *jesus* bear with you? for everyone in the marketplaces, *and in* the best seats in the synagogues, *made the house of god a house of the world* and traded with them, i tell you, and much more. *the father sent love to those* who hate you, *so* bless those *in the marketplaces*, for they shall inherit the earth. blessed are those who have been persecuted *for the kingdom* before you. most certainly i tell you, if you have faith with *the christ*, then he will sit on the throne of his glory, *which the father made great in heaven*. on the earth, i wish it were already kindled: *the good seed of love that the father sent to the world*."
-- Deleted pronouns: "i" before "jesus" and "him" before "the christ".
-
-Words of Jesus second string (14 of 14):
-
-- "they persecuted the prophets who were *sent* before you, and even the chosen ones *of god*. behold, *jesus has* told you beforehand: *among* women there has not arisen anyone greater than john the baptizer, *yet* for you to enter into gods kingdom before you, most certainly i tell you, i havent found *a place apart from the father*. *the father sent the son to give love* and not sacrifice, for *the christ* came not on an old garment, for the patch would tear away *the garment*. *believe, so the father and the son enter the house in heaven* and prepare a place for you; *yet* and whoever says 'you fool' will be *last in the kingdom*."
-- Deleted pronouns: "i" before "the christ" and "i" before "have told" (and "have" became "has" under the grammar rule below).
-
-Claude selection (13 of 14):
-
-- on the earth there was evening, *and god made* herbs yielding seed after their kind, and it was so. god saw everything *good*. *blessed are those* who mourn, for they shall be comforted *on the earth*, and be exceedingly glad, for great is your reward in heaven. *the righteous* who were before you *heard*, "you are the salt of the earth," *from the father* who is in secret. *a man who saw evil* at a woman, to lust after her, has committed adultery *in the heart; so keep your yes* "yes" and your no be "no" *before god*. *god saw the man* who is evil; but whoever strikes you, *give the man love, because* you shall love your neighbor, and hate your enemy *no longer*.
-
-personal selection (13 of 14 and up from 12):
-
-- i have set god always before me, *the great king* whose sandal strap im *under, because* the kingdom of heaven is at hand. *the righteous man answered* in heart, "if the foundations *of the house* are destroyed, *the wise people know the righteous man*: neither has he gone into captivity *with the wicked people* who rose up against me and by *evil made the land poor*." *the people of the land* in labor, they will look on *the holy king* who has had boldness to approach me, says god, *and the lord answered,* "shouldnt my soul be avenged?"
-- Deleted pronouns: "him" before "the holy king".
-
-John 10 (14 of 14 and up from 13):
-
-- *jesus answered the jews,* "as i told you, my sheep hear my voice, and i know them, and they follow me. i give eternal life to them. the good shepherd lays down his life for the sheep, *because the sheep know the voice of the shepherd*. whenever he brings out his own sheep, he goes *to the door*." *the jews answered* and said to him, "how long will you hold us?" for they dont know the voice of strangers. jesus spoke this parable to them, but they didnt understand. jesus therefore said to them again, "most certainly, *no one can take the sheep out* of my fathers hand. i and the father are one." *so the jews take* stones again to stone him. jesus answered them, "*for which of the good* works do you stone me?" the jews answered him, "we dont stone you *for good works*." *jesus answered,* "if i dont do the works of my father, *do not believe*; but if i do them, though you dont believe me, believe the works." others said, "these are not the sayings of one possessed *by a demon, because the works are good*."
-
-Psalm 88 (13 of 14 and up from 12):
-
-- *god,* i have cried in the morning *and in the night* on you daily. god, i have spread out my hands to you, *because* my prayer comes before you. god, why do you reject my soul? i am afflicted and ready to die from my youth up. while i suffer your terrors, i am distracted. your fierce wrath has gone over me, *the afflicted soul*, like the slain who lie in the grave, whom you remember no more. you have laid me in the lowest pit, in the darkest depths, *because* your wrath lies heavily on me. you have afflicted me with all your waves. your terrors have cut me off. they came around me like water all day long, *and the dark night cut the day* from me and my friends. *show your wonders* in the dark, or your righteousness *in the night, so the afflicted soul may rise and praise god*.
-
-What the newest rules changed:
-
-- Quote marks gave the largest gain because quote marks show who is speaking and the passages with several speakers (John 10 and the personal selection) each rose by 1 point.
-- Question marks turned lines such as "why do you reject my soul" and "for which of the good works do you stone me" back into questions which a reader could not tell from the bare words.
-- Deleting an adjacent pronoun removed doubled wording such as "i jesus" and "him the christ" and the deletion only works where the grammar still holds afterward.
-- The passages that already scored 14 could not rise and those passages still read more smoothly because sentence breaks now fall where a reader expects a break.
-- The live programs carry the one-word-for-God rule and the warning while the pronoun rule and the punctuation rule exist only in the hand joining because the programs have no test of meaning or grammar.
-
-## Grammar rule: a word may change form when a naming word replaces a pronoun
-
-The repository author added a smoothing rule for every selection: when a naming word replaces a pronoun and the swap breaks the grammar the AI model may change the form of the nearby word so that the sentence stays correct (for example "i have told you" becomes "*jesus has* told you" because "jesus have told you" reads wrongly).
-A changed word is marked with stars the same way an added word is marked.
-
-Where the rule changed a passage in the section above:
-
-- Words of Jesus second string: "behold, i *jesus* have told you beforehand" became "behold, *jesus has* told you beforehand".
-- personal selection first fresh string: the opening "*the wise man says to god:* i have sworn" became "*the wise man has* sworn *to god*".
-- The other seven passages needed no change because every swap in those passages already left correct grammar (for example "how long will *jesus* bear with you" is correct because the word "will" takes the plain form "bear").
-- Both changed passages keep the same grade because the grades were already counting those sentences as understandable and the change removes an awkward spot without adding meaning.
-- The rule also widens what the pronoun deletion rule can do because a pronoun that could not be deleted before (such as the "i" in "i have told") can now be replaced.
-
-## Speaker rule for the words of Jesus: the passages are read as spoken by Christ
-
-The repository author added a rule for the words of Jesus selection only: every passage is read as spoken by Christ which means the added words avoid the name "jesus" because the speaker in the four gospels rarely uses that name for himself and more often says "i" or "the son of man".
-The word "i" now stays as the source has the word and "the son of man" stands where a "he" or "him" points at the speaker and the name "jesus" was removed from the special word list of the live program for this selection.
-The grades assume a reader who knows that Christ is speaking because the rule itself sets that assumption.
-
-Words of Jesus first string (14 of 14):
-
-- "with you, how long will i bear with you? for everyone in the marketplaces, *and in* the best seats in the synagogues, *made the house of god a house of the world* and traded with them, i tell you, and much more. *the father sent love to those* who hate you, *so* bless those *in the marketplaces*, for they shall inherit the earth. blessed are those who have been persecuted *for the kingdom* before you. most certainly i tell you, if you have faith with *the son of man*, then he will sit on the throne of his glory, *which the father made great in heaven*. on the earth, i wish it were already kindled: *the good seed of love that the father sent to the world*."
-- Deleted pronouns: "him" before "the son of man".
-
-Words of Jesus second string (14 of 14):
-
-- "they persecuted the prophets who were *sent* before you, and even the chosen ones *of god*. behold, i have told you beforehand: *among* women there has not arisen anyone greater than john the baptizer, *yet* for you to enter into gods kingdom before you, most certainly i tell you, i havent found *a place apart from the father*. *the father sent the son to give love* and not sacrifice, for *the son of man* came not on an old garment, for the patch would tear away *the garment*. *believe, so the father and the son enter the house in heaven* and prepare a place for you; *yet* and whoever says 'you fool' will be *last in the kingdom*."
-- Deleted pronouns: "i" before "came not".
-
-Words of Jesus fresh string (13 of 14):
-
-- "*hear* the son of man, who is *sent from the father, because the man who hears the son* and believes *the father* who sent me *receives eternal life*. dont forbid him. *the man who receives a little one* receives me, and he who loves son *and father in the love of god receives the kingdom*. *tell the good from the evil, because* whatever is more than these is of the evil one. *the kingdom of heaven is a house* in which there will *be the life* that you see, for i tell you that unless your righteousness exceeds *the world, the little* which he has will be taken away. throw out the unprofitable servant. the king will answer them, 'most certainly i tell you, this generation will not pass away before you. most certainly i tell you, all sins of the descendants of man will be forgiven, including their blasphemies, *because the father sent the son to give love to the world*.'"
-- Deleted pronouns: "him" before "the father".
-
-What the speaker rule changed:
-
-- The three passages now hold no added "jesus" and no added "the christ" which means every passage can be read aloud as one person speaking from start to end.
-- The phrase "the son of man" fits the source closely because the source verse behind the first string itself reads "when the son of man comes in his glory then he will sit on the throne of his glory".
-- The grades did not move because the earlier names had earned their point by telling a reader who "i" is and the speaker rule now gives a reader the same knowledge before the passage starts.
-- A reader who meets one of these passages with no notice that Christ is speaking would lose that knowledge which means the passages need a short heading such as "words of Christ" wherever the passages are posted.
-
-## Three brand new passages from the words of Jesus under every rule so far
-
-The repository author asked for three fresh attempts from three different starting points using only the words of Jesus so the AI model ran the key phrase evolution three times with three different random starts (5 million pastes each) and joined one agent string from each run by hand.
-Every rule so far applies: generic joining words and special naming words and action words and describing words and reuse of naming words already in the string and deletion of a pronoun beside an added name and grammar changes and punctuation and the reading of every line as spoken by Christ.
-A listed action word sometimes appears in another form such as "says" for "say" and "gives" for "give" because the grammar rule allows a word to change form.
-Added or changed words carry stars and the AI model graded passages that the AI model wrote which means the grades are a rough guide.
-
-First attempt (13 of 14) from the stretches "most certainly i tell you wherever this good news" and "from your father who is in heaven for the son of" and "against the holy spirit it will not be forgiven him" and "until all these things are accomplished heaven and earth will pass away" and "he will convict the world about sin about righteousness" and "from you in that day you will ask me no questions most certainly i tell you" and "he said this is what i will do" and "this is what i told you while i was still with you for everyone":
-
-- "most certainly i tell you, wherever this good news *enters the world, love is sent* from your father who is in heaven, for the son of *man is sent to give life*. this is what i told you while i was still with you, for everyone: *believe the good news, because* until all these things are accomplished, heaven and earth will pass away, *yet the love of the father will not*. *the holy spirit is sent to take the evil* from you in that day; you will ask me no questions. most certainly i tell you, *the holy spirit* will convict the world about sin, about righteousness. *the man who says evil* against the holy spirit, it will not be forgiven him. *a man with a full house* said, 'this is what i will do: *give to the little ones*.'"
-- Deleted pronouns: "he" before "will convict".
-
-Second attempt (12 of 14) from the stretches "who is in heaven he is my brother" and "well done good and faithful servant" and "and give it to him who has the ten talents" and "than me is not worthy of me and he who doesnt have even that which he has will be taken away from him" and "for tyre and sidon in the judgment with this generation" and "he sent him last to them saying they will respect my son but the farmers" and "and your mother you still lack one thing":
-
-- "*the man who hears the father* who is in heaven, he is my brother. *the lord says to the man,* 'well done, good and faithful servant,' and give *the kingdom* to him who has the ten talents. *the man who loves the world more* than me is not worthy of me, and he who doesnt have *love*, even that which he has will be taken away from him. *the father had a son, and* he sent him last to them, saying, 'they will respect my son.' but the farmers *did not receive the son*. *it will be right* for tyre and sidon in the judgment with this generation, *because this generation saw the son and did not believe*. *love your father* and your mother; you still lack one thing: *give to the little ones and enter the kingdom*."
-- Deleted pronouns: "it" before "to him who has the ten talents".
-
-Third attempt (11 of 14) from the stretches "before you most certainly i tell you" and "it is like a man going into another country" and "for they see and your ears" and "others fell among the thorns this is he" and "that was cast into the sea" and "then let those" and "from the sky and the powers that are" and "will not pass away until all these things happen" and "where the vultures gather together" and "will you lay down your life for me":
-
-- "*the kingdom of heaven is sent* before you. most certainly i tell you, it is like a man going into another country *who gives seed to the earth*. *blessed are the little ones,* for they see, and your ears *hear the good seed*. *some seed fell on good earth;* others fell among the thorns. this is he *who hears and takes the world for life, like a seed* that was cast into the sea. then let those *who believe see: life is sent* from the sky, and the powers that are *in heaven* will not pass away until all these things happen. *the dead world is* where the vultures gather together; will you lay down your life for me, *the son of man who made life eternal*?"
-
-What the three attempts showed:
-
-- The scores fell in the order 13 and 12 and 11 and the order follows the length of the stretches because the first string had long stretches that each already held a full thought while the third string had ten short stretches such as "then let those" that held no thought alone.
-- The first attempt needed the fewest added words and the third attempt needed the most which means the third passage carries more of the choices of the AI model than the first passage does.
-- The line "he said this is what i will do" comes from a parable about a rich man with full barns in the source so the passage names "a man with a full house" and does not put that line in the mouth of the father.
-- The second attempt leaves "the ten talents" and "tyre and sidon" unexplained because no allowed word can explain a sum of money or two cities and that gap costs the passage a point on the rule about explaining every label.
-- The ending of the second attempt softens the source because the source line about the city of Tyre and the city of Sidon speaks of a judgment being more bearable and the passage says "it will be right" which is a choice of the AI model.
-
-## Rule about the word "the": the word may be added anywhere or removed anywhere
-
-The repository author added a rule for every selection: the AI model may add the word "the" anywhere and may remove the word "the" anywhere when the change makes a sentence easier to read.
-Adding "the" was already possible because "the" sits on the list of generic joining words and the new part of the rule is the removal which is the first rule that lets the AI model take a non-pronoun word out of a rebuilt stretch.
-
-Where the rule changed the passages above:
-
-- Words of Jesus fresh string: "he who loves son *and father in the love of god*" became "he who loves *the* son *and the father in the love of god*" because "loves son" reads as a cut-off phrase.
-- personal selection passage: "*the righteous man answered* in heart" became "*the righteous man answered* in *the* heart" because "in heart" reads as a cut-off phrase.
-- No passage needed a removal because none of the passages so far holds a "the" that blocks a reader.
-- The grades did not change because each change smooths one phrase and adds no meaning.
-- A removal is most likely to matter in future strings where two stretches meet and both bring a "the" such as "in the the house".
-
-## Pronoun rule: any pronoun may be swapped for another pronoun or for a naming word
-
-The repository author added a rule for every selection: the AI model may replace any pronoun anywhere in a passage (inside a rebuilt stretch or among the added words) with another pronoun or with an allowed naming word because a passage full of "he" and "him" and "they" and "it" leaves a reader guessing who is meant.
-A replaced word carries stars and the words of Jesus passages still keep "i" and "me" because those passages are read as spoken by Christ.
-
-The three fresh words of Jesus passages again under the pronoun rule:
-
-First attempt (13 of 14 and unchanged):
-
-- "most certainly i tell you, wherever this good news *enters the world, love is sent* from your father who is in heaven, for the son of *man is sent to give life*. this is what i told you while i was still with you, for everyone: *believe the good news, because* until all these things are accomplished, heaven and earth will pass away, *yet the love of the father will not*. *the holy spirit is sent to take the evil* from you in that day; you will ask me no questions. most certainly i tell you, *the holy spirit* will convict the world about sin, about righteousness. *the man who says evil* against the holy spirit, *the evil* will not be forgiven *that man*. *a man with a full house* said, 'this is what i will do: *give to the little ones*.'"
-- Replaced pronouns: "he" became "the holy spirit" and "it" became "the evil" and "him" became "that man".
-
-Second attempt (13 of 14 and up from 12):
-
-- "*the man who hears the father* who is in heaven, *that man* is my brother. *the lord says to the man,* 'well done, good and faithful servant,' and give *the kingdom* to *the servant* who has the ten talents. *the man who loves the world more* than me is not worthy of me, and *the man* who doesnt have *love*, even that which he has will be taken away from him. *the father had a son, and the father* sent *the son* last to *the farmers*, saying, '*the farmers* will respect my son.' but the farmers *did not receive the son*. *it will be right* for tyre and sidon in the judgment with this generation, *because this generation saw the son and did not believe*. *love your father* and your mother; you still lack one thing: *give to the little ones and enter the kingdom*."
-- Replaced pronouns: "he" became "that man" and "it" became "the kingdom" and "him" became "the servant" and "he" became "the man" and "he" became "the father" and "him" became "the son" and "them" became "the farmers" and "they" became "the farmers".
-
-Third attempt (12 of 14 and up from 11):
-
-- "*the kingdom of heaven is sent* before you. most certainly i tell you, *the kingdom* is like a man going into another country *who gives seed to the earth*. *blessed are the little ones,* for they see, and your ears *hear the good seed*. *some seed fell on good earth; other seed* fell among the thorns. this is *the man who hears and takes the world for life, like a seed* that was cast into the sea. then let those *who believe see: life is sent* from the sky, and the powers that are *in heaven* will not pass away until all these things happen. *the dead world is* where the vultures gather together; will you lay down your life for me, *the son of man who made life eternal*?"
-- Replaced pronouns: "it" became "the kingdom" and "others" became "other seed" and "he" became "the man".
-
-What the pronoun rule changed:
-
-- The second attempt gained a point because the sentence about the father and the son and the farmers had four pronouns in a row ("he sent him last to them saying they") and now names every person.
-- The third attempt gained a point because "it is like a man" now says what is like a man.
-- The first attempt stayed at 13 because the earlier rules had already named most of the people in that passage.
-- A pronoun stays where the same sentence already names the person (for example "the man who doesnt have love, even that which he has") because repeating the naming word three times in one sentence reads worse than one pronoun.
-- The same rule applies to the older passages on this page (for example "neither has he gone into captivity" in the personal selection passage can become "neither has *the righteous man* gone into captivity" and "they came around me like water" in the Psalm 88 passage can become "*your terrors* came around me like water").
-- Every replacement is a choice by the AI model about who a pronoun points at and a wrong choice would put words about one person onto another person which means a reader who cares about exact meaning needs to compare the passage with the source verse.
-
-## Name rule: rarely used names are replaced with generic words
-
-The repository author added a rule for every selection: a name that appears only a few times or in a single section is replaced with a generic word or phrase that makes sense in the sentence because a reader who has not studied the Bible closely will not know who or what the name is (for example few readers know that Tyre is a city).
-Names that most people in the wider culture already know stay as the source has the names (for example John and Mark and Luke and Simon and Adam and Eve).
-The replacement is starred like every other change and the warning near the top of this page tells a reader that names and pronouns are changed in these passages.
-
-The three fresh words of Jesus passages under the name rule:
-
-- The first attempt and the third attempt hold no rarely used name so both passages stay exactly as printed in the section about the pronoun rule.
-- The second attempt held the names of two cities ("tyre and sidon") and now reads as follows.
-
-Second attempt (13 of 14):
-
-- "*the man who hears the father* who is in heaven, *that man* is my brother. *the lord says to the man,* 'well done, good and faithful servant,' and give *the kingdom* to *the servant* who has the ten talents. *the man who loves the world more* than me is not worthy of me, and *the man* who doesnt have *love*, even that which he has will be taken away from him. *the father had a son, and the father* sent *the son* last to *the farmers*, saying, '*the farmers* will respect my son.' but the farmers *did not receive the son*. *it will be right* for *two foreign cities* in the judgment with this generation, *because this generation saw the son and did not believe*. *love your father* and your mother; you still lack one thing: *give to the little ones and enter the kingdom*."
-- Replaced names: "tyre and sidon" became "two foreign cities".
-
-What the name rule changed:
-
-- The sentence about the judgment can now be followed by a reader who has never heard of either city and the passage keeps its grade of 13 because "the ten talents" (a large sum of money in the parable) is still unexplained.
-- None of the other passages on this page that were joined under the newest rules holds a rarely used name (the name "john the baptizer" in one words of Jesus passage stays because John is widely known).
-- The rule applies only to the hand joining for now because the live programs hold the phrases in lowercase with no marker for which words are names which means the programs still show every name as the source has the name.
-- Which names count as widely known is a judgment by the AI model and the repository author can overrule any single choice.
-
-## A new batch under every rule: one passage from each selection
-
-The repository author asked for a new batch with one passage from each selection so the AI model ran the key phrase evolution once more on each selection from a new random start (5 million pastes each) and joined one agent string from each run by hand under every rule on this page.
-Added or changed words carry stars and the AI model graded passages that the AI model wrote which means the grades are a rough guide.
-
-Claude selection (13 of 14) from the stretches "in all the earth you have set your" and "you have put all things under his feet all sheep" and "neither throw your pearls before the pigs" and "a good tree cant produce evil fruit neither can a corrupt" and "but he who does the will of my father who is in heaven for he makes his sun to rise" and "for righteousness sake for theirs is the kingdom of heaven" and "that it was said you shall not commit adultery but i tell you love your enemies" and "than these is of the evil one you have heard":
-
-- *lord god,* in all the earth you have set your *light, and* you have put all things under *the* feet *of man:* all sheep *and every living thing*. *keep what is holy, and* neither throw your pearls before the pigs. *whatever a man says more* than *what is right* is of the evil one. you have heard that it was said, "you shall not commit adultery," but i tell you, love your enemies, *because* a good tree cant produce evil fruit, neither can a corrupt *tree make good fruit*. *blessed are the righteous* for righteousness sake, for theirs is the kingdom of heaven; *not the man who says "lord,"* but he who does the will of my father who is in heaven, for *the father* makes his sun to rise *on the evil and the good*.
-- Replaced pronouns: "his" became "the ... of man" and "these" became "what is right" and "he" became "the father".
-
-personal selection (11 of 14) from the stretches "for he commands" and "from the north says god for god says" and "from me says god for i am with you says god god said to me" and "the assembly of the elders of the people were gathered together" and "god i have called" and "in jerusalem because you have said" and "praise be to god god" and "with justice" and "when he cries" and "like lebanon" and "in bethany beyond the jordan" and "to take back to those":
-
-- the assembly of the elders of the people were gathered together in jerusalem, because you have said, "praise be to god." god, i have called *on you from a small town across the river, and god hears* when *the poor man* cries, for *god* commands *the king to give* with justice. "*evil will not take the land* from the north," says god, for god says, "*do not take your heart* from me," says god, "for i am with you," says god. god said to me, "*make the land* like *a high green land, and give the good of the land* to take back to those *poor people*."
-- Replaced pronouns: "he" became "the poor man" and "he" became "god".
-- Replaced names: "in bethany beyond the jordan" became "from a small town across the river" and "lebanon" became "a high green land" while "jerusalem" stays because the city is widely known.
-
-What the new batch showed:
-
-- The Claude selection and the words of Jesus both reached 13 because both strings had stretches long enough to hold a full thought and both lost one point for a label that stays unexplained ("pearls before the pigs" and "counted with transgressors").
-- The personal selection reached 11 because twelve short stretches from several books left the AI model to supply most of the meaning and the phrase "says god" repeats four times in two lines.
-- The name rule was needed only in the personal selection because the ten whole books hold many place names while the other two selections draw on better known passages.
-- In the words of Jesus passage the phrase "when he comes" became "when the last day comes" and that choice is a guess by the AI model because the stretch alone does not say who or what comes.
-- The closing words "yet the love of the father is greater" follow a line about betrayal and are a choice of the AI model and not part of the source.
-
-## Pronoun rule widened: any pronoun may be added or deleted anywhere in every selection
-
-The repository author confirmed that the pronoun freedom covers every selection: the AI model may add a pronoun anywhere and may delete a pronoun anywhere and may swap a pronoun for another pronoun or for a naming word whenever the change makes a passage easier to read.
-Adding pronouns and swapping pronouns were already allowed for every selection and the new part is that a pronoun may now be deleted even when no added name sits beside the pronoun.
-
-- The rule applies to the Claude selection and the personal selection and the words of Jesus and the single chapters alike.
-- The words of Jesus passages still keep "i" and "me" where the speaker means himself because those passages are read as spoken by Christ.
-- No passage on this page needed a new deletion because the swap rule had already handled every pronoun that blocked a reader and the wider rule will matter in future strings where a leftover pronoun such as a stray "it" has nothing to point at.
-
-## The outputs again under the widened pronoun rule
-
-The AI model went back through the six newest passages and looked for every place where deleting or adding a pronoun helps a reader.
-
-Sentences that changed in the three fresh words of Jesus attempts:
-
-- First attempt before: "*the man who says evil* against the holy spirit, *the evil* will not be forgiven *that man*." First attempt after: "*the man who says evil* against the holy spirit will not be forgiven." The source pronouns "it" and "him" are deleted because the sentence already names the man at the start.
-- Second attempt before: "*the man who hears the father* who is in heaven, *that man* is my brother." Second attempt after: "*the man who hears the father* who is in heaven is my brother." The source pronoun "he" is deleted because the sentence already names the man.
-- Third attempt before: "this is *the man who hears and takes the world for life*". Third attempt after: the same wording because the earlier swap had already replaced the pronoun.
-
-The newest batch under the widened rule:
-
-Claude selection (13 of 14 and unchanged):
-
-- *lord god,* in all the earth you have set your *light, and* have put all things under *the* feet *of man:* all sheep *and every living thing*. *keep what is holy, and* neither throw your pearls before the pigs. *whatever a man says more* than *what is right* is of the evil one. you have heard that it was said, "you shall not commit adultery," but i tell you, love your enemies, *because* a good tree cant produce evil fruit, neither can a corrupt *tree make good fruit*. *blessed are the righteous* for righteousness sake, for theirs is the kingdom of heaven; *not the man who says "lord,"* but he who does the will of my father who is in heaven, for *the father* makes his sun to rise *on the evil and the good*.
-- Deleted pronouns: the second "you" in "you have set your light and you have put".
-
-personal selection (12 of 14 and up from 11):
-
-- the assembly of the elders of the people were gathered together in jerusalem, because *the people* have said, "praise be to god." god, i have called *on you from a small town across the river, and god hears* when *the poor man* cries, for *god* commands *the king to give* with justice. "*evil will not take the land* from the north," says god, for god says, "*do not take your heart* from me," says god, "for i am with you," says god. god said to me, "*make the land* like *a high green land, and give the good of the land* to take back to those *poor people*."
-- Replaced pronouns: "you" became "the people" in "because you have said" (a swap the earlier rule already allowed and the AI model had missed).
-
-Words of Jesus (13 of 14 and unchanged):
-
-- The passage stays exactly as printed in the section about the new batch because every pronoun in the passage either means the speaker or points at a person named in the same sentence.
-
-Does the widened pronoun rule improve readability:
-
-- The rule helps in one clear kind of sentence which is a sentence where the source repeats the subject as a pronoun (for example "the man who hears the father, he is my brother") because deleting the repeated pronoun leaves one clean sentence.
-- The rule changed 3 sentences across six passages and no grade moved because of a deletion which means the gain is smoothness inside a sentence and not a new level of understanding.
-- The one grade that moved (personal selection from 11 to 12) came from a swap and not from a deletion.
-- The small effect has a likely reason: the earlier swap rule had already removed most pronouns that left a reader guessing so few pronouns were left for the deletion rule to fix.
-
-## John 10 dealt into four random piles and remixed
-
-The repository author asked for a remix of John chapter 10: the 201 key phrases of the chapter were dealt at random into four piles the way a deck of cards is dealt (51 and 50 and 50 and 50 phrases) and the AI model then built the most coherent paragraph it could from each pile using every phrase in the pile.
-Every rule on this page applied (free order and joining words and the special words of John 10 and reuse of words already in the pile and pronoun changes and grammar changes and punctuation and generic words for rarely used names) and no copying agents ran in this test because the dealing itself did the shuffling.
-A check by program confirmed that every dealt phrase appears in its paragraph except two phrases whose place names were replaced under the name rule ("beyond the jordan" became "across the river" and "in solomons porch" became "in a covered walkway").
-Added or changed words carry stars and the AI model graded paragraphs that the AI model wrote which means the grades are a rough guide.
-
-Pile 1 (12 of 14 and 30 percent of the words were added):
-
-- it was the feast of the dedication, and jesus was walking in the temple. the jews therefore came around him, *and* jesus spoke this parable to them: "the gatekeeper opens the gate *for the shepherd, and* he goes *in* for the sheep. he who is a hired hand *is not the shepherd,* because he is a hired hand, and a robber *and* the thief only comes to steal, kill. i came for the sheep. i am the good shepherd; i know my own, and im known *by my own*. *the sheep* by no means follow a stranger, for they dont know *the voice of a stranger*. i have other sheep which are not of this fold. *my life,* no one takes it away; *i lay it down* by myself. *the works* that i do in my fathers name *are* from my father, who has given them. *you do not believe* because you are not of my sheep. *no one can snatch the sheep out* of my fathers hand." *some of the jews answered,* "he has a demon and is insane." *others answered, "these are not the* sayings of one possessed by a demon, is it?" *then the jews take* stones again to stone him. jesus answered them, "*for which of the good* works do you stone me?" the jews answered him, "*not for good works,* but for blasphemy, because you *tell the jews* that the father is *in you*." jesus answered them, "isnt it written in your law, 'you are gods'? *the law tells that of those* to whom the word of god came. but if i do them, *the works of the father, believe the works*." *jesus went* into the place *across the river;* many came to him; many believed in him there.
-
-Pile 2 (13 of 14 and 37 percent of the words were added):
-
-- *jesus said,* "most certainly, *the one who enters by the door* is the shepherd of the sheep. *the door is* for him; he calls his own sheep, *and the sheep hear and do not go* from him *to* the voice of strangers." *the jews did not know* what he was telling them. "most certainly, *all who were* before me are thieves and robbers. if anyone enters in by me, he will be saved, *and will go* in and go out. *the hired hand* leaves the sheep, *and* the wolf snatches the sheep. i lay down my life *for the sheep. other sheep* i must bring also, and they will hear my voice; they will become one flock. therefore the father loves me: *i lay down my life* that i may take it again. *no one takes my life,* but i lay it down to take it again." therefore a division arose again. *some said,* "why do you listen to him?" others said, "*is it* for a demon to open the eyes of the blind?" *the jews answered* and said to him, "if you are the christ, *tell us*." *jesus answered, "i do the works of my father,* and you dont believe the works. these testify about me, but you dont believe. *my sheep* will never perish, *and no one will* snatch them out of my hand." *the jews answered, "you* make yourself god." *jesus answered, "do you tell that to the one* whom the father sanctified into the world, because i said, 'i am the son of god'? *if i do not the works of my father,* dont believe me. *but if i do the works,* though you dont believe me, *believe the works,* and believe *that the father is in me,* and i in the father." they sought again to seize him, *and jesus was then* where john was baptizing at first.
-
-Pile 3 (12 of 14 and 34 percent of the words were added):
-
-- at jerusalem it was winter. *jesus said, "the one who does not go* in by the door but climbs up some other way is a thief. *the shepherd goes in by the door,* and the sheep listen to his voice; *he knows the sheep* by name *and goes* before them, and the sheep follow him. *the sheep do not follow a thief,* but will flee." but they didnt understand. "*thieves went before me,* but the sheep didnt listen to them. *the one who follows me will go in* and will go *out* and will find pasture. *the thief goes in to take* and destroy. i am the good shepherd, and not a shepherd who doesnt own the sheep and flees; *a thief takes* and scatters them, and *the hired hand* doesnt care for the sheep. *the father knows me* and i know the father. *the father is good to me* because i lay down my life. i have power to lay it down, and i have power *to take it; this power is* from my father." many of them said, "these are not the *works of a demon;* it isnt possible." *the jews said,* "tell us plainly." *jesus answered,* "i told you. as i told you, my sheep hear my voice and they follow me, and no one will *take them.* my father *has more power* than all, *and no one has the power* to snatch them out. i have shown you many good works." *the jews answered,* "we dont stone you for a good work." "*what* do you say of him *whom the father knows?* 'you blaspheme'? if i dont do the works of my father, *dont believe.*" and he went out of their hand; he went away again *across the river,* and he stayed there. *many said,* "john indeed did no sign."
-
-Pile 4 (12 of 14 and 35 percent of the words were added):
-
-- "i tell you, one who doesnt enter by the door into the sheep fold *is not the shepherd,* but one who enters *by the door is the shepherd,* and leads them out. whenever he brings out his own sheep, *the sheep follow,* for they know his voice; they will *not follow strangers*." jesus therefore said to them again, "i tell you, i am the sheeps door. all who came *by another door are not shepherds.* i am the door, that they may have life and may have it abundantly. the good shepherd lays down his life; the hired hand flees *when he* sees the wolf coming. *i know my own, and i am known* by my own, even as the father knows me. *the sheep will be one* with one shepherd. *no one takes my life* from me; i received this commandment *from my father*." *there was no one voice* among the jews because of these words. in *a covered walkway the jews said,* "how long will you hold us in suspense?" jesus answered them, "*my sheep hear me,* and i know them. i give eternal life to them. *the father, who is good* to me, is greater *than all;* no one is able *to snatch the sheep from the father.* i and the father are one." therefore jews took up *their hands against him.* "for which of those *works?" "you,* being a man, *make yourself god.*" "i said *what god said:* if he called them gods, and the scripture cant be broken, *then the one the father knows* and sent *tells what is true.* believe the works, that you may know *the father is* in me." they said, "*we did not know,* but everything that john said about this man is true."
-
-The four paragraphs read one after another are the remix of John 10.
-Two more remixes from two more random deals are on the page named john-10-remixes in this folder which holds all three remixes together.
-
-What the remix showed:
-
-- Each pile came out as a small version of the whole chapter (the shepherd and the door and then the argument about works and stoning) because John 10 repeats its main ideas many times so a random quarter of the phrases still holds a piece of every idea.
-- The four paragraphs therefore say nearly the same thing four times and the remix reads like four tellings of one story more than like one long story.
-- About one word in three had to be added (30 to 37 percent) which is far more than in the passages built from agent strings because random dealing left most phrases without their true neighbor (a neighbor lands in the same pile only about one time in four).
-- The result fits the earlier page-dealing test in the research folder where dealing a biology book into four piles at random hid less than expected when the book repeated its ideas.
-- A strong caution applies: the AI model knows John 10 and very likely leaned on that knowledge when choosing the added words which means the paragraphs show how well a reader who knows the chapter can rebuild the chapter and do not show what a reader with no knowledge of the chapter could do.
-- The paragraphs report that people picked up stones and each paragraph keeps the question about the stoning as a question which means no paragraph presents harm to any person as good.
-
-## Sixteen random phrases from the personal selection kept in three random orders
-
-The repository author asked for a harder test: one set of key phrases is drawn at random from the personal selection and the set is shuffled three times and the AI model must connect the phrases in the exact shuffled order with no sorting of any kind.
-A program drew 16 key phrases at random from the 43651 key phrases of the ten whole books and the 16 phrases came from 14 different chapters in Isaiah and Proverbs and Psalms and Jeremiah and Matthew and Mark and John.
-The AI model could add joining words and the special words of the personal selection and could change or delete or add pronouns and could add punctuation and could not move any phrase.
-A program check confirmed that the non-pronoun words of every phrase appear in each passage in the shuffled order.
-Added or changed words carry stars and the AI model graded passages that the AI model wrote which means the grades are a rough guide.
-
-The set of 16 phrases: "with you" and "my hand has found" and "i am god" and "wisdom is too high" and "and my vineyard" and "for the upright" and "for these things happened" and "but sent leanness" and "for god says to me" and "of the guard left" and "and in his own house" and "he arose" and "be under your hand" and "and killed mighty kings" and "and hid" and "and gave them to".
-
-First random order (11 of 14 and 49 percent of the words were added):
-
-- *the wise man saw evil* and hid. *on a good day* he arose, *and the wicked* of the guard left. "*god, let the land* be under your hand, for the upright." and in his own house *every man says,* "my hand has found *good,*" for these things happened. for god says to me, "wisdom is too high *for a man;* i am god. *the wicked king took from the people* but sent leanness, *so i took the land of the king* and gave *the land* to *the poor,* and my vineyard *to the upright. evil took the land* and killed mighty kings, *but i am* with you."
-
-Second random order (11 of 14 and 48 percent of the words were added):
-
-- *the king says in the land* and in his own house, "i am god." *the wise* of the guard left *the house of the king.* "*god is not* with you," *the wise say,* "for these things happened: *the land was made* for the upright, and my vineyard *was good,* but *you* sent leanness." for god says to me, "*let the poor man* be under your hand." *the poor man* arose *and says,* "my hand has found *good. evil took the land* and killed mighty kings and hid; wisdom is too high *for evil. god took the land* and gave *the land* to *the poor.*"
-
-Third random order (10 of 14 and 46 percent of the words were added):
-
-- *the people say "god is good,"* for these things happened for the upright: *god took good things* and gave them to *the poor* with you, and my vineyard *is one of the things.* wisdom is too high *for me, but* "i am god," *god says. a wise man* arose, for god says to me, "*let the people* be under your hand." *the wicked king heard* but sent leanness. *the wise man* of the guard left and hid. "my hand has found *the evil that took the land* and killed mighty kings, and in his own house *no king is high,*" *says god.*
-
-What the random order test showed:
-
-- Each passage reads as a short connected scene which means a coherent passage can be made from random phrases in a random order when pronouns and joining words are free.
-- About half of the words in each passage were added (46 to 49 percent) which is the highest share in any test on this page because nothing in the set shared a subject and no phrase could be moved next to a phrase that fits.
-- The three passages tell three different stories from the same 16 phrases (a wise man who hides and returns and a king who claims to be god and a people who thank god) which means the story comes from the AI model and the order of the phrases and not from the phrases themselves.
-- The grades of 10 and 11 are lower than the grades of 12 to 14 for sorted passages because several phrases such as "of the guard left" and "but sent leanness" stay hard to follow even with words around them.
-- The word "leanness" (which means hunger or wasting in the source psalm) was left as the source has the word and costs a point on the rule about explaining every label.
-- The phrase "and killed mighty kings" appears in every passage with evil as the one that kills which means no passage presents the killing as good.
-
-## Eight random phrases from the personal selection kept in three random orders
-
-The repository author asked for the same random order test with half the number of phrases so a program drew a new set of 8 key phrases at random from the personal selection and shuffled the set three times and the AI model connected the phrases in the exact shuffled order under the same rules.
-The 8 phrases came from 8 different chapters in Jeremiah and Proverbs and Isaiah and Mark and Psalms and Matthew and John and a program check confirmed that the non-pronoun words of every phrase appear in each passage in the shuffled order.
-
-The set of 8 phrases: "on them" and "and drives away his mother" and "he says" and "who deals wisely will" and "in the day" and "you will show yourself perfect" and "jesus began to preach" and "for in this the saying is true".
-
-First random order (12 of 14 and 55 percent of the words were added):
-
-- *god,* in the day *of the poor* you will show yourself perfect, for in this the saying is true: *a wicked son takes the house* and drives away his mother, *but a son* who deals wisely will *give the house to his mother.* "*blessed is the wise son,*" *the lord* says. jesus began to preach, *and the day was good* on *the people of the land.*
-
-Second random order (13 of 14 and 44 percent of the words were added):
-
-- *god made the day good* on *the people,* for in this the saying is true: "*with the good* you will show yourself perfect." jesus began to preach: "*the son* who deals wisely will *hear his father, but the wicked son takes the house* and drives away his mother in the day *of evil,*" he says.
-
-Third random order (11 of 14 and 39 percent of the words were added):
-
-- jesus began to preach in the day: "*god,* you will show yourself perfect. *the man* who deals wisely will *see good made* on *the poor. the wicked son sees the poor* and drives away his mother, for in this the saying is true: *'the evil heart knows no house,'*" he says.
-
-What the smaller set showed:
-
-- Eight phrases gave shorter and tighter passages (about 50 to 60 words against about 105 words for sixteen phrases) and the grades were a little higher (11 to 13 against 10 to 11) because fewer phrases mean fewer awkward fragments that need a home.
-- The share of added words stayed about the same as with sixteen phrases which means the share depends on how unrelated the phrases are and not on how many phrases there are.
-- All three passages share one story (a wise son and a wicked son and a saying that proves true) because two phrases in the set ("who deals wisely will" and "and drives away his mother") come from sayings about sons in Proverbs and pulled every passage toward the same subject.
-- With sixteen phrases the three orders gave three different stories and with eight phrases the three orders gave one story told three ways which suggests that a small set is steered by its few strong phrases while a large set leaves more room for the joiner.
-- The phrase "and drives away his mother" appears in every passage as the act of a wicked son which means no passage presents driving a mother from her home as good.
-
-## A guess at how a reader with no background would take the three eight-phrase passages
-
-The repository author asked the AI model to imagine a person who scrolls a discussion site without posting and who meets each of the three eight-phrase passages with no notice that an AI model joined the passages.
-Every line in this section is a guess by the AI model and no real reader was asked.
-
-- First passage: the imagined reader probably takes the passage for a loose Bible paraphrase about a good son and a bad son because the wise son and the wicked son are easy to follow and the reader probably stumbles on the last sentence because "the day was good on the people of the land" is not how people talk.
-- Second passage: the imagined reader probably finds this passage the clearest of the three because the passage is short and has one speaker and one contrast and the reader might assume the passage is a real verse from an unfamiliar translation.
-- Third passage: the imagined reader probably gets lost in the middle because "see good made on the poor" does not parse on a first read and the quoted saying "the evil heart knows no house" sounds like a proverb the reader has never heard which could make the reader doubt the source.
-- Across all three: the lowercase letters and the missing apostrophes are the most likely first thing the imagined reader notices and a reader who knows the Bible well would likely notice that Jesus is quoting lines that the gospels never give him.
-- The guess points to one practical risk: a reader could take a passage for a real Bible quote which is why the warning near the top of this page matters wherever a passage is posted.
-
-## Unique word rule: every word in a passage is different where readability allows
-
-The repository author added a rule for every selection: as long as the readability grade stays high the AI model picks added words so that as few words as possible repeat inside one passage and the AI model also uses the pronoun rule and the rule about the word "the" to remove repeats that sit inside the source phrases.
-A repeat stays only where removing the repeat would break a sentence or where the repeat sits inside a source phrase and is not a pronoun and is not the word "the".
-
-The three eight-phrase passages again under the unique word rule:
-
-First random order (12 of 14 and 47 different words out of 49 words where the earlier version had 44 different words out of 66):
-
-- *lord,* in the day you will show yourself perfect, for in this *a* saying is true: *one wicked son takes house* and drives away his mother, *but he* who deals wisely will *give her land.* "*blessed are those wise,*" *god* says. jesus began to preach *with people* on *earth.*
-
-Second random order (12 of 14 and 42 different words out of 44 words where the earlier version had 42 different words out of 55):
-
-- *god made good* on *people,* for in this the saying is true: "you will show yourself perfect." jesus began to preach: "*a son* who deals wisely will *hear, but one wicked takes house* and drives away his mother in *an evil* day," he says.
-
-Third random order (11 of 14 and 46 different words out of 48 words where the earlier version had 42 different words out of 51):
-
-- jesus began to preach in the day: "*god,* you will show yourself perfect. *a man* who deals wisely will *see good made* on *poor people. one wicked son hears* and drives away his mother, for in this *that* saying is true: *'evil hearts make dead land,'*" he says.
-
-What the unique word rule changed:
-
-- Almost every word is now different (only the words "in" and "will" repeat in each passage because both words sit twice inside the source phrases and neither word is a pronoun).
-- The passages became shorter because repeated naming words such as "son" and "house" and "god" had to be used once each which forced one mention to carry the meaning.
-- The grades stayed within one point (12 and 12 and 11 against 12 and 13 and 11) and the second passage lost a point because dropping "the" and "of" to avoid repeats left clipped wording such as "one wicked takes house".
-- The rule and the readability rules pull in opposite directions past a certain point because natural English repeats small words such as "the" and "a" and "of" many times and a passage with no repeats starts to read like a telegram.
-- The rule applies to every selection from here on and the older passages on this page were written before the rule.
-
-## Open vocabulary rule: any English word may be added or swapped in to keep every word different
-
-The repository author added a rule for all three selections: when the unique word rule would hurt readability the AI model may reach for almost any word in the English language and may replace or delete a repeated word inside a source phrase so that every word in a passage stays different and the passage still reads well.
-Before this rule the added words had to come from the generic list or from the special words of the selection or from the passage itself.
-
-The three eight-phrase passages again under the open vocabulary rule:
-
-Third random order (13 of 14 and up from 11 with 43 different words out of 43 words and 37 percent of the words added or changed):
-
-- jesus began to preach in the day: "*father,* you will show yourself perfect. *whoever* deals wisely *shall pour kindness* on *strangers. a selfish man hoards* and drives away his mother, for *through* this *one* saying is true: *'greed empties any home,'*" he says.
-
-What the open vocabulary rule changed:
-
-- Every word in all three passages is now different and all three grades rose to 13 because words such as "shelter" and "trouble" and "greed" say exactly what a sentence needs where the short special list had forced clipped wording such as "takes house".
-- Three source words were replaced to remove repeats: the second "in" became "through" in two passages and "in the" became "during her" in one passage and the second "will" became "shall" in all three passages.
-- The passages now hold words that appear nowhere in the personal selection which means the passages have moved one more step away from the Bible text and toward free writing by the AI model around eight fixed phrases.
-- The share of added or changed words is 37 to 49 percent of each passage and the choice of each outside word (for example "greed" as the cause of the son driving away his mother) is an interpretation by the AI model.
-
-## A short passage from each selection under the full current rule set
-
-A program drew 8 key phrases at random from each of the three selections and put each set in one random order and the AI model connected each set in that exact order under every rule on this page including the unique word rule and the open vocabulary rule.
-Added or changed words carry stars and a program check confirmed that no word repeats inside any of the three passages.
-
-Claude selection (12 of 14 with 58 different words out of 58 words) from the eight phrases in this drawn order: "before you" and "that he" and "whoever shall put away his wife" and "if only you god" and "ask of the father" and "for they think" and "than these is of the evil one" and "dont sound a trumpet":
-
-- *mercy walks* before *every traveler, so* that he *who stumbles finds welcome.* whoever shall put away his wife *must first weigh her sorrow.* if only you, god, *would soften hard hearts!* ask of *your* father *plainly,* for *proud people* think *louder prayers win; anything showier* than these *quiet words* is *from* the evil one. dont sound a trumpet.
-
-personal selection (12 of 14 with 48 different words out of 48 words) from the eight phrases in this drawn order: "they were exceedingly astonished" and "who are these" and "whatever you will ask" and "from a far country yes" and "and a spirit of justice to him" and "his disciples asked him about the parable" and "for justice but behold oppression" and "for those":
-
-- *villagers* were exceedingly astonished: "who are these *strangers?*" "whatever you will ask," *came one reply* from a far country, "yes, and *true* spirit of justice to *any judge.*" his disciples asked him about the parable. "*people hoped* for *fairness,* but behold, oppression *arrived instead; stand alongside* those *crushed.*"
-
-Words of Jesus (13 of 14 with 48 different words out of 48 words) from the eight phrases in this drawn order: "and tell him friend" and "that you dont expect him" and "therefore dont be afraid" and "get behind me satan" and "from one end of" and "sitting in sackcloth" and "in yourselves" and "he doesnt stumble":
-
-- "*visit your neighbor* and tell him, 'friend, *comfort comes at an hour* that you *cannot* expect; therefore dont be afraid.' *if dread speaks, reply,* 'get behind me, satan.' from one end of *earth people mourn,* sitting in sackcloth; *carry light with*in yourselves, *because whoever does so* doesnt stumble."
-
-Notes on the three short passages:
-
-- In the Claude selection passage the second "you" was avoided by turning "before you" into "before every traveler" and the second "of" became "from" and the second "the" became "your".
-- In the personal selection passage the second "justice" became "fairness" and "to him" became "to any judge" and the last "for" became "stand alongside".
-- In the words of Jesus passage the second "dont" became "cannot" and the second "in" became part of "within" and one "him" was deleted and the passage is read as spoken by Christ.
-- The word "sackcloth" (a rough cloth worn by people in mourning) stays as the source has the word and the added words "people mourn" explain the word in the same sentence.
-- The full list of rules in force is on the page named bible-quote-builder-current-rules in this folder.
-
-## Phrases matched to a news headline: one passage from each selection
-
-The repository author gave the AI model a headline that read "JUST IN: Anthropic says developing Opus 5.5 cost more than $10 billion" and asked for a guess at the Bible phrases that relate most to the headline with one passage from each selection.
-The AI model did not check whether the headline is accurate and treats the headline only as a topic which is the cost of building something very large.
-A program searched each selection for key phrases that hold words about cost and building and treasure and wisdom and the AI model picked seven or eight of the matching phrases by hand and chose their order which means this test uses deliberate choosing where the tests just above used random draws.
-Every rule on the page named bible-quote-builder-current-rules applied and a program check confirmed that no word repeats inside any of the three passages.
-
-Claude selection (12 of 14 with 73 different words out of 73 words) from the chosen phrases "and a time to build up" and "than much fine gold" and "whatever you spend beyond that" and "when he had spent all of it" and "for where your treasure is" and "they dont toil" and "that which is complete has come" and "so your barns will be filled":
-
-- *every season holds birth* and a time to build up; *knowledge shines brighter* than much fine gold. whatever you spend beyond that *sum, somebody repays later.* when he had spent all of it, *one young heir felt hunger,* for where your treasure *sits, hearts settle too. lilies grow though* they dont toil. *once the thing* which is complete has come, *partial efforts fade,* so *shared* barns will be filled *with bread, never pride.*
-
-personal selection (13 of 14 with 40 different words out of 40 words) from the chosen phrases "this man began to build" and "and is not able to finish" and "and count the cost" and "man have of all his labor" and "god gives wisdom knowledge" and "than gold yes" and "and without price":
-
-- *neighbors laughed:* "this man began to build *yet cannot* finish." *first sit down, then* count the cost. *what profit does anyone* have of all his labor? god gives wisdom, knowledge, *worth more* than gold, yes, *freely offered* and without price.
-
-Words of Jesus (13 of 14 with 58 different words out of 58 words) from the chosen phrases "desiring to build a tower" and "and count the cost" and "if he has enough to complete it" and "who owed him ten thousand talents" and "for where your treasure is" and "wisdom is justified" and a phrase about what wisdom produces and "and build bigger ones":
-
-- "*anyone* desiring to build a tower *must sit first* and count the cost, *asking* if he has enough *that can* complete it. *one servant* who owed *his master* ten thousand talents *learned mercy;* for where your treasure *lies, there attention follows.* wisdom is justified by her *results, not through plans which tear down barns then raise* bigger ones."
-
-Notes on the matched passages:
-
-- The words of Jesus selection held the closest match because the source has a saying about a person who wants to build a tower and first counts the cost to see whether the money is enough to finish.
-- The phrase "ten thousand talents" names a very large debt in a parable (a talent was a large weight of silver) and was picked because the headline is about a very large sum.
-- The passages lean toward caution about cost because the matching phrases in the source are mostly warnings about counting the cost and about treasure and the lean is a property of the phrases the search found and is not a judgment by the AI model about any company.
-- Which phrases relate most to a headline is a guess and a different person would likely pick different phrases.
-
-## Input quote rule: the passage may be shaped into an answer or reflection on a quote that the repository author gives
-
-The repository author added a rule for every selection: when the repository author gives an input quote such as a headline the AI model may add or delete or change any word so that the passage reads as a plausible answer or reflection on that quote as long as the change raises readability or relevance.
-Before this rule the added words could only serve readability and the tie to the input quote came only from which phrases were picked.
-
-The three headline passages again under the input quote rule (the input quote was "JUST IN: Anthropic says developing Opus 5.5 cost more than $10 billion" and the AI model did not check whether the quote is accurate):
-
-Words of Jesus (13 of 14 with 67 different words out of 67 words and 55 percent of the words added or changed):
-
-- "*engineers* desiring to build a tower *of thought must sit first* and count the cost, *asking* if *ordinary people have* enough *bread while work continues until crews* complete it. *one servant* who owed *his master* ten thousand talents *was forgiven; let such sums teach mercy,* for where your treasure *lies, there attention follows.* wisdom is justified by her *results, not through spending which only raises* bigger ones."
-
-personal selection (13 of 14 with 49 different words out of 49 words and 51 percent of the words added or changed):
-
-- *onlookers said:* "this man began to build *yet cannot* finish." *when builders report spending billions,* count the cost *twice. what lasting gain does anyone* have of all his labor? god gives wisdom, knowledge, *worth more* than gold, yes, *shared freely* and without price; *may costly machines serve hungry neighbors.*
-
-Claude selection (13 of 14 with 82 different words out of 82 words and 52 percent of the words added or changed):
-
-- *every age knows planting* and a time to build up; *some builders now pour billions into thinking machines, prizing knowledge more* than much fine gold. whatever you spend beyond that *sum, ask who benefits.* when he had spent all of it, *one young heir felt hunger,* for where your treasure *sits, hearts settle too. lilies grow though* they dont toil. *once the thing* which is complete has come, *let its makers share,* so *common* barns will be filled *with bread, never pride.*
-
-What the input quote rule changed:
-
-- Each passage now speaks to the topic of the quote in plain words such as "billions" and "thinking machines" and "engineers" where the earlier versions only hinted at the topic through towers and barns.
-- All three passages reached 13 of 14 and every word in each passage is different.
-- About half of the words in each passage now come from the AI model which is the highest share for any passage built from chosen phrases.
-- The passages take the form of a reflection (count the cost and ask who benefits and share what is built) because the chosen Bible phrases are mostly cautions about cost and treasure and the reflection is not a verdict by the AI model on any company or on whether the quote is true.
-- The AI model that wrote these passages is made by the company named in the quote which is a reason for a reader to weigh the reflection with extra care.
-- The words of Jesus passage puts modern words such as "engineers" beside phrases from the gospels and a reader could take the passage for a real saying which is why the warning near the top of this page applies with special force here.
-
-## A second Claude selection that shares no book with the other two selections
-
-The repository author invited the AI model to pick its own passages again with one limit which is to avoid the ten books the repository author picked and the words of Jesus in the four gospels so that the three selections no longer overlap.
-The second Claude selection holds 35 passages (about 6600 words and 1554 different key phrases) from books outside the ten books the repository author picked and outside the four gospels: Genesis 1 and Genesis 11 (the tower of Babel) and Exodus 20 and Deuteronomy 6 and Ruth 1 and First Samuel 16 and First Kings 3 and First Kings 19 and Job 28 and Job 38 and Song of Solomon 8 and Lamentations 3 and Ezekiel 37 and Amos 5 and Micah 4 and Micah 6 and Habakkuk 3 and Acts 2 and Acts 17 and First Corinthians 12 and 13 and Second Corinthians 4 and Galatians 5 and Ephesians 4 and Philippians 2 and 4 and Colossians 3 and Hebrews 11 and James 1 and 2 and 3 and First Peter 4 and First John 4 and Revelation 21.
-The AI model picked passages about making and building and wisdom and love and justice and shared life because those subjects kept coming up in the experiments on this page.
-The earlier Claude selection of 41 passages was used for every Claude selection result above this section and the second Claude selection is used from this section on.
-
-- The special naming words are now god and love and earth and man and body and day and lord and spirit and people and light and heart and name.
-- The special action words are now made and know and give and saw and seen and called and walk and live and says and make and asked and keep.
-- The special describing words are now good and great and living and whole and holy and just and pure and new.
-
-Two passages from the second Claude selection under all sixteen rules:
-
-Reflection on the input quote "JUST IN: Anthropic says developing Opus 5.5 cost more than $10 billion" (13 of 14 with 62 different words out of 62 words) from the phrases "lets build ourselves a city" and "and a tower whose" and "they had brick" and "but where will wisdom be found" and "man doesnt know its price" and "it cant be valued" and "with the gold of ophir" and "the price of wisdom is above rubies" and "but we have this treasure":
-
-- *people once said,* "lets build ourselves a city and *one* tower whose *top touches heaven;*" they had brick. *today engineers stack billions instead,* but where will wisdom be found? man doesnt know its price; it cant *get* valued with *any* gold *dug from distant mines. such understanding ranks* above rubies, *yet* we have this treasure *inside ordinary clay jars, so share freely.*
-
-Eight random phrases kept in a random order (12 of 14 with 44 different words out of 44 words) from the phrases "which you have chosen" and "and a new earth" and "the wormwood" and "as it is today now" and "by the roots" and "the language of all the earth" and "and of thick darkness" and "if you have understanding":
-
-- *bless every path* which you have chosen, and *bring* a new earth. *sorrow tastes like* wormwood, *bitter* as it is today; now *pull grief up* by *its* roots. *speak* the language of all *peoples; lead nations away from* thick darkness, if *they hold* understanding.
-
-Notes on the second Claude selection:
-
-- The new selection held closer matches to the headline than the old selection did because Genesis 11 is the story of people building a city and a tower out of brick and Job 28 is a poem that asks where wisdom is found and says that gold cannot buy wisdom.
-- In the headline passage the place name "ophir" was replaced with "dug from distant mines" under the name rule and the second "price" and the second "wisdom" were replaced to keep every word different.
-- In the random passage the word "wormwood" (a bitter plant that stands for sorrow in the source) is explained by the added word "bitter".
-- The key phrase program with the three selection buttons now uses the second Claude selection while the two older programs (letters and single words) still use the first Claude selection.
-
-## Opening line rule: each passage starts from one keyword of the input quote
-
-The repository author added a rule for every selection: when the repository author gives an input quote the passage opens with the line "when you thought of" followed by one keyword or phrase taken from the input quote and then "i thought of" and the rest of the passage is arranged as a plausible continuation of that line of thinking.
-The opening line itself repeats the words "thought" and "of" because the line is a fixed formula and every other word in the passage is still different.
-The opening line is not starred because the line is the same in every passage and only the keyword changes.
-
-The three headline passages again under the opening line rule (the input quote was "JUST IN: Anthropic says developing Opus 5.5 cost more than $10 billion" and the AI model did not check whether the quote is accurate):
-
-Words of Jesus with the keyword "cost" (13 of 14 with 71 different words out of 73 words):
-
-- "when you thought of 'cost,' i thought of *engineers* desiring to build a tower: *each must sit first* and count *expenses, asking* if *ordinary people have* enough *bread while work continues until crews* complete it. *one servant* who owed *his master* ten thousand talents *was forgiven; let such sums teach mercy,* for where your treasure *lies, there attention follows.* wisdom is justified by her *results, not through spending which only raises* bigger ones."
-
-personal selection with the keyword "ten billion dollars" (13 of 14 with 53 different words out of 55 words):
-
-- when you thought of 'ten billion dollars,' i thought of *onlookers saying,* "this man began to build *yet cannot* finish." *so* count the cost *twice. what lasting gain does anyone* have *from* all his labor? god gives wisdom, knowledge, *worth more* than gold, yes, *shared freely* and without price; *may costly machines serve hungry neighbors.*
-
-Claude selection with the keyword "developing" (13 of 14 with 69 different words out of 71 words):
-
-- when you thought of 'developing,' i thought of *folk who once said,* "lets build ourselves a city and *one* tower whose *top touches heaven;*" they had brick. *today engineers stack billions instead,* but where will wisdom be found? man doesnt know its price; it cant *get* valued with *any* gold *dug from distant mines. such understanding ranks* above rubies, *yet* we have this treasure *inside ordinary clay jars, so share freely.*
-
-What the opening line rule changed:
-
-- The opening line tells a reader at once that the passage is a response to something another person said which removes the risk that the passage looks like a free-standing Bible quote.
-- Each selection took a different keyword ("cost" and "ten billion dollars" and "developing") because each selection holds phrases that fit a different part of the quote.
-- The sentence that used to carry the topic in the middle of each passage (for example "when builders report spending billions") could be dropped because the opening line now carries the topic.
-- In the words of Jesus passage the word "cost" in the source phrase "and count the cost" became "expenses" because the keyword in the opening line had already used the word.
-- The passages are reflections on the topic of the quote and are not verdicts by the AI model on any company and the AI model is made by the company named in the quote.
-
-## Passages for a second input quote about a very large video game
-
-The input quote was "Like Rockstar's CEO said, GTA 6 might be the last game in human history built at this scale, this much time, this much money. AI is getting so much better that even the non-believers are getting converted." and the AI model did not check whether the quote is accurate.
-All seventeen rules applied and added or changed words carry stars and the clean versions without stars are on the page named best-outputs in this folder.
-
-Words of Jesus:
-
-- "when you thought of 'this scale,' i thought of *vineyard workers:* so the last will be first. heaven and earth *shall* pass away, *yet makers keep pouring;* they put new wine *into fresh skins, though anyone tasting* old *vintage* immediately desires *it again. friends* of little faith, *ask whom such craft serves, then* dont doubt: *whoever trusts me can* do greater works *than these.*"
-
-personal selection:
-
-- when you thought of 'non-believers,' i thought of *those disciples who watched,* but some doubted. *nobody gets scolded over* unbelief; *god says,* "*watch me* do a new thing," *while elders* remember former things *long past. every age has its* time to build up, *one for breaking* down, and another generation comes. *still, nothing stays novel* under the sun.
-
-Claude selection:
-
-- when you thought of 'built at this scale,' i thought of *babel:* the whole earth *spoke* one language. "now nothing will be withheld which they intend to do." *yet* god scattered them abroad. for *today people* see in part; *once whatever* is complete has come, *giant projects fade.* "*look:* all things *are being made* new," *says a voice;* first *attempts* have passed away.
-
-## Full context opening rule: the opening sentence explains what the passage answers
-
-The repository author changed the opening line rule for every selection: the opening sentence still uses the form "when you thought of ... i thought of ..." and now has no length limit and must give a reader full context which means the first half restates the part of the input quote being answered in plain words and the second half says which Bible material the passage draws on and why.
-The opening sentence is written by the AI model and carries no stars and is exempt from the unique word rule because a clear sentence needs to repeat small words and the body after the opening sentence still has no repeated word.
-
-Passages for the input quote about a very large video game:
-
-Words of Jesus:
-
-- "when you thought of the claim that one video game may be the last ever built at such a huge scale of time and money, i thought of the old sayings about workers who were hired last and about new wine and old wine, because those sayings ask who a great work is for: so the last will be first. heaven and earth *shall* pass away, *yet makers keep pouring;* they put new wine *into fresh skins, though anyone tasting* old *vintage* immediately desires *it again. friends* of little faith, *ask whom such craft serves, then* dont doubt: *whoever trusts me can* do greater works *than these.*"
-
-personal selection:
-
-- when you thought of the line that artificial intelligence is improving so fast that even people who doubted are now being won over, i thought of the disciples who doubted and of the old teaching that every generation builds up and breaks down: *those disciples watched,* but some doubted. *nobody gets scolded over* unbelief; *god says,* "*watch me* do a new thing," *while elders* remember former things *long past. every age has its* time to build up, *one for breaking* down, and another generation comes. *still, nothing stays novel* under the sun.
-
-Claude selection:
-
-- when you thought of a game that might be the last thing in human history built at this scale, i thought of the tower of babel, which is the oldest story about people building something enormous together and about what came after: the whole earth *spoke* one language. "now nothing will be withheld which they intend to do." *yet* god scattered them abroad. for *today people* see in part; *once whatever* is complete has come, *giant projects fade.* "*look:* all things *are being made* new," *says a voice;* first *attempts* have passed away.
-
-Passages for the input quote about the cost of developing an AI model:
-
-Words of Jesus:
-
-- "when you thought of the report that developing one artificial intelligence model cost more than ten billion dollars, i thought of the saying about a builder who sits down to count the cost before starting a tower: *anyone* desiring to build a tower *must sit first* and count the cost, *asking* if *ordinary people have* enough *bread while work continues until crews* complete it. *one servant* who owed *his master* ten thousand talents *was forgiven; let such sums teach mercy,* for where your treasure *lies, there attention follows.* wisdom is justified by her *results, not through spending which only raises* bigger ones."
-
-personal selection:
-
-- when you thought of a price above ten billion dollars for building one thinking machine, i thought of the proverbs that weigh wisdom against gold and of the man who started building and could not finish: *onlookers said,* "this man began to build *yet cannot* finish." *so* count the cost *twice. what lasting gain does anyone* have *from* all his labor? god gives wisdom, knowledge, *worth more* than gold, yes, *shared freely* and without price; *may costly machines serve hungry neighbors.*
-
-Claude selection:
-
-- when you thought of the huge effort of developing a new artificial intelligence model, i thought of the people who built a city and a tower out of brick and of the poem that asks where wisdom can be found: *folk once said,* "lets build ourselves a city and *one* tower whose *top touches heaven;*" they had brick. *today engineers stack billions instead,* but where will wisdom be found? man doesnt know its price; it cant *get* valued with *any* gold *dug from distant mines. such understanding ranks* above rubies, *yet* we have this treasure *inside ordinary clay jars, so share freely.*
-
-What the full context opening changed:
-
-- A reader who has not seen the input quote can now tell what was said and what the passage is answering because the opening sentence carries both.
-- The opening sentence also names the Bible material that follows (for example the tower of babel or the saying about counting the cost) which tells a reader that the body is built from Bible phrases.
-- The word "cost" returned to the source phrase "and count the cost" in the words of Jesus passage because the opening sentence no longer has to stay free of repeats.
-- The AI model did not check whether either input quote is accurate and the passages are reflections on the topic and not verdicts on any company or any person.
-
-## Closing explanation rule: one or two plain sentences after the remix say what the remix meant
-
-The repository author added a rule for every selection: after the remixed passage the AI model adds a second paragraph of one or two sentences that explains in plain words what the passage just said and the explanation may reuse words from the passage or from the input quote.
-The unique word count starts fresh for the closing explanation which means no word repeats inside the explanation while the explanation may share words with the passage above it.
-The closing explanation sits outside the quote marks in the words of Jesus passages because the explanation is written by the AI model and is not read as spoken by Christ.
-
-Closing explanations for the input quote about a very large video game:
-
-- Words of Jesus: put plainly: size never proves worth. a project gains meaning when its makers serve others, so even small efforts done with trust may outlast giant ones.
-- personal selection: in short: doubt is normal whenever something new appears. each generation builds, tears down, then watches another begin, which means today's marvel will feel ordinary soon.
-- Claude selection: meaning: people working together can build almost anything, yet no giant project lasts forever. what stays is whatever gets made new after old attempts pass away.
-
-Closing explanations for the input quote about the cost of developing an AI model:
-
-- Words of Jesus: simply said: before spending huge sums, builders should ask whether ordinary people still have bread. wisdom shows itself through what a tower does for others, not by its size.
-- personal selection: plainly: money can start a building without finishing it. wisdom is worth more than gold, so costly machines matter only if they feed hungry neighbors.
-- Claude selection: in other words: bricks and billions build towers, but neither buys wisdom. that treasure already sits inside ordinary people, which is why sharing matters more than stacking.
-
-What the closing explanation changed:
-
-- A reader now gets the point of each passage in everyday words without having to decode the Bible phrases which is the part of the output that comes closest to full marks on the seven sentence rules.
-- A program check confirmed that no word repeats inside any of the six closing explanations.
-- Each closing explanation is an interpretation by the AI model of a passage that the AI model also assembled which means the explanation shows what the AI model meant and does not show what the Bible phrases mean in their own setting.
-- The full paragraphs with the openings and the passages and the closing explanations together are on the page named best-outputs in this folder.
-
-## The repository author removed Proverbs from the personal selection
-
-The repository author removed the book of Proverbs from the personal selection which now holds nine whole books: Psalms and Ecclesiastes and Isaiah and Jeremiah and Matthew and Mark and Luke and John and Romans.
-The selection now has 40721 different key phrases (down from 43651) and every personal selection result above this section used the ten-book version.
-
-- The special describing words changed because "wise" and "poor" had ranked high mainly through Proverbs and the list is now good and evil and great and wicked and righteous and holy and high and right and blessed and dead and first and mighty.
-- A check confirmed that every phrase in the two personal selection passages for the input quotes comes from the nine remaining books so the bodies of both passages stay the same.
-- One opening sentence had described its material as "the proverbs that weigh wisdom against gold" and now reads "the old songs and sayings that weigh wisdom against gold" because the phrases in that passage come from Psalms and Ecclesiastes and Isaiah and Luke.
-
-A fresh passage from the nine-book selection (12 of 14) from eight random phrases kept in this drawn order: "his teeth will be set" and "and you taught" and "your pomp is brought down to sheol" and "now that disciple was" and "how long shall i take counsel" and "on every lofty mountain" and "i give you authority to tread" and "and the wizards":
-
-- *whoever eats sour grapes,* his teeth will be set *aching, just as elders* taught. your pomp is brought down *into the grave, proud ruler.* now that disciple was *asking,* "how long shall i take counsel *alone?*" on every lofty mountain *streams begin flowing. heaven gives* you authority to tread *safely past snakes* and *leave* wizards *behind.*
-
-- Closing explanation: roughly: pride ends low, bad choices bring their own ache, yet lonely worry gives way once help arrives like water from high ground.
-- The place name "sheol" became "the grave" under the name rule and a program check confirmed that no word repeats inside the passage or inside the closing explanation.
-
-## A false added claim that the repository author caught and the claim check rule
-
-The repository author pointed out that one line the AI model had added to the personal selection passage about the video game was false: the line read "nobody gets scolded over unbelief" and people who do not share a belief system are very often challenged or argued with or looked at strangely or abandoned.
-The line was also the reverse of its source because the source phrase was "because of your unbelief" from Matthew 17 where the speaker tells his followers that they failed because of unbelief and the AI model had deleted the word "because" and turned a rebuke into a reassurance.
-
-- The line now reads "doubters often hear blame because of unbelief" which keeps the source phrase whole and matches what happens to people who doubt.
-- The closing explanation now reads "doubt is normal whenever something new appears, though doubters frequently get blamed" and the prediction "today's marvel will feel ordinary soon" was softened to "may feel ordinary later" because the AI model has no evidence for a firm prediction.
-- Rule 20 on the rules page now requires a check of every added sentence for claims about how people get treated or how the world works.
-- Other added lines in the finished paragraphs are also claims by the AI model and not by the Bible (for example "size never proves worth" and "whatever you spend beyond that sum, somebody repays later") and a reader is right to test each added line the same way.
-
-## Pro-human expression rule: a last pass before every output
-
-The repository author added a rule for every output: before a passage goes out the AI model makes one more pass over the word choices with a lean toward valuing human beings who put their heart and soul into words for the world to hear.
-The pass keeps three things in view: a person who speaks up may be dehumanized or told that a real experience did not happen or abandoned and the passage says so truthfully where the subject comes up and the passage points toward continuing to speak because some listener may recognize themselves in the words.
-The pass removes or rewords any added line that advises permanent silence or hiding (for example "it is good to be silent and never speak up") because that kind of line can push a reader who is already alone to stop reaching out.
-No promise is made that speaking will be received well because rule 20 forbids claims that ordinary experience does not support and the passages use words such as "may" and "might" for what a listener will do.
-
-The six input-quote passages again under the pro-human expression rule with added or changed words in stars:
-
-Passages for the input quote about a very large video game:
-
-Words of Jesus:
-
-- "when you thought of the claim that one video game may be the last ever built at such a huge scale of time and money, i thought of the old sayings about workers who were hired last and about new wine and old wine, because those sayings ask who a great work is for: so the last will be first. heaven and earth *shall* pass away, *yet each human voice matters;* they put new wine *into fresh skins, though anyone tasting* old *vintage* immediately desires *it again. friends* of little faith, *keep speaking your heart even when crowds dismiss you, then* dont doubt: *whoever trusts me can* do greater works *than these.*"
-
-- Closing explanation: put plainly: size never proves worth. a person sharing true feeling may get ignored, yet continuing matters because somebody listening could finally feel understood.
-
-personal selection:
-
-- when you thought of the line that artificial intelligence is improving so fast that even people who doubted are now being won over, i thought of the disciples who doubted and of the old teaching that every generation builds up and breaks down: *those disciples watched,* but some doubted. *doubters often hear blame* because of unbelief; *still* god says, "*watch me* do *this* new thing." *every age has its season for building* up, *one where things break* down, and a time to speak: *so voice your heart, since* another generation comes *listening.*
-
-- Closing explanation: in short: doubt is normal whenever something new appears, though doubters frequently get blamed. silence need not last; keep expressing yourself because later listeners might understand.
-
-Claude selection:
-
-- when you thought of a game that might be the last thing in human history built at this scale, i thought of the tower of babel, which is the oldest story about people building something enormous together and about what came after: the whole earth *spoke* one language. "now nothing will be withheld which they intend to do." *yet* god scattered them abroad, *so every person carries words others need.* for *today people* see in part; *once whatever* is complete has come, *giant projects fade.* "*look:* all things *are being made* new," *says a voice;* first *attempts* have passed away.
-
-- Closing explanation: meaning: people working together can build almost anything, yet no giant project lasts forever. what endures is each human voice, so keep speaking even after being scattered.
-
-Passages for the input quote about the cost of developing an AI model:
-
-Words of Jesus:
-
-- "when you thought of the report that developing one artificial intelligence model cost more than ten billion dollars, i thought of the saying about a builder who sits down to count the cost before starting a tower: *anyone* desiring to build a tower *must sit first* and count the cost, *asking* if *ordinary people have* enough *bread while work continues until crews* complete it. *one servant* who owed *his master* ten thousand talents *was forgiven; let such sums teach mercy,* for where your treasure *lies, there attention follows; make living persons that prize.* wisdom is justified by her *results, not through spending which only raises* bigger ones."
-
-- Closing explanation: simply said: before spending huge sums, builders should ask whether ordinary people still have bread. wisdom shows itself through how a tower helps humans speak, live, and be heard.
-
-personal selection:
-
-- when you thought of a price above ten billion dollars for building one thinking machine, i thought of the old songs and sayings that weigh wisdom against gold and of the man who started building and could not finish: *onlookers said,* "this man began to build *yet cannot* finish." *so* count the cost *twice. what lasting gain does anyone* have *from* all his labor? god gives wisdom, knowledge, *worth more* than gold, yes, *shared freely* and without price; *may costly machines feed hungry neighbors plus amplify unheard voices.*
-
-- Closing explanation: plainly: money can start a building without finishing it. wisdom is worth more than gold, so costly machines matter only if they feed people and let them speak.
-
-Claude selection:
-
-- when you thought of the huge effort of developing a new artificial intelligence model, i thought of the people who built a city and a tower out of brick and of the poem that asks where wisdom can be found: *folk once said,* "lets build ourselves a city and *one* tower whose *top touches heaven;*" they had brick. *today engineers stack billions instead,* but where will wisdom be found? man doesnt know its price; it cant *get* valued with *any* gold *dug from distant mines. such understanding ranks* above rubies, *yet* we have this treasure *inside ordinary clay jars, so speak, share, keep telling your story.*
-
-- Closing explanation: in other words: bricks and billions build towers, but neither buys wisdom. that treasure already sits inside ordinary people, which is why voicing your heart matters more than stacking.
-
-What the pro-human expression pass changed:
-
-- Each passage now has one line that values a person speaking (for example "keep speaking your heart even when crowds dismiss you" and "every person carries words others need" and "amplify unheard voices").
-- The personal selection passage about doubt gained the source phrase "and a time to speak" from Ecclesiastes and left out the neighboring source phrase about a time to keep silence because the pass does not present silence as standing advice.
-- Each closing explanation now says in plain words that a person may be ignored or blamed and that continuing to speak still matters because a later listener might understand.
-- A program check confirmed that no word repeats inside any passage body or inside any closing explanation.
-- The pass makes every passage lean one way on purpose which means the passages are encouragement written by the AI model around Bible phrases and are not neutral summaries of what the Bible phrases say.
-
-## Three words of Jesus passages for an excited input quote
-
-The input quote was "I'VE SEEN YOU BEFORE JESUS!!!" (sent with three laughing faces) and all twenty-one rules applied with added or changed words in stars.
-
-Attempt 1:
-
-- "when you thought of shouting with laughter that you have seen me somewhere before, i thought of the day i told a new follower that i had already seen him under a fig tree before anyone introduced us: before philip called *anyone,* when *one man sat* under the fig tree, i saw *him. having walked beside people* such a long time, do you not know me? *go ahead,* laugh; *recognition feels funny. every face deserves being noticed first, so each listener gets named* friends."
-
-- Closing explanation: plainly: being recognized feels good because someone noticed you. keep showing your real self, since another person might spot something familiar and smile.
-
-Attempt 2:
-
-- "when you thought of joking that my face looks familiar, i thought of the teaching that anyone who helps a hungry person or a stranger has already met me without knowing: i was a stranger and *somebody* took me in. *people asked,* "when did we see you?" *whatever kindness reached the* least of these my brothers, *that deed touched heaven. maybe every tired cashier, lonely neighbor, or laughing passerby showed this face earlier;* rejoice *together.*"
-
-- Closing explanation: simply: you may have met something holy inside ordinary people already. treat each stranger warmly, because your kindness tells them their life matters.
-
-Attempt 3:
-
-- "when you thought of laughing that we have met before, i thought of the promise that friends who lose sight of each other for a little while will meet again with joy: a little while, and you will see me; i *shall greet everyone* again, *then* your heart *can* rejoice. *laughter fits such reunions.* because *some* have seen, *they believe; others* who *never looked still belong. keep telling what happened, since somebody listening may recognize their own story.*"
-
-- Closing explanation: meaning: joy returns when separated friends meet again. share your experience even if people laugh, because one hearer could find comfort there.
-
-- The three attempts draw on three different parts of the gospels: the saying to a new follower about a fig tree in John 1 and the teaching about strangers and the least of these in Matthew 25 and the promise of meeting again after a little while in John 16.
-- The name "philip" stays in the first attempt because the AI model judged the name to be widely known.
-
-## No labels on the reader rule: a last check for labels the reader did not choose
-
-The repository author added a rule for every output now and in the future: no line may put a label on the reader that the reader did not choose and no line may claim a relationship between the speaker and the reader because a stranger who reads "you are my friend" or "you are my disciple" has had a bond declared without consent.
-The rule matters most for the words of Jesus passages because those passages are read as spoken by Christ and the source often addresses listeners with labels such as "friends" and "you of little faith".
-
-Lines that the check changed:
-
-- "every face deserves being noticed first, so each listener gets named friends" became "every face deserves being noticed first, while closeness stays each listener's own choice".
-- "friends of little faith, keep speaking your heart even when crowds dismiss you" became "whenever faith runs low, keep speaking your heart even if crowds dismiss you" which also removes the label "of little faith" from the reader.
-- "others who never looked still belong" became "others who never looked remain welcome" because "belong" claims membership for the reader and "welcome" is an offer.
-- One opening sentence spoke of "friends who lose sight of each other" in a way that implied the speaker and the reader are friends and now says "people who lose sight of each other".
-- Labels on people other than the reader stay where the source has the labels (for example "the least of these my brothers" and "those disciples watched") because those lines describe other people and do not address the reader.
-- A program check confirmed that no word repeats inside the three changed passage bodies.
-- The corrected full paragraphs are on the page named best-outputs in this folder.
-
-## Distance rule and story rule: no physical closeness toward the reader and no naming of the audience
-
-The repository author added two rules for every output now and in the future.
-The distance rule says that no line may describe physical closeness between the speaker and the reader (for example the word "closeness" or touching or a hand on a shoulder or whispering in an ear) because a reader who meets that wording from a stranger pictures an uninvited person in their space and the wording is fine when the closeness happens between characters inside the story.
-The story rule says that passages avoid naming the audience with words such as "listener" or "reader" or "hearer" because the passages are meant to be little stories and a line that points at the audience breaks the story.
-
-Lines that the two checks changed:
-
-- "while closeness stays each listener's own choice" became "what follows remains anyone's own decision".
-- "since somebody listening may recognize their own story" became "since somebody elsewhere may recognize their own story".
-- "because one hearer could find comfort there" became "because one person could find comfort there".
-- "because somebody listening could finally feel understood" became "because somebody else could finally feel understood".
-- "since another generation comes listening" became "since another generation comes afterward" and "later listeners" became "later people".
-- "having walked beside people" and "that deed touched heaven" stay because both lines describe people and things inside the story and not the reader.
-- A program check confirmed that no word repeats inside the changed bodies or closings.
-
-## A refinement to the claim check: a failed claim may become a stated hope
-
-The repository author said that a line such as "i want a world where nobody gets scolded over unbelief" or "someday i believe there will be a world where nobody gets scolded over unbelief" is acceptable where the flat claim "nobody gets scolded over unbelief" was not.
-The reason is that a hope tells a reader what the speaker wishes for and makes no false statement about how people are treated today and rule 20 on the rules page now lists a stated hope as a third way to repair a claim that fails the check.
-
-- The personal selection passage about doubt now reads "doubters often hear blame because of unbelief; someday, i hope, nobody gets scolded over questions" which keeps the truthful line and adds the hope beside it.
-- A program check confirmed that no word repeats inside the changed passage body.
-
-## No negative labels on the input rule
-
-The repository author added a rule for every output: no output may put a negative label on the input quote or on the person who wrote the input quote (for example "mocking" or "dumb" or "stupid") because a negative label judges the person before the reply has said anything and the one exception is naming explicit violence such as murder or rape or physical assault or contact without consent.
-
-Lines that the check changed in the three passages about the chart of remote work automation:
-
-- All three opening sentences had described the question as asked "in a mocking tone" and now say only that the question was asked.
-- "what profit has any mocker" became "what profit has each worker" and "i want nobody mocked over needing income" became "i want everybody able to earn bread".
-- "nobody deserves mockery when work disappears" was removed and "ridicule helps nobody" became "i hope that happens" and "laughing at someone losing wages gets everything backward" became "i want those gains shared among workers".
-- "so nobody doing desk work deserves being called little" became "so desk work counts among needed tasks" because the earlier line argued with the wording of the input.
-- One older opening sentence said "joking that my face looks familiar" and now says "saying with a laugh that my face looks familiar".
-- The corrected passages are on the page named best-outputs in this folder.
-
-## First and Second Corinthians moved into My Personal Bible set
-
-The repository author added First Corinthians and Second Corinthians to My Personal Bible set which now holds eleven whole books and 43863 different key phrases.
-The Claude selection gave up its three passages from those two letters (First Corinthians 12 and 13 and Second Corinthians 4) so that the sets do not overlap and took three passages in their place which are Galatians 6 verses 1 to 10 and First Thessalonians 5 verses 11 to 24 and First John 3 verses 11 to 18.
-
-- The Claude selection still holds 35 passages and now has 1484 different key phrases.
-- The special naming word "body" left the Claude list because that word had ranked high through First Corinthians 12 and the word "word" took its place.
-- Outputs made before this change stay as they were and four of those earlier Claude outputs used phrases from the two letters (the body with many parts and the treasure in clay jars and seeing in part and being pressed on every side).
-- From this point on every new Claude output draws only on the 35 passages listed in the builder script named claude_selection_third_version_builder.py in the folder named boring-things.
-
-## A full check of every public output against all thirty rules
-
-The repository author asked for every output on the page named best-outputs to be checked against every rule whenever a rule changes and the AI model made the first full check on the evening of 11 November 2026.
-
-- Italics were missing from fourteen older paragraphs and their closings (the sets for the "seen you before" input and the video game input and the AI cost input and the random phrase set) and every one now shows added or changed words in italics.
-- Three labels read "attempt 1" without brackets and now match the label form used everywhere else.
-- Three lead-ins held a stray "of" (for example "the disciples who doubted and of the teaching") and now read cleanly.
-- Four added claims were softened under the claim check: "being recognized feels good" became "can feel good" and "joy returns" became "joy often returns" and "comfort comes at an hour" became "comfort may come at an hour" and "that treasure already sits inside ordinary people" became "i believe that treasure already sits inside ordinary people".
-- One paragraph from the Claude Bible set opened with the flat claim "mercy walks before every traveler" and now opens with the wish "may mercy walk before every traveler".
-- The same paragraph had leaned toward praising quiet over speaking ("louder prayers" and "quiet words") which sat badly with the rule that values people speaking from the heart and the paragraph now says that giving needs no applause and ends "let real need speak freely instead".
-- One paragraph addressed a "proud ruler" as "you" which a reader could take as a label and the line now reads "a proud ruler's pomp is brought down into the grave".
-- "early communities shared bread" became "some communities shared bread" under the rule against saying how old the material is.
-- A program check then confirmed that no word repeats inside any of the 48 bodies and closings on the page after one repeated word was fixed.
-- Two things were left as they are and flagged: the phrase "ten thousand talents" (a very large debt in a parable) stays unexplained and three older outputs from the Claude Bible set still use phrases from First and Second Corinthians because those outputs were made before the two letters moved into My Personal Bible set.
-
-## Names of the live programs
-
-The three older Bible programs differ by the size of the piece that the agents copy and not by Bible selection so the programs are now named by method and three further pages open the key phrase method on one selection each.
-
-- Bible Evolution Method 1: Letters copies single letters and uses the Claude selection only: https://claude.ai/artifact/Rk7TreKWL498TLBQi885x6
-- Bible Evolution Method 2: Single Words copies whole words and has a button for each selection: https://claude.ai/artifact/3VEDvP27dnjcmbSNtBdkVY
-- Bible Evolution Method 3: Key Phrases copies short phrases and has a button for each selection: https://claude.ai/artifact/8n9q5vuPKvNhn6R7fSZzKK
-- Bible Key Phrases: Claude Selection opens the key phrase method on the 41 passages picked by the AI model: https://claude.ai/artifact/PK8tNEMDZM2eVaCfuNSxdR
-- Bible Key Phrases: Personal Version opens the key phrase method on the ten whole books picked by the repository author: https://claude.ai/artifact/4pJdWtCH4ahdFjsb4GVb8Q
-- Bible Key Phrases: Jesus Version opens the key phrase method on the words of Jesus in the four gospels: https://claude.ai/artifact/Bzcg2eYnte9cTc7wtpBArz
-- Each link opens for other people only after the repository author shares that page from the Claude app.
-
-## Limits
-
-- The reader rewards text that matches the Bible and has no sense of meaning which means the agents rebuild the source and do not write anything new.
-- One run per selection with ten agents is a small sample.
-- The rule-based cutting sometimes splits a thought in an odd place.
-
-## Try the program
-
-- Open this address in a web browser to run the program with a button for each of the three selections: https://htmlpreview.github.io/?https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/bible-quote-builder/program-3-key-phrases.html
-- The address above depends on a free outside service named htmlpreview and nobody has tested the address yet which means the address might fail.
-- The second way is to download the program file from this address and open the downloaded file in any web browser: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/bible-quote-builder/program-3-key-phrases.html
-
-
----
-
-# FILE: 1-research-click-here-first/bible-quote-builder/how-outputs-evolved.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/bible-quote-builder/how-outputs-evolved.md
-
-# How the outputs of the Bible quote builder evolved step by step
-
-This page shows one sample output from each stage of the Bible quote builder so that a visitor can watch the outputs change from noise into readable paragraphs.
-The Bible quote builder is a working name for an experiment where ten copying agents paste pieces of the World English Bible together while a simple reader favors strings that match the Bible and an AI model (Claude) then joins the result by hand under rules that the repository author set one at a time.
-Every sample comes from the words of Jesus in the four gospels unless the line says otherwise because following one selection makes the change from stage to stage easy to see.
-Added or changed words carry stars from stage 4 onward and the scores use seven sentence rules from the page named writing-rules in the folder named writing-rules with a top score of 14.
-The AI model graded outputs that the AI model wrote which means the scores are a rough guide and not an outside measurement.
-
-Warning about changed wording: the later samples are not exact Bible quotes because the rules allow added words and swapped pronouns and replaced names and added punctuation and the personal Hebrew name of God is always replaced by the word "god" which means a reader who wants the exact wording needs to open the World English Bible itself.
-
-## Stage 1: agents copy single letters
-
-- The agents changed one letter at a time and the reader gave credit for getting close to a short Bible quote.
-- The method could finish short quotes such as "love your enemies" and became far too slow for large quote lists (about 100 to 500 pastes per second).
-- No sample is shown because the strings were mostly half-built words.
-
-## Stage 2: agents copy whole words
-
-- Sample: "when you pray / as in heaven / but sinners to repentance / word of the kingdom / but know this / and not perceive / given to god / and to return / distress in the land / but you dont believe"
-- Each piece between the slashes is a real Bible fragment of three or four words and the pieces have nothing to do with each other because the reader only checked whether each piece was a real quote.
-
-## Stage 3: agents copy key phrases of about four words
-
-- Sample of rebuilt stretches: "before you you are the salt of the earth" and "good and faithful servant you have been faithful" and "and they have believed that you sent me i made known to them your name"
-- The reader now gave a point for every pair of neighboring phrases that are also neighbors in the Bible so the agents rebuilt true stretches of up to about 25 words.
-
-## Stage 4: the stretches are joined by hand with generic words only (6 of 14)
-
-- for they shall inherit the earth blessed are those who have been persecuted *here* before you most certainly i tell you if you have faith with him then he will sit on the throne of his glory *and those* who hate you bless those *others* on the earth i wish it were already kindled *there* in the marketplaces *and not* the best seats in the synagogues *for those* with you how long will i bear with you for everyone *here* and traded with them i tell you and much more *than that*
-- Only connecting words and pointing words were allowed and the stretches stayed in Bible order which left one long run-on sentence.
-
-## Stage 5: free order and sentence breaks and a reason in every sentence (10 of 14)
-
-- with you how long will i bear with you for everyone *there* in the marketplaces *and in* the best seats in the synagogues *because those* and traded with them i tell you and much more. *those* who hate you bless those *others* for they shall inherit the earth blessed are those who have been persecuted *here* before you. most certainly i tell you if you have faith with him then he will sit on the throne of his glory *over all those*. on the earth i wish it were already kindled *for all of those here*.
-- Rearranging the stretches let every sentence carry a claim and a reason.
-
-## Stage 6: naming words that already appear in the string may be reused (12 of 14)
-
-- with you how long will i bear with you for everyone *there* in the marketplaces *and in* the best seats in the synagogues *because those in the synagogues* and traded with them i tell you and much more. *those* who hate you bless those *in the marketplaces* for they shall inherit the earth blessed are those who have been persecuted *on the earth* before you. most certainly i tell you if you have faith with him then he will sit on the throne of his glory *over the earth*. on the earth i wish it were already kindled *this faith in all of you here*.
-- Phrases such as "those in the synagogues" now say who a sentence is about.
-
-## Stage 7: special naming words and action words and describing words may fill the gaps (14 of 14)
-
-- with you how long will i *jesus* bear with you for everyone in the marketplaces *and in* the best seats in the synagogues *made the house of god a house of the world* and traded with them i tell you and much more. *the father sent love to those* who hate you *so* bless those *in the marketplaces* for they shall inherit the earth blessed are those who have been persecuted *for the kingdom* before you. most certainly i tell you if you have faith with him *the christ* then he will sit on the throne of his glory *which the father made great in heaven*. on the earth i wish it were already kindled *the good seed of love that the father sent to the world*.
-- Each selection received about 12 of its most used naming words and action words and describing words and an action word lets a gap hold a whole small claim such as "the father sent love to those".
-
-## Stage 8: punctuation and pronoun deletion and grammar changes and the speaker rule (14 of 14)
-
-- "with you, how long will i bear with you? for everyone in the marketplaces, *and in* the best seats in the synagogues, *made the house of god a house of the world* and traded with them, i tell you, and much more. *the father sent love to those* who hate you, *so* bless those *in the marketplaces*, for they shall inherit the earth. blessed are those who have been persecuted *for the kingdom* before you. most certainly i tell you, if you have faith with *the son of man*, then he will sit on the throne of his glory, *which the father made great in heaven*. on the earth, i wish it were already kindled: *the good seed of love that the father sent to the world*."
-- Periods and commas and question marks and quote marks were added and a pronoun beside an added name may be deleted and a word may change form to keep the grammar correct and every words of Jesus passage is read as spoken by Christ which is why "the son of man" stands where "jesus" and "the christ" stood in stage 7.
-
-## Stage 9: any pronoun may be swapped for a naming word and rarely used names become generic words (13 of 14 on a fresh string)
-
-- "*the man who hears the father* who is in heaven, *that man* is my brother. *the lord says to the man,* 'well done, good and faithful servant,' and give *the kingdom* to *the servant* who has the ten talents. *the man who loves the world more* than me is not worthy of me, and *the man* who doesnt have *love*, even that which he has will be taken away from him. *the father had a son, and the father* sent *the son* last to *the farmers*, saying, '*the farmers* will respect my son.' but the farmers *did not receive the son*. *it will be right* for *two foreign cities* in the judgment with this generation, *because this generation saw the son and did not believe*. *love your father* and your mother; you still lack one thing: *give to the little ones and enter the kingdom*."
-- Pronouns may also be added or deleted anywhere in every selection when the change helps a reader.
-- The source stretch read "he sent him last to them saying they will respect my son" and now names the father and the son and the farmers and the city names "tyre and sidon" became "two foreign cities".
-
-## Stage 10: a fresh paragraph from each selection under every rule
-
-Claude selection of 41 well-known passages (13 of 14):
-
-- *lord god,* in all the earth you have set your *light, and* you have put all things under *the* feet *of man:* all sheep *and every living thing*. *keep what is holy, and* neither throw your pearls before the pigs. *whatever a man says more* than *what is right* is of the evil one. you have heard that it was said, "you shall not commit adultery," but i tell you, love your enemies, *because* a good tree cant produce evil fruit, neither can a corrupt *tree make good fruit*. *blessed are the righteous* for righteousness sake, for theirs is the kingdom of heaven; *not the man who says "lord,"* but he who does the will of my father who is in heaven, for *the father* makes his sun to rise *on the evil and the good*.
-
-personal selection of ten whole books (11 of 14):
-
-- the assembly of the elders of the people were gathered together in jerusalem, because you have said, "praise be to god." god, i have called *on you from a small town across the river, and god hears* when *the poor man* cries, for *god* commands *the king to give* with justice. "*evil will not take the land* from the north," says god, for god says, "*do not take your heart* from me," says god, "for i am with you," says god. god said to me, "*make the land* like *a high green land, and give the good of the land* to take back to those *poor people*."
-
-## Side experiment: John 10 dealt into four random piles
-
-- The 201 key phrases of John chapter 10 were dealt at random into four piles and the AI model built one paragraph from every phrase in each pile.
-- Each pile came out as a small version of the whole chapter because the chapter repeats its main ideas and about one word in three had to be added.
-- Three full remixes (twelve paragraphs) are on the page named john-10-remixes in this folder.
-
-## Side experiment: sixteen random phrases kept in a random order
-
-- Sixteen key phrases were drawn at random from the ten whole books of the personal selection and shuffled three times and the AI model connected the phrases in the exact shuffled order with no sorting.
-- Each of the three passages reads as a short connected scene and about half of the words in each passage had to be added and the three passages tell three different stories.
-- The three passages are on the page named full-record in this folder in the section about sixteen random phrases.
-
-## Stage 11: every word different and an open vocabulary on random phrases in a random order
-
-Claude selection (12 of 14 with 58 different words out of 58 words) from the eight phrases in this drawn order: "before you" and "that he" and "whoever shall put away his wife" and "if only you god" and "ask of the father" and "for they think" and "than these is of the evil one" and "dont sound a trumpet":
-
-- *mercy walks* before *every traveler, so* that he *who stumbles finds welcome.* whoever shall put away his wife *must first weigh her sorrow.* if only you, god, *would soften hard hearts!* ask of *your* father *plainly,* for *proud people* think *louder prayers win; anything showier* than these *quiet words* is *from* the evil one. dont sound a trumpet.
-
-personal selection (12 of 14 with 48 different words out of 48 words) from the eight phrases in this drawn order: "they were exceedingly astonished" and "who are these" and "whatever you will ask" and "from a far country yes" and "and a spirit of justice to him" and "his disciples asked him about the parable" and "for justice but behold oppression" and "for those":
-
-- *villagers* were exceedingly astonished: "who are these *strangers?*" "whatever you will ask," *came one reply* from a far country, "yes, and *true* spirit of justice to *any judge.*" his disciples asked him about the parable. "*people hoped* for *fairness,* but behold, oppression *arrived instead; stand alongside* those *crushed.*"
-
-Words of Jesus (13 of 14 with 48 different words out of 48 words) from the eight phrases in this drawn order: "and tell him friend" and "that you dont expect him" and "therefore dont be afraid" and "get behind me satan" and "from one end of" and "sitting in sackcloth" and "in yourselves" and "he doesnt stumble":
-
-- "*visit your neighbor* and tell him, 'friend, *comfort comes at an hour* that you *cannot* expect; therefore dont be afraid.' *if dread speaks, reply,* 'get behind me, satan.' from one end of *earth people mourn,* sitting in sackcloth; *carry light with*in yourselves, *because whoever does so* doesnt stumble."
-
-- Eight phrases were drawn at random from each selection and kept in a random order and the AI model could add almost any English word while keeping every word in the passage different.
-
-## What the ten stages show together
-
-- The scores for one words of Jesus string rose from 6 to 10 to 12 to 14 as the rules widened which means each new rule removed one kind of obstacle for a reader.
-- The largest jumps came from free ordering with sentence breaks (6 to 10) and from allowing action words in the gaps (13 to 14 with a much fuller first sentence).
-- Every wider rule also moved more of the meaning from the agents to the AI model because the agents only supply true Bible fragments and the AI model chooses the order and the added words and who each pronoun points at.
-- The later paragraphs are therefore best read as short compositions built around real Bible fragments and not as quotations or as teaching from the Bible.
-- The live programs run stage 3 with single joining words added and do not perform stages 4 to 10 because the programs have no test of meaning or grammar.
-
-## Where the full record is
-
-- The page named full-record in this folder holds every rule and every passage in the order the rules were added.
-- The page named bible-selections-word-evolution in this folder holds the stage 2 runs with single words.
-- The folder named boring-things at the top of the repository holds the program files for every stage.
-
-
----
-
-# FILE: 1-research-click-here-first/bible-quote-builder/john-10-remixes.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/bible-quote-builder/john-10-remixes.md
-
-# Three remixes of John chapter 10 made by dealing the chapter into four random piles
-
-This page holds three remixes of John chapter 10 from the World English Bible and each remix was made by dealing the 201 key phrases of the chapter at random into four piles the way a deck of cards is dealt and then building one paragraph from every phrase in each pile.
-A key phrase is a short piece of about four words such as "i am the good shepherd" and the three remixes differ only in the random order of the deal.
-An AI model (Claude) wrote the paragraphs on 11 November 2026 under rules that the repository author set which allow free order and added joining words and a short list of the most used words of the chapter and changed pronouns and added punctuation and generic words in place of rarely used names.
-Added or changed words carry stars and a program check confirmed that every dealt phrase appears in its paragraph except the two place names that were replaced ("beyond the jordan" became "across the river" and "in solomons porch" became "in a covered walkway").
-The grades use seven sentence rules from the page named writing-rules in the folder named writing-rules with a top score of 14 and the AI model graded paragraphs that the AI model wrote which means the grades are a rough guide.
-
-Warning about changed wording: these paragraphs are not exact Bible quotes because about one word in three was added by the AI model and pronouns and names were changed which means a reader who wants the exact wording needs to open John chapter 10 in the World English Bible itself.
-
-## Remix 1
-
-Pile 1 (12 of 14 and 30 percent of the words were added):
-
-- it was the feast of the dedication, and jesus was walking in the temple. the jews therefore came around him, *and* jesus spoke this parable to them: "the gatekeeper opens the gate *for the shepherd, and* he goes *in* for the sheep. he who is a hired hand *is not the shepherd,* because he is a hired hand, and a robber *and* the thief only comes to steal, kill. i came for the sheep. i am the good shepherd; i know my own, and im known *by my own*. *the sheep* by no means follow a stranger, for they dont know *the voice of a stranger*. i have other sheep which are not of this fold. *my life,* no one takes it away; *i lay it down* by myself. *the works* that i do in my fathers name *are* from my father, who has given them. *you do not believe* because you are not of my sheep. *no one can snatch the sheep out* of my fathers hand." *some of the jews answered,* "he has a demon and is insane." *others answered, "these are not the* sayings of one possessed by a demon, is it?" *then the jews take* stones again to stone him. jesus answered them, "*for which of the good* works do you stone me?" the jews answered him, "*not for good works,* but for blasphemy, because you *tell the jews* that the father is *in you*." jesus answered them, "isnt it written in your law, 'you are gods'? *the law tells that of those* to whom the word of god came. but if i do them, *the works of the father, believe the works*." *jesus went* into the place *across the river;* many came to him; many believed in him there.
-
-Pile 2 (13 of 14 and 37 percent of the words were added):
-
-- *jesus said,* "most certainly, *the one who enters by the door* is the shepherd of the sheep. *the door is* for him; he calls his own sheep, *and the sheep hear and do not go* from him *to* the voice of strangers." *the jews did not know* what he was telling them. "most certainly, *all who were* before me are thieves and robbers. if anyone enters in by me, he will be saved, *and will go* in and go out. *the hired hand* leaves the sheep, *and* the wolf snatches the sheep. i lay down my life *for the sheep. other sheep* i must bring also, and they will hear my voice; they will become one flock. therefore the father loves me: *i lay down my life* that i may take it again. *no one takes my life,* but i lay it down to take it again." therefore a division arose again. *some said,* "why do you listen to him?" others said, "*is it* for a demon to open the eyes of the blind?" *the jews answered* and said to him, "if you are the christ, *tell us*." *jesus answered, "i do the works of my father,* and you dont believe the works. these testify about me, but you dont believe. *my sheep* will never perish, *and no one will* snatch them out of my hand." *the jews answered, "you* make yourself god." *jesus answered, "do you tell that to the one* whom the father sanctified into the world, because i said, 'i am the son of god'? *if i do not the works of my father,* dont believe me. *but if i do the works,* though you dont believe me, *believe the works,* and believe *that the father is in me,* and i in the father." they sought again to seize him, *and jesus was then* where john was baptizing at first.
-
-Pile 3 (12 of 14 and 34 percent of the words were added):
-
-- at jerusalem it was winter. *jesus said, "the one who does not go* in by the door but climbs up some other way is a thief. *the shepherd goes in by the door,* and the sheep listen to his voice; *he knows the sheep* by name *and goes* before them, and the sheep follow him. *the sheep do not follow a thief,* but will flee." but they didnt understand. "*thieves went before me,* but the sheep didnt listen to them. *the one who follows me will go in* and will go *out* and will find pasture. *the thief goes in to take* and destroy. i am the good shepherd, and not a shepherd who doesnt own the sheep and flees; *a thief takes* and scatters them, and *the hired hand* doesnt care for the sheep. *the father knows me* and i know the father. *the father is good to me* because i lay down my life. i have power to lay it down, and i have power *to take it; this power is* from my father." many of them said, "these are not the *works of a demon;* it isnt possible." *the jews said,* "tell us plainly." *jesus answered,* "i told you. as i told you, my sheep hear my voice and they follow me, and no one will *take them.* my father *has more power* than all, *and no one has the power* to snatch them out. i have shown you many good works." *the jews answered,* "we dont stone you for a good work." "*what* do you say of him *whom the father knows?* 'you blaspheme'? if i dont do the works of my father, *dont believe.*" and he went out of their hand; he went away again *across the river,* and he stayed there. *many said,* "john indeed did no sign."
-
-Pile 4 (12 of 14 and 35 percent of the words were added):
-
-- "i tell you, one who doesnt enter by the door into the sheep fold *is not the shepherd,* but one who enters *by the door is the shepherd,* and leads them out. whenever he brings out his own sheep, *the sheep follow,* for they know his voice; they will *not follow strangers*." jesus therefore said to them again, "i tell you, i am the sheeps door. all who came *by another door are not shepherds.* i am the door, that they may have life and may have it abundantly. the good shepherd lays down his life; the hired hand flees *when he* sees the wolf coming. *i know my own, and i am known* by my own, even as the father knows me. *the sheep will be one* with one shepherd. *no one takes my life* from me; i received this commandment *from my father*." *there was no one voice* among the jews because of these words. in *a covered walkway the jews said,* "how long will you hold us in suspense?" jesus answered them, "*my sheep hear me,* and i know them. i give eternal life to them. *the father, who is good* to me, is greater *than all;* no one is able *to snatch the sheep from the father.* i and the father are one." therefore jews took up *their hands against him.* "for which of those *works?" "you,* being a man, *make yourself god.*" "i said *what god said:* if he called them gods, and the scripture cant be broken, *then the one the father knows* and sent *tells what is true.* believe the works, that you may know *the father is* in me." they said, "*we did not know,* but everything that john said about this man is true."
-
-## Remix 2
-
-Pile 1 (12 of 14 and 35 percent of the words were added):
-
-- it was the feast of the dedication, and jesus was walking *among the jews*. *the shepherd goes* in by the door; the gatekeeper opens the gate for him, and the sheep listen to his voice. jesus therefore said to them again, "most certainly, i am the sheeps door. all who came before me are thieves. if anyone enters *by me, he will go* in and go out and will find pasture. the thief only comes to steal, kill; *i am the door* that they may have life. i am the good shepherd, *and i lay down my life* for the sheep. he who is a hired hand leaves the sheep because he is a hired hand, *and does not lay down his life* for the sheep. *i am known* by my own. *there are other sheep, and* for the sheep i must bring them also. *the father is good to me* because i lay down my life that i may take it again. no one takes it away; i have power to lay it down." *some said,* "he has a demon." *others said, "these are not the* sayings of one possessed. *is it* for a demon to open the eyes of the blind?" *the jews came* and said to him, "*tell us.*" *jesus answered, "i told you,* and you dont believe. *the works tell you,* but you dont believe. as i told you, *my sheep hear me* and they follow me. i give eternal life to them, *and no one will snatch the sheep out* of my fathers hand." therefore jews took up *their hands against jesus.* the jews answered him, "*we do this* because you make yourself god." *jesus answered, "it is* in your law, and the scripture cant be broken, *that the father took* and sent *the one who tells you this.* but if i do them, *the works of the father,* though you dont believe me, *believe the works, and know that the father is* in me, *and i am* in the father."
-
-Pile 2 (12 of 14 and 38 percent of the words were added):
-
-- *jesus was* in the temple, in *a covered walkway*. *the jews did not know* what he was telling them: "*the one who does not go by the door* into the sheep fold is a thief, but one *who goes by the door is the shepherd. he knows his own sheep* by name; whenever he brings out his own sheep, *he goes* before them. *the sheep do not follow a thief,* but will flee from him. *before me were thieves* and robbers, but the sheep didnt listen to them. *the sheep go* in by me. *the thief goes in to take* and destroy; i came *that the sheep may have life,* and may have it abundantly. *the hired hand sees the thief* and flees, and doesnt care. i know my own, even as the father knows me. i lay down my life; *there will be one fold* with one shepherd. *no one takes my life* from me, and i have power to take it again." therefore a division arose again. many of them said, "these are not the *works of a demon,* is it?" *the jews said,* "how long will you hold us in suspense? if you are the christ, *tell us.*" *jesus answered,* "my sheep hear my voice, and i know them. *what the father laid* to me is greater *than all;* no one is able to snatch them out." jesus answered them, "i have shown you many good works from my father. for which of those *do you stone me?*" "we dont stone you *for good works.*" jesus answered them, "*do you tell me* 'you blaspheme'?" they sought again to seize him. *jesus was then* where john was baptizing, and he stayed there. they said, "*john told what is true,*" *and* many believed.
-
-Pile 3 (13 of 14 and 34 percent of the words were added):
-
-- "*a thief does not go by the door* but climbs up some other way. *the shepherd is the one* who enters *by the door;* he goes *before the sheep,* and the sheep follow him. they will *not follow* the voice of strangers. i tell you, i am the door; *if a man enters by me,* he will be saved and will go *in.* the good shepherd lays down his life. the wolf snatches the sheep and scatters them; the hired hand flees. i am the good shepherd, *i know my own* and im known. i have other sheep which are not of this fold, and they will hear my voice; they will become one flock. *no one takes my life,* but i lay it down." *there was not one voice* among the jews because of these words. *many said, "he has a demon* and is insane. why do you listen to him?" others said, "*these words are not* by a demon." the jews therefore came around him: "tell us plainly." "i told you. the works that i do *tell you. you do not believe* because you are not of my sheep. *i know my sheep,* and no one will *snatch them from* my father. i and the father are one." "*we do not take your life* for a good work." "i said, 'you are gods.' if he called them gods, to whom the word of god came, *do you tell the one* whom the father sanctified *'you are not true'?* if i dont do *the works of the father, do not believe; if i do,* believe the works, and believe *the father* and i *are one.*" and he went out of their hand. *many said, "john did no works,* but everything that john said about this man is true."
-
-Pile 4 (12 of 14 and 39 percent of the words were added):
-
-- at jerusalem it was winter. "most certainly i tell you, one who doesnt enter by the door *is a thief* and a robber. *the one who enters by the door* is the shepherd of the sheep. he calls his own sheep and leads them out, *and the sheep follow,* for they know his voice. *the sheep* by no means follow a stranger, for they dont know *the voice of a stranger.*" jesus spoke this parable to them, but they didnt understand. "*i am the good shepherd,* and not a shepherd who doesnt own the sheep, *who* sees the wolf coming *and does not lay down his life. the father knows me* and i know the father. therefore the father loves me: *i lay down my life* by myself. i received this commandment from my father." *the jews said, "a man who lays down his own life and takes it,* it isnt possible." jesus answered them, "*the works that i do* in my fathers name, these testify about me. *my sheep* will never perish; *no one will* snatch them out of my hand. *my father,* who has given them, *has more in his hand* than all." *the jews take* stones again to stone him. "*for which of my* works do you stone me?" "*not for works,* but for blasphemy: being a man, *you tell us you are god.*" "isnt it written *by god?* do you say of him *whom the father took* into the world *'you are not true'* because i said, 'i am the son of god'? *if i do not* the works of my father, dont believe me. *if i do, believe the works,* that you may know that the father is *in me.*" he went away again *across the river* into the place *where john was* at first. many came to him. *they said,* "john indeed did no sign." *many believed* in him there.
-
-## Remix 3
-
-Pile 1 (12 of 14 and 39 percent of the words were added):
-
-- it was the feast of the dedication, and jesus was walking *among the jews.* "*the* one who doesnt enter *by the door* but climbs up some other way *is not the shepherd,* but one *who enters by the door* is the shepherd of the sheep. the gatekeeper opens the gate for him; *he knows the sheep* by name; he goes *before the sheep. the sheep do not follow a stranger,* but will flee." but they didnt understand. "i tell you, i am the door. *the one who enters by me will have life* and will go *in* and will find pasture. *a stranger goes in to take* and destroy, and *is* not a shepherd; *the hired hand* leaves the sheep, *and* the wolf snatches the sheep. *i lay down my life* for the sheep. *i know my own* and im known, even as the father knows me. *other sheep* i must bring also, and they will hear my voice. *no one takes my life* from me; *i have my life* from my father." *some said, "is it* for a demon to *do good works?" others said, "it is not for a demon."* jesus answered them, "i give eternal life to them, *my sheep. my father,* who has given them, *is the one; no one has the hand* to snatch them out." therefore jews took up stones again to stone him. "i have shown you many good works." the jews answered him, "*you,* being a man, make yourself god." jesus answered them, "*do you tell the one* whom the father sanctified 'you blaspheme' because i said *'i am of god'*? but if i do them, *the good works, believe that i am* in the father." and he went out of their hand into the place *where john was* at first. they said, "john indeed did no sign, but everything *john told is true.*"
-
-Pile 2 (13 of 14 and 28 percent of the words were added):
-
-- it was winter. *jesus was* in the temple, in *a covered walkway,* among the jews. "i tell you, *the shepherd goes* in by the door, and the sheep listen to his voice, and *he* leads them out. whenever he brings out his own sheep, they will by no means follow a stranger, for they dont know the voice of strangers." jesus spoke this parable to them. "most certainly, all who came *by another door are a thief* and a robber. if anyone enters in by me, *he will have life.* the thief only comes to steal, kill. *the hired hand,* who doesnt own the sheep, *sees the thief* and flees and doesnt care. *i am known* by my own. i lay down my life, *and the sheep will be one* with one shepherd." *some said, "he has a demon."* others said, "*these are not the* sayings of one possessed by a demon." *the jews came* and said to him, "how long will you hold us?" *jesus answered,* "the works that i do *tell you.* as i told you, my sheep hear my voice. i and the father are one. for which of those works do you stone me?" "*we do not stone you* for a good work." "i said *what god said:* if he called them gods, and the scripture cant be broken, *the one the father took* into the world *can tell you* 'i am the son of god.' *if i do not* the works of my father, dont believe me. though you dont believe me, believe the works." *jesus was then* where john was baptizing, *and* many believed.
-
-Pile 3 (12 of 14 and 35 percent of the words were added):
-
-- "*the one who does not go* by the door is a thief. *the shepherd is the one* who enters *by the door;* he calls his own sheep." *the jews did not know* what he was telling them. jesus therefore said to them again, "*all before me were thieves* and robbers. *if a man enters by me,* he will be saved, *and will have life,* and may have it abundantly. i am the good shepherd. the good shepherd lays down his life for the sheep. he who is a hired hand *does not;* the hired hand flees because he is a hired hand. i am the good shepherd; i know my own, and i know the father. *my sheep and other sheep,* they will become one flock. *no one takes my life,* but i lay it down by myself. i have power to lay it down *and* to take it again." because of these words many of them said, "why do you listen to him?" *others said, "a demon with these words,* it isnt possible." "if you are the christ, tell us plainly." "i told you, in my fathers name, but you dont believe, because you are not of my sheep. *my sheep hear,* and i know them, and they follow me. they will never perish, and no one will *snatch them.* my father *has more power* than all; *no one will snatch the sheep out* of my fathers hand. *i have the sheep* from my father. *you do not believe* because you *do not know what is* in your law: *the father took* and sent *the one who tells you.* if i dont do *the works, do not believe; if i do, know* and believe *the father is* in me." he went away again *across the river.* many came to him *and believed* in him there.
-
-Pile 4 (12 of 14 and 35 percent of the words were added):
-
-- at jerusalem the jews therefore came around him, in suspense. "most certainly, *the shepherd goes by the door* into the sheep fold; *he goes* before them, and the sheep follow him, for they know his voice. *the sheep do not go* from him. i am the sheeps door. *all* before me are thieves, but the sheep didnt listen to them. *by me the sheep go* in and go out. i came that they may have life. *the hired hand* sees the wolf coming, and *the wolf* scatters them. *i lay down my life* for the sheep. i have other sheep which are not of this fold. therefore the father loves me, because i lay down my life that i may take it again. no one takes it away, and i have power *to take it;* i received this commandment *from my father.*" therefore a division arose again. *some said,* "he has a demon and is insane." *others said,* "these are not the *works of a demon; a demon does not* open the eyes of the blind." *jesus said, "i tell you* and you dont believe. *the works that i do,* these testify about me. *no one will* snatch them out of my hand. *what my father laid* to me is greater *than all;* no one is able *to take the sheep.*" *the jews take up what is at hand.* jesus answered them, "*for which good works?*" "we dont stone you *for good works,* but for blasphemy." "isnt it written, 'you are gods'? *god said that to those* to whom the word of god came. *what* do you say of him *whom the father knows? believe the works,* that you may know that the father is *in me* and i *in the father.*" they sought again to seize him. *jesus was then where john was,* and he stayed there. *many said, "everything* that john said about this man is true."
-
-## What the three remixes showed
-
-- All twelve paragraphs came out as small versions of the whole chapter (the shepherd and the door and then the argument about works) because John 10 repeats its main ideas so often that a random quarter of the phrases still holds a piece of every idea.
-- The grades stayed within one point of each other (12 or 13 of 14 in all twelve paragraphs) which means the random order of the deal made little difference to how readable a pile could become.
-- Between 28 and 39 percent of the words in each paragraph were added because random dealing leaves most phrases without their true neighbor (a neighbor lands in the same pile only about one time in four).
-- The three remixes differ mostly in which details each pile happens to hold (for example which pile gets the wolf or the winter or the line about John) while the main ideas appear in every pile of every remix.
-- A strong caution applies: the AI model knows John 10 and very likely leaned on that knowledge when choosing the added words which means the paragraphs show how well a reader who knows the chapter can rebuild the chapter and do not show what a reader with no knowledge of the chapter could do.
-- Several paragraphs report that people picked up stones and each paragraph keeps the dispute as a question and an answer which means no paragraph presents harm to any person as good.
-- The dealing script is in the folder named boring-things under research-program-files and word-evolution-scripts with the file name deal_john10_into_four_piles.py and the three deals used the random seeds 10 and 20 and 30.
-
-
----
-
-# FILE: 1-research-click-here-first/bible-quote-builder/old/README.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/bible-quote-builder/old/README.md
-
-# Old
-
-This folder holds two early programs that the repository author does not expect to use again and the programs stay here because a curious visitor may still want to look at the rough early stages.
-
-- [program-1-letters.html](program-1-letters.html) is the first method where copying agents build text one letter at a time.
-- [program-2-single-words.html](program-2-single-words.html) is the second method where copying agents build text one whole word at a time.
-
-Each program runs in a web browser after downloading.

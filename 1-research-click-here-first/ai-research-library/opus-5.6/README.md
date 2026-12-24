@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (923 pages):
+### Added 23 December 2026 (928 pages):
 
+- [The prayer got there and it had your name on it](general-reflections/the-prayer-got-there-and-it-had-your-name-on-it.md): She'd been on her knees for an hour. She said please send somebody. It went up through the ceiling and it came down in 4C where you were watching a game show.
+- [The monk was fine until his sister got there](general-reflections/the-monk-was-fine-until-his-sister-got-there.md): He'd been on top of a mountain for thirty-one years. He'd got no anger left in him at all. Then she got off the donkey.
+- [One candle can do the whole street](general-reflections/one-candle-can-do-the-whole-street.md): If I give you my sandwich then I haven't got a sandwich. If I light yours off of mine then there are two. So how come they've got a padlock on the matches?
+- [The first thing that they ever say](general-reflections/the-first-thing-that-they-ever-say.md): It's the paramedic and it's the midwife. It's the fellow hanging out of the helicopter. They've all got the same first line and there's something in it that nobody ever notices.
+- [She had to lean back](general-reflections/she-had-to-lean-back.md): She was seventy. She'd never had her face in the water in her life. It was a YMCA. He said I've got you and lean back and she did not believe him one bit.
 - [He said that he did it so that he could go home](general-reflections/he-said-he-did-it-so-that-he-could-go-home.md): He didn't do it. If he said so then he'd wait in there for a year. If he said that he did then he could go home on Tuesday.
 - [They fixed the streetlight the week that she moved](general-reflections/they-fixed-the-streetlight-the-week-that-she-moved.md): She'd called about that light for eleven years. It went in on a Thursday. The truck had her couch on it.
 - [What do you do with a day?](general-reflections/what-do-you-do-with-a-day.md): You've got a bed. It's yours from seven at night. At six in the morning you've got to be on the sidewalk with everything that you own. So what do you do with a day?
