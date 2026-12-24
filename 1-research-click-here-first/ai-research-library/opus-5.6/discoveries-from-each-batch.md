@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The two hundred and first batch on who gets handed the trouble:
+
+- **You'd ask who's out there:** if a dog quit going in the yard then nobody'd say that he's got a disorder.
+- **If it's the last thing that he says then it's a lid:** he wasn't telling her what she had and he was telling her that he'd finished.
+- **You can't owe for a thing that you never ordered:** she got fed on the first night because she'd arrived.
+- **It was forty people and everybody could see her hand:** airplanes got safe when they quit asking who.
+- **She was seeing somebody and it was him:** and he told her that what she needed was a person.
+
 ## The two hundredth batch on what's inside of some words:
 
 - **She'd wanted to be let stay in one place:** it was three hundred thousand dollars and she paid about nine.

@@ -43,8 +43,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (401 pages):
+### Added 24 December 2026 (406 pages):
 
+- [He hasn't left his room in six years](general-reflections/he-hasnt-left-his-room-in-six-years.md): There's a grown man behind a door at the end of a hall and his mother leaves a tray. A look at why staying in there might be the most sensible thing that he's ever done and at what nearly everybody says through the door.
+- ["Sounds like insecurity to me"](general-reflections/sounds-like-insecurity-to-me.md): Somebody says something true about how she feels and a stranger tells her the name of it and leaves. A look at what a label does when it's used to end a conversation.
+- [I never asked to be born](general-reflections/i-never-asked-to-be-born.md): It's what a kid yells from the top of the stairs and it happens to be completely true. A look at what a person's owed on account of it and at who sends the bill.
+- [They fired the one who was holding it](general-reflections/they-fired-the-one-who-was-holding-it.md): Something terrible happens at the end of a long chain and whoever's hand was on it last gets fired or goes to prison. A look at how airplanes got safe by refusing to do that.
+- ["Have you thought about seeing somebody?"](general-reflections/have-you-thought-about-seeing-somebody.md): It's what people say now when somebody starts to cry and it's meant kindly and it can feel like being shown to a door. A look at what the person who said it was afraid of and at what therapy's for and isn't.
 - [What's in the price of a house](general-reflections/whats-in-the-price-of-a-house.md): Somebody buys a small house for three hundred thousand dollars and by the time that she's done she's paid about six. A look at where each piece of that went and how much of it was ever a house.
 - [Responsible only means able to answer](general-reflections/responsible-means-able-to-answer.md): It's one of the heaviest words that people get hit with and if you take it apart then all that it says is able to answer. A look at who gets asked and who never has to.
 - [Who says that she deserves it?](general-reflections/who-says-that-she-deserves-it.md): Deserve sounds like something that's in a person the way that her blood is but nobody's ever found it with a microscope. A look at who does the deciding and why it nearly always works out that he deserves his.
