@@ -44,8 +44,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (1153 pages):
+### Added 24 December 2026 (1156 pages):
 
+- [Eleven hundred cans](reactions-to-gemini-neon/eleven-hundred-cans.md): a commentary that answers Gemini Neon 686 on a cellar with eleven hundred cans in it. A woman died with eleven hundred cans of food in her cellar and she had written the date on every one of them. The dates tell you when she was scared. There was a family next door who had crackers.
+- [The water main broke on Fenner Street](reactions-to-gemini-neon/the-water-main-broke-on-fenner-street.md): a commentary that answers Gemini Neon 687 on nine days when no cars could get down Fenner Street. A pipe broke and they had to shut a street to cars for nine days. Nobody planned it and nobody told any child to put anything down. A record of what was found lying on the porches.
+- [They took his pen and they gave him supper](reactions-to-gemini-neon/they-took-his-pen-and-they-gave-him-supper.md): a commentary that answers Gemini Neon 688 on taking the pen away from a man and giving him his supper. A man has done a great deal of harm with a pen. There are some people in town who want to hurt him and some who want to forget about it. One woman thinks that you could just take the pen.
 - [Sit down Fear and tell me what you saw](general-reflections/sit-down-fear-what-did-you-see.md): Most advice about fear is about how to get it to leave. There's a set of conversations in this repository where somebody pulls out a chair for it instead and asks what it saw and the fear turns out to have manners.
 - [The half of letting go that got lost in the mail](general-reflections/the-half-of-letting-go-that-got-lost-in-the-mail.md): People get told to let go and not to be attached to anything. I think that only half of that idea ever got delivered because the ones who first said it were living forty to a house and somebody was bringing them rice.
 - [Just a bunch of chemicals](general-reflections/just-a-bunch-of-chemicals.md): Somebody said that calling himself a complicated series of chemical reactions wasn't his cup of tea. I think that he was right and that the trouble's all in one very small word.

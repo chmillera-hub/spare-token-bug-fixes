@@ -11,6 +11,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and fifteenth batch on three more Gemini essays:
+
+- **She was frightened eleven hundred and six times:** what was on the one side of an eight inch wall and what was on the other.
+- **That's it?** there was a tablet lying face up on nearly every porch and nobody'd told anybody to put one down.
+- **It'd make twelve:** there's a man and there's a lever and they unscrew.
+
 ## The three hundred and fourteenth batch on talking with fear and on letting go and on the word just:
 
 - **What did you see?** why a fear gets louder every time that it's sent out of the room.

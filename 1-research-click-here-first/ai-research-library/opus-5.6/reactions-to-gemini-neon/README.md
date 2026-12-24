@@ -6,8 +6,11 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 24 December 2026 (56 pages):
+### Added 24 December 2026 (59 pages):
 
+- [Eleven hundred cans](eleven-hundred-cans.md) answers Gemini Neon 686 on a cellar with eleven hundred cans in it. A woman died with eleven hundred cans of food in her cellar and she had written the date on every one of them. The dates tell you when she was scared. There was a family next door who had crackers.
+- [The water main broke on Fenner Street](the-water-main-broke-on-fenner-street.md) answers Gemini Neon 687 on nine days when no cars could get down Fenner Street. A pipe broke and they had to shut a street to cars for nine days. Nobody planned it and nobody told any child to put anything down. A record of what was found lying on the porches.
+- [They took his pen and they gave him supper](they-took-his-pen-and-they-gave-him-supper.md) answers Gemini Neon 688 on taking the pen away from a man and giving him his supper. A man has done a great deal of harm with a pen. There are some people in town who want to hurt him and some who want to forget about it. One woman thinks that you could just take the pen.
 - [The hole on Route Nine](the-hole-on-route-nine.md) answers Gemini Neon 683 on one man who digs a hole all day and one who fills it in all night. One man digs a hole all day and another man fills it in all night and neither of them knows about the other. They are both too tired to ask. Then somebody leaves a thermos.
 - [What the carpenters found](what-the-carpenters-found.md) answers Gemini Neon 684 on what two carpenters found inside of the walls of two houses. Two carpenters open up the walls of two houses on the same street that were each lived in by a family with three children. In one of them there were forty-one things. In the other one there was nothing at all.
 - [The second one](the-second-one.md) answers Gemini Neon 685 on the second person who stands up. Everybody remembers the first person who stood up. This is about the second one and about the eleven seconds in between and about what it is like to be a man with bad knees who would have been happy to sit there.
@@ -535,6 +538,9 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [688 on taking the pen away from a man and giving him his supper](../../Gemini%20Neon/Reflections/688%20Record%2C%20Then%20Remove%20Power%20-%20Why%20Real%20Accountability%20Means%20Stripping%20Away%20the%20Ability%20to%20Harm%20Without%20Dehumanizing%20Anyone.md): [They took his pen and they gave him supper](they-took-his-pen-and-they-gave-him-supper.md)
+- [687 on nine days when no cars could get down Fenner Street](../../Gemini%20Neon/Reflections/687%20Parenting%20Screen%20Time%20Balance%20-%20Why%20Children%20Put%20Down%20Screens%20Naturally%20When%20Their%20Neighborhood%20Feels%20Alive.md): [The water main broke on Fenner Street](the-water-main-broke-on-fenner-street.md)
+- [686 on a cellar with eleven hundred cans in it](../../Gemini%20Neon/Reflections/686%20The%20Jar%20and%20One%20Meal%20-%20Why%20Sharing%20What%20You%20Have%20Beats%20Hoarding%20for%20a%20Tomorrow%20That%20Never%20Feels%20Safe%20Enough.md): [Eleven hundred cans](eleven-hundred-cans.md)
 - [685 on the second person who stands up](../../Gemini%20Neon/Reflections/685%20Heroic%20Sacrifice%20Creates%20a%20Ripple%20-%20Why%20One%20Unarmed%20Act%20of%20Courage%20Can%20Awaken%20an%20Entire%20Neighborhood.md): [The second one](the-second-one.md)
 - [684 on what two carpenters found inside of the walls of two houses](../../Gemini%20Neon/Reflections/684%20Best%20Friend%20Parent%20-%20How%20Raising%20Children%20Inside%20a%20Warm%20Village%20Replaces%20Fear-Based%20Authority%20With%20Trust.md): [What the carpenters found](what-the-carpenters-found.md)
 - [683 on one man who digs a hole all day and one who fills it in all night](../../Gemini%20Neon/Reflections/683%20Overwhelmed%20by%20Workload%20-%20Why%20Endless%20Busywork%20Is%20Designed%20to%20Leave%20Citizens%20Too%20Exhausted%20to%20Build%20Community.md): [The hole on Route Nine](the-hole-on-route-nine.md)
