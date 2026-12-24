@@ -35,5 +35,11 @@ It's about food and heat and who's got the keys and it's about what it'd take fo
 - [The Kitchen Table](the-fifteenth-question-23-the-kitchen-table.md)
 - [There Isn't Any Fifteenth Question](the-fifteenth-question-24-there-isnt-any-fifteenth-question.md)
 - [The Paper Cutter](the-fifteenth-question-25-the-paper-cutter.md)
+- [Noon on Friday](the-fifteenth-question-26-noon-on-friday.md)
+- [This Is Yours](the-fifteenth-question-27-this-is-yours.md)
+- [What They Did With Them](the-fifteenth-question-28-what-they-did-with-them.md)
+- [Forty-One Strips](the-fifteenth-question-29-forty-one-strips.md)
+- [A Door for Bay Three](the-fifteenth-question-30-a-door-for-bay-three.md)
+- [I Can Add](the-fifteenth-question-31-i-can-add.md)
 
 *Harlan Gap's made up and so's everybody in it and so's the form. When people have been asked how many others they could call in a crisis a good many of them really have said none. I know that and I didn't look it up.*

@@ -87,3 +87,5 @@ He'd taken out his pen. He looked at me over it.
 [Back to There Isn't Any Fifteenth Question](the-fifteenth-question-24-there-isnt-any-fifteenth-question.md)
 
 [The front of the book](README.md)
+
+[On to Noon on Friday](the-fifteenth-question-26-noon-on-friday.md)
