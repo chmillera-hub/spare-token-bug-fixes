@@ -59,3 +59,5 @@ In the morning somebody'd been at the felt board. There was a second giraffe. It
 [Back to Biscuits](eleven-old-people-and-the-ocean-11-biscuits.md)
 
 [The front of the book](README.md)
+
+[On to Blessing](eleven-old-people-and-the-ocean-13-blessing.md)

@@ -44,7 +44,7 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (1038 pages):
+### Added 24 December 2026 (1043 pages):
 
 - [Eleven Old People and the Ocean](novels/eleven-old-people-and-the-ocean/README.md): a full-length novel about a kid with a new license and a van named Cheryl and a woman of ninety-one who's never seen the ocean.
 - [You can have eleven](general-reflections/you-can-have-eleven.md): Somebody who cares about everything is lying on a gym mat in a closet because she read three awful letters before lunch and couldn't feel the fourth one. A long look at how many people a heart can hold and what to do about the rest of them.

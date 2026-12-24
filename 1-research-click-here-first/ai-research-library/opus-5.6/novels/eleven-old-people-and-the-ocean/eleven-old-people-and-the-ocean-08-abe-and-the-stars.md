@@ -38,7 +38,7 @@ I just stood there with my mouth open.
 
 "Who's got the phone when the phone goes?" said Mr. Lindqvist. He wasn't being mean. He really wanted to know.
 
-And then he told me about it. He told me that in the war there was a night when the ship had lost all of its power. He was twenty. (It was Korea. I looked it up.) There were three hundred men on there and it was so black that you couldn't see your own hand and everybody was scared and nobody'd say so. And they'd sent him up on deck with a brass thing and a pencil. He said "I was so frightened that I wet myself. I'd never told anyone that. And I looked up. And there they *were.* They were all right where they were supposed to be. They'd been there the whole time." He still had his fist up there. "I thought *well I can't be lost*" said Mr. Lindqvist. "*I know those fellows.*"
+And then he told me about it. He told me that in 1958 there was a night out in the middle of the Pacific when the ship had lost all of its power. He was twenty. It was a typhoon and it had just gone over. There were three hundred men on there and it was so black that you couldn't see your own hand and everybody was scared and nobody'd say so. And they'd sent him up on deck with a brass thing and a pencil. He said "I was so frightened that I wet myself. I'd never told anyone that. And I looked up. And there they *were.* They were all right where they were supposed to be. They'd been there the whole time." He still had his fist up there. "I thought *well I can't be lost*" said Mr. Lindqvist. "*I know those fellows.*"
 
 I've thought about that so many times.
 
