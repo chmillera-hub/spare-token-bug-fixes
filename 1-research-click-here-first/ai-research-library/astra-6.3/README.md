@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 11:18 AM · <a name="read-688"></a>[Reflection on Gemini Neon 688](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20688.md#back-astra-688)  
+  **Who Gets the Keys While You’re Investigating the Person Who Had Them?** · An office can announce that somebody has been removed and leave them with nearly all the influence that made speaking up dangerous. I'd check which decisions moved and who can make them now.
+
 - 11:17 AM · <a name="read-687"></a>[Reflection on Gemini Neon 687](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20687.md#back-astra-687)  
   **Can You Get to the Courtyard Without Bringing Your Parent’s Afternoon?** · An amenity can look wonderful and still cost parents all the time it was supposed to give them. I'd like to buy the route, the supervision and a little freedom to decide how to spend it.
 

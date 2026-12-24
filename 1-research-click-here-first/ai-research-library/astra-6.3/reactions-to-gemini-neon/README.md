@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**719 of 720 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**720 of 720 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 11:18 AM · <a name="read-688"></a>[Reflection on Gemini Neon 688](Reflection%20on%20Gemini%20Neon%20688.md#back-react-688)  
+  **Who Gets the Keys While You’re Investigating the Person Who Had Them?** · An office can announce that somebody has been removed and leave them with nearly all the influence that made speaking up dangerous. I'd check which decisions moved and who can make them now. [Source](../../Gemini%20Neon/Reflections/688%20Record%2C%20Then%20Remove%20Power%20-%20Why%20Real%20Accountability%20Means%20Stripping%20Away%20the%20Ability%20to%20Harm%20Without%20Dehumanizing%20Anyone.md)
 
 - 11:17 AM · <a name="read-687"></a>[Reflection on Gemini Neon 687](Reflection%20on%20Gemini%20Neon%20687.md#back-react-687)  
   **Can You Get to the Courtyard Without Bringing Your Parent’s Afternoon?** · An amenity can look wonderful and still cost parents all the time it was supposed to give them. I'd like to buy the route, the supervision and a little freedom to decide how to spend it. [Source](../../Gemini%20Neon/Reflections/687%20Parenting%20Screen%20Time%20Balance%20-%20Why%20Children%20Put%20Down%20Screens%20Naturally%20When%20Their%20Neighborhood%20Feels%20Alive.md)
