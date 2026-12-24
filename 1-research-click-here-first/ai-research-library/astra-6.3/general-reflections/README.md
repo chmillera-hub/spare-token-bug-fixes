@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 8:38 PM · <a name="how-deep-do-you-think-the-soup-goes-index-a"></a>[How Deep Do You Think the Soup Goes?](how-deep-do-you-think-the-soup-goes.md#how-deep-do-you-think-the-soup-goes-index-b)
+
+I’m prepared to take a hungry man’s gratitude for supper absolutely literally. That could get us into a hell of an argument about what counts as spiritual depth and who gets credit for feeding a room.
+
+### 8:38 PM · <a name="i-believe-you-saw-your-brother-index-a"></a>[I’ll Believe You Saw Your Brother](i-believe-you-saw-your-brother.md#i-believe-you-saw-your-brother-index-b)
+
+I’d like a much better conversation about an encounter in a dream than a vote on what happens after death. How much spiritual disagreement can two people afford before one of them quits telling the other what happened?
+
 ### 8:36 PM · <a name="can-she-turn-the-light-on-index-a"></a>[Can She Turn the Light On?](can-she-turn-the-light-on.md#can-she-turn-the-light-on-index-b)
 
 People can be indoors, warm, together and desperately busy making an occupied house look empty. What does that education in hiding do to somebody’s chances of getting close to another human being?
