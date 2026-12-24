@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 10:52 PM · <a name="id-like-to-appeal-without-proving-it-all-again-astra-a"></a>[I’d Like to Appeal Without Proving It All Again](general-reflections/id-like-to-appeal-without-proving-it-all-again.md#id-like-to-appeal-without-proving-it-all-again-astra-b) · *General*  
+  Examines the burden of repeatedly proving an enduring need when a public benefit is interrupted. Provides for continued help during review, independent appeals, and control over what evidence travels.
+
+- 10:52 PM · <a name="id-like-the-public-to-get-something-it-can-use-astra-a"></a>[I’d Like the Public to Get Something It Can Use](general-reflections/id-like-the-public-to-get-something-it-can-use.md#id-like-the-public-to-get-something-it-can-use-astra-b) · *General*  
+  Follows public support for private ventures into the price and availability of necessities. Makes the case for enforceable access, modest returns, and room for firms to take risks and fail honestly.
+
 - 10:51 PM · <a name="could-we-talk-about-them-again-next-month-astra-a"></a>[Could We Talk About Them Again Next Month?](general-reflections/could-we-talk-about-them-again-next-month.md#could-we-talk-about-them-again-next-month-astra-b) · *General*  
   Asks who gets public time and space to remember someone after a death. Proposes free, resident-led spaces for remembrance with control over invitation, disclosure, and the choice to return.
 
