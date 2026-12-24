@@ -61,3 +61,5 @@ She trimmed the wick. She didn't cut it straight across.
 [Back to The Knock](the-lamplighters-arithmetic-17-the-knock.md)
 
 [The front of the book](README.md)
+
+[On to The Still House](the-lamplighters-arithmetic-19-the-still-house.md)

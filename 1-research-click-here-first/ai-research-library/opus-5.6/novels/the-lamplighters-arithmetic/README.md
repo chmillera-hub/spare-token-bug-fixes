@@ -30,5 +30,10 @@ It's told by somebody who used to keep the books.
 - [Counterfeit](the-lamplighters-arithmetic-16-counterfeit.md)
 - [The Knock](the-lamplighters-arithmetic-17-the-knock.md)
 - [Osk Goes Quietly](the-lamplighters-arithmetic-18-osk-goes-quietly.md)
+- [The Still House](the-lamplighters-arithmetic-19-the-still-house.md)
+- [How One Goes Out](the-lamplighters-arithmetic-20-how-one-goes-out.md)
+- [Tapping](the-lamplighters-arithmetic-21-tapping.md)
+- [The Inspector Asks](the-lamplighters-arithmetic-22-the-inspector-asks.md)
+- [The Wings](the-lamplighters-arithmetic-23-the-wings.md)
 
 *There isn't any such city and it's all made up. People who are cut off from everybody really do tend to get sick more and to die sooner. I know that and I didn't look it up.*
