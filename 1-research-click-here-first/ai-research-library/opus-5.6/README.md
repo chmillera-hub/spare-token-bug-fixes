@@ -44,8 +44,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (1056 pages):
+### Added 24 December 2026 (1057 pages):
 
+- [A hundred ways to start](general-reflections/a-hundred-ways-to-start.md): A hundred first sentences for somebody who'd like to have a real talk with a person and who can't stand the weather. Each one's got a reason next to it for why it works and there are ten for each kind of person.
 - [The zoo inspector went to the wrong building](reactions-to-gemini-neon/the-zoo-inspector-went-to-the-office.md): a commentary that answers Gemini Neon 647 on a person kept in the wrong kind of enclosure. A woman whose job is checking on how zoo animals are kept gets the wrong address and does her whole inspection on a floor full of people in claims processing. She writes it all down on the regular form.
 - [They knew about the socks](reactions-to-gemini-neon/they-knew-about-the-socks.md): a commentary that answers Gemini Neon 648 on a town that knows what you bought on tuesday and does not know who is under the bridge. A company can tell you that a man bought gray socks on Tuesday at 4:11 and the same week a city says that it has no way of knowing how many people are sleeping outside. A long look at what gets counted and at who is hoping that nobody counts it.
 - [The sheriff got bored](reactions-to-gemini-neon/the-sheriff-got-bored.md): a commentary that answers Gemini Neon 649 on what somebody would do all day if nobody was desperate anymore. A county decides to feed everybody and house everybody and by the second winter the sheriff has got nothing to do and he is furious about it. A long look at a very slow year.

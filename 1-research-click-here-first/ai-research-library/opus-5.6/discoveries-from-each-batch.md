@@ -11,6 +11,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundredth batch and it's a hundred ways to start:
+
+- **You'd want to be quiet afterward for longer than feels natural:** he's got to go down there and look.
+- **Who else knows?** If it's nobody then you've found out what's the matter and it's something that you just fixed.
+
 ## The two hundred and ninety-ninth batch on three more Gemini essays:
 
 - **It's held by the food:** what a zoo inspector put down in the space for locks.
