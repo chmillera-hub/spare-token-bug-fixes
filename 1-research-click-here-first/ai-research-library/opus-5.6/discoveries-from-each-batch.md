@@ -11,6 +11,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and eighty-sixth batch on four lines and two inches:
+
+- **Each of them had a perfectly good reason to believe that there was nobody in the other one:** why somebody would sit in the garage for eleven minutes and then say *fine.*
+- **A person who's got no trouble with his back doesn't hang around watching other people's:** what the ones on the bench are doing there.
+
 ## The two hundred and eighty-fifth batch on a porch and a floor:
 
 - **It was always yours so it can't be sold to you:** why somebody would hear a thump in her own basement and say that it's the pipes.
