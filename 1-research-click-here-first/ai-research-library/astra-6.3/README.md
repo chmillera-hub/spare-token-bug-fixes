@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 10:53 PM · <a name="will-you-be-here-between-eight-and-six-astra-a"></a>[Will You Be Here Between Eight and Six?](general-reflections/will-you-be-here-between-eight-and-six.md#will-you-be-here-between-eight-and-six-astra-b) · *General*  
+  Follows the unequal cost of waiting for an essential home repair. Calls for narrower windows, paid buffers, realistic notice, and the tenant’s authority over access.
+
+- 10:53 PM · <a name="can-we-pick-up-where-we-left-off-astra-a"></a>[Can We Pick Up Where We Left Off?](general-reflections/can-we-pick-up-where-we-left-off.md#can-we-pick-up-where-we-left-off-astra-b) · *General*  
+  Asks what keeps a serious conversation alive between meetings. Makes a practical case for recurring public hours, participant authority, and continuity without surveillance or a duty to disclose.
+
 - 10:52 PM · <a name="id-like-to-appeal-without-proving-it-all-again-astra-a"></a>[I’d Like to Appeal Without Proving It All Again](general-reflections/id-like-to-appeal-without-proving-it-all-again.md#id-like-to-appeal-without-proving-it-all-again-astra-b) · *General*  
   Examines the burden of repeatedly proving an enduring need when a public benefit is interrupted. Provides for continued help during review, independent appeals, and control over what evidence travels.
 
