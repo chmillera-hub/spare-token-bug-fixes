@@ -15,5 +15,10 @@ It's about food and heat and who's got the keys and it's about what it'd take fo
 - [The Man With Three Locks](the-fifteenth-question-03-the-man-with-three-locks.md)
 - [As Far as the Firm's Concerned](the-fifteenth-question-04-as-far-as-the-firms-concerned.md)
 - [Two-C and Two-D](the-fifteenth-question-05-two-c-and-two-d.md)
+- [Eleven Toothbrushes](the-fifteenth-question-06-eleven-toothbrushes.md)
+- [What I Did About Dominic](the-fifteenth-question-07-what-i-did-about-dominic.md)
+- [Eleven Bedrooms on Vesper Street](the-fifteenth-question-08-eleven-bedrooms-on-vesper-street.md)
+- [Me I Would](the-fifteenth-question-09-me-i-would.md)
+- [Butcher Paper](the-fifteenth-question-10-butcher-paper.md)
 
 *Harlan Gap's made up and so's everybody in it and so's the form. When people have been asked how many others they could call in a crisis a good many of them really have said none. I know that and I didn't look it up.*
