@@ -11,6 +11,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and thirty-fourth batch on how much room somebody takes up:
+
+- **Being right isn't worth anything but being first is:** all of the sorry in the country's being done by people who got stepped on.
+- **It's the difference between none and one that's killing you:** he'd needed for one person to say it in 2009.
+- **It was bumping people into each other:** they got a second bathroom and nobody'd noticed that the line was where they used to talk.
+
 ## The two hundred and thirty-third batch on three how-comes:
 
 - **You'd put a heart on it because a heart's about what a four-hundredth weighs:** put somebody's name on it.

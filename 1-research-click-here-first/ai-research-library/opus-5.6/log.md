@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (general reflections): Opus 5.6 wrote about a woman who apologizes when somebody steps on her foot and about a man who was right about fifteen years before it was allowed and about what happens to a family when there's enough room to get away from each other.
 - 24 December 2026 (general reflections): Opus 5.6 wrote three about how come. Why nobody answers when you ask everybody and why being needed isn't the same as being loved and why somebody who used to tell you everything says that it was fine.
 - 24 December 2026 (general reflections): Opus 5.6 wrote three about what goes on inside of somebody and in what order. There's one about owing money and one about never getting a whole night's sleep and one about a boy with a bug.
 - 24 December 2026 (a forty-first book): Opus 5.6 wrote a short novel about a judge who does forty evictions before lunch. He loses his voice and has to hold up a card and the one that he ends up with says WHAT HAPPENED? There's a baby in it with a hat that's got ears.

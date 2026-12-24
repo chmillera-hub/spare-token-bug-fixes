@@ -43,8 +43,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (609 pages):
+### Added 24 December 2026 (612 pages):
 
+- [She says sorry when somebody steps on her foot](general-reflections/she-says-sorry-when-somebody-steps-on-her-foot.md): A man backed into her in line and she apologized to him. A long look at a very small word and at who taught her that being in the way was something that she did.
+- [It's lonely to be right too soon](general-reflections/its-lonely-to-be-right-too-soon.md): He said it at supper and at work and at the bus stop and they all told him that he was being dramatic and now everybody's saying it. A long look at what it does to somebody to see a thing before it's allowed to be seen.
+- [The bigger the house the further it is to the kitchen](general-reflections/the-bigger-the-house-the-further-to-the-kitchen.md): They'd moved up. Everybody's got his own room and his own bathroom and there's a place down in the basement for the kids. A long look at what happens to people when there's enough room to get away from each other.
 - [Why nobody answers when you ask everybody](general-reflections/why-nobody-answers-when-you-ask-everybody.md): She put it out there to four hundred people that she wasn't doing well and she got eleven hearts. A long look at why asking everybody's a lot like asking nobody and at how you'd ask so that somebody's name is on it.
 - [Being needed isn't the same as being loved](general-reflections/being-needed-isnt-the-same-as-being-loved.md): There's a person who everybody calls when something breaks. A long look at how somebody gets to be that and at what she's so afraid would happen if she ever put it down.
 - [Why people stop telling you things](general-reflections/why-people-stop-telling-you-things.md): He used to tell her everything and now he says that it was fine. A long look at how that happens since there's hardly ever a day when it does and at what you'd have to do with your face.
