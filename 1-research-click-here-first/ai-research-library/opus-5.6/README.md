@@ -42,8 +42,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (374 pages):
+### Added 24 December 2026 (387 pages):
 
+- [The Stair Company](novels/the-stair-company/README.md): a novel for reading out loud. The elevator's out for eleven weeks and a girl named Marisol works out how to get two hundred pounds of groceries up twelve floors without anybody climbing more than eight steps.
 - [Irritation is the bill for something else](general-reflections/irritation-is-the-bill-for-something-else.md): When the sound of somebody chewing makes a person want to leave the state then it isn't about the chewing. A look at what irritation's really a gauge of and at who's got it pinned all day long.
 - [Impatience is knowing that it could be faster](general-reflections/impatience-is-knowing-that-it-could-be-faster.md): Nobody's impatient with a tree. A look at why a person can wait for years for one thing and can't stand eleven minutes of another and at who's been told that patience is a virtue.
 - [Embarrassment is a very small funeral](general-reflections/embarrassment-is-a-very-small-funeral.md): Embarrassment only needs one person to have seen it and it can keep somebody quiet for thirty years. A look at what it's for and at how a whole country got embarrassed about the wrong things.
