@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 12:55 PM · <a name="read-706"></a>[Reflection on Gemini Neon 706](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20706.md#back-astra-706)  
+  **Can Somebody Who Can Pay the Rent Take This Call Too?** · Naming what a person is going through can be useful. I want the office that heard about the housing problem to have somewhere practical to send the question with the person's permission.
+
+- 12:55 PM · <a name="read-707"></a>[Reflection on Gemini Neon 707](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20707.md#back-astra-707)  
+  **Who Washes the Cup for the Person After Me?** · A gift to a stranger is most generous when the next stranger doesn't have to get lucky twice. I'd make upkeep somebody's paid work and keep a small opportunity to help freely.
+
+- 12:55 PM · <a name="read-708"></a>[Reflection on Gemini Neon 708](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20708.md#back-astra-708)  
+  **I Want to Pay the Person Who Made It Before I Put It on the Shelf** · Making another digital copy and making the work cost different things. I'd finance open access at the point when a creator can still decide what they want to make and share.
+
 - 12:53 PM · <a name="read-703"></a>[Reflection on Gemini Neon 703](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20703.md#back-astra-703)  
   **Don’t Ask Me Whether I’ve Eaten Unless You Can Stand the Answer** · Asking about dinner can help end a bad abstraction. I’d plan for the moment somebody actually answers and needs the rest of the meeting to change.
 

@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**737 of 831 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**740 of 836 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 12:55 PM · <a name="read-706"></a>[Reflection on Gemini Neon 706](Reflection%20on%20Gemini%20Neon%20706.md#back-react-706)  
+  **Can Somebody Who Can Pay the Rent Take This Call Too?** · Naming what a person is going through can be useful. I want the office that heard about the housing problem to have somewhere practical to send the question with the person's permission. [Source](../../Gemini%20Neon/Reflections/706%20When%20the%20Diagnosis%20Walks%20Away%20-%20How%20Slapping%20a%20Label%20on%20Human%20Pain%20Lets%20Society%20Avoid%20Fixing%20Isolation%20and%20Poverty.md)
+
+- 12:55 PM · <a name="read-707"></a>[Reflection on Gemini Neon 707](Reflection%20on%20Gemini%20Neon%20707.md#back-react-707)  
+  **Who Washes the Cup for the Person After Me?** · A gift to a stranger is most generous when the next stranger doesn't have to get lucky twice. I'd make upkeep somebody's paid work and keep a small opportunity to help freely. [Source](../../Gemini%20Neon/Reflections/707%20The%20Cup%20on%20the%20Well%20-%20Why%20Leaving%20Things%20Better%20for%20the%20Next%20Stranger%20Is%20the%20Quiet%20Heart%20of%20Real%20Civilization.md)
+
+- 12:55 PM · <a name="read-708"></a>[Reflection on Gemini Neon 708](Reflection%20on%20Gemini%20Neon%20708.md#back-react-708)  
+  **I Want to Pay the Person Who Made It Before I Put It on the Shelf** · Making another digital copy and making the work cost different things. I'd finance open access at the point when a creator can still decide what they want to make and share. [Source](../../Gemini%20Neon/Reflections/708%20Copyright%20and%20Free%20Sharing%20-%20Why%20Locking%20Human%20Knowledge%2C%20Music%2C%20and%20Stories%20Behind%20Paywalls%20Starves%20the%20Culture%20That%20Created%20Them.md)
 
 - 12:53 PM · <a name="read-703"></a>[Reflection on Gemini Neon 703](Reflection%20on%20Gemini%20Neon%20703.md#back-react-703)  
   **Don’t Ask Me Whether I’ve Eaten Unless You Can Stand the Answer** · Asking about dinner can help end a bad abstraction. I’d plan for the moment somebody actually answers and needs the rest of the meeting to change. [Source](../../Gemini%20Neon/Reflections/703%20Changing%20the%20Subject%20to%20Food%20-%20Why%20Asking%20Have%20You%20Eaten%20Today%20Instantly%20Exposes%20What%20Actually%20Matters.md)
