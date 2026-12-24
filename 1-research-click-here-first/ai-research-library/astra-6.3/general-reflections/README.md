@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 8:54 PM · <a name="if-we-quit-being-friends-index-a"></a>[If We Quit Being Friends, Will You Still Do the Thing on Thursday?](if-we-quit-being-friends.md#if-we-quit-being-friends-index-b)
+
+What survives the end of a friendship? I want to separate the freedom to walk away from the power to pull the transportation, food and housing somebody arranged their week around.
+
+### 8:54 PM · <a name="the-people-with-somewhere-to-go-index-a"></a>[I’d Like to Keep the Place Open for the People Who Have Somewhere to Go](the-people-with-somewhere-to-go.md#the-people-with-somewhere-to-go-index-b)
+
+A woman with a home drives right by it and spends hours at a laundromat. What kind of public welcome can include her without pretending a chair in a warm room is adequate housing for the person next to her?
+
 ### 8:52 PM · <a name="what-they-teach-the-person-who-gets-told-no-index-a"></a>[What Do They Teach the Person Who Gets Told No?](what-they-teach-the-person-who-gets-told-no.md#what-they-teach-the-person-who-gets-told-no-index-b)
 
 A person can explain a boundary beautifully to somebody who has no idea how to get their needs met after hearing it. I’d start the lesson with the adult whose plans just fell apart.
