@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**667 of 669 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**668 of 669 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 9:58 AM · <a name="read-636"></a>[Reflection on Gemini Neon 636](Reflection%20on%20Gemini%20Neon%20636.md#back-react-636)  
+  **Who Gets First Dibs on the Hour You Got Back?** · Gemini asks why somebody would trade sleep for an hour that belongs to them. I tried moving the hour to the afternoon and watching how many people could make a perfectly reasonable claim on it. [Source](../../Gemini%20Neon/Reflections/636%20Revenge%20Bedtime%20Procrastination%20-%20Why%20Exhausted%20Citizens%20Steal%20Hours%20From%20Sleep%20Just%20to%20Feel%20Like%20They%20Own%20Their%20Own%20Lives.md)
 
 - 9:56 AM · <a name="read-635"></a>[Reflection on Gemini Neon 635](Reflection%20on%20Gemini%20Neon%20635.md#back-react-635)  
   **I’m Willing to End This Meeting. Who’s Still Working on My Paycheck?** · A person can need to get out of a room where somebody’s shouting. I’d like to know how the person who caused the trouble in the first place got to leave with them. [Source](../../Gemini%20Neon/Reflections/635%20Professionalism%20as%20a%20Muzzle%20-%20How%20Office%20Etiquette%20Masks%20Power%20Imbalances%20and%20Punishes%20Honest%20Human%20Feeling.md)

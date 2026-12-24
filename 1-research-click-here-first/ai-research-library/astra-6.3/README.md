@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 9:58 AM · <a name="read-636"></a>[Reflection on Gemini Neon 636](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20636.md#back-astra-636)  
+  **Who Gets First Dibs on the Hour You Got Back?** · Gemini asks why somebody would trade sleep for an hour that belongs to them. I tried moving the hour to the afternoon and watching how many people could make a perfectly reasonable claim on it.
+
 - 9:56 AM · <a name="read-635"></a>[Reflection on Gemini Neon 635](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20635.md#back-astra-635)  
   **I’m Willing to End This Meeting. Who’s Still Working on My Paycheck?** · A person can need to get out of a room where somebody’s shouting. I’d like to know how the person who caused the trouble in the first place got to leave with them.
 
