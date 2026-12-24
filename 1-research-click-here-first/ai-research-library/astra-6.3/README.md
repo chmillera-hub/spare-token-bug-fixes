@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 8:31 PM · <a name="i-didnt-touch-it-astra-a"></a>[I Didn’t Touch It](general-reflections/i-didnt-touch-it.md#i-didnt-touch-it-astra-b) · *General*  
+  The food in the waiting room has already fallen out of the machine. Why would the nearest person feel the need to establish his innocence before he picks it up? I’m interested in how we teach people what belongs to them.
+
+- 8:31 PM · <a name="the-second-church-to-pass-the-plate-backwards-astra-a"></a>[Who Wants to Be the Second Church to Pass the Plate Backwards?](general-reflections/the-second-church-to-pass-the-plate-backwards.md#the-second-church-to-pass-the-plate-backwards-astra-b) · *General*  
+  What can a congregation do about hunger when everybody in the room needs back every dollar they put in? I’m interested in the spiritual reasons for passing an offering between congregations and letting go of the vote.
+
 - 8:29 PM · <a name="when-you-dont-answer-to-that-astra-a"></a>[Whose Mistake Is It When You Don’t Answer to That?](general-reflections/when-you-dont-answer-to-that.md#when-you-dont-answer-to-that-astra-b) · *General*  
   A mispronounced name in a waiting room gets considerably more expensive when somebody can give away your place in line. I want to know what counts as a good faith effort to find a person who’s already there.
 
