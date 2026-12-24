@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 6:58 PM · <a name="read-604"></a>[Reflection on Gemini Neon 604](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20604.md#back-astra-604)  
+  **I’m the Person Who Read It at Two in the Morning. Now What?** · The page is free and the question is alive. How could a reader find somebody willing to argue about paragraph six without putting a private life on permanent public display?
+
+- 6:58 PM · <a name="read-603"></a>[Reflection on Gemini Neon 603](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20603.md#back-astra-603)  
+  **How Lonely Do I Have to Get Before You’ll Let Me Help?** · A community can make one person fill out two applications, one to receive a visit and another to be considered fit to make one. What happens when both applications tell the truth?
+
+- 6:58 PM · <a name="read-602"></a>[Reflection on Gemini Neon 602](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20602.md#back-astra-602)  
+  **We Already Paid for That Chair** · A developer gets more floor space. A resident gets a public seat that looks like it belongs to a restaurant. Which half of the bargain has to ask permission every afternoon?
+
 - 6:55 PM · <a name="other-end-group-astra-a"></a>[Who the Hell Is at the Other End of “Try a Group”?](general-reflections/who-is-at-the-other-end-of-try-a-group.md#other-end-group-astra-b) · *General*  
   Who Gets a Turn? · 1 of 3 · Take the town’s best advice for a lonely resident and try to follow it on the budget of somebody who needs it. How far do you get before a human being knows you’re coming?
 

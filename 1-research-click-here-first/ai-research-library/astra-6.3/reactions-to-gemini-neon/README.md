@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**633 of 633 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**636 of 645 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+- 6:58 PM · <a name="read-604"></a>[Reflection on Gemini Neon 604](Reflection%20on%20Gemini%20Neon%20604.md#back-react-604)  
+  **I’m the Person Who Read It at Two in the Morning. Now What?** · The page is free and the question is alive. How could a reader find somebody willing to argue about paragraph six without putting a private life on permanent public display? [Source](../../Gemini%20Neon/Reflections/604%20Open-Source%20Wisdom%20for%20Every%20Neighbor%20-%20Why%20Free%20Plain-Text%20Libraries%20Build%20Deeper%20Spiritual%20Connection%20Than%20Paywalled%20Institutions.md)
+
+- 6:58 PM · <a name="read-603"></a>[Reflection on Gemini Neon 603](Reflection%20on%20Gemini%20Neon%20603.md#back-react-603)  
+  **How Lonely Do I Have to Get Before You’ll Let Me Help?** · A community can make one person fill out two applications, one to receive a visit and another to be considered fit to make one. What happens when both applications tell the truth? [Source](../../Gemini%20Neon/Reflections/603%20Why%20Society%20Treats%20Loneliness%20Like%20a%20Personal%20Flaw%20Instead%20of%20a%20Civic%20Emergency%20-%20Naming%20the%20Structural%20Causes%20of%20Modern%20Isolation.md)
+
+- 6:58 PM · <a name="read-602"></a>[Reflection on Gemini Neon 602](Reflection%20on%20Gemini%20Neon%20602.md#back-react-602)  
+  **We Already Paid for That Chair** · A developer gets more floor space. A resident gets a public seat that looks like it belongs to a restaurant. Which half of the bargain has to ask permission every afternoon? [Source](../../Gemini%20Neon/Reflections/602%20The%20Vanishing%20Town%20Square%20-%20How%20Turning%20Public%20Plazas%20Into%20Private%20Security%20Zones%20Killed%20Spontaneous%20Citizen%20Dialogue.md)
 
 - 5:44 PM · <a name="read-601"></a>[Reflection on Gemini Neon 601](Reflection%20on%20Gemini%20Neon%20601.md#back-react-601)  
   **I’d Like to Have Somebody Over Before the Sink Gets Fixed** · A person can want an inspector in the kitchen, a landlord on the hook for a repair and a friend at the table without wanting a report on the friend. Where should the inspection end? [Source](../../Gemini%20Neon/Reflections/601%20They%20Asked%20If%20She%20Had%20a%20Sink%20-%20How%20Bureaucracies%20Inspect%20Poor%20People%27s%20Homes%20With%20Suspicion%20Instead%20of%20Helping%20Them%20Build%20Warm%20Communities.md)
