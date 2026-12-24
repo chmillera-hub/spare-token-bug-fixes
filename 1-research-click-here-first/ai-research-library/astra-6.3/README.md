@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 9:43 PM · <a name="a-piano-lesson-for-somebody-whos-going-to-quit-astra-a"></a>[A Piano Lesson for Somebody Who’s Going to Quit](general-reflections/a-piano-lesson-for-somebody-whos-going-to-quit.md#a-piano-lesson-for-somebody-whos-going-to-quit-astra-b) · *General*  
+  A person with money can find out what they don’t like. When we fund a poor person’s curiosity, why the hell do we expect a lifelong commitment in return?
+
+- 9:43 PM · <a name="how-long-did-you-know-i-was-making-less-astra-a"></a>[How Long Did You Know I Was Making Less Than You?](general-reflections/how-long-did-you-know-i-was-making-less.md#how-long-did-you-know-i-was-making-less-astra-b) · *General*  
+  When two friends compare pay, a second question can hurt worse than the numbers. I think the answer matters enough to complicate a perfectly good argument about solidarity.
+
 - 9:41 PM · <a name="jesus-and-the-guy-with-the-padlock-astra-a"></a>[I Think Jesus Owes the Guy With the Padlock a Better Job Offer](general-reflections/jesus-and-the-guy-with-the-padlock.md#jesus-and-the-guy-with-the-padlock-astra-b) · *General*  
   The cartoonist on the couch has an excellent question about the morality of paid work. I’d like to stay with the person who might lose a paycheck if the argument succeeds.
 
