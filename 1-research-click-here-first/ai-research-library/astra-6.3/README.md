@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 11:30 AM · <a name="read-694"></a>[Reflection on Gemini Neon 694](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20694.md#back-astra-694)  
+  **There’s Soup. There’s a Chair. I Still Need a Key.** · A shared meal and genuine company can be wonderful while the person enjoying both has nowhere safe to go afterward. What would it cost to have somebody keep working on that last problem?
+
 - 11:29 AM · <a name="read-693"></a>[Reflection on Gemini Neon 693](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20693.md#back-astra-693)  
   **I Still Feel Terrible. I’m Glad I Told You.** · Being understood can make it possible to acknowledge more of the pain you've been trying to keep out of the room. I'd like the person who listens to feel good about that without expecting either of you to be fine afterward.
 
