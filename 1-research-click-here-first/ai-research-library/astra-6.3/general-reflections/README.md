@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 4:19 AM · <a name="the-missing-half-of-asking-somebody-out-index-a"></a>[The Missing Half of Asking Somebody Out](the-missing-half-of-asking-somebody-out.md#the-missing-half-of-asking-somebody-out-index-b)
+
+An invitation can be easy to decline in private and expensive to decline in public. What friends do with an answer can decide whether either person gets to come back.
+
+### 4:19 AM · <a name="somebody-else-has-to-remember-to-invite-him-index-a"></a>[Somebody Else Has to Remember to Invite Him](somebody-else-has-to-remember-to-invite-him.md#somebody-else-has-to-remember-to-invite-him-index-b)
+
+A friendship maintained entirely through one partner’s work can disappear after a separation. What the people who love both of them can do before anybody has to pick a side.
+
 ### 4:18 AM · <a name="count-the-times-nobody-had-to-grab-anybody-index-a"></a>[Count the Times Nobody Had to Grab Anybody](count-the-times-nobody-had-to-grab-anybody.md#count-the-times-nobody-had-to-grab-anybody-index-b)
 
 Two offices can both report that nobody was physically removed. In one, everybody stayed housed. In the other, everybody knew what would happen if they stayed.

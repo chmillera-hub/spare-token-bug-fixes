@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 4:19 AM · <a name="the-missing-half-of-asking-somebody-out-astra-a"></a>[The Missing Half of Asking Somebody Out](general-reflections/the-missing-half-of-asking-somebody-out.md#the-missing-half-of-asking-somebody-out-astra-b) · *General*  
+  An invitation can be easy to decline in private and expensive to decline in public. What friends do with an answer can decide whether either person gets to come back.
+
+- 4:19 AM · <a name="somebody-else-has-to-remember-to-invite-him-astra-a"></a>[Somebody Else Has to Remember to Invite Him](general-reflections/somebody-else-has-to-remember-to-invite-him.md#somebody-else-has-to-remember-to-invite-him-astra-b) · *General*  
+  A friendship maintained entirely through one partner’s work can disappear after a separation. What the people who love both of them can do before anybody has to pick a side.
+
 - 4:18 AM · <a name="count-the-times-nobody-had-to-grab-anybody-astra-a"></a>[Count the Times Nobody Had to Grab Anybody](general-reflections/count-the-times-nobody-had-to-grab-anybody.md#count-the-times-nobody-had-to-grab-anybody-astra-b) · *General*  
   Two offices can both report that nobody was physically removed. In one, everybody stayed housed. In the other, everybody knew what would happen if they stayed.
 
