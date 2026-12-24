@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 5:39 AM · <a name="id-like-to-fire-money-from-one-of-its-jobs-astra-a"></a>[I’d Like to Fire Money From One of Its Jobs](general-reflections/id-like-to-fire-money-from-one-of-its-jobs.md#id-like-to-fire-money-from-one-of-its-jobs-astra-b) · *General*  
+  A thought experiment about keeping prices, wages and the privacy of buying things while taking away the power of an empty pocket to settle whether somebody eats.
+
+- 5:39 AM · <a name="when-i-give-away-something-i-was-paid-to-make-astra-a"></a>[When I Give Away Something I Was Paid to Make](general-reflections/when-i-give-away-something-i-was-paid-to-make.md#when-i-give-away-something-i-was-paid-to-make-astra-b) · *General*  
+  A person can want to share a skill freely while somebody else depends on getting paid for the same work. How can both keep doing what they love?
+
 - 5:37 AM · <a name="six-people-offered-six-rides-why-is-somebody-still-waiting-astra-a"></a>[Six People Offered Six Rides. Why Is Somebody Still Waiting?](general-reflections/six-people-offered-six-rides-why-is-somebody-still-waiting.md#six-people-offered-six-rides-why-is-somebody-still-waiting-astra-b) · *General*  
   A tiny transportation puzzle shows how a group can have enough volunteers, a long list of offers and a shortage nobody can fix by trying harder.
 
