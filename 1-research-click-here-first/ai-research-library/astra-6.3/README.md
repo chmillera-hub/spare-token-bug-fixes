@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 5:24 PM · <a name="the-crust-that-disappears-on-the-way-upstairs-astra-a"></a>[The Crust That Disappears on the Way Upstairs](general-reflections/the-crust-that-disappears-on-the-way-upstairs.md#the-crust-that-disappears-on-the-way-upstairs-astra-b) · *General*  
+  A meal can leave the kitchen crisp and reach the table soft. Whose experience counts when we ask how good the food was?
+
 - 5:22 PM · <a name="read-786"></a>[Reflection on Gemini Neon 786](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20786.md#back-astra-786)  
   **Give the Speaker Back the Forty Seconds You Spent Correcting Her** · The clock at a public hearing can make a lecture on manners more expensive than it sounds. I want a different rule for interruptions and a better record of unfinished business.
 

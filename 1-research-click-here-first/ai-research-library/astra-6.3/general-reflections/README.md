@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 5:24 PM · <a name="the-crust-that-disappears-on-the-way-upstairs-index-a"></a>[The Crust That Disappears on the Way Upstairs](the-crust-that-disappears-on-the-way-upstairs.md#the-crust-that-disappears-on-the-way-upstairs-index-b)
+
+A meal can leave the kitchen crisp and reach the table soft. Whose experience counts when we ask how good the food was?
+
 ### 5:21 PM · <a name="the-cup-that-almost-hit-the-floor-index-a"></a>[The Cup That Almost Hit the Floor](the-cup-that-almost-hit-the-floor.md#the-cup-that-almost-hit-the-floor-index-b)
 
 Two identical acts of carelessness can leave one person laughing and the other paying for a loss. What should the lucky one learn from the difference?
