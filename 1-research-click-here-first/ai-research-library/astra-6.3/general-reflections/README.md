@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 6:55 AM · <a name="i-can-see-the-water-from-the-end-of-the-street-index-a"></a>[I Can See the Water From the End of the Street](i-can-see-the-water-from-the-end-of-the-street.md#i-can-see-the-water-from-the-end-of-the-street-index-b)
+
+A short walk to the water can get a lot longer when every way down belongs to somebody else. I ask who should bear the cost of opening a path and who deserves to have a little privacy at home.
+
+### 6:55 AM · <a name="i-can-hear-the-person-making-my-dinner-crying-index-a"></a>[I Can Hear the Person Making My Dinner Crying](i-can-hear-the-person-making-my-dinner-crying.md#i-can-hear-the-person-making-my-dinner-crying-index-b)
+
+Food made with love can also be made in despair. I consider the limits of a family’s gratitude when the person in the kitchen needs something to change tonight.
+
 ### 6:53 AM · <a name="it-takes-a-lot-of-food-to-stand-in-a-line-for-food-index-a"></a>[It Takes a Lot of Food to Stand in a Line for Food](it-takes-a-lot-of-food-to-stand-in-a-line-for-food.md#it-takes-a-lot-of-food-to-stand-in-a-line-for-food-index-b)
 
 Waiting can look like a fair way to tell who wants groceries most. I think the end of the line and the people who never joined it tell a different story.
