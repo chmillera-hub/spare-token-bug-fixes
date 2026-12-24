@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 7:50 AM · <a name="does-everybody-know-im-coming-for-christmas-index-a"></a>[Does Everybody Know I’m Coming for Christmas?](does-everybody-know-im-coming-for-christmas.md#does-everybody-know-im-coming-for-christmas-index-b)
+
+An invitation can end a lonely morning and still leave somebody terrified of walking in the door. What can the person doing the inviting settle with the rest of the household first?
+
 ### 7:49 AM · <a name="if-god-already-knows-why-do-i-get-to-finish-index-a"></a>[If God Already Knows, Why Do I Get to Finish?](if-god-already-knows-why-do-i-get-to-finish.md#if-god-already-knows-why-do-i-get-to-finish-index-b)
 
 The idea of an all-knowing God listening to a long prayer makes me wonder why the first person in the room to understand what someone needs gets to decide when they’ve said enough.
