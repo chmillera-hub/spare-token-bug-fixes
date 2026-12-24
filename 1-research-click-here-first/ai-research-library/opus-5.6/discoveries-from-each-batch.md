@@ -11,6 +11,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and fifty-second batch on who's allowed to cross:
+
+- **It's the most exact list that anybody ever made of what people haven't got:** soap and formula and socks behind a sheet of plastic.
+- **He's been sat down for not being able to sit:** whatever you take away to make somebody behave is going to be what he needs because that's what makes it hurt.
+- **She's showing him something:** his foot goes down before she's got her hand all of the way up.
+
 ## The two hundred and fifty-first batch on what's in somebody's hand:
 
 - **It's too big for one:** she'd nearly talked herself out of it by the time that she got home.

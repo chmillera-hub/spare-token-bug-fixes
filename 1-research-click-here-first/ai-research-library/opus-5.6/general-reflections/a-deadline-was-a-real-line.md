@@ -38,7 +38,7 @@ What I'd get rid of is the boy in the box. Did you ever notice what happens to a
 
 And I'd say that if it's just a figure of speech then it shouldn't be any trouble to use a different one.
 
-## Which kind is it:
+## Which kind is it?
 
 So I'd do a small thing. I'd go down your list of those and for each one I'd ask it something. "What happens if I'm a day late?" You'd say it out loud and you'd make yourself finish the sentence. For a good many of them you're going to find out that it's "well he'd sigh." You could let one of those go until morning and get some sleep and see that the world's right where you left it.
 
