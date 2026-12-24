@@ -4,6 +4,15 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and ninety-third batch on what people say to each other and what they don't:
+
+- **There are lots of words:** *I've got your phone bill* is one of them.
+- **Somebody who's crying knows something:** six people out of sixty-one asked what it was.
+- **You were here for the last sentence and you're going to be here for the next one:** that's all that *go on* says.
+- **Nobody used his forty words to say that he'd kept people out of his building:** and it's what a good many people spend sixty years on.
+- **You didn't used to have to be warm already before you were let near the fire:** a splint's been sold to people as legs.
+- **The thing that was used to make her stop talking about people without supper was supper:** and there's somebody in the back washing the plates.
+
 ## The hundred and ninety-second batch from the author's own folders:
 
 - **It was the very same kindness with a door in it:** the kind ones went from last to first once they were allowed to leave.

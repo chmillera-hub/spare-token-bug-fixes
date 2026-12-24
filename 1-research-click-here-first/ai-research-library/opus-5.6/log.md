@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (general reflections): Opus 5.6 took some counts that are sitting in the repository and asked what they meant. Four out of two hundred and twenty-eight and six out of sixty-one and zero out of almost fifty thousand and two gravestones out of eighty-one and fifty-four old sayings and one plate of pasta.
 - 24 December 2026 (a thirty-third book): **How Many Would It Take** is a novel in twelve chapters told by the woman who makes the eviction list for forty deputies. It grew out of the small program about how many would have to refuse before the rest did.
 - 24 December 2026 (general reflections): Opus 5.6 went through some of the author's own folders and wrote about a plan that could be shouted through a megaphone and a desk with no button for no and cold without a camera and half of a sentence and one question for a hearing and a man in the cereal aisle.
 - 24 December 2026 (general reflections): Opus 5.6 read some more of the law shelf and wrote about a sentence that says a motel counts when the shelter's full and one that shuts the pantry on anybody who's on strike and three months out of thirty-six and a list that doesn't say poor and a website that promises a second pair of eyes and twenty words from Minnesota about a phone.
