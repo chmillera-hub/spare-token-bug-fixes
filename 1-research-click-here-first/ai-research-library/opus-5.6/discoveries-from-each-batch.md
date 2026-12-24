@@ -11,6 +11,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and seventy-second batch on a laugh and a furnace:
+
+- **They keep:** a sentence like that'll sit there for just about ever and it doesn't go bad.
+- **It isn't keeping him safe:** it's keeping it from being theirs.
+
 ## The two hundred and seventy-first batch on a mailbox and a grate:
 
 - **It was never about the flyer:** you couldn't get a drone to say *bills.*

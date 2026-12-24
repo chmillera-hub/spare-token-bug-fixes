@@ -34,7 +34,7 @@ If you add that up then there are about twenty-six hours a week that've gone out
 
 And the two of them don't know it. That's what I can't stand. She looks at the pan and she looks at the boots and she thinks that it's *him.* He looks at her back. They're two people who got robbed on the same night by the same man and they've each found the other one standing in the kitchen.
 
-I don't think that you could come up with a better way to do it. If somebody took twenty-six hours out of your house with a crowbar then you'd both be out in the yard with flashlights. This way they'll never look past the refrigerator. They might split up over it. A great many do. There'll be a judge who asks them what the matter was and they'll say "we just grew apart" and there'll be two rents.
+I don't think that you could think of a better way to do it. If somebody took twenty-six hours out of your house with a crowbar then you'd both be out in the yard with flashlights. This way they'll never look past the refrigerator. They might split up over it. A great many do. There'll be a judge who asks them what the matter was and they'll say "we just grew apart" and there'll be two rents.
 
 ## Everybody's tired:
 

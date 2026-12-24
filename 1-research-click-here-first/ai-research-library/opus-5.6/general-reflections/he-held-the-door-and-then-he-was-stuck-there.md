@@ -6,7 +6,7 @@
 
 He'd gotten there at the same time as a lady with a box so he held the door. That's all that he was going to do. But there was a fellow in back of her who was close enough so that you couldn't very well let it go in his face and then there was somebody with a stroller. And then there was a man who was a good thirty feet off and he saw the door being held and he started to *run* because he didn't want to put anybody out. He was about seventy. So now you couldn't let go because he was running.
 
-It went on like that. I've seen it get to eleven. They were all saying "thank you" and "oh, thanks" and each one of them figured that he was only one person. Nobody took it from him. It's no one's fault at all. He was standing there with his arm out and his package under his chin and he was thinking "how do I get *out* of this?"
+It went on like that. I've seen it get to eleven. They were all saying "thank you" and "oh thanks" and each one of them figured that he was only one person. Nobody took it from him. It's no one's fault at all. He was standing there with his arm out and his package under his chin and he was thinking "how do I get *out* of this?"
 
 It's funny and I'd like to leave it funny for a minute. It's about the nicest jam that a person could be in.
 
@@ -28,7 +28,7 @@ Has anybody tried?
 
 There's something that I had to go around to the other side to see. Why's it so heavy? You'd think that somebody would've put in one of those that slide open by themselves. If there are eleven people going in and there's a stroller and a man who's seventy then maybe the problem isn't manners.
 
-Her mother needed somebody to be there and there's a good way to do that and it costs money and there are countries where it just gets paid for. There'd have been a woman who stops by in the morning and one at night and a day place with a van. She could've gone over there on Sundays and been a *daughter.* Somebody looked at that and he thought "but there's already a person holding it." He put it in a report. They've got a name for it. They'll call it *informal care* and they've worked out what it'd come to if they had to pay for it and it's something like six hundred billion dollars a year in this country. That's how much is getting held up by people's arms.
+Her mother needed somebody to be there and there's a good way to do that and it costs money and there are countries where it just gets paid for. There'd have been a woman who stops by in the morning and one at night and a day place with a van. She could've gone over there on Sundays and been a *daughter.* Somebody looked at that and he thought "but there's already a person holding it." He put it in a report. They've got a name for it. They'll call it *informal care* and they've worked out what it'd add up to if they had to pay for it and it's something like six hundred billion dollars a year in this country. That's how much is getting held up by people's arms.
 
 So it's not that nobody's noticed her. They've counted her very carefully. She's in the *budget.* They're counting on it that she won't let go because there's an old woman on the steps.
 

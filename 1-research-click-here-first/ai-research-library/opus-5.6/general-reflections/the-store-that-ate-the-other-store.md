@@ -36,7 +36,7 @@ I'd be careful here because people do like them. There's many a mother who had a
 
 But "if they wanted it then they'd stock it" isn't how it goes. They don't stock it because it's got to be kept cold and somebody has to go through it every morning and throw some of it out and that's a *person* and you'd have to pay him. A can of sausages will sit there until the end of the world and it won't ask anybody for a raise. So what's on the shelf was picked by what's the least trouble to the people who own the shelf. The people in the town got asked about as much as the sausages did.
 
-And I'd put this to anybody who says that it's cheap. They sell it to you *small.* It's a dollar and a quarter for a little bag of flour and it looks like nothing. If you go and work it out by the pound then it's often a good deal more than it is at the big place that she can't get to. That's an old, old trick. You charge somebody extra for not having enough and you put it in a yellow bag so it looks like a present.
+And I'd put this to anybody who says that it's cheap. They sell it to you *small.* It's a dollar and a quarter for a little bag of flour and it looks like nothing. If you go and work it out by the pound then it's often a good deal more than it is at the big place that she can't get to. That's a very old trick. You charge somebody extra for not having enough and you put it in a yellow bag so it looks like a present.
 
 ## What they did in one town:
 

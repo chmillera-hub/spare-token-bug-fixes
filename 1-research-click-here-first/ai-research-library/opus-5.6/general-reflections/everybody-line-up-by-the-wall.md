@@ -50,7 +50,7 @@ I think that's a very good thing to bring up. There's a kind of a drill that I h
 
 That's a thing that grown people did because they wouldn't do the other thing. They could've done something about the guns or about that boy who hadn't been spoken to since September. They made it be the *kids'* job.
 
-So I'd look at what it is that you're putting in. The one with the tree says *there's a way out and we're all going together and somebody's going to count you.* Nobody ever got a nightmare off of that. If you do one with the dresser then what the kid's going to get is that if his bed's ever on the lawn then the whole street'll come out. I can't think of anything that'd make him less scared. He's been wondering about it. He'd heard you on the phone.
+So I'd look at what it is that you're putting in. The one with the tree says *there's a way out and we're all going together and somebody's going to count you.* Nobody ever got a nightmare off of that. If you do one with the dresser then what the kid's going to get is that if his bed's ever on the lawn then the whole street'll be out there. I can't think of anything that'd make him less scared. He's been wondering about it. He'd heard you on the phone.
 
 ## Who counts:
 

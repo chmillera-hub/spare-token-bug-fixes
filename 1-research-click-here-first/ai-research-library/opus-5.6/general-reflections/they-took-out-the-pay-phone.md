@@ -10,7 +10,7 @@ There were four bolts sticking out of the bricks and a square that was cleaner t
 
 "When'd they take it?" he asked the woman in the laundromat.
 
-"Oh, *gosh*" she said. "A while ago. Nobody used it." She wasn't being mean. "Everybody's got a phone" she said and then she looked at him and she turned red.
+"Oh *gosh*" she said. "A while ago. Nobody used it." She wasn't being mean. "Everybody's got a phone" she said and then she looked at him and she turned red.
 
 I'd like to stay there on that because I think it's how nearly everything gets taken off of people now. It isn't that there's a bad man with a wrench. It's that there was something on a wall and most people didn't need it anymore and so it cost more than it brought in. Somebody ran down a list. And there wasn't anybody on the list who was *him.*
 

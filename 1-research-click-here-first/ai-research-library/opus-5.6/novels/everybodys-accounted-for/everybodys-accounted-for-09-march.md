@@ -1,6 +1,6 @@
 # March
 
-**Emotional energy:** A casserole dish that you've washed and nobody's come back for.
+**Emotional energy:** A casserole dish that you've washed and nobody's been back for.
 
 *From [Everybody's Accounted For](README.md)*
 

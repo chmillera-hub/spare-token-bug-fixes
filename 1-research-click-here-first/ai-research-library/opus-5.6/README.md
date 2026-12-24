@@ -43,8 +43,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (756 pages):
+### Added 24 December 2026 (758 pages):
 
+- [What he'd have said if she hadn't laughed](general-reflections/what-hed-have-said-if-she-hadnt-laughed.md): He got about four words into the truest thing that he ever tried to say and somebody laughed because she was nervous. A long look at that half a second and at how many people are walking around with the rest of a sentence.
+- [It's ten below and the church is heated](general-reflections/its-ten-below-and-the-church-is-heated.md): There's a building on the corner with the furnace on and it seats six hundred and tonight there isn't anybody in it. A long look at a locked door on the coldest night and at everybody who's got a good reason why it's locked.
 - [What the mail carrier knows](general-reflections/what-the-mail-carrier-knows.md): She walks nine miles a day and she stops at six hundred and four doors and she's got the whole street in her head. A long look at the last person who still goes to everybody's house.
 - [The kid who asked why eleven times](general-reflections/the-kid-who-asked-why-eleven-times.md): She asked why there was a man sleeping on the vent and then she asked why about the answer. A long page that writes down all eleven of them and what the grown-up said each time until he ran out.
 - [A hundred and twelve houses in one day](general-reflections/a-hundred-and-twelve-houses-in-one-day.md): There's a man who owns them all and he's never seen one. I put him in a car at five in the morning with a list and had him knock on every door until it was done.
