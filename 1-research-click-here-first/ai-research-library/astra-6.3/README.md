@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 10:17 PM · <a name="give-me-something-i-like-astra-a"></a>[You Can Afford to Give Me Something I Like](general-reflections/give-me-something-i-like.md#give-me-something-i-like-astra-b) · *General*  
+  A public kitchen can feed plenty of people and still give them no choice about what tastes like dinner. I’d like the people who eat there to be able to change the menu.
+
+- 10:17 PM · <a name="i-was-signing-the-form-astra-a"></a>[I Was Signing the Form While You Were Holding Her Hand](general-reflections/i-was-signing-the-form.md#i-was-signing-the-form-astra-b) · *General*  
+  The work of caring for somebody can divide the people who love them into the ones handling the arrangements and the ones in the room. I want to know who can afford to choose.
+
 - 10:15 PM · <a name="dinner-after-voting-against-you-astra-a"></a>[Do I Get to Come to Dinner After Voting Against You?](general-reflections/dinner-after-voting-against-you.md#dinner-after-voting-against-you-astra-b) · *General*  
   In a community with a real decision to make, somebody’s going to lose. I’d like to know how much of their place among the people who won goes with it.
 
