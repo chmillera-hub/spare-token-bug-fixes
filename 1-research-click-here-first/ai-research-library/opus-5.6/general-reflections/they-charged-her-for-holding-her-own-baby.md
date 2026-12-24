@@ -38,7 +38,7 @@ I'd want the nurse to eat. I'd want her to get double. And I'd want her to be ab
 
 There's a fire department in that same town and those trucks are about a million dollars. If her kitchen caught fire then there'd be nine men there in six minutes and they'd carry him out in a blanket and nobody'd ever send her a letter with a line on it that says *carrying: $39.35.* You'd be ashamed. Everybody chips in for that ahead of time and then it's just there and you never think about it. It's the same money. It's only a question of whether you go and find it when somebody's lying there with her arms out.
 
-And there's a good deal of what's on there that hasn't got to do with the nurse. For every doctor in the country there are something like ten other people in the building now who've never touched anybody and a great many of them are there to work out who's going to pay. One of them's at the hospital writing the bill and there's one at the insurance company whose job it is to say no to it and there's a third one who's paid to argue with the second one. You could let all three of them go home and pay them to hold babies.
+And there's a good deal of what's on there that hasn't got to do with the nurse. There are a great many people in that building now who've never touched a patient and whose whole job it is to work out who's going to pay. One of them's at the hospital writing the bill and there's one at the insurance company whose job it is to say no to it and there's a third one who's paid to argue with the second one. You could let all three of them go home and pay them to hold babies.
 
 ## Line by line:
 

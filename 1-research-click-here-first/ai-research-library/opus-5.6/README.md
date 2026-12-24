@@ -43,8 +43,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (646 pages):
+### Added 24 December 2026 (658 pages):
 
+- [Eleven Miles an Hour](novels/eleven-miles-an-hour/README.md): a short novel about a man with a very good ear and a truck that'll only do eleven miles an hour and the street that it never turned down.
 - [They charged her for holding her own baby](general-reflections/they-charged-her-for-holding-her-own-baby.md): There's a line on a hospital bill and what it's for is that they let her hold him. A long look at a piece of paper with four pages of numbers and at what would be left if you took out everything that nobody'd say to her face.
 - [The last time through the empty rooms](general-reflections/the-last-time-through-the-empty-rooms.md): Everything's in the truck and somebody goes back in by herself to look. A long look at what she's looking for and at what it's like when there's a man standing in the door who's got a gun and says that she's got four minutes.
 - [The ice cream truck didn't turn down that street](general-reflections/the-ice-cream-truck-didnt-turn-down-that-street.md): You could hear it two blocks over and every kid on Pruitt Street stood at the curb with a quarter. It never turned. A long look at how a grown man decides which streets have got children on them.
