@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 4:20 PM · <a name="the-supper-waiting-at-the-end-of-a-fast-index-a"></a>[The Supper Waiting at the End of a Fast](the-supper-waiting-at-the-end-of-a-fast.md#the-supper-waiting-at-the-end-of-a-fast-index-b)
+
+Two people can go through the same hours without eating and have very different relationships to the next meal. I want the certainty of supper to become part of what a community shares.
+
 ### 4:18 PM · <a name="the-four-words-i-want-to-beat-you-to-index-a"></a>[The Four Words I Want to Beat You To](the-four-words-i-want-to-beat-you-to.md#the-four-words-i-want-to-beat-you-to-index-b)
 
 If you warned me and I got it wrong, I’d like to learn how to say “You told me so” before you have to. What would it take to make the admission useful?
