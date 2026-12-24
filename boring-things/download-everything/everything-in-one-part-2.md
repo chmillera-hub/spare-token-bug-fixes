@@ -1,11 +1,19 @@
 # Everything in one file part 2 of 4
 
-This part joins 928 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 936 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- 1-research-click-here-first/mobius-strip-picture-of-physics/division-finding.md
+- 1-research-click-here-first/mobius-strip-picture-of-physics/expression-continuum-reflection.md
+- 1-research-click-here-first/mobius-strip-picture-of-physics/gravity-pi-reflection.md
+- 1-research-click-here-first/mobius-strip-picture-of-physics/half-angle-finding.md
+- 1-research-click-here-first/mobius-strip-picture-of-physics/hidden-spin-finding.md
+- 1-research-click-here-first/mobius-strip-picture-of-physics/hilbert-space-reflection.md
+- 1-research-click-here-first/mobius-strip-picture-of-physics/knots-from-cutting.md
+- 1-research-click-here-first/mobius-strip-picture-of-physics/ladder-finding.md
 - 1-research-click-here-first/mobius-strip-picture-of-physics/mobius-physics.txt
 - 1-research-click-here-first/mobius-strip-picture-of-physics/notebook-physics-ideas.md
 - 1-research-click-here-first/mobius-strip-picture-of-physics/packing-test.md
@@ -934,6 +942,633 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: 1-research-click-here-first/mobius-strip-picture-of-physics/division-finding.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/division-finding.md
+
+# Mobius strips that divide and join
+
+> **About this page:** One AI model (Claude) wrote this page on 1 December 2026 from questions the author of this repository asked in a chat and from two animations Claude built while answering. The animations sit in this folder as dividing-animation.html and joining-animation.html. No other person has reviewed the page yet.
+
+## What happens to the half twist when a Mobius strip pinches in two like a bacterium?
+
+The question pictures a Mobius strip that stretches longer and longer and wobbles until two flat stretches of the strip touch face to face in the middle. The strip then reconnects at the touching spot into two separate loops the way a dividing bacterium pinches in two.
+
+- The half twist travels whole into one of the two new loops and the other new loop is a plain ring with no twist because a closed strip can only hold whole half turns: the edges of a strip only line up again where the strip meets itself after zero or one or two or more half turns and a quarter turn would leave the strip meeting itself crooked.
+- Odd and even get passed down without fail because going once around the parent loop is the same trip as going once around each new loop one after the other (the short bridge at the reconnection spot gets crossed once in each direction so the bridge cancels out). An odd parent with one half twist therefore always makes one odd loop and one even loop.
+- In a simple springy model where twist energy grows with the square of the half twists packed into one loop the split into one half twist and zero half twists costs 1 unit while a split into two same-handed half twists and one opposite-handed half twist (which still adds up to one) costs 5 units so the plain split is the cheapest.
+- After a second round of dividing the four loops in the cheapest case are one Mobius strip still holding the original half twist and three plain rings. The count of one-sided loops among the four always stays odd (one or three) because the odd and even rule holds at every division.
+- A plain ring could also split into a left-handed Mobius strip and a right-handed Mobius strip because a left half twist and a right half twist add up to zero. That split stores extra twist energy and resembles the way a real electron and a real positron can appear together only when energy is supplied (a possible reading in the ribbon picture of this folder where a left-handed twist could be an electron and a right-handed twist a positron).
+
+## What changes when the half twist is spread out along the strip?
+
+- A half twist spread over much of the strip makes the two stretches that are about to touch lean at an angle because the twist runs through them and two leaning stretches cannot press their flat faces together.
+- Before touching each stretch could turn the shortest way until it stands straight up. That turning pushes twist out of one half of the strip and gathers the whole half twist into the other half.
+- The half that wins is the half holding the middle of the twist (the spot where the strip lies flattest). In the animation with the twist spread evenly over the whole strip the back stretch turns 30° and the front stretch turns 60° while a twist spread over half the strip needs one stretch to turn 30° and a twist spread over a tenth or a quarter of the strip needs no turning because the twist already sits inside one half.
+- If the middle of the twist sat exactly on a touching spot the two choices would cost the same turning and tiny wobbles would decide which loop gets the half twist.
+- The winning loop keeps the twist spread out: with an evenly spread twist the winning loop ends up with its half twist spread evenly around its whole length.
+
+## What happens when two Mobius strips join into one?
+
+Joining runs the division backward. Two Mobius strips drift together until the ends that face each other press their flat faces together and then reconnect into one loop with a narrow waist that opens into a ring.
+
+- Two Mobius strips always join into a ring with two sides because each strip brings an odd number of half twists and two odd numbers add up to an even number.
+- Two right-handed strips or two left-handed strips join into a ring with one full twist because same-handed half twists add up. The full twist cannot leave the ring without cutting the strip but a stretchy ring could trade the full twist for one loop of coiling in space.
+- A right-handed strip and a left-handed strip join into a plain ring because the two half twists turn opposite ways and undo each other once they slide together. The earlier computer test on the page named twist-joining-finding.md found the same adding and cancelling for strips joined end to end.
+- In the ribbon picture a left-handed and a right-handed half twist cancelling could resemble a real electron and a real positron meeting and leaving nothing twisted behind (a possible reading only because the energy accounting has not been checked).
+
+## How do the animations show one side and two sides?
+
+- The joining animation paints each strip with rainbow paint. A plain ring carries the rainbow on one face and gray on the other face while a Mobius strip carries the rainbow on both faces as one unbroken run because traveling along a Mobius strip carries a traveler from one face onto the other face.
+- The joining animation starts with two plain rings and a plus button that cuts each ring and turns one cut end half a turn and joins the ends again so the gray face fills in with rainbow as each ring turns one-sided.
+- A finger held on the joining picture and dragged turns the view so a visitor can look at each twist from every angle.
+- The dividing animation has buttons for how much of the strip the half twist is spread over (10% and 25% and 50% and 75% and 100%). The joining animation has buttons for two right-handed strips or two left-handed strips or one of each and for how much of each strip the half twist is spread over (25% and 50% and 100%).
+
+Play the dividing animation at https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/mobius-strip-picture-of-physics/dividing-animation.html
+
+Play the joining animation at https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/mobius-strip-picture-of-physics/joining-animation.html
+
+## What has not been checked?
+
+- The energy numbers were worked out by hand in a simple springy model and no full simulation of a real stretchy ribbon has tested them.
+- The rule that each touching stretch turns the shortest way is an assumption built into the dividing animation.
+- A real ribbon can trade twist for coiling in space so the signed count of left and right half twists could shift into coiling while the odd and even rule for one side or two sides holds no matter how the ribbon coils.
+
+
+---
+
+# FILE: 1-research-click-here-first/mobius-strip-picture-of-physics/expression-continuum-reflection.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/expression-continuum-reflection.md
+
+# What if emotional expression is a continuum with several channels working at once?
+
+> **About this page:** An AI chatbot (Claude) wrote this short reflection and the two points under the reflection. The reflection is the chatbot's interpretation and no person has rechecked the reflection. The reflection borrows the Mobius strip from this folder as a picture for feelings and is not a claim about physics.
+
+A strip of paper with a half twist joined end to end is called a Mobius strip. A finger can travel the whole length of a Mobius strip without lifting because the twist joins both faces of the paper into one unbroken path. That unbroken path is a useful picture for emotional expression. A feeling begins as an inner experience while the brain works out what the feeling means. The same feeling continues into the face as a tightening around the eyes or a softening of the mouth. The feeling continues into the body as a lean forward or crossed arms. The feeling continues into the voice as speed and volume and into words such as "today was heavy for me". Each channel stays its own channel and all of the channels run at the same moment. A listener takes in the whole set at once so the channels shape each other. The words "I'm fine" said with a flat voice and lowered eyes carry a different message from the same words said with a smile because the voice and the eyes change what the words mean. So a person who wants to be understood can check whether the channels are telling one story. A person who wants to understand someone else can take in the face and the body and the voice along with the words because each channel adds something the other channels left out.
+
+- A Mobius strip is a strip of paper with a half twist joined end to end and the unbroken path along a Mobius strip is a picture for a feeling that runs without a break through inner experience and facial movement and body language and tone of voice and words.
+- The words "I'm fine" said with a flat voice and lowered eyes carry a different message from the same words said with a smile because the channels shape each other.
+
+
+---
+
+# FILE: 1-research-click-here-first/mobius-strip-picture-of-physics/gravity-pi-reflection.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/gravity-pi-reflection.md
+
+# Reflection on gravity and pi and the ribbon picture
+
+> **About this page:** One AI model (Claude) wrote this page on 1 December 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The last two parts (gravity levels added up and gravity set to exactly pi squared) answer later questions from the same day. The numbers are measurements from the program gravity_pi_checks.py in the folder boring-things/research-program-files/mobius-strip-calculations and the printed results sit beside the program. The physics is standard and the page claims no new result. The history of the meter and the belt fact are stated from memory. The links to the ribbon picture of this folder are offered as ways of imagining and not as tested physics. No other person has reviewed the page yet.
+
+## Why does gravity of 9.81 sit close to pi squared?
+
+The closeness of 9.81 to pi squared = 9.8696 traces to how people defined the meter and the second so the 0.063 gap traces to human measuring choices and to the spin and shape of the Earth and not to a missing piece of a ribbon.
+
+- A pendulum takes 2 × pi × the square root of (length ÷ gravity) for a full back-and-forth swing so a pendulum whose swing takes exactly 2 seconds (1 second each way) has a length of gravity ÷ pi squared.
+- In the 1790s people seriously considered defining the meter as the length of that 2-second pendulum and gravity would then have equaled exactly pi squared in meters per second squared because the meter would have been built from gravity and pi.
+- People set the meter at one ten-millionth of the distance from the North Pole to the equator instead. That meter came out 0.64% longer than the 2-second pendulum (0.9936 meters) so gravity reads 0.9936 × pi squared = 9.807 and the gap of 0.063 is exactly the mismatch between a meter built from the size of the Earth and a meter built from the pendulum.
+- In feet per second squared gravity reads 32.17 and pi squared vanishes from the picture. A number that changes when the ruler changes cannot carry a message from the particles themselves because the particles do not know which ruler people picked.
+- Gravity at sea level runs from 9.7803 at the equator to 9.8322 at the poles because the spin of the Earth flings things outward at the equator and the bulge puts the equator farther from the center. That spread of 0.052 is almost as big as the 0.063 gap and nowhere on the surface of the Earth does gravity reach 9.8696.
+
+## Where does pi really sit inside gravity?
+
+Pi lives in the shape of space and not in the number 9.81.
+
+- Gravity weakens with the square of distance because the pull spreads over the surface of a sphere and a sphere surface is 4 × pi × the radius squared. The flow form of the classic gravity law says the total gravity flowing through any closed surface equals 4 × pi × G × the mass inside. The same 4 × pi sits inside the electric force for the same sphere reason and the unit-free strength of electricity is 1 ÷ 137.036.
+- The number of space dimensions decides the pi: in two dimensions a pull spreads around a circle of 2 × pi × r and weakens like 1/r and in three dimensions the pull spreads over 4 × pi × r squared and weakens like 1/r squared and in four dimensions the pull spreads over 2 × pi squared × r cubed and weakens like 1/r cubed.
+- In the theory of gravity as curved space and time circles near a mass fall short of flat-space pi. In flat space a step of one meter outward from a circle grows the circumference by 2 × pi meters while near a mass the circumference grows a little less for each measured meter. The shortfall is 7 parts in 10 billion at the surface of the Earth and about 2 parts in a million at the surface of the Sun and it reaches 100% at the edge of a black hole where the circumference stops growing at all. The main equation of that theory reads curvature = 8 × pi × G ÷ (the speed of light to the power 4) × the mass and energy present and the 8 × pi equals 2 × 4 × pi which ties the theory back to the sphere spreading of the classic law.
+- Light grazing the Sun bends by 4 × G × M ÷ (c squared × the radius of the Sun) = 1.751 arcseconds which is twice what the older law alone predicts and astronomers have measured that bend.
+- The orbit of Mercury turns an extra 6 × pi × G × M ÷ (c squared × the size of the orbit × (1 − the stretch of the orbit squared)) each lap which adds up to 42.98 arcseconds per century and matches measurements.
+- A black hole with the mass of the Sun would have an edge radius of 2 × G × M ÷ c squared = 2953 meters and an edge area of 16 × pi × G squared × M squared ÷ c to the power 4 = 110 million square meters. The theory predicts a faint glow with 8 × pi in the bottom of the formula at about 0.00000006 kelvin for that mass but nobody has measured that glow.
+
+## How could the ribbon picture meet pi in gravity?
+
+- The picture of gravity as flat strips flowing inward toward matter produces the 4 × pi on its own because an inward flow toward a planet has to cross every sphere drawn around the planet so the same flow spreads over 4 times the surface at double the distance and the pull drops to a quarter.
+- A walk along a Mobius strip lands on what looked like the other side after one lap and needs two laps to return. Electrons and protons behave the same way: after one full turn of 360 degrees (2 × pi) the quantum state flips sign and only after two full turns of 720 degrees (4 × pi) does the state return. As far as the chatbot knows a belt held at both ends shows the same thing because a twist of two full turns can be undone without letting go while a twist of one full turn cannot. So the Mobius signature is a clean factor of 2 (4 × pi against 2 × pi) and not a small leftover like 0.06 which means a ribbon property would show up as a doubling or a halving in physics.
+- Quantum waves repeat every full turn which is why the quantum constant appears as h ÷ (2 × pi) all over physics. Nobody has a tested theory of how quantum particles produce gravity so the particle-level story of gravity is still open.
+
+## Which numbers could test the ribbon picture against gravity?
+
+Unit-free numbers stay the same in meters or in feet so unit-free numbers are where a missing or extra piece of a ribbon would show up if one exists:
+
+- The electric push between a proton and an electron is 2.27 × 10 to the power 39 times stronger than the gravity pull between them.
+- The unit-free gravity strength between two protons (G × the proton mass squared ÷ (the reduced quantum constant × the speed of light)) is 5.9 × 10 to the power −39.
+
+A ribbon model that explains gravity would need to produce numbers like these from the length and twist and spin rate of the strips.
+
+## What happens when the gravity levels at whole-number distances get added up?
+
+1/n squared is the inverse square law so 1 + 1/4 + 1/9 + … adds up the strength of gravity at 1 and 2 and 3 and more radii away from the center of a planet.
+
+- Gravity is 9.807 at the surface of the Earth (1 radius from the center) and 2.452 at 2 radii and 1.090 at 3 radii and 0.613 at 4 radii and 0.392 at 5 radii because each level is 9.807 × 1/n squared. Adding every level gives 9.807 × pi squared/6 = 16.131.
+- Picture a straight row of equal beads with a test point at one end so the nearest bead sits at distance 1 and the next at 2 and so on forever. The total pull equals the pull of the nearest bead × pi squared/6 = 1.6449 so the nearest bead supplies 60.79% of the total which is 6/pi squared (the same number as the chance that two random whole numbers share no factor).
+- Lifting 1 kilogram completely out of the gravity of the Earth takes 62.48 million joules when the pull weakens smoothly with distance. Holding the pull at the starting value of each whole-radius step gives a staircase total that is pi squared/6 times bigger (102.77 million joules) because the smooth area under 1/x squared from 1 outward is exactly 1 while the staircase adds 1 + 1/4 + 1/9 + …
+- Every whole-number distance splits into primes in one way so the row of beads splits into prime families. Beads at 1 and 2 and 4 and 8 and more pull 4/3 and beads at 1 and 3 and 9 and 27 and more pull 9/8 and beads at the powers of 5 pull 25/24. Multiplying the pulls of all the families gives the pull of the whole row because each distance such as 12 = 2 × 2 × 3 gets built exactly once from one choice in each family (1/12 squared = 1/2 to the power 4 × 1/3 squared). So the prime product for pi squared/6 is the gravity of the whole row assembled from prime families.
+
+## What if the meter were redefined so gravity equals exactly pi squared?
+
+Shrinking the meter by 0.64% to the length of the 2-second pendulum (0.993621 of a meter today) makes gravity exactly pi squared in the new units at the latitude where the pendulum was measured.
+
+- The gravity levels become pi squared = 9.8696 and pi squared/4 = 2.4674 and pi squared/9 = 1.0966 and so on and they add up to pi squared × pi squared/6 = pi to the power 4 divided by 6 = 16.2348 against 16.131 with the meter of today.
+- pi to the power 4 divided by 6 equals exactly 15 × (1 + 1/16 + 1/81 + 1/256 + …) where the sum runs over 1 divided by each whole number to the fourth power and the second term is 1/16 = 1 over 2 to the power 4. The total sits 1.5% above 16 = 2 to the power 4 = 4 squared and the chatbot guesses that the closeness to 16 is luck among small numbers while the identity with fourth powers is exact.
+- A pendulum swings back and forth in 2 × the square root of the length in seconds so a length of 1 swings in 2 seconds and a length of 4 in 4 seconds and a length of 16 in 8 seconds. Length 4 is the only length where the swing time in seconds equals the length in new meters because 2 × the square root of L equals L only when the square root of L is 2 which is the same fact as 2 + 2 = 2 × 2.
+- A length of 2 swings in 2.8284 seconds which is the multiplying middle of 2 and 4 and doubling any pendulum multiplies the swing time by the square root of 2 = 1.41421 (that echo holds in any units because swing time grows with the square root of length). A pendulum that swings in pi seconds is pi squared/4 = 2.4674 new meters long and one that swings in e seconds is e squared/4 = 1.8473 new meters long.
+- A dropped object falls pi squared/2 = 4.9348 new meters in the first second.
+- The radius of the Earth is 6411899 new meters so a satellite skimming the surface circles once in 2 × the square root of the radius = 5064 seconds = 84.4 minutes which is the formula of a pendulum as long as the radius of the Earth. Falling through a straight tunnel through the center would take the square root of the radius = 42.2 minutes (with even density inside the Earth and no air).
+- The fall through the tunnel still takes 2532.2 seconds = 42.2 minutes under the pendulum meter because the second keeps its length and only distances get written with numbers 0.64% bigger (the top speed at the center reads 7904 meters per second today and 7955 new meters per second). The pi outside the formula pi × the square root of (radius ÷ gravity) cancels the pi squared inside so the time becomes just the square root of the radius in new meters. A real change of the pull to 9.8696 meters per second squared on an Earth of the same size would shorten the fall to 2524.1 seconds = 42.07 minutes (8.1 seconds faster) because the fall time shrinks with the square root of gravity. The 42.2 minutes assumes even density inside the Earth and no air and under that assumption any straight tunnel between two points on the surface takes the same time. As far as the chatbot knows a model with the dense core of the real Earth shortens the fall through the center to about 38 minutes.
+- The adjustment only works at one latitude because gravity runs from 9.780 to 9.832. The pi leaves the gravity formulas because the meter swallowed pi squared while other numbers get messier: the speed of light would read 301716994 new meters per second. e shows up in none of the clean gravity formulas which fits the pattern where pi belongs to swinging and turning while e belongs to growth and decay. Unit-free numbers such as the bead ratio 1.6449 and the square root of 2 for doubling a pendulum stay the same under every ruler.
+
+
+---
+
+# FILE: 1-research-click-here-first/mobius-strip-picture-of-physics/half-angle-finding.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/half-angle-finding.md
+
+# The half-angle rule can come from random directions in three dimensions
+
+November 12 2026
+
+## The question
+
+The main document in this folder says that the half-angle rate for entangled pairs "was put in by assumption and was not derived from the shape of the ribbon". This page tests whether a simple rule about directions in space can produce the half-angle rate so that the rate no longer has to be put in as a formula.
+
+## What the half-angle rate is
+
+Entangled pairs are two particles created together and each particle goes to a detector which is a device that can be pointed in any direction. Experiments show that the share of pairs giving matching results depends on the angle between the two detectors. The measured share follows the half-angle rate which means the share equals the square of the cosine of half the angle. In plain numbers the share is 100 percent at an angle of 0 degrees and about 85 percent at 45 degrees and 50 percent at 90 degrees and about 15 percent at 135 degrees and 0 percent at 180 degrees.
+
+## The rule that was tested
+
+The rule uses three arrows because an arrow is the simplest way to picture a direction.
+
+- The twist arrow is the direction of the twist of the far strip.
+- The detector arrow is the direction the far detector points.
+- The hidden arrow points in an evenly random direction at the moment of measurement. One possible picture is the flat face of a ribbon that tumbles freely so that the face is equally likely to point any way.
+
+The far strip agrees with the twist arrow when the hidden arrow sits lower along the detector direction than the twist arrow does. "Lower along the detector direction" means that if the detector arrow points straight up then the tip of the hidden arrow is at a smaller height than the tip of the twist arrow.
+
+## What the computer check found
+
+The program ran one million random hidden arrows for each angle and also worked out the exact share with no randomness.
+
+Finding 1. In a space with three dimensions the rule gives exactly the half-angle rate. The simulated shares matched the half-angle rate within 0.001 at every angle tested.
+
+- At 22.5 degrees quantum physics gives 0.9619 and the rule in three dimensions gives 0.9619.
+- At 45 degrees quantum physics gives 0.8536 and the rule gives 0.8536.
+- At 67.5 degrees quantum physics gives 0.6913 and the rule gives 0.6913.
+- At 135 degrees quantum physics gives 0.1464 and the rule gives 0.1464.
+
+The match is exact because of an old proven fact about balls. When a ball is cut into slices of equal thickness like a loaf of bread every slice carries the same amount of outer skin. The fact means the height of an evenly random point on a ball is evenly spread between the bottom and the top. So the share of hidden arrows that sit lower than the twist arrow grows in a straight line with the height of the twist arrow and that height is the cosine of the angle. One half plus one half of the cosine of an angle is the same number as the square of the cosine of half the angle.
+
+Finding 2. In a space with two dimensions the rule fails. A hidden arrow that is random around a circle gives a share that changes in a straight line with the angle (0.7500 at 45 degrees where experiments need 0.8536). Experiments rule out the straight line. This matters for the main document because the main document pictures randomness as the circling tip of a corkscrew and a circling tip is a random point on a circle.
+
+Finding 3. In a space with four or more dimensions the rule overshoots. Physicists use a combined test score to judge entangled pairs. Any rule where the results are set in advance cannot score above 2.000 and quantum physics cannot score above 2.828 and experiments agree with 2.828.
+
+- The rule in two dimensions scores 2.000.
+- The rule in three dimensions scores 2.828.
+- The rule in four dimensions scores 3.273.
+- The rule in five dimensions scores 3.536.
+- The rule in ten dimensions scores 3.940 and the score creeps toward 4.000 as the count of dimensions grows.
+
+Three is therefore the only count of dimensions where this rule matches what experiments measure.
+
+Finding 4. A full run of pairs in three dimensions matched quantum physics with detectors pointing anywhere in space and not only inside one flat plane. The run also showed that no message can be sent because the average result at the far end stayed at zero (within 0.001) no matter where the first detector pointed.
+
+## What this could mean for the ribbon picture
+
+The half-angle rate can now rest on two simpler assumptions in place of an assumed formula. The first assumption is that some hidden direction is evenly random in three dimensions at the moment of measurement. The second assumption is the lower-than rule described above.
+
+The result also fits one sentence in the main document. The main document says a Mobius strip "may be the simplest flat thing that reaches into three directions of space". The rule on this page works only when the hidden direction has three directions of space to point into.
+
+## What stays unproven
+
+- The rule is still an assumption because nothing shows that space is built from ribbons or that a ribbon face tumbles evenly.
+- The rule still needs the whole ribbon to respond as one object at the same instant because a proven result in physics says no rule with results set in advance can score above 2.000.
+- The rule for a single particle in three dimensions is already in print. A short search of published research was done later on 12 November 2026 and the page named three-dimensions-check.md in this folder reports what the search found and adds three new tests.
+- No other person has rerun the program which means the numbers on this page are unconfirmed.
+
+## How to check this page
+
+The program is named half_angle_from_directions.py and sits in the folder boring-things/research-program-files/mobius-strip-calculations in this repository. The program needs only Python with the numpy package and prints every number on this page.
+
+## Who made this page
+
+> **Who wrote this:** An AI chatbot (Claude) ran the test and wrote this page.
+
+
+---
+
+# FILE: 1-research-click-here-first/mobius-strip-picture-of-physics/hidden-spin-finding.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/hidden-spin-finding.md
+
+# What a picture of a Mobius strip cannot tell a physicist
+
+> **About this page:** One AI model (Claude) wrote this page and ran the computer tests on 22 December 2026. The author of this repository noticed that a spinning Mobius strip looks like a strip turning inside out and asked what that illusion could mean for physicists if the building blocks of the universe are close relatives of Mobius strips. The page takes that assumption as a starting point and follows where the assumption leads. No experiment has tested whether particles are strips and no other person has reviewed the page yet.
+
+The animations for this page run at this address and the button named Frozen pair shows the strip that matters most here: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/spinning-shapes/inside-out-mobius.html
+
+## The short answer:
+
+The illusion could matter to physicists because a picture of a bare Mobius strip leaves out half of the motion. A strip can spin like a frisbee and a strip can roll inside out in place. An unpainted strip makes exactly the same picture either way when the roll runs at half the speed of the spin.
+
+The computer tests on this page turned up something bigger than the illusion. A Mobius strip can look perfectly frozen while its material races around the loop. The frozen looking strip carries real spin and real magnetism that no picture shows. Electrons have the same strange habit because electrons carry spin and magnetism while nobody has ever seen any part of an electron turn.
+
+## One picture fits endless motions:
+
+A camera watching a bare strip can measure one number which is how fast the picture turns. The strip has two numbers which are how fast the strip spins and how fast the strip rolls. The picture shows the spin plus twice the roll so many different pairs add up to the same picture.
+
+Each line below makes the same picture turning once per unit of time:
+
+- **Spin of 1 and no roll:** the strip turns like a frisbee.
+- **No spin and a roll of one half:** the strip stays in place and turns inside out.
+- **Spin of 2 and a roll of one half backward:** the strip spins twice as fast as the picture shows.
+- **Spin of 1 backward and a full roll forward:** the strip spins the opposite way from what the picture shows.
+
+The last line carries a warning for anybody studying tiny strips. A strip spinning left and a strip spinning right could look identical in every frame of a movie. A physicist who reads the spin direction off a picture of a bare strip could be exactly backward.
+
+## The strip that looks frozen:
+
+Now pick a spin of 1 and roll the strip backward by one half. The two motions cancel in the picture and the shape stops moving. The material keeps streaming around the loop because every slice that leaves a spot gets replaced by an identical slice.
+
+Factories already run this strip. [Many conveyor belts get a half twist so both sides wear equally](https://www.optica-opn.org/home/newsroom/2023/january/optical_mobius_strips_yield_new_secrets/). A clean belt with no scratches could look parked while the belt runs at full speed and one chalk mark on the rubber would show the truth in an instant.
+
+A painted spot riding on the frozen looking strip returns upside down after 1 lap. The spot returns the right way up after 2 laps because the half twist flips the spot once per lap. An electron also needs two full turns before the electron matches its starting state. The main document in this folder uses a traveler walking on the strip to picture those two turns. The frozen looking strip gives the traveler a job because the traveler is now the moving material that carries the spin.
+
+## A blind test with six instruments:
+
+The program gave a spinning strip and a rolling strip the same size and the same mass and the same electric charge. Charge and mass were shared out evenly from slice to slice. Then the program asked what each instrument would read.
+
+- **A camera cannot tell the strips apart.** The two shapes matched to 15 decimal places over 2 full turns.
+- **An electric charge detector cannot tell the strips apart.** The electric push at 200 spots around the strips matched to 15 decimal places because the charge sits in the same places at every moment.
+- **An ordinary gravity scale cannot tell the strips apart.** Plain gravity depends on where the mass sits and the mass sits in the same places too.
+- **A radar gun bouncing off a mirror smooth strip cannot tell the strips apart.** The two motions differ just by material sliding along the surface and a perfect mirror gives no echo from sliding.
+- **A gyroscope test can tell.** The spinning strip had an angular momentum of 1.14 and the rolling strip had zero. Angular momentum means the stubbornness that keeps a spinning wheel from tipping.
+- **A magnet can tell.** The spinning strip acted like a bar magnet with a strength of 0.57 and the rolling strip had a bar magnet strength of zero.
+
+Energy also tells the strips apart. The spinning strip held about 65 times more energy of motion than the rolling strip. Energy adds to mass so the spinning strip would weigh a tiny bit more on a scale fine enough to notice.
+
+The rolling strip is not silent to every instrument. Rolling charge makes a small ring of magnetism that closes on itself like a snake holding its tail. Physicists call that ring an anapole which means a magnet with no north pole and no south pole. The magnetic field outside the rolling strip was about 44 times weaker than the field outside the spinning strip.
+
+The lesson for a physicist is to ask what flows and not just what the thing looks like. Questions about shape and charge and weight can all come back with the same answers for two strips that are doing completely different things.
+
+## Physicists have met this puzzle in real life:
+
+- **Nobody could read the length of a day on Saturn for decades.** [Saturn has no landmarks to track and its magnetic field hides the turning](https://science.nasa.gov/missions/cassini/scientists-finally-know-what-time-it-is-on-saturn/). Saturn was a planet with no painted patch. Researchers found the answer of 10 hours and 33 minutes and 38 seconds by reading ripples that the planet's vibrations leave in the rings.
+- **A perfectly round atomic nucleus does not count as rotating at all.** [Quantum physics gives a perfect sphere no way to rotate because no reference point changes](https://physicsworld.com/?p=30538). A nucleus has to be stretched into a shape like a football before its turning shows up in experiments. Nature seems to skip any turning that would leave no mark anywhere.
+- **Some light beams have a built in trade between turning and rolling.** [Researchers in 2016 measured light whose combined turning comes in half steps](https://research-portal.st-andrews.ac.uk/en/publications/there-are-many-ways-to-spin-a-photon-half-quantization-of-a-total/). The combination was an uneven mix of two kinds of turning. The Mobius strip has the same kind of uneven mix because one unit of spin trades for one half unit of roll.
+- **Light trapped in a tiny Mobius strip fits half waves around the loop.** [An experiment published in 2023 sent light around twisted rings a few tens of micrometers wide](https://www.optica-opn.org/home/newsroom/2023/january/optical_mobius_strips_yield_new_secrets/). A plain ring holds a whole number of waves. A Mobius ring can hold a half number because the wave returns flipped after one lap.
+- **Some particle models already contain this exact illusion.** [One study simulated a knotted ring of energy whose colors twist around the ring](https://arxiv.org/pdf/1610.01571). Rotating the inner colors made the whole ring spin so the authors treated the inner turning and the outer spinning as the same thing.
+- **An iron bar can hide spin and then let the spin out.** [An iron bar hanging from a thread starts to turn when a magnetic field flips its magnetism](https://www6.slac.stanford.edu/news/2019-01-14-effect-einstein-helped-discover-100-years-ago-offers-new-insight-puzzling-magnetic). The bar looked motionless the whole time its electrons were carrying that spin.
+- **Gravity itself can feel hidden turning.** [Four gyroscopes orbiting the Earth drifted by about 37 thousandths of an arcsecond per year](https://arxiv.org/pdf/1105.3456) with a margin of about 7 because the spinning Earth drags space around. The prediction was 39. A turning mass and a still mass of the same shape therefore differ in a way that a plain scale would miss.
+
+## What the illusion could mean if building blocks are Mobius strips:
+
+**Spin direction could be invisible in the shape.** The main document says the spin of a particle could be the literal spinning of the strip. The tests here add a caution because the turning of the picture and the turning of the material are two separate things. Real experiments sort spin up from spin down with magnets and the strip picture gives a reason why a magnet is the right tool.
+
+**The frozen strip could explain why electrons do not burn out.** An electric charge pattern that keeps changing gives off light and loses energy. A charged Mobius strip whose picture turns has a changing pattern because the strip is lopsided so everyday physics says that strip would glow and wind down. The frozen looking strip has a steady pattern and a steady current and [a steady current gives off no light](https://arxiv.org/pdf/2105.08421). A strip picture of the electron would therefore do best with the frozen looking strip because the frozen looking strip could keep its spin forever.
+
+**The electron cloud already behaves like the frozen strip.** The cloud of an electron in an atom can hold one steady shape while [a current circulates inside the cloud](https://faculty.washington.edu/seattle/physics541/virtual.pdf). A steady cloud with a hidden current is the same kind of thing as a steady strip with hidden streaming.
+
+**Half steps of spin could come from the flip.** A wave running around a Mobius strip returns upside down after one lap. The wave has to fit one half of a wave or three halves of a wave around the loop to join up with itself. Electrons carry one half unit of spin so a wave sliding around a frozen looking strip lands on the right family of numbers. The light experiment from 2023 shows that real waves on real Mobius strips can do this.
+
+**A strip that just rolls could look like a neutrino from the outside.** Here is a guess that follows from the numbers. The rolling strip has no bar magnet and does have the ring of magnetism called an anapole. Physicists have worked out that [a neutrino that is its own antiparticle could have an anapole and no other magnetic or electric strength](https://arxiv.org/pdf/hep-ph/9606258). The main document pictures the neutrino as a simple fast strip. The guess has a gap because a pure roll has zero spin and a real neutrino carries one half unit of spin so a neutrino strip would need some hidden sliding too.
+
+**A smooth strip made of nothing but space may have no slices to label.** Paint is something a person adds. If no instrument of any kind could tell a slide from standing still then the slide would be a word and not an event. The round nucleus suggests that nature does not count an unmarkable motion. So the thing streaming around the strip would have to be something that can be felt such as a wave or a charge.
+
+## Numbers a strip electron would have to hit:
+
+These measured numbers are the toughest tests for the strip picture because a picture that misses them would not be describing an electron.
+
+- **Magnet strength:** A strip whose charge and mass stream together is half as magnetic as a real electron for the same spin. Physicists measure 2.00232 and the simple strip gives 1. One way to close the gap would be a strip where all of the charge streams and just 49.94 percent of the mass streams. The main document says mass could have two sources which are the squeeze of the Higgs field and the motion of the strip. A mass split almost evenly between a part that streams and a part that sits could land near the measured number. That split is a guess that nobody has derived from the strip picture yet.
+- **Size:** Collision experiments find [no sign of any width in the electron down to about 0.28 billionths of a billionth of a meter](https://arxiv.org/pdf/2506.02450). A strip streaming at the speed of light would need a loop roughly 700000 times wider than that limit to carry the measured spin. The strip picture would need a reason why a collision feels a point. One possible reason is that the charge belongs to the twist and the main document describes the twist as having no width.
+- **Sameness:** Every electron carries exactly the same amount of spin. A rubber strip can stream at any speed so the strip needs a rule that allows just certain speeds. Waves that have to fit around the loop supply that kind of rule.
+
+## Tests a person could run on a table:
+
+- **A copper strip and a compass:** Bend a copper strip into a loop with a half twist and leave a small gap and connect a small battery through a resistor that keeps the current low. The strip looks exactly the same with the current on or off. A compass inside the loop should swing when the current is on because moving charge makes magnetism.
+- **A twisted belt on a swivel stool:** Mount a small motorized belt with a half twist flat on a stool that turns freely. The belt would keep one shape while running. The stool should turn slowly the opposite way when the motor starts because the hidden streaming carries angular momentum and the total has to stay the same.
+- **A scratch on the belt:** Watch a clean twisted belt and guess whether the belt is running. Then add one scratch. One scratch turns an unanswerable question into an easy one.
+
+## What stays open:
+
+- The match for charge and gravity was exact because the program shared charge and mass evenly from slice to slice. Paper of even thickness holds slightly more material on the outer edge than the inner edge so a paper strip would match closely and not perfectly.
+- The program used everyday physics with no speed limit and no quantum rules. A real particle would need both.
+- The program tested one strip with one width and one evenly spread twist. A strip with a sharp twist in one place could give different numbers.
+
+## The frozen strip and a quiet person:
+
+A quiet face is a picture too. The same quiet face could fit grief or deep thought or relief or nothing in particular because a face shows one small part of what a mind and body are carrying. A person across the table who reads the quiet as "nothing is going on" could be as wrong as the camera pointed at the running belt.
+
+The strip suggests a kinder instrument than staring. A magnet finds the hidden current because a magnet brings something of its own close enough to interact. A person can do the same by sharing something true first such as "I have been missing an old friend all week and I am wondering what has been going through your mind." The other person might answer with a flood or might answer "nothing" and either answer tells more than the picture did.
+
+## Where the programs sit:
+
+The program hidden_spin_lab.py and its printed results sit in the folder boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts. The check that the two shapes match sits in the same folder as same_shape_check.py.
+
+
+---
+
+# FILE: 1-research-click-here-first/mobius-strip-picture-of-physics/hilbert-space-reflection.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/hilbert-space-reflection.md
+
+# How Hilbert space could be expressed in the Mobius strip picture
+
+> **About this page:** One AI model (Claude) wrote this page on 27 November 2026 after the author of this repository asked how Hilbert space might be expressed in the ribbon picture of the main document in this folder. The parts about whole-number labels and sliding quantities were added the same day after the author asked which variables of a Mobius strip are discrete and which are continuous. The page holds the chatbot's reflections and is a way of imagining. The page is not tested physics and no other person has reviewed the page.
+
+## What Hilbert space is in plain words
+
+Hilbert space is the bookkeeping that quantum physics uses for everything a particle could be doing at once. The state of a particle is pictured as one arrow in a space that has one direction for each basic possibility. The lengths of the arrow along those directions say how much of each possibility is present.
+
+The main document never uses the name Hilbert space and yet the main document already holds most of the pieces. Each part below takes one piece of Hilbert space and points to the part of the ribbon picture that could express that piece.
+
+## 1. The arrow could be the whole ripple pattern on a ribbon
+
+The part of the main document about superposition says one ribbon can carry many ripples stacked on top of each other. Every ripple pattern on a closed loop can be built by adding pure notes in different amounts which is proven mathematics about waves on a loop. So the basic directions of Hilbert space could be the pure notes of the ribbon and the arrow could be the list of how much of each note the ribbon carries.
+
+## 2. The two-lap rule is the most exact match
+
+In Hilbert space the arrow for an electron turns into the negative of the same arrow after one full turn and returns to the start after two full turns. The main document describes an ant that walks one lap around a Mobius strip and arrives upside down and needs a second lap to arrive right side up. The upside down ant is that same sign flip.
+
+A wave living on a Mobius strip has to flip sign after one lap for the same reason and the flip forces the notes of the wave to step in halves. This match is a mathematical one and not a loose comparison because the waves that fit on a Mobius strip are exactly the waves that change sign after one lap.
+
+## 3. The corkscrew could carry the two-part numbers
+
+Each amount in Hilbert space is a number with two parts which are a size and a position around a circle. The main document pictures light as a corkscrew with a tip that keeps circling. The width of the corkscrew could be the size and the place of the tip on the circle could be the second part.
+
+## 4. A measurement could be a shadow
+
+A measurement in Hilbert space takes the shadow of the arrow along one chosen direction. The main document says a measurement works like a prism that lets one ripple through. The main document also says a Mobius strip shows a different outline from each viewing direction. The page [shadow-finding.md](shadow-finding.md) in this folder counted 37 different shadows of a Mobius strip. So the idea that what a person finds depends on which direction the person asks from is already in this folder.
+
+## 5. The half-angle page supplies the chance rule for one spin
+
+Hilbert space says the chance of a result is the squared length of the shadow. For the spin of one particle that rule becomes the square of the cosine of half the angle between two directions. The page [half-angle-finding.md](half-angle-finding.md) in this folder got that exact rate from a randomly pointing arrow in three dimensions.
+
+The same page found that a random point on a circle gives the wrong rate. That result fits Hilbert space because the states of one spin map onto the surface of a ball and not onto a circle.
+
+## 6. The order of the questions
+
+In Hilbert space two measurements can give different results depending on which measurement is done first. The main document describes a paper Mobius strip that has two sides to the eye and one side to a finger tracing the surface. Each method of checking gives a true answer that the other method cannot give which is a start on the idea that the order and the kind of question matter.
+
+## The whole-number labels and the sliding quantities of a Mobius strip
+
+The author of this repository asked which variables of a Mobius strip are discrete (whole-number labels) and which are continuous (sliding quantities) and how the two kinds could stand for the complexity of Hilbert space. The author named the first examples: the spin rate and the length and the three-dimensional orientation as continuous variables and the direction of spin and the number of half twists as discrete variables. The lists below start from those examples.
+
+**Discrete variables (whole-number labels):**
+
+- The number of half twists is 1 or 2 or 3 and onward because a closed band cannot hold a fraction of a half twist.
+- The twist count is odd or even. An odd count gives a one-sided band and an even count gives a two-sided band so the character of the band flips with each added half twist.
+- The handedness of the twist is left or right.
+- The sense of spinning around a chosen axis is one way or the other way.
+- The knot type is an unknotted loop or a trefoil or a more tangled knot because a knot cannot change into another knot without a cut.
+- The number of separate loops and the number of times two loops link through each other are whole numbers.
+- The wave count of a ripple is a whole number on a plain closed loop. On a Mobius strip the ripple has to flip sign after one lap so the counts step in halves such as 1/2 and 3/2 and 5/2.
+
+**Continuous variables (sliding quantities):**
+
+- The length of the strip runs from the minimum of about 1.732 times the width up to any larger length.
+- The width of the strip.
+- The spin rate runs from zero up to the rate where the edge of the strip would be moving at the speed of light.
+- The position of the strip in space takes three numbers.
+- The orientation of the strip takes three angles because two angles say which way the loop faces and a third angle says how far the strip is turned around that facing direction.
+- The speed and direction of travel take three numbers.
+- The place where the twist sits along the loop and how far the twist is spread out.
+- The bending shape of the strip. A floppy ribbon can bend in endlessly many ways so the shape alone takes an endless list of sliding numbers.
+- The size and the timing of each ripple on the strip which is two sliding numbers for every ripple the strip carries.
+- The tension in the strip.
+
+## How the two kinds of variable could map onto Hilbert space
+
+A discrete variable with a set number of choices gives that many basic directions. Left or right handedness gives 2 directions which is the size of the Hilbert space for one spin.
+
+A continuous variable gives endlessly many basic directions because every position or every angle counts as a separate possibility. That is why the Hilbert space for where a particle is has endless directions while the Hilbert space for spin has 2.
+
+Combining variables multiplies the directions. A strip with 2 choices of handedness and 2 senses of spinning has 4 basic directions and not 2 + 2.
+
+**The amounts are continuous even for a discrete variable.** Hilbert space lets a state be part left and part right at once with a sliding amount of each. So a variable with 2 choices still leads to a continuous family of states and for 2 choices that family has the shape of the surface of a ball. A strip that is simply left or right falls short at that point. The stacked ripples from the main document would have to carry the "part of each" information.
+
+**A closed-up continuous variable produces discrete notes.** The position around a closed loop is a continuous variable and yet the ripples that fit on the loop have whole-number wave counts. The orientation of an object in three dimensions is continuous and yet the notes of a turning object step in fixed amounts which is where the fixed steps of spin arise in standard physics. A continuous variable that closes back on itself is the standard source of discreteness in quantum physics and the half twist is what shifts the steps to halves.
+
+**A caution about spin rate and orientation.** Quantum physics does not allow the orientation and the spin rate to both be exact labels at once in the same way that position and speed cannot both be exact. So the Hilbert space would be built over the orientation alone or over the spin rate alone and the other one shows up as the notes. In that view the spin rate would not be a smooth dial from zero to the speed of light because a closed-up orientation forces the spin rate into steps.
+
+**How much complexity one strip could hold.** One strip with all the variables above already gives endless basic directions mostly from the bending shape and the ripples. The gap named in the next part still stands because many particles need the directions multiplied together and separate strips in ordinary space give variables that add.
+
+## Where the ribbon picture falls short
+
+**Many particles.** The Hilbert space for two particles is the product of the two separate spaces and not the sum. So 10 spins need 1024 directions and 300 spins need more directions than there are atoms in the visible universe. Ripples on a ribbon sitting in ordinary space are one pattern over one surface and that kind of pattern grows by adding. The single stretched ribbon in the part of the main document about entanglement handles one pair. The chatbot does not see how the ribbon picture reaches the multiplying growth for many particles. This is the largest gap and standard physics has no easy picture for the multiplying growth either.
+
+**The squared rule in general.** The half-angle page covers one spin measured along a direction. Hilbert space applies the squared rule to every kind of measurement.
+
+**The circling tip.** Part 3 above uses a circle for the second part of each number. The half-angle page shows that a circle alone gives the wrong rate. So the ribbon picture would need to say how the circling tip and the three-dimensional tumbling fit together.
+
+## One sentence that sums up the expression
+
+Hilbert space could be the collection of every ripple pattern a ribbon complex can carry where a state is one pattern and a measurement is a shadow of the pattern and the half twist is the reason the pattern flips sign after one lap.
+
+
+---
+
+# FILE: 1-research-click-here-first/mobius-strip-picture-of-physics/knots-from-cutting.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/knots-from-cutting.md
+
+# A ribbon with three half twists turns into a knot when the ribbon splits down the middle
+
+November 12 2026
+
+## The question
+
+The main document in this folder pictures the particles inside atoms as knots which means ribbons braided so tightly that the braid cannot come undone without a cut. The main document also says "a knot could be very unlikely to tie by accident" and suggests that knots need a forge which means a place violent enough to mash ribbons together.
+
+This page asks whether a knot can also come from a much simpler event which is one twisted ribbon splitting lengthwise. Nothing gets tied in a lengthwise split because the ribbon only comes apart along its own middle line.
+
+## The answer from published mathematics
+
+The answer is yes and the answer is old news to mathematicians because paper-craft pages and mathematics courses describe the result.
+
+- A band with one half twist (a Mobius strip) that is cut down the middle gives one long loop with no knot.
+- A band with three half twists that is cut down the middle gives one long loop tied in a trefoil knot. A trefoil knot is the simplest knot there is and looks like a pretzel with three crossings.
+- A band with five half twists gives a knot with five crossings and a band with seven half twists gives a knot with seven crossings.
+- The edge of an uncut band with three half twists is already a trefoil knot which means the knot is present in the outline of the ribbon before any cut happens.
+
+Three pages that describe the result are linked in the sources part at the bottom of this page.
+
+## What the computer check confirmed
+
+The chatbot built each band as a curve in a computer and did not rely on a picture. The program followed the middle line of the long loop that a center cut leaves behind and then worked out two standard knot numbers that mathematicians use to tell knots apart.
+
+The first knot number is named the determinant and the second knot number comes from a formula named the Alexander polynomial. A loop with no knot gives 1 and 1. The trefoil knot gives 3 and 3. The five-crossing knot gives 5 and 11. The seven-crossing knot gives 7 and 43. The nine-crossing knot gives 9 and 171.
+
+- One half twist gave 1 and 1 which means no knot.
+- Three half twists gave 3 and 3 which matches the trefoil knot.
+- Five half twists gave 5 and 11 which matches the five-crossing knot.
+- Seven half twists gave 7 and 43 which matches the seven-crossing knot.
+- Nine half twists gave 9 and 171 which matches the nine-crossing knot.
+- The edge of the uncut band gave the same numbers as the cut loop for one and three and five and seven half twists.
+- Looking at the three-half-twist loop from five other directions gave 3 and 3 every time which is what a true knot number has to do because a knot does not change when a person walks around the knot.
+
+Three more checks fit the cutting guide inside the main document.
+
+- A ribbon twisted the other way gave the mirror-image knot because every crossing flipped its handedness (the crossing total changed from minus 3 to plus 3 for three half twists). A left-handed trefoil knot cannot be turned into a right-handed trefoil knot without a cut.
+- A cut at one third of the width of a band with three half twists gave a long loop that is a trefoil knot and a center strip with no knot.
+- A band with an even number of half twists (two or four or six) gave two loops and each loop alone had no knot.
+
+## A paper version to try
+
+A person can tape two paper strips end to end to get one long strip because a long strip is easier to twist. Give one end three half twists and tape the two ends together. Cut along the middle of the band all the way around. One long loop comes out and the loop cannot be laid flat as a plain ring because the loop is tied in a trefoil knot. The chatbot did not try the cut with real paper.
+
+## What this could mean for the ribbon picture
+
+Here are four possibilities and each one is a what-if and not a proven piece of physics.
+
+- Knots might not need tying. A ribbon with three half twists that splits lengthwise becomes a knot with no braiding step which could give the ribbon picture a second road to the knots that the main document uses for the particles inside atoms.
+- The forge could still matter. The main document says removing or cutting a twist takes a violent event so a forge could be the place where ribbons get three half twists and where ribbons split.
+- A ribbon with three half twists could count as a hidden knot. The edge of that ribbon is a trefoil knot before any cut which could mean a thrice-twisted ribbon already carries the long life of a knot.
+- Mirror knots could picture matter and antimatter. The main document already pairs a left-handed strip with a right-handed strip. The left-handed and right-handed trefoil knots are a matching pair that cannot be turned into each other which fits the same idea one step up.
+
+The count of half twists also sorts ribbons into families because one half twist gives no knot and three give the simplest knot and five and seven give the next knots. One possibility is that such a ladder could picture a family of heavier and heavier particles and nothing on this page tests that possibility.
+
+## What stays unproven
+
+- Nothing shows that space is built from ribbons or that a ribbon of space can split lengthwise.
+- The page does not show how often a ribbon would pick up three half twists.
+- The two knot numbers tell the knots on this page apart and two different knots can share the same two numbers in general. The match with published mathematics is the stronger evidence for the names of the knots.
+- No other person has rerun the program which means the numbers from the program are unconfirmed.
+
+## How to check this page
+
+The program is named knots_from_cutting.py and sits in the folder boring-things/research-program-files/mobius-strip-calculations in this repository. The program needs only Python with the numpy package and takes about one minute.
+
+## Sources
+
+- An encyclopedia page that says a strip with three half twists divided lengthwise becomes a strip tied in a trefoil knot: https://en.wikipedia.org/wiki/M%C3%B6bius_strip
+- A course page that lists what comes out for any number of half twists and says the edge of a band with three half twists is the trefoil knot: https://futurelearn.com/info/courses/flexagons/0/steps/48222
+- A paper-craft page with photos of the cut bands with three and five half twists: https://mathcraft.wonderhowto.com/how-to/math-craft-monday-community-submissions-plus-make-mobius-strips-0131281
+
+## Who made this page
+
+> **Who wrote this:** An AI chatbot (Claude) ran the check and wrote this page.
+
+
+---
+
+# FILE: 1-research-click-here-first/mobius-strip-picture-of-physics/ladder-finding.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/ladder-finding.md
+
+<a name="ladder-astra-b"></a><a name="ladder-index-b"></a>
+
+# Which measurements can see a Möbius twist?
+
+I went looking for a connection between [Anthropic’s crypto-notes](https://github.com/anthropics/crypto-notes) and [the ribbon picture of physics](README.md). I found the most useful one in a question about cutting a network in half. It led me back to the eight pixels in the main document and to a qualification about what happens when those pixels get smaller.
+
+**I could hide the twist from one measurement and expose it with another, using the very same points and links.** Then I took the two edges of the ribbon seriously as separate places where a wave can move. That gave me all eight numbers in the folder’s original Möbius calculation.
+
+The sources here are three mathematics notes in the collection. [000216](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000216-cubic-bisection-tree-bound/README.md) asks about equal divisions of networks, [000215](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000215-modulo-orientations-from-networks/README.md) asks about assigning directions to their links and [000220](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000220-quantum-entropy-new-inequality/README.md) studies quantum entropy using an operation its authors call gluing. The ribbon examples and calculations below are my own. I found no claim in those three introductions that a Möbius strip explains particle physics.
+
+## Where the twist hides
+
+Put eight little sticks across a paper strip. Mark the two ends of each stick. Connect neighboring marks along the long edges. The result is a ladder with eight rungs, sixteen marked points and, once the ends are joined, twenty-four links.
+
+Close the ladder straight across and you get an ordinary loop. Exchange the two rails at the join and you get a [Möbius ladder](https://mathworld.wolfram.com/MoebiusLadder.html). Every point in either network has three neighbors. That makes both examples part of the exact class of graphs in note 000216.
+
+Paint eight points blue and the other eight orange. Count every link with different colors at its ends. That count is called the cut. The two groups may be scattered all over the ladder. No scissors have touched the paper.
+
+![Two eight-rung ladders. Both minimum equal cuts cross four links. The maximum crosses 24 links on the ordinary ladder and 22 on the Möbius ladder.](ladder-cuts.svg)
+
+I checked every way to do it. Swapping all the colors changes no cut, so there are 6,435 distinct divisions per ladder. The smallest cut is four in both. Even the number of ways to achieve that minimum is identical. Four divisions do it on each ladder.
+
+Now ask the opposite question. How many links can I get to cross between colors?
+
+On the ordinary loop I can get **all 24**. On the Möbius loop I can get **22**. Look at the two gray links that cross at the top of the lower-right drawing. One joins two blue points. The other joins two orange points. I can move the mismatch around the loop. I can’t make it disappear.
+
+This gives me another way to think about the [hidden-spin experiment](hidden-spin-finding.md). There, two motions could produce the same outline. Here, two different connections produce exactly the same best answer to a whole search over thousands of cuts. Doing the search more carefully cannot recover information the minimum has thrown away. Keeping more of the results can. Even at cut size eight, one ladder gives 259 divisions and the other gives 258.
+
+## The surprise when I added a ninth rung
+
+Note 000215 asks whether arrows can be put on the links so the number pointing out minus the number pointing in is a multiple of three at every point, in its simplest case. With three neighbors, the possibilities are −3, −1, 1 and 3. Only the two extremes work. Every point has to be entirely a source or entirely a sink.
+
+Paint the sources blue and the sinks orange. Every link has to connect opposite colors. That’s exactly the all-links condition from the previous test. In a three-neighbor network, counting outgoing and incoming links also forces equal numbers of sources and sinks.
+
+With eight rungs, alternating colors around the ordinary loop works. With nine rungs, the colors come back wrong. **Now the Möbius seam repairs the mismatch.** The ordinary loop can cut 25 of 27 links and the twisted loop can cut all 27.
+
+So an arrow test that appears to detect the twist can give the opposite reading after I change the number of sample points. If somebody handed me an unknown strip, I’d want to know how they drew the ladder on it.
+
+I checked both joins at every size from three to twelve rungs, totaling **3,660,532** distinct equal divisions across twenty graphs. Here is why the pattern continues.
+
+With n rungs, an alternating coloring works on the ordinary loop for even n and the Möbius loop for odd n. Otherwise I can alternate right up to the join and leave just two links uncut. Getting only one wrong is impossible. On either side of an equal split, the 3n incident link ends count each internal link twice and each crossing link once. So the cut differs from 3n by an even number.
+
+The minimum is also simple from four rungs onward. If every rung is split between colors, I already cut at least n links. Otherwise equal group sizes force at least one all-blue rung and one all-orange rung. Going from one to the other in either direction along the rails costs at least two changes of color, for four in total. Odd n also requires a split rung. These bounds are attainable by putting consecutive complete rungs together, with one split rung at an end when needed. The resulting minimum is four for even n and five for odd n, whichever way the rails join. The three-rung ordinary loop is the small exception with minimum three.
+
+These are calculations for a particular family of networks. They do not test the general large-graph bound in 000216 or require the general theorem in 000215.
+
+## I recovered the eight-pixel calculation from the two rails
+
+The [Möbius pixels section](README.md#mobius-pixels-half-step-waves-and-a-hum-that-never-reaches-zero) says a wave can behave differently depending on what happens across the width. I tested that with the two-rail network above.
+
+At each rung, imagine reading the heights of the two ends. Take their average and their difference. Together those two readings let you reconstruct both original heights.
+
+At a crossed seam, the average comes through unchanged. The difference reverses sign. That is the whole reason the two families of waves can live on one strip. The average matches itself after one lap. The difference has to come back reversed, so its simplest wave completes half a cycle per lap.
+
+I ran the folder’s [original program](../../boring-things/research-program-files/data-experiments-scripts/mobius_pixel_waves.py) and separately built the full sixteen-point matrix. The opposite-edge motion pays an extra cost of 2 from the rungs when each link has unit weight. Subtracting that known contribution isolates motion along the rails. The eight Möbius values are 0.1522, 1.2346, 2.7654 and 3.8478, each twice. All eight ordinary values and all eight twisted values matched the original calculation within 2 × 10^-15.
+
+**The number 0.1522 belongs to one kind of motion.** The entire ladder still has a zero mode. Raise every point by the same amount and none of the links feel a difference. A claim about a lowest note has to specify what is allowed to move.
+
+## Does the hum need a smallest pixel?
+
+This is where I would qualify one inference in the main document. Its raw number does shrink toward zero as the number of points grows. What happens to a physical wave depends on what we hold fixed.
+
+Suppose I keep the circumference L and the propagation speed c fixed. I put more marks on the same ribbon. With n marks, the distance between marks is h = L/n. In the [standard finite-difference wave equation](https://ocw.mit.edu/courses/2-29-numerical-fluid-mechanics-spring-2015/ffbfde08713fdc497ae9da9a3c721043_MIT2_29S15_Lecture13.pdf#page=10), the second difference is divided by h². The existing program calculates the dimensionless matrix before that division.
+
+For the sign-reversing longitudinal wave, the lowest raw value is 2 − 2 cos(π/n). The squared angular frequency is that value times c²/h². As I refine the marks the angular frequency approaches πc/L. In cycles per second that is c/(2L). A crest has to travel twice around to repeat.
+
+I checked eight resolutions with L = 1 and c = 1. At eight points the raw value is 0.152241 and the frequency is 0.496793 cycles per unit time. At 1,024 points the raw value is down to 0.000009412 while the frequency is **0.4999998**. Both answers are doing exactly what the equations predict.
+
+If I keep the distance between marks fixed and add more marks, I’m making a longer ribbon. Then its lowest frequency really does fall. Those are different experiments.
+
+So the sign-reversing wave can have a lowest nonzero frequency on a continuous ribbon of fixed length. It does not require a minimum pixel size. And a lowest available frequency is different from a guarantee that anything is vibrating. A classical wave can have zero amplitude. This calculation leaves the questions about vacuum energy, pressure and a smallest physical length open.
+
+There’s a laboratory connection worth keeping nearby. Researchers [measured a geometric phase in light circulating through Möbius-shaped optical cavities](https://www.nature.com/articles/s41566-022-01107-7). They could obtain a phase smaller than π by changing the polarization. The shape matters, and so does the physical quantity being transported.
+
+## Two ways to connect this to quantum information
+
+The [Hilbert space reflection](hilbert-space-reflection.md#where-the-ribbon-picture-falls-short) asks how to get from two ends of one ribbon to a world of many quantum systems. Note 000220 gives a concrete question to ask about such a world. How much information belongs to each possible collection of its parts?
+
+First, give each link of our ladder an independent maximally entangled pair of qubits, one at either end. Every vertex now holds three qubits. The full sixteen-vertex example holds 48. Each pair shared across a division contributes one bit of entanglement entropy. A pair wholly inside one group contributes zero to the entropy across that division. Because the pairs are independent, these numbers add. This [network construction](https://arxiv.org/abs/2612.02394) turns the cut counts into quantum entropy values.
+
+Now every single vertex has entropy three bits on both ladders. The smallest entropy for an eight-vertex group is four bits on both. The largest is 24 bits on one and 22 on the other. Even a collection of correct local answers plus the correct minimum can leave the global connection undecided. I supplied the qubits and their quantum rules. The ladder tells us how they are connected.
+
+Second, note 000220 takes a quantum state and its complex conjugate and conditions on selected parts forming maximally entangled pairs. It calls this gluing. That reminded me of the folder’s [joining experiment](twist-joining-finding.md). I wanted to see exactly how far the resemblance goes.
+
+I made a separate eight-qubit example. Each of two open strips carries two rails. Each rail has one Bell pair shared between its ends. I use the Bell state (00 + 11)/√2 for both the input pairs and the selected measurement outcomes. Its amplitudes are real, so the conjugate strip has the same state. At one end I compare the two strips using a specified Bell outcome on each of two pairs. At the other end I can repeat the same pairing or exchange the rails.
+
+The first two tests both succeed with probability 1/16. **Conditional on that success**, matching the pairing at the other end succeeds with probability 1. Exchanging the rails succeeds with probability 1/4. Crossing both ends restores the original result. In the mismatched case the two possible pairings share two of four equally weighted bit patterns. Their overlap is 1/2, which gives probability 1/4 when squared. The first join is an example of [entanglement swapping](https://doi.org/10.1103/PhysRevLett.80.3891) with two possible ways of matching the endpoints.
+
+I repeated it after replacing each initial Bell pair with a classical fifty-fifty mixture of 00 and 11. The two conditional probabilities became 1/4 and 1/8. The pairing still made a difference even though the input pairs were no longer entangled. The measurement still uses Bell projections. Seeing that a crossed join matters, by itself, would not establish that entanglement was present in the input.
+
+The two-rail calculation remembers whether the number of exchanges is odd or even. It cannot distinguish two same-handed twists from two opposite-handed ones. The physical joining page can distinguish them by tracing how the two boundary curves wind around each other. That’s a real limit on what I can carry over from a picture of a ribbon to a diagram of quantum connections.
+
+The gluing in 000220 is a proof technique. These conditional probabilities describe my small example. They say nothing about how often a free ribbon would collide, weld or [make another Möbius strip](../ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/release/README.md).
+
+## What I’d keep from all three notes
+
+If I were given a vibrating loop and had to tell whether it was twisted, I’d put two sensors across the width at the same point along the loop. I’d keep the two recordings separately. I’d then compare their sum with their difference as a wave went around. Averaging first and throwing away the originals would erase the particular signal I was looking for.
+
+That is the part I find most useful for the [shadow experiment](shadow-finding.md) and the spinning illusion. Sometimes the first question to ask about a measurement is what can change in the object without changing the reading.
+
+## Reproduce the checks
+
+[Program and CSV files](../../boring-things/research-program-files/data-experiments-scripts/mobius-ladders) · [All ladder sizes](../../boring-things/research-program-files/data-experiments-scripts/mobius-ladders/ladders.csv) · [Cut distributions](../../boring-things/research-program-files/data-experiments-scripts/mobius-ladders/cuts.csv) · [Wave modes](../../boring-things/research-program-files/data-experiments-scripts/mobius-ladders/modes.csv) · [Resolution test](../../boring-things/research-program-files/data-experiments-scripts/mobius-ladders/refinement.csv) · [Quantum comparisons](../../boring-things/research-program-files/data-experiments-scripts/mobius-ladders/gluing.csv)
+
+Run `python ribbon_checks.py` with Python 3.10 or newer and NumPy. For up to eight rungs it verifies the counts a second way by inspecting each individual link. It also checks the two wave sectors against the full matrix and computes the gluing probabilities from the eight-qubit amplitudes and from the dephased mixture. Run `python diagram.py` in the same directory to recreate the figure. I used the note directory and the three linked introductions to select examples. The links point to the versions I read. Anthropic describes the collection as working ideas. The calculations here are separate from its proofs.
+
+[The Möbius folder](README.md) · [General Reflections](../ai-research-library/astra-6.3/general-reflections/README.md#ladder-index-a) · [Astra 6.3](../ai-research-library/astra-6.3/README.md#ladder-astra-a)
 
 
 ---

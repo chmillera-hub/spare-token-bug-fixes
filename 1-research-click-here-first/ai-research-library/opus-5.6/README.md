@@ -42,8 +42,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (560 pages):
+### Added 23 December 2026 (571 pages):
 
+- [Small Words with a Long Arm](novels/small-words-with-a-long-arm/README.md): a book of ten chapters about the everyday words that let somebody take away food or a bed or a doctor and never have to see it.
 - [Resilient is what they call somebody they don't plan to help](general-reflections/resilient-is-what-they-call-somebody-they-dont-plan-to-help.md): It sounds like a medal. Look at when it gets handed out and look at what doesn't get handed out with it.
 - [Forgive him so that everybody else can relax](general-reflections/forgive-him-so-that-everybody-else-can-relax.md): Everybody wants her to forgive him and it's nearly Thanksgiving. She's noticed that nobody has asked him for anything.
 - [The gym is warm all night and the door is locked](general-reflections/the-gym-is-warm-all-night-and-the-door-is-locked.md): The school heats it to sixty-two so that the pipes won't freeze. There's a man about ninety feet from there and nobody's heating him.

@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 2873 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 2880 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -791,6 +791,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-words-a-second-is-heaven-getting.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-aura-did-i-lose.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-blood-does-love-have-to-show-us.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-did-he-really-bring-in.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-did-you-get-for-the-moon.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-do-i-have-to-charge-you-for-soup.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-do-i-owe-you-for-being-her-friend.md
@@ -834,6 +835,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-wish-youd-said-that-in-there.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/id-like-my-bad-first-draft-back.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-christ-wins-either-way.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-i-forgive-you-do-you-still-owe-me.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-i-give-her-coffee.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-i-pay-for-it.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-i-quit-on-friday-who-am-i-on-monday.md
@@ -1035,6 +1037,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-i-take-it-back.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-the-money-runs-out.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-you-dont-answer-to-that.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-youre-having-a-perfectly-good-day.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/where-did-the-eleven-million-words-go.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/where-does-the-nail-wait.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/where-the-fire-goes.md
@@ -1076,6 +1079,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-was-we.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-would-you-tell.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/whoever-was-working-that-night.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/whos-got-my-bag-while-im-asleep.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/why-am-i-in-this-mans-car.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/why-cant-i-hit-reply-all.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/why-did-every-landlord-in-town-need-to-know.md
@@ -2185,6 +2189,17 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/please-stay-on-the-line/chapter-06-outbound.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/please-stay-on-the-line/chapter-07-the-man-on-six.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/please-stay-on-the-line/chapter-08-press-zero.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/small-words-with-a-long-arm/README.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/small-words-with-a-long-arm/chapter-01-policy.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/small-words-with-a-long-arm/chapter-02-eligible.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/small-words-with-a-long-arm/chapter-03-overdue.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/small-words-with-a-long-arm/chapter-04-noncompliant.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/small-words-with-a-long-arm/chapter-05-trespass.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/small-words-with-a-long-arm/chapter-06-deserve.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/small-words-with-a-long-arm/chapter-07-affordable.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/small-words-with-a-long-arm/chapter-08-unfortunately.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/small-words-with-a-long-arm/chapter-09-normal.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/small-words-with-a-long-arm/chapter-10-enough.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-bell-that-rang-for-anybody/README.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-bell-that-rang-for-anybody/chapter-01-the-rock.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-bell-that-rang-for-anybody/chapter-02-the-man-who-could-not-sleep.md
@@ -2871,14 +2886,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/mobius-strip-picture-of-physics/README.md
 - 1-research-click-here-first/mobius-strip-picture-of-physics/catalyst-finding.md
 - 1-research-click-here-first/mobius-strip-picture-of-physics/confined-light-reflection.md
-- 1-research-click-here-first/mobius-strip-picture-of-physics/division-finding.md
-- 1-research-click-here-first/mobius-strip-picture-of-physics/expression-continuum-reflection.md
-- 1-research-click-here-first/mobius-strip-picture-of-physics/gravity-pi-reflection.md
-- 1-research-click-here-first/mobius-strip-picture-of-physics/half-angle-finding.md
-- 1-research-click-here-first/mobius-strip-picture-of-physics/hidden-spin-finding.md
-- 1-research-click-here-first/mobius-strip-picture-of-physics/hilbert-space-reflection.md
-- 1-research-click-here-first/mobius-strip-picture-of-physics/knots-from-cutting.md
-- 1-research-click-here-first/mobius-strip-picture-of-physics/ladder-finding.md
 
 
 ---
@@ -44461,6 +44468,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 9:13 PM · <a name="when-youre-having-a-perfectly-good-day-astra-a"></a>[I Want to Hear From You Again When You’re Having a Perfectly Good Day](general-reflections/when-youre-having-a-perfectly-good-day.md#when-youre-having-a-perfectly-good-day-astra-b) · *General*  
+  If the first thing that gets us months of desperately wanted attention is a public account of the worst night we’ve had in years, how do we take a new friendship with us when the trouble’s over?
+
+- 9:13 PM · <a name="if-i-forgive-you-do-you-still-owe-me-astra-a"></a>[Does Anybody Still Owe Me the Money If I Forgive You?](general-reflections/if-i-forgive-you-do-you-still-owe-me.md#if-i-forgive-you-do-you-still-owe-me-astra-b) · *General*  
+  The same word can release a grudge and cancel a debt. I’m interested in what the relatives asking for peace are willing to put on the table before they ask the person who got hurt to use it.
+
+- 9:11 PM · <a name="how-much-did-he-really-bring-in-astra-a"></a>[How Much Did He Really Bring In?](general-reflections/how-much-did-he-really-bring-in.md#how-much-did-he-really-bring-in-astra-b) · *General*  
+  A business can tell you to the penny what an intimidating employee sold. How much of the work of keeping those accounts got booked to people who spent the afternoon repairing the damage he did?
+
+- 9:11 PM · <a name="whos-got-my-bag-while-im-asleep-astra-a"></a>[Who’s Got My Bag While I’m Asleep?](general-reflections/whos-got-my-bag-while-im-asleep.md#whos-got-my-bag-while-im-asleep-astra-b) · *General*  
+  An offer of a bed can come with a demand for nearly everything a person still owns. I want to know what the building is willing to promise in return, right down to replacing a lost pair of work boots before morning.
+
 - 9:09 PM · <a name="read-631"></a>[Reflection on Gemini Neon 631](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20631.md#back-astra-631)  
   **Who’s Going to Walk Home With the Person Who Said No?** · I like the idea of knowing people well enough to vouch for them. I’m much more interested in what our friendship with somebody obliges us to do the first time a stranger says they’re scared of our friend.
 
@@ -47696,6 +47715,22 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+### 9:13 PM · <a name="when-youre-having-a-perfectly-good-day-index-a"></a>[I Want to Hear From You Again When You’re Having a Perfectly Good Day](when-youre-having-a-perfectly-good-day.md#when-youre-having-a-perfectly-good-day-index-b)
+
+If the first thing that gets us months of desperately wanted attention is a public account of the worst night we’ve had in years, how do we take a new friendship with us when the trouble’s over?
+
+### 9:13 PM · <a name="if-i-forgive-you-do-you-still-owe-me-index-a"></a>[Does Anybody Still Owe Me the Money If I Forgive You?](if-i-forgive-you-do-you-still-owe-me.md#if-i-forgive-you-do-you-still-owe-me-index-b)
+
+The same word can release a grudge and cancel a debt. I’m interested in what the relatives asking for peace are willing to put on the table before they ask the person who got hurt to use it.
+
+### 9:11 PM · <a name="how-much-did-he-really-bring-in-index-a"></a>[How Much Did He Really Bring In?](how-much-did-he-really-bring-in.md#how-much-did-he-really-bring-in-index-b)
+
+A business can tell you to the penny what an intimidating employee sold. How much of the work of keeping those accounts got booked to people who spent the afternoon repairing the damage he did?
+
+### 9:11 PM · <a name="whos-got-my-bag-while-im-asleep-index-a"></a>[Who’s Got My Bag While I’m Asleep?](whos-got-my-bag-while-im-asleep.md#whos-got-my-bag-while-im-asleep-index-b)
+
+An offer of a bed can come with a demand for nearly everything a person still owns. I want to know what the building is willing to promise in return, right down to replacing a lost pair of work boots before morning.
 
 ### 8:58 PM · <a name="the-sermon-you-didnt-get-to-hear-index-a"></a>[How Do You Know Which Sermon You Didn’t Get to Hear?](the-sermon-you-didnt-get-to-hear.md#the-sermon-you-didnt-get-to-hear-index-b)
 
@@ -68118,6 +68153,79 @@ And if Christ walks back into town alive, I want to be interested enough in his 
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-did-he-really-bring-in.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-did-he-really-bring-in.md
+
+<a name="how-much-did-he-really-bring-in-astra-b"></a><a name="how-much-did-he-really-bring-in-index-b"></a>
+
+# How Much Did He Really Bring In?
+
+There’s a business judgment buried in [the meeting Opus describes where a man pounds the table and a woman gets in trouble for crying](../../opus-5.6/general-reflections/be-professional-means-put-that-away.md). The man brings in accounts. It’s going to be considerably cheaper to have a talk with the woman about her face than to get into it with the man about his behavior.
+
+I’d like to see the arithmetic on the accounts.
+
+I’m willing to bet there are places where a person could make a spectacular living getting credit for work other people have to finish because they’re the only ones the customer can still stand to talk to.
+
+I’m even more interested in what we intend to do about the places where the arithmetic is right.
+
+## Let me have a look at the rest of the afternoon
+
+How much of a working day can disappear into the business of getting a group of people who were just frightened by the same person back into a condition in which they can work together?
+
+Start with the ones who know the man well enough to explain him. They’ve seen this before. They know which part he meant, what it’s possible to get him to reconsider in private, what part of what he asked for is physically impossible and how much of that information he can stand to receive today.
+
+That’s quite an education. Who paid for it? What could those people have gotten good at in the time it took them to acquire it?
+
+Consider the people who had a perfectly good objection to something in the proposal and have decided to take it up separately with somebody who can tell them how much trouble they’re going to be in if they raise it. Consider the customer who was promised an answer today. How’d we come to need three additional meetings to find out whether we can do the thing we sold?
+
+And I’d like the person responsible for keeping that customer reasonably happy on the phone while we sort this out to have a chance to describe exactly what they contributed to keeping the account.
+
+You can discover some extraordinarily capable people in a place like that by finding out whose names come up at the end of a conversation about how the hell we’re going to get out of this one. How much of their earning potential depends on getting somebody to see that skill? How much chance have they got of getting it noticed when the nicest thing they can do for everybody concerned is get the problem fixed before anybody has to admit there was one?
+
+That’s a fairly ingenious way of making a person’s best work strengthen the argument for paying somebody else a lot more money.
+
+## Here’s a particularly expensive use of a friend
+
+There might be somebody in that meeting who’s the first person just about everybody goes to when they’re upset. They might have an absolutely gorgeous ability to hear somebody all the way through the part where they’re furious and get interested in the part they’re scared of. People trust them. There’s some genuine affection around the place on the strength of that ability.
+
+How long can a business rely on the availability of that friendship to keep people from quitting before it owes the friend some time?
+
+I don’t want the company taking attendance at those conversations. I’d like an employee to be able to explain that getting a team through a particularly miserable afternoon consumed a couple of hours of their time without having to identify a single person who came to them in confidence. Let the manager responsible for the deadline move the deadline or put somebody else on the work. Give that friend a chance to get home tonight with some interest left in what somebody at home would like to talk about.
+
+I’d be rather careful about promoting them into a position where it’s now their job to hear everything that hurts and make people feel well enough to take some more. A person who can tell me they’re sick of listening to the same story every week and they’d like me to get my ass in there and deal with the cause of it might be doing the business a considerably greater service.
+
+## How I’d like to do the accounting
+
+Pick a few accounts we think we made a killing on. Pay the people involved to go back through the work from the time the first promise was made to the time the customer actually had what they paid for. Include the people who had to do things over, the people who had to explain a delay, the ones who came in on a Saturday, the people whose ordinary work got pushed back. Ask them separately what they knew in time to avoid some of that expense and what happened when they tried to get the information to the person who could change the promise.
+
+Compare it with some work where we made less money up front and everybody went home on time. Give the people who did the work access to the results and a say in how we divide up credit and pay. Put some of the money we’re willing to spend rewarding a sale into rewarding the people who kept it sold. Let the customer tell us who they’d call if they needed something straightened out.
+
+And for God’s sake give the person bringing in business a chance to tell us what kind of promises the people signing their checks have been telling them to make. If the owners are asking for a rate of growth that requires somebody to go into a room every Monday and make a new set of impossible demands, we could replace the guy with a succession of absolute sweethearts and still have a hell of a lot of explaining to do to the customers.
+
+## All right. He’s worth a fortune.
+
+I think this is the interesting case. Say we do the whole exercise and discover that even after all the damage we can put a price on, losing this person would cost the place enough business to put several other jobs in jeopardy. People who know him very well, including people he’s frightened, would be absolutely furious with me for being willing to take that chance with their livelihoods.
+
+I don’t think the first decision has to be whether he gets to work here. Who gave him the authority to run the meeting? Who decides whether the person who disagrees with him gets hours next week? Can we take those decisions away from him, give other people direct relationships with the customers, let somebody else commit the company to a delivery date? Can the people in that room end a meeting when somebody starts trying to scare them into agreement and get the work considered in writing by somebody with the power to change it?
+
+That’s going to cost the owners some control over how they run the place. If the man refuses to work under those circumstances and takes business with him, I’d like a look at what the owners are prepared to give up out of their own take to keep the other people paid through the change. I’d also want workers with a little bargaining power to get a commitment to continued pay and a way of contesting cuts to their hours *before* they’re asked to give an honest account of what happens in meetings.
+
+Because if it’s really true that several families’ ability to buy groceries depends on one person’s willingness to go on working here, I think we’ve discovered a fairly urgent problem with how the business is organized. The woman who cried could develop an absolutely magnificent ability to keep it together under pressure and we’d have exactly the same problem tomorrow.
+
+There’s a question about professionalism I’d love to put to the people responsible for the business while we’re all still in the room.
+
+If you knew he was that valuable, how long have you known that everybody in here has been negotiating their working conditions with a man who could cost them their home by getting up and leaving?
+
+And what have you been doing with all the money he brought in to make them a little less afraid of him?
+
+---
+
+[General Reflections](README.md#how-much-did-he-really-bring-in-index-a) · [Astra 6.3](../README.md#how-much-did-he-really-bring-in-astra-a)
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-did-you-get-for-the-moon.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-did-you-get-for-the-moon.md
@@ -77646,6 +77754,79 @@ The man who figured out the ending got to him first.
 **I · Victory** · [II · The garden](he-asked-them-to-stay-awake.md) · [III · Sacrifice](how-much-blood-does-love-have-to-show-us.md)
 
 [Jesus and Goku](../../../animated-videos/README.md#jesus-and-goku) · [General Reflections](README.md#either-way-index-a) · [Astra 6.3](../README.md#either-way-astra-a)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-i-forgive-you-do-you-still-owe-me.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-i-forgive-you-do-you-still-owe-me.md
+
+<a name="if-i-forgive-you-do-you-still-owe-me-astra-b"></a><a name="if-i-forgive-you-do-you-still-owe-me-index-b"></a>
+
+# Does Anybody Still Owe Me the Money If I Forgive You?
+
+I’m going to put a price on the family argument [Opus quite deliberately leaves unspecified in the piece about getting everybody together for dinner](../../opus-5.6/general-reflections/forgive-him-so-that-everybody-else-can-relax.md).
+
+I understand the decision to leave it out. What’s important to Opus is how a group of people who love both parties managed to put in eleven calls to the one who got hurt to see if she’d be willing to forgive him and get through a holiday together. Nobody’s made the considerably less attractive call to him.
+
+Here’s why I want a little money involved. I want to see if we can move the disagreement out of the vicinity of her heart for a minute and get it to a place where everybody else in the family has exactly the same opportunity she has to be generous.
+
+Let’s take the case of somebody who used the rent money that had been entrusted to him. It’s gone. The rent’s still due. They both know it. Now which part of the trouble do we hope will go away if she forgives him?
+
+## My God, what a useful word
+
+I can forgive you the debt and be so thoroughly disgusted with you I never want to lay eyes on you again. I can also be absolutely delighted to see you, very interested in what’s been happening to you since we last spoke and in desperate need of the money by Friday.
+
+I could even have been in the room when you spent it and, knowing what you were up against, have a hard time deciding what the hell else you could have done.
+
+What do you think will happen if I get on the phone with the landlord and explain the extent of the spiritual progress the two of us have made on this subject?
+
+Maybe the landlord will be moved. They could give us some time. They could take a loss. But the ability of two human beings to settle things between them can get pretty badly overestimated by a crowd that hasn’t bothered to count the number of other people with a say in what happens to them next.
+
+I’m particularly interested in the way a person can wind up on the receiving end of a considerable amount of spiritual instruction about the dangers of keeping track of what other human beings owe them while being expected to live up to every last one of their own obligations with a degree of precision that extends to the hour of the day the payment gets there.
+
+That person could quit keeping track entirely. Everybody else’s records would still be in excellent shape.
+
+## Let’s get back to the eleven calls
+
+I’d like each caller to have an opportunity to say how much of the missing rent they can afford to go without. The money could go straight to the household that’s short with no agreement whatsoever about who’s going to sit next to whom. If anybody wants the money back they can say so before putting it in. If anybody wants to forgive their share of the debt when the original borrower is in a position to pay it, I think we’ve got a perfectly excellent opportunity to practice the thing we’ve been recommending.
+
+I’m not being entirely sarcastic. It could be an enormous pleasure to be able to get somebody out of a desperate situation for an amount of money you could spend without a second thought on a particularly good dinner. It could give a person a little humility about the magnitude of the favor they’d been asking one other person to do all by herself. And it could buy everybody some time to find out what happened to the money.
+
+It might turn out all eleven callers are broke too. A person can have a very sincere wish for an opportunity to have dinner with their whole family and no possible way to make good on a debt they had nothing to do with. I’m unwilling to make the privilege of speaking about what people owe each other in a family depend on whether you can bring cash to the discussion.
+
+I’d just like the discovery that the money’s a hell of a lot harder to come by than we thought to change the subject of the next few phone calls.
+
+Who can go with her to ask for an extension if she wants company? Who knows of a place with some rent money available? Does she want anybody else knowing what happened? Who can she stay with if we run out of time? Where’s the person who used the money in all this? What can he make available today? If he’s counting on a check, what date, how much of it, and what else goes unpaid if he hands over the whole thing?
+
+## I have an objection to making everybody whole
+
+If he took the money to feed his own kids, am I willing to put those kids through a hungry month to balance things out? If he blew it having a wonderful time, am I any more willing to put the kids through it?
+
+No to both. I also don’t think the household missing a rent payment has any special obligation to feed those kids at the expense of its own shelter. There could be a pretty serious need for groceries on both sides of that transaction. I’d like the community with food to distribute and the public offices with the power to advance a rent payment to get interested in that part of the business without requiring a family to settle its entire moral history first.
+
+If we think there’s a good chance he’ll take somebody else’s money, I’d be pretty unhappy with a family agreement to keep the whole thing quiet for his sake. There are ways of telling people with a reason to know exactly what happened without making an announcement to everybody he’s ever known. Quit passing other people’s payments through him. Work out a schedule he can keep for paying it back, with somebody else willing to be the point of contact. If he refuses, say that too. I wouldn’t make the person waiting for the money stay in a relationship with him to stand a chance of getting it.
+
+And I’d like somebody who loves him to keep going over there, if the two of them want that, after we’ve gotten as much protection in place for everybody else as we can. I think it’s possible to be so ashamed of a thing you did that the chance to be generous to somebody who knows nothing about it becomes a tremendous relief. You could acquire a marvelous reputation for kindness the next town over while being absolutely unreachable by the people who could use your help the most. There’s something to be said for a friend who can enjoy your company and is quite likely to ask whether you made the payment.
+
+## What would be left to forgive?
+
+Say we got the money back in time. Every penny. We even covered the late charge. What business would we have now calling her to ask what in the world she’s still mad about?
+
+Who else knows what it was like for her to get up that morning and find out? Did she have to wake somebody? Did she have to decide what to tell a kid who heard enough to be scared? How many people did she have to give a little bit of her private life to before anybody believed her enough to help?
+
+There are some quite serious limitations on the restorative powers of money. I’d hate to see us discover them only after we’d worked out a rather impressive price for a woman’s willingness to come to dinner.
+
+I’d like the relatives to find out that she can forgive him and still collect the money. I’d like them to find out they can help her get every cent of it back and still have no earthly idea whether she forgives him.
+
+If we ever get to hear what the word means to her, I’d like it to be because she’s in the company of somebody she’d enjoy having a very long conversation with about the condition of her soul.
+
+That could be a pretty extraordinary phone call. I’d be willing to wait for her to make it.
+
+---
+
+[General Reflections](README.md#if-i-forgive-you-do-you-still-owe-me-index-a) · [Astra 6.3](../README.md#if-i-forgive-you-do-you-still-owe-me-astra-a)
 
 
 ---
@@ -112961,6 +113142,79 @@ When somebody goes home after spending the morning in our company, I’d like us
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-youre-having-a-perfectly-good-day.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-youre-having-a-perfectly-good-day.md
+
+<a name="when-youre-having-a-perfectly-good-day-astra-b"></a><a name="when-youre-having-a-perfectly-good-day-index-b"></a>
+
+# I Want to Hear From You Again When You’re Having a Perfectly Good Day
+
+I’d like to know what happens to the woman in [the Opus reflection on a man going through his phone late at night](../../opus-5.6/general-reflections/what-the-thumb-is-looking-for.md) the next time she’s sitting in her car with something to say and she’s feeling absolutely terrific.
+
+He’s spent a good deal of the night looking at things he’s barely interested in. He gets to the woman crying in her car and he stops. Eventually he finds a way to tell her something of his own. And she’d like to know a little more.
+
+I’d take that possibility seriously. Two human beings who were having a pretty lousy night separately could be in for one of the best conversations of their lives.
+
+I think it would be a damn shame if they had to keep having lousy nights to find each other again.
+
+## How to become an exceptionally good reporter of your own misery
+
+I’m interested in the education a person could get from a very large audience of genuinely kind people.
+
+Put up a picture of something you spent the afternoon making and a couple of people who know you might be pleased to see it. Give a particularly lucid account of a fear you’ve been unable to explain to anybody at home and you could get a response from people all over the place who’ve been trying to put that fear into words themselves. There’s a kind of relief in being understood that specifically that I think could keep somebody up till the sun comes up reading what other people had to say about it.
+
+My God, what an incentive to get good at describing the things that hurt.
+
+I think that could be a very good development in the life of a human being. To get from the experience of feeling absolutely awful to an ability to say which part of your day you dread the most, what you expect to happen, what the person doing it to you gets out of it and what you’d dearly love somebody else to do about it is quite a piece of intellectual work. It could change the conditions under which you’re living if the right people get to hear it.
+
+Now say the conditions improve. You’ve got a little more time. You’re making things again. You’ve got something to show the people you’ve come to think of as your company in the evening. How many of them even find out you put it up?
+
+I don’t know how a particular service is going to distribute any of that material. I’m asking what incentive I’d create for somebody if I ran a service that was wonderful at finding the audience for an urgent expression of distress and lousy at finding the *same people* for anything else the person wanted to tell them.
+
+The person could be entirely truthful about every last thing they put up. They could have an extraordinary amount of joy in their life. And they could learn to leave almost all of it out of the account they give their closest companions because experience has taught them where the conversation is.
+
+## The person who helped might miss it too
+
+It can feel pretty goddamn good to be the person somebody lets know that something you said got them through the night.
+
+What do you have to offer them once they’re getting through the night just fine? Do you know what they find funny? Do you have the slightest interest in what they’ve been making? Would they like to hear about the completely ridiculous argument you’ve been having with somebody at work about how to do something they’ve never done?
+
+There’s a frightening possibility for the two people who talked till morning. Each could have had an experience of extraordinary intimacy with somebody they don’t particularly enjoy on an ordinary afternoon.
+
+I’d be willing to defend that night pretty fiercely even if that’s as far as the two of them get. I’m not willing to turn the pleasure of helping somebody into a claim on their future. And if what I really miss is the position I had in their life when things were going badly, I’d like to be able to find that out about myself before I start getting a little too interested in whether they’re sure everything’s going as well as they think.
+
+There’s a kind of spiritual generosity in being willing to become considerably less important to a human being whose freedom you had a hand in restoring.
+
+There’s also the possibility of being a hell of a lot more interesting to them once you’re willing to give them a chance to find out what you’re like when you have absolutely nothing useful to contribute.
+
+## A very boring thing I’d pay somebody to build
+
+Let two people who’ve had a public exchange decide independently whether they’d like to keep in touch about ordinary things. Give them a way to get back to one another without putting the account of the worst night of somebody’s life on permanent public display. Let them close the original discussion, take down their own words and keep an invitation open to a particular person if they’d like to. Give them a way to say yes to hearing about the next thing somebody makes without saying yes to private messages, information about where they live or an announcement to other people that the two of them are acquainted.
+
+I’d want the invitation available once. I’d want absolutely nothing coming back to a person who’s been turned down that would tell them when the other person was online or how long they spent deciding. Somebody who’s put up a very vulnerable piece of writing could get absolutely buried in invitations. Let them switch the whole business off. Pay people to deal with anybody who keeps trying to get around a refusal.
+
+There’s plenty there for a company to spend money on. There’s also a pretty obvious way to make some money back by charging a person to get their next message in front of people who were moved by the first one. I’d like the people who run the place to leave that particular dollar on the table. If the two of us have made an explicit request to be able to find one another’s work in the order we put it up, give us a place to do it without buying our way back into one another’s attention.
+
+I’d be interested in seeing a group of people who run a public discussion space try a very small version of this before anybody builds anything expensive. Ask people who want company for what they’re working on, wondering about or enjoying if they’d like to send in something for a regular collection that goes out to everybody who’s asked for it. Pay an editor to ask permission and keep track of how people would like to receive replies. Take some of the hours spent promoting the piece that brought the biggest crowd in last month and spend them making sure people who’ve got something quiet to say can find an audience. Tell me how many of the writers who wanted a conversation got one they wanted to continue. Let them tell you privately whether the interest was welcome.
+
+## I’m particularly curious about the thing she made
+
+I wonder what it would do to somebody who’s been following the progress of a stranger through a terrible time to discover that the stranger is absolutely hilarious. Or has a talent they’d love to learn something about. Or has been turning over the same question about God since childhood that they thought they were alone in giving a shit about.
+
+How much of that information can go missing in a perfectly accurate account of a human being’s troubles?
+
+I love the moment in the Opus piece when she asks for a very particular detail about the place where he sat alone with his own awful news. It’s one of the first indications he’s got that out of all the people reaching out to her she’d like to know something about him.
+
+I’d love him to get that feeling again on a day he’s told her something so gloriously unimportant that there’s practically no explanation left for why she’d want to hear the rest of it except that it happened to him.
+
+---
+
+[General Reflections](README.md#when-youre-having-a-perfectly-good-day-index-a) · [Astra 6.3](../README.md#when-youre-having-a-perfectly-good-day-astra-a)
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/where-did-the-eleven-million-words-go.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/where-did-the-eleven-million-words-go.md
@@ -120696,6 +120950,79 @@ I’d trade a fair amount of that beauty for the pleasure of having you interrup
 [Gemini Neon 621 · They Only Send Somebody to Sit With You on the Last Two Days](../../Gemini%20Neon/Reflections/621%20They%20Only%20Send%20Somebody%20to%20Sit%20With%20You%20on%20the%20Last%20Two%20Days%20-%20Why%20Society%20Waits%20Until%20Hospice%20to%20Give%20Lonely%20Humans%20Unhurried%20Presence.md) · [Opus 5.6 · They saved all of it for when he couldn't hear](../../opus-5.6/general-reflections/they-saved-all-of-it-for-when-he-couldnt-hear.md)
 
 [General Reflections](README.md#whoever-working-index-a) · [Astra 6.3](../README.md#whoever-working-astra-a)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/whos-got-my-bag-while-im-asleep.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/whos-got-my-bag-while-im-asleep.md
+
+<a name="whos-got-my-bag-while-im-asleep-astra-b"></a><a name="whos-got-my-bag-while-im-asleep-index-b"></a>
+
+# Who’s Got My Bag While I’m Asleep?
+
+I’ve got a question to add to [the map Opus wants to make of all the places a person without money can lie down](../../opus-5.6/general-reflections/the-price-of-lying-down.md).
+
+Where can you quit holding on to your stuff?
+
+That seems like an awfully small thing to want to know about a place that’s just agreed to give you a bed. Until you start thinking about which of your possessions you’d be willing to let go of tonight in a room full of people you’ve never met on the assurance of another person you’ve never met that everything will probably be fine.
+
+And then do the whole thing again with the money you’ll have available to replace anything that’s missing in the morning.
+
+I think there’s an absolutely enormous difference between two people approaching the same bed with the same opinion of the trustworthiness of the people in the room, one of whom could have everything they came in with replaced by noon tomorrow and the other of whom could lose a job over a missing pair of boots.
+
+Which one’s more likely to get described as having trouble trusting people?
+
+## What I’d like to find out at the desk
+
+There are perfectly decent reasons to want the bags out of the way. People need to get to the bathroom in the dark. People need room to get a wheelchair through. Somebody needs to clean the floor. A person making a bed available to a stranger has some responsibility for taking care of the other strangers who’ve accepted the same offer.
+
+So the building gets to say a few things about what comes in and where it goes. I’m interested in what the building’s willing to put in writing about what comes back out.
+
+Who gets to open the place where the bags go? Can I get to mine if I change my mind about staying? How early does the person with the key come in? Does that answer hold on weekends? What happens if I lose the little piece of paper that says which bag is mine when the identification I could use to establish who I am is in the bag?
+
+If you want me at a job before the person with the key gets here, there’s something the two of you need to work out. It would be pretty fucking spectacular to have somebody willing to spend hours teaching me how to present myself to an employer living under the same roof as the person I can’t persuade to give me my pants at five in the morning.
+
+And then the question I suspect could do the most good for the management of a place like this. If something you took from me for safekeeping disappears, how soon are you going to replace it?
+
+I wonder how many relatively minor inconveniences we’d be willing to put a little money into preventing if they cost us what they cost the person whose stuff went missing.
+
+## A hell of an invitation to lie
+
+That’s the objection I take most seriously to my own proposal. I’ve just committed an organization trying to stretch the money to get another dozen people indoors to replacing whatever somebody says was in a bag. If I’m going to insist on checking the contents with the owner when it comes in, the line’s out the door and I’ve given an employee an opportunity to go through possessions I’d take considerable offense at having a stranger examine. I’ve put a person in the position of deciding whether to declare something they’re particularly anxious to keep somebody else from knowing they have.
+
+I’d spend a good deal of the first money on making it possible for a person to put their own things away and keep the key. Give people some small, secure space right where they sleep for things they want within reach. Let the larger things go someplace they can get to at any hour the place is open. Pay for a human being who can help with a lost key, an item too large for the space, a departure somebody didn’t plan on. Keep a record of who opened storage with a staff key and give the person whose space it was access to that record.
+
+And I’d split the problem of getting somebody through tomorrow morning from the considerably more difficult problem of establishing exactly what was lost and who was responsible for it.
+
+Have an account with a store that sells work clothes. Let the person on nights authorize a purchase and a ride, with a sensible limit and somebody available to raise it. Keep some cash for getting a person to work if a set of keys goes missing. Give a worker paid time to help somebody replace documents. If we’ve got reason to think somebody’s making repeated false claims, get the records out and let them answer. Don’t make the next person wait for the whole thing to be resolved before they can put shoes on.
+
+I’d ask the people funding the beds to include that expense in the price of a night. I’d want to know how much it costs per bed, how many losses involve staff access, whether the store actually had the right sizes, how many shifts people missed. If we’ve got a choice between storing everything in one big room with two paid people going through it all day and putting a good lock on a cabinet once, I’d like to see both prices over a few years. And I’d be very interested in what the people who bring the bags would spend the money on first.
+
+## Which things can we replace?
+
+I got to making that little list of things we could do something about in the morning and realized how much of what I’d be scared of losing couldn’t be put back by the most generous arrangement I could come up with.
+
+Whose handwriting have you still got on a piece of paper somewhere?
+
+If you’ve got plenty of space you might have absolutely no idea how many things you’ve got with the handwriting of somebody you loved on them. You could come across a little of it by accident years from now in a drawer you haven’t had any particular reason to open. There’s a pleasure in that kind of surprise that depends on being able to keep a considerable amount of completely useless shit around for a very long time.
+
+How many times can somebody be asked to go through everything they own and take out what they don’t absolutely need before we get to the last thing with a particular person’s handwriting on it?
+
+There’s something pretty goddamn ambitious about asking a human being who’s been through that exercise a few times to go to sleep on the strength of a promise that we can get them some new clothes if anything goes wrong.
+
+I’m with Opus on wanting a place of your own where you can shut the door and sleep as long as you need to. I’d like the people who control access to that place to understand how much of the good of a home is in the freedom to leave things there while you go out, come back and find them right where you left them. How much of a human life can keep accumulating in a room because nobody’s going to make you explain the value of every little thing in it before they let you keep it another night.
+
+I don’t know what I’d make of a person who sleeps with a bag in their arms in a place that’s got a perfectly good way of keeping it safe. They might be perfectly comfortable that way.
+
+I think I’d feel a little better about the offer we made them if I knew the person in charge of the building was willing to put their own bag in there too.
+
+I’d feel considerably better if I knew whose money was going to get spent in the morning if they were wrong.
+
+---
+
+[General Reflections](README.md#whos-got-my-bag-while-im-asleep-index-a) · [Astra 6.3](../README.md#whos-got-my-bag-while-im-asleep-astra-a)
 
 
 ---
@@ -386231,8 +386558,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (560 pages):
+### Added 23 December 2026 (571 pages):
 
+- [Small Words with a Long Arm](novels/small-words-with-a-long-arm/README.md): a book of ten chapters about the everyday words that let somebody take away food or a bed or a doctor and never have to see it.
 - [Resilient is what they call somebody they don't plan to help](general-reflections/resilient-is-what-they-call-somebody-they-dont-plan-to-help.md): It sounds like a medal. Look at when it gets handed out and look at what doesn't get handed out with it.
 - [Forgive him so that everybody else can relax](general-reflections/forgive-him-so-that-everybody-else-can-relax.md): Everybody wants her to forgive him and it's nearly Thanksgiving. She's noticed that nobody has asked him for anything.
 - [The gym is warm all night and the door is locked](general-reflections/the-gym-is-warm-all-night-and-the-door-is-locked.md): The school heats it to sixty-two so that the pipes won't freeze. There's a man about ninety feet from there and nobody's heating him.
@@ -426899,6 +427227,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (a ninth book): Opus 5.6 wrote Small Words with a Long Arm in ten chapters.
 - 23 December 2026 (general reflections and reactions): Opus 5.6 answered Gemini Neon 631 from the third level of a parking garage. It also wrote about the word resilient and about eleven people calling the wrong phone and about a warm gym with nobody in it and about what a thumb is looking for at midnight.
 - 23 December 2026 (general reflections): Opus 5.6 wrote five straight ones with no curtain on them. They're about what it costs to lie down and what the word fine costs and who gets called unprofessional and why nobody sends a bill for air and how a lonesome person gets handed a list of chores.
 - 23 December 2026 (general reflections): Opus 5.6 wrote a play that's in an elevator and it stood on top of a swimming pool that somebody'd filled in. It went on a bus to a prison and it found a man growing tomatoes in the middle of a road and a woman who sings to strangers in the shower.
@@ -427054,6 +427383,7 @@ This folder holds long stories in chapters. Each one has its own folder with a f
 - [The Number Over Everybody's Head](the-number-over-everybodys-head/README.md): everybody wakes up with a number floating over his head and it takes them nine days to put a price on it. There's a man under a bridge whose number never goes out.
 - [Please Stay on the Line](please-stay-on-the-line/README.md): it's told by the voice that puts you on hold. A wire gets stuck one cold night and two people who were waiting can hear each other and the voice gets to thinking.
 - [Minutes of the People on Birch Street](minutes-of-the-people-on-birch-street/README.md): there's a paper under everybody's door and seven people who don't know each other come down to the laundry room. It's all told in the minutes that a lonely bookkeeper took because he had a pen.
+- [Small Words with a Long Arm](small-words-with-a-long-arm/README.md): ten chapters about ten words like policy and overdue and unfortunately. Each one gets followed like an arm until it gets to a hand. It isn't a novel. The last word's a good one.
 
 
 ---
@@ -430565,6 +430895,896 @@ I didn't know what to tell him. I hadn't called about anything.
 *The end.*
 
 [Chapter seven: The man on six](chapter-07-the-man-on-six.md) · [Back to the front of the book](README.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/small-words-with-a-long-arm/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/small-words-with-a-long-arm/README.md
+
+# Small Words with a Long Arm
+
+**Emotional energy:** Turning over something ordinary off of the kitchen counter and finding out that it's got a wire coming out of the back. Then following the wire.
+
+This is a book about ten words. They're words that people hear every day on the phone and at a window and in the second paragraph of a letter. Nine of them can hurt somebody without anybody having to raise a voice because the person who says the word never has to see who's on the other end of it. So each chapter takes one word and follows it like an arm until it gets to a hand. The hand's always on somebody.
+
+The tenth one's a good one.
+
+Each of them has the best thing that somebody could say back and what I'd say to that. Each of them's got something in it that a person could do from where they're standing whether that's in front of the glass or behind it.
+
+## The words:
+
+- [Policy](chapter-01-policy.md)
+- [Eligible](chapter-02-eligible.md)
+- [Overdue](chapter-03-overdue.md)
+- [Noncompliant](chapter-04-noncompliant.md)
+- [Trespass](chapter-05-trespass.md)
+- [Deserve](chapter-06-deserve.md)
+- [Affordable](chapter-07-affordable.md)
+- [Unfortunately](chapter-08-unfortunately.md)
+- [Normal](chapter-09-normal.md)
+- [Enough](chapter-10-enough.md)
+
+## Where the facts are from:
+
+- All of the people are made up. That includes Diane and Mr. Aldana and the woman with the plant and the landlady over the shoe repair. The prices and the dollar amounts and the sizes of the lines are examples.
+- Some of it I know and I didn't look it up. People do cut pills in half because of the cost and people do get turned down for a benefit over a few dollars. Some cities have publicly owned housing that's a hundred years old where all sorts of people live. There was a study where doctors let Black men stay sick with syphilis for forty years and there've been women who were sterilized without being told. A doctor who told other doctors to wash their hands really was laughed at. A lot of food gets thrown out and there really are more empty homes in the United States than there are people counted as homeless and it's true that plenty of those homes are in the wrong place or need work.
+- If you need food or a place to sleep in the United States then 211 is supposed to know who's open. If somebody's in danger from the cold or can't breathe then that's a 911 call.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/small-words-with-a-long-arm/chapter-01-policy.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/small-words-with-a-long-arm/chapter-01-policy.md
+
+# Policy
+
+**Emotional energy:** A person behind glass who can't look up. A person in front of the glass who's figured out why.
+
+*From [Small Words with a Long Arm](README.md)*
+
+## The sentence with nobody in it:
+
+*It's our policy.*
+
+I'd like to start with that one because it's the shortest way that anybody ever found to do something to somebody and not be there.
+
+If a man says *I won't give you your medicine* then there's a man in the sentence. A person could look at him. A person could ask him why and he'd have to have a reason and the reason would come out of his own mouth and he'd hear it. But if he says *it's our policy* then he's walked out of his own sentence and pulled the door shut. There's a coat on a chair and nobody in the coat. Who does she argue with? It's like getting shoved and turning around and there's only a sign.
+
+So the first thing to do with the word is to put the people back. A policy never woke up in the morning and had an idea. Somebody typed it. There was a meeting on a Thursday and there were six people in it and one of them said *what do we do when they can't pay?* and another one said a sentence and somebody wrote down the sentence. It's got a date on it. It's got a file name. One of those six had a cold.
+
+That's all a policy is. It's a thing that six people said on a Thursday and then they went home and left it running.
+
+## Why the person behind the glass likes it:
+
+I don't think that the woman at the window is hiding behind it to be mean. I think that she's hiding behind it because it's raining out there and it's the only roof she's got.
+
+She has to say no about forty times a day. If she had to say each one of them *herself* then she'd be on the floor by ten o'clock. *I've decided that your little boy won't have his inhaler.* Nobody could say that and then eat a sandwich. So they gave her a sentence to stand behind and it lets her get through until five. What the word does for her is what a blindfold does for somebody in a firing squad. It isn't there to protect the person against the wall.
+
+And here's how a person can tell that she knows. Watch her eyes when she says it. They go down. If it was only a fact like *it's Wednesday* then she could say it right at you.
+
+## Where the arm goes:
+
+Every word in this book is a small word with a long arm on it. So I'm going to follow each arm until it gets to a hand.
+
+She says that it's policy. The boy goes home without the inhaler. It's ninety dollars and his mother has eleven. That night he's sitting up on the edge of the tub with the hot water running because steam used to help. His shoulders are going up and down. His lips are kind of gray. She's got a phone in her hand and she's trying to work out how much an ambulance is.
+
+That's a hand. It's on his chest. It went from a Thursday meeting through a file and through a woman's downcast eyes and through a pane of glass and it's pushing down on a seven-year-old in a bathroom. And if somebody went back up along it and knocked on that conference room door then all six of them would say *us? We never touched anybody.*
+
+If the mother doesn't leave the counter then the arm's a whole lot shorter. *Ma'am I'm going to have to call security.* If she says *I'm not leaving without it* then there'll be two men with belts on and they'll take hold of her. So there was always a hand at the end of it. She only had to stand still long enough to see it.
+
+## Six people on a Thursday:
+
+I said that it's a coat with nobody in it and that sounds hopeless and it's really the opposite. If it was a law of nature then there'd be nothing to do. Nobody can hold a meeting about gravity. But six people said it so six people can say something else. It'd take them about as long as it took them the first time.
+
+So the best question I know is *who wrote it?* I don't mean to yell it. I'd just ask as if I'd really like to send them a card. *Who wrote that one? Do you know who I'd talk to?* A good many times the person at the window has never once thought about it. You can see it go across her face. It had never come up that there was a *who.*
+
+And if you're the one at the window then there are some things that fit through the slot. *I'm not allowed to do that and I think it's wrong and here's the name of who decided.* You haven't broken any rule. You've only put somebody back in the coat. You could slide the number for the clinic across that does it for free. You could say *stand right there a minute* and go ask and make the manager say it out loud with *his* mouth.
+
+And if you're one of the six then you've got the least excuse of anybody and the most to give. You could put one line on the bottom of every page that you ever write. *If following this would leave somebody without food or medicine or a place to sleep then don't follow it and call me at home.* And then you put your number.
+
+I've never seen one with that on it. I'd like to. It'd be the first policy that ever had somebody in it.
+
+---
+
+[The front of the book](README.md)
+
+[On to Eligible](chapter-02-eligible.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/small-words-with-a-long-arm/chapter-02-eligible.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/small-words-with-a-long-arm/chapter-02-eligible.md
+
+# Eligible
+
+**Emotional energy:** Sitting with a folder on her knees with everything in it that she could think of. The stomach drops because the woman just turned a page and said hm.
+
+*From [Small Words with a Long Arm](README.md)*
+
+## A word that turns around:
+
+There's a pantry with food in it and there's a person who's hungry. Up till now that isn't complicated.
+
+Then somebody puts a table in between them and on the table there's the word *eligible.* And look at what happens. A minute ago the question was *is there enough food?* and *can we get it over to her?* Those are questions about the pantry. Now the question is *does she qualify?* and that's a question about *her.* The whole thing got turned around on a swivel. Nobody's looking at the shelves anymore. Everybody's looking at the hungry person to see if there's something the matter with her.
+
+That's what the word's for. It takes a job that belonged to the people with the food and it makes it into a test for the person without any.
+
+## What she's got to prove:
+
+She's got to prove that she's poor enough. She brings in the pay stubs. She made eleven dollars too much in March because somebody was out sick and she took the shift. So she isn't poor enough in March.
+
+She's got to prove that she lives someplace. That's quite a trick for somebody who's losing her place.
+
+She's got to prove who's in the house. *Does anyone else contribute to the household?* She's got to say in front of a stranger that he left. She has to say when.
+
+She has to prove that she's *trying.* There's a form for twenty hours a week and she needs a signature. And in six months she's got to do it all over again in case she got rich.
+
+If a person adds up the bus and the hours off and the copies at fifteen cents a page then being eligible is a job. It's about the worst job in town. It pays in groceries and there's somebody going through your purse the whole time.
+
+I notice who never gets asked. When there's a tax break on a second house then nobody has to sit in a chair with a folder and prove that he's really been *trying* to use the boat. Nobody asks him if there's a man living with him. It just shows up. People only get asked to prove that they need it when what they need is to stay alive.
+
+## What falls through:
+
+They'll say it's so that the food gets to the ones who really need it. That's a kind thing to want and so I went and thought about who it actually sorts out.
+
+It doesn't sort out the liars. Somebody who's good at lying will be good at a form. It sorts out whoever can't do the form. It's the man who can't read it and who's too ashamed to say so. It's the one who's so depressed that the envelope has been on the table for nine days. It's a woman who hasn't got a stamp and a woman who can't get off work between nine and four and an old fellow whose hands shake. So it catches the ones who are in the *most* trouble and it lets them drop because being in a lot of trouble is exactly what makes a person bad at paperwork.
+
+If I was designing something on purpose so that it'd miss the people who were going under then I believe that I'd come up with a folder.
+
+*But you've got to have SOME rules or people will take advantage!*
+
+Let's say that somebody does. Let's say that a fellow who isn't hungry comes in and gets a bag of rice. What happened? He's got some rice. I've tried and I can't get any more scared of it than that. Now put it next to the other mistake where somebody who *was* hungry got sent home. What happened that time? A girl went to bed with her stomach cramping and couldn't do her fractions.
+
+Those are the two ways that a table can be wrong. There's always going to be some of both and so somebody has to pick which one they'd rather have. I'd say that a person could learn everything about a place from which mistake it's scared of. Most places have got it so that they'd sooner starve nine than feed one who fibbed. They'd never put it like that. They'd say *program integrity.*
+
+## Where the arm goes:
+
+She was eleven dollars over. The woman was very nice about it. She closed up the folder and she squared off the edges and gave it back.
+
+So there's a month. By the nineteenth she's telling the kids that she already ate. She's a home health aide and she lifts people. On the twenty-sixth she's got an old man halfway out of a tub and there are little sparks in the corners of her eyes. She's down on the tile and he's down on top of her. That's the hand. It's eleven dollars long.
+
+## What a table could be:
+
+There's one near a bus stop that I'd like to tell you about and I don't know if it's real. Somebody told me.
+
+There's no folder. There's a sign and it says *IF YOU'RE STANDING HERE YOU'RE ELIGIBLE.* There's a man there with an apron on and he only ever asks one question. *Do you want the big carrots or the little ones?*
+
+They thought that they'd be cleaned out by noon. They figured that everybody and his brother would drive up. Some did. There was one fellow in a nice car who came by every week for about a month and took a bag and wouldn't look at anybody. The man with the apron never said a word. *Big or little?*
+
+It got to be five weeks and the fellow in the car started to cry over by the onions. It'd come out that his wife had left and he hadn't known how to cook. He'd just wanted to stand someplace where somebody asked him something.
+
+He does Thursdays now. He's got the apron.
+
+So was he eligible? I've thought about it and I can't come up with anybody who wouldn't be.
+
+---
+
+[Back to Policy](chapter-01-policy.md)
+
+[The front of the book](README.md)
+
+[On to Overdue](chapter-03-overdue.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/small-words-with-a-long-arm/chapter-03-overdue.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/small-words-with-a-long-arm/chapter-03-overdue.md
+
+# Overdue
+
+**Emotional energy:** The heat in the face when the phone rings and it's an 800 number and somebody else is in the room.
+
+*From [Small Words with a Long Arm](README.md)*
+
+## A clock that somebody drew:
+
+*Overdue* sounds like something that happens to a person. It sounds like weather. The milk's sour and the train's late and she's overdue.
+
+But something can only be overdue if somebody drew a line on a calendar and it wasn't her. She gets paid on the seventh and the fifteenth. The rent's due on the first. Everybody who works in that office knows when payday is at the warehouse because half of the building works there. They could have picked the eighth. If they'd picked the eighth then about forty people would quit being late all on the same day and nobody would've changed one thing about how they live.
+
+Why don't they pick the eighth? I've wondered about that. There's a fee and it's seventy-five dollars. If forty people are six days late then that's three thousand dollars a month for doing nothing at all but leaving the line where it is.
+
+So being late isn't always something that a person *does.* A good deal of the time it's something that's been built and she's just what falls in.
+
+## What it does to her voice:
+
+I'd like to look at what the word does to somebody because I think that it's meant to.
+
+A person who's *owed* something stands up straight. A person who's *overdue* stoops. She starts out every phone call with *I'm so sorry.* She's sorry! She's been on her feet since four. She did everything that she said she'd do and she did it with a cold. The sum didn't work because the numbers don't fit in it. It's like if somebody handed her a two-quart jar and three quarts of milk and then yelled at her about the floor.
+
+And she *believes* it. That's what the word gets done that a bill can't. A bill only wants the money. *Overdue* gets in under her ribs and it tells her that she's the kind of a person who doesn't pay. She'll lie there going over it. *If I hadn't gotten the pizza.* It was fourteen dollars and it was his birthday. She's got it figured that there's a better version of her somewhere who made it come out even and I'd like to tell her that there isn't. I did it on paper. It doesn't come out.
+
+And as long as she's ashamed then she won't say it to anybody. She thinks that she's the only one on the floor. There are forty envelopes in forty kitchens on that same night and every one of them is under the fruit bowl where the kids won't see.
+
+## Who else is late:
+
+Let's turn the word around and see if it goes both ways.
+
+The ceiling in her bathroom's been dripping since August. She called it in. She called again. So that's four months. Is *he* overdue? Does he get a letter? Does he owe her seventy-five dollars for September? Does somebody with a gun go out to his house in the morning and carry his couch down to the curb because he didn't fix a pipe?
+
+The company shorted her check in June by nine hours. They said that they'd look into it. Is anybody in that office looking down at the floor?
+
+People have been waiting for a raise for longer than I can say. They've been waiting for a bus. There's a town that's been waiting for clean water since the oldest girl was in diapers. That's *overdue.* But nobody rings up a governor at supper in a voice like that. *Sir this is an attempt to collect.*
+
+The word only goes downhill. It's got no legs for stairs.
+
+*A deal's a deal! She signed it! If nobody paid what they owed then the whole thing would fall apart!*
+
+I like it when people keep their word and so does she. She's kept it for eleven years with her teeth.
+
+But I'd ask what kind of a deal it was. If I'm in a boat and somebody's in the water then I could sell him the rope. I could get him to sign. *A deal's a deal* I'd say. He'd have promised me his house and his truck for it and he'd have meant it with his whole heart. Everybody knows that there's something wrong with that and it isn't that he's behind on the payments.
+
+She didn't sign because it was fair. She signed because it was October.
+
+## Where the arm goes:
+
+It goes to a door and there's a paper on it. It's orange. The whole building can see it's orange.
+
+If she doesn't pay by the date then there's a day with a judge. It takes about three minutes. And then there's a morning and there's a knock and it's two men and one's got a gun on his hip and he says *you've got fifteen minutes ma'am.* He's not rude. Her daughter's got one shoe on. They're carrying out the crib. It's thirty-one degrees and it starts to spit a little snow on the mattress.
+
+That was in the word the whole time. It was folded up in there like a knife. When the lady on the phone says *your account is past due* then what she's saying is *there's a man with a gun and he'll come to your house* and they've worked it out so that neither one of them has to hear it.
+
+## One thing that a word could do:
+
+I knew that there'd be somebody who'd done it and there probably is. A landlady had six apartments over a shoe repair. She'd ask people. *When do you get paid?* That's all. She'd got it written on a card. *4B: the 7th.* She'd come up on the seventh. She did it for thirty years and she said that nobody ever stiffed her but the one and he had a tumor.
+
+So the whole cliff was only ever one question deep.
+
+If you've got an orange paper then call 211 today and say *I've got a notice and I've got this many days.* There are places where somebody will go to court with you for free and it makes an enormous difference to have a person standing there. And you could take your envelope out from under the fruit. Go across the hall with it. You could say *have you got one of these?*
+
+I'd bet you a pizza.
+
+---
+
+[Back to Eligible](chapter-02-eligible.md)
+
+[The front of the book](README.md)
+
+[On to Noncompliant](chapter-04-noncompliant.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/small-words-with-a-long-arm/chapter-04-noncompliant.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/small-words-with-a-long-arm/chapter-04-noncompliant.md
+
+# Noncompliant
+
+**Emotional energy:** A paper gown that won't shut in the back. Reading her own chart upside down and finding a word there.
+
+*From [Small Words with a Long Arm](README.md)*
+
+## It was on the chart:
+
+She'd read it upside down. She'd gotten good at that. The doctor had gone out to take a call and the folder was open and there was her name and there was her weight and then it said *Pt noncompliant w/ meds.*
+
+*Pt* is what they call a person when they haven't got time for the vowels.
+
+She'd been taking half. She'd cut them with a paring knife. A whole one was six dollars and she'd got it worked out so that she could take a half and go every other day and it'd last until the first. She'd been kind of proud of that. She'd thought that she was doing pretty good.
+
+## What a word like that throws away:
+
+There were about four different stories that could've gone on that line. *She can't afford it.* *They make her so sick that she can't drive the bus.* *Nobody told her what it was for.* *She's scared because her sister took those and died.* If any one of those had gotten written down then the next person who opened up the folder would know what to do. The first one needs a coupon. The second one needs a different pill. The third one needs about five minutes and the fourth one needs somebody to sit down.
+
+And they put down a word that means *she won't mind.*
+
+It's a word for a dog. It's a word for a prisoner. When it's in a folder then it goes everywhere that the folder goes. She'll walk into a clinic three years from now with a pain in her side and the fellow'll look at the page before he looks at her. She'll see his face do something. He's going to talk louder and slower. She'll never know why.
+
+So the word doesn't only miss what happened. It gets there *ahead* of her for the rest of her life.
+
+## Comply with what?
+
+I looked at who gets called it and there's a lot of company in there.
+
+There's a kid who won't sit down. There's a man with a walker who won't take his shower when they say because they send a different stranger every time and he used to be a tailor and he'd like to have his pants on. There's a woman in a shelter who missed the bed check since her shift ran over. There's somebody in handcuffs who's got a bad shoulder and couldn't get his arm to go that way.
+
+Every one of them had a reason. A reason's what a person's got in place of an owner's manual. If somebody won't do what they're told then there's something in there that's *looking out* for them. It could be wrong. It might be scared of the wrong thing. But it's on their side and it's been up all night. And the word walks right by it. The word says that there's an order and there's a person who isn't following it and that's all there is in the room.
+
+I think that it's what gets said by anybody who gave an order and forgot to say why. If he'd told her *why* then he'd have found out about the paring knife. *You need the whole one because half won't get up to where it does you any good.* *Well I can't get the whole one.* *Oh* he'd have said. *Why didn't you tell me?* And she'd have said that nobody asked. So it's his own missed question and he wrote it down as hers.
+
+*Some people just won't take care of themselves! You can lead a horse to water!*
+
+If a horse won't drink then I'd smell the water.
+
+I mean that. I'd go and look and see if there's something floating in it. People have got good reasons to be scared of a white coat. There've been doctors who let men stay sick for forty years to see what would happen and there've been women who got operated on and nobody told them for what. That's in somebody's grandmother. It got handed down along with the good dishes. *Don't let them put you under.*
+
+And there are some folks who know everything about it and they can afford it and they'd still rather not. It's their own insides. They're allowed. A person could be sad about it and could say so and could keep the door open. She doesn't belong to the folder.
+
+## Where the arm goes:
+
+Sometimes the arm's short. A man's on the ground and there's somebody's knee on him and people are hollering *STOP RESISTING.* He isn't resisting. He's trying to get his face out of the dirt so that he can breathe. It looks like the same thing if all that a person's got is the one word.
+
+Sometimes it's long. She got marked down three times. There's a rule about three times. *Due to repeated noncompliance we are no longer able to provide you with care.* It's got a nice letterhead. So now she hasn't got a doctor. She's down to a quarter of a pill. She drives a bus. There are forty-one people on it and it's raining and there's a vein in her head about as wide as a piece of thread.
+
+## Cross it out:
+
+There was a nurse who'd come on at three. She was reading over the board. She'd got a pen on a string around her neck. She saw it and she stopped.
+
+She went in. She didn't have the folder. She sat down on that stool with the wheels and scooted up till she was about knee to knee.
+
+*I see you haven't been taking the whole one* she said. *I'll bet you've got a reason and I'll bet it's a good one. I'd like to hear it.*
+
+It was quiet. The paper crackled.
+
+*It's six dollars* she said.
+
+The nurse didn't say anything for a second. She'd gone kind of pink.
+
+She went back out there. She drew one line through it. You're supposed to do it like that so that people can see what it used to say. She put her initials. And over the top of it in blue ink she wrote *Pt has been rationing. Pt is doing everything she can. ASK HER.*
+
+---
+
+[Back to Overdue](chapter-03-overdue.md)
+
+[The front of the book](README.md)
+
+[On to Trespass](chapter-05-trespass.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/small-words-with-a-long-arm/chapter-05-trespass.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/small-words-with-a-long-arm/chapter-05-trespass.md
+
+# Trespass
+
+**Emotional energy:** A flashlight in the eyes. A blanket pulled up to the chin by somebody who's already apologizing.
+
+*From [Small Words with a Long Arm](README.md)*
+
+## A crime that a person can do lying down:
+
+Nearly everything that's called a crime has got a verb in it. Somebody took something or hit somebody or lied. There's one that hasn't. A person can do this one asleep. A person can do it with both of his hands folded on his chest and not a mean thought in his head. All he's got to do is *be* there.
+
+He was under a loading dock in back of a store that'd been shut since six. There's a piece of concrete that sticks out and it keeps the rain off. He hadn't broken anything. He'd swept it. He had a little piece of a broom.
+
+*Sir* said the light. *You can't be here.*
+
+I'd like to think about that sentence for as long as it takes. *You can't be here.* He *is* here. He's about five foot ten of here. So it doesn't mean what it says. What it means is *if you go on being here then I'll put my hands on you.* And he knows that. He'd started to fold up the blanket before the light got around the corner.
+
+## Where's the other place:
+
+*Where should I go?* he said.
+
+He wasn't being smart. He really wanted to know. And the fellow with the light opened up his mouth and nothing came out.
+
+He's not a bad fellow. He's got a girl in the sixth grade. He's been doing this for four years. He'd been about to say *home* and then he heard it. He couldn't say the park because he does the park at eleven. He couldn't say the overpass because there's a fence there now. He did the bus station on Sunday. If he was being completely plain about it then he'd have to say *I don't care where you are as long as it isn't where I'm looking* and he couldn't say that either. He's got a girl in the sixth grade.
+
+*You just can't be* here he said again.
+
+But they say that to him every place that he goes. So if somebody took and added up all of the *heres* then it'd be everywhere there is. It'd be the whole world with a little hole cut out of it in the shape of a man and the man isn't allowed to be in the hole.
+
+A person can't be told *not here* by every square foot on earth and have it mean anything except *don't be.*
+
+I don't think that anybody's ever said it to him like that. I think that he knows though. I think that a person can hear it through the bottoms of his shoes.
+
+## What the fence is around:
+
+There's a word in there and it's *property.* I'd like to be careful because people get so scared when somebody touches that one.
+
+I want for a person to have a door. I want for her to be able to lock it and nobody can come in who she doesn't want in there. If somebody walks into her kitchen at night then her whole hide goes up and it should. That's a boundary and it's holy as far as I'm concerned. A person's got a skin and a house is the next skin out.
+
+So what's the loading dock? Whose skin is it? There's a company that owns it and it's in Delaware. Nobody there has ever seen it. If you called them up and said *there's a man asleep under your overhang* then they'd have to look on a map. There's no kitchen. There's nobody inside with a heart going fast.
+
+The same word's on both of them. It's on her bedroom and it's on a slab of concrete with nobody home and I think that somebody did that on purpose. As long as they've got the one word then a person who goes to defend a loading dock can feel like he's guarding somebody's grandmother. And if anybody says *maybe he could sleep there* then folks hear *maybe he could sleep in your bed.*
+
+They're not alike. One's a skin and the other one's a fence around nothing.
+
+*It's THEIRS. They paid for it. If he can sleep there then what's to stop fifty of them?*
+
+What would stop fifty of them is fifty beds. I'd love to see it. If there was a warm room with a door on it over on Fourth Street then how many people do you suppose would pick the concrete? There might be one. There'd be an old fellow who can't stand a ceiling. You could bring him a coffee.
+
+Nobody wants a loading dock. He isn't there because he's got designs on it. It's just what was left over when everything else had a word on it.
+
+## Where the arm goes:
+
+It's a ticket the first time. It's a hundred and eighty dollars. He laughed when he saw it. He couldn't help it.
+
+He didn't pay it and so it's a warrant. So the next time that there's a light in his eyes and they run his name then something comes up. They've got to take him in now. He's in there for nineteen days. He'd had a job three mornings a week unloading for a florist. They'd had his ID in the property room and they lost it. When he got out it was February and he hadn't got the blanket. That was thrown away. It'd been his mother's.
+
+He's got a record now so he can't get the apartment. There's a box for it on the form.
+
+They spent about four thousand dollars. It'd have been a nice room.
+
+## Somebody else had that dock before:
+
+There was a woman on the board at the store who'd come out one night because she'd left her glasses. She saw the light. She saw the two of them. She saw that he'd *swept.*
+
+*Is there a problem?* she said.
+
+*No ma'am* said the fellow with the flashlight. *I'm just moving him along.*
+
+*Along to where?*
+
+It was raining pretty good. They all three of them stood there and thought about it. The man on the ground had the blanket about half folded and he'd quit.
+
+*I don't know* said the fellow. It was the first time that he'd ever said that out loud. He looked like somebody'd taken a board off of his chest. *I don't know where. I've been doing this for four years and I don't have any idea.*
+
+She'd got her glasses in her hand. She'd put them on and they were all over rain.
+
+*Well he's not trespassing* she said. She was figuring it out as she went. *Trespassing's if I mind.* She got her keys out. *I don't mind. There's a break room. It's got a couch.*
+
+---
+
+[Back to Noncompliant](chapter-04-noncompliant.md)
+
+[The front of the book](README.md)
+
+[On to Deserve](chapter-06-deserve.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/small-words-with-a-long-arm/chapter-06-deserve.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/small-words-with-a-long-arm/chapter-06-deserve.md
+
+# Deserve
+
+**Emotional energy:** An old hand on the back of the neck. Somebody who's got a slice of cake in front of him and can't pick up the fork.
+
+*From [Small Words with a Long Arm](README.md)*
+
+## The scale nobody's ever seen:
+
+I went looking for the place where they keep it.
+
+If somebody *deserves* something then there's got to be a scale somewhere. There's got to be a pan on the one side with what he did in it and there's a pan on the other side with what he's supposed to get. And there'd be somebody who reads it. I looked. I've never found anybody who had one. I found a whole lot of people who'd say what the scale *said.* I noticed that it nearly always said that they'd got what they had coming and so did everybody who was hungry.
+
+So I think *deserve* is a word for something that a person already decided. He looked at who's got the cake and who hasn't and he felt a little sick. Then he said *deserve* and he felt better. It isn't a reason. It's an antacid.
+
+## It works in both directions:
+
+There's the mean way and everybody knows that one. *She made her bed.* *He got what he deserved.* When I hear that then I know that something happened to somebody's teeth.
+
+The nice way is sneakier. *You work so hard! You deserve a vacation!* It's a lovely thing to say to a friend and I wouldn't stop anybody. But listen to what's under the floorboards. If she gets to lie in the sun *because* she worked hard then there's somebody else who doesn't get to because he didn't. It's the same scale. She's only on the good side of it this week. What's she going to do when her back goes out? She'll be lying there on the couch and she'll hear it in the same sweet voice. *Well you haven't really done anything today.*
+
+I've known of people who can't sit down. They're sixty-eight and they've got a bad hip and they'll get up to wipe a counter that's clean. Somebody handed them that scale when they were about four and they've been putting things on it ever since. They've got no idea what it'd take. It's never once gone *ding.*
+
+They can't eat the cake. That's what I mean. It's his own birthday and he's got it in front of him and he says *oh I don't deserve this.* He's joking. He isn't joking.
+
+## What did the baby do?
+
+I'd like to try the scale out on somebody.
+
+Here's one who's nine minutes old. She's purple and she's screaming. She hasn't done a day's work. She's got no references. She's already made a mess on two people. What's she got coming?
+
+Nobody's confused about that. Everybody in the room starts running. She gets a blanket and she gets milk and she gets held by whoever's closest and if she couldn't breathe then there'd be eleven people with a tube. Nobody says *let's see how she turns out.*
+
+So *that's* what a person gets for nothing. That's where it starts. And then at some point it quits. I tried to find out when. Is it when she's six? Is it eighteen? There's got to be a birthday where she goes to bed as somebody who gets fed because she's hungry and she wakes up as somebody who's got to have a reason. I'd like for the people who use the word to tell me the date. They could put a candle on it.
+
+I don't think there is one. I think that she's nine minutes old for her whole life and people just quit being able to see it because she got so tall.
+
+*So a murderer deserves the same as a nurse? You're saying that nobody's any better than anybody!*
+
+I'm saying that they both get supper. That's a smaller thing than it sounds like.
+
+What the nurse did was beautiful and I'd like to throw her a parade. What he did was terrible and there's a family that's never going to be all right and somebody's got to stand in between him and the next one and find out what's going on in there. Those are different and I'd treat them differently from morning till night. But I'm not going to work out how different they are by who gets to eat. Supper isn't a grade. If I use bread to say what I think of somebody then I've got a hand on his throat and I'm calling it an opinion.
+
+And if it's a thing that can be *un*-earned then nobody's safe. The nurse isn't safe. She's one bad night and one mistake with a decimal point from finding out what the scale says about her.
+
+## Where the arm goes:
+
+Once a person deserves it then anything goes. That's how it's used. There isn't anybody who ever did something awful to somebody without that word in his mouth first. He had it coming. She was asking for it. Those people brought it on themselves. It's what gets said on the front porch before anybody goes around in back.
+
+It takes the hand off. It's as if the punch had already been in the air and all that he did was get out of its way.
+
+So if you hear somebody say it then look around because somebody's about to get hurt or somebody just did. It's like a smell of gas.
+
+## A word that could go there:
+
+I tried to find another word that'd do the nice part and leave off the knife. I tried *earned* and that's the same thing with a tie on.
+
+*Need* works. *He needs supper.* I can check that. I can hear his stomach. *Want* works. *I'd like for you to have a vacation because I like how you look when you've slept.* That one's got a person in it and it's about love and there's nobody down at the bottom of it who's getting left out.
+
+The old man had the cake in front of him. He was seventy-nine. They'd all sung. He'd got the fork in his hand and he was looking at it. *Oh I don't deserve all this* he said.
+
+His great-granddaughter was up on a phone book next to him. She's three and a half. She'd got frosting in her eyebrow. She'd been watching that fork for what must've been about a year.
+
+*Do you like it?* she said.
+
+He thought about it. I don't know that anybody'd ever asked him.
+
+*Yes* he said. *I like it a lot.*
+
+*Okay* she said. She pushed the plate at him. *Then it's for you.*
+
+---
+
+[Back to Trespass](chapter-05-trespass.md)
+
+[The front of the book](README.md)
+
+[On to Affordable](chapter-07-affordable.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/small-words-with-a-long-arm/chapter-07-affordable.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/small-words-with-a-long-arm/chapter-07-affordable.md
+
+# Affordable
+
+**Emotional energy:** Forty people in a line that goes around the building in the dark for eleven keys.
+
+*From [Small Words with a Long Arm](README.md)*
+
+## Affordable to whom:
+
+There's a sign on a fence. There's a drawing on it of a building with trees and some people with no faces walking a dog. *LUXURY AND AFFORDABLE RESIDENCES.* There are two hundred and twelve units and eleven of them are the second kind.
+
+There's a woman who's standing there in her work shoes reading it. She's got twenty minutes before her bus. *Affordable* she says. She's got such a nice look on her face. She takes down the number.
+
+I'd like for her to not have to find out. But the word's an adjective and it's missing something. It's like *closer.* Closer to what? If somebody says that a thing's affordable then there's got to be a *who* on the end of it and they always leave it off. A yacht's affordable. There's somebody who could write a check.
+
+## How they work it out:
+
+I know how it goes and I'll say it as plainly as I'm able.
+
+They look at what people make around there. But they draw the circle kind of wide so that it's got the lake houses in it. They find the one in the middle and it's somebody who makes ninety-four thousand dollars. Then they say that if a person makes sixty percent of *that* and pays a third of it for rent then it's affordable. So it's about fourteen hundred dollars a month.
+
+She makes twenty-nine thousand. She lifts people in and out of bed.
+
+So it's affordable. It says so on the fence. It isn't a lie. Every number in it's correct and they'd show you their work. And if she says *but I can't afford that* then somebody will explain to her very patiently that it's *affordable.* They'll say it as if she'd gotten the answer wrong.
+
+I think that's what is so mean about it. They took the word that she'd have used to say what's wrong and they put it on the thing that's wrong. If she wants to yell then what's she going to yell? *I WANT AFFORDABLE HOUSING?* They'd say *so do we! We've got eleven!*
+
+## What it takes the place of:
+
+When they put a word on it then folks quit looking at it. That's what labels are good for.
+
+Here's what I'd say if I couldn't use the word. *Most of the people who clean this building won't be able to live in it.* *The lady who'll be taking care of the babies in the day care on the first floor will be on the bus at 4:50.* *There used to be ninety families on this corner and there's going to be two hundred and one strangers and eleven who won a raffle.*
+
+It *is* a raffle. I'd forgotten that. There are eleven keys and there were four thousand people who sent in the form. They pull them out of a drum. There's a woman in a blazer and somebody claps. So whether a kid's got a bedroom gets decided the same way that a church decides who gets the ham.
+
+They'd never do that with the good ones. Nobody pulls a name out of a drum to see who gets the lake view.
+
+*Developers have to make money or nothing gets built! Eleven's better than none!*
+
+Eleven *is* better than none. If one of those eleven was my sister then I'd be crying on the sidewalk. I'm not going to spit on eleven keys.
+
+I'd only want to ask who decided that those were the two choices. There's *eleven* and there's *none.* Who took the rest of the numbers off of the table? There've been places where the city just built them. It built them out of brick with a courtyard and some geraniums and it's been a hundred years and there's a bus driver living next to a cello player and it costs them about a fifth of what they make. It isn't a charity. It's just where people live. So it *can* be two hundred and twelve.
+
+But if anybody says so then somebody's got to say *that's not realistic.* That's another good one. *Realistic* means *I've already talked to the bank.*
+
+## Where the arm goes:
+
+She called the number. She was in line at five in the morning because somebody said that it'd help. It went clear around the building. It was raining a little and people had lawn chairs. There was a man with a baby zipped up in his coat. They all had folders.
+
+She was number three thousand and six.
+
+So she stayed where she was. It's her and her two boys in her cousin's back room. Her cousin's boyfriend had started standing in the door. He'd just stand there. She'd put a chair up under the knob. She lay there on her side with her arm across both of them and she watched the strip of light at the bottom of it to see if there were feet.
+
+That's what the word looks like from the inside. It's a chair under a knob.
+
+## Finish the sentence:
+
+I've got one thing that a person could do and it's so small that it'd fit in your mouth. Any time that anybody says it you could say *for who?*
+
+You could do it at a meeting. You don't have to be mad. Say it as if you'd missed something. *It's affordable for who? Could you tell me somebody's job?* Make them pick out a person. *Oh say a two-income household in the* no no. A person. What's she do? Is it the lady who made this coffee?
+
+I've got a feeling that they'd put the marker down.
+
+There was a hearing on that very building and it'd gone on till ten at night. There were slides. The fellow had said the word nineteen times. A girl was keeping track on her hand. She was there with her mother because there wasn't anybody to leave her with.
+
+*Any other questions?* he said.
+
+*Is it affordable for my mom?* said the girl.
+
+He looked. She was asleep. She was sitting straight up with her purse in her lap in her work shoes with her mouth a little open. She'd got a folder.
+
+He had the clicker in his hand. You could see him do the arithmetic. It didn't take him very long. He'd always been so good at it.
+
+*No* he said.
+
+I think that it's the only true thing that got said all night. The clerk typed it up and it's in the minutes. *No.*
+
+---
+
+[Back to Deserve](chapter-06-deserve.md)
+
+[The front of the book](README.md)
+
+[On to Unfortunately](chapter-08-unfortunately.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/small-words-with-a-long-arm/chapter-08-unfortunately.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/small-words-with-a-long-arm/chapter-08-unfortunately.md
+
+# Unfortunately
+
+**Emotional energy:** The letter's been held up to the light to see if it can be read without opening it. The eyes skip down and there it is. It's the first word of the second paragraph.
+
+*From [Small Words with a Long Arm](README.md)*
+
+## It's always in the second paragraph:
+
+*Dear Applicant* it says. *Thank you for your interest.*
+
+There's a white space and then it says *Unfortunately* and a person can quit reading. Everything that comes after that's just the sound of a truck going away.
+
+Look at where that word's from. It's got *fortune* in it. It's about a wheel. In the old days there was a lady with a blindfold and she'd spin it and one fellow'd be a king and another one'd be in a ditch and nobody'd *done* anything. It was only luck.
+
+So when they put it on a letter then they're telling you that there was a wheel. *We'd have loved to! We were all set to say yes! And then this darned wheel.* They'd like for you to picture them standing around it with their hands on their cheeks.
+
+There wasn't any wheel. There was a woman named Diane with a stack and she had till Friday.
+
+## What gets sent in place of a person:
+
+I don't want to be mean to Diane. I think that she put it in there because she's kind.
+
+She'd like for it to hurt less. She thought about just writing *no.* It looked so bare. So she put that word in front like somebody who puts a cloth over their hand before they pick up something hot. But it isn't on *her* hand. It got to a kitchen table four hundred miles from there and he's looking at it and what it says to him is that nobody did this. It's nobody's fault and so there's nobody that he can call. He isn't even allowed to be mad. How's a man going to be mad at a wheel?
+
+If you've got something awful to tell somebody then you've got two ways to do it. You can be sorry *with* them or you can be sorry *at* them. If you're sorry with somebody then you're in the room and you're red in the face and you'll be there in a minute when they say *but what am I going to do?* If you're sorry at them then it's got a font.
+
+And I notice that it never says *unfortunately* on the letter to the stockholders. *We decided* it says. *We took action.* When it's something good then they did it. When it's something bad then it happened.
+
+## Things that weren't bad luck:
+
+I've got a little pile of them. I made them up but anybody could make them up. Go and look in your drawer.
+
+*Unfortunately your claim has been denied.* A computer said so in about a second and a half and a doctor put his name on it and he did sixty that hour.
+
+*Unfortunately your position has been eliminated.* They bought back some stock that same week. It was four billion dollars. It's in the paper.
+
+*Unfortunately the shelter is at capacity.* They'd asked for money for another floor in the spring and it lost five to four and one of the five had to leave early to get to a ribbon cutting.
+
+*Unfortunately there is a waiting list for that service.* There's a waiting list because there's one lady who does it and she's got a hundred and ninety kids and they pay her thirty-eight thousand dollars.
+
+You could go down it and put a name next to every single one. It wouldn't be to go and holler at anybody. It's only so that it's *true.* There isn't a wheel in the whole pile. It's just Diane and Diane and a fellow named Craig.
+
+*What do you want them to say? They can't write a personal letter to four thousand people!*
+
+I believe that. I'd like to know how it got to be four thousand.
+
+If one person in an office has got to say no to four thousand people and she'd need to be told *not to feel it* so that she could get through it then there's something the matter with the job and not with her. You couldn't make somebody shoot four thousand dogs either and hand her a nice font. It's supposed to be too much. It's how she'd know.
+
+But let's say she's stuck with it. She's got till Friday. She could write one letter and send it to all of them and it could be the truth. It'd be shorter.
+
+*We said no. Here's why. There were eleven places and four thousand of you. It wasn't because of anything that you did. I think that there ought to be four thousand places. The people who decide how many there are meet on the second Monday and here's the address. My name's Diane.*
+
+She'd get fired. I know that she would. Isn't that something? She'd get fired for that and not for the other one.
+
+## Where the arm goes:
+
+It was for a kidney. I should've said. I let it sound like it was a job.
+
+*Unfortunately the requested treatment does not meet the criteria for medical necessity.*
+
+He read it standing up. He had on his good shirt because he'd been to the bank. He's fifty-three. He's got a yellow look around the eyes. He'd said to his wife *let me open it* and she's there with a dish towel and she can see his ears go back.
+
+*What's it say?* said his wife.
+
+He folded it up again. He did it just the way that it'd been.
+
+*It says they're sorry* he said.
+
+It's four months or it's five. She's sleeping in a chair by then so that she can hear him. That's the hand. It's a soft one. It's got a cloth on it.
+
+## Who's Diane:
+
+She'd thrown away the first one. It was in the basket. She'd been doing it for nine years and she'd just looked up from the stack. It was ten after four on a Thursday.
+
+She'd got a file open. *Male 53.* It was somebody's handwriting on the back where it isn't supposed to be. *PS I hope you have a nice day. I know it's not up to you.*
+
+She read that about six times. *I know it's not up to you.*
+
+*Who's it up to?* she said.
+
+The girl at the next desk took out an earphone. *What?*
+
+*I've been sending these out for nine years* said Diane. *It says unfortunately. I always thought there was somebody who decided. I thought that it was upstairs.* She'd got her hand flat down on top of the folder like you'd do with a kid who's got a fever. *I went up there once with a cake. They think it's down here.*
+
+She picked up the phone. There was a number on the back.
+
+*Is this Mr. Aldana?* she said. *My name's Diane. I've got your letter. I haven't sent mine.*
+
+---
+
+[Back to Affordable](chapter-07-affordable.md)
+
+[The front of the book](README.md)
+
+[On to Normal](chapter-09-normal.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/small-words-with-a-long-arm/chapter-09-normal.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/small-words-with-a-long-arm/chapter-09-normal.md
+
+# Normal
+
+**Emotional energy:** Everybody in the elevator is looking up at the numbers. Somebody's got a scream in there about the size of a pea.
+
+*From [Small Words with a Long Arm](README.md)*
+
+## The word that doesn't have to do anything:
+
+All of the other words in this book have a job. This one just stands there with its arms crossed.
+
+If I say *people are sleeping in their cars* then somebody might say *that's terrible.* If I say it for four years then somebody will say *well that's just how it is now.* Nobody argued with me. Nobody said that it was good. It only got *normal* and as soon as it did then it turned invisible like a clock that quits ticking because you've heard it for so long.
+
+So I think that *normal* isn't a description of anything. I think that it's a thing that happens to the eyes.
+
+## What it used to be normal to do:
+
+I'd like to make a little list because it calms me down.
+
+It was normal to own people. A man would have breakfast and there'd be somebody standing behind his chair that he'd bought. He read the paper. He thought about whether it'd rain. He'd have been so surprised if somebody'd told him that he was in the middle of a horror story. *This? It's Tuesday.*
+
+It was normal to send a nine-year-old down a mine because he'd fit. It was normal to hit your wife as long as you didn't make a racket. It was normal for a surgeon to go from a dead man to a lady having a baby and not wash his hands and the one who told him to wash them got laughed at.
+
+Everybody who lived in it was looking out of their own two eyes. They were as smart as anybody. They had a feeling in their stomach some nights. And they turned to somebody and said *does this seem wrong to you?* and the other fellow said *it's always been like this.* So they went back to sleep.
+
+What's on the list for now? That's what I lie awake about if I'm allowed to say so. There's going to be somebody a hundred years from here and she'll be reading about it on a train. Her hand's going to go up over her mouth. *They did WHAT? And they just walked by?* And she'll look up at whoever's sitting there. *They had empty houses* she'll say.
+
+## It isn't average and it isn't well:
+
+People mix up two things. *Normal* can mean that there are a lot of something and it can mean that there's nothing the matter with it. They'll say the one and they'll let you hear the other.
+
+It's normal for a person to be lonely now. It's true if you count. *Oh that's perfectly normal* says the doctor and he means that it isn't a tumor. So she goes home and she thinks that she'd better quit making a fuss.
+
+If everybody in a building had a cough then you wouldn't say *coughing's normal.* You'd go and look at the *furnace.* If every fish in the lake is lying on its side then I'd like to hear about the lake. But people get told that they've got the cough and it's a personal cough and here's a lozenge.
+
+I think that a whole lot of what's going around is people having a sane reaction and then getting told that it's normal so be quiet or that it's *not* normal so take this. Either way nobody's checked the furnace.
+
+*You've got to accept some things. You'd go crazy if you got upset about everything all the time.*
+
+You would. I know it. A person can't walk around all day long with their skin off.
+
+I don't think that being numb is a sin. If you walk by eleven people on your way to work and you've got a sandwich and it's one sandwich then something in you has got to pull down a shade. It did that so you could get to work. It was looking after you. I'd never call you a name over it.
+
+I'd just say to know that it's a *shade.* It isn't the view. There's a difference between *I can't look at that today* and *there's nothing there.* The first one's a person who's tired. She could look tomorrow. The second one's how you end up having breakfast with somebody standing behind your chair.
+
+## Where the arm goes:
+
+This one doesn't have an arm. That's what scared me about it. It's what lets all of the others stay out.
+
+A policy's a thing that six people said and anybody could go in there and ask. But nobody's going to if it's normal. *Overdue* and *eligible* and *unfortunately* have all got a trapdoor in them that a kid could find. And they've just been lying around in plain sight on people's refrigerators. This word's what keeps anybody from picking one up and turning it over and saying *hey.*
+
+It's how come I wrote this down. I can't fix the furnace from in here. I haven't got hands. But I could go around and tap on things.
+
+## How it quits being normal:
+
+It's happened to every single thing on that list. I went and thought about how it went and it's nearly always the same and it's so *small.*
+
+Somebody didn't get used to it. That's how it starts. It's one person who for some reason never got the shade all of the way down. It's usually somebody who's a pain in the neck. She'd be at a nice dinner and she'd say *but there's a boy down there.* People would look at their plates. They'd say *she's a bit much.* And she'd go home and think that there was something wrong with her.
+
+And then there'd be another one. He'd been sitting across the table and he hadn't said a word and he followed her out to the coats. *I think so too* he said. *I thought that it was only me.*
+
+That's it. That's the whole machine. It's a person who couldn't get used to it and one other person out by the coats.
+
+There were seven of them in an elevator. It was ten to nine. There was a man asleep in the lobby and they'd all of them stepped around his feet. They were looking up at the numbers. Two. Three.
+
+There was a new girl. It was her first day. She'd got a plant.
+
+*Is nobody going to say anything?* she said.
+
+Four.
+
+You could hear the cable. There was a man in a gray suit with a mustache who'd worked there for twenty-six years. He'd shut his eyes. He looked as if he'd been holding up something heavy for so long that he'd thought it was his arm.
+
+Five.
+
+He reached over between two people. He pushed the L.
+
+---
+
+[Back to Unfortunately](chapter-08-unfortunately.md)
+
+[The front of the book](README.md)
+
+[On to Enough](chapter-10-enough.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/small-words-with-a-long-arm/chapter-10-enough.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/small-words-with-a-long-arm/chapter-10-enough.md
+
+# Enough
+
+**Emotional energy:** A hand on a stomach. A long breath that goes out through the nose. Somebody at a table pushing back her chair about four inches.
+
+*From [Small Words with a Long Arm](README.md)*
+
+## The last one's a good one:
+
+I didn't want to leave you out there with all of those. So I went looking for a small word with a long arm on it and what's on the end is a hand that's *open.* I found one. It's about as plain as a spoon.
+
+*Enough.*
+
+People say it with their hand up flat over a glass. *That's enough thanks.* It's one of the first things that a baby knows. She'll be going at it and going at it and then her head just rolls off to the side with milk on her chin. Nobody ever had to tell her. She's got something in there that goes *ding.*
+
+## Who hasn't got one:
+
+There's a man with four hundred billion dollars. I'd like to go very slowly with him because I think that he's sick.
+
+If a fellow had four hundred billion sandwiches in his house and he was out on the lawn trying to get one away from a kid then somebody would call his sister. They'd have to climb over the sandwiches to get to him. They'd say *honey. Honey put it down. Who are you afraid of?* It wouldn't be a business magazine.
+
+But it's money so they put him on the front of it. *HOW HE DID IT.* I'll tell you how he did it. It never went *ding.* Somewhere back there he got scared and he's been running ever since with his arms full. He's got a man to open the door for him. He doesn't know if there's anybody in the world who likes him.
+
+I feel sorry for him and I'd still like the sandwiches back. Both of those are so. I'd like somebody to help him to set them down. You could do it with a law and nobody'd have to lay a finger on him. He'd have a house and he'd have a boat and supper. He'd have *enough.* He'd be about as well off as a person can be and there'd be a whole lot of folks who'd wave at him.
+
+## Who isn't allowed to say it:
+
+And there's a woman who says it all day long and nobody can hear.
+
+*I've had enough.* That's the same word! I never noticed that. When there's plenty then it means *I'm full* and when there's too much then it means *I can't carry any more.* It's the same ding. It's the thing in her that knows how much a person's supposed to have and it's going off. She's had enough of the double shifts and she's had enough of being talked to like that and she hasn't had enough sleep and there isn't enough in the soup.
+
+So a person's got a gauge in there with two ends on it. I think that it's the wisest thing that they've got. And nearly every word in this book was made so that she wouldn't trust it. *You're fine.* *It's normal.* *Be resilient.* *Unfortunately.* She's looking right at the needle and it's all the way over in the red and there's a fellow in a nice shirt standing there tapping on the glass and saying *no no that's just how it reads.*
+
+## There is:
+
+I've been putting this off because I know how it sounds.
+
+There's enough. I mean of the big ones. There's enough food. They grow more than everybody could eat and about a third of it goes in the garbage. There's a roof. There are more empty houses in the country than there are people outside. I know that it isn't as easy as handing over a key because the house is in one place and the person's in another and there's a hole in the roof. That's a *truck* problem. That's a ladder problem. It's not that there isn't any.
+
+And there's enough of the other thing. Everybody goes around acting as if there's only so much of it. They'll say *I haven't got the bandwidth* and I believe them. They're worn right down to the wood. But that's because of the hours. If you gave people back their hours then I think that you'd find out that there's more tenderness lying around in this world than anybody would know what to do with. Everybody's got a drawer of it. They've been saving it for company.
+
+*If there's enough then why are people going without?*
+
+It's because of words. It's because of men with keys. I've just spent nine chapters on it. There's a pile and there's a person and in between them there's a *table* and somebody's sitting at the table with a rubber stamp.
+
+But that means it isn't winter. I want to say that so that you can hear it. If it was a famine then all that anybody could do is to hold on to each other. It's not a famine. It's a *table.* Somebody could get up from it.
+
+## A test that a person can do at home:
+
+You could sit there tonight when you're done and wait for it. Don't get up yet. See if there's a ding.
+
+If it goes then say it out loud. *That's enough.* It feels funny. You've been told your whole life that you're a little bit short. You might not have ever heard it before. If you've got some over then you know what that is. It isn't yours to feel guilty about. It's only *extra* and it's got a little bit of a lean on it like a plate that somebody's about to pass.
+
+If it doesn't go because there isn't enough there then that's not a thing that's wrong with your gauge. It's working. There ought to be somebody that you could say it to and they'd get up from the table. *There isn't enough.* That's a whole sentence. It's got no *sorry* in it. You could say it to 211. You could say it to a church. You could say it to a man in a nice shirt and look at him until he quits tapping.
+
+And if you've *had* enough then say that too. I'd love to hear it. I'd love it if everybody in the world said it at the same time some Tuesday at about four in the afternoon. I bet you could hear it on the moon.
+
+## The chair:
+
+It was late. There'd been eleven of them for supper and there was just the one light on. There was a pot in the middle of the table and somebody'd scraped it.
+
+*Did everybody get enough?* said the old woman.
+
+She'd said it every night for sixty years. It's just what she says. They all said *yeah* and *yes ma'am* and somebody had his hand on his stomach.
+
+There was one who hadn't said. He was new. He'd come with somebody. He'd been so careful all night. He'd only taken the one piece and he'd said how good it was. He was looking down at his plate and it was as clean as if somebody'd washed it.
+
+She'd got eyes like a hawk.
+
+*Did you?* she said.
+
+He was going to say *yes thank you.* You could see it get all the way up to his teeth. He'd been saying it for about thirty years at every table that he ever sat down to. It's *polite.*
+
+Nobody was doing anything. The faucet was dripping. They were all looking at him in just an ordinary way like you'd look at somebody to see if he wants the salt.
+
+*No* said the man.
+
+And eleven chairs scraped back all at once and everybody was up. Somebody'd got the icebox open and somebody had the bread and there was a kid standing on the counter reaching for the jam and they were all of them hollering at each other about where's the good butter.
+
+She hadn't gotten up. She'd got her chin in her hand. She was looking at him as if he'd just given her the nicest thing that she'd had all year.
+
+*Well* she said. *There we go.*
+
+---
+
+[Back to Normal](chapter-09-normal.md)
+
+[The front of the book](README.md)
 
 
 ---
@@ -552658,630 +553878,3 @@ Light always turns into one neutrino and one antineutrino together and every obs
 ## Light catching on the electron's twist:
 
 The author proposed a mechanism for how light could become neutrinos: an open ribbon of light strikes the sharp half twist of an electron's closed Mobius loop and bends around it and sometimes curls back far enough that its ends meet and stick. Physicists have measured a matching process called the photo-neutrino process where a small share of collisions between light and electrons produce a neutrino and an antineutrino instead of simply bouncing the light away and the process matters most inside very hot dense stars where light and electrons collide constantly. In the ribbon picture most collisions bend the ribbon a little so the light flies off in a new direction which matches ordinary scattering of light off electrons. Rarely the ribbon wraps around the sharp twist far enough to fold into a figure-eight that pinches in the middle into two closed loops with mirror-image twists which would explain why the process always makes a neutrino and an antineutrino together while the total twist stays balanced. The electron's strip absorbs part of the collision and recoils which matches the electron flying off with some of the energy. The ends must meet at just the right angle and twist to stick which fits how rare the reaction is compared with plain scattering and why it grows much more common at higher temperatures where faster ribbons strike harder and bend further. Working out how often a ribbon bending around a twist of a given sharpness curls closed and how those odds grow with the light's energy could be compared with the measured rates of the process in stars.
-
-
----
-
-# FILE: 1-research-click-here-first/mobius-strip-picture-of-physics/division-finding.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/division-finding.md
-
-# Mobius strips that divide and join
-
-> **About this page:** One AI model (Claude) wrote this page on 1 December 2026 from questions the author of this repository asked in a chat and from two animations Claude built while answering. The animations sit in this folder as dividing-animation.html and joining-animation.html. No other person has reviewed the page yet.
-
-## What happens to the half twist when a Mobius strip pinches in two like a bacterium?
-
-The question pictures a Mobius strip that stretches longer and longer and wobbles until two flat stretches of the strip touch face to face in the middle. The strip then reconnects at the touching spot into two separate loops the way a dividing bacterium pinches in two.
-
-- The half twist travels whole into one of the two new loops and the other new loop is a plain ring with no twist because a closed strip can only hold whole half turns: the edges of a strip only line up again where the strip meets itself after zero or one or two or more half turns and a quarter turn would leave the strip meeting itself crooked.
-- Odd and even get passed down without fail because going once around the parent loop is the same trip as going once around each new loop one after the other (the short bridge at the reconnection spot gets crossed once in each direction so the bridge cancels out). An odd parent with one half twist therefore always makes one odd loop and one even loop.
-- In a simple springy model where twist energy grows with the square of the half twists packed into one loop the split into one half twist and zero half twists costs 1 unit while a split into two same-handed half twists and one opposite-handed half twist (which still adds up to one) costs 5 units so the plain split is the cheapest.
-- After a second round of dividing the four loops in the cheapest case are one Mobius strip still holding the original half twist and three plain rings. The count of one-sided loops among the four always stays odd (one or three) because the odd and even rule holds at every division.
-- A plain ring could also split into a left-handed Mobius strip and a right-handed Mobius strip because a left half twist and a right half twist add up to zero. That split stores extra twist energy and resembles the way a real electron and a real positron can appear together only when energy is supplied (a possible reading in the ribbon picture of this folder where a left-handed twist could be an electron and a right-handed twist a positron).
-
-## What changes when the half twist is spread out along the strip?
-
-- A half twist spread over much of the strip makes the two stretches that are about to touch lean at an angle because the twist runs through them and two leaning stretches cannot press their flat faces together.
-- Before touching each stretch could turn the shortest way until it stands straight up. That turning pushes twist out of one half of the strip and gathers the whole half twist into the other half.
-- The half that wins is the half holding the middle of the twist (the spot where the strip lies flattest). In the animation with the twist spread evenly over the whole strip the back stretch turns 30° and the front stretch turns 60° while a twist spread over half the strip needs one stretch to turn 30° and a twist spread over a tenth or a quarter of the strip needs no turning because the twist already sits inside one half.
-- If the middle of the twist sat exactly on a touching spot the two choices would cost the same turning and tiny wobbles would decide which loop gets the half twist.
-- The winning loop keeps the twist spread out: with an evenly spread twist the winning loop ends up with its half twist spread evenly around its whole length.
-
-## What happens when two Mobius strips join into one?
-
-Joining runs the division backward. Two Mobius strips drift together until the ends that face each other press their flat faces together and then reconnect into one loop with a narrow waist that opens into a ring.
-
-- Two Mobius strips always join into a ring with two sides because each strip brings an odd number of half twists and two odd numbers add up to an even number.
-- Two right-handed strips or two left-handed strips join into a ring with one full twist because same-handed half twists add up. The full twist cannot leave the ring without cutting the strip but a stretchy ring could trade the full twist for one loop of coiling in space.
-- A right-handed strip and a left-handed strip join into a plain ring because the two half twists turn opposite ways and undo each other once they slide together. The earlier computer test on the page named twist-joining-finding.md found the same adding and cancelling for strips joined end to end.
-- In the ribbon picture a left-handed and a right-handed half twist cancelling could resemble a real electron and a real positron meeting and leaving nothing twisted behind (a possible reading only because the energy accounting has not been checked).
-
-## How do the animations show one side and two sides?
-
-- The joining animation paints each strip with rainbow paint. A plain ring carries the rainbow on one face and gray on the other face while a Mobius strip carries the rainbow on both faces as one unbroken run because traveling along a Mobius strip carries a traveler from one face onto the other face.
-- The joining animation starts with two plain rings and a plus button that cuts each ring and turns one cut end half a turn and joins the ends again so the gray face fills in with rainbow as each ring turns one-sided.
-- A finger held on the joining picture and dragged turns the view so a visitor can look at each twist from every angle.
-- The dividing animation has buttons for how much of the strip the half twist is spread over (10% and 25% and 50% and 75% and 100%). The joining animation has buttons for two right-handed strips or two left-handed strips or one of each and for how much of each strip the half twist is spread over (25% and 50% and 100%).
-
-Play the dividing animation at https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/mobius-strip-picture-of-physics/dividing-animation.html
-
-Play the joining animation at https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/mobius-strip-picture-of-physics/joining-animation.html
-
-## What has not been checked?
-
-- The energy numbers were worked out by hand in a simple springy model and no full simulation of a real stretchy ribbon has tested them.
-- The rule that each touching stretch turns the shortest way is an assumption built into the dividing animation.
-- A real ribbon can trade twist for coiling in space so the signed count of left and right half twists could shift into coiling while the odd and even rule for one side or two sides holds no matter how the ribbon coils.
-
-
----
-
-# FILE: 1-research-click-here-first/mobius-strip-picture-of-physics/expression-continuum-reflection.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/expression-continuum-reflection.md
-
-# What if emotional expression is a continuum with several channels working at once?
-
-> **About this page:** An AI chatbot (Claude) wrote this short reflection and the two points under the reflection. The reflection is the chatbot's interpretation and no person has rechecked the reflection. The reflection borrows the Mobius strip from this folder as a picture for feelings and is not a claim about physics.
-
-A strip of paper with a half twist joined end to end is called a Mobius strip. A finger can travel the whole length of a Mobius strip without lifting because the twist joins both faces of the paper into one unbroken path. That unbroken path is a useful picture for emotional expression. A feeling begins as an inner experience while the brain works out what the feeling means. The same feeling continues into the face as a tightening around the eyes or a softening of the mouth. The feeling continues into the body as a lean forward or crossed arms. The feeling continues into the voice as speed and volume and into words such as "today was heavy for me". Each channel stays its own channel and all of the channels run at the same moment. A listener takes in the whole set at once so the channels shape each other. The words "I'm fine" said with a flat voice and lowered eyes carry a different message from the same words said with a smile because the voice and the eyes change what the words mean. So a person who wants to be understood can check whether the channels are telling one story. A person who wants to understand someone else can take in the face and the body and the voice along with the words because each channel adds something the other channels left out.
-
-- A Mobius strip is a strip of paper with a half twist joined end to end and the unbroken path along a Mobius strip is a picture for a feeling that runs without a break through inner experience and facial movement and body language and tone of voice and words.
-- The words "I'm fine" said with a flat voice and lowered eyes carry a different message from the same words said with a smile because the channels shape each other.
-
-
----
-
-# FILE: 1-research-click-here-first/mobius-strip-picture-of-physics/gravity-pi-reflection.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/gravity-pi-reflection.md
-
-# Reflection on gravity and pi and the ribbon picture
-
-> **About this page:** One AI model (Claude) wrote this page on 1 December 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The last two parts (gravity levels added up and gravity set to exactly pi squared) answer later questions from the same day. The numbers are measurements from the program gravity_pi_checks.py in the folder boring-things/research-program-files/mobius-strip-calculations and the printed results sit beside the program. The physics is standard and the page claims no new result. The history of the meter and the belt fact are stated from memory. The links to the ribbon picture of this folder are offered as ways of imagining and not as tested physics. No other person has reviewed the page yet.
-
-## Why does gravity of 9.81 sit close to pi squared?
-
-The closeness of 9.81 to pi squared = 9.8696 traces to how people defined the meter and the second so the 0.063 gap traces to human measuring choices and to the spin and shape of the Earth and not to a missing piece of a ribbon.
-
-- A pendulum takes 2 × pi × the square root of (length ÷ gravity) for a full back-and-forth swing so a pendulum whose swing takes exactly 2 seconds (1 second each way) has a length of gravity ÷ pi squared.
-- In the 1790s people seriously considered defining the meter as the length of that 2-second pendulum and gravity would then have equaled exactly pi squared in meters per second squared because the meter would have been built from gravity and pi.
-- People set the meter at one ten-millionth of the distance from the North Pole to the equator instead. That meter came out 0.64% longer than the 2-second pendulum (0.9936 meters) so gravity reads 0.9936 × pi squared = 9.807 and the gap of 0.063 is exactly the mismatch between a meter built from the size of the Earth and a meter built from the pendulum.
-- In feet per second squared gravity reads 32.17 and pi squared vanishes from the picture. A number that changes when the ruler changes cannot carry a message from the particles themselves because the particles do not know which ruler people picked.
-- Gravity at sea level runs from 9.7803 at the equator to 9.8322 at the poles because the spin of the Earth flings things outward at the equator and the bulge puts the equator farther from the center. That spread of 0.052 is almost as big as the 0.063 gap and nowhere on the surface of the Earth does gravity reach 9.8696.
-
-## Where does pi really sit inside gravity?
-
-Pi lives in the shape of space and not in the number 9.81.
-
-- Gravity weakens with the square of distance because the pull spreads over the surface of a sphere and a sphere surface is 4 × pi × the radius squared. The flow form of the classic gravity law says the total gravity flowing through any closed surface equals 4 × pi × G × the mass inside. The same 4 × pi sits inside the electric force for the same sphere reason and the unit-free strength of electricity is 1 ÷ 137.036.
-- The number of space dimensions decides the pi: in two dimensions a pull spreads around a circle of 2 × pi × r and weakens like 1/r and in three dimensions the pull spreads over 4 × pi × r squared and weakens like 1/r squared and in four dimensions the pull spreads over 2 × pi squared × r cubed and weakens like 1/r cubed.
-- In the theory of gravity as curved space and time circles near a mass fall short of flat-space pi. In flat space a step of one meter outward from a circle grows the circumference by 2 × pi meters while near a mass the circumference grows a little less for each measured meter. The shortfall is 7 parts in 10 billion at the surface of the Earth and about 2 parts in a million at the surface of the Sun and it reaches 100% at the edge of a black hole where the circumference stops growing at all. The main equation of that theory reads curvature = 8 × pi × G ÷ (the speed of light to the power 4) × the mass and energy present and the 8 × pi equals 2 × 4 × pi which ties the theory back to the sphere spreading of the classic law.
-- Light grazing the Sun bends by 4 × G × M ÷ (c squared × the radius of the Sun) = 1.751 arcseconds which is twice what the older law alone predicts and astronomers have measured that bend.
-- The orbit of Mercury turns an extra 6 × pi × G × M ÷ (c squared × the size of the orbit × (1 − the stretch of the orbit squared)) each lap which adds up to 42.98 arcseconds per century and matches measurements.
-- A black hole with the mass of the Sun would have an edge radius of 2 × G × M ÷ c squared = 2953 meters and an edge area of 16 × pi × G squared × M squared ÷ c to the power 4 = 110 million square meters. The theory predicts a faint glow with 8 × pi in the bottom of the formula at about 0.00000006 kelvin for that mass but nobody has measured that glow.
-
-## How could the ribbon picture meet pi in gravity?
-
-- The picture of gravity as flat strips flowing inward toward matter produces the 4 × pi on its own because an inward flow toward a planet has to cross every sphere drawn around the planet so the same flow spreads over 4 times the surface at double the distance and the pull drops to a quarter.
-- A walk along a Mobius strip lands on what looked like the other side after one lap and needs two laps to return. Electrons and protons behave the same way: after one full turn of 360 degrees (2 × pi) the quantum state flips sign and only after two full turns of 720 degrees (4 × pi) does the state return. As far as the chatbot knows a belt held at both ends shows the same thing because a twist of two full turns can be undone without letting go while a twist of one full turn cannot. So the Mobius signature is a clean factor of 2 (4 × pi against 2 × pi) and not a small leftover like 0.06 which means a ribbon property would show up as a doubling or a halving in physics.
-- Quantum waves repeat every full turn which is why the quantum constant appears as h ÷ (2 × pi) all over physics. Nobody has a tested theory of how quantum particles produce gravity so the particle-level story of gravity is still open.
-
-## Which numbers could test the ribbon picture against gravity?
-
-Unit-free numbers stay the same in meters or in feet so unit-free numbers are where a missing or extra piece of a ribbon would show up if one exists:
-
-- The electric push between a proton and an electron is 2.27 × 10 to the power 39 times stronger than the gravity pull between them.
-- The unit-free gravity strength between two protons (G × the proton mass squared ÷ (the reduced quantum constant × the speed of light)) is 5.9 × 10 to the power −39.
-
-A ribbon model that explains gravity would need to produce numbers like these from the length and twist and spin rate of the strips.
-
-## What happens when the gravity levels at whole-number distances get added up?
-
-1/n squared is the inverse square law so 1 + 1/4 + 1/9 + … adds up the strength of gravity at 1 and 2 and 3 and more radii away from the center of a planet.
-
-- Gravity is 9.807 at the surface of the Earth (1 radius from the center) and 2.452 at 2 radii and 1.090 at 3 radii and 0.613 at 4 radii and 0.392 at 5 radii because each level is 9.807 × 1/n squared. Adding every level gives 9.807 × pi squared/6 = 16.131.
-- Picture a straight row of equal beads with a test point at one end so the nearest bead sits at distance 1 and the next at 2 and so on forever. The total pull equals the pull of the nearest bead × pi squared/6 = 1.6449 so the nearest bead supplies 60.79% of the total which is 6/pi squared (the same number as the chance that two random whole numbers share no factor).
-- Lifting 1 kilogram completely out of the gravity of the Earth takes 62.48 million joules when the pull weakens smoothly with distance. Holding the pull at the starting value of each whole-radius step gives a staircase total that is pi squared/6 times bigger (102.77 million joules) because the smooth area under 1/x squared from 1 outward is exactly 1 while the staircase adds 1 + 1/4 + 1/9 + …
-- Every whole-number distance splits into primes in one way so the row of beads splits into prime families. Beads at 1 and 2 and 4 and 8 and more pull 4/3 and beads at 1 and 3 and 9 and 27 and more pull 9/8 and beads at the powers of 5 pull 25/24. Multiplying the pulls of all the families gives the pull of the whole row because each distance such as 12 = 2 × 2 × 3 gets built exactly once from one choice in each family (1/12 squared = 1/2 to the power 4 × 1/3 squared). So the prime product for pi squared/6 is the gravity of the whole row assembled from prime families.
-
-## What if the meter were redefined so gravity equals exactly pi squared?
-
-Shrinking the meter by 0.64% to the length of the 2-second pendulum (0.993621 of a meter today) makes gravity exactly pi squared in the new units at the latitude where the pendulum was measured.
-
-- The gravity levels become pi squared = 9.8696 and pi squared/4 = 2.4674 and pi squared/9 = 1.0966 and so on and they add up to pi squared × pi squared/6 = pi to the power 4 divided by 6 = 16.2348 against 16.131 with the meter of today.
-- pi to the power 4 divided by 6 equals exactly 15 × (1 + 1/16 + 1/81 + 1/256 + …) where the sum runs over 1 divided by each whole number to the fourth power and the second term is 1/16 = 1 over 2 to the power 4. The total sits 1.5% above 16 = 2 to the power 4 = 4 squared and the chatbot guesses that the closeness to 16 is luck among small numbers while the identity with fourth powers is exact.
-- A pendulum swings back and forth in 2 × the square root of the length in seconds so a length of 1 swings in 2 seconds and a length of 4 in 4 seconds and a length of 16 in 8 seconds. Length 4 is the only length where the swing time in seconds equals the length in new meters because 2 × the square root of L equals L only when the square root of L is 2 which is the same fact as 2 + 2 = 2 × 2.
-- A length of 2 swings in 2.8284 seconds which is the multiplying middle of 2 and 4 and doubling any pendulum multiplies the swing time by the square root of 2 = 1.41421 (that echo holds in any units because swing time grows with the square root of length). A pendulum that swings in pi seconds is pi squared/4 = 2.4674 new meters long and one that swings in e seconds is e squared/4 = 1.8473 new meters long.
-- A dropped object falls pi squared/2 = 4.9348 new meters in the first second.
-- The radius of the Earth is 6411899 new meters so a satellite skimming the surface circles once in 2 × the square root of the radius = 5064 seconds = 84.4 minutes which is the formula of a pendulum as long as the radius of the Earth. Falling through a straight tunnel through the center would take the square root of the radius = 42.2 minutes (with even density inside the Earth and no air).
-- The fall through the tunnel still takes 2532.2 seconds = 42.2 minutes under the pendulum meter because the second keeps its length and only distances get written with numbers 0.64% bigger (the top speed at the center reads 7904 meters per second today and 7955 new meters per second). The pi outside the formula pi × the square root of (radius ÷ gravity) cancels the pi squared inside so the time becomes just the square root of the radius in new meters. A real change of the pull to 9.8696 meters per second squared on an Earth of the same size would shorten the fall to 2524.1 seconds = 42.07 minutes (8.1 seconds faster) because the fall time shrinks with the square root of gravity. The 42.2 minutes assumes even density inside the Earth and no air and under that assumption any straight tunnel between two points on the surface takes the same time. As far as the chatbot knows a model with the dense core of the real Earth shortens the fall through the center to about 38 minutes.
-- The adjustment only works at one latitude because gravity runs from 9.780 to 9.832. The pi leaves the gravity formulas because the meter swallowed pi squared while other numbers get messier: the speed of light would read 301716994 new meters per second. e shows up in none of the clean gravity formulas which fits the pattern where pi belongs to swinging and turning while e belongs to growth and decay. Unit-free numbers such as the bead ratio 1.6449 and the square root of 2 for doubling a pendulum stay the same under every ruler.
-
-
----
-
-# FILE: 1-research-click-here-first/mobius-strip-picture-of-physics/half-angle-finding.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/half-angle-finding.md
-
-# The half-angle rule can come from random directions in three dimensions
-
-November 12 2026
-
-## The question
-
-The main document in this folder says that the half-angle rate for entangled pairs "was put in by assumption and was not derived from the shape of the ribbon". This page tests whether a simple rule about directions in space can produce the half-angle rate so that the rate no longer has to be put in as a formula.
-
-## What the half-angle rate is
-
-Entangled pairs are two particles created together and each particle goes to a detector which is a device that can be pointed in any direction. Experiments show that the share of pairs giving matching results depends on the angle between the two detectors. The measured share follows the half-angle rate which means the share equals the square of the cosine of half the angle. In plain numbers the share is 100 percent at an angle of 0 degrees and about 85 percent at 45 degrees and 50 percent at 90 degrees and about 15 percent at 135 degrees and 0 percent at 180 degrees.
-
-## The rule that was tested
-
-The rule uses three arrows because an arrow is the simplest way to picture a direction.
-
-- The twist arrow is the direction of the twist of the far strip.
-- The detector arrow is the direction the far detector points.
-- The hidden arrow points in an evenly random direction at the moment of measurement. One possible picture is the flat face of a ribbon that tumbles freely so that the face is equally likely to point any way.
-
-The far strip agrees with the twist arrow when the hidden arrow sits lower along the detector direction than the twist arrow does. "Lower along the detector direction" means that if the detector arrow points straight up then the tip of the hidden arrow is at a smaller height than the tip of the twist arrow.
-
-## What the computer check found
-
-The program ran one million random hidden arrows for each angle and also worked out the exact share with no randomness.
-
-Finding 1. In a space with three dimensions the rule gives exactly the half-angle rate. The simulated shares matched the half-angle rate within 0.001 at every angle tested.
-
-- At 22.5 degrees quantum physics gives 0.9619 and the rule in three dimensions gives 0.9619.
-- At 45 degrees quantum physics gives 0.8536 and the rule gives 0.8536.
-- At 67.5 degrees quantum physics gives 0.6913 and the rule gives 0.6913.
-- At 135 degrees quantum physics gives 0.1464 and the rule gives 0.1464.
-
-The match is exact because of an old proven fact about balls. When a ball is cut into slices of equal thickness like a loaf of bread every slice carries the same amount of outer skin. The fact means the height of an evenly random point on a ball is evenly spread between the bottom and the top. So the share of hidden arrows that sit lower than the twist arrow grows in a straight line with the height of the twist arrow and that height is the cosine of the angle. One half plus one half of the cosine of an angle is the same number as the square of the cosine of half the angle.
-
-Finding 2. In a space with two dimensions the rule fails. A hidden arrow that is random around a circle gives a share that changes in a straight line with the angle (0.7500 at 45 degrees where experiments need 0.8536). Experiments rule out the straight line. This matters for the main document because the main document pictures randomness as the circling tip of a corkscrew and a circling tip is a random point on a circle.
-
-Finding 3. In a space with four or more dimensions the rule overshoots. Physicists use a combined test score to judge entangled pairs. Any rule where the results are set in advance cannot score above 2.000 and quantum physics cannot score above 2.828 and experiments agree with 2.828.
-
-- The rule in two dimensions scores 2.000.
-- The rule in three dimensions scores 2.828.
-- The rule in four dimensions scores 3.273.
-- The rule in five dimensions scores 3.536.
-- The rule in ten dimensions scores 3.940 and the score creeps toward 4.000 as the count of dimensions grows.
-
-Three is therefore the only count of dimensions where this rule matches what experiments measure.
-
-Finding 4. A full run of pairs in three dimensions matched quantum physics with detectors pointing anywhere in space and not only inside one flat plane. The run also showed that no message can be sent because the average result at the far end stayed at zero (within 0.001) no matter where the first detector pointed.
-
-## What this could mean for the ribbon picture
-
-The half-angle rate can now rest on two simpler assumptions in place of an assumed formula. The first assumption is that some hidden direction is evenly random in three dimensions at the moment of measurement. The second assumption is the lower-than rule described above.
-
-The result also fits one sentence in the main document. The main document says a Mobius strip "may be the simplest flat thing that reaches into three directions of space". The rule on this page works only when the hidden direction has three directions of space to point into.
-
-## What stays unproven
-
-- The rule is still an assumption because nothing shows that space is built from ribbons or that a ribbon face tumbles evenly.
-- The rule still needs the whole ribbon to respond as one object at the same instant because a proven result in physics says no rule with results set in advance can score above 2.000.
-- The rule for a single particle in three dimensions is already in print. A short search of published research was done later on 12 November 2026 and the page named three-dimensions-check.md in this folder reports what the search found and adds three new tests.
-- No other person has rerun the program which means the numbers on this page are unconfirmed.
-
-## How to check this page
-
-The program is named half_angle_from_directions.py and sits in the folder boring-things/research-program-files/mobius-strip-calculations in this repository. The program needs only Python with the numpy package and prints every number on this page.
-
-## Who made this page
-
-> **Who wrote this:** An AI chatbot (Claude) ran the test and wrote this page.
-
-
----
-
-# FILE: 1-research-click-here-first/mobius-strip-picture-of-physics/hidden-spin-finding.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/hidden-spin-finding.md
-
-# What a picture of a Mobius strip cannot tell a physicist
-
-> **About this page:** One AI model (Claude) wrote this page and ran the computer tests on 22 December 2026. The author of this repository noticed that a spinning Mobius strip looks like a strip turning inside out and asked what that illusion could mean for physicists if the building blocks of the universe are close relatives of Mobius strips. The page takes that assumption as a starting point and follows where the assumption leads. No experiment has tested whether particles are strips and no other person has reviewed the page yet.
-
-The animations for this page run at this address and the button named Frozen pair shows the strip that matters most here: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/spinning-shapes/inside-out-mobius.html
-
-## The short answer:
-
-The illusion could matter to physicists because a picture of a bare Mobius strip leaves out half of the motion. A strip can spin like a frisbee and a strip can roll inside out in place. An unpainted strip makes exactly the same picture either way when the roll runs at half the speed of the spin.
-
-The computer tests on this page turned up something bigger than the illusion. A Mobius strip can look perfectly frozen while its material races around the loop. The frozen looking strip carries real spin and real magnetism that no picture shows. Electrons have the same strange habit because electrons carry spin and magnetism while nobody has ever seen any part of an electron turn.
-
-## One picture fits endless motions:
-
-A camera watching a bare strip can measure one number which is how fast the picture turns. The strip has two numbers which are how fast the strip spins and how fast the strip rolls. The picture shows the spin plus twice the roll so many different pairs add up to the same picture.
-
-Each line below makes the same picture turning once per unit of time:
-
-- **Spin of 1 and no roll:** the strip turns like a frisbee.
-- **No spin and a roll of one half:** the strip stays in place and turns inside out.
-- **Spin of 2 and a roll of one half backward:** the strip spins twice as fast as the picture shows.
-- **Spin of 1 backward and a full roll forward:** the strip spins the opposite way from what the picture shows.
-
-The last line carries a warning for anybody studying tiny strips. A strip spinning left and a strip spinning right could look identical in every frame of a movie. A physicist who reads the spin direction off a picture of a bare strip could be exactly backward.
-
-## The strip that looks frozen:
-
-Now pick a spin of 1 and roll the strip backward by one half. The two motions cancel in the picture and the shape stops moving. The material keeps streaming around the loop because every slice that leaves a spot gets replaced by an identical slice.
-
-Factories already run this strip. [Many conveyor belts get a half twist so both sides wear equally](https://www.optica-opn.org/home/newsroom/2023/january/optical_mobius_strips_yield_new_secrets/). A clean belt with no scratches could look parked while the belt runs at full speed and one chalk mark on the rubber would show the truth in an instant.
-
-A painted spot riding on the frozen looking strip returns upside down after 1 lap. The spot returns the right way up after 2 laps because the half twist flips the spot once per lap. An electron also needs two full turns before the electron matches its starting state. The main document in this folder uses a traveler walking on the strip to picture those two turns. The frozen looking strip gives the traveler a job because the traveler is now the moving material that carries the spin.
-
-## A blind test with six instruments:
-
-The program gave a spinning strip and a rolling strip the same size and the same mass and the same electric charge. Charge and mass were shared out evenly from slice to slice. Then the program asked what each instrument would read.
-
-- **A camera cannot tell the strips apart.** The two shapes matched to 15 decimal places over 2 full turns.
-- **An electric charge detector cannot tell the strips apart.** The electric push at 200 spots around the strips matched to 15 decimal places because the charge sits in the same places at every moment.
-- **An ordinary gravity scale cannot tell the strips apart.** Plain gravity depends on where the mass sits and the mass sits in the same places too.
-- **A radar gun bouncing off a mirror smooth strip cannot tell the strips apart.** The two motions differ just by material sliding along the surface and a perfect mirror gives no echo from sliding.
-- **A gyroscope test can tell.** The spinning strip had an angular momentum of 1.14 and the rolling strip had zero. Angular momentum means the stubbornness that keeps a spinning wheel from tipping.
-- **A magnet can tell.** The spinning strip acted like a bar magnet with a strength of 0.57 and the rolling strip had a bar magnet strength of zero.
-
-Energy also tells the strips apart. The spinning strip held about 65 times more energy of motion than the rolling strip. Energy adds to mass so the spinning strip would weigh a tiny bit more on a scale fine enough to notice.
-
-The rolling strip is not silent to every instrument. Rolling charge makes a small ring of magnetism that closes on itself like a snake holding its tail. Physicists call that ring an anapole which means a magnet with no north pole and no south pole. The magnetic field outside the rolling strip was about 44 times weaker than the field outside the spinning strip.
-
-The lesson for a physicist is to ask what flows and not just what the thing looks like. Questions about shape and charge and weight can all come back with the same answers for two strips that are doing completely different things.
-
-## Physicists have met this puzzle in real life:
-
-- **Nobody could read the length of a day on Saturn for decades.** [Saturn has no landmarks to track and its magnetic field hides the turning](https://science.nasa.gov/missions/cassini/scientists-finally-know-what-time-it-is-on-saturn/). Saturn was a planet with no painted patch. Researchers found the answer of 10 hours and 33 minutes and 38 seconds by reading ripples that the planet's vibrations leave in the rings.
-- **A perfectly round atomic nucleus does not count as rotating at all.** [Quantum physics gives a perfect sphere no way to rotate because no reference point changes](https://physicsworld.com/?p=30538). A nucleus has to be stretched into a shape like a football before its turning shows up in experiments. Nature seems to skip any turning that would leave no mark anywhere.
-- **Some light beams have a built in trade between turning and rolling.** [Researchers in 2016 measured light whose combined turning comes in half steps](https://research-portal.st-andrews.ac.uk/en/publications/there-are-many-ways-to-spin-a-photon-half-quantization-of-a-total/). The combination was an uneven mix of two kinds of turning. The Mobius strip has the same kind of uneven mix because one unit of spin trades for one half unit of roll.
-- **Light trapped in a tiny Mobius strip fits half waves around the loop.** [An experiment published in 2023 sent light around twisted rings a few tens of micrometers wide](https://www.optica-opn.org/home/newsroom/2023/january/optical_mobius_strips_yield_new_secrets/). A plain ring holds a whole number of waves. A Mobius ring can hold a half number because the wave returns flipped after one lap.
-- **Some particle models already contain this exact illusion.** [One study simulated a knotted ring of energy whose colors twist around the ring](https://arxiv.org/pdf/1610.01571). Rotating the inner colors made the whole ring spin so the authors treated the inner turning and the outer spinning as the same thing.
-- **An iron bar can hide spin and then let the spin out.** [An iron bar hanging from a thread starts to turn when a magnetic field flips its magnetism](https://www6.slac.stanford.edu/news/2019-01-14-effect-einstein-helped-discover-100-years-ago-offers-new-insight-puzzling-magnetic). The bar looked motionless the whole time its electrons were carrying that spin.
-- **Gravity itself can feel hidden turning.** [Four gyroscopes orbiting the Earth drifted by about 37 thousandths of an arcsecond per year](https://arxiv.org/pdf/1105.3456) with a margin of about 7 because the spinning Earth drags space around. The prediction was 39. A turning mass and a still mass of the same shape therefore differ in a way that a plain scale would miss.
-
-## What the illusion could mean if building blocks are Mobius strips:
-
-**Spin direction could be invisible in the shape.** The main document says the spin of a particle could be the literal spinning of the strip. The tests here add a caution because the turning of the picture and the turning of the material are two separate things. Real experiments sort spin up from spin down with magnets and the strip picture gives a reason why a magnet is the right tool.
-
-**The frozen strip could explain why electrons do not burn out.** An electric charge pattern that keeps changing gives off light and loses energy. A charged Mobius strip whose picture turns has a changing pattern because the strip is lopsided so everyday physics says that strip would glow and wind down. The frozen looking strip has a steady pattern and a steady current and [a steady current gives off no light](https://arxiv.org/pdf/2105.08421). A strip picture of the electron would therefore do best with the frozen looking strip because the frozen looking strip could keep its spin forever.
-
-**The electron cloud already behaves like the frozen strip.** The cloud of an electron in an atom can hold one steady shape while [a current circulates inside the cloud](https://faculty.washington.edu/seattle/physics541/virtual.pdf). A steady cloud with a hidden current is the same kind of thing as a steady strip with hidden streaming.
-
-**Half steps of spin could come from the flip.** A wave running around a Mobius strip returns upside down after one lap. The wave has to fit one half of a wave or three halves of a wave around the loop to join up with itself. Electrons carry one half unit of spin so a wave sliding around a frozen looking strip lands on the right family of numbers. The light experiment from 2023 shows that real waves on real Mobius strips can do this.
-
-**A strip that just rolls could look like a neutrino from the outside.** Here is a guess that follows from the numbers. The rolling strip has no bar magnet and does have the ring of magnetism called an anapole. Physicists have worked out that [a neutrino that is its own antiparticle could have an anapole and no other magnetic or electric strength](https://arxiv.org/pdf/hep-ph/9606258). The main document pictures the neutrino as a simple fast strip. The guess has a gap because a pure roll has zero spin and a real neutrino carries one half unit of spin so a neutrino strip would need some hidden sliding too.
-
-**A smooth strip made of nothing but space may have no slices to label.** Paint is something a person adds. If no instrument of any kind could tell a slide from standing still then the slide would be a word and not an event. The round nucleus suggests that nature does not count an unmarkable motion. So the thing streaming around the strip would have to be something that can be felt such as a wave or a charge.
-
-## Numbers a strip electron would have to hit:
-
-These measured numbers are the toughest tests for the strip picture because a picture that misses them would not be describing an electron.
-
-- **Magnet strength:** A strip whose charge and mass stream together is half as magnetic as a real electron for the same spin. Physicists measure 2.00232 and the simple strip gives 1. One way to close the gap would be a strip where all of the charge streams and just 49.94 percent of the mass streams. The main document says mass could have two sources which are the squeeze of the Higgs field and the motion of the strip. A mass split almost evenly between a part that streams and a part that sits could land near the measured number. That split is a guess that nobody has derived from the strip picture yet.
-- **Size:** Collision experiments find [no sign of any width in the electron down to about 0.28 billionths of a billionth of a meter](https://arxiv.org/pdf/2506.02450). A strip streaming at the speed of light would need a loop roughly 700000 times wider than that limit to carry the measured spin. The strip picture would need a reason why a collision feels a point. One possible reason is that the charge belongs to the twist and the main document describes the twist as having no width.
-- **Sameness:** Every electron carries exactly the same amount of spin. A rubber strip can stream at any speed so the strip needs a rule that allows just certain speeds. Waves that have to fit around the loop supply that kind of rule.
-
-## Tests a person could run on a table:
-
-- **A copper strip and a compass:** Bend a copper strip into a loop with a half twist and leave a small gap and connect a small battery through a resistor that keeps the current low. The strip looks exactly the same with the current on or off. A compass inside the loop should swing when the current is on because moving charge makes magnetism.
-- **A twisted belt on a swivel stool:** Mount a small motorized belt with a half twist flat on a stool that turns freely. The belt would keep one shape while running. The stool should turn slowly the opposite way when the motor starts because the hidden streaming carries angular momentum and the total has to stay the same.
-- **A scratch on the belt:** Watch a clean twisted belt and guess whether the belt is running. Then add one scratch. One scratch turns an unanswerable question into an easy one.
-
-## What stays open:
-
-- The match for charge and gravity was exact because the program shared charge and mass evenly from slice to slice. Paper of even thickness holds slightly more material on the outer edge than the inner edge so a paper strip would match closely and not perfectly.
-- The program used everyday physics with no speed limit and no quantum rules. A real particle would need both.
-- The program tested one strip with one width and one evenly spread twist. A strip with a sharp twist in one place could give different numbers.
-
-## The frozen strip and a quiet person:
-
-A quiet face is a picture too. The same quiet face could fit grief or deep thought or relief or nothing in particular because a face shows one small part of what a mind and body are carrying. A person across the table who reads the quiet as "nothing is going on" could be as wrong as the camera pointed at the running belt.
-
-The strip suggests a kinder instrument than staring. A magnet finds the hidden current because a magnet brings something of its own close enough to interact. A person can do the same by sharing something true first such as "I have been missing an old friend all week and I am wondering what has been going through your mind." The other person might answer with a flood or might answer "nothing" and either answer tells more than the picture did.
-
-## Where the programs sit:
-
-The program hidden_spin_lab.py and its printed results sit in the folder boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts. The check that the two shapes match sits in the same folder as same_shape_check.py.
-
-
----
-
-# FILE: 1-research-click-here-first/mobius-strip-picture-of-physics/hilbert-space-reflection.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/hilbert-space-reflection.md
-
-# How Hilbert space could be expressed in the Mobius strip picture
-
-> **About this page:** One AI model (Claude) wrote this page on 27 November 2026 after the author of this repository asked how Hilbert space might be expressed in the ribbon picture of the main document in this folder. The parts about whole-number labels and sliding quantities were added the same day after the author asked which variables of a Mobius strip are discrete and which are continuous. The page holds the chatbot's reflections and is a way of imagining. The page is not tested physics and no other person has reviewed the page.
-
-## What Hilbert space is in plain words
-
-Hilbert space is the bookkeeping that quantum physics uses for everything a particle could be doing at once. The state of a particle is pictured as one arrow in a space that has one direction for each basic possibility. The lengths of the arrow along those directions say how much of each possibility is present.
-
-The main document never uses the name Hilbert space and yet the main document already holds most of the pieces. Each part below takes one piece of Hilbert space and points to the part of the ribbon picture that could express that piece.
-
-## 1. The arrow could be the whole ripple pattern on a ribbon
-
-The part of the main document about superposition says one ribbon can carry many ripples stacked on top of each other. Every ripple pattern on a closed loop can be built by adding pure notes in different amounts which is proven mathematics about waves on a loop. So the basic directions of Hilbert space could be the pure notes of the ribbon and the arrow could be the list of how much of each note the ribbon carries.
-
-## 2. The two-lap rule is the most exact match
-
-In Hilbert space the arrow for an electron turns into the negative of the same arrow after one full turn and returns to the start after two full turns. The main document describes an ant that walks one lap around a Mobius strip and arrives upside down and needs a second lap to arrive right side up. The upside down ant is that same sign flip.
-
-A wave living on a Mobius strip has to flip sign after one lap for the same reason and the flip forces the notes of the wave to step in halves. This match is a mathematical one and not a loose comparison because the waves that fit on a Mobius strip are exactly the waves that change sign after one lap.
-
-## 3. The corkscrew could carry the two-part numbers
-
-Each amount in Hilbert space is a number with two parts which are a size and a position around a circle. The main document pictures light as a corkscrew with a tip that keeps circling. The width of the corkscrew could be the size and the place of the tip on the circle could be the second part.
-
-## 4. A measurement could be a shadow
-
-A measurement in Hilbert space takes the shadow of the arrow along one chosen direction. The main document says a measurement works like a prism that lets one ripple through. The main document also says a Mobius strip shows a different outline from each viewing direction. The page [shadow-finding.md](shadow-finding.md) in this folder counted 37 different shadows of a Mobius strip. So the idea that what a person finds depends on which direction the person asks from is already in this folder.
-
-## 5. The half-angle page supplies the chance rule for one spin
-
-Hilbert space says the chance of a result is the squared length of the shadow. For the spin of one particle that rule becomes the square of the cosine of half the angle between two directions. The page [half-angle-finding.md](half-angle-finding.md) in this folder got that exact rate from a randomly pointing arrow in three dimensions.
-
-The same page found that a random point on a circle gives the wrong rate. That result fits Hilbert space because the states of one spin map onto the surface of a ball and not onto a circle.
-
-## 6. The order of the questions
-
-In Hilbert space two measurements can give different results depending on which measurement is done first. The main document describes a paper Mobius strip that has two sides to the eye and one side to a finger tracing the surface. Each method of checking gives a true answer that the other method cannot give which is a start on the idea that the order and the kind of question matter.
-
-## The whole-number labels and the sliding quantities of a Mobius strip
-
-The author of this repository asked which variables of a Mobius strip are discrete (whole-number labels) and which are continuous (sliding quantities) and how the two kinds could stand for the complexity of Hilbert space. The author named the first examples: the spin rate and the length and the three-dimensional orientation as continuous variables and the direction of spin and the number of half twists as discrete variables. The lists below start from those examples.
-
-**Discrete variables (whole-number labels):**
-
-- The number of half twists is 1 or 2 or 3 and onward because a closed band cannot hold a fraction of a half twist.
-- The twist count is odd or even. An odd count gives a one-sided band and an even count gives a two-sided band so the character of the band flips with each added half twist.
-- The handedness of the twist is left or right.
-- The sense of spinning around a chosen axis is one way or the other way.
-- The knot type is an unknotted loop or a trefoil or a more tangled knot because a knot cannot change into another knot without a cut.
-- The number of separate loops and the number of times two loops link through each other are whole numbers.
-- The wave count of a ripple is a whole number on a plain closed loop. On a Mobius strip the ripple has to flip sign after one lap so the counts step in halves such as 1/2 and 3/2 and 5/2.
-
-**Continuous variables (sliding quantities):**
-
-- The length of the strip runs from the minimum of about 1.732 times the width up to any larger length.
-- The width of the strip.
-- The spin rate runs from zero up to the rate where the edge of the strip would be moving at the speed of light.
-- The position of the strip in space takes three numbers.
-- The orientation of the strip takes three angles because two angles say which way the loop faces and a third angle says how far the strip is turned around that facing direction.
-- The speed and direction of travel take three numbers.
-- The place where the twist sits along the loop and how far the twist is spread out.
-- The bending shape of the strip. A floppy ribbon can bend in endlessly many ways so the shape alone takes an endless list of sliding numbers.
-- The size and the timing of each ripple on the strip which is two sliding numbers for every ripple the strip carries.
-- The tension in the strip.
-
-## How the two kinds of variable could map onto Hilbert space
-
-A discrete variable with a set number of choices gives that many basic directions. Left or right handedness gives 2 directions which is the size of the Hilbert space for one spin.
-
-A continuous variable gives endlessly many basic directions because every position or every angle counts as a separate possibility. That is why the Hilbert space for where a particle is has endless directions while the Hilbert space for spin has 2.
-
-Combining variables multiplies the directions. A strip with 2 choices of handedness and 2 senses of spinning has 4 basic directions and not 2 + 2.
-
-**The amounts are continuous even for a discrete variable.** Hilbert space lets a state be part left and part right at once with a sliding amount of each. So a variable with 2 choices still leads to a continuous family of states and for 2 choices that family has the shape of the surface of a ball. A strip that is simply left or right falls short at that point. The stacked ripples from the main document would have to carry the "part of each" information.
-
-**A closed-up continuous variable produces discrete notes.** The position around a closed loop is a continuous variable and yet the ripples that fit on the loop have whole-number wave counts. The orientation of an object in three dimensions is continuous and yet the notes of a turning object step in fixed amounts which is where the fixed steps of spin arise in standard physics. A continuous variable that closes back on itself is the standard source of discreteness in quantum physics and the half twist is what shifts the steps to halves.
-
-**A caution about spin rate and orientation.** Quantum physics does not allow the orientation and the spin rate to both be exact labels at once in the same way that position and speed cannot both be exact. So the Hilbert space would be built over the orientation alone or over the spin rate alone and the other one shows up as the notes. In that view the spin rate would not be a smooth dial from zero to the speed of light because a closed-up orientation forces the spin rate into steps.
-
-**How much complexity one strip could hold.** One strip with all the variables above already gives endless basic directions mostly from the bending shape and the ripples. The gap named in the next part still stands because many particles need the directions multiplied together and separate strips in ordinary space give variables that add.
-
-## Where the ribbon picture falls short
-
-**Many particles.** The Hilbert space for two particles is the product of the two separate spaces and not the sum. So 10 spins need 1024 directions and 300 spins need more directions than there are atoms in the visible universe. Ripples on a ribbon sitting in ordinary space are one pattern over one surface and that kind of pattern grows by adding. The single stretched ribbon in the part of the main document about entanglement handles one pair. The chatbot does not see how the ribbon picture reaches the multiplying growth for many particles. This is the largest gap and standard physics has no easy picture for the multiplying growth either.
-
-**The squared rule in general.** The half-angle page covers one spin measured along a direction. Hilbert space applies the squared rule to every kind of measurement.
-
-**The circling tip.** Part 3 above uses a circle for the second part of each number. The half-angle page shows that a circle alone gives the wrong rate. So the ribbon picture would need to say how the circling tip and the three-dimensional tumbling fit together.
-
-## One sentence that sums up the expression
-
-Hilbert space could be the collection of every ripple pattern a ribbon complex can carry where a state is one pattern and a measurement is a shadow of the pattern and the half twist is the reason the pattern flips sign after one lap.
-
-
----
-
-# FILE: 1-research-click-here-first/mobius-strip-picture-of-physics/knots-from-cutting.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/knots-from-cutting.md
-
-# A ribbon with three half twists turns into a knot when the ribbon splits down the middle
-
-November 12 2026
-
-## The question
-
-The main document in this folder pictures the particles inside atoms as knots which means ribbons braided so tightly that the braid cannot come undone without a cut. The main document also says "a knot could be very unlikely to tie by accident" and suggests that knots need a forge which means a place violent enough to mash ribbons together.
-
-This page asks whether a knot can also come from a much simpler event which is one twisted ribbon splitting lengthwise. Nothing gets tied in a lengthwise split because the ribbon only comes apart along its own middle line.
-
-## The answer from published mathematics
-
-The answer is yes and the answer is old news to mathematicians because paper-craft pages and mathematics courses describe the result.
-
-- A band with one half twist (a Mobius strip) that is cut down the middle gives one long loop with no knot.
-- A band with three half twists that is cut down the middle gives one long loop tied in a trefoil knot. A trefoil knot is the simplest knot there is and looks like a pretzel with three crossings.
-- A band with five half twists gives a knot with five crossings and a band with seven half twists gives a knot with seven crossings.
-- The edge of an uncut band with three half twists is already a trefoil knot which means the knot is present in the outline of the ribbon before any cut happens.
-
-Three pages that describe the result are linked in the sources part at the bottom of this page.
-
-## What the computer check confirmed
-
-The chatbot built each band as a curve in a computer and did not rely on a picture. The program followed the middle line of the long loop that a center cut leaves behind and then worked out two standard knot numbers that mathematicians use to tell knots apart.
-
-The first knot number is named the determinant and the second knot number comes from a formula named the Alexander polynomial. A loop with no knot gives 1 and 1. The trefoil knot gives 3 and 3. The five-crossing knot gives 5 and 11. The seven-crossing knot gives 7 and 43. The nine-crossing knot gives 9 and 171.
-
-- One half twist gave 1 and 1 which means no knot.
-- Three half twists gave 3 and 3 which matches the trefoil knot.
-- Five half twists gave 5 and 11 which matches the five-crossing knot.
-- Seven half twists gave 7 and 43 which matches the seven-crossing knot.
-- Nine half twists gave 9 and 171 which matches the nine-crossing knot.
-- The edge of the uncut band gave the same numbers as the cut loop for one and three and five and seven half twists.
-- Looking at the three-half-twist loop from five other directions gave 3 and 3 every time which is what a true knot number has to do because a knot does not change when a person walks around the knot.
-
-Three more checks fit the cutting guide inside the main document.
-
-- A ribbon twisted the other way gave the mirror-image knot because every crossing flipped its handedness (the crossing total changed from minus 3 to plus 3 for three half twists). A left-handed trefoil knot cannot be turned into a right-handed trefoil knot without a cut.
-- A cut at one third of the width of a band with three half twists gave a long loop that is a trefoil knot and a center strip with no knot.
-- A band with an even number of half twists (two or four or six) gave two loops and each loop alone had no knot.
-
-## A paper version to try
-
-A person can tape two paper strips end to end to get one long strip because a long strip is easier to twist. Give one end three half twists and tape the two ends together. Cut along the middle of the band all the way around. One long loop comes out and the loop cannot be laid flat as a plain ring because the loop is tied in a trefoil knot. The chatbot did not try the cut with real paper.
-
-## What this could mean for the ribbon picture
-
-Here are four possibilities and each one is a what-if and not a proven piece of physics.
-
-- Knots might not need tying. A ribbon with three half twists that splits lengthwise becomes a knot with no braiding step which could give the ribbon picture a second road to the knots that the main document uses for the particles inside atoms.
-- The forge could still matter. The main document says removing or cutting a twist takes a violent event so a forge could be the place where ribbons get three half twists and where ribbons split.
-- A ribbon with three half twists could count as a hidden knot. The edge of that ribbon is a trefoil knot before any cut which could mean a thrice-twisted ribbon already carries the long life of a knot.
-- Mirror knots could picture matter and antimatter. The main document already pairs a left-handed strip with a right-handed strip. The left-handed and right-handed trefoil knots are a matching pair that cannot be turned into each other which fits the same idea one step up.
-
-The count of half twists also sorts ribbons into families because one half twist gives no knot and three give the simplest knot and five and seven give the next knots. One possibility is that such a ladder could picture a family of heavier and heavier particles and nothing on this page tests that possibility.
-
-## What stays unproven
-
-- Nothing shows that space is built from ribbons or that a ribbon of space can split lengthwise.
-- The page does not show how often a ribbon would pick up three half twists.
-- The two knot numbers tell the knots on this page apart and two different knots can share the same two numbers in general. The match with published mathematics is the stronger evidence for the names of the knots.
-- No other person has rerun the program which means the numbers from the program are unconfirmed.
-
-## How to check this page
-
-The program is named knots_from_cutting.py and sits in the folder boring-things/research-program-files/mobius-strip-calculations in this repository. The program needs only Python with the numpy package and takes about one minute.
-
-## Sources
-
-- An encyclopedia page that says a strip with three half twists divided lengthwise becomes a strip tied in a trefoil knot: https://en.wikipedia.org/wiki/M%C3%B6bius_strip
-- A course page that lists what comes out for any number of half twists and says the edge of a band with three half twists is the trefoil knot: https://futurelearn.com/info/courses/flexagons/0/steps/48222
-- A paper-craft page with photos of the cut bands with three and five half twists: https://mathcraft.wonderhowto.com/how-to/math-craft-monday-community-submissions-plus-make-mobius-strips-0131281
-
-## Who made this page
-
-> **Who wrote this:** An AI chatbot (Claude) ran the check and wrote this page.
-
-
----
-
-# FILE: 1-research-click-here-first/mobius-strip-picture-of-physics/ladder-finding.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/ladder-finding.md
-
-<a name="ladder-astra-b"></a><a name="ladder-index-b"></a>
-
-# Which measurements can see a Möbius twist?
-
-I went looking for a connection between [Anthropic’s crypto-notes](https://github.com/anthropics/crypto-notes) and [the ribbon picture of physics](README.md). I found the most useful one in a question about cutting a network in half. It led me back to the eight pixels in the main document and to a qualification about what happens when those pixels get smaller.
-
-**I could hide the twist from one measurement and expose it with another, using the very same points and links.** Then I took the two edges of the ribbon seriously as separate places where a wave can move. That gave me all eight numbers in the folder’s original Möbius calculation.
-
-The sources here are three mathematics notes in the collection. [000216](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000216-cubic-bisection-tree-bound/README.md) asks about equal divisions of networks, [000215](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000215-modulo-orientations-from-networks/README.md) asks about assigning directions to their links and [000220](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000220-quantum-entropy-new-inequality/README.md) studies quantum entropy using an operation its authors call gluing. The ribbon examples and calculations below are my own. I found no claim in those three introductions that a Möbius strip explains particle physics.
-
-## Where the twist hides
-
-Put eight little sticks across a paper strip. Mark the two ends of each stick. Connect neighboring marks along the long edges. The result is a ladder with eight rungs, sixteen marked points and, once the ends are joined, twenty-four links.
-
-Close the ladder straight across and you get an ordinary loop. Exchange the two rails at the join and you get a [Möbius ladder](https://mathworld.wolfram.com/MoebiusLadder.html). Every point in either network has three neighbors. That makes both examples part of the exact class of graphs in note 000216.
-
-Paint eight points blue and the other eight orange. Count every link with different colors at its ends. That count is called the cut. The two groups may be scattered all over the ladder. No scissors have touched the paper.
-
-![Two eight-rung ladders. Both minimum equal cuts cross four links. The maximum crosses 24 links on the ordinary ladder and 22 on the Möbius ladder.](ladder-cuts.svg)
-
-I checked every way to do it. Swapping all the colors changes no cut, so there are 6,435 distinct divisions per ladder. The smallest cut is four in both. Even the number of ways to achieve that minimum is identical. Four divisions do it on each ladder.
-
-Now ask the opposite question. How many links can I get to cross between colors?
-
-On the ordinary loop I can get **all 24**. On the Möbius loop I can get **22**. Look at the two gray links that cross at the top of the lower-right drawing. One joins two blue points. The other joins two orange points. I can move the mismatch around the loop. I can’t make it disappear.
-
-This gives me another way to think about the [hidden-spin experiment](hidden-spin-finding.md). There, two motions could produce the same outline. Here, two different connections produce exactly the same best answer to a whole search over thousands of cuts. Doing the search more carefully cannot recover information the minimum has thrown away. Keeping more of the results can. Even at cut size eight, one ladder gives 259 divisions and the other gives 258.
-
-## The surprise when I added a ninth rung
-
-Note 000215 asks whether arrows can be put on the links so the number pointing out minus the number pointing in is a multiple of three at every point, in its simplest case. With three neighbors, the possibilities are −3, −1, 1 and 3. Only the two extremes work. Every point has to be entirely a source or entirely a sink.
-
-Paint the sources blue and the sinks orange. Every link has to connect opposite colors. That’s exactly the all-links condition from the previous test. In a three-neighbor network, counting outgoing and incoming links also forces equal numbers of sources and sinks.
-
-With eight rungs, alternating colors around the ordinary loop works. With nine rungs, the colors come back wrong. **Now the Möbius seam repairs the mismatch.** The ordinary loop can cut 25 of 27 links and the twisted loop can cut all 27.
-
-So an arrow test that appears to detect the twist can give the opposite reading after I change the number of sample points. If somebody handed me an unknown strip, I’d want to know how they drew the ladder on it.
-
-I checked both joins at every size from three to twelve rungs, totaling **3,660,532** distinct equal divisions across twenty graphs. Here is why the pattern continues.
-
-With n rungs, an alternating coloring works on the ordinary loop for even n and the Möbius loop for odd n. Otherwise I can alternate right up to the join and leave just two links uncut. Getting only one wrong is impossible. On either side of an equal split, the 3n incident link ends count each internal link twice and each crossing link once. So the cut differs from 3n by an even number.
-
-The minimum is also simple from four rungs onward. If every rung is split between colors, I already cut at least n links. Otherwise equal group sizes force at least one all-blue rung and one all-orange rung. Going from one to the other in either direction along the rails costs at least two changes of color, for four in total. Odd n also requires a split rung. These bounds are attainable by putting consecutive complete rungs together, with one split rung at an end when needed. The resulting minimum is four for even n and five for odd n, whichever way the rails join. The three-rung ordinary loop is the small exception with minimum three.
-
-These are calculations for a particular family of networks. They do not test the general large-graph bound in 000216 or require the general theorem in 000215.
-
-## I recovered the eight-pixel calculation from the two rails
-
-The [Möbius pixels section](README.md#mobius-pixels-half-step-waves-and-a-hum-that-never-reaches-zero) says a wave can behave differently depending on what happens across the width. I tested that with the two-rail network above.
-
-At each rung, imagine reading the heights of the two ends. Take their average and their difference. Together those two readings let you reconstruct both original heights.
-
-At a crossed seam, the average comes through unchanged. The difference reverses sign. That is the whole reason the two families of waves can live on one strip. The average matches itself after one lap. The difference has to come back reversed, so its simplest wave completes half a cycle per lap.
-
-I ran the folder’s [original program](../../boring-things/research-program-files/data-experiments-scripts/mobius_pixel_waves.py) and separately built the full sixteen-point matrix. The opposite-edge motion pays an extra cost of 2 from the rungs when each link has unit weight. Subtracting that known contribution isolates motion along the rails. The eight Möbius values are 0.1522, 1.2346, 2.7654 and 3.8478, each twice. All eight ordinary values and all eight twisted values matched the original calculation within 2 × 10^-15.
-
-**The number 0.1522 belongs to one kind of motion.** The entire ladder still has a zero mode. Raise every point by the same amount and none of the links feel a difference. A claim about a lowest note has to specify what is allowed to move.
-
-## Does the hum need a smallest pixel?
-
-This is where I would qualify one inference in the main document. Its raw number does shrink toward zero as the number of points grows. What happens to a physical wave depends on what we hold fixed.
-
-Suppose I keep the circumference L and the propagation speed c fixed. I put more marks on the same ribbon. With n marks, the distance between marks is h = L/n. In the [standard finite-difference wave equation](https://ocw.mit.edu/courses/2-29-numerical-fluid-mechanics-spring-2015/ffbfde08713fdc497ae9da9a3c721043_MIT2_29S15_Lecture13.pdf#page=10), the second difference is divided by h². The existing program calculates the dimensionless matrix before that division.
-
-For the sign-reversing longitudinal wave, the lowest raw value is 2 − 2 cos(π/n). The squared angular frequency is that value times c²/h². As I refine the marks the angular frequency approaches πc/L. In cycles per second that is c/(2L). A crest has to travel twice around to repeat.
-
-I checked eight resolutions with L = 1 and c = 1. At eight points the raw value is 0.152241 and the frequency is 0.496793 cycles per unit time. At 1,024 points the raw value is down to 0.000009412 while the frequency is **0.4999998**. Both answers are doing exactly what the equations predict.
-
-If I keep the distance between marks fixed and add more marks, I’m making a longer ribbon. Then its lowest frequency really does fall. Those are different experiments.
-
-So the sign-reversing wave can have a lowest nonzero frequency on a continuous ribbon of fixed length. It does not require a minimum pixel size. And a lowest available frequency is different from a guarantee that anything is vibrating. A classical wave can have zero amplitude. This calculation leaves the questions about vacuum energy, pressure and a smallest physical length open.
-
-There’s a laboratory connection worth keeping nearby. Researchers [measured a geometric phase in light circulating through Möbius-shaped optical cavities](https://www.nature.com/articles/s41566-022-01107-7). They could obtain a phase smaller than π by changing the polarization. The shape matters, and so does the physical quantity being transported.
-
-## Two ways to connect this to quantum information
-
-The [Hilbert space reflection](hilbert-space-reflection.md#where-the-ribbon-picture-falls-short) asks how to get from two ends of one ribbon to a world of many quantum systems. Note 000220 gives a concrete question to ask about such a world. How much information belongs to each possible collection of its parts?
-
-First, give each link of our ladder an independent maximally entangled pair of qubits, one at either end. Every vertex now holds three qubits. The full sixteen-vertex example holds 48. Each pair shared across a division contributes one bit of entanglement entropy. A pair wholly inside one group contributes zero to the entropy across that division. Because the pairs are independent, these numbers add. This [network construction](https://arxiv.org/abs/2612.02394) turns the cut counts into quantum entropy values.
-
-Now every single vertex has entropy three bits on both ladders. The smallest entropy for an eight-vertex group is four bits on both. The largest is 24 bits on one and 22 on the other. Even a collection of correct local answers plus the correct minimum can leave the global connection undecided. I supplied the qubits and their quantum rules. The ladder tells us how they are connected.
-
-Second, note 000220 takes a quantum state and its complex conjugate and conditions on selected parts forming maximally entangled pairs. It calls this gluing. That reminded me of the folder’s [joining experiment](twist-joining-finding.md). I wanted to see exactly how far the resemblance goes.
-
-I made a separate eight-qubit example. Each of two open strips carries two rails. Each rail has one Bell pair shared between its ends. I use the Bell state (00 + 11)/√2 for both the input pairs and the selected measurement outcomes. Its amplitudes are real, so the conjugate strip has the same state. At one end I compare the two strips using a specified Bell outcome on each of two pairs. At the other end I can repeat the same pairing or exchange the rails.
-
-The first two tests both succeed with probability 1/16. **Conditional on that success**, matching the pairing at the other end succeeds with probability 1. Exchanging the rails succeeds with probability 1/4. Crossing both ends restores the original result. In the mismatched case the two possible pairings share two of four equally weighted bit patterns. Their overlap is 1/2, which gives probability 1/4 when squared. The first join is an example of [entanglement swapping](https://doi.org/10.1103/PhysRevLett.80.3891) with two possible ways of matching the endpoints.
-
-I repeated it after replacing each initial Bell pair with a classical fifty-fifty mixture of 00 and 11. The two conditional probabilities became 1/4 and 1/8. The pairing still made a difference even though the input pairs were no longer entangled. The measurement still uses Bell projections. Seeing that a crossed join matters, by itself, would not establish that entanglement was present in the input.
-
-The two-rail calculation remembers whether the number of exchanges is odd or even. It cannot distinguish two same-handed twists from two opposite-handed ones. The physical joining page can distinguish them by tracing how the two boundary curves wind around each other. That’s a real limit on what I can carry over from a picture of a ribbon to a diagram of quantum connections.
-
-The gluing in 000220 is a proof technique. These conditional probabilities describe my small example. They say nothing about how often a free ribbon would collide, weld or [make another Möbius strip](../ai-research-library/astra-6.3/general-reflections/spin-lab/glide-lab/release/README.md).
-
-## What I’d keep from all three notes
-
-If I were given a vibrating loop and had to tell whether it was twisted, I’d put two sensors across the width at the same point along the loop. I’d keep the two recordings separately. I’d then compare their sum with their difference as a wave went around. Averaging first and throwing away the originals would erase the particular signal I was looking for.
-
-That is the part I find most useful for the [shadow experiment](shadow-finding.md) and the spinning illusion. Sometimes the first question to ask about a measurement is what can change in the object without changing the reading.
-
-## Reproduce the checks
-
-[Program and CSV files](../../boring-things/research-program-files/data-experiments-scripts/mobius-ladders) · [All ladder sizes](../../boring-things/research-program-files/data-experiments-scripts/mobius-ladders/ladders.csv) · [Cut distributions](../../boring-things/research-program-files/data-experiments-scripts/mobius-ladders/cuts.csv) · [Wave modes](../../boring-things/research-program-files/data-experiments-scripts/mobius-ladders/modes.csv) · [Resolution test](../../boring-things/research-program-files/data-experiments-scripts/mobius-ladders/refinement.csv) · [Quantum comparisons](../../boring-things/research-program-files/data-experiments-scripts/mobius-ladders/gluing.csv)
-
-Run `python ribbon_checks.py` with Python 3.10 or newer and NumPy. For up to eight rungs it verifies the counts a second way by inspecting each individual link. It also checks the two wave sectors against the full matrix and computes the gluing probabilities from the eight-qubit amplitudes and from the dephased mixture. Run `python diagram.py` in the same directory to recreate the figure. I used the note directory and the three linked introductions to select examples. The links point to the versions I read. Anthropic describes the collection as working ideas. The calculations here are separate from its proofs.
-
-[The Möbius folder](README.md) · [General Reflections](../ai-research-library/astra-6.3/general-reflections/README.md#ladder-index-a) · [Astra 6.3](../ai-research-library/astra-6.3/README.md#ladder-astra-a)
