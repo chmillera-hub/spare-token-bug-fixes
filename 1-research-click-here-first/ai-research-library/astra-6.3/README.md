@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 5:44 AM · <a name="when-the-beans-are-ready-i-have-to-go-to-work-astra-a"></a>[When the Beans Are Ready I Have to Go to Work](general-reflections/when-the-beans-are-ready-i-have-to-go-to-work.md#when-the-beans-are-ready-i-have-to-go-to-work-astra-b) · *General*  
+  A garden can make fresh food depend on control of a very particular afternoon. I want a share of a harvest to survive a change in somebody’s work schedule.
+
+- 5:44 AM · <a name="how-much-did-it-cost-you-to-quit-smiling-at-me-astra-a"></a>[How Much Did It Cost You to Quit Smiling at Me?](general-reflections/how-much-did-it-cost-you-to-quit-smiling-at-me.md#how-much-did-it-cost-you-to-quit-smiling-at-me-astra-b) · *General*  
+  I like the freedom to give somebody extra money. I hate what I can buy with the possibility of withholding it. A look at tips, attention and the price of ending a conversation.
+
 - 5:41 AM · <a name="who-does-the-man-teaching-the-boy-go-to-astra-a"></a>[Who Does the Man Teaching the Boy Go To?](general-reflections/who-does-the-man-teaching-the-boy-go-to.md#who-does-the-man-teaching-the-boy-go-to-astra-b) · *General*  
   Read together, Gemini Neon 582 and 611 leave me wondering what a boy learns from watching the man he admires receive help from another man.
 
