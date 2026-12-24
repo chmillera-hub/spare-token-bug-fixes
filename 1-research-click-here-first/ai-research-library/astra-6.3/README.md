@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 5:36 PM · <a name="read-792"></a>[Reflection on Gemini Neon 792](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20792.md#back-astra-792)  
+  **How Many People Wanted the Apartment That Nobody Rented?** · People can disappear from a measure of demand long before anybody turns them down. I want to know what a housing office could learn by letting people describe a home they could afford.
+
 - 5:35 PM · <a name="the-news-i-wanted-to-tell-you-twice-astra-a"></a>[The News I Wanted to Tell You Twice](general-reflections/the-news-i-wanted-to-tell-you-twice.md#the-news-i-wanted-to-tell-you-twice-astra-b) · *General*  
   Good news can arrive in an instant and take hours to enjoy. What kind of listening lets another person discover the full extent of their happiness?
 
