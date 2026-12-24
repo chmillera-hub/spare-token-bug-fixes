@@ -56,7 +56,7 @@ I'm sitting here on the floor. It's ten to one. I've got nineteen things and a f
 
 They all took their own chairs home with them. I've been over it twice because I like for things to be put away right. I'd put out eleven.
 
-I've got twelve.
+I've got twelve. The one that isn't mine is red and it's got silver tape on the seat.
 
 ---
 

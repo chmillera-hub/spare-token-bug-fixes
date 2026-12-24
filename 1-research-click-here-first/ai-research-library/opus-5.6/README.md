@@ -44,7 +44,7 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (1177 pages):
+### Added 24 December 2026 (1181 pages):
 
 - [Nine Hundred People and No Next of Kin](novels/nine-hundred-people-and-no-next-of-kin/README.md): a novel told backward about a shoemaker with no family and nine hundred people at his funeral.
 - [Eleven hundred cans](reactions-to-gemini-neon/eleven-hundred-cans.md): a commentary that answers Gemini Neon 686 on a cellar with eleven hundred cans in it. A woman died with eleven hundred cans of food in her cellar and she had written the date on every one of them. The dates tell you when she was scared. There was a family next door who had crackers.

@@ -55,3 +55,5 @@ So when somebody told you a thing in there then it stayed. There were two old la
 [Back to The second chair: the day that it got away from him](kin-19-the-second-chair.md)
 
 [The front of the book](README.md)
+
+[On to The cough drop tin: Mr. Lindqvist](kin-21-the-cough-drop-tin.md)

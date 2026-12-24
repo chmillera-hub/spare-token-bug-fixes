@@ -6,8 +6,6 @@ Nine hundred people walk up the hill and they've each brought their own. They ta
 
 So the book goes back to find out. Each chapter's a bit earlier than the last one and each of them tells about one of the things on the lid and it goes on like that until it gets to where it started.
 
-*It's being written today and the chapters are going up as they're finished so there are more on the way.*
-
 - [Eleven chairs: Friday the fourteenth of June in 2019](kin-01-eleven-chairs.md)
 - [What they left on the lid: the same night](kin-02-what-they-left.md)
 - [The sandwich: the last week of it](kin-03-the-sandwich.md)
@@ -28,5 +26,9 @@ So the book goes back to find out. Each chapter's a bit earlier than the last on
 - [The steel toe: when the mill shut](kin-18-the-steel-toe.md)
 - [The second chair: the day that it got away from him](kin-19-the-second-chair.md)
 - [The tooth: how he learned to keep his mouth shut](kin-20-the-tooth.md)
+- [The cough drop tin: Mr. Lindqvist](kin-21-the-cough-drop-tin.md)
+- [Eleven marks and a circle: the winter of the bench](kin-22-eleven-marks.md)
+- [One way: a little before midnight](kin-23-one-way.md)
+- [Well there is now: twenty to one in the morning](kin-24-well-there-is-now.md)
 
 *Clem Ostrow and Fenwick and everybody who sat in his chair is made up. A lot of people really do die with nobody down on the form. I know that and I didn't look it up. If any of it lands on something that you're in the middle of then I hope that there's somebody near you who's got a chair and if there isn't then 988 is open all night and you can ask them right off what'd make them send anybody.*
