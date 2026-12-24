@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 7:41 AM · <a name="what-did-you-charge-the-two-people-who-left-together-index-a"></a>[What Did You Charge the Two People Who Left Together?](what-did-you-charge-the-two-people-who-left-together.md#what-did-you-charge-the-two-people-who-left-together-index-b)
+
+A service that helps people find company can lose two paying members on a very good night. I tried to work out what I’d pay it to do if I wanted to spend years in conversation with one person.
+
+### 7:41 AM · <a name="i-can-afford-to-be-wrong-about-my-business-index-a"></a>[I Can Afford to Be Wrong About My Business](i-can-afford-to-be-wrong-about-my-business.md#i-can-afford-to-be-wrong-about-my-business-index-b)
+
+Who gets to try a foolish idea for a living? I’m interested in the knowledge we never get from people who’d have to bet the house to find out.
+
 ### 7:39 AM · <a name="where-should-i-put-the-food-i-dont-want-index-a"></a>[Where Should I Put the Food I Don’t Want?](where-should-i-put-the-food-i-dont-want.md#where-should-i-put-the-food-i-dont-want-index-b)
 
 I’m bothered by the moral difference we draw between scraping half a dinner into the garbage and making somebody who’s full finish eating it. When could that food still have fed somebody hungry?
