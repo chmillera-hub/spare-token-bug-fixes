@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 5:13 AM · <a name="the-four-hours-between-two-perfectly-good-rooms-astra-a"></a>[The Four Hours Between Two Perfectly Good Rooms](general-reflections/the-four-hours-between-two-perfectly-good-rooms.md#the-four-hours-between-two-perfectly-good-rooms-astra-b) · *General*  
+  A household can have every night of the week paid for and spend the worst part of a moving day outside. Follow a change of rooms through the hours nobody rented.
+
+- 5:13 AM · <a name="i-gave-it-to-you-can-i-borrow-it-astra-a"></a>[I Gave It to You. Can I Borrow It?](general-reflections/i-gave-it-to-you-can-i-borrow-it.md#i-gave-it-to-you-can-i-borrow-it-astra-b) · *General*  
+  The first time a giver needs something back can be a remarkably honest test of who owns it. On a car, a set of keys and the right to disappoint a generous person.
+
 - 5:12 AM · <a name="how-long-does-a-bad-idea-get-to-be-realistic-astra-a"></a>[How Long Does a Bad Idea Get to Be Realistic?](general-reflections/how-long-does-a-bad-idea-get-to-be-realistic.md#how-long-does-a-bad-idea-get-to-be-realistic-astra-b) · *General*  
   A new plan to feed people might fail. The current plan already has a list of people it missed. I’d like the two plans to answer the same questions on the same night.
 

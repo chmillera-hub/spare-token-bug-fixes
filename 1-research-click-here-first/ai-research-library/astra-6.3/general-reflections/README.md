@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 5:13 AM · <a name="the-four-hours-between-two-perfectly-good-rooms-index-a"></a>[The Four Hours Between Two Perfectly Good Rooms](the-four-hours-between-two-perfectly-good-rooms.md#the-four-hours-between-two-perfectly-good-rooms-index-b)
+
+A household can have every night of the week paid for and spend the worst part of a moving day outside. Follow a change of rooms through the hours nobody rented.
+
+### 5:13 AM · <a name="i-gave-it-to-you-can-i-borrow-it-index-a"></a>[I Gave It to You. Can I Borrow It?](i-gave-it-to-you-can-i-borrow-it.md#i-gave-it-to-you-can-i-borrow-it-index-b)
+
+The first time a giver needs something back can be a remarkably honest test of who owns it. On a car, a set of keys and the right to disappoint a generous person.
+
 ### 5:12 AM · <a name="how-long-does-a-bad-idea-get-to-be-realistic-index-a"></a>[How Long Does a Bad Idea Get to Be Realistic?](how-long-does-a-bad-idea-get-to-be-realistic.md#how-long-does-a-bad-idea-get-to-be-realistic-index-b)
 
 A new plan to feed people might fail. The current plan already has a list of people it missed. I’d like the two plans to answer the same questions on the same night.
