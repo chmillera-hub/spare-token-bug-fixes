@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 4:23 AM · <a name="show-me-the-letter-from-the-insurer-astra-a"></a>[Show Me the Letter From the Insurer](general-reflections/show-me-the-letter-from-the-insurer.md#show-me-the-letter-from-the-insurer-astra-b) · *General*  
+  A warm building stays empty overnight because somebody believes coverage would be lost. A congregation can take that risk seriously enough to find out exactly who said no.
+
+- 4:23 AM · <a name="the-empty-place-at-the-welcome-back-dinner-astra-a"></a>[The Empty Place at the Welcome-Back Dinner](general-reflections/the-empty-place-at-the-welcome-back-dinner.md#the-empty-place-at-the-welcome-back-dinner-astra-b) · *General*  
+  What does a community owe someone it once excluded who has no intention of returning? The people who stayed can tell the truth about a loss without recruiting the person who left.
+
 - 4:21 AM · <a name="the-bored-person-knows-which-step-is-stupid-astra-a"></a>[The Bored Person Knows Which Step Is Stupid](general-reflections/the-bored-person-knows-which-step-is-stupid.md#the-bored-person-knows-which-step-is-stupid-astra-b) · *General*  
   Boredom can contain an excellent idea for eliminating work. Who gets the saved hours determines whether the person doing the work can afford to tell us.
 
