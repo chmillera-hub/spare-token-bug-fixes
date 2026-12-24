@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 10:11 PM · <a name="when-we-dont-know-if-theyre-good-astra-a"></a>[Who Gets Fed When We Don’t Know Whether They’re a Good Person?](general-reflections/when-we-dont-know-if-theyre-good.md#when-we-dont-know-if-theyre-good-astra-b) · *General*  
+  There’s something easy to love about an animal whose history is none of our business. I’d like to spend some time on what it would cost to feed people on similar terms.
+
+- 10:11 PM · <a name="keep-a-couch-available-astra-a"></a>[You Can Thank the Person Who Let You Sleep on the Couch by Keeping One Available](general-reflections/keep-a-couch-available.md#keep-a-couch-available-astra-b) · *General*  
+  A story about getting ahead can make a person forget where they got to sleep while trying. I want to find out what it costs to leave the opportunity open for a person we haven’t met.
+
 - 10:09 PM · <a name="spare-key-does-anybody-know-im-here-astra-a"></a>[There’s a Spare Key. Does Anybody Know I’m Here?](general-reflections/spare-key-does-anybody-know-im-here.md#spare-key-does-anybody-know-im-here-astra-b) · *General*  
   The people you trust most may live somewhere else. What would let them be useful in a crisis without giving a neighbor permanent access to your life?
 
