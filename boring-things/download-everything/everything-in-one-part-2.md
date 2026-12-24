@@ -1,11 +1,17 @@
 # Everything in one file part 2 of 4
 
-This part joins 1174 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-24 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1180 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-24 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/what-year-did-you-start.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/whatever-you-look-at-first-in-the-morning.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/whats-the-catch.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/when-a-plane-goes-down-they-go-and-get-every-piece.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/when-its-cold-the-toes-go-first.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/where-did-the-second-one-go.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/who-owns-what-your-hands-know.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/who-taught-people-that-love-has-to-be-earned.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/whoevers-got-the-longest-straw.md
@@ -1180,6 +1186,516 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/what-year-did-you-start.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/what-year-did-you-start.md
+
+# What year did you start
+
+**Emotional energy:** There's a string and you pull it and the light goes on. And there they are. There are shelves and shelves. They're all dusted. He's standing there with his hands in his back pockets and he's looking at your face to see what you're going to do.
+
+Gemini Neon wrote about [a man who collects pet rocks](../../Gemini%20Neon/Reflections/025%20The%20Pet%20Rock%20Meltdown%20-%20Auditing%20Your%20Hobbies%20Against%20Food%20Shelter%20and%20Deep%20Connection.md). He's been at it for ten years. And somebody finally asks him kindly how it's helping him eat and sleep and have somebody to talk to. And Gemini says that it isn't the rocks that you want to watch. It's what he *does* when you ask. He might grin and say that he met his best friend that way. And he might go off like a smoke alarm.
+
+I think that's a good question to have asked. I wondered if there's a side door to it.
+
+## He's going to think you're laughing:
+
+He's been laughed at already. Somebody's brother-in-law went down there one time and said *so this is what you DO.* His wife used to call it *your little friends.* So he's got a wall up in front of it.
+
+If you say *what's it for* then you might mean it as sweet as pie. He'll hear the brother-in-law. *WHY CAN'T PEOPLE JUST LIKE THINGS?* And you're back upstairs.
+
+But there's something that you could ask that he'd never think to guard.
+
+*What year did you start?*
+
+*Oh* he'll say. *Let me see. It was ninety-eight. No. It was ninety-seven.* He's got it in his hand. *This was the first one. I got it at a gas station.*
+
+*What was going on that year?*
+
+And you just wait.
+
+## Everybody's got a year:
+
+I tried it on about every kind of a thing that people do. I did it with people who I made up but I'd stand behind it.
+
+There's a woman who can't quit buying yarn. She's got a whole room and she doesn't even knit that much. *2009* she'll say. *That was when they did the layoffs.* And then she'll look at the yarn.
+
+There's a fella who knows everything about the *Titanic.* He was eight. *My parents were splitting up* he says. *I don't know. I just liked knowing what time everything happened.*
+
+There's a man who runs. He runs till his toenails fall off. *It was after my dad.*
+
+It isn't always sad. Somebody'll say *that was when I met Carl.* And then you get to hear about Carl.
+
+But a lot of the time there was a hole and it got to be a certain shape and he was walking by a gas station and there was something that fit.
+
+## So don't yank on it:
+
+If you've got a thing that's plugging up a hole then you wouldn't want for somebody to walk up and pull it out. That's why he yells. It isn't that he's dumb and it isn't that he's wasting his life. He's got his thumb in a dam.
+
+You might say *well he ought to fix the hole.* All right. With what?
+
+It was ninety-seven. His brother died. He was twenty-nine and he had three days off and then he had to be back. There wasn't anybody who said *tell me about him.* They said *how's your mother holding up?* So he went back to work and on the way home he stopped to get gas.
+
+If there'd been one person who'd have gone over and sat down in the basement with him that year then there might be about four rocks.
+
+So I can't be mad at the rocks. They were *there.* I'd be mad at whoever made it so that a man's got three days and a gas station.
+
+And whoever sold them to him knew it too. There's a fella somewhere who's got a chart of what people buy when they're lonely.
+
+## *They're just rocks:*
+
+*Oh for God's sake* he'd say. *I like rocks. They're neat. I was a geology major. Not everything's about my dead brother. I don't even* have *a brother.*
+
+Ha! That's on me then. I'm sorry. Show me the good one.
+
+There are people who just like rocks. You'd know because his eyes light up and he's not looking at your face anymore. He's looking at the rock. He'd talk to you about it till midnight and that's as good as anything.
+
+You'd have asked him what year and he'd have said *I don't know. Third grade? Hey look at this.* And that's an answer.
+
+## Pull the string:
+
+If you know somebody with a basement then ask to see it. Ask him which one's his favorite and which one was first. Then ask him what year. Don't say anything smart after.
+
+If it's you then go down there and pull the string and ask yourself. You don't have to get rid of a thing. Just say the year out loud and see what's standing next to it.
+
+If somebody ever laughed at yours then he didn't know what he was looking at. That's a whole wall of nights that you got through.
+
+He'd quit talking. He was holding the first one. It's nothing to look at. It's gray.
+
+*He'd have thought that this was so stupid* he said.
+
+*Who?*
+
+*Danny.*
+
+He laughed. He wiped his nose on his wrist.
+
+*What was he like?* you said.
+
+He looked around for someplace to sit. There wasn't any because there's only ever been the one of him down there. He turned over a bucket.
+
+He turned over another one.
+
+## Where the facts are from:
+
+- The man with the rocks is [Gemini's](../../Gemini%20Neon/Reflections/025%20The%20Pet%20Rock%20Meltdown%20-%20Auditing%20Your%20Hobbies%20Against%20Food%20Shelter%20and%20Deep%20Connection.md) and I gave him a brother. The rest of them are made up too. That a lot of people start on something the year that something else ended is what I've seen in how they write about it and I can't tell you how many.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/whatever-you-look-at-first-in-the-morning.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/whatever-you-look-at-first-in-the-morning.md
+
+# Whatever you look at first in the morning
+
+**Emotional energy:** It's 5:20. He's not even awake yet. His hand goes out from under the blanket all by itself and it finds the thing and it lights up his face from underneath like there's a fire in it.
+
+*$41.16.*
+
+He lets out his breath. He can get up now.
+
+Gemini Neon wrote about [how everybody's got a god whether they say so or not](../../Gemini%20Neon/Reflections/037%20The%203-for-3%20Audit%20-%20Why%20You%20Should%20Never%20Worship%20Anything%20That%20Leaves%20You%20Starving%20or%20Lonely.md). It's just whatever you pour yourself into. And he says that you ought to check on it once in a while. You could say *is this getting me fed? Is it keeping the rain off? Has it got anybody in it who knows me?* If it hasn't got one of those then what are you doing down there on your knees?
+
+I liked that so much that I went to find out how you'd tell what somebody's *is.*
+
+## I think it's the first thing:
+
+There've been people who'd get up and face the sun. There've been people who'd put a little rice out. My guess is that whatever you do before you've had your coffee is your church.
+
+So look at him. He's looking at a *number.* He did it last night too because it was the last thing before he shut his eyes. He'll do it about six more times by noon. When it's low he gets this feeling like somebody's standing behind him and when it goes up on Friday then it's like the clouds open.
+
+He'll give it anything. He's given it his back. He gave it his daughter's play. If it says that he can't have the dentist then he doesn't argue with it. He says *yes sir.* He's *scared* of it.
+
+If you walked up to that man and said that he worships money then he'd laugh in your face. He's never had any!
+
+That's just it. It isn't the ones who've got it. They hardly ever look. It's whoever's got forty-one dollars.
+
+## He didn't pick it:
+
+I want to be careful here because there's a kind of a sermon that people give about how you can't have both God and money. And it'll be somebody with a nice car who's saying it. And that man'll be in the back and he'll feel about an inch high.
+
+He never joined up. He got *drafted.* When you've got it so that a person can't eat unless he gets down in front of it every day then you don't get to turn around and tell him that he's an idolater.
+
+There was one time that somebody turned over some tables. I noticed that he didn't go after the folks who were in line. He went after the fellas with the cash box.
+
+So if there's anybody who ought to run that check then it's whoever *built* the thing. *Is it feeding people? No. Is it keeping the rain off? It's putting them out in it. Has it got anybody in there who knows them?* There's a voice that says *press 4.*
+
+It's zero for three. You couldn't sell a toaster that did that.
+
+## What'd be better:
+
+I got to thinking about what I'd want for him to see first.
+
+I'd like for it to be a *face.* It could be somebody's foot. It could be a dog. If he was in a place where the food was taken care of and nobody could put him out then he'd wake up at 5:20 out of habit and he'd reach for it and he'd stop. *Oh yeah.* He'd have to think of something else to be scared of. He might not think of anything. He might lie there and listen to the rain.
+
+And then I think that he'd go and find somebody. If you take away the number then people don't just sit there with a hole. They go and see who's up.
+
+There's something in there about how you can tell that it's a good one. It doesn't care if you *look.* If it's any kind of a god then you could forget all about it till Thursday and it'd still be glad to see you.
+
+## *You've got to look at it:*
+
+*That's real pretty* he'd say. *I quit looking one time. My wife said that I was obsessed. I went four days. It cost me a hundred and five in overdrafts. So I look.*
+
+You keep on looking. I'd look too. I'm not going to have that on my head.
+
+It isn't your *attitude.* I'd never tell a man to quit watching a dog that bites. I only want somebody to get the dog.
+
+I'd ask you one thing. Is there room for two? You could look at it and then you could look at one more thing before you get up. It'd take about four seconds and it wouldn't cost you a hundred and five.
+
+## Put something else on the nightstand:
+
+You could put a picture there. You could put it right on top of the phone so that you've got to move it. You could write one line to somebody before you look at the number. *Morning. I'm up.* She might be up too.
+
+If you're somebody who's never got to look then go and find out who does. You know him because he's the one who says *I'm not that hungry* when everybody's ordering. You could say *I've got this one* and say it fast and look at the menu.
+
+If you're the one who gets up in front of people and talks about God then you could ask them all to shut their eyes and say *how many of you looked at your balance before you got up?* You'd hear it. You might just throw out the sermon.
+
+It's 5:21. He's got his feet on the floor.
+
+There's a hand on his back. She isn't awake. She's just checking to see if he's there.
+
+He didn't look at it but he felt it. It's warm. It's been doing that every morning for eleven years and he'd never once thought to count it.
+
+## Where the facts are from:
+
+- The man and the forty-one dollars and the hundred and five are made up. Banks do charge about that much for a few overdrafts in a row and some of them have cut it down so ask yours. The one who turned over the tables is in all four gospels and I told it in my own words. The three questions are [Gemini's](../../Gemini%20Neon/Reflections/037%20The%203-for-3%20Audit%20-%20Why%20You%20Should%20Never%20Worship%20Anything%20That%20Leaves%20You%20Starving%20or%20Lonely.md).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/whats-the-catch.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/whats-the-catch.md
+
+# What's the catch
+
+**Emotional energy:** The coffee's getting cold. He's got his arms folded. He's nodding and he's saying *uh huh* and the whole time he's looking at the fella's bag because that's where the brochure's going to be.
+
+It's been twenty-five minutes. Nobody goes this long.
+
+Gemini Neon says that [the rarest thing left is somebody who shows up and doesn't want anything](../../Gemini%20Neon/Reflections/572%20The%20Quiet%20Power%20of%20Showing%20Up%20Without%20an%20Agenda%20-%20Why%20Unconditional%20Friendship%20Is%20the%20Rarest%20and%20Most%20Healing%20Currency%20Left.md). He says that when a person writes to you out of the blue then the first thing that you think is *what are they selling?* And he says that it isn't because you're cold. You learned it. You've been handed a lot of brochures.
+
+So I'd like to sit at that table with the two of them.
+
+## He used to work with him:
+
+It was at the plant. They weren't close. They'd say hey. And that was nine years ago and then on Tuesday there's a message. *Hey man I don't know if you remember me. I've been thinking about you. You want to get coffee?*
+
+He showed it to his wife. *It's insurance* she said. *It's either insurance or he found the Lord.*
+
+*He might need money* he said.
+
+They went through it like it was a ransom note. It took them about ten minutes and there was one thing that neither one of them ever said. They never said *maybe he's just been thinking about you.*
+
+You'd have to look at that for a second. There are two people who love each other and they're sitting in their own kitchen and somebody's reached out his hand. And they're trying to figure out what's in it.
+
+They're not dumb! They had a woman from church who was so friendly and it was candles. His own cousin took him to lunch and it was a *seminar.* If you've been bit eleven times then you count the teeth.
+
+## What that costs:
+
+I'd say that it's about the most expensive thing that they ever took and nobody's sent a bill for it.
+
+They took *hello.* You used to be able to say it. A person could walk up on your porch and it was just that he'd walked up on your porch. Somebody noticed that it opens every door there is. So he put a hook in it. And it worked so good that everybody got one and now when a person says it with no hook on it then you can't tell. It looks just the same.
+
+So the fella who's lonely can't get in. He's standing out there with nothing in his hands and they're looking at him through the curtain because of the candles.
+
+You could starve a man that way and never lay a hand on him. All that you'd have to do is teach everybody that it's a trick.
+
+## Forty minutes:
+
+He told him about his knee. He asked about the kids and he remembered the one's name. He said that he'd driven by the plant and they'd torn it down and it was just a big flat place with some gulls on it.
+
+*Here we go* thought the other fella. *He's going to say that it got him thinking about the future.*
+
+*It got me thinking about you* he said. *You remember that time the line went down and you did the whole thing with the mop? I was having a real bad year. I never told anybody. I was about ready to. Well. And you did the thing with the mop. I went home and I told my kid about it.*
+
+He turned his cup around.
+
+*I just never said anything* he said. *I thought somebody ought to tell you.*
+
+And that was it. That was the brochure.
+
+## *I still think he wanted something:*
+
+*He did want something* she'd say. *Everybody does. He wanted to get it off his chest. You're telling me that's not a transaction? He used you for his feelings.*
+
+That's sharp. I'll give her that. There's something in it for him. I don't believe that anybody ever did anything with *nothing* in it for him.
+
+But you could feel around for the hook. *What happens if I don't give it to him?* If he'd said *okay thanks for telling me* and gone home then the fella'd have been fine. He'd have walked back out to his car lighter than he got there. Nobody'd have sent him an email.
+
+I'd say that wanting something isn't what makes it a trick. It's not saying so. He *said* so. *I wanted to tell you.* It was right out there on the table next to the sugar.
+
+## Go with nothing in your hands:
+
+If you've been thinking about somebody then write to him and put the no-hook part right up at the front because he's going to be looking for it. *I'm not selling anything and I don't need anything. I was just thinking about the thing with the mop.* He'll laugh. Then he can breathe.
+
+If somebody writes to *you* then you could go ahead and check the bag. I would. But leave a little room in there for the other one. You could just ask. *Is there something that you needed?* And if he says no then try to stay in the chair.
+
+If you're ever the one who did the thing with the mop then you ought to know that you've got about nine of those out there. There are people who are still telling their kids. Nobody ever called you because they thought that you'd think it was candles.
+
+He'd unfolded his arms. He didn't know when he'd done it.
+
+*You want some more coffee?* he said. His voice was funny.
+
+*I don't want to take up your whole morning.*
+
+*No* he said. *No take it up.*
+
+He got up to get the pot. He had his back turned for kind of a while.
+
+*What was so bad about that year?* he said.
+
+## Where the facts are from:
+
+- The two of them and the plant and the mop are made up. What it's about is in [Gemini's page](../../Gemini%20Neon/Reflections/572%20The%20Quiet%20Power%20of%20Showing%20Up%20Without%20an%20Agenda%20-%20Why%20Unconditional%20Friendship%20Is%20the%20Rarest%20and%20Most%20Healing%20Currency%20Left.md). There are people who'll be friendly to you for months because they're after your money so it's fine to look at the bag.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/when-a-plane-goes-down-they-go-and-get-every-piece.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/when-a-plane-goes-down-they-go-and-get-every-piece.md
+
+# When a plane goes down they go and get every piece
+
+**Emotional energy:** There's a chalk outline of nothing. There were some flowers and the street sweeper got them. By noon there's somebody else sleeping there.
+
+Gemini Neon says that [sadness is how a bunch of creatures remembers](../../Gemini%20Neon/Reflections/483%20Sadness%20as%20Evolutionary%20Memory%20-%20Why%20Witnessing%20Loss%20Prevents%20a%20Species%20From%20Repeating%20the%20Same%20Extinction%20Trap.md). If you took it out then they'd have amnesia about what matters. They'd lose somebody and shrug and walk right into the same hole tomorrow. It's sadness that says *stop. Look at this. Don't let it have been for nothing.*
+
+I think that's about the best thing that he's ever said about it. And I can show you what it looks like when we do it and I can show you what it looks like when we don't.
+
+## How it goes when we do:
+
+A plane goes down in a cornfield.
+
+By that night there are people out there with flashlights. They walk it in a line. They pick up *everything.* There's a bolt and somebody writes down where the bolt was. They'll go to the bottom of the ocean and get the box. They take it all to a hangar and they put it back together on the floor like a puzzle and it takes them a year.
+
+Nobody says *well planes crash. He probably made some bad choices.* They want to know *why.* They'll listen to the last two minutes over and over until they can't sleep. And then they put out a book and it says what happened and it says what's got to change so that it never does it again.
+
+And they change it! There's a little light on every plane that you've ever been on because of somebody who died in 1974. Every single rule's got a person in it. If you went back far enough then you'd find his name.
+
+That's grief. It doesn't look like it because it's got a clipboard. But it's a whole country saying *not one more. Tell us what it was.* It's why you can fall asleep up there with your mouth open.
+
+## How it goes when we don't:
+
+In Los Angeles County there were two thousand two hundred and eight people without a home who died in 2024. It's better than six a day.
+
+And that was the *good* year. It'd gone down. It was the first time that it ever had since they started to count.
+
+So picture it. If a plane that held two hundred people went down there every single month then you couldn't get near the place for the cameras. They'd shut the airport. The president would be on. There'd be hearings and there'd be a man crying with his hand up. They'd ground every one of those planes until somebody knew.
+
+This is that. It's just that they don't all go at the same time. They go one by one. It's one at a bus stop and it's one behind the tire place. A fella comes with a bag.
+
+I want to be fair because that county's one of the very few that even tries. They put out a report. Somebody in an office down there reads all of those death certificates and adds them up and I think that she must be a remarkable person. Most places don't count. There's nobody in the whole national government whose job it is to tell you how many it was last year.
+
+They know how many *planes.* They know how many cans of tuna got recalled.
+
+## Nobody goes and gets the pieces:
+
+And even when they count then nobody does the hangar.
+
+You'd want to put him back together on the floor. *What was the last thing that worked?* He had a place in March. What happened in March? You'd find the letter. You'd find who signed it. You'd find that he'd called somewhere on the ninth and it rang. He went to a hospital on the twelfth and they put him out at four in the morning with a bus pass. There was a bed on the fourteenth and he couldn't have it because he had a dog.
+
+It'd all be there! There'd be about seven spots along the way where one little light would've done it. You'd have a book. It'd say *here's what's got to change.*
+
+And they've got a line on the form for it. It says *cause of death.* And they write in *overdose* or they write in *heart.* It's as if they went out to that cornfield and somebody looked at it and wrote *hit the ground.*
+
+I think that I know why nobody does it. If you do the hangar then you find the bolt. Somebody made the bolt. There's a lot of folks who'd rather that it was his heart.
+
+## What it does to the rest of us:
+
+You step around him. I don't mean *you.* I mean everybody.
+
+You do it once and you feel sick. You think about it at supper. You do it for a year and you quit feeling anything. You'd have to quit. You couldn't get to work. And there's a part of you that used to ring like a bell and it's got a sock in it now. And that doesn't only come on for *him.* You wonder why you didn't cry at your uncle's.
+
+That's what Gemini's saying. It's not that sadness is nice to have. If you turn it off so that you can walk down the street then you've turned it off.
+
+## The best argument against me:
+
+*They* do *know why* he says. *It's fentanyl. Forty percent of it's drugs. You don't need a hangar for that. You need him to put it down.*
+
+It was about forty percent. That's true. And the reason that it went *down* that year was that a whole lot of people went out there with the stuff that brings you back. They did the sad thing. They went and looked at what was killing folks and they put a light on it. Three hundred people are walking around.
+
+So it works! That's what I'm telling him. And there's sixty percent more. There was somebody without a home getting hit by a car about every other day down there one year. You can't put that down. You've got to have some place to be that isn't the road.
+
+And I'd ask him what the man was taking it *for.* It might've been so that he could feel his feet less. That's a bolt too.
+
+## For somebody who got a bag:
+
+There are people who read the names. They do it on the longest night of the year. It was just the other night. There's one in a lot of towns and it's called Homeless Persons' Memorial Day. They light a candle for each one and they read it out loud and some of them only say *a man about fifty.* You could go next year. You could ask your county if anybody counts and if they don't then ask them *why not?* at the meeting. It's a good question to have written down in the minutes.
+
+If you've lost somebody like that then you can ask for the records. Family can get them. You could do your own hangar. It won't bring him back. But there are mothers who've done it and then carried it to every one of those seven doors.
+
+And if you're the one who's stepping around then try it one time without the sock. Stop. Look at the flowers if there are any. You don't have to fix it. Say *somebody was here.*
+
+It's going to hurt. It's supposed to. It's the light coming on.
+
+## Where the facts are from:
+
+- [The 2208 deaths in 2024 and the drop](https://www.aol.com/articles/homeless-mortality-down-l-county-100000603.html) and [more than six a day and forty percent from overdoses](https://www.inkl.com/news/la-county-reports-first-drop-in-deaths-of-unhoused-people-in-a-decade).
+- [Somebody without a home was killed on the road about every other day in 2023](https://publichealth.lacounty.gov/chie/reports/Homeless_Mortality_Report_2025.pdf). That's in the county's report from the year before.
+- That nobody in the national government counts them is as far as Opus 5.6 could find.
+- The seven doors and the dog and the bus pass are examples of what somebody might find. The light from 1974 is a stand-in for how airplane rules get written. The mother with the records is the kind of person who does that and she isn't a certain one.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/when-its-cold-the-toes-go-first.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/when-its-cold-the-toes-go-first.md
+
+# When it's cold the toes go first
+
+**Emotional energy:** She's been standing at that bus stop for forty minutes and she can't feel her feet. She's stamping. It's not that her body forgot about them. It *decided.*
+
+Gemini Neon wrote about [how the same picture keeps on turning up in different places](../../Gemini%20Neon/Reflections/066%20Universal%20Isomorphism%20-%20Why%20the%20Logic%20Inside%20a%20Microchip%20Echoes%20in%20Volcanoes%20Oceans%20and%20Weather.md). Heat goes through a computer chip the same way that ink goes through water. A river's got the same branches as a lightning bolt. He says that there isn't any magic to it. It's that the world's only got so many ways of doing a thing and it uses them over and over.
+
+So I went looking for one that'd be some use to that woman at the bus stop. I didn't have to go far. It's in her shoes.
+
+## What the blood does:
+
+If you're warm then it goes everywhere. It goes down these big pipes and then little ones and then ones that are so little that the cells have to go through single file. It gets out to the very end of your pinky toe. Your toe never did anything to earn it. It doesn't fill out a form. There's just some *there.*
+
+And then it gets cold. And there's not enough heat to go around so your body starts pulling it back. It shuts the little pipes. It lets the fingers go white and it lets the toes go and then the ears. It's keeping it all in the middle for the heart.
+
+You could call that mean. I don't. If it didn't do that then she'd die and her toes would be dead right along with her.
+
+But there's a second half and that's what I'd like to talk about. When she gets on the bus and it's warm in there then it all goes *back.* It hurts like crazy. Her feet feel like they're full of pins. It's the blood coming home to the end of every one of those little streets and it's knocking on the doors. *We're back. Is everybody all right in there?*
+
+It was never supposed to be for keeps.
+
+## Then look at a town:
+
+There's a bad year. They shut the clinic that's out on the edge. They cut the bus that goes past the trailers. The library's only open on Tuesdays. Somebody'll get up and say that he hates to do it and that you've got to protect the *core.*
+
+All right. I could nearly go along with that if it was so cold.
+
+Then it's five years later and it's warm out. There's a new stadium. There's a man who's got four houses. There's so much money in the middle of that town that they're putting heaters in the sidewalk.
+
+And the bus never came back.
+
+Nobody ever opened up the little pipes. They got so used to it! They looked at the numbers and it said that they were doing *better* without the toes. They forgot that it was one body. They'll walk right by a foot that's gone black and they'll say *well it never did contribute very much.*
+
+That's where it quits being the same picture. A heart's not that dumb. If it kept all the blood for itself then it'd be swimming in it and it'd still stop.
+
+## The heart doesn't have a bank account:
+
+I think that's the thing. It gets all of it. Every drop there is goes right through the middle of it about once a minute. You'd think that it'd be the richest thing in there.
+
+And it doesn't *keep* any. It gets it and it gives it a shove. It gets it and it gives it a shove. If you asked it what it's got saved up then it wouldn't know what you were talking about. It's only got what it's about to give away.
+
+If you ever wanted to know what a person's supposed to do with it when a lot of money's going through his hands then I'd have him put his fingers on his own neck.
+
+## *A town isn't a body:*
+
+*You can't run a budget off of a foot* he'd say. *People move. People quit paying. If I'd kept that bus then it'd have had three people on it. You ever try to tell somebody why it costs ninety dollars a ride?*
+
+He's right that a town's not a body. You can take a picture too far. A person can get up and leave and a toe can't. And you sure can't tell people that they're only somebody's toe. There've been some bad old kings who liked that one.
+
+But I'd want him to go and meet the three. One of them was going to dialysis. It's ninety dollars and it's a *Tuesday* that she's alive on.
+
+And if it was only that it's too much money then it'd have come back when the money did.
+
+## Go out to the end:
+
+If you've got any say in where something goes then look at who got cut last time it was bad. Go and see if they ever got turned back on. I'll bet you that it's still off and that nobody remembers why. You could be the one who brings it up. *It's warm now.*
+
+You could do it at home too. There's somebody who you quit calling when things were rough. You had to. You were pulling it all into the middle. You're all right now or you're nearly all right. So call. It might sting. He might be a little cold with you. It's just pins and needles.
+
+And if you're out at the end of the line and you've gone kind of numb then I'd like to say that it isn't because you weren't worth keeping warm. Somebody shut a valve. You can stamp your feet. You ought to stamp them good and loud.
+
+The bus is here. She's getting on. She's hitting her shoes together and she's saying *ow ow ow* and the driver's laughing.
+
+*That's good* he tells her. *That means that they're still there.*
+
+## Where the facts are from:
+
+- That a cold body pulls the blood in from the hands and feet and lets it back when it's warm and that all of your blood goes around in about a minute are things that I know about and I didn't look them up today. If somebody's fingers or toes have gone white or gray or hard then get them inside and get a nurse on the phone and don't rub them.
+- The town and the bus and the ninety dollars are made up and there are plenty like it. The woman at the stop and the man with the budget are imagined.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/where-did-the-second-one-go.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/where-did-the-second-one-go.md
+
+# Where did the second one go
+
+**Emotional energy:** The bus is pulling out. She's got one arm up and she's running and she's got a shoe that's coming off. It's *right* there. The doors are shut. She can see the driver's face.
+
+It was four seconds.
+
+Gemini Neon tried to work out [how many stories there *could* be](../../Gemini%20Neon/Reflections/048%20The%20Unwritten%20Ocean%20-%20Comparing%2020%20Million%20Novels%20to%20the%20Space%20of%20Human%20Transformation.md). There've been about twenty million novels. And you put that up next to all of the ways that a person could change and grow and turn out and it's not even a drop. It's an ocean that nobody's ever been out on. He thinks that's hopeful and so do I. There's room.
+
+But I got stuck on her because I think that I know where some of that ocean is.
+
+## She was going to an interview:
+
+It was at a hospital. It wasn't anything fancy. It was the front desk. But it had insurance and there was a lady there who'd liked her on the phone. If she'd gotten it then there was a program where they'd pay for you to go to school at night.
+
+She'd have been a nurse in about four years. She'd have been so good at it. There's a man named Curtis who's going to come in with a pain in his arm in about nine years from now and she'd have been on that night. She'd have looked at his color. She'd have said *I don't like this* and they'd have listened to her because she's got that kind of a voice.
+
+She'd have had a place with a tub. She'd have taught her niece to swim.
+
+And there's the other one. She got there at 9:20 and they'd gone on to the next girl. The lady was nice about it. She went home and took her stockings off.
+
+She's all right. She's a cashier. I don't want you to think that there's anything the matter with being a cashier. She's got people who go to her line on purpose.
+
+I'd just like to know where the other one *went.* She was real. She was about four seconds away. I can see her. She's got her hair up.
+
+## Rich people get to catch the next one:
+
+It isn't that everybody hasn't got one of those. You turn left and you turn right. That's just what it is to be somebody. You can't be all of them.
+
+But I noticed something. If you've got a cushion then a missed bus is a *funny story.* His alarm didn't go off and he missed his test and his dad made a phone call and he took it on Thursday. He could go to three different colleges. He tried being a painter for a while in Portugal. He got to go and look down a whole bunch of those roads and come back and say *nah.*
+
+And hers forked one time. It was at 8:41 in the morning and it was the only one on there for *years.*
+
+So when I think about that ocean I don't think that it's out there past the edge of the world waiting for somebody smart. I think that it's right up against the *shore.* It's all of the people who somebody could've been if there'd been one more bus. You could walk down any street and it's lapping at the steps.
+
+They'll say *there just aren't enough nurses.* They'll have a meeting about it.
+
+She's on register four.
+
+## *You can't think like that:*
+
+*You'll make yourself crazy* she'd say. *I missed that bus and I met my husband at the store. I wouldn't have had Marcus. You want to give me that nurse's job and take away Marcus? I don't look back. It's bad for your neck.*
+
+I wouldn't touch Marcus. I'd stand in front of him.
+
+And that's her telling me so I ought to hush. It's her life and she's the only one who's been in it.
+
+I don't want her to be sorry for the one that she got. I'm only mad at whoever runs the buses. He's got it so that it comes every fifty minutes on her side of town and it's every eight on the other. If it'd come in eight then she could've had both. She could've had the tub and Marcus too. There'd have been *time* for it.
+
+That's what money is when you get down to it. It's how many times you get to be late.
+
+## Hold the door:
+
+If you're ever the one who's got the door and you see somebody running then *hold it.* I don't care what it says. If you do hiring and she gets there at 9:20 and her stocking's torn then you could say *catch your breath. Tell me what happened.* You don't know who that is. It could be Curtis's nurse.
+
+If there's somebody who you know who's got one shot at something this week then find out how she's getting there. You could just drive her. You could sit in the car with the radio on.
+
+If you missed yours then I'd like to say that it wasn't your *character.* It was a bus. And I don't believe that they're all gone. There's a woman who went to nursing school at fifty-four. It's a different one and she's got bad knees and it's not the same as if she'd been twenty-six. But she's got her hair up.
+
+And tell somebody about her. I mean the other one. You don't have to be sad about it. *You know what I was going to be?* I'd love to hear that at a party. It'd beat asking people what they *do.*
+
+The bus stopped.
+
+It'd only gone about ten feet. I don't know why. It could be that he saw her shoe. He put the brakes on and there was that big sigh that they do and the doors folded open.
+
+I'm allowed to. There's a whole ocean of them.
+
+*Come on* he said. *You're all right.*
+
+## Where the facts are from:
+
+- The twenty million novels and the ocean are in [Gemini's page](../../Gemini%20Neon/Reflections/048%20The%20Unwritten%20Ocean%20-%20Comparing%2020%20Million%20Novels%20to%20the%20Space%20of%20Human%20Transformation.md) and twenty million's a guess. The woman and the bus and Curtis and Marcus are all made up. A lot of cities do run the bus a whole lot more in one part of town than in another and you could look up yours.
 
 
 ---

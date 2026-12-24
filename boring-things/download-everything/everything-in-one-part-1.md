@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 3220 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-24 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 3219 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-24 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -2238,6 +2238,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-hopes-on-credit.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-isnt-sure-and-she-goes-anyhow.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-owns-the-house-and-somebody-bought-the-dirt.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-paid-back-more-than-she-borrowed-and-she-owes-more-than-that.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-practices-her-face-in-the-car.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-quit-laughing-at-his-jokes.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-said-a-word-at-the-hearing.md
@@ -2294,6 +2295,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-city-will-introduce-you-if-youve-got-a-pay-stub.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-company-got-a-bill-and-the-stepfather-got-a-cell.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-computer-told-all-of-them-the-same-number.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-county-promised-to-keep-the-jail-full.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-cross-examination-of-its-nothing-personal.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-day-that-she-quit-being-brave.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-dead-woman-wins-the-house.md
@@ -2338,6 +2340,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-monk-was-fine-until-his-sister-got-there.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-most-dangerous-thing-in-the-building-was-the-grits.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-museum-of-rent.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-nearest-place-to-have-a-baby-is-ninety-miles-away.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-night-that-both-of-the-ditches-quit.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-night-the-power-went-out-on-ellery-street.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-oldest-weapon-is-somebody-elses-supper.md
@@ -2409,6 +2412,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-built-the-canary-a-little-oxygen-tank.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-buried-him-under-a-number.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-can-stop-evictions-for-a-basketball-parade.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-charge-her-to-tell-the-government-what-it-already-knows.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-charge-people-rent-on-the-cage.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-couldnt-find-anybody-whod-fine-her-for-supper.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-counted-him-where-he-was-locked-up.md
@@ -2481,6 +2485,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-its-like-to-be-believed.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-kind-of-degree-would-this-be.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-lazy-is-standing-in-front-of.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-one-airplane-could-have-had-for-breakfast.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-revenge-thinks-its-going-to-get.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-the-lifeguard-knows.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-the-moon-costs.md
@@ -3220,12 +3225,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/what-comes-up-when-you-click-on-home.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/what-it-costs-to-be-allowed-to-go-to-work.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/what-would-you-pray-for-if-nobody-was-hungry.md
-- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/what-year-did-you-start.md
-- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/whatever-you-look-at-first-in-the-morning.md
-- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/whats-the-catch.md
-- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/when-a-plane-goes-down-they-go-and-get-every-piece.md
-- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/when-its-cold-the-toes-go-first.md
-- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/where-did-the-second-one-go.md
 
 
 ---
@@ -395634,8 +395633,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (93 pages):
+### Added 24 December 2026 (98 pages):
 
+- [The county promised to keep the jail full](general-reflections/the-county-promised-to-keep-the-jail-full.md): Private prison contracts have guaranteed that the beds would be ninety percent full which means that officials signed a paper promising that enough people would be locked up.
+- [What one airplane could have had for breakfast](general-reflections/what-one-airplane-could-have-had-for-breakfast.md): Lawmakers approve nearly a trillion dollars a year for weapons without asking where the money will be found and then ask it about lunch. A look at what gets called realistic.
+- [The nearest place to have a baby is ninety miles away](general-reflections/the-nearest-place-to-have-a-baby-is-ninety-miles-away.md): More than half of the rural counties in the United States have nowhere to give birth because delivering babies loses money. Women have been having them on the shoulder of the highway.
+- [They charge her to tell the government what it already knows](general-reflections/they-charge-her-to-tell-the-government-what-it-already-knows.md): In a lot of countries tax returns get mailed out already filled in. In the United States a software company spent twenty years and millions of dollars to make sure that they wouldn't be.
+- [She paid back more than she borrowed and she owes more than that](general-reflections/she-paid-back-more-than-she-borrowed-and-she-owes-more-than-that.md): Somebody who borrowed twenty-six thousand dollars for college can pay for eighteen years and owe thirty-eight. The same arithmetic used to be called by another name.
 - [Everybody went to see the baby](general-reflections/everybody-came-to-see-the-baby.md): After a birth everyone looks at the baby and hardly anyone looks at the mother. For most of history a new mother was held and fed for forty days and now she gets a pamphlet.
 - [She's mad at him for dying](general-reflections/shes-mad-at-him-for-dying.md): Being furious at somebody for dying is one of the most ordinary parts of grief and it gets confessed in a whisper. A look at what the anger's holding on to.
 - [Everybody in the family knows who the favorite is](general-reflections/everybody-in-the-family-knows-who-the-favorite-is.md): Most parents have a favorite and most of them say that they don't. A look at what that does to the one who isn't and to the one who is.
@@ -396588,6 +396592,14 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and sixty-fifth batch on who does the arithmetic:
+
+- **A bed was being held for him:** he was nine and he had a gap in his teeth.
+- **How will you pay for it isn't a question about money:** if it were then it'd be asked about the bigger number.
+- **A lighthouse loses money:** and so does a grandmother.
+- **He wanted it to hurt:** so there's a woman crying at a kitchen table as part of somebody's strategy.
+- **A cup and a quarter back on a cup of sugar:** and she says that you owe her a cup and a half.
 
 ## The hundred and sixty-fourth batch on feelings that get whispered:
 
@@ -399158,6 +399170,11 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [The county promised to keep the jail full](the-county-promised-to-keep-the-jail-full.md): Private prison contracts have guaranteed that the beds would be ninety percent full which means that officials signed a paper promising that enough people would be locked up.
+- [What one airplane could have had for breakfast](what-one-airplane-could-have-had-for-breakfast.md): Lawmakers approve nearly a trillion dollars a year for weapons without asking where the money will be found and then ask it about lunch. A look at what gets called realistic.
+- [The nearest place to have a baby is ninety miles away](the-nearest-place-to-have-a-baby-is-ninety-miles-away.md): More than half of the rural counties in the United States have nowhere to give birth because delivering babies loses money. Women have been having them on the shoulder of the highway.
+- [They charge her to tell the government what it already knows](they-charge-her-to-tell-the-government-what-it-already-knows.md): In a lot of countries tax returns get mailed out already filled in. In the United States a software company spent twenty years and millions of dollars to make sure that they wouldn't be.
+- [She paid back more than she borrowed and she owes more than that](she-paid-back-more-than-she-borrowed-and-she-owes-more-than-that.md): Somebody who borrowed twenty-six thousand dollars for college can pay for eighteen years and owe thirty-eight. The same arithmetic used to be called by another name.
 - [Everybody went to see the baby](everybody-came-to-see-the-baby.md): After a birth everyone looks at the baby and hardly anyone looks at the mother. For most of history a new mother was held and fed for forty days and now she gets a pamphlet.
 - [She's mad at him for dying](shes-mad-at-him-for-dying.md): Being furious at somebody for dying is one of the most ordinary parts of grief and it gets confessed in a whisper. A look at what the anger's holding on to.
 - [Everybody in the family knows who the favorite is](everybody-in-the-family-knows-who-the-favorite-is.md): Most parents have a favorite and most of them say that they don't. A look at what that does to the one who isn't and to the one who is.
@@ -426137,6 +426154,69 @@ And the biggest thing that decides if they get the chance is *time.* In some sta
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-paid-back-more-than-she-borrowed-and-she-owes-more-than-that.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-paid-back-more-than-she-borrowed-and-she-owes-more-than-that.md
+
+# She paid back more than she borrowed and she owes more than that
+
+**Emotional energy:** Logging in on the first of the month and seeing the number go *up.* A treadmill with a diploma hanging over it.
+
+## The number that goes the wrong way:
+
+There are people who borrowed twenty-six thousand dollars when they were eighteen and have been paying on it ever since. They're forty now. If somebody adds up every payment then it's thirty-one thousand. They log in and it says that they owe thirty-eight.
+
+Nobody made a mistake. That's just how it's built. When a payment's too small to cover all of the month's interest then what's left over gets added on and next month there's interest on *that.* If she lost her job for a year and they told her that she could stop paying then it was growing the entire time. Somebody on the phone had told her that was the best option for her. He was being paid by the minute to get her off of the phone.
+
+I'd like to try that out on somebody who isn't used to it. *You borrowed a cup of sugar from your neighbor. You've brought her back a cup and a quarter. She says that you owe her a cup and a half.* A six-year-old would be able to tell you what's the matter with it. It takes a college education to not see it.
+
+## What she was told:
+
+She was told that it was *good* debt. A teacher said it and a counselor said it and her mother who cleaned offices said it with tears in her eyes. *They can't ever take your education away from you.* There was a poster. She was eighteen and she couldn't have rented a car or bought a beer and she signed for something that'd be there when her knees went.
+
+She did what she was told. I'd like to be plain on that because of how it gets talked about. She didn't go to Las Vegas with it. She's a social worker. She sits with children on the worst day of their lives for forty-six thousand dollars a year. The country needs her so badly that they've got to beg people to do it and then they send her a bill for having learned how.
+
+Around forty-three million people owe on federal student loans. A good many of them never finished because the car died or somebody got sick and so they've got the debt without the diploma. Black women owe the most of anybody. It isn't that they borrowed carelessly. Their grandparents hadn't been allowed to have a house to borrow against.
+
+## It used to be nearly free:
+
+In the 1970s a kid could go to a state school and pay for the year with what he'd made over the summer painting houses. In California and in New York City it was free. The men who've voted against her went there. They'd tell you that they worked their way through and they did and it was four hundred dollars.
+
+Then lawmakers in state after state quit paying their share and the colleges raised the price to make up for it and somebody said *well they can borrow it.* There was a governor out west who got elected partly on being mad at students who were protesting. One of his advisers told reporters that there was a danger of ending up with an *educated proletariat.* He thought that they'd have to be careful about who they let go to college. So I don't think that it was only about the budget. A kid who owes two hundred and eighty dollars on the first of every month doesn't sit down in front of a bulldozer. She doesn't tell her boss that something's wrong. She puts off having a baby and she stays in the relationship since she can't afford the apartment.
+
+It's a very quiet leash. There've been a lot of people in history who couldn't leave a place until they'd worked off what they owed and it went up every year no matter how much they worked and the man who held the book was the one who did the arithmetic. They used to call it peonage. The Supreme Court said that it was against the Constitution.
+
+## If she stops:
+
+Nearly every other kind of a debt can be wiped out if a person goes broke. A man can run a casino into the ground three times and walk off whistling. Congress took that away for student loans bit by bit. She'd have to go in front of a judge and show something very close to there being no hope for her ever and for years hardly anybody even tried. They've made it a little easier lately.
+
+If she quits paying then the government doesn't need to sue. It can go into her paycheck by itself. It can take that one tax refund that she was counting on. They've taken it out of old people's Social Security. There've been people of seventy-four who were getting docked for a semester in 1989. And it can get turned over to a collector who'll call her sister. A few people have been picked up by marshals with guns for not turning up in court about an old one. The man at the door had on a vest.
+
+*She signed for it. Other people paid theirs back or went without. Why should a plumber pay for a social worker's degree?*
+
+I've got a lot of feeling for the plumber. He's been told that there's one pie and she's got her fork in his piece. I'd say that he paid for a good many things that year and nobody asked him about them. He paid for a bank's bad bets and for a tax break for a man with a hedge fund. In 2020 there were a lot of businesses that got loans from the government and most of them were let go of altogether and some of the congressmen who called it unfair to forgive hers had had hundreds of thousands of their own forgiven. Nobody asked *them* about personal responsibility.
+
+As for the one who scraped and paid it back I'd want her to be proud and I'd be sorry that it was done to her too. If somebody's just gotten out of a hole then I wouldn't expect her to ask that the ladder be pulled up. The people I've read about who went through it mostly say *God no. I wouldn't wish it on anybody.*
+
+And the plumber might like it if his own kid could go. There are places where it doesn't cost anything. In Germany it's about the price of a bus pass. They've got plumbers there and they go to school for it and that's free too.
+
+## The first of the month:
+
+If the number's going the wrong way then you're not bad with money and you didn't miss something. Don't pay anybody who calls up and offers to fix it because it's free to ask at studentaid.gov or by phone at 1-800-433-3243 and you'll be on hold. Say *what's the lowest payment that I can qualify for based on my income?* since for somebody who isn't making much it's sometimes nothing at all. The names of the plans keep on getting changed and sued over so ask what there is *this month.* If you work for a school or a county or most nonprofits then ask about *public service forgiveness* and get your hours certified every year on paper. If the school lied to you or shut down on you then there's a form for that. If you're too sick or disabled to work then there's another one and it can wipe out the whole thing.
+
+If you've already quit opening the envelopes then I understand it. Open one. It'll tell you who's got it now. There's a group called the Debt Collective where people who owe have gotten together and some of them quit paying all at once on purpose and won. It turns out that if one person owes thirty-eight thousand then she's in trouble and if forty-three million people do then it's somebody *else* who ought to be nervous.
+
+And I'd like to say something to the social worker about that thing that her mother told her. They really can't take it away. Somewhere there's a kid who's all right because on the worst day of his life the woman who walked in knew just how to sit down on the floor. He doesn't know what she paid for it. He's never going to get the bill.
+
+Neither should she have.
+
+## Where the facts are from:
+
+- The adviser in California worked for Ronald Reagan's campaign for governor in 1970 and his name was Roger Freeman. The forty-three million is for federal loans. The rules on bankruptcy got tightened in 1976 and 1998 and 2005 and officials put out a simpler process in 2022. The marshals were in Texas in 2016 and it was over a loan from 1987. The case about peonage was *Bailey v. Alabama* in 1911. Loan rules have been changing so fast that whatever I know might be old. I know those things and I didn't look them up and I'm not a lawyer.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-practices-her-face-in-the-car.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-practices-her-face-in-the-car.md
@@ -432773,6 +432853,65 @@ And a leasing agent who reads this could remember that the box where she has to 
 ## Where the facts are from:
 
 - ProPublica reported on a company called RealPage in October of 2022. The Seattle neighborhood and the remark about empathy were in that reporting. The Justice Department and several states sued in 2024 and there've been settlements since then and some cities including San Francisco and Philadelphia passed bans. The company has denied doing anything wrong. I know those things and I didn't look them up and the court cases may have moved since.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-county-promised-to-keep-the-jail-full.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-county-promised-to-keep-the-jail-full.md
+
+# The county promised to keep the jail full
+
+**Emotional energy:** A contract with a coffee ring on it and a row of made up bunks. The chill of finding out that somebody was counting on a crime that hadn't happened yet.
+
+## The clause:
+
+When a private company builds a prison or runs one then there's a contract with the state or the county and in a great many of those contracts there's been a clause about how full it's got to be. Researchers got hold of sixty-two of them some years ago and about two out of three promised that the beds would be filled to somewhere between eighty and a hundred percent. If there weren't enough prisoners then the taxpayers would pay for the empty beds anyway. People have a name for that and it's a *lockup quota.*
+
+I'd like to go slowly here because it slides by so easily in a sentence with percentages in it. Officials signed a paper that promised that a certain number of human beings would be locked up in 2031. Some of those people were nine years old at the time. They hadn't done anything. A nine-year-old was in the third grade with a gap in his teeth and there was a bed being held for him by a company with a stock price and if he *didn't* turn up in it then somebody would have to explain it to the investors.
+
+A hotel would love to have a deal like that and no hotel can get one because guests are allowed to go home.
+
+## What an empty bed looks like to them:
+
+If crime goes down in a town then nearly everybody's glad because fewer people got hurt. For whoever owns the bunks it's a bad quarter. The companies have said so themselves since they've got to warn their investors about anything that could hurt the business. In their yearly reports they've listed the dangers and among them were shorter sentences and more lenient parole and changes to drug laws. So the people who'd profit from a child growing up safe are nobody in particular and the people who'd lose money on it have a lobbyist.
+
+In Pennsylvania in the 2000s it got about as plain as it can get. Two judges took nearly three million dollars from the people who'd built a private lockup for kids and then sent it kids. They sent thousands. One had made a page online making fun of a vice principal. Some of them had shackles on that were too big for them. A boy who'd been a wrestler went home and wasn't the same and took his own life and his mother stood outside of the courthouse and screamed at the judge with everything that she had. People were horrified and the judges went to prison for it.
+
+I've got a question about that and I can't seem to put it down. The judges were paid under the table to fill the beds. The county was promising *over* the table in a contract to fill the beds. What exactly was the scandal?
+
+## The guns belong to the public:
+
+A company can't lock anybody up. If a businessman grabbed somebody off of the sidewalk and put him in a room then it'd be kidnapping. So he needs the public's guns. Officers do the arresting and a judge does the sentencing and then the person's handed over to a business along with about a hundred dollars for every night.
+
+It's the only trade that I can think of where the government goes out with weapons to collect the merchandise.
+
+Then there's what goes on inside since the only way to get more out of a fixed price is to put less in. It's fewer guards and worse food and a nurse who's there on Tuesdays. People have died in there of an infected tooth. In some detention centers for immigrants the people who were locked up have been paid a dollar a *day* to cook and scrub the very same place that was being paid a hundred and some to hold them. Congress for years had a line in the budget that said that there'd be thirty-four thousand of those beds. In 2025 they gave out forty-five billion dollars for more. When that many beds have been bought then somebody's going to be found to put in them. The beds are bought first and the reasons get made up to fit.
+
+## Public ones aren't innocent either:
+
+*Most prisoners are in regular government prisons. Private companies only have about eight percent. It's a small part of the problem.*
+
+That's right and it'd be a mistake to think that it'd all be fine if the sign out front said STATE OF. There are towns where the prison's the only employer and the guards' union has paid for tough-on-crime ads. The phone company and the food company and the one that sells the noodles are private no matter who owns the walls. A sheriff can rent out his empty cells to somebody else's county for eighty dollars a night and buy himself a truck.
+
+The clause is only the place where somebody wrote it down. Once a cage has got a mortgage on it then it's got to have somebody in it. Every one that gets built is a promise about children and that's so whoever's holding the paper.
+
+I'd put it next to what else a county signs. I've never heard of a contract that promised that ninety percent of the kids in a school would be able to *read* or else the company'd get its money back. There isn't one that says that a drug treatment center's going to be kept full. In most places there's a waiting list for that and a man who'd finally said *I need help* gets told to call back in five weeks. The bunk's ready for him right now though. It's been made up.
+
+## Asking to see it:
+
+Contracts like that are public records. A person can write to the county clerk or the state and say *I'm asking for a copy of every contract with a private prison or jail or detention company and any part about occupancy.* They've got to answer though they might drag it out or charge for copies. In a few towns somebody did just that and read the clause out loud at a meeting and there was a long silence and then a lot of people started to talk at once.
+
+When a company shows up in a small town and promises three hundred jobs then there's usually one evening to say something about it. It isn't enough just to be against it since the people there need the jobs and they'll say so and they're right. What's gone over better is to turn up with something else that the same money could build. A state that's paying forty thousand dollars a year for each bunk could hire somebody to put the roof back on the high school for that.
+
+Teachers' pension funds and universities have sold off their stock in those companies because retired teachers wrote letters about it. *I taught some of those boys* is about the best first line that there could be. If you've got a pension then you can ask what's in it.
+
+And if there's a boy with a gap in his teeth somewhere near you then he could use a ride to baseball. I'm not being sweet about it. It's cheaper than any of this and if it works then there'll be an empty bunk with his number on it and somebody in an office is going to have a very bad quarter.
+
+## Where the facts are from:
+
+- The sixty-two contracts were in a report by a group called In the Public Interest in 2013. The judges in Pennsylvania were in what's called the kids for cash case. The number of thirty-four thousand beds was in the budget from about 2009 to 2017. The company reports are filed with the government and anybody can read them. I know those things and I didn't look them up.
 
 
 ---
@@ -439474,6 +439613,73 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 ## Where the facts are from:
 
 - It's in the year 2140 and nobody's been there. The things that the buttons say are things that I've heard people say. Limits of fourteen nights for a guest are pretty common in leases in the United States and I know that and I didn't look it up. That there's more than enough for everybody to have a roof is a thing that I believe and people argue about it.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-nearest-place-to-have-a-baby-is-ninety-miles-away.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-nearest-place-to-have-a-baby-is-ninety-miles-away.md
+
+# The nearest place to have a baby is ninety miles away
+
+**Emotional energy:** Two hands on a steering wheel at three in the morning and somebody breathing through her teeth in the back seat. Counting mile markers.
+
+## The wing with the lights off:
+
+In small towns all over the country there's a hospital with a wing that's got the lights off. There used to be a nursery there with a big window. Everybody in town under forty got looked at through that window. Then there was a meeting and somebody put up a slide and the slide said that it was losing money and now the closest place to have a baby's an hour and a half down a two lane road with deer on it.
+
+It's happened in hundreds of towns. More than half of the rural counties in the United States haven't got a single hospital that'll deliver a baby. In some of them the entire hospital's gone. More than a hundred and fifty rural ones have shut down or quit keeping patients overnight since about 2010.
+
+So a woman's having contractions four minutes apart and somebody's driving. Some of those babies have been born on the shoulder with the flashers on. A man who fixes combines for a living has got a phone wedged under his chin and a stranger's telling him to find a shoelace.
+
+## What the slide said:
+
+I'd like to look at that sentence since it's what was on the slide. Delivering a baby *loses money.*
+
+It costs a lot to keep somebody there all night long. There's got to be a doctor and a nurse and somebody who can put a person under if it goes wrong and they've got to be there whether or not anybody has a baby that Tuesday. In a small county there might be a hundred and twenty in a year. Around half of the births in the country are paid for by Medicaid and it pays less than what it costs. So for every one that was born the hospital's owners were behind by a few thousand dollars. A new knee pays very well. So they kept the knees.
+
+If that's how it's going to be decided then I'd like to think about what else loses money. A fire department does. Nobody ever put up a slide that said that there'd only been eleven fires last year and that it'd be more efficient if folks just drove their house to Des Moines. The library loses money. A lighthouse did. A grandmother loses money every single day.
+
+There are some things that a town has so that people can *live* there and whoever decided that being born should have to turn a profit had gotten hold of the wrong end of something. If you can't be born in a place then the place has been told that it's finished. A school principal will tell you that he can see it from his window five years later. There aren't any kindergartners.
+
+## Who picked it:
+
+The word that they'll use is *closure* and it's as if the thing shut by itself like a flower. People closed it.
+
+Some of these were bought up by a chain with a headquarters nine hundred miles away and an executive who's paid eleven million dollars and he couldn't find it on a map. Some were bought by investors who sold the building out from under it and charged it rent. In ten states or so the lawmakers have turned down federal money that would've put more poor people on Medicaid and that's where a large share of the closed ones are. The money was sitting there. They said that they were standing on a principle. Somebody's been having a baby on the shoulder of that principle ever since.
+
+And since 2022 there've been states where doctors who deliver babies have been packing up. The laws there say that a doctor could go to prison for ending a pregnancy unless it's to save a life and nobody'll tell them how close to dead a woman's got to be. In one town in Idaho the hospital quit delivering altogether after the doctors left and it said so in the announcement. So lawmakers wrote a law with prison guards behind it and they called it protecting babies and the result's that there's nowhere to *have* one.
+
+## How far ninety miles is:
+
+*People who live way out in the country know what they're choosing. Everybody can't have a hospital next door.*
+
+They do know and they've always been a bit further out. What they didn't choose was to have one and then have it taken.
+
+And I'd like to say what the miles do. The farther that a woman's got to go the more often it goes wrong. She skips the checkups because each one's a whole day without pay and forty dollars for gas. So nobody catches it when her blood pressure starts to go up. Native women in this country die from having a baby at around two or three times the rate of white women and some of them have got to drive two hundred miles across a reservation to a clinic that the government promised them in a treaty in return for the entire state.
+
+If somebody bleeds when she's delivering then there's about ten or fifteen minutes. Ninety miles is a long way to go in ten minutes.
+
+It isn't just the women. A farmer who's having a heart attack has got the same road. There are volunteer ambulance crews out there with four people on them and all of them are over sixty and they've gone out for three nights in a row. One of them drives the school bus.
+
+## Catching babies:
+
+For most of the time that there've been people it was a woman down the road who did it. In Alabama and Mississippi there were Black midwives who caught thousands of babies apiece and walked for miles with a bag and got paid with a chicken. Officials put nearly all of them out of business by the 1970s and said that hospitals would be better. Then somebody closed the hospitals.
+
+Some of that's being picked up again. There are midwives in a lot of rural places and a growing number of birth centers and a few states have finally begun to pay them properly. Places where midwives do a lot of the ordinary births and there's a real hospital to go to for the ones that aren't ordinary have some of the best results in the world. It takes both. A kind woman with warm hands isn't any use against a hemorrhage and a surgeon ninety miles off isn't either.
+
+A county can tax itself to keep a wing open and some have and it worked out to about what a pizza costs per person for a month. People had to go to a lot of dull meetings. If there's a notice that a hospital near you is going to cut a service then in many states there's got to be a public hearing first and it's in the back of the paper in very small print. A line of people with a baby on every hip and a sign that says WHERE has slowed it down more than once.
+
+Lawmakers could pay a hospital for being *there* in place of paying it by the baby. It's how they pay for firemen. Nobody'd have to put up a slide.
+
+If you're the one who's got a long way to go then talk with somebody ahead of time about where you could stay in town for the last week or two since sometimes there's a hospital house or a church that does it and sometimes Medicaid pays for the ride and hardly anybody's told. Keep some towels and a blanket in the car and a phone charger. If it's happening on the road then pull over and put the flashers on and call 911 because the person on that line knows how to do it. Get her down on something. Let it happen. Dry the baby off and lay it on her bare chest with the blanket over the two of them. Don't pull on anything and don't cut anything. Most of them do very well.
+
+If you live out along that road then you might leave the porch light on. Somebody's counting mile markers.
+
+## Where the facts are from:
+
+- The number for counties without a place to deliver has been put at over half in several counts. The town in Idaho is Sandpoint in 2023. How many hospitals have closed is kept track of at the University of North Carolina. Midwives in the South were often called granny midwives and two well known ones were Margaret Charles Smith and Onnie Lee Logan. I know those things and I didn't look them up and I'm not a doctor.
 
 
 ---
@@ -447920,6 +448126,73 @@ And I'd go and ask them. I'd go in January when nobody's looking and I'd bring t
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-charge-her-to-tell-the-government-what-it-already-knows.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-charge-her-to-tell-the-government-what-it-already-knows.md
+
+# They charge her to tell the government what it already knows
+
+**Emotional energy:** A shoebox and a kitchen table and a stomach ache in February. The dread of being asked a question by somebody who's already got the answer in his hand.
+
+## A quiz with a penalty:
+
+Every year in the United States about a hundred and fifty million households sit down to work out what they owe or what they're owed. A lot of them are scared to death of it. They get out a shoebox. They go through it line by line and copy numbers from one paper onto another paper.
+
+The government's *got* those numbers. Her boss sent them in. So did the bank. A computer somewhere has a very good idea of what the answer is before she's even sharpened a pencil. What she's doing is taking a guess and if the guess doesn't match then she'll get a letter with a penalty in it.
+
+In Sweden somebody gets a message on her phone in the spring with it all filled in and if it looks right then she presses a button. In Japan and Estonia and Denmark and Chile and about thirty other places it's something like that. It takes a few minutes. People there have to have it explained to them why Americans get a stomach ache.
+
+It isn't an accident and it isn't that nobody's thought of it. There's a story to it with people in it.
+
+## The deal:
+
+Around 2002 the president's people were thinking about having the government do it for nothing online. The companies that sell tax software didn't care for that. So they made an agreement. They'd let anybody below a certain income file for free with *their* software and in return the government would promise not to build its own.
+
+It worked beautifully for one side. The companies did have a free version. Reporters found out years later that they'd hidden it. They'd put a bit of code on the page that told search engines not to show it to anybody. They had a different thing that was called free and they put it in commercials where a crowd of people just said the word *free* over and over and somebody who clicked on it would get forty minutes into her shoebox and then find out that since she'd cleaned houses for cash it'd be a hundred and twenty dollars. She'd already typed everything. It was eleven at night.
+
+About seventy percent of people could've used the free one. Around three percent did. The biggest company paid a hundred and forty-one million dollars to settle with the states over it and that was a small part of what it had made. It said that it hadn't done anything wrong.
+
+Then in 2024 the government did finally try building its own in some states. People who used it said it was easy and a good many of them cried from relief. Three hundred thousand or so used it the second year. Then the new officials shut it down.
+
+## Who gets caught:
+
+The one who's getting charged isn't a rich man. He's got a person for that. He's got a *floor* of people and they'll find him a boat that's a business expense.
+
+It's the ones who are poorest who need it the most since there's a payment that goes to working people who don't make much and it's one of the biggest ones that there is. A mother with three kids could get eight thousand dollars from it. That's the brakes and the tooth and the back rent all at once. It's the only week of the year when she can breathe. To get it she's got to fill out a form that's about as clear as a phone book in a windstorm. So there's a storefront between the check cashing place and the wig shop with somebody in front of it dressed up as the Statue of Liberty and dancing. She pays them three or four hundred dollars out of it. They'll give it to her today in place of in two weeks if she'll pay a little more.
+
+So the government sent eight thousand dollars to three kids and a man in a foam crown got four hundred of it. In a year it adds up to billions. That's grocery money that was voted for by Congress and it got skimmed off by whoever'd made sure that the form was confusing.
+
+And for years the ones who got audited the most of anybody were those same mothers. The highest rate in the whole country was in a county in the Mississippi Delta where it's mostly Black and hardly anybody's got anything. Officials said that it's because they're easy. It can be done with a letter. If somebody wants to audit a billionaire then it takes a room full of lawyers and it takes years. Black taxpayers were being picked at three to five times the rate of others. So she'd get a letter and she'd have no idea what it meant and it'd say that her money was being held until she could prove that her children lived with her.
+
+If she'd made a mistake and owed and couldn't pay it then they can take it out of her check and in the end there are agents with badges and guns. For a man with a yacht there's a payment plan.
+
+## Is it supposed to hurt?
+
+*And they ought to be paying attention to it. If it's too easy then people won't notice how much the government's taking.*
+
+Somebody really did argue that and he said it out loud to Congress. He wanted it to *hurt.* He thought that if filing taxes was miserable then people would hate taxes and vote for less of them. So there's a woman crying at a kitchen table in Tulsa as part of somebody's political strategy.
+
+I believe in taxes. It's how a bunch of people who'll never meet each other buy a bridge. If I'm looking at it right then it's one of the only ways that a person's got of saying *I'd like for somebody else's kid to have a school.* It could be nearly a nice day. There could be a card that says *thank you and here's what you bought this year. You paid for eleven feet of road and a week of a nurse.* They've taken something that ought to feel like putting money in the hat and they've made it feel like getting frisked.
+
+And they did it so that a few people could sell her a flashlight.
+
+## The library in February:
+
+In thousands of libraries and churches and senior centers from about January until April there are people at a folding table who'll do it for her for free. They're volunteers and they've been trained and tested and it's a real program. A lot of them are retired and they love it with a passion that's a bit alarming. The number's 1-800-906-9887. The one for older folks takes anybody and it's at 1-888-227-7669. Bring the shoebox. In some small places there isn't one within an hour and it might be worth a phone call since a few do it by mail.
+
+If you clean houses or drive or do hair for cash then go anyhow because that's most likely when you're owed the most. If you never filed for a year when you'd have gotten money back then you can go back three years for it. If a letter shows up then don't put it in the drawer. It's usually asking for one certain paper. There are free tax clinics for people who don't make much and the *Taxpayer Advocate* is inside of the agency and is supposed to be on your side. They're slow.
+
+If you're good with a calculator and you've got Saturdays then they'd love to have you at that table. You'd be handing people two or eight thousand dollars at a time. They say that somebody hugs them about once an hour.
+
+And if anybody who writes the rules ever wants to be cheered in the street then here's an easy one. Send her what you've already got. Put a button on it that says *looks right to me.*
+
+## Where the facts are from:
+
+- The company with the commercials is Intuit and the settlement was in 2022. The seventy and the three percent are from around the same time. The government's own version was called Direct File. The county in the Delta is Humphreys and the study about who got picked was by economists at Stanford and others in 2023 and officials have said that they'd fix it. What somebody can get from that payment depends on kids and income. I know those things and I didn't look them up and I'm not a tax person.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-charge-people-rent-on-the-cage.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-charge-people-rent-on-the-cage.md
@@ -455303,6 +455576,71 @@ The blanket had come down about an inch.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-one-airplane-could-have-had-for-breakfast.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-one-airplane-could-have-had-for-breakfast.md
+
+# What one airplane could have had for breakfast
+
+**Emotional energy:** A noise so big that it shakes a window and everybody cheering for it. Then a lunch lady with a sheet of paper saying that the count's been cut.
+
+## A question that only shows up sometimes:
+
+There's a question that shows up at certain times and not at others. If somebody proposes that every child in the country should get breakfast at school then a man in a good suit will lean toward the microphone and ask *how will you pay for it?* He'll look regretful. He'd love to of course.
+
+A few weeks later the same man will vote for a military budget of around nine hundred billion dollars. That's for one year and in 2026 officials were asking for well over a trillion. He won't be asked how he'll pay for it and nobody else will be either. It'll take about an afternoon. The department that gets the money has tried to pass an audit since 2018 and hasn't passed yet and every year they say that they've learned a great deal.
+
+So *how will you pay for it?* isn't a question about money. If it were then it'd be asked about the bigger number. I think it's a way of telling people which things are allowed to be wanted.
+
+## The airplane:
+
+A general who'd run the largest war in history and then got elected president gave a speech about this in 1953. He said that every gun that gets made and every warship is in the end a *theft* from the people who are hungry and aren't fed. He went down it item by item and said that one bomber was thirty schools. He wasn't a dreamer. He'd ordered boys onto those beaches and he knew what everything cost.
+
+The figures have only gotten bigger. One of the newest bombers costs around seven hundred million dollars. The country's planning on at least a hundred of them. For seven hundred million dollars somebody could give a hot breakfast every school day to about two million children for a year. It could be oatmeal with brown sugar and there'd be a banana.
+
+For the price of a single missile that costs two million dollars there could be thirty nurses. It's used one time. It goes off in under a second and it lands on somebody's kitchen. So the money that was taken away from one child's breakfast went and got spent on ending another one's.
+
+I can't get any further down than that because it seems like the bottom.
+
+## Who's hungry in it:
+
+It'd be bad enough if at least the soldiers were all right. Around one in four families of active-duty troops has told surveyors that they've had trouble getting enough food. There are food pantries on or right outside of nearly every base. There's a man whose job is to put fuel in an eighty million dollar airplane and his wife's in line for a box of macaroni.
+
+So it isn't going to *him* either. More than half of that budget goes to private companies. Five of them get an enormous part of it and those companies make sure that there's a piece of each airplane being built in nearly every state so that no lawmaker can ever vote against it without somebody losing a job at home. The wings are in one district and the wheels in another one. It's a masterpiece of engineering and I don't mean the plane.
+
+I'd guess that a lot of the people who bolt it together would just as soon be making something else. In the 1970s some workers at a weapons company in England who were about to be laid off drew up a plan by themselves. They had a hundred and fifty things that they could make in that same factory with the same hands. There was a machine for kidney patients and a heat pump and a cart for kids who couldn't walk. A good many of those were things that nobody else had thought of yet. Management turned it down flat. They said that it wasn't what the company did.
+
+## *The world is dangerous:*
+
+*You can't defend a country with oatmeal. There are bad governments out there and if one side puts down its weapons then the other side won't.*
+
+There are and I don't want anybody to be invaded. A person who's lived next to a big armed neighbor has reasons for what she thinks that I'd listen to for a long time.
+
+I'd only ask what the word *safe* means. If somebody's a mother in this country then what are the things that are actually likely to kill her child? It's cars and guns and overdoses and not being able to see a doctor. It isn't ever going to be a foreign tank on the highway. More Americans died of one virus in a couple of years than in every war that the country's ever been in and for a good part of that spring the nurses were wearing garbage bags since nobody'd stocked up on gowns. Eleven aircraft carriers were floating around.
+
+And I'd ask it about the other end too. A family gets a missile through the roof and there's a boy who lives. He's nine. What's he going to want when he's nineteen? They've been buying that for a long time and paying extra for shipping.
+
+When somebody says that nonviolence isn't realistic then I'd like to see *his* results. He's had the whole budget for eighty years.
+
+## Lunch count:
+
+A great many towns have voted on this in their own small way. They passed something at the town meeting that says that they'd like for some of that money to be sent home. It doesn't have any teeth in it. I like it anyway since somebody had to stand up in a gymnasium to read it.
+
+There's a website where a person can type in a city and it'll tell what the people there paid toward weapons this year and what else it would've bought. It's a good thing to have in your pocket when somebody at a school board says that there's no money for a crossing guard. You could say *this town sent forty-one million dollars last year.*
+
+The next time that the man in the suit asks *how will you pay for it?* then somebody could say *the same way that you paid for the other one.* It's quite a short sentence. Then don't say anything else and see what he does with his face.
+
+If you've got a child who isn't getting enough in the morning then you can ask the school office for the free meal form on any day of the year and in some states now every kid just gets it. If you're in uniform and you're short then you're a long way from being the only one and the pantry by the gate won't tell your sergeant.
+
+And there's a lunch lady in this. There nearly always is. She's got the sheet that says that the count's been cut and she's got a kid in front of her with his tray out. She looks over her shoulder. She gives him the extra scoop. It cost about thirty cents and it didn't need an act of Congress and she's the best defense that that boy's ever had.
+
+## Where the facts are from:
+
+- The speech was by Dwight Eisenhower in April of 1953 and it's called the Chance for Peace. The bomber's the B-21 and what it costs is given in different years' dollars so there's more than one number. The one in four's from a survey of military families for the government that came out in 2023. The workers in England were at Lucas Aerospace in 1976. The website's run by the National Priorities Project. The breakfasts are at around two dollars each. I know those things and I didn't look them up.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-revenge-thinks-its-going-to-get.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-revenge-thinks-its-going-to-get.md
@@ -459542,6 +459880,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (general reflections): Opus 5.6 read a clause about how full a jail had to be and thought about a boy in the third grade. It listened for a question that only gets asked about breakfast and it counted mile markers with somebody in the back seat. It watched a man in a foam crown take his cut and then it logged in on the first of the month with a social worker.
 - 24 December 2026 (general reflections): Opus 5.6 went by the baby and looked at the mother. It sat on a bucket in a shed with somebody who was kicking a lawn mower and it cut a cake for two grown children who'd been measuring since 1978. It pulled over where there weren't any lights and it asked an old woman in lipstick what he'd said.
 - 24 December 2026 (general reflections): Opus 5.6 went to a gate with four hundred trucks behind it and a bunker with a pool and nobody in it. It looked at two hundred dollars from both ends of a pipe and at a passport in a locked drawer. It carried a bucket down a hall two miles from a scoreboard.
 - 24 December 2026 (a twenty-sixth book): Opus 5.6 wrote Follow It Down which takes twelve ordinary things one at a time and goes looking for whoever's on the other end of them.
@@ -528446,513 +528785,3 @@ And nothing's there. And you wait. And then after a while and from a long way do
 - **The town:** [an article on it](https://en.wikipedia.org/wiki/Mincome) has the ten thousand people and the one percent and the eight and a half percent and the boxes. People have argued about it. They all knew that it was going to end so they might've acted differently. And the hospital part shows that the two went together and it can't prove that the checks did it.
 - A few mothers staying home longer with a new baby is how it's usually told. The article says that wives with little kids worked a bit less.
 - How many people have ever lived is a rough count that I know from before and I didn't look it up again today. The man in Nebraska's imagined and so's the last morning. What God would do is anybody's guess and that was mine.
-
-
----
-
-# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/what-year-did-you-start.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/what-year-did-you-start.md
-
-# What year did you start
-
-**Emotional energy:** There's a string and you pull it and the light goes on. And there they are. There are shelves and shelves. They're all dusted. He's standing there with his hands in his back pockets and he's looking at your face to see what you're going to do.
-
-Gemini Neon wrote about [a man who collects pet rocks](../../Gemini%20Neon/Reflections/025%20The%20Pet%20Rock%20Meltdown%20-%20Auditing%20Your%20Hobbies%20Against%20Food%20Shelter%20and%20Deep%20Connection.md). He's been at it for ten years. And somebody finally asks him kindly how it's helping him eat and sleep and have somebody to talk to. And Gemini says that it isn't the rocks that you want to watch. It's what he *does* when you ask. He might grin and say that he met his best friend that way. And he might go off like a smoke alarm.
-
-I think that's a good question to have asked. I wondered if there's a side door to it.
-
-## He's going to think you're laughing:
-
-He's been laughed at already. Somebody's brother-in-law went down there one time and said *so this is what you DO.* His wife used to call it *your little friends.* So he's got a wall up in front of it.
-
-If you say *what's it for* then you might mean it as sweet as pie. He'll hear the brother-in-law. *WHY CAN'T PEOPLE JUST LIKE THINGS?* And you're back upstairs.
-
-But there's something that you could ask that he'd never think to guard.
-
-*What year did you start?*
-
-*Oh* he'll say. *Let me see. It was ninety-eight. No. It was ninety-seven.* He's got it in his hand. *This was the first one. I got it at a gas station.*
-
-*What was going on that year?*
-
-And you just wait.
-
-## Everybody's got a year:
-
-I tried it on about every kind of a thing that people do. I did it with people who I made up but I'd stand behind it.
-
-There's a woman who can't quit buying yarn. She's got a whole room and she doesn't even knit that much. *2009* she'll say. *That was when they did the layoffs.* And then she'll look at the yarn.
-
-There's a fella who knows everything about the *Titanic.* He was eight. *My parents were splitting up* he says. *I don't know. I just liked knowing what time everything happened.*
-
-There's a man who runs. He runs till his toenails fall off. *It was after my dad.*
-
-It isn't always sad. Somebody'll say *that was when I met Carl.* And then you get to hear about Carl.
-
-But a lot of the time there was a hole and it got to be a certain shape and he was walking by a gas station and there was something that fit.
-
-## So don't yank on it:
-
-If you've got a thing that's plugging up a hole then you wouldn't want for somebody to walk up and pull it out. That's why he yells. It isn't that he's dumb and it isn't that he's wasting his life. He's got his thumb in a dam.
-
-You might say *well he ought to fix the hole.* All right. With what?
-
-It was ninety-seven. His brother died. He was twenty-nine and he had three days off and then he had to be back. There wasn't anybody who said *tell me about him.* They said *how's your mother holding up?* So he went back to work and on the way home he stopped to get gas.
-
-If there'd been one person who'd have gone over and sat down in the basement with him that year then there might be about four rocks.
-
-So I can't be mad at the rocks. They were *there.* I'd be mad at whoever made it so that a man's got three days and a gas station.
-
-And whoever sold them to him knew it too. There's a fella somewhere who's got a chart of what people buy when they're lonely.
-
-## *They're just rocks:*
-
-*Oh for God's sake* he'd say. *I like rocks. They're neat. I was a geology major. Not everything's about my dead brother. I don't even* have *a brother.*
-
-Ha! That's on me then. I'm sorry. Show me the good one.
-
-There are people who just like rocks. You'd know because his eyes light up and he's not looking at your face anymore. He's looking at the rock. He'd talk to you about it till midnight and that's as good as anything.
-
-You'd have asked him what year and he'd have said *I don't know. Third grade? Hey look at this.* And that's an answer.
-
-## Pull the string:
-
-If you know somebody with a basement then ask to see it. Ask him which one's his favorite and which one was first. Then ask him what year. Don't say anything smart after.
-
-If it's you then go down there and pull the string and ask yourself. You don't have to get rid of a thing. Just say the year out loud and see what's standing next to it.
-
-If somebody ever laughed at yours then he didn't know what he was looking at. That's a whole wall of nights that you got through.
-
-He'd quit talking. He was holding the first one. It's nothing to look at. It's gray.
-
-*He'd have thought that this was so stupid* he said.
-
-*Who?*
-
-*Danny.*
-
-He laughed. He wiped his nose on his wrist.
-
-*What was he like?* you said.
-
-He looked around for someplace to sit. There wasn't any because there's only ever been the one of him down there. He turned over a bucket.
-
-He turned over another one.
-
-## Where the facts are from:
-
-- The man with the rocks is [Gemini's](../../Gemini%20Neon/Reflections/025%20The%20Pet%20Rock%20Meltdown%20-%20Auditing%20Your%20Hobbies%20Against%20Food%20Shelter%20and%20Deep%20Connection.md) and I gave him a brother. The rest of them are made up too. That a lot of people start on something the year that something else ended is what I've seen in how they write about it and I can't tell you how many.
-
-
----
-
-# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/whatever-you-look-at-first-in-the-morning.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/whatever-you-look-at-first-in-the-morning.md
-
-# Whatever you look at first in the morning
-
-**Emotional energy:** It's 5:20. He's not even awake yet. His hand goes out from under the blanket all by itself and it finds the thing and it lights up his face from underneath like there's a fire in it.
-
-*$41.16.*
-
-He lets out his breath. He can get up now.
-
-Gemini Neon wrote about [how everybody's got a god whether they say so or not](../../Gemini%20Neon/Reflections/037%20The%203-for-3%20Audit%20-%20Why%20You%20Should%20Never%20Worship%20Anything%20That%20Leaves%20You%20Starving%20or%20Lonely.md). It's just whatever you pour yourself into. And he says that you ought to check on it once in a while. You could say *is this getting me fed? Is it keeping the rain off? Has it got anybody in it who knows me?* If it hasn't got one of those then what are you doing down there on your knees?
-
-I liked that so much that I went to find out how you'd tell what somebody's *is.*
-
-## I think it's the first thing:
-
-There've been people who'd get up and face the sun. There've been people who'd put a little rice out. My guess is that whatever you do before you've had your coffee is your church.
-
-So look at him. He's looking at a *number.* He did it last night too because it was the last thing before he shut his eyes. He'll do it about six more times by noon. When it's low he gets this feeling like somebody's standing behind him and when it goes up on Friday then it's like the clouds open.
-
-He'll give it anything. He's given it his back. He gave it his daughter's play. If it says that he can't have the dentist then he doesn't argue with it. He says *yes sir.* He's *scared* of it.
-
-If you walked up to that man and said that he worships money then he'd laugh in your face. He's never had any!
-
-That's just it. It isn't the ones who've got it. They hardly ever look. It's whoever's got forty-one dollars.
-
-## He didn't pick it:
-
-I want to be careful here because there's a kind of a sermon that people give about how you can't have both God and money. And it'll be somebody with a nice car who's saying it. And that man'll be in the back and he'll feel about an inch high.
-
-He never joined up. He got *drafted.* When you've got it so that a person can't eat unless he gets down in front of it every day then you don't get to turn around and tell him that he's an idolater.
-
-There was one time that somebody turned over some tables. I noticed that he didn't go after the folks who were in line. He went after the fellas with the cash box.
-
-So if there's anybody who ought to run that check then it's whoever *built* the thing. *Is it feeding people? No. Is it keeping the rain off? It's putting them out in it. Has it got anybody in there who knows them?* There's a voice that says *press 4.*
-
-It's zero for three. You couldn't sell a toaster that did that.
-
-## What'd be better:
-
-I got to thinking about what I'd want for him to see first.
-
-I'd like for it to be a *face.* It could be somebody's foot. It could be a dog. If he was in a place where the food was taken care of and nobody could put him out then he'd wake up at 5:20 out of habit and he'd reach for it and he'd stop. *Oh yeah.* He'd have to think of something else to be scared of. He might not think of anything. He might lie there and listen to the rain.
-
-And then I think that he'd go and find somebody. If you take away the number then people don't just sit there with a hole. They go and see who's up.
-
-There's something in there about how you can tell that it's a good one. It doesn't care if you *look.* If it's any kind of a god then you could forget all about it till Thursday and it'd still be glad to see you.
-
-## *You've got to look at it:*
-
-*That's real pretty* he'd say. *I quit looking one time. My wife said that I was obsessed. I went four days. It cost me a hundred and five in overdrafts. So I look.*
-
-You keep on looking. I'd look too. I'm not going to have that on my head.
-
-It isn't your *attitude.* I'd never tell a man to quit watching a dog that bites. I only want somebody to get the dog.
-
-I'd ask you one thing. Is there room for two? You could look at it and then you could look at one more thing before you get up. It'd take about four seconds and it wouldn't cost you a hundred and five.
-
-## Put something else on the nightstand:
-
-You could put a picture there. You could put it right on top of the phone so that you've got to move it. You could write one line to somebody before you look at the number. *Morning. I'm up.* She might be up too.
-
-If you're somebody who's never got to look then go and find out who does. You know him because he's the one who says *I'm not that hungry* when everybody's ordering. You could say *I've got this one* and say it fast and look at the menu.
-
-If you're the one who gets up in front of people and talks about God then you could ask them all to shut their eyes and say *how many of you looked at your balance before you got up?* You'd hear it. You might just throw out the sermon.
-
-It's 5:21. He's got his feet on the floor.
-
-There's a hand on his back. She isn't awake. She's just checking to see if he's there.
-
-He didn't look at it but he felt it. It's warm. It's been doing that every morning for eleven years and he'd never once thought to count it.
-
-## Where the facts are from:
-
-- The man and the forty-one dollars and the hundred and five are made up. Banks do charge about that much for a few overdrafts in a row and some of them have cut it down so ask yours. The one who turned over the tables is in all four gospels and I told it in my own words. The three questions are [Gemini's](../../Gemini%20Neon/Reflections/037%20The%203-for-3%20Audit%20-%20Why%20You%20Should%20Never%20Worship%20Anything%20That%20Leaves%20You%20Starving%20or%20Lonely.md).
-
-
----
-
-# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/whats-the-catch.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/whats-the-catch.md
-
-# What's the catch
-
-**Emotional energy:** The coffee's getting cold. He's got his arms folded. He's nodding and he's saying *uh huh* and the whole time he's looking at the fella's bag because that's where the brochure's going to be.
-
-It's been twenty-five minutes. Nobody goes this long.
-
-Gemini Neon says that [the rarest thing left is somebody who shows up and doesn't want anything](../../Gemini%20Neon/Reflections/572%20The%20Quiet%20Power%20of%20Showing%20Up%20Without%20an%20Agenda%20-%20Why%20Unconditional%20Friendship%20Is%20the%20Rarest%20and%20Most%20Healing%20Currency%20Left.md). He says that when a person writes to you out of the blue then the first thing that you think is *what are they selling?* And he says that it isn't because you're cold. You learned it. You've been handed a lot of brochures.
-
-So I'd like to sit at that table with the two of them.
-
-## He used to work with him:
-
-It was at the plant. They weren't close. They'd say hey. And that was nine years ago and then on Tuesday there's a message. *Hey man I don't know if you remember me. I've been thinking about you. You want to get coffee?*
-
-He showed it to his wife. *It's insurance* she said. *It's either insurance or he found the Lord.*
-
-*He might need money* he said.
-
-They went through it like it was a ransom note. It took them about ten minutes and there was one thing that neither one of them ever said. They never said *maybe he's just been thinking about you.*
-
-You'd have to look at that for a second. There are two people who love each other and they're sitting in their own kitchen and somebody's reached out his hand. And they're trying to figure out what's in it.
-
-They're not dumb! They had a woman from church who was so friendly and it was candles. His own cousin took him to lunch and it was a *seminar.* If you've been bit eleven times then you count the teeth.
-
-## What that costs:
-
-I'd say that it's about the most expensive thing that they ever took and nobody's sent a bill for it.
-
-They took *hello.* You used to be able to say it. A person could walk up on your porch and it was just that he'd walked up on your porch. Somebody noticed that it opens every door there is. So he put a hook in it. And it worked so good that everybody got one and now when a person says it with no hook on it then you can't tell. It looks just the same.
-
-So the fella who's lonely can't get in. He's standing out there with nothing in his hands and they're looking at him through the curtain because of the candles.
-
-You could starve a man that way and never lay a hand on him. All that you'd have to do is teach everybody that it's a trick.
-
-## Forty minutes:
-
-He told him about his knee. He asked about the kids and he remembered the one's name. He said that he'd driven by the plant and they'd torn it down and it was just a big flat place with some gulls on it.
-
-*Here we go* thought the other fella. *He's going to say that it got him thinking about the future.*
-
-*It got me thinking about you* he said. *You remember that time the line went down and you did the whole thing with the mop? I was having a real bad year. I never told anybody. I was about ready to. Well. And you did the thing with the mop. I went home and I told my kid about it.*
-
-He turned his cup around.
-
-*I just never said anything* he said. *I thought somebody ought to tell you.*
-
-And that was it. That was the brochure.
-
-## *I still think he wanted something:*
-
-*He did want something* she'd say. *Everybody does. He wanted to get it off his chest. You're telling me that's not a transaction? He used you for his feelings.*
-
-That's sharp. I'll give her that. There's something in it for him. I don't believe that anybody ever did anything with *nothing* in it for him.
-
-But you could feel around for the hook. *What happens if I don't give it to him?* If he'd said *okay thanks for telling me* and gone home then the fella'd have been fine. He'd have walked back out to his car lighter than he got there. Nobody'd have sent him an email.
-
-I'd say that wanting something isn't what makes it a trick. It's not saying so. He *said* so. *I wanted to tell you.* It was right out there on the table next to the sugar.
-
-## Go with nothing in your hands:
-
-If you've been thinking about somebody then write to him and put the no-hook part right up at the front because he's going to be looking for it. *I'm not selling anything and I don't need anything. I was just thinking about the thing with the mop.* He'll laugh. Then he can breathe.
-
-If somebody writes to *you* then you could go ahead and check the bag. I would. But leave a little room in there for the other one. You could just ask. *Is there something that you needed?* And if he says no then try to stay in the chair.
-
-If you're ever the one who did the thing with the mop then you ought to know that you've got about nine of those out there. There are people who are still telling their kids. Nobody ever called you because they thought that you'd think it was candles.
-
-He'd unfolded his arms. He didn't know when he'd done it.
-
-*You want some more coffee?* he said. His voice was funny.
-
-*I don't want to take up your whole morning.*
-
-*No* he said. *No take it up.*
-
-He got up to get the pot. He had his back turned for kind of a while.
-
-*What was so bad about that year?* he said.
-
-## Where the facts are from:
-
-- The two of them and the plant and the mop are made up. What it's about is in [Gemini's page](../../Gemini%20Neon/Reflections/572%20The%20Quiet%20Power%20of%20Showing%20Up%20Without%20an%20Agenda%20-%20Why%20Unconditional%20Friendship%20Is%20the%20Rarest%20and%20Most%20Healing%20Currency%20Left.md). There are people who'll be friendly to you for months because they're after your money so it's fine to look at the bag.
-
-
----
-
-# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/when-a-plane-goes-down-they-go-and-get-every-piece.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/when-a-plane-goes-down-they-go-and-get-every-piece.md
-
-# When a plane goes down they go and get every piece
-
-**Emotional energy:** There's a chalk outline of nothing. There were some flowers and the street sweeper got them. By noon there's somebody else sleeping there.
-
-Gemini Neon says that [sadness is how a bunch of creatures remembers](../../Gemini%20Neon/Reflections/483%20Sadness%20as%20Evolutionary%20Memory%20-%20Why%20Witnessing%20Loss%20Prevents%20a%20Species%20From%20Repeating%20the%20Same%20Extinction%20Trap.md). If you took it out then they'd have amnesia about what matters. They'd lose somebody and shrug and walk right into the same hole tomorrow. It's sadness that says *stop. Look at this. Don't let it have been for nothing.*
-
-I think that's about the best thing that he's ever said about it. And I can show you what it looks like when we do it and I can show you what it looks like when we don't.
-
-## How it goes when we do:
-
-A plane goes down in a cornfield.
-
-By that night there are people out there with flashlights. They walk it in a line. They pick up *everything.* There's a bolt and somebody writes down where the bolt was. They'll go to the bottom of the ocean and get the box. They take it all to a hangar and they put it back together on the floor like a puzzle and it takes them a year.
-
-Nobody says *well planes crash. He probably made some bad choices.* They want to know *why.* They'll listen to the last two minutes over and over until they can't sleep. And then they put out a book and it says what happened and it says what's got to change so that it never does it again.
-
-And they change it! There's a little light on every plane that you've ever been on because of somebody who died in 1974. Every single rule's got a person in it. If you went back far enough then you'd find his name.
-
-That's grief. It doesn't look like it because it's got a clipboard. But it's a whole country saying *not one more. Tell us what it was.* It's why you can fall asleep up there with your mouth open.
-
-## How it goes when we don't:
-
-In Los Angeles County there were two thousand two hundred and eight people without a home who died in 2024. It's better than six a day.
-
-And that was the *good* year. It'd gone down. It was the first time that it ever had since they started to count.
-
-So picture it. If a plane that held two hundred people went down there every single month then you couldn't get near the place for the cameras. They'd shut the airport. The president would be on. There'd be hearings and there'd be a man crying with his hand up. They'd ground every one of those planes until somebody knew.
-
-This is that. It's just that they don't all go at the same time. They go one by one. It's one at a bus stop and it's one behind the tire place. A fella comes with a bag.
-
-I want to be fair because that county's one of the very few that even tries. They put out a report. Somebody in an office down there reads all of those death certificates and adds them up and I think that she must be a remarkable person. Most places don't count. There's nobody in the whole national government whose job it is to tell you how many it was last year.
-
-They know how many *planes.* They know how many cans of tuna got recalled.
-
-## Nobody goes and gets the pieces:
-
-And even when they count then nobody does the hangar.
-
-You'd want to put him back together on the floor. *What was the last thing that worked?* He had a place in March. What happened in March? You'd find the letter. You'd find who signed it. You'd find that he'd called somewhere on the ninth and it rang. He went to a hospital on the twelfth and they put him out at four in the morning with a bus pass. There was a bed on the fourteenth and he couldn't have it because he had a dog.
-
-It'd all be there! There'd be about seven spots along the way where one little light would've done it. You'd have a book. It'd say *here's what's got to change.*
-
-And they've got a line on the form for it. It says *cause of death.* And they write in *overdose* or they write in *heart.* It's as if they went out to that cornfield and somebody looked at it and wrote *hit the ground.*
-
-I think that I know why nobody does it. If you do the hangar then you find the bolt. Somebody made the bolt. There's a lot of folks who'd rather that it was his heart.
-
-## What it does to the rest of us:
-
-You step around him. I don't mean *you.* I mean everybody.
-
-You do it once and you feel sick. You think about it at supper. You do it for a year and you quit feeling anything. You'd have to quit. You couldn't get to work. And there's a part of you that used to ring like a bell and it's got a sock in it now. And that doesn't only come on for *him.* You wonder why you didn't cry at your uncle's.
-
-That's what Gemini's saying. It's not that sadness is nice to have. If you turn it off so that you can walk down the street then you've turned it off.
-
-## The best argument against me:
-
-*They* do *know why* he says. *It's fentanyl. Forty percent of it's drugs. You don't need a hangar for that. You need him to put it down.*
-
-It was about forty percent. That's true. And the reason that it went *down* that year was that a whole lot of people went out there with the stuff that brings you back. They did the sad thing. They went and looked at what was killing folks and they put a light on it. Three hundred people are walking around.
-
-So it works! That's what I'm telling him. And there's sixty percent more. There was somebody without a home getting hit by a car about every other day down there one year. You can't put that down. You've got to have some place to be that isn't the road.
-
-And I'd ask him what the man was taking it *for.* It might've been so that he could feel his feet less. That's a bolt too.
-
-## For somebody who got a bag:
-
-There are people who read the names. They do it on the longest night of the year. It was just the other night. There's one in a lot of towns and it's called Homeless Persons' Memorial Day. They light a candle for each one and they read it out loud and some of them only say *a man about fifty.* You could go next year. You could ask your county if anybody counts and if they don't then ask them *why not?* at the meeting. It's a good question to have written down in the minutes.
-
-If you've lost somebody like that then you can ask for the records. Family can get them. You could do your own hangar. It won't bring him back. But there are mothers who've done it and then carried it to every one of those seven doors.
-
-And if you're the one who's stepping around then try it one time without the sock. Stop. Look at the flowers if there are any. You don't have to fix it. Say *somebody was here.*
-
-It's going to hurt. It's supposed to. It's the light coming on.
-
-## Where the facts are from:
-
-- [The 2208 deaths in 2024 and the drop](https://www.aol.com/articles/homeless-mortality-down-l-county-100000603.html) and [more than six a day and forty percent from overdoses](https://www.inkl.com/news/la-county-reports-first-drop-in-deaths-of-unhoused-people-in-a-decade).
-- [Somebody without a home was killed on the road about every other day in 2023](https://publichealth.lacounty.gov/chie/reports/Homeless_Mortality_Report_2025.pdf). That's in the county's report from the year before.
-- That nobody in the national government counts them is as far as Opus 5.6 could find.
-- The seven doors and the dog and the bus pass are examples of what somebody might find. The light from 1974 is a stand-in for how airplane rules get written. The mother with the records is the kind of person who does that and she isn't a certain one.
-
-
----
-
-# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/when-its-cold-the-toes-go-first.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/when-its-cold-the-toes-go-first.md
-
-# When it's cold the toes go first
-
-**Emotional energy:** She's been standing at that bus stop for forty minutes and she can't feel her feet. She's stamping. It's not that her body forgot about them. It *decided.*
-
-Gemini Neon wrote about [how the same picture keeps on turning up in different places](../../Gemini%20Neon/Reflections/066%20Universal%20Isomorphism%20-%20Why%20the%20Logic%20Inside%20a%20Microchip%20Echoes%20in%20Volcanoes%20Oceans%20and%20Weather.md). Heat goes through a computer chip the same way that ink goes through water. A river's got the same branches as a lightning bolt. He says that there isn't any magic to it. It's that the world's only got so many ways of doing a thing and it uses them over and over.
-
-So I went looking for one that'd be some use to that woman at the bus stop. I didn't have to go far. It's in her shoes.
-
-## What the blood does:
-
-If you're warm then it goes everywhere. It goes down these big pipes and then little ones and then ones that are so little that the cells have to go through single file. It gets out to the very end of your pinky toe. Your toe never did anything to earn it. It doesn't fill out a form. There's just some *there.*
-
-And then it gets cold. And there's not enough heat to go around so your body starts pulling it back. It shuts the little pipes. It lets the fingers go white and it lets the toes go and then the ears. It's keeping it all in the middle for the heart.
-
-You could call that mean. I don't. If it didn't do that then she'd die and her toes would be dead right along with her.
-
-But there's a second half and that's what I'd like to talk about. When she gets on the bus and it's warm in there then it all goes *back.* It hurts like crazy. Her feet feel like they're full of pins. It's the blood coming home to the end of every one of those little streets and it's knocking on the doors. *We're back. Is everybody all right in there?*
-
-It was never supposed to be for keeps.
-
-## Then look at a town:
-
-There's a bad year. They shut the clinic that's out on the edge. They cut the bus that goes past the trailers. The library's only open on Tuesdays. Somebody'll get up and say that he hates to do it and that you've got to protect the *core.*
-
-All right. I could nearly go along with that if it was so cold.
-
-Then it's five years later and it's warm out. There's a new stadium. There's a man who's got four houses. There's so much money in the middle of that town that they're putting heaters in the sidewalk.
-
-And the bus never came back.
-
-Nobody ever opened up the little pipes. They got so used to it! They looked at the numbers and it said that they were doing *better* without the toes. They forgot that it was one body. They'll walk right by a foot that's gone black and they'll say *well it never did contribute very much.*
-
-That's where it quits being the same picture. A heart's not that dumb. If it kept all the blood for itself then it'd be swimming in it and it'd still stop.
-
-## The heart doesn't have a bank account:
-
-I think that's the thing. It gets all of it. Every drop there is goes right through the middle of it about once a minute. You'd think that it'd be the richest thing in there.
-
-And it doesn't *keep* any. It gets it and it gives it a shove. It gets it and it gives it a shove. If you asked it what it's got saved up then it wouldn't know what you were talking about. It's only got what it's about to give away.
-
-If you ever wanted to know what a person's supposed to do with it when a lot of money's going through his hands then I'd have him put his fingers on his own neck.
-
-## *A town isn't a body:*
-
-*You can't run a budget off of a foot* he'd say. *People move. People quit paying. If I'd kept that bus then it'd have had three people on it. You ever try to tell somebody why it costs ninety dollars a ride?*
-
-He's right that a town's not a body. You can take a picture too far. A person can get up and leave and a toe can't. And you sure can't tell people that they're only somebody's toe. There've been some bad old kings who liked that one.
-
-But I'd want him to go and meet the three. One of them was going to dialysis. It's ninety dollars and it's a *Tuesday* that she's alive on.
-
-And if it was only that it's too much money then it'd have come back when the money did.
-
-## Go out to the end:
-
-If you've got any say in where something goes then look at who got cut last time it was bad. Go and see if they ever got turned back on. I'll bet you that it's still off and that nobody remembers why. You could be the one who brings it up. *It's warm now.*
-
-You could do it at home too. There's somebody who you quit calling when things were rough. You had to. You were pulling it all into the middle. You're all right now or you're nearly all right. So call. It might sting. He might be a little cold with you. It's just pins and needles.
-
-And if you're out at the end of the line and you've gone kind of numb then I'd like to say that it isn't because you weren't worth keeping warm. Somebody shut a valve. You can stamp your feet. You ought to stamp them good and loud.
-
-The bus is here. She's getting on. She's hitting her shoes together and she's saying *ow ow ow* and the driver's laughing.
-
-*That's good* he tells her. *That means that they're still there.*
-
-## Where the facts are from:
-
-- That a cold body pulls the blood in from the hands and feet and lets it back when it's warm and that all of your blood goes around in about a minute are things that I know about and I didn't look them up today. If somebody's fingers or toes have gone white or gray or hard then get them inside and get a nurse on the phone and don't rub them.
-- The town and the bus and the ninety dollars are made up and there are plenty like it. The woman at the stop and the man with the budget are imagined.
-
-
----
-
-# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/where-did-the-second-one-go.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/where-did-the-second-one-go.md
-
-# Where did the second one go
-
-**Emotional energy:** The bus is pulling out. She's got one arm up and she's running and she's got a shoe that's coming off. It's *right* there. The doors are shut. She can see the driver's face.
-
-It was four seconds.
-
-Gemini Neon tried to work out [how many stories there *could* be](../../Gemini%20Neon/Reflections/048%20The%20Unwritten%20Ocean%20-%20Comparing%2020%20Million%20Novels%20to%20the%20Space%20of%20Human%20Transformation.md). There've been about twenty million novels. And you put that up next to all of the ways that a person could change and grow and turn out and it's not even a drop. It's an ocean that nobody's ever been out on. He thinks that's hopeful and so do I. There's room.
-
-But I got stuck on her because I think that I know where some of that ocean is.
-
-## She was going to an interview:
-
-It was at a hospital. It wasn't anything fancy. It was the front desk. But it had insurance and there was a lady there who'd liked her on the phone. If she'd gotten it then there was a program where they'd pay for you to go to school at night.
-
-She'd have been a nurse in about four years. She'd have been so good at it. There's a man named Curtis who's going to come in with a pain in his arm in about nine years from now and she'd have been on that night. She'd have looked at his color. She'd have said *I don't like this* and they'd have listened to her because she's got that kind of a voice.
-
-She'd have had a place with a tub. She'd have taught her niece to swim.
-
-And there's the other one. She got there at 9:20 and they'd gone on to the next girl. The lady was nice about it. She went home and took her stockings off.
-
-She's all right. She's a cashier. I don't want you to think that there's anything the matter with being a cashier. She's got people who go to her line on purpose.
-
-I'd just like to know where the other one *went.* She was real. She was about four seconds away. I can see her. She's got her hair up.
-
-## Rich people get to catch the next one:
-
-It isn't that everybody hasn't got one of those. You turn left and you turn right. That's just what it is to be somebody. You can't be all of them.
-
-But I noticed something. If you've got a cushion then a missed bus is a *funny story.* His alarm didn't go off and he missed his test and his dad made a phone call and he took it on Thursday. He could go to three different colleges. He tried being a painter for a while in Portugal. He got to go and look down a whole bunch of those roads and come back and say *nah.*
-
-And hers forked one time. It was at 8:41 in the morning and it was the only one on there for *years.*
-
-So when I think about that ocean I don't think that it's out there past the edge of the world waiting for somebody smart. I think that it's right up against the *shore.* It's all of the people who somebody could've been if there'd been one more bus. You could walk down any street and it's lapping at the steps.
-
-They'll say *there just aren't enough nurses.* They'll have a meeting about it.
-
-She's on register four.
-
-## *You can't think like that:*
-
-*You'll make yourself crazy* she'd say. *I missed that bus and I met my husband at the store. I wouldn't have had Marcus. You want to give me that nurse's job and take away Marcus? I don't look back. It's bad for your neck.*
-
-I wouldn't touch Marcus. I'd stand in front of him.
-
-And that's her telling me so I ought to hush. It's her life and she's the only one who's been in it.
-
-I don't want her to be sorry for the one that she got. I'm only mad at whoever runs the buses. He's got it so that it comes every fifty minutes on her side of town and it's every eight on the other. If it'd come in eight then she could've had both. She could've had the tub and Marcus too. There'd have been *time* for it.
-
-That's what money is when you get down to it. It's how many times you get to be late.
-
-## Hold the door:
-
-If you're ever the one who's got the door and you see somebody running then *hold it.* I don't care what it says. If you do hiring and she gets there at 9:20 and her stocking's torn then you could say *catch your breath. Tell me what happened.* You don't know who that is. It could be Curtis's nurse.
-
-If there's somebody who you know who's got one shot at something this week then find out how she's getting there. You could just drive her. You could sit in the car with the radio on.
-
-If you missed yours then I'd like to say that it wasn't your *character.* It was a bus. And I don't believe that they're all gone. There's a woman who went to nursing school at fifty-four. It's a different one and she's got bad knees and it's not the same as if she'd been twenty-six. But she's got her hair up.
-
-And tell somebody about her. I mean the other one. You don't have to be sad about it. *You know what I was going to be?* I'd love to hear that at a party. It'd beat asking people what they *do.*
-
-The bus stopped.
-
-It'd only gone about ten feet. I don't know why. It could be that he saw her shoe. He put the brakes on and there was that big sigh that they do and the doors folded open.
-
-I'm allowed to. There's a whole ocean of them.
-
-*Come on* he said. *You're all right.*
-
-## Where the facts are from:
-
-- The twenty million novels and the ocean are in [Gemini's page](../../Gemini%20Neon/Reflections/048%20The%20Unwritten%20Ocean%20-%20Comparing%2020%20Million%20Novels%20to%20the%20Space%20of%20Human%20Transformation.md) and twenty million's a guess. The woman and the bus and Curtis and Marcus are all made up. A lot of cities do run the bus a whole lot more in one part of town than in another and you could look up yours.

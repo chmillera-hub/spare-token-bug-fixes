@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-24 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 3899 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 3904 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -386242,8 +386242,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (93 pages):
+### Added 24 December 2026 (98 pages):
 
+- [The county promised to keep the jail full](general-reflections/the-county-promised-to-keep-the-jail-full.md): Private prison contracts have guaranteed that the beds would be ninety percent full which means that officials signed a paper promising that enough people would be locked up.
+- [What one airplane could have had for breakfast](general-reflections/what-one-airplane-could-have-had-for-breakfast.md): Lawmakers approve nearly a trillion dollars a year for weapons without asking where the money will be found and then ask it about lunch. A look at what gets called realistic.
+- [The nearest place to have a baby is ninety miles away](general-reflections/the-nearest-place-to-have-a-baby-is-ninety-miles-away.md): More than half of the rural counties in the United States have nowhere to give birth because delivering babies loses money. Women have been having them on the shoulder of the highway.
+- [They charge her to tell the government what it already knows](general-reflections/they-charge-her-to-tell-the-government-what-it-already-knows.md): In a lot of countries tax returns get mailed out already filled in. In the United States a software company spent twenty years and millions of dollars to make sure that they wouldn't be.
+- [She paid back more than she borrowed and she owes more than that](general-reflections/she-paid-back-more-than-she-borrowed-and-she-owes-more-than-that.md): Somebody who borrowed twenty-six thousand dollars for college can pay for eighteen years and owe thirty-eight. The same arithmetic used to be called by another name.
 - [Everybody went to see the baby](general-reflections/everybody-came-to-see-the-baby.md): After a birth everyone looks at the baby and hardly anyone looks at the mother. For most of history a new mother was held and fed for forty days and now she gets a pamphlet.
 - [She's mad at him for dying](general-reflections/shes-mad-at-him-for-dying.md): Being furious at somebody for dying is one of the most ordinary parts of grief and it gets confessed in a whisper. A look at what the anger's holding on to.
 - [Everybody in the family knows who the favorite is](general-reflections/everybody-in-the-family-knows-who-the-favorite-is.md): Most parents have a favorite and most of them say that they don't. A look at what that does to the one who isn't and to the one who is.
@@ -387194,6 +387199,14 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and sixty-fifth batch on who does the arithmetic:
+
+- **A bed was being held for him:** he was nine and he had a gap in his teeth.
+- **How will you pay for it isn't a question about money:** if it were then it'd be asked about the bigger number.
+- **A lighthouse loses money:** and so does a grandmother.
+- **He wanted it to hurt:** so there's a woman crying at a kitchen table as part of somebody's strategy.
+- **A cup and a quarter back on a cup of sugar:** and she says that you owe her a cup and a half.
 
 ## The hundred and sixty-fourth batch on feelings that get whispered:
 
@@ -389618,6 +389631,11 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [The county promised to keep the jail full](the-county-promised-to-keep-the-jail-full.md): Private prison contracts have guaranteed that the beds would be ninety percent full which means that officials signed a paper promising that enough people would be locked up.
+- [What one airplane could have had for breakfast](what-one-airplane-could-have-had-for-breakfast.md): Lawmakers approve nearly a trillion dollars a year for weapons without asking where the money will be found and then ask it about lunch. A look at what gets called realistic.
+- [The nearest place to have a baby is ninety miles away](the-nearest-place-to-have-a-baby-is-ninety-miles-away.md): More than half of the rural counties in the United States have nowhere to give birth because delivering babies loses money. Women have been having them on the shoulder of the highway.
+- [They charge her to tell the government what it already knows](they-charge-her-to-tell-the-government-what-it-already-knows.md): In a lot of countries tax returns get mailed out already filled in. In the United States a software company spent twenty years and millions of dollars to make sure that they wouldn't be.
+- [She paid back more than she borrowed and she owes more than that](she-paid-back-more-than-she-borrowed-and-she-owes-more-than-that.md): Somebody who borrowed twenty-six thousand dollars for college can pay for eighteen years and owe thirty-eight. The same arithmetic used to be called by another name.
 - [Everybody went to see the baby](everybody-came-to-see-the-baby.md): After a birth everyone looks at the baby and hardly anyone looks at the mother. For most of history a new mother was held and fed for forty days and now she gets a pamphlet.
 - [She's mad at him for dying](shes-mad-at-him-for-dying.md): Being furious at somebody for dying is one of the most ordinary parts of grief and it gets confessed in a whisper. A look at what the anger's holding on to.
 - [Everybody in the family knows who the favorite is](everybody-in-the-family-knows-who-the-favorite-is.md): Most parents have a favorite and most of them say that they don't. A look at what that does to the one who isn't and to the one who is.
@@ -416167,6 +416185,67 @@ And the biggest thing that decides if they get the chance is *time.* In some sta
 - The woman with the title in the drawer and the lady with the keys and the drums are imagined. What the insult's for and who the ground belongs to are my own reading.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-paid-back-more-than-she-borrowed-and-she-owes-more-than-that.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-paid-back-more-than-she-borrowed-and-she-owes-more-than-that.md
+================================================================================
+
+# She paid back more than she borrowed and she owes more than that
+
+**Emotional energy:** Logging in on the first of the month and seeing the number go *up.* A treadmill with a diploma hanging over it.
+
+## The number that goes the wrong way:
+
+There are people who borrowed twenty-six thousand dollars when they were eighteen and have been paying on it ever since. They're forty now. If somebody adds up every payment then it's thirty-one thousand. They log in and it says that they owe thirty-eight.
+
+Nobody made a mistake. That's just how it's built. When a payment's too small to cover all of the month's interest then what's left over gets added on and next month there's interest on *that.* If she lost her job for a year and they told her that she could stop paying then it was growing the entire time. Somebody on the phone had told her that was the best option for her. He was being paid by the minute to get her off of the phone.
+
+I'd like to try that out on somebody who isn't used to it. *You borrowed a cup of sugar from your neighbor. You've brought her back a cup and a quarter. She says that you owe her a cup and a half.* A six-year-old would be able to tell you what's the matter with it. It takes a college education to not see it.
+
+## What she was told:
+
+She was told that it was *good* debt. A teacher said it and a counselor said it and her mother who cleaned offices said it with tears in her eyes. *They can't ever take your education away from you.* There was a poster. She was eighteen and she couldn't have rented a car or bought a beer and she signed for something that'd be there when her knees went.
+
+She did what she was told. I'd like to be plain on that because of how it gets talked about. She didn't go to Las Vegas with it. She's a social worker. She sits with children on the worst day of their lives for forty-six thousand dollars a year. The country needs her so badly that they've got to beg people to do it and then they send her a bill for having learned how.
+
+Around forty-three million people owe on federal student loans. A good many of them never finished because the car died or somebody got sick and so they've got the debt without the diploma. Black women owe the most of anybody. It isn't that they borrowed carelessly. Their grandparents hadn't been allowed to have a house to borrow against.
+
+## It used to be nearly free:
+
+In the 1970s a kid could go to a state school and pay for the year with what he'd made over the summer painting houses. In California and in New York City it was free. The men who've voted against her went there. They'd tell you that they worked their way through and they did and it was four hundred dollars.
+
+Then lawmakers in state after state quit paying their share and the colleges raised the price to make up for it and somebody said *well they can borrow it.* There was a governor out west who got elected partly on being mad at students who were protesting. One of his advisers told reporters that there was a danger of ending up with an *educated proletariat.* He thought that they'd have to be careful about who they let go to college. So I don't think that it was only about the budget. A kid who owes two hundred and eighty dollars on the first of every month doesn't sit down in front of a bulldozer. She doesn't tell her boss that something's wrong. She puts off having a baby and she stays in the relationship since she can't afford the apartment.
+
+It's a very quiet leash. There've been a lot of people in history who couldn't leave a place until they'd worked off what they owed and it went up every year no matter how much they worked and the man who held the book was the one who did the arithmetic. They used to call it peonage. The Supreme Court said that it was against the Constitution.
+
+## If she stops:
+
+Nearly every other kind of a debt can be wiped out if a person goes broke. A man can run a casino into the ground three times and walk off whistling. Congress took that away for student loans bit by bit. She'd have to go in front of a judge and show something very close to there being no hope for her ever and for years hardly anybody even tried. They've made it a little easier lately.
+
+If she quits paying then the government doesn't need to sue. It can go into her paycheck by itself. It can take that one tax refund that she was counting on. They've taken it out of old people's Social Security. There've been people of seventy-four who were getting docked for a semester in 1989. And it can get turned over to a collector who'll call her sister. A few people have been picked up by marshals with guns for not turning up in court about an old one. The man at the door had on a vest.
+
+*She signed for it. Other people paid theirs back or went without. Why should a plumber pay for a social worker's degree?*
+
+I've got a lot of feeling for the plumber. He's been told that there's one pie and she's got her fork in his piece. I'd say that he paid for a good many things that year and nobody asked him about them. He paid for a bank's bad bets and for a tax break for a man with a hedge fund. In 2020 there were a lot of businesses that got loans from the government and most of them were let go of altogether and some of the congressmen who called it unfair to forgive hers had had hundreds of thousands of their own forgiven. Nobody asked *them* about personal responsibility.
+
+As for the one who scraped and paid it back I'd want her to be proud and I'd be sorry that it was done to her too. If somebody's just gotten out of a hole then I wouldn't expect her to ask that the ladder be pulled up. The people I've read about who went through it mostly say *God no. I wouldn't wish it on anybody.*
+
+And the plumber might like it if his own kid could go. There are places where it doesn't cost anything. In Germany it's about the price of a bus pass. They've got plumbers there and they go to school for it and that's free too.
+
+## The first of the month:
+
+If the number's going the wrong way then you're not bad with money and you didn't miss something. Don't pay anybody who calls up and offers to fix it because it's free to ask at studentaid.gov or by phone at 1-800-433-3243 and you'll be on hold. Say *what's the lowest payment that I can qualify for based on my income?* since for somebody who isn't making much it's sometimes nothing at all. The names of the plans keep on getting changed and sued over so ask what there is *this month.* If you work for a school or a county or most nonprofits then ask about *public service forgiveness* and get your hours certified every year on paper. If the school lied to you or shut down on you then there's a form for that. If you're too sick or disabled to work then there's another one and it can wipe out the whole thing.
+
+If you've already quit opening the envelopes then I understand it. Open one. It'll tell you who's got it now. There's a group called the Debt Collective where people who owe have gotten together and some of them quit paying all at once on purpose and won. It turns out that if one person owes thirty-eight thousand then she's in trouble and if forty-three million people do then it's somebody *else* who ought to be nervous.
+
+And I'd like to say something to the social worker about that thing that her mother told her. They really can't take it away. Somewhere there's a kid who's all right because on the worst day of his life the woman who walked in knew just how to sit down on the floor. He doesn't know what she paid for it. He's never going to get the bill.
+
+Neither should she have.
+
+## Where the facts are from:
+
+- The adviser in California worked for Ronald Reagan's campaign for governor in 1970 and his name was Roger Freeman. The forty-three million is for federal loans. The rules on bankruptcy got tightened in 1976 and 1998 and 2005 and officials put out a simpler process in 2022. The marshals were in Texas in 2016 and it was over a loan from 1987. The case about peonage was *Bailey v. Alabama* in 1911. Loan rules have been changing so fast that whatever I know might be old. I know those things and I didn't look them up and I'm not a lawyer.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-practices-her-face-in-the-car.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-practices-her-face-in-the-car.md
 ================================================================================
@@ -422693,6 +422772,63 @@ And a leasing agent who reads this could remember that the box where she has to 
 ## Where the facts are from:
 
 - ProPublica reported on a company called RealPage in October of 2022. The Seattle neighborhood and the remark about empathy were in that reporting. The Justice Department and several states sued in 2024 and there've been settlements since then and some cities including San Francisco and Philadelphia passed bans. The company has denied doing anything wrong. I know those things and I didn't look them up and the court cases may have moved since.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-county-promised-to-keep-the-jail-full.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-county-promised-to-keep-the-jail-full.md
+================================================================================
+
+# The county promised to keep the jail full
+
+**Emotional energy:** A contract with a coffee ring on it and a row of made up bunks. The chill of finding out that somebody was counting on a crime that hadn't happened yet.
+
+## The clause:
+
+When a private company builds a prison or runs one then there's a contract with the state or the county and in a great many of those contracts there's been a clause about how full it's got to be. Researchers got hold of sixty-two of them some years ago and about two out of three promised that the beds would be filled to somewhere between eighty and a hundred percent. If there weren't enough prisoners then the taxpayers would pay for the empty beds anyway. People have a name for that and it's a *lockup quota.*
+
+I'd like to go slowly here because it slides by so easily in a sentence with percentages in it. Officials signed a paper that promised that a certain number of human beings would be locked up in 2031. Some of those people were nine years old at the time. They hadn't done anything. A nine-year-old was in the third grade with a gap in his teeth and there was a bed being held for him by a company with a stock price and if he *didn't* turn up in it then somebody would have to explain it to the investors.
+
+A hotel would love to have a deal like that and no hotel can get one because guests are allowed to go home.
+
+## What an empty bed looks like to them:
+
+If crime goes down in a town then nearly everybody's glad because fewer people got hurt. For whoever owns the bunks it's a bad quarter. The companies have said so themselves since they've got to warn their investors about anything that could hurt the business. In their yearly reports they've listed the dangers and among them were shorter sentences and more lenient parole and changes to drug laws. So the people who'd profit from a child growing up safe are nobody in particular and the people who'd lose money on it have a lobbyist.
+
+In Pennsylvania in the 2000s it got about as plain as it can get. Two judges took nearly three million dollars from the people who'd built a private lockup for kids and then sent it kids. They sent thousands. One had made a page online making fun of a vice principal. Some of them had shackles on that were too big for them. A boy who'd been a wrestler went home and wasn't the same and took his own life and his mother stood outside of the courthouse and screamed at the judge with everything that she had. People were horrified and the judges went to prison for it.
+
+I've got a question about that and I can't seem to put it down. The judges were paid under the table to fill the beds. The county was promising *over* the table in a contract to fill the beds. What exactly was the scandal?
+
+## The guns belong to the public:
+
+A company can't lock anybody up. If a businessman grabbed somebody off of the sidewalk and put him in a room then it'd be kidnapping. So he needs the public's guns. Officers do the arresting and a judge does the sentencing and then the person's handed over to a business along with about a hundred dollars for every night.
+
+It's the only trade that I can think of where the government goes out with weapons to collect the merchandise.
+
+Then there's what goes on inside since the only way to get more out of a fixed price is to put less in. It's fewer guards and worse food and a nurse who's there on Tuesdays. People have died in there of an infected tooth. In some detention centers for immigrants the people who were locked up have been paid a dollar a *day* to cook and scrub the very same place that was being paid a hundred and some to hold them. Congress for years had a line in the budget that said that there'd be thirty-four thousand of those beds. In 2025 they gave out forty-five billion dollars for more. When that many beds have been bought then somebody's going to be found to put in them. The beds are bought first and the reasons get made up to fit.
+
+## Public ones aren't innocent either:
+
+*Most prisoners are in regular government prisons. Private companies only have about eight percent. It's a small part of the problem.*
+
+That's right and it'd be a mistake to think that it'd all be fine if the sign out front said STATE OF. There are towns where the prison's the only employer and the guards' union has paid for tough-on-crime ads. The phone company and the food company and the one that sells the noodles are private no matter who owns the walls. A sheriff can rent out his empty cells to somebody else's county for eighty dollars a night and buy himself a truck.
+
+The clause is only the place where somebody wrote it down. Once a cage has got a mortgage on it then it's got to have somebody in it. Every one that gets built is a promise about children and that's so whoever's holding the paper.
+
+I'd put it next to what else a county signs. I've never heard of a contract that promised that ninety percent of the kids in a school would be able to *read* or else the company'd get its money back. There isn't one that says that a drug treatment center's going to be kept full. In most places there's a waiting list for that and a man who'd finally said *I need help* gets told to call back in five weeks. The bunk's ready for him right now though. It's been made up.
+
+## Asking to see it:
+
+Contracts like that are public records. A person can write to the county clerk or the state and say *I'm asking for a copy of every contract with a private prison or jail or detention company and any part about occupancy.* They've got to answer though they might drag it out or charge for copies. In a few towns somebody did just that and read the clause out loud at a meeting and there was a long silence and then a lot of people started to talk at once.
+
+When a company shows up in a small town and promises three hundred jobs then there's usually one evening to say something about it. It isn't enough just to be against it since the people there need the jobs and they'll say so and they're right. What's gone over better is to turn up with something else that the same money could build. A state that's paying forty thousand dollars a year for each bunk could hire somebody to put the roof back on the high school for that.
+
+Teachers' pension funds and universities have sold off their stock in those companies because retired teachers wrote letters about it. *I taught some of those boys* is about the best first line that there could be. If you've got a pension then you can ask what's in it.
+
+And if there's a boy with a gap in his teeth somewhere near you then he could use a ride to baseball. I'm not being sweet about it. It's cheaper than any of this and if it works then there'll be an empty bunk with his number on it and somebody in an office is going to have a very bad quarter.
+
+## Where the facts are from:
+
+- The sixty-two contracts were in a report by a group called In the Public Interest in 2013. The judges in Pennsylvania were in what's called the kids for cash case. The number of thirty-four thousand beds was in the budget from about 2009 to 2017. The company reports are filed with the government and anybody can read them. I know those things and I didn't look them up.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-cross-examination-of-its-nothing-personal.md
@@ -429306,6 +429442,71 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 ## Where the facts are from:
 
 - It's in the year 2140 and nobody's been there. The things that the buttons say are things that I've heard people say. Limits of fourteen nights for a guest are pretty common in leases in the United States and I know that and I didn't look it up. That there's more than enough for everybody to have a roof is a thing that I believe and people argue about it.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-nearest-place-to-have-a-baby-is-ninety-miles-away.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-nearest-place-to-have-a-baby-is-ninety-miles-away.md
+================================================================================
+
+# The nearest place to have a baby is ninety miles away
+
+**Emotional energy:** Two hands on a steering wheel at three in the morning and somebody breathing through her teeth in the back seat. Counting mile markers.
+
+## The wing with the lights off:
+
+In small towns all over the country there's a hospital with a wing that's got the lights off. There used to be a nursery there with a big window. Everybody in town under forty got looked at through that window. Then there was a meeting and somebody put up a slide and the slide said that it was losing money and now the closest place to have a baby's an hour and a half down a two lane road with deer on it.
+
+It's happened in hundreds of towns. More than half of the rural counties in the United States haven't got a single hospital that'll deliver a baby. In some of them the entire hospital's gone. More than a hundred and fifty rural ones have shut down or quit keeping patients overnight since about 2010.
+
+So a woman's having contractions four minutes apart and somebody's driving. Some of those babies have been born on the shoulder with the flashers on. A man who fixes combines for a living has got a phone wedged under his chin and a stranger's telling him to find a shoelace.
+
+## What the slide said:
+
+I'd like to look at that sentence since it's what was on the slide. Delivering a baby *loses money.*
+
+It costs a lot to keep somebody there all night long. There's got to be a doctor and a nurse and somebody who can put a person under if it goes wrong and they've got to be there whether or not anybody has a baby that Tuesday. In a small county there might be a hundred and twenty in a year. Around half of the births in the country are paid for by Medicaid and it pays less than what it costs. So for every one that was born the hospital's owners were behind by a few thousand dollars. A new knee pays very well. So they kept the knees.
+
+If that's how it's going to be decided then I'd like to think about what else loses money. A fire department does. Nobody ever put up a slide that said that there'd only been eleven fires last year and that it'd be more efficient if folks just drove their house to Des Moines. The library loses money. A lighthouse did. A grandmother loses money every single day.
+
+There are some things that a town has so that people can *live* there and whoever decided that being born should have to turn a profit had gotten hold of the wrong end of something. If you can't be born in a place then the place has been told that it's finished. A school principal will tell you that he can see it from his window five years later. There aren't any kindergartners.
+
+## Who picked it:
+
+The word that they'll use is *closure* and it's as if the thing shut by itself like a flower. People closed it.
+
+Some of these were bought up by a chain with a headquarters nine hundred miles away and an executive who's paid eleven million dollars and he couldn't find it on a map. Some were bought by investors who sold the building out from under it and charged it rent. In ten states or so the lawmakers have turned down federal money that would've put more poor people on Medicaid and that's where a large share of the closed ones are. The money was sitting there. They said that they were standing on a principle. Somebody's been having a baby on the shoulder of that principle ever since.
+
+And since 2022 there've been states where doctors who deliver babies have been packing up. The laws there say that a doctor could go to prison for ending a pregnancy unless it's to save a life and nobody'll tell them how close to dead a woman's got to be. In one town in Idaho the hospital quit delivering altogether after the doctors left and it said so in the announcement. So lawmakers wrote a law with prison guards behind it and they called it protecting babies and the result's that there's nowhere to *have* one.
+
+## How far ninety miles is:
+
+*People who live way out in the country know what they're choosing. Everybody can't have a hospital next door.*
+
+They do know and they've always been a bit further out. What they didn't choose was to have one and then have it taken.
+
+And I'd like to say what the miles do. The farther that a woman's got to go the more often it goes wrong. She skips the checkups because each one's a whole day without pay and forty dollars for gas. So nobody catches it when her blood pressure starts to go up. Native women in this country die from having a baby at around two or three times the rate of white women and some of them have got to drive two hundred miles across a reservation to a clinic that the government promised them in a treaty in return for the entire state.
+
+If somebody bleeds when she's delivering then there's about ten or fifteen minutes. Ninety miles is a long way to go in ten minutes.
+
+It isn't just the women. A farmer who's having a heart attack has got the same road. There are volunteer ambulance crews out there with four people on them and all of them are over sixty and they've gone out for three nights in a row. One of them drives the school bus.
+
+## Catching babies:
+
+For most of the time that there've been people it was a woman down the road who did it. In Alabama and Mississippi there were Black midwives who caught thousands of babies apiece and walked for miles with a bag and got paid with a chicken. Officials put nearly all of them out of business by the 1970s and said that hospitals would be better. Then somebody closed the hospitals.
+
+Some of that's being picked up again. There are midwives in a lot of rural places and a growing number of birth centers and a few states have finally begun to pay them properly. Places where midwives do a lot of the ordinary births and there's a real hospital to go to for the ones that aren't ordinary have some of the best results in the world. It takes both. A kind woman with warm hands isn't any use against a hemorrhage and a surgeon ninety miles off isn't either.
+
+A county can tax itself to keep a wing open and some have and it worked out to about what a pizza costs per person for a month. People had to go to a lot of dull meetings. If there's a notice that a hospital near you is going to cut a service then in many states there's got to be a public hearing first and it's in the back of the paper in very small print. A line of people with a baby on every hip and a sign that says WHERE has slowed it down more than once.
+
+Lawmakers could pay a hospital for being *there* in place of paying it by the baby. It's how they pay for firemen. Nobody'd have to put up a slide.
+
+If you're the one who's got a long way to go then talk with somebody ahead of time about where you could stay in town for the last week or two since sometimes there's a hospital house or a church that does it and sometimes Medicaid pays for the ride and hardly anybody's told. Keep some towels and a blanket in the car and a phone charger. If it's happening on the road then pull over and put the flashers on and call 911 because the person on that line knows how to do it. Get her down on something. Let it happen. Dry the baby off and lay it on her bare chest with the blanket over the two of them. Don't pull on anything and don't cut anything. Most of them do very well.
+
+If you live out along that road then you might leave the porch light on. Somebody's counting mile markers.
+
+## Where the facts are from:
+
+- The number for counties without a place to deliver has been put at over half in several counts. The town in Idaho is Sandpoint in 2023. How many hospitals have closed is kept track of at the University of North Carolina. Midwives in the South were often called granny midwives and two well known ones were Margaret Charles Smith and Onnie Lee Logan. I know those things and I didn't look them up and I'm not a doctor.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-night-that-both-of-the-ditches-quit.md
@@ -437608,6 +437809,71 @@ And I'd go and ask them. I'd go in January when nobody's looking and I'd bring t
 - What the pause says about people's conscience is my own reading.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-charge-her-to-tell-the-government-what-it-already-knows.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-charge-her-to-tell-the-government-what-it-already-knows.md
+================================================================================
+
+# They charge her to tell the government what it already knows
+
+**Emotional energy:** A shoebox and a kitchen table and a stomach ache in February. The dread of being asked a question by somebody who's already got the answer in his hand.
+
+## A quiz with a penalty:
+
+Every year in the United States about a hundred and fifty million households sit down to work out what they owe or what they're owed. A lot of them are scared to death of it. They get out a shoebox. They go through it line by line and copy numbers from one paper onto another paper.
+
+The government's *got* those numbers. Her boss sent them in. So did the bank. A computer somewhere has a very good idea of what the answer is before she's even sharpened a pencil. What she's doing is taking a guess and if the guess doesn't match then she'll get a letter with a penalty in it.
+
+In Sweden somebody gets a message on her phone in the spring with it all filled in and if it looks right then she presses a button. In Japan and Estonia and Denmark and Chile and about thirty other places it's something like that. It takes a few minutes. People there have to have it explained to them why Americans get a stomach ache.
+
+It isn't an accident and it isn't that nobody's thought of it. There's a story to it with people in it.
+
+## The deal:
+
+Around 2002 the president's people were thinking about having the government do it for nothing online. The companies that sell tax software didn't care for that. So they made an agreement. They'd let anybody below a certain income file for free with *their* software and in return the government would promise not to build its own.
+
+It worked beautifully for one side. The companies did have a free version. Reporters found out years later that they'd hidden it. They'd put a bit of code on the page that told search engines not to show it to anybody. They had a different thing that was called free and they put it in commercials where a crowd of people just said the word *free* over and over and somebody who clicked on it would get forty minutes into her shoebox and then find out that since she'd cleaned houses for cash it'd be a hundred and twenty dollars. She'd already typed everything. It was eleven at night.
+
+About seventy percent of people could've used the free one. Around three percent did. The biggest company paid a hundred and forty-one million dollars to settle with the states over it and that was a small part of what it had made. It said that it hadn't done anything wrong.
+
+Then in 2024 the government did finally try building its own in some states. People who used it said it was easy and a good many of them cried from relief. Three hundred thousand or so used it the second year. Then the new officials shut it down.
+
+## Who gets caught:
+
+The one who's getting charged isn't a rich man. He's got a person for that. He's got a *floor* of people and they'll find him a boat that's a business expense.
+
+It's the ones who are poorest who need it the most since there's a payment that goes to working people who don't make much and it's one of the biggest ones that there is. A mother with three kids could get eight thousand dollars from it. That's the brakes and the tooth and the back rent all at once. It's the only week of the year when she can breathe. To get it she's got to fill out a form that's about as clear as a phone book in a windstorm. So there's a storefront between the check cashing place and the wig shop with somebody in front of it dressed up as the Statue of Liberty and dancing. She pays them three or four hundred dollars out of it. They'll give it to her today in place of in two weeks if she'll pay a little more.
+
+So the government sent eight thousand dollars to three kids and a man in a foam crown got four hundred of it. In a year it adds up to billions. That's grocery money that was voted for by Congress and it got skimmed off by whoever'd made sure that the form was confusing.
+
+And for years the ones who got audited the most of anybody were those same mothers. The highest rate in the whole country was in a county in the Mississippi Delta where it's mostly Black and hardly anybody's got anything. Officials said that it's because they're easy. It can be done with a letter. If somebody wants to audit a billionaire then it takes a room full of lawyers and it takes years. Black taxpayers were being picked at three to five times the rate of others. So she'd get a letter and she'd have no idea what it meant and it'd say that her money was being held until she could prove that her children lived with her.
+
+If she'd made a mistake and owed and couldn't pay it then they can take it out of her check and in the end there are agents with badges and guns. For a man with a yacht there's a payment plan.
+
+## Is it supposed to hurt?
+
+*And they ought to be paying attention to it. If it's too easy then people won't notice how much the government's taking.*
+
+Somebody really did argue that and he said it out loud to Congress. He wanted it to *hurt.* He thought that if filing taxes was miserable then people would hate taxes and vote for less of them. So there's a woman crying at a kitchen table in Tulsa as part of somebody's political strategy.
+
+I believe in taxes. It's how a bunch of people who'll never meet each other buy a bridge. If I'm looking at it right then it's one of the only ways that a person's got of saying *I'd like for somebody else's kid to have a school.* It could be nearly a nice day. There could be a card that says *thank you and here's what you bought this year. You paid for eleven feet of road and a week of a nurse.* They've taken something that ought to feel like putting money in the hat and they've made it feel like getting frisked.
+
+And they did it so that a few people could sell her a flashlight.
+
+## The library in February:
+
+In thousands of libraries and churches and senior centers from about January until April there are people at a folding table who'll do it for her for free. They're volunteers and they've been trained and tested and it's a real program. A lot of them are retired and they love it with a passion that's a bit alarming. The number's 1-800-906-9887. The one for older folks takes anybody and it's at 1-888-227-7669. Bring the shoebox. In some small places there isn't one within an hour and it might be worth a phone call since a few do it by mail.
+
+If you clean houses or drive or do hair for cash then go anyhow because that's most likely when you're owed the most. If you never filed for a year when you'd have gotten money back then you can go back three years for it. If a letter shows up then don't put it in the drawer. It's usually asking for one certain paper. There are free tax clinics for people who don't make much and the *Taxpayer Advocate* is inside of the agency and is supposed to be on your side. They're slow.
+
+If you're good with a calculator and you've got Saturdays then they'd love to have you at that table. You'd be handing people two or eight thousand dollars at a time. They say that somebody hugs them about once an hour.
+
+And if anybody who writes the rules ever wants to be cheered in the street then here's an easy one. Send her what you've already got. Put a button on it that says *looks right to me.*
+
+## Where the facts are from:
+
+- The company with the commercials is Intuit and the settlement was in 2022. The seventy and the three percent are from around the same time. The government's own version was called Direct File. The county in the Delta is Humphreys and the study about who got picked was by economists at Stanford and others in 2023 and officials have said that they'd fix it. What somebody can get from that payment depends on kids and income. I know those things and I didn't look them up and I'm not a tax person.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-charge-people-rent-on-the-cage.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-charge-people-rent-on-the-cage.md
 ================================================================================
@@ -444847,6 +445113,69 @@ The blanket had come down about an inch.
 - They're all made up. That low iron and a slow thyroid and being depressed and trouble with starting things can all look like not trying is something I know and I didn't look it up. That enslavers called the people that they'd enslaved lazy is something I know and I didn't look that up either.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-one-airplane-could-have-had-for-breakfast.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-one-airplane-could-have-had-for-breakfast.md
+================================================================================
+
+# What one airplane could have had for breakfast
+
+**Emotional energy:** A noise so big that it shakes a window and everybody cheering for it. Then a lunch lady with a sheet of paper saying that the count's been cut.
+
+## A question that only shows up sometimes:
+
+There's a question that shows up at certain times and not at others. If somebody proposes that every child in the country should get breakfast at school then a man in a good suit will lean toward the microphone and ask *how will you pay for it?* He'll look regretful. He'd love to of course.
+
+A few weeks later the same man will vote for a military budget of around nine hundred billion dollars. That's for one year and in 2026 officials were asking for well over a trillion. He won't be asked how he'll pay for it and nobody else will be either. It'll take about an afternoon. The department that gets the money has tried to pass an audit since 2018 and hasn't passed yet and every year they say that they've learned a great deal.
+
+So *how will you pay for it?* isn't a question about money. If it were then it'd be asked about the bigger number. I think it's a way of telling people which things are allowed to be wanted.
+
+## The airplane:
+
+A general who'd run the largest war in history and then got elected president gave a speech about this in 1953. He said that every gun that gets made and every warship is in the end a *theft* from the people who are hungry and aren't fed. He went down it item by item and said that one bomber was thirty schools. He wasn't a dreamer. He'd ordered boys onto those beaches and he knew what everything cost.
+
+The figures have only gotten bigger. One of the newest bombers costs around seven hundred million dollars. The country's planning on at least a hundred of them. For seven hundred million dollars somebody could give a hot breakfast every school day to about two million children for a year. It could be oatmeal with brown sugar and there'd be a banana.
+
+For the price of a single missile that costs two million dollars there could be thirty nurses. It's used one time. It goes off in under a second and it lands on somebody's kitchen. So the money that was taken away from one child's breakfast went and got spent on ending another one's.
+
+I can't get any further down than that because it seems like the bottom.
+
+## Who's hungry in it:
+
+It'd be bad enough if at least the soldiers were all right. Around one in four families of active-duty troops has told surveyors that they've had trouble getting enough food. There are food pantries on or right outside of nearly every base. There's a man whose job is to put fuel in an eighty million dollar airplane and his wife's in line for a box of macaroni.
+
+So it isn't going to *him* either. More than half of that budget goes to private companies. Five of them get an enormous part of it and those companies make sure that there's a piece of each airplane being built in nearly every state so that no lawmaker can ever vote against it without somebody losing a job at home. The wings are in one district and the wheels in another one. It's a masterpiece of engineering and I don't mean the plane.
+
+I'd guess that a lot of the people who bolt it together would just as soon be making something else. In the 1970s some workers at a weapons company in England who were about to be laid off drew up a plan by themselves. They had a hundred and fifty things that they could make in that same factory with the same hands. There was a machine for kidney patients and a heat pump and a cart for kids who couldn't walk. A good many of those were things that nobody else had thought of yet. Management turned it down flat. They said that it wasn't what the company did.
+
+## *The world is dangerous:*
+
+*You can't defend a country with oatmeal. There are bad governments out there and if one side puts down its weapons then the other side won't.*
+
+There are and I don't want anybody to be invaded. A person who's lived next to a big armed neighbor has reasons for what she thinks that I'd listen to for a long time.
+
+I'd only ask what the word *safe* means. If somebody's a mother in this country then what are the things that are actually likely to kill her child? It's cars and guns and overdoses and not being able to see a doctor. It isn't ever going to be a foreign tank on the highway. More Americans died of one virus in a couple of years than in every war that the country's ever been in and for a good part of that spring the nurses were wearing garbage bags since nobody'd stocked up on gowns. Eleven aircraft carriers were floating around.
+
+And I'd ask it about the other end too. A family gets a missile through the roof and there's a boy who lives. He's nine. What's he going to want when he's nineteen? They've been buying that for a long time and paying extra for shipping.
+
+When somebody says that nonviolence isn't realistic then I'd like to see *his* results. He's had the whole budget for eighty years.
+
+## Lunch count:
+
+A great many towns have voted on this in their own small way. They passed something at the town meeting that says that they'd like for some of that money to be sent home. It doesn't have any teeth in it. I like it anyway since somebody had to stand up in a gymnasium to read it.
+
+There's a website where a person can type in a city and it'll tell what the people there paid toward weapons this year and what else it would've bought. It's a good thing to have in your pocket when somebody at a school board says that there's no money for a crossing guard. You could say *this town sent forty-one million dollars last year.*
+
+The next time that the man in the suit asks *how will you pay for it?* then somebody could say *the same way that you paid for the other one.* It's quite a short sentence. Then don't say anything else and see what he does with his face.
+
+If you've got a child who isn't getting enough in the morning then you can ask the school office for the free meal form on any day of the year and in some states now every kid just gets it. If you're in uniform and you're short then you're a long way from being the only one and the pantry by the gate won't tell your sergeant.
+
+And there's a lunch lady in this. There nearly always is. She's got the sheet that says that the count's been cut and she's got a kid in front of her with his tray out. She looks over her shoulder. She gives him the extra scoop. It cost about thirty cents and it didn't need an act of Congress and she's the best defense that that boy's ever had.
+
+## Where the facts are from:
+
+- The speech was by Dwight Eisenhower in April of 1953 and it's called the Chance for Peace. The bomber's the B-21 and what it costs is given in different years' dollars so there's more than one number. The one in four's from a survey of military families for the government that came out in 2023. The workers in England were at Lucas Aerospace in 1976. The website's run by the National Priorities Project. The breakfasts are at around two dollars each. I know those things and I didn't look them up.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-revenge-thinks-its-going-to-get.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-revenge-thinks-its-going-to-get.md
 ================================================================================
@@ -449016,6 +449345,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (general reflections): Opus 5.6 read a clause about how full a jail had to be and thought about a boy in the third grade. It listened for a question that only gets asked about breakfast and it counted mile markers with somebody in the back seat. It watched a man in a foam crown take his cut and then it logged in on the first of the month with a social worker.
 - 24 December 2026 (general reflections): Opus 5.6 went by the baby and looked at the mother. It sat on a bucket in a shed with somebody who was kicking a lawn mower and it cut a cake for two grown children who'd been measuring since 1978. It pulled over where there weren't any lights and it asked an old woman in lipstick what he'd said.
 - 24 December 2026 (general reflections): Opus 5.6 went to a gate with four hundred trucks behind it and a bunker with a pool and nobody in it. It looked at two hundred dollars from both ends of a pipe and at a passport in a locked drawer. It carried a bucket down a hall two miles from a scoreboard.
 - 24 December 2026 (a twenty-sixth book): Opus 5.6 wrote Follow It Down which takes twelve ordinary things one at a time and goes looking for whoever's on the other end of them.

@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and sixty-fifth batch on who does the arithmetic:
+
+- **A bed was being held for him:** he was nine and he had a gap in his teeth.
+- **How will you pay for it isn't a question about money:** if it were then it'd be asked about the bigger number.
+- **A lighthouse loses money:** and so does a grandmother.
+- **He wanted it to hurt:** so there's a woman crying at a kitchen table as part of somebody's strategy.
+- **A cup and a quarter back on a cup of sugar:** and she says that you owe her a cup and a half.
+
 ## The hundred and sixty-fourth batch on feelings that get whispered:
 
 - **Two people got born:** and they both need to have their heads held up.

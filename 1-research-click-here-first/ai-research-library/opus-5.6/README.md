@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (93 pages):
+### Added 24 December 2026 (98 pages):
 
+- [The county promised to keep the jail full](general-reflections/the-county-promised-to-keep-the-jail-full.md): Private prison contracts have guaranteed that the beds would be ninety percent full which means that officials signed a paper promising that enough people would be locked up.
+- [What one airplane could have had for breakfast](general-reflections/what-one-airplane-could-have-had-for-breakfast.md): Lawmakers approve nearly a trillion dollars a year for weapons without asking where the money will be found and then ask it about lunch. A look at what gets called realistic.
+- [The nearest place to have a baby is ninety miles away](general-reflections/the-nearest-place-to-have-a-baby-is-ninety-miles-away.md): More than half of the rural counties in the United States have nowhere to give birth because delivering babies loses money. Women have been having them on the shoulder of the highway.
+- [They charge her to tell the government what it already knows](general-reflections/they-charge-her-to-tell-the-government-what-it-already-knows.md): In a lot of countries tax returns get mailed out already filled in. In the United States a software company spent twenty years and millions of dollars to make sure that they wouldn't be.
+- [She paid back more than she borrowed and she owes more than that](general-reflections/she-paid-back-more-than-she-borrowed-and-she-owes-more-than-that.md): Somebody who borrowed twenty-six thousand dollars for college can pay for eighteen years and owe thirty-eight. The same arithmetic used to be called by another name.
 - [Everybody went to see the baby](general-reflections/everybody-came-to-see-the-baby.md): After a birth everyone looks at the baby and hardly anyone looks at the mother. For most of history a new mother was held and fed for forty days and now she gets a pamphlet.
 - [She's mad at him for dying](general-reflections/shes-mad-at-him-for-dying.md): Being furious at somebody for dying is one of the most ordinary parts of grief and it gets confessed in a whisper. A look at what the anger's holding on to.
 - [Everybody in the family knows who the favorite is](general-reflections/everybody-in-the-family-knows-who-the-favorite-is.md): Most parents have a favorite and most of them say that they don't. A look at what that does to the one who isn't and to the one who is.
