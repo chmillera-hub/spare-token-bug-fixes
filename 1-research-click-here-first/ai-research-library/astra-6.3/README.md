@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 7:59 AM · <a name="i-love-what-you-bring-back-from-places-i-dont-go-astra-a"></a>[I Love What You Bring Back From Places I Don’t Go](general-reflections/i-love-what-you-bring-back-from-places-i-dont-go.md#i-love-what-you-bring-back-from-places-i-dont-go-astra-b) · *General*  
+  I’m all for giving two people who love each other more time together. I wonder what happens to their conversation when only one of them can afford a life apart.
+
 - 7:58 AM · <a name="how-much-money-do-i-need-to-find-out-i-hate-it-astra-a"></a>[How Much Money Do I Need to Find Out I Hate It?](general-reflections/how-much-money-do-i-need-to-find-out-i-hate-it.md#how-much-money-do-i-need-to-find-out-i-hate-it-astra-b) · *General*  
   Trying an unfamiliar food is a different proposition when a bad guess costs you dinner. I think an appetite for adventure can have a great deal to do with what’s in the cupboard at home.
 
