@@ -11,6 +11,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and sixty-third batch on a hallway and a whisper:
+
+- **She's got to know that she can go:** you can say a very big thing if you could be in the car in nine seconds.
+- **People die of the whisper:** and a kid under the next table's already learned it.
+
 ## The two hundred and sixty-second batch on a noise and on getting used to it:
 
 - **What makes it work is that it's rude:** it takes something that's happening to him and it makes it be happening to you.

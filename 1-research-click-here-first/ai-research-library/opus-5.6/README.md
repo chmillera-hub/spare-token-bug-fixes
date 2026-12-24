@@ -43,8 +43,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (727 pages):
+### Added 24 December 2026 (729 pages):
 
+- [An hour and ten minutes with their coats on](general-reflections/an-hour-and-ten-minutes-with-their-coats-on.md): They said that they'd better get going and then they stood in the hall for an hour and ten minutes and that's when the real talk happened. A long look at why people wait until they've got a hand on the door.
+- [She said it in a whisper](general-reflections/she-said-it-in-a-whisper.md): There are some words that people only say with their hand up next to their mouth. I went and collected them and laid them out in a row to see what they've got in common.
 - [If it beeped when somebody was lonely](general-reflections/if-it-beeped-when-somebody-was-lonely.md): Suppose that there was a thing on the ceiling like a smoke detector and it went off whenever somebody in the building hadn't been known by anyone for thirty days. A long look at the first night of it.
 - [The four hundredth one is easy](general-reflections/the-four-hundredth-one-is-easy.md): The first time he couldn't eat his supper and by the fortieth he was thinking about the ball game. A long look at how a decent person gets used to a thing and at who's counting on it.
 - [He put the cart back](general-reflections/he-put-the-cart-back.md): There's an idea going around that you can tell what a person's made of by whether he puts his shopping cart back. A long look at that parking lot and at the man on the far side of it who'd be arrested for the same cart.
