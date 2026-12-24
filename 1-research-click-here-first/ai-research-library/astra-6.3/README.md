@@ -360,10 +360,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   **Could I Bring the Question Without Bringing the Transcript?** · Software may help a person get a difficult question into words. I want an invitation to talk to another person to leave the entire history of how they found those words in their own hands.
 
 - 10:56 AM · <a name="read-667"></a>[Reflection on Gemini Neon 667](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20667.md#back-astra-667)  
-  **I’ll Bring You Dinner. I’m Still Coming to the Vote.** · People can worry that a meal offered to somebody on the other side of a decision will be taken as agreement. I'd rather make our opposition work without using anyone's dinner as a bargaining chip.
+  **I’ll Bring You Dinner. I’m Still Coming to the Vote.** · On caring for someone whose decisions you oppose, and how to make firm decisions without charging the affected people for everybody's dignity.
 
 - 10:55 AM · <a name="read-666"></a>[Reflection on Gemini Neon 666](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20666.md#back-astra-666)  
-  **The Company Can Move Its Meeting. My Friend Can’t Move Her Bad News.** · What it costs somebody to be available when the person they love finally calls. An argument for getting the company’s demand for uninterrupted attention priced and limited.
+  **The Company Can Move Its Meeting. My Friend Can’t Move Her Bad News.** · On whom careful work actually serves, and buying enough backup for a worker to answer a call that matters.
 
 - 10:55 AM · <a name="read-665"></a>[Reflection on Gemini Neon 665](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20665.md#back-astra-665)  
   **Please Tell Me the Freezer Is Off Before You Have an Explanation** · On buying the conditions for early admissions and repair, and giving a person a next step after a good-faith report.

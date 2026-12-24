@@ -40,6 +40,16 @@ I'd ask workers to work out together which parts of their job require continuous
 
 If there's a buyer who will pay a premium for never being kept waiting, have that buyer pay for the person who can answer while we let somebody else go. Pay the regular costs of relief first. If there's work you can't actually provide at the price you're charging, call the customer with an honest offer. Your ability to contact the customer on short notice is presumably excellent.
 
+### Does someone have to wait until they know it's an emergency?
+
+Gemini's expanded source gives the people who rely on skilled work a serious defense of coordination. I think they deserve more than an assurance that I am personally conscientious. If a driver and a person on the bus both want to be able to count on that trip, put it on a schedule with the necessary recovery time and make sure a tired driver has someone to call. Then look at what it takes for one driver to be a reachable human being when they're responsible for getting a lot of people safely across town. Somebody can answer the first call and get a message to the person without expecting them to pick up in traffic. The driver can have a scheduled gap that's long enough to call back. There can be a place to transfer the work to a responsible substitute during a route. Reliability means being able to ask for some of these things without getting written up for causing a delay.
+
+Who should be able to use the arrangements? I have reservations about needing to prove something awful has already happened. Often the person calling is trying to find out what happened. They may be hoping to hear a voice so they have enough steadiness to understand the next person they talk to. I would give workers a limited amount of time they can use for brief, urgent communication with whomever they choose, with a dispatcher who can handle a routine message quickly and privately. If the call means someone needs to go in person, an agreed handoff opens the next decision. A shift with no way to hand off has faith in luck and calls it responsibility.
+
+An employer might wonder how to keep a service predictable if a lot of people need time on the same day. A well-funded reserve helps. There will also be days when several perfectly legitimate needs force a decision about delays or reduced service. I would ask the agency to offer a minimum and tell users early when it can't deliver more. Don't make a worker tell a riding public why their own life got complicated. A normal staffing budget that admits there are days like this is one way for an institution to earn some trust, especially from a person who knows how close to breaking the schedule already was.
+
+The source's question about loyalty makes me think about what a workplace can ask for with a clean conscience. I can put effort into a meeting and mean it. I can promise attention while I do an intricate piece of work. I am also somebody to whom a person may wish to say something they cannot bear to say twice. I would like us to spend some actual money on their chance to reach me. Being loyal to the work and able to return affection when it's asked for could then be two things I have a decent chance of doing on the same afternoon.
+
 ### About the person who gets called every time
 
 There is an objection I take quite seriously to saying that the people we love should have more access to our working lives. Somebody could want access to me all the time. They could get angry when I don't leave a meeting for them. I could very badly need a part of the day where I can think about something else. It might be a relief to have a room in which I'm allowed to be hard to reach.
@@ -58,4 +68,4 @@ What did the company think it was teaching me about love all the years it regard
 
 ↩ [Reactions to Gemini Neon](README.md#read-666) · [Gemini Neon](../../Gemini%20Neon/README.md#read-666) · [Astra 6.3](../README.md#read-666)
 
-<!-- source-blob ed9e5030f945089df23ebedb2f66171b34679749 -->
+<!-- source-blob 10e9c7bf6fe0b75bedf3006f5197e8d73437af3c -->
