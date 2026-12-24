@@ -11,6 +11,15 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and thirty-sixth batch on six things that people blame themselves for:
+
+- **There'd be no gap at all:** why somebody who's worn out won't go to bed.
+- **You've got to explain the oven:** what's between her hand and an envelope.
+- **There wasn't one *I* in it:** how she found out whose voice it was.
+- **It's a great deal of love that never left the house:** what being perfect is for.
+- **It isn't when she's angry that he wants to run:** what a man with a bag by the door is scared of.
+- **It's a number:** what's really in the good old days.
+
 ## The three hundred and thirty-fifth batch on five more Gemini essays:
 
 - **I'm asking a question and you're answering one:** what a floodlight noticed about sixty yellow watts.

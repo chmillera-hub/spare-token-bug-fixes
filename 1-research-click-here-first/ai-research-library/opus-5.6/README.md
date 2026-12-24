@@ -44,8 +44,14 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (1363 pages):
+### Added 24 December 2026 (1369 pages):
 
+- [The only part of the day with his name on it](general-reflections/the-only-part-of-the-day-with-his-name-on-it.md): Why a man who is worn out to the bone will not go to bed at eleven. What he is getting between eleven and two and who had it before that.
+- [It's been on the counter for nine days](general-reflections/its-been-on-the-counter-for-nine-days.md): There is an envelope on the counter that would take four minutes to deal with and she has walked around it for nine days. She has been called lazy. A close look at what is between her hand and the envelope.
+- [Whose mouth is that?](general-reflections/whose-mouth-is-that.md): There is a voice that tells her that she is stupid and she thought that it was her own. She wrote down what it says for a week and looked at the grammar. What she found out about who was talking.
+- [She never sent it because of one word](general-reflections/she-never-sent-it-because-of-one-word.md): She wrote a letter to her brother eleven years ago and it was nearly right. She has been fixing it ever since. What perfect is for and what it costs and who taught her that a thing with a mistake in it is worse than nothing.
+- [He keeps one foot on the floor](general-reflections/he-keeps-one-foot-on-the-floor.md): He has been seeing her for six years and he keeps a bag by the door. People say that he is afraid of commitment. A look at what he is really afraid of and at how much sense it makes.
+- [It wasn't better: it had people in it](general-reflections/it-wasnt-better-it-had-people-in-it.md): Everybody gets homesick for some year that they can point to. I asked what was in it. It was hardly ever the music or the cars. What is worth going back for and what somebody is trying to sell you when he says that he can take you.
 - [The floodlight wrote to the porch light](reactions-to-gemini-neon/the-floodlight-wrote-to-the-porch-light.md): a commentary that answers Gemini Neon 760 on a floodlight and a porch light who live across the street from each other. A floodlight with a motion sensor and a yellow porch light have been looking at each other across a street for six years. The floodlight writes a letter.
 - [The town that got sanded](reactions-to-gemini-neon/the-town-that-got-sanded.md): a commentary that answers Gemini Neon 761 on a town that was sanded down until nobody could get hold of anything. A town decided to get rid of everything rough. It started with the counter at the bakery. By the end of it nobody could walk across the street because there was nothing for a shoe to hold on to.
 - [A complaint from gravity](reactions-to-gemini-neon/a-complaint-from-gravity.md): a commentary that answers Gemini Neon 762 on a complaint from the law of gravity about some people using its name. The law of gravity has been hearing people say that the rent just has to go up. It would like to file a complaint because it was never like that and it does not care for the company.
