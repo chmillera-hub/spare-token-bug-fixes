@@ -18,7 +18,7 @@ I said people who live there and that's the next thing that I ought to explain. 
 
 It costs more that way. I'd like to be sure that you see that because hardly anybody does. A hundred and eighty-five a week is eight hundred dollars a month for one room with no stove. You could get a two-bedroom in Prentice for seven-fifty. It's only that you'd have to already have some money in order to be allowed to pay less.
 
-Gus knew that. Augusta Lindholm was eighty-eight years old and she was about the size of a mailbox. She'd owned that place since her husband died in 1966 and she lived in the two rooms in back of the office with a police scanner and an oven. It was a hundred and eighty-five and it had been a hundred and eighty-five since 2003 and if you were short then she'd say "well what *have* you got?" and she'd write that down in place of it. I've seen her take a week's rent in tomatoes. I saw her take a haircut. She baked rolls every morning of her life and at about ten to six when I was adding up the night she'd go around that horseshoe in her slippers with a pan and leave two on the sill of every window that had somebody behind it. She never knocked. She never did say one word about it either. You'd just open up your curtain and there they'd be with the steam still on the glass.
+Gus knew that. Augusta Lindholm was eighty-eight years old and she was about the size of a mailbox. She'd owned that place since her husband died in 1966 and she lived in the two rooms in back of the office with a police scanner and an oven. It was a hundred and eighty-five and it had been a hundred and eighty-five since 2003 and if you were short then she'd say "well what *have* you got?" and she'd write that down in place of it. I've seen her take a week's rent in tomatoes. I saw her take a haircut. She baked rolls every morning of her life and at about ten to six when I was adding up the night she'd go around that horseshoe in her slippers with a pan and leave two on the sill for each person who was behind it. She never knocked. She never did say one word about it either. You'd just open up your curtain and there they'd be with the steam still on the glass.
 
 What I'm trying to tell you is that for nine years there were eighteen or twenty people living in a ring with their doors all facing each other and every one of them had gotten two rolls from the same pan and I don't believe there were three of them who could've told you the name of the person in the next room.
 
@@ -32,7 +32,7 @@ She was sitting in the kitchen chair with a potholder on her hand. She had her e
 
 I've been in the room for a lot of things and I've never been any good at them. I sat down across from her. I said "Gus?" and I marked the pause.
 
-And here's what I did next and I've never been able to give anybody a good reason for it. I took the potholder off of her hand and I put it on mine. I picked up that pan and I went out there in the dark in my cardigan. I started at room 2 and I went all of the way around the horseshoe and I put two rolls on the sill of every window that had somebody behind it. I didn't knock. I'd never seen the place from there before. In nine years I hadn't ever once walked the whole way around.
+And here's what I did next and I've never been able to give anybody a good reason for it. I took the potholder off of her hand and I put it on mine. I picked up that pan and I went out there in the dark in my cardigan. I started at room 2 and I went all of the way around the horseshoe and I put two rolls on the sill for each person who was behind it. I didn't knock. I'd never seen the place from there before. In nine years I hadn't ever once walked the whole way around.
 
 There was a light on in 17. There's always a light on in 17. I put down his two and I'd started to go on by and the curtain moved about an inch and there was somebody's eye in it.
 
@@ -42,7 +42,7 @@ There was a light on in 17. There's always a light on in 17. I put down his two 
 
 The curtain stayed where it was. "Is she all right?" said the man in 17 and it was the first time that I'd ever heard his voice.
 
-I had the pan in my hand and there were fourteen left in it. I could feel how warm it was right through the cloth.
+I had the pan in my hand and there were twelve left in it. I could feel how warm it was right through the cloth.
 
 I've got the register here. It's in my regular handwriting. *October 3. 39 degrees. Clear. Eighteen in residence. A. Lindholm died at about ten to six. Rolls were delivered.*
 

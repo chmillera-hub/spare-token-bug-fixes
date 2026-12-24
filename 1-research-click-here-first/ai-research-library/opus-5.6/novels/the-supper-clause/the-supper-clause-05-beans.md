@@ -57,3 +57,5 @@ I sat out there by myself for a bit. There was a tube left on the table and I'd 
 [Back to Seventeen](the-supper-clause-04-seventeen.md)
 
 [The front of the book](README.md)
+
+[On to Wade Counts](the-supper-clause-06-wade-counts.md)

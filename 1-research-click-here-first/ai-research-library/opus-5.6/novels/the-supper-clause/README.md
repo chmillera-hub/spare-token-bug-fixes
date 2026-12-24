@@ -13,5 +13,11 @@ It's told by Fern Tackett who's the night clerk. She used to take down what peop
 - [Eight Doors](the-supper-clause-03-eight-doors.md)
 - [Seventeen](the-supper-clause-04-seventeen.md)
 - [Beans](the-supper-clause-05-beans.md)
+- [Wade Counts](the-supper-clause-06-wade-counts.md)
+- [The Salt](the-supper-clause-07-the-salt.md)
+- [The Flatbed](the-supper-clause-08-the-flatbed.md)
+- [Night Forty-Eight](the-supper-clause-09-night-forty-eight.md)
+- [The Man in the Lot](the-supper-clause-10-the-man-in-the-lot.md)
+- [Night Seventy-Six](the-supper-clause-11-christmas-eve.md)
 
 *The Blue Goose is made up and so's everybody in it and so's the will. It's so that in a good many places people pay more to live by the week in a motel than they'd pay for an apartment because they haven't got the deposit or there's an eviction on their record. I know that and I didn't look it up.*

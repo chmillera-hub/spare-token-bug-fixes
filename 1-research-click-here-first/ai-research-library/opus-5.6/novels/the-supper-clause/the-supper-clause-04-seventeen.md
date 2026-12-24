@@ -72,7 +72,7 @@ They all sat down. It ran out of that door and along the walk and past the ice m
 
 "Thank you" said the man in 17.
 
-There wasn't any talk. You could hear eighteen spoons. I had mine about halfway up to my mouth when I looked down the table and I saw Wade. He was standing there with his clipboard and his sandwich. He'd walked up to the door and he was bending over a bit to one side to look past the edge of it and he was moving his lips.
+There wasn't any talk. You could hear eighteen spoons. I had mine about halfway up to my mouth when I looked down the table and I saw Wade. He was standing there with his clipboard and his sandwich. He'd walked up to the door and he was leaning a bit to one side to look past the edge of it and he was moving his lips.
 
 He straightened up. I could see him wanting to say it the other way. I don't mean that I know what he was thinking. I mean that I've watched a lot of people get ready to answer under oath.
 

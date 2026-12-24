@@ -43,7 +43,7 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (768 pages):
+### Added 24 December 2026 (774 pages):
 
 - [The Supper Clause](novels/the-supper-clause/README.md): a full-length novel about eighteen people in a weekly motel who've got to eat supper together every night for a year or they'll lose it.
 - [They lived on both sides of one wall](general-reflections/they-lived-on-both-sides-of-one-wall.md): There's four and a half inches between his bed and hers and he knows when she coughs and he's never once seen her face. A long look at an apartment wall from both sides.
