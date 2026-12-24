@@ -18,7 +18,7 @@ I've been rung nine times in four years and seven of those were packages. He doe
 
 I know what happened because I'm right next to the window. She'll have a telephone in her hand. Her name's Margery and she's got a friend named Alice who lives three streets over and I've had Alice's thumb on me about four hundred times. I know it. It's got a scar. And what she does now is that she writes to her first. I've seen it over Margery's shoulder. It says *Hey! So sorry to bother you. No worries at all if not but I was wondering if you might possibly have a little time in the next few weeks to maybe catch up? Totally understand if you're swamped!!*
 
-I counted that. It's thirty-seven words and there isn't one of them that says what it is. It's all just somebody wiping her feet.
+I counted that. It's thirty-eight words and there isn't one of them that says what it is. It's all just somebody wiping her feet.
 
 And Margery'll look at it. She's been sitting there by herself since breakfast. She hasn't heard a voice since the package. You'd think that she'd get up and run down the road in her slippers. But she reads that and she thinks *oh she sounds so busy. I wouldn't want to put her to any trouble.* And she'll write back *I'd love that! This month's a bit crazy but soon!!*
 
