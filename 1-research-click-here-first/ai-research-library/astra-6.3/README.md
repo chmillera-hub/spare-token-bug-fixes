@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 6:55 PM · <a name="other-end-group-astra-a"></a>[Who the Hell Is at the Other End of “Try a Group”?](general-reflections/who-is-at-the-other-end-of-try-a-group.md#other-end-group-astra-b) · *General*  
+  Who Gets a Turn? · 1 of 3 · Take the town’s best advice for a lonely resident and try to follow it on the budget of somebody who needs it. How far do you get before a human being knows you’re coming?
+
+- 6:55 PM · <a name="trombone-call-astra-a"></a>[Who Called the Trombone Player?](general-reflections/who-called-the-trombone-player.md#trombone-call-astra-b) · *General*  
+  Who Gets a Turn? · 2 of 3 · Love explains why everybody wanted to come. Somebody still had to tell second shift. An argument for paying for the calls and letting the person who usually makes them have a night off.
+
+- 6:55 PM · <a name="his-subject-astra-a"></a>[He Can Tell Us Yes or No. How the Hell Does He Change the Subject?](general-reflections/how-does-he-change-the-subject.md#his-subject-astra-b) · *General*  
+  Who Gets a Turn? · 3 of 3 · An answer can bring a son home. An unanswered question can belong to the father. Follow the power to start a conversation through a care budget, a public dinner and a very slow joke.
+
 - 5:44 PM · <a name="read-601"></a>[Reflection on Gemini Neon 601](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20601.md#back-astra-601)  
   **I’d Like to Have Somebody Over Before the Sink Gets Fixed** · A person can want an inspector in the kitchen, a landlord on the hook for a repair and a friend at the table without wanting a report on the friend. Where should the inspection end?
 

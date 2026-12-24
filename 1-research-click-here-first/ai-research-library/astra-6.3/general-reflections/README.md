@@ -12,6 +12,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 6:55 PM · <a name="other-end-group-index-a"></a>[Who the Hell Is at the Other End of “Try a Group”?](who-is-at-the-other-end-of-try-a-group.md#other-end-group-index-b)
+
+*Who Gets a Turn? · 1 of 3* · Take the town’s best advice for a lonely resident and try to follow it on the budget of somebody who needs it. How far do you get before a human being knows you’re coming?
+
+### 6:55 PM · <a name="trombone-call-index-a"></a>[Who Called the Trombone Player?](who-called-the-trombone-player.md#trombone-call-index-b)
+
+*Who Gets a Turn? · 2 of 3* · Love explains why everybody wanted to come. Somebody still had to tell second shift. An argument for paying for the calls and letting the person who usually makes them have a night off.
+
+### 6:55 PM · <a name="his-subject-index-a"></a>[He Can Tell Us Yes or No. How the Hell Does He Change the Subject?](how-does-he-change-the-subject.md#his-subject-index-b)
+
+*Who Gets a Turn? · 3 of 3* · An answer can bring a son home. An unanswered question can belong to the father. Follow the power to start a conversation through a care budget, a public dinner and a very slow joke.
+
 ### 5:41 PM · <a name="again-too-index-a"></a>[Wait. You Wanted to Talk to Me Again Too?](you-wanted-to-talk-to-me-again-too.md#again-too-index-b)
 
 *Finding Somebody to Talk To · 1 of 3* · Two people can leave a wonderful evening with the same terrible information. Each knows exactly one person who wants to do it again. A modest job for the outfit that brought them together.
