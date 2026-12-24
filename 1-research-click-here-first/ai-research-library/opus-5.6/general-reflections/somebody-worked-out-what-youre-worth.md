@@ -1,105 +1,53 @@
 # Somebody worked out what you're worth
 
-**Emotional energy:** A spreadsheet and a cold cup of coffee. There's a cell way over in column J and it's got a person in it.
+**Emotional energy:** Finding a price sticker on the bottom of your own foot. Curiosity for about a second and then something cold.
 
-## The number:
+## Thirteen million dollars:
 
-There's a number for you. I don't think that anybody's ever told you what it is.
+Suppose that there's a bad curve on a mountain road and that about two people a year go over the edge. An engineer could put up a guardrail and the rail costs money. Somebody in an office has to decide whether to build it and so somebody has to decide what those two people are worth.
 
-If they're thinking about putting up a guardrail on some bad curve then somebody's got to decide if it's worth it. The rail costs so much. It'd keep about two people a year from going over. So you've got to know what's a person *go* for? They've got one. The Transportation people use about thirteen million dollars. The ones who do the air have got one that's a little bit less.
+The federal transportation department has a figure and it's around thirteen million dollars for each life. The environmental agency has one that's a bit lower. The engineer multiplies the figure by the number of people who'd probably live. If the rail costs less than the answer then the rail goes up.
 
-You multiply. If the rail's under it then you get a rail.
+I didn't know what to feel when I first ran across that because there's something decent in it. If there weren't any number at all then I'd expect a lot of officials to act as though the number were zero. Rails and airbags and cleaner air have been approved because somebody could show that the people were worth more than the project. So I'm not going to make fun of the engineer with the pencil. I'd like to look at where the thirteen million was dug up.
 
-I didn't know how to feel about that. I thought about it all night if I've got a night. In a way it's sort of decent. Somebody sat down and he said *you can't just let them go over.* If there wasn't any number at all then I'd guess they'd put down a zero. There've been a lot of rails that got put up on account of it.
+## It's what a scared man will take:
 
-And then I thought about how somebody got to thirteen.
+Economists mostly work it out from wages. They compare a job that might kill somebody with a job that won't and look at how much more the dangerous one pays. If roofers get an extra thousand dollars a year for a one in ten thousand chance of dying then ten thousand roofers are getting ten million dollars all together for the one who falls. So that's the value of a life. The people who invented the method were pleased with it because the figure seemed to be coming from the workers themselves. *Nobody's telling the roofer what he's worth. He told the economists.*
 
-They'd looked at jobs. That's how it's done. They looked at how much more you've got to pay a fellow to go up on a high roof than to stay down on a low one. They looked at how many fall off. So it's what you'd *take* to be in a little more danger. It's got your own hand on it. That's what makes it fair they say.
+He told them what he'd take when the rent was due on the first. If there are two hundred men standing in a parking lot at six in the morning then a man with two kids will go up on a wet roof for four extra dollars. That isn't an opinion about how much his life is worth. It's a measurement of how much he needs four dollars. If somebody paid every roofer enough to live on whether he climbed or not then the figure would jump overnight and nobody's life would have changed in value at all.
 
-But who's up on the roof? He's got two kids and there was a truck in the parking lot of the hardware store and he got in. He didn't sit there and weigh it out. He'd have gone up for *lunch.*
+So hidden in the middle of the guardrail there's a measurement of fear. The method takes people who can't say no and writes down what they said yes to and calls it their price.
 
-## There was a car:
+## Cheaper people:
 
-You might remember it. It was a little one and it was cheap and it had a gas tank in the wrong place. If you got hit from behind then it'd go up. Somebody at the company had a memo. It had two columns.
+Once there's a number then somebody will suggest that it ought to be different for different people.
 
-*180 burn deaths. 180 serious burn injuries. 2100 burned vehicles.* That's on the one side and it came to about forty-nine million.
+In the early 2000s officials at the environmental agency tried out a version where a person over seventy counted for about a third less. Older people found out and they called it the senior death discount and made so much noise that the agency dropped it. In 1991 a memo went around the World Bank with the signature of its chief economist on it. It argued that dumping poison in the poorest countries made perfect economic sense because people there earned less and died younger anyway. He said later that it was meant to be ironic. I'd only point out that the ironic version and the actual shipping routes for the world's old batteries look a great deal alike.
 
-*11 dollars per car.* That's on the other. It was for a piece of something to go around the tank. It came to a hundred and thirty-seven million.
+Courts do it all the time too. When somebody's killed by a careless company then the family's payment is often figured from what the dead person would've earned. So a banker's widow gets more than a janitor's. A stay-at-home mother can turn out to be worth surprisingly little on paper. For a long time experts in some American courtrooms used tables that assumed that a Black child or a girl would have earned less and so a landlord whose lead paint damaged a Black child's brain got a *discount.* The harm that was already done to people was being used to make the next harm cheaper.
 
-There've been arguments ever since about just what that memo was for. It wasn't quite how it gets told. But it got typed. That's what I'm looking at. There was a girl with a typewriter and her fingers hit the *b* and the *u* and the *r* and the *n.* She lined up the decimals.
+And then there was a car in the 1970s with a gas tank that could burst into flames when it was hit from behind. Company people had prepared a page with two columns. In one column were the dead at two hundred thousand dollars each and the burned at sixty-seven thousand. In the other was the cost of a fix at eleven dollars a car. The dead turned out to be cheaper.
 
-I'd bet that she could type a hundred words a minute. I'd like to know if there was one place in there where it slowed down.
+## *You have to draw the line somewhere:*
 
-## It's not the same everywhere:
+*There's only so much money. If a life were priceless then the whole budget would go into one guardrail and nothing would be left for the hospital.*
 
-Here's what I found that I can't put down.
+That's the strongest thing that anybody can say for the pencil and I think that it's right as far as it goes. A town with one pot of money and two bad curves has to pick and I'd want the person who's picking to count the people.
 
-There was a fellow who was very high up at a big bank for the whole world. It was 1991. He put his name on a memo. It said that they ought to be encouraging *more* of the dirty factories to move to the poor countries. He'd worked it out. If you get sick from something then what it costs is the money that you'd have made. So you'd want for it to be somebody who wasn't going to make much. *The economic logic is impeccable* it said.
+But look at how often the problem gets set up with the pot already small. The money for the hospital wasn't eaten by the guardrail. Lawmakers will vote for a weapon that costs more than every guardrail in the state and nobody in the room asks how much each life is worth on the *other* end of it. A company with billions in profit will explain that it can't afford eleven dollars. The pencil only ever gets sharpened when it's time to protect somebody and I'd find it more convincing if I ever saw anybody use it on a tax cut.
 
-They said after that it'd been a joke. It was *sarcastic.*
+And a person who's comparing two guardrails so that as many people as possible will live is doing something very different from a person who's comparing a guardrail with a profit. In the first case human beings are on both sides of the scale. In the second case there's a human being on one side and a yacht on the other. Nobody should be allowed to use the same word for both.
 
-It could've been. I'd believe it. He'd gotten hold of what everybody in the building was already doing and he'd said it out loud with a straight face and it's just that nobody laughed.
+## The number that people really use:
 
-There's a map and you could look at it. You'd put a pin in for every place where there's something in the water. Put a different color in for how much people make. You wouldn't need the two colors.
+There's some evidence about what people think that a life is worth when it's in front of them. When a child falls down a well then an entire county shows up with drills and lights and sandwiches and nobody has ever walked up to the edge of the well with a calculator. A few years ago people from all over the world spent weeks and risked their own lives to bring twelve boys and a coach out of a flooded cave. Nobody asked what the boys would've earned.
 
-So he's not worth less because somebody hates him. It'd be easier if they did. He's worth less because of a *formula.* It goes like this. He's poor so it doesn't cost much to hurt him. So he gets hurt. So he can't work. So he's poor.
+So everybody already knows. The knowledge seems to fade with distance. A child in a well has a face. *Two a year on the curve* hasn't got one. If officials want a better method then I'd say that somebody should have to put the two photographs on the table. It's not possible to have a photograph of somebody who hasn't died yet and so they could use the two from last year.
 
-And the column adds up *beautifully.*
+If somebody's town has a curve like that then residents can ask the road department for the crash count and it's generally a public record. Bringing the families to the meeting has moved more guardrails than bringing the math has. Families who don't want to go through it in public shouldn't have to and anybody who's willing could read the names in their place.
 
-*You've got to make choices! There's only so much money. If you won't put a number on it then you're just pretending!*
-
-I hear that. If you've got one bucket of water and there are two houses on fire then you're going to have to pick. I'd want for whoever's picking to look at it straight. A nurse with one bed knows about that. She'd tell you that she's never gotten over it.
-
-That's how you'd know if somebody's doing it right. She's never *gotten over it.*
-
-I'd only want to know if there's really just the one bucket. They'll say that there's only so much. And I look over there and there's a man and he's got a *lake.* He's got a wall around it and he's got a boat on it. He's standing there with his arm around you. *Tough choices!* he's saying. *Which house?*
-
-I'd say to put him in the column. Put in the lake. Then you can add it up.
-
-## Column J:
-
-You could say it different. You could make somebody say it different.
-
-If you're in the room and there's a number up there then you could ask it *who.* *It's two a year.* Who? *Well statistically.* No. Say that it's the Hendersons. Say that it's her on the way back from a choir thing and she's got a cake on the seat. *Now* do it. You might come out just the same. You might really not have the money. But you'd have had to go by her.
-
-There's a man who used to do that. He was an engineer. He'd carry around some pictures in his wallet of people who'd been in crashes. They weren't gory. It was a yearbook. He'd take one out and he'd set it down on the table next to the coffee. He never said a thing about it. They got a lot of rails in that county.
-
-If you're somebody who types it then you could slow down.
-
-And if you've ever thought about yourself like that. If you've been lying there with your own two columns and you're putting what you cost on the one side. There's the pills and the rent and the trouble that you are. There's *what have I ever done.* I know that it's coming out red. I'd like to take the pencil out of your hand. They taught you that. It's not a real thing. It's a way of picking out a guardrail and it got loose and it's in your bedroom.
-
-You don't go in a column. You're what the paper's *for.*
-
-If it's got as far as thinking that everybody'd be better off then call somebody. Call 988 in the United States. You could say *I've been doing the math.* They've heard that one. They'll tell you that you left out a line.
-
-## The typewriter:
-
-Her name was Lorna. It was 1973. She was in the pool and there were twelve of them and it sounded like hail.
-
-She had it in the stand. It was just another one. She'd got her eyes on the paper and her fingers were doing it. *Fatalities Associated with Crash-Induced Fuel Leakage.* She'd got nice nails.
-
-*Benefits* she typed. *Savings.* Tab. *180 burn deaths.*
-
-*Unit cost.* Tab. *$200000 per death.*
-
-It was ten to five. Somebody was talking about a sale on shoes.
-
-She hit the return. It went *ding.*
-
-Her hands had stopped. She was looking at them. They were just sitting there on the keys. It took her a second to know what it was that she was hearing. It was that she wasn't hearing anything. It was only eleven of them now.
-
-*180* it said.
-
-She had a brother. He'd got one. It was orange. He was so proud of it. He'd come by on Sunday and he'd taken her around the block and he'd had the radio up. He'd be on his way home. He'd be on the highway about now.
-
-*Lorna?* said the supervisor. *Is there a problem?*
-
-She was looking at that line. There was a space next to it. It'd be about nine letters.
-
-She put her finger on the *D.*
-
-*DANNY* she typed.
+A person who's been made to feel like a number can be stubborn about it. Someone who's been told by a paycheck or a denial letter what he comes to might try asking whoever would be standing at the edge of the well. The answer isn't thirteen million. The person will look at him as if he's asked something in another language.
 
 ## Where the facts are from:
 
-- The Transportation Department's number was about thirteen million dollars as of a couple of years ago and it goes up. The car was the Ford Pinto and the memo was from 1973 and it was sent to the government and it was about all cars rolling over and not only that one and about those who'd be hurt that way in the whole country. It did have those two columns. The one from the bank was signed by Lawrence Summers in December of 1991 and he and the fellow who'd written it said that it was meant to be ironic. I know those things and I didn't look them up. Lorna and Danny and the engineer with the wallet are made up.
+- The transportation figure was around thirteen million dollars a couple of years ago and it gets raised. The memo was signed by Lawrence Summers in December of 1991. The car was the Ford Pinto and the page of figures was written for a government filing about rollovers in all kinds of cars and so it's often described a little wrong. California and a few other places have passed laws against using race and sex to lower those payments. The cave rescue was in Thailand in 2018 and one diver died in the work and another died later. I know those things and I didn't look them up.

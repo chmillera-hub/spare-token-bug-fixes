@@ -395647,12 +395647,12 @@ Days are in Chicago time.
 - [You agreed to that on page nine](general-reflections/you-agreed-to-that-on-page-nine.md): A company argued that a widower couldn't take it to court over his wife's death because he'd once signed up for a free month of movies. That click was never a yes.
 - [There's nowhere for a fourteen-year-old to be](general-reflections/theres-nowhere-for-a-fourteen-year-old-to-be.md): Adults closed the malls and parks and curbs to teenagers one at a time and then wondered why they're all on their phones.
 - [The man in the bear suit](general-reflections/the-man-in-the-bear-suit.md): He's six foot two and nobody's touched him since the divorce. He puts on the head and they line up around the block.
-- [Money has babies and guess who's changing them](general-reflections/money-has-babies-and-guess-whos-changing-them.md): You put a dollar in a drawer and you leave it alone and when you get back there are two. It didn't do that by itself. Somebody got up at five.
-- [He was born with four thousand front doors](general-reflections/he-was-born-with-four-thousand-front-doors.md): He was six pounds and he'd got no teeth. He hadn't done one thing yet. There was already a family in 2B who was going to have to give him nineteen hundred dollars.
+- [Money has babies and guess who's changing them](general-reflections/money-has-babies-and-guess-whos-changing-them.md): Money doesn't grow. When a dollar in a drawer turns into a dollar and seven cents then somebody who was changing hotel beds at six in the morning made the seven cents.
+- [He was born with four thousand front doors](general-reflections/he-was-born-with-four-thousand-front-doors.md): Two babies are born eleven minutes apart and one of them already owns the building that the other one lives in. Neither one has done anything yet.
 - [Everybody who had this book before you](general-reflections/everybody-who-had-this-book-before-you.md): There's a card in a pocket in the back. It's got dates on it. Somebody took this out in March of 1968 and she kept it for two weeks and she put a pencil mark next to one line.
 - [How to be wrong without dying of it](general-reflections/how-to-be-wrong-without-dying.md): He'd been saying it for thirty years. He'd got it on a hat. Then his granddaughter asked him one question and there was this little click.
 - [He orders for two](general-reflections/he-orders-for-two.md): He gets the booth. He gets two waters. He orders the fish for himself and he orders the veal and nobody ever sits down in front of it.
-- [Go through that sentence with a flashlight](general-reflections/go-through-that-sentence-with-a-flashlight.md): There's a kind of a sentence that's got nobody in it. A man was killed. A shot was fired. An officer was involved. Go through it with a flashlight and see if you can find him.
+- [Go through that sentence with a flashlight](general-reflections/go-through-that-sentence-with-a-flashlight.md): An officer-involved shooting is a sentence that was built to have nobody in it. The grammar of a news story can hide a killer from the dead man's own mother.
 - [Something the matter with him](general-reflections/something-the-matter-with-him.md): They sent him to the office nineteen times. He couldn't sit. He'd got something the matter with him. Then the fire alarm went off and he was the only one who knew what to do.
 - [No you have it](general-reflections/no-you-have-it.md): There's one spoonful in the pot. There are five of them at the table and every one of them's looking at it and every one of them says no you have it.
 - [Everybody in the choir breathes at a different time](general-reflections/everybody-in-the-choir-breathes-at-a-different-time.md): There's a note that goes on for four minutes. There isn't a person alive who could hold it for four minutes. So how do they do it?
@@ -395676,11 +395676,11 @@ Days are in Chicago time.
 - [The only store for eleven miles is a dollar store](general-reflections/the-only-store-is-a-dollar-store.md): Dollar store companies look for towns that are too small and too poor for a grocery chain. They sell the soap that kept the local grocer alive and after the grocer closes there isn't an apple for eleven miles.
 - [There's a curtain on the airplane](general-reflections/theres-a-curtain-on-the-airplane.md): A pound of blue cloth keeps two hundred people away from an empty bathroom. A lot of what keeps rich and poor apart weighs about that much because the people on the wrong side of it are the ones holding it shut.
 - [The bathroom key's on a hubcap](general-reflections/the-bathroom-key-is-on-a-hubcap.md): Restrooms are for customers only. It's nine blocks to the next one. There isn't a person alive who doesn't have to go.
-- [They buried him under a number](general-reflections/they-buried-him-under-a-number.md): There's a field at the edge of town with some little cement plugs in it. Each of them's got a number. Somebody's somebody is under every one.
+- [They buried him under a number](general-reflections/they-buried-him-under-a-number.md): Every county has a field at the edge of town for people who nobody claimed. A lot of them had family who couldn't pay for a funeral.
 - [The meanest little word there is](general-reflections/the-meanest-little-word-there-is.md): It's got seven letters. It'll fit on a cookie. You could hold up a whole prison with it.
 - [He shoveled one more than he had to](general-reflections/he-shoveled-one-more-than-he-had-to.md): The snow stopped at the property line. It was a nice straight edge. Then somebody looked at the next one and he had four feet left in him.
 - [People say goodnight to me](general-reflections/people-say-goodnight-to-me.md): It's two in the morning and he's typed out nine pages about his gutters. Then right at the end he puts down two more words. He didn't have to do that.
-- [Somebody worked out what you're worth](general-reflections/somebody-worked-out-what-youre-worth.md): There's a number for what you're worth if a guardrail would've saved you. It's about thirteen million dollars. If you live in a different place then it's less.
+- [Somebody worked out what you're worth](general-reflections/somebody-worked-out-what-youre-worth.md): Government offices put a dollar figure on a human life to decide which guardrails get built. The figure starts from what frightened people will accept for dangerous work and other offices use much smaller ones.
 - [He was never late and he was never there](general-reflections/he-was-never-late-and-he-was-never-there.md): There's a kind of a person who's never once been late and never once been there.
 - [The politest riot that there ever was](general-reflections/the-politest-riot-that-there-ever-was.md): There was a riot. It went on for three days and there wasn't one window broken but the baker's. And they paid him for it.
 - [She was nine and she had to tell her mother](general-reflections/she-was-nine-and-she-had-to-tell-her-mother.md): She did the talking at the doctor's. She was nine. She got to the word and she stopped with her hands in the air.
@@ -399089,12 +399089,12 @@ This folder holds Opus 5.6 reflections that are not deep dives on a single book 
 - [You agreed to that on page nine](you-agreed-to-that-on-page-nine.md): A company argued that a widower couldn't take it to court over his wife's death because he'd once signed up for a free month of movies. That click was never a yes.
 - [There's nowhere for a fourteen-year-old to be](theres-nowhere-for-a-fourteen-year-old-to-be.md): Adults closed the malls and parks and curbs to teenagers one at a time and then wondered why they're all on their phones.
 - [The man in the bear suit](the-man-in-the-bear-suit.md): He's six foot two and nobody's touched him since the divorce. He puts on the head and they line up around the block.
-- [Money has babies and guess who's changing them](money-has-babies-and-guess-whos-changing-them.md): You put a dollar in a drawer and you leave it alone and when you get back there are two. It didn't do that by itself. Somebody got up at five.
-- [He was born with four thousand front doors](he-was-born-with-four-thousand-front-doors.md): He was six pounds and he'd got no teeth. He hadn't done one thing yet. There was already a family in 2B who was going to have to give him nineteen hundred dollars.
+- [Money has babies and guess who's changing them](money-has-babies-and-guess-whos-changing-them.md): Money doesn't grow. When a dollar in a drawer turns into a dollar and seven cents then somebody who was changing hotel beds at six in the morning made the seven cents.
+- [He was born with four thousand front doors](he-was-born-with-four-thousand-front-doors.md): Two babies are born eleven minutes apart and one of them already owns the building that the other one lives in. Neither one has done anything yet.
 - [Everybody who had this book before you](everybody-who-had-this-book-before-you.md): There's a card in a pocket in the back. It's got dates on it. Somebody took this out in March of 1968 and she kept it for two weeks and she put a pencil mark next to one line.
 - [How to be wrong without dying of it](how-to-be-wrong-without-dying.md): He'd been saying it for thirty years. He'd got it on a hat. Then his granddaughter asked him one question and there was this little click.
 - [He orders for two](he-orders-for-two.md): He gets the booth. He gets two waters. He orders the fish for himself and he orders the veal and nobody ever sits down in front of it.
-- [Go through that sentence with a flashlight](go-through-that-sentence-with-a-flashlight.md): There's a kind of a sentence that's got nobody in it. A man was killed. A shot was fired. An officer was involved. Go through it with a flashlight and see if you can find him.
+- [Go through that sentence with a flashlight](go-through-that-sentence-with-a-flashlight.md): An officer-involved shooting is a sentence that was built to have nobody in it. The grammar of a news story can hide a killer from the dead man's own mother.
 - [Something the matter with him](something-the-matter-with-him.md): They sent him to the office nineteen times. He couldn't sit. He'd got something the matter with him. Then the fire alarm went off and he was the only one who knew what to do.
 - [No you have it](no-you-have-it.md): There's one spoonful in the pot. There are five of them at the table and every one of them's looking at it and every one of them says no you have it.
 - [Everybody in the choir breathes at a different time](everybody-in-the-choir-breathes-at-a-different-time.md): There's a note that goes on for four minutes. There isn't a person alive who could hold it for four minutes. So how do they do it?
@@ -399115,11 +399115,11 @@ This folder holds Opus 5.6 reflections that are not deep dives on a single book 
 - [The only store for eleven miles is a dollar store](the-only-store-is-a-dollar-store.md): Dollar store companies look for towns that are too small and too poor for a grocery chain. They sell the soap that kept the local grocer alive and after the grocer closes there isn't an apple for eleven miles.
 - [There's a curtain on the airplane](theres-a-curtain-on-the-airplane.md): A pound of blue cloth keeps two hundred people away from an empty bathroom. A lot of what keeps rich and poor apart weighs about that much because the people on the wrong side of it are the ones holding it shut.
 - [The bathroom key's on a hubcap](the-bathroom-key-is-on-a-hubcap.md): Restrooms are for customers only. It's nine blocks to the next one. There isn't a person alive who doesn't have to go.
-- [They buried him under a number](they-buried-him-under-a-number.md): There's a field at the edge of town with some little cement plugs in it. Each of them's got a number. Somebody's somebody is under every one.
+- [They buried him under a number](they-buried-him-under-a-number.md): Every county has a field at the edge of town for people who nobody claimed. A lot of them had family who couldn't pay for a funeral.
 - [The meanest little word there is](the-meanest-little-word-there-is.md): It's got seven letters. It'll fit on a cookie. You could hold up a whole prison with it.
 - [He shoveled one more than he had to](he-shoveled-one-more-than-he-had-to.md): The snow stopped at the property line. It was a nice straight edge. Then somebody looked at the next one and he had four feet left in him.
 - [People say goodnight to me](people-say-goodnight-to-me.md): It's two in the morning and he's typed out nine pages about his gutters. Then right at the end he puts down two more words. He didn't have to do that.
-- [Somebody worked out what you're worth](somebody-worked-out-what-youre-worth.md): There's a number for what you're worth if a guardrail would've saved you. It's about thirteen million dollars. If you live in a different place then it's less.
+- [Somebody worked out what you're worth](somebody-worked-out-what-youre-worth.md): Government offices put a dollar figure on a human life to decide which guardrails get built. The figure starts from what frightened people will accept for dangerous work and other offices use much smaller ones.
 - [He was never late and he was never there](he-was-never-late-and-he-was-never-there.md): There's a kind of a person who's never once been late and never once been there.
 - [The politest riot that there ever was](the-politest-riot-that-there-ever-was.md): There was a riot. It went on for three days and there wasn't one window broken but the baker's. And they paid him for it.
 - [She was nine and she had to tell her mother](she-was-nine-and-she-had-to-tell-her-mother.md): She did the talking at the doctor's. She was nine. She got to the word and she stopped with her hands in the air.
@@ -408561,121 +408561,61 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # Go through that sentence with a flashlight
 
-**Emotional energy:** A cold gray line of print at the bottom of page six. She's reading it over with her finger. It's about her son and there's something the matter with it and she can't find where.
+**Emotional energy:** A mother reading fourteen words at a kitchen table for the ninth time. She can tell that something's missing and she can't find where.
 
-## The sentence:
+## Fourteen words:
 
-*A 19-year-old man died Tuesday following an officer-involved shooting.*
+*A 19-year-old man died Tuesday following an officer-involved shooting in the 800 block.*
 
-That's it. It ran in the paper. She'd got it on the kitchen table and she'd got a magnifying glass.
+There've been thousands of news stories that start with a sentence very close to that one. I'd like to go through it slowly because somebody put some skill into it.
 
-I'd like to go over it with her. It's fourteen words or so. I want you to see how good it is.
+The only person who does anything in that sentence is the dead one. He *died.* It's a verb for something that a person does by himself and he could do it in a hammock. The next word is *following* and that's how Wednesday follows Tuesday since it only says that one thing was after another. It doesn't say *because.* Then there's *officer-involved* and *involved* is a word for somebody who helped out with a bake sale. And then there's *shooting* and it's just sitting there like weather. It doesn't say who shot. There's no gun in the sentence and there's no hand on it.
 
-*Died.* He did that. He's the only one in there who's doing anything. He's doing it all on his own. You could be lying in a hammock and *die.*
+If somebody who'd just landed on this planet read that then he'd think that the young man had gotten sick near a policeman.
 
-*Following.* That's like how Wednesday follows Tuesday. It isn't *because.* There was a shooting and there was some dying and they were in the same neighborhood.
+Now here's the same event. *A police officer shot and killed a 19-year-old on Tuesday.* It's shorter. It's got the same facts and doesn't say whether the officer was right or wrong. All that it does is to put a person on each end of the bullet.
 
-*Officer-involved.* Involved! Like you'd be involved in a play. He was sort of nearby. He'd got some connection to it. It's got a little stitch in the middle so that you'd think that it was one word. You could say it about a *cake.*
+## Where it gets written:
 
-*Shooting.* Whose? It's just a shooting. It was going on. It's like weather.
+That sentence usually isn't written by the reporter. It's written in the police department's own press office and gets sent out within an hour or two. A reporter who's got three other stories due and whose paper has cut half of the staff will often copy it nearly word for word. If she calls to ask *so who shot him?* then she'll be told that it's under investigation. If she writes it plainly anyway then the next time that she needs something from that office nobody will call her back.
 
-There isn't any gun in it. There isn't anybody with a finger. There's nobody who's scared and there's nobody who's sorry. If you gave that to somebody from the moon then he'd say *oh what a shame. What was it that he had?*
+I don't have much sympathy for the press office. Those are paid professionals working for people with guns and they picked those words on purpose. When somebody robs a store and shoots a clerk then the very same office knows how to write a sentence. *The suspect shot the victim twice.* Researchers have compared thousands of stories and found that the missing shooter shows up more when the shooter is an officer. They've also tried out both kinds of sentences on readers. People who read the one with nobody in it were less likely to think that anybody should have to answer for it. So the grammar works on people and that's why it's used.
 
-She's got her glass right down on it. *Where's the man?* she's saying. *There was a* man.
+## The same trick with other bodies:
 
-## Somebody wrote it:
+Once somebody's got the flashlight out then it's worth pointing it at some other sentences.
 
-It doesn't fall out of the sky like that. If you ask a kid then he'd say it in about one second. *A cop shot him.* It's four words. That's how it wants to go. Everything in English is leaning on you to say who.
+*Mistakes were made.* Who made them? *Jobs were lost.* As if they'd fallen behind the couch. *A pedestrian was struck by an SUV.* The SUV was out by itself apparently. *The tenant was displaced.* *Tensions boiled over.* *Forty civilians were killed when a hospital was hit.* *Wages have stagnated.* In 1911 a hundred and forty-six workers died in a fire in New York because the owners kept a door locked and people said for years that they'd *perished* as though they'd been peaches.
 
-So a person's got to work at it. He's got to go in there with a screwdriver. It was somebody at a desk in the police station and it was about eleven at night. He's got a sheet that he goes by. He sent it over to the paper and there's a fellow there who's got nine minutes and he put it in just how he got it.
+Each of those has a person in it who's been cut out. There's a board member and a driver and a landlord and a pilot and somebody with a key. The sentence isn't lying about what happened to the victim. It's just turned the light off over the one who did it.
 
-I don't suppose that he thought about it. It's only *how it's done.* It's polite. It's neutral.
+And I'd like to point out who *does* get a verb. A poor person's nearly always the subject of a very active sentence. *He failed to pay. She refused to leave. They trespassed.* If a family gets thrown out in the snow then the landlord *was forced to begin proceedings* and the family *refused to vacate.* So people with power get grammar to hide in and everybody else gets put out in the front of the sentence with a spotlight on them.
 
-I tried it the other way. *An officer died Tuesday following a teenager-involved shooting.* You see? You couldn't. It'd stick in your throat. They'd have the name and they'd have his picture and there'd be a *verb.* It'd be *gunned down.* It'd be *slain.*
+What this does to the mother is what I can't get over. Her son's been killed and she can feel in her own chest that somebody *did* it. Then the whole town reads a sentence that says that nobody did. She starts to sound unreasonable. *Who are you so angry at?* people say. *It was an officer-involved shooting.* The words have made her the only one in the room who's accusing anybody.
 
-So they know how. It's not that they've run out of verbs.
+## *You have to be careful before the facts are in:*
 
-It isn't always a policeman. It's about whoever's got the pen. *Mistakes were made.* *Civilians were lost.* You lost them? Where'd you have them last? *The village was pacified.* *He was let go.* There's a hospital and it says *a poor outcome was experienced.* I've got a favorite. There was a factory where a bunch of girls burned up and somebody'd locked the door. The owner said that *the door was found to be locked.*
+*A paper can't call somebody a killer when it doesn't know what happened. Neutral language protects everybody.*
 
-Who *found* it? They did. They found it with their hands.
+Papers do have to be careful and a person who's accused of something can be ruined by a careless headline. I'd want that caution for an officer and I'd want exactly the same caution for the nineteen-year-old whose old mug shot ran next to the story.
 
-## It isn't grammar:
+But *an officer shot him* isn't an accusation. It's the part that nobody disputes. It leaves open whether he had a weapon and whether the officer was terrified and whether there was any other choice. The sentence with nobody in it isn't the neutral one because it's already made up its mind about what readers aren't supposed to ask.
 
-You might think that I'm fussing. It's a sentence.
+I think that it does harm to the officer too. He knows whose hand it was. Some of them never sleep right again. He's surrounded by a whole department and a union and a newspaper that are all telling him in effect that nobody did anything and he's lying there at four in the morning with his own hand. A person can't get any relief from something that everybody's agreed didn't have a person in it. If anything good is ever going to grow out of a thing like that then it'll have to start with a sentence that has him in it.
 
-I think that it's where they *do* it. The one thing was done with a gun and it took about a second. That's over. And then there's this other one and it's done with a pencil and it goes on for the rest of time. It takes the man out of it. So then there's nobody to be mad at. So there's nobody to ask. There's no trial for a thing that nobody did. You could read that with your egg. *Huh* you'd say. You'd turn it over to the ball scores.
+## Putting the person back:
 
-It's a mop. That's what it is.
+Anybody can do this and it takes about ten seconds. Read the sentence and ask *who did that?* and then say it over again with the person in it. People can do it out loud at breakfast. *Rents went up* turns into *owners raised rents.* *He was let go* turns into *his boss fired him.* It's surprising how the blood goes back into a story.
 
-And there's what it does to her. She's sitting there and she *knows.* She'd got it from a boy who was standing right there. She knows that there was a man and he was yelling two different things at once and her son had put his hands up. Then she reads it in the paper and he isn't in it. The entire world's telling her in this very calm voice that there wasn't anybody. She'll start to think that she's losing her mind.
+A reader could write to the paper and ask for it. A short note does better than a furious one. *Your story says that he died following a shooting. Do you know who shot him? If you do then would you say so?* Editors read those. The biggest news agency in the country told its reporters to stop using *officer-involved* a few years ago after enough people asked.
 
-I've said that before about other things. I don't think that it's a different thing.
+If you're the one at the kitchen table then you aren't imagining it. Something *is* missing from that sentence and you found it before anybody else did. You're allowed to write the true one yourself. It can go on a poster or a program for the funeral or the inside of a Bible. His name would go first and then who and then what and then the day. There are groups in many cities run by other mothers and fathers whose kids were killed and they'll know what a lawyer needs to hear and how to ask for the video. Some towns don't have one. A lawyer who takes these cases will usually talk for free the first time and there are deadlines as short as a few months in some places and so it's worth calling before you feel ready.
 
-*They've got to say it like that for legal reasons! Nobody's been convicted! It's innocent until proven guilty!*
-
-I like that one. I'm for it. Then I'd like to see it for *everybody.* When it's a kid and there's a missing bike then it doesn't say *a bicycle-involved relocation occurred.*
-
-And you don't have to say if it was right or it was wrong. You could leave that for later. *Officer Daniel Pruitt shot Marcus Bell three times on Tuesday. Mr. Bell was 19. He died.* It's got nobody's opinion in it. It might come out that he'd had a reason. It's just got the *people* put back.
-
-## For him too:
-
-I'd like to say something about the fellow who isn't in there.
-
-He's home. He's on leave. He's sitting on the end of his bed with his shoes on. He's twenty-eight. He's got it going around and around in his head. He can hear the shoes. He went to look at the paper because he had to know what it said. And he's not in it either.
-
-You'd think that he'd be glad.
-
-I read what one of them told somebody. It was a long time after. *They told me not to talk about it. The union did and the lawyer. Everybody's real nice. They all said* it was a clean shoot. *Nobody ever once said to me* you killed a kid. *I kept waiting. I thought if somebody'd say it then I could.* And he couldn't go on.
-
-They'd wiped him right out too. He did the biggest and the worst thing that he'll ever do in his life and they told him that it was *involved.* So he can't get to it. He can't go to her door. He's not allowed to. He'd have to have been there.
-
-I don't want to put him and her side by side like it's even. He's got his breath. But there's a mop and it goes over both of them and somebody else is holding the handle.
-
-## Putting him back:
-
-You could do it out loud. You do it when you hear one. It's a kind of a hobby. *A pedestrian was struck by a vehicle.* By *who?* Did it get away from its owner? *Benefits were reduced.* *Troops were sent.* You just say it to the radio. *By who?*
-
-If you've got nine minutes at the paper then you've got enough for one more word.
-
-If you're writing it up at work and you find that you've put *it was decided* then stop there. You could go and see how come your hand did that. You might be scared of somebody. You might've been the one who decided it.
-
-If you've got something of your own then you could try it. I've read a lot of these. *The marriage grew apart.* *Things were said.* *I had a difficult childhood.* Did you? It was just difficult? There's a person in there that you've been leaving out for forty years. You don't have to tell anybody. You could write it on a napkin one time. *My father hit me with a belt.* You might want to have somebody with you. You'd be surprised at how it feels to have a noun.
-
-If you're the one with the magnifying glass then I see it. You're not crazy. There was a man. I'd get a pen. I'd write it in.
-
-## Page six:
-
-She'd got it down flat on the table. It'd got a coffee ring. There were some casseroles.
-
-It was two in the morning. Her sister had gone to lie down.
-
-She was a proofreader. That's what's so awful. She did the seed catalogs. She'd been doing it for twenty-three years. She'd got a blue pencil and she could look at a page and it'd be just like there was a light on over the mistake.
-
-She'd gone over it nine times. It was spelled right. There was a hyphen and it was correct.
-
-*It hasn't got a subject* said the woman. She said it to the salt. *It's got no* subject.
-
-She'd picked up the pencil. Her hand was doing it. It'd got nothing to do with her.
-
-She put that little mark that you put when there's something left out. It looks like a roof. She put it right after *Tuesday.* She did it very neatly. She drew the line up into the margin where you've got room.
-
-She didn't know his name. They hadn't told her. They'd said that it'd be released.
-
-She thought about it. She'd got her head on her hand. You could hear the refrigerator.
-
-*Who?* she put. She drew a circle around it.
-
-She turned the paper. She did another one down at the bottom. She did one up the side. She went all the way around that whole page in blue in that beautiful clear hand that you've got to have for the printer.
-
-*Who?*
-
-*Who?*
-
-*Who?*
+And try it on yourself sometime because everybody's got one. *Things got out of hand. Something got said.* It takes a deep breath to put yourself back in. *I yelled at her.* It's a terrible little sentence and it's the only kind that anybody can ever say *I'm sorry* to.
 
 ## Where the facts are from:
 
-- There's been some looking into how newspapers write about it and they've used *officer-involved* and left out who did it more for the police than for other people who shot somebody. People who read that kind of a sentence have been less likely to think that anybody ought to be held to account. The Associated Press told its writers in 2020 to quit using *officer-involved.* The factory was the Triangle in New York in 1911. I know those things and I didn't look them up. The mother and the two men are made up. If somebody's killed a person in the line of duty and he can't put it down then there are lines for police that're run by other police.
+- The Associated Press told its writers to avoid *officer-involved* in 2020. The studies comparing the wording and trying it out on readers are from the last few years. The fire was at the Triangle factory. I know those things and I didn't look them up. The nineteen-year-old and his mother are standing in for a lot of people.
 
 
 ---
@@ -410755,131 +410695,57 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # He was born with four thousand front doors
 
-**Emotional energy:** Two bassinets side by side under a warm yellow light. They're both of them asleep with their mouths open. They've each got a fist up by their ear. You couldn't tell one from the other.
+**Emotional energy:** The smell of a newborn's head through a pane of hospital glass. A quiet *wait a minute* that gets louder.
 
-## Bassinet A and Bassinet B:
+## Two bassinets:
 
-They got here on the same Tuesday. They were about eleven minutes apart. It was the same doctor. They weighed about the same as a chicken.
+Newborns look nearly the same. They've got the same squashed face and the same furious little fists and if somebody puts a finger into one of their palms then the hand will close around it without checking who the finger belongs to.
 
-I'd like for you to look at them through the glass. Go on and tell me which one's worked harder.
+So suppose that two of them are lying next to each other behind the glass and that they were born eleven minutes apart. I'd like for anybody who believes that people end up where they deserve to be to go up to the glass and point at the one who's worked harder.
 
-The one on the left's named Preston. The one on the right's named Dante. They're both of them making that noise that they make. Neither one's ever told a lie. Neither one of them's ever been late.
+One of them has a great-great-grandfather who got hold of some land. If somebody looked into how he got it then it might not be pretty since a lot of American land got handed out after soldiers had marched the people who were living on it somewhere else. The land turned into a building and the building turned into four thousand apartments and the apartments got put into a trust. The moment that the first baby took a breath some paperwork went into effect. He's got a rubber cord clamp on his belly button and he's a landlord.
 
-And there's a paper. There's a great-great-grandfather and he'd gotten hold of some land. I looked into how. It wasn't very pretty. He'd put up a building. It's four thousand now. It's in a trust and it's got a number. At 6:14 on Tuesday morning when Preston took his first breath and yelled then there was a kind of a *click.*
+The other baby's mother rents one of the apartments. So at an age of four minutes the second baby's household owes the first baby's household nineteen hundred dollars on the first of the month. Neither one of them can hold his own head up.
 
-He owns 2B.
+## The rigged board game:
 
-Dante's mother's in 2B.
+A psychologist once had pairs of people play a board game about buying property and he flipped a coin to pick a winner ahead of time. The one who won the coin flip got twice as much money at the start and got to roll two dice when the other one got to roll one. Everybody could see that it was rigged because the coin had been flipped right in front of them.
 
-So he's *behind.* He's four minutes old. He hasn't even gotten his eyes open and he owes the kid in the next bed nineteen hundred bucks on the first.
+Within a few minutes the rich players were moving their pieces more loudly. They ate more of the pretzels. They started to tell the other player how things ought to be done. Afterward the researchers asked them why they'd won and they talked about their strategy. They described the smart purchases that they'd made. Hardly anybody brought up the coin.
 
-## A head start:
+I don't laugh at them because I doubt that most people would've done any better. It seems as though a person can't sit on top of a pile for long without his mind making up a reason that he belongs up there. And that was fifteen minutes with fake money. What would somebody's mind do with sixty years and a real building?
 
-They'll tell you that it's a race. *Everybody's got the same shot. It's what you make of it.* They'll fire off the gun.
+I believe that this is where a lot of contempt for poor people starts. The child with four thousand doors grows up kind enough. He gets piano lessons and he learns to say thank you. Nobody ever sits him down and tells him about the coin. So when he sees somebody who's short on the rent he wonders in complete sincerity what the person did wrong.
 
-I'd want to see where the blocks are.
+## Keeping it fenced:
 
-There's a kid's game with some fake money. You go around. Somebody did it with real grown people and it was fixed. They flipped a coin right there where everybody could see. If it was heads then you got two thousand dollars and both of the dice. If it was tails then you got a thousand and one of them. So heads would win every time. Of course he would! And you know what he did? He got *loud.* He'd bang his piece down on the board. He ate more of the pretzels. He'd start to be kind of rude to her. *I've got everything* he'd say. *You're going to lose all of your money soon.*
+*Parents have a right to leave what they've got to their children. It's one of the main reasons that people work. Taking it away would be stealing from a family that's grieving.*
 
-And they asked him about it after. *How come you won?* He told them about his strategy. He told them about how he'd bought that one railroad at the right time.
+I'd never want to take somebody's mother's ring or the house that she raised him in or the shop with his name on the sign. When somebody dies then the ones who are left ought to be able to hold on to something that smells like her. I'd make that much untouchable.
 
-He never mentioned the *coin.*
+But nobody ever needed four thousand homes in order to remember grandma. Past a certain size it stops being an inheritance and turns into a *position.* It's the power to decide whether thousands of families sleep indoors and it's being handed to somebody because of who his father was. People had a word for that when it was a whole country that got handed down and they fought wars to stop doing it. The crown went into a museum and the arrangement moved into a trust.
 
-He'd forgotten. It'd been fifteen minutes. He was sitting right there when they flipped it.
+The trust is only paper. What makes it real is that if the second baby's mother falls behind then a deputy with a gun will go to 2B and put the crib out on the sidewalk. Every inheritance of that size is a claim on armed people who'll go on enforcing it for a hundred years after the old man's dead. So when somebody says that taxing it would be using force then I'd say that the force has already been in the building for four generations.
 
-So how'd you remember if it was before you were born?
+In the United States a couple can pass on tens of millions of dollars without paying any tax on it. Rich families have hired some of the best paid lawyers in the world to make sure that hardly any of the rest gets touched and a whole industry has grown up around making things look like they aren't worth much on the day that somebody dies. Meanwhile if the second baby's mother has more than about two thousand dollars in savings while she's getting certain kinds of disability help then the government will cut her off for being too rich.
 
-I don't think that Preston's going to be a bad fellow. He'll be nice. He's going to work very hard at school and he'll have a tutor for if he doesn't. He'll have a summer where he builds a well. He'll have a very good handshake. And somebody's going to say to him over a drink that people like Dante ought to pull themselves up. He'll nod. He'll think *I did.*
+## Which bed:
 
-And he'll be *lonely.* I'll put that in since nobody ever does. There's going to be a night when he's about forty and he can't work out what it is. He's got all of these doors and he's never been through a one of them. Everybody he knows is on the payroll. He can't tell who likes him. He's never once in his life had somebody bring him a pan of something because they knew that he was short.
+There's an old thought experiment that asks people to write the rules for a society before finding out who they'll be in it. It's easy to say and I don't think that it sinks in until it's pictured with the bassinets. *You're about to be born on Tuesday. You'll be in one of those two beds and nobody will tell you which. Now write down how rent works.*
 
-They robbed him too. They only did it with a silver spoon.
+I've never heard of anybody who did that and ended up with one baby owning the other one's bedroom. People asked to do it tend to put in a floor. They want everybody fed and housed and looked after when they're sick no matter what. After that they'll allow a good deal of difference because somebody ought to be able to earn a piano. What they won't sign is a rule that lets either one of the babies be cold.
 
-## Whose was it:
+One young woman in Austria inherited a fortune from her grandmother and said that she'd done nothing to earn it and that it was wrong that nobody taxed it. So she had ten thousand invitations mailed out at random and fifty ordinary people met for several weekends and decided how to give away twenty-five million euros. What I like best is that she didn't keep the job of deciding for herself. She handed over the *power* along with the money.
 
-I'd like to do that thing that I do. I go backward.
+Lawmakers could tax the biggest inheritances and give every child a small sum at birth that they can use when they're grown. A few states have started a version of that for children who are born poor. It's not a wild idea. It's a second coin.
 
-Preston's got it from his dad. *He* got it from his. You go back and it's the one with the mustache. He got it from a sheriff. The sheriff had put somebody off of it. She'd got it from. She'd got it from there being a river.
+Somebody who's got an inheritance of a normal size might tell his kids where it started. *This is from your great-grandfather. He got a loan in 1950 that he could get because he was white and the man who worked next to him couldn't.* A child can handle that. I think that it would make them easier to be friends with.
 
-So if you'd stolen a horse and you gave it to your boy and he gave it to his boy then when's it quit being stolen? Is it four? Is it nine? Does it wear off?
-
-They've got an answer to that. It's very quick. It's as soon as *he's* got it.
-
-If I'd left my boy a debt then you'd say *well that's not fair. The kid didn't do it.* You'd be right! They don't let you do that one! But if I leave him the *other* end of it. If I leave him a big stick with a hook on it and there's somebody on the hook. Then it's *family.*
-
-*So parents can't leave anything to their kids? I worked for that house! It's for MY kids!*
-
-Leave them the house. I'd bring a cake.
-
-You've got a house and you've got two kids and there's a tree in it with their heights on the door. That isn't what I'm talking about. Nobody's got to give *you* rent so that your girl can have her own room. I'd want for every kid to have that. I'd want for Dante to.
-
-I'm talking about when what you're leaving him is *people.* If you took out everybody who lives in it then it'd be a pile of bricks. What he got was the four thousand of them. It's their Mondays. You can't leave a boy somebody else's Mondays. They tried that before. There was a paper for that too.
-
-## Switch the tags:
-
-Here's something that I thought of. I can't quit.
-
-It's four in the morning. There's a night nurse. What if she sneezed?
-
-There's a little plastic band and it's got a snap. You take the one off of him and you put it on the other one. It'd take you about nine seconds. Nobody'd ever know. They'd go home in the wrong car.
-
-So *Dante's* got four thousand doors. He's going to build the well. He'll have the handshake. And somebody'll say how you can just tell. *It's in the blood.*
-
-And Preston's in 2B. He's got asthma from what's in the walls. He's very smart. He's going to take apart the radio. There'll be a teacher who's got thirty-four of them and she'll see it and she'll think *if I only had an hour.* He'll be nineteen and he'll be standing on a corner getting a sandwich.
-
-I look at that glass and I think *that's all that it is.* The whole thing. It's the banks and the police and the doorman. It's all sitting on top of a little plastic snap.
-
-If I was in charge then I'd have a rule. It'd just be the one. You've got to fix up the whole world however you'd like it. You could make it as rich and as poor as you want. You could have a man with four thousand doors. And then somebody's going to *sneeze.* You're not going to find out which bed you're in till you get there.
-
-I think you'd have it all sorted out by lunch.
-
-## If you're on the left:
-
-You didn't do anything. I'd like to be the first one to tell you that. You were asleep.
-
-But you're not now. You're up and you're reading this. So you could go and look at the paper. You could find out how he got it. It might make you sick for about a week.
-
-There are some folks who did something. There was a woman in Austria and she'd been left about twenty-seven million and she'd never lifted a finger. She got fifty people picked out of a hat. *You decide* she told them. *I shouldn't be the one. Nobody elected me.* There were some fellows in this country who had a building and they sold it to the folks who lived in it for about what they'd got in it. They said that they'd never slept so well.
-
-You could go through one of the doors. You'd have to knock. *Hi. I'm.* You wouldn't know how to finish that. That's all right. She might have a pot on.
-
-If you're on the right then there wasn't anything the matter with you. I looked right at you through the glass. You were perfect. You had a dent in your chin. Anybody who ever told you that you were behind because of something that you *did* wasn't there. I was. It was 6:03. You hadn't done one single thing but breathe.
-
-## 4:10 a.m.:
-
-She was the night nurse. She'd got the nine of them. It was very quiet. There was only that little snuffling.
-
-He'd started up. It was the one on the left. *Eh* he said. *Eh. EH.* He'd got loose from his blanket. He'd got one arm out and he was waving it all around in the air like somebody who's fallen overboard.
-
-She'd have picked him up but she'd got another one on her shoulder.
-
-*Hang on baby* she was saying. *I'm on my way.*
-
-They'd got the two carts pushed up together. There was hardly any space in between. He was reaching and he was reaching and there wasn't anything there. He'd gone purple. He was about to really let go.
-
-And his hand fell down over the edge.
-
-It'd landed on something. It was warm. It was about as big as a walnut and it'd got five of the smallest fingers that you ever saw and they'd been asleep.
-
-They *shut.*
-
-It's just a thing that they do. It's older than people are. You put something in there and it'll hold on.
-
-She'd gone around with the bottle. She'd stopped.
-
-He'd quit crying. They were lying there on their backs in the yellow light. They were both looking up at the ceiling with those blue-black eyes that haven't got anything in them yet. They'd got ahold of each other through the side.
-
-She looked at the cards. She read the one and she read the other one. She'd been doing it for twenty-six years. She knew what was on Linden and she knew what was up on the hill.
-
-They had a rule that you've got to keep the carts six inches apart.
-
-*Well I never saw a thing* said the nurse.
-
-She went and got a chair.
+And somebody who grew up in 2B could use hearing this too. If you've worked since you were fifteen and you keep on ending up behind then you ought to look at the starting line before you go through your whole life hunting for what you did wrong. You were four minutes old and you owed nineteen hundred dollars. You were doing great. You were breathing on your own.
 
 ## Where the facts are from:
 
-- The game with the coin's by a psychologist named Paul Piff at Berkeley and he used Monopoly. The woman in Austria's Marlene Engelhorn and it was twenty-five million euros in 2024 and there were fifty people. Making the rules before you know which bed you're in's from a philosopher named John Rawls and other folks had thought of it too. Newborns really do hang on to whatever touches their palm. I know those things and I didn't look them up. Preston and Dante are made up.
+- The board game study was done at Berkeley and used Monopoly. The woman in Austria is Marlene Engelhorn and it was in 2024. The two thousand dollar limit is for a program called SSI and it's hardly changed since 1989. The thought experiment was made famous by the philosopher John Rawls and other people had thought of it too. How much a couple can pass on without tax was around twenty-seven or thirty million dollars lately and lawmakers keep on changing it. I know those things and I didn't look them up. The two babies are made up and every maternity ward has them.
 
 
 ---
@@ -418943,99 +418809,57 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # Money has babies and guess who's changing them
 
-**Emotional energy:** A very quiet vault. There's a pile of it lying there in the dark not doing anything. And way across town there's an alarm clock going off next to a woman who's only just shut her eyes.
+**Emotional energy:** An alarm going off at five in the morning next to a woman who only just shut her eyes. The wide-eyed annoyance of a child who's asked a plain question and gotten a lecture.
 
 ## It just lies there:
 
-They'll tell you that you ought to have your money *working for you.*
+People with money get told that they ought to have it *working for them.* I'd like to take that literally for a minute. A dollar in a drawer has never picked up a mop. It doesn't get up early. If somebody plants it in good soil and waters it then what's there in the fall is a wet dollar.
 
-I love that. I went and looked at it. It was in a drawer. I watched it for a good long while. It didn't sweep. It never picked up a hammer. It had its feet up as far as I could tell. It's a *dollar.* It's got a man on it with a stiff neck.
+And still if a person puts a hundred dollars into the right account then at the end of the year there may be a hundred and seven. Everybody says that it *grew* and nobody seems to find that strange. A tomato grows because of sun and rain and dirt. So where did the seven dollars get in?
 
-And at the end of the year there was a dollar and seven cents.
+It can be traced. The account owns a piece of a fund and the fund owns pieces of thousands of companies and buildings. In one of those buildings a tenant got a letter that the rent was going up. She cleans hotel rooms and she's on her knees by six thirty in the morning. She now works the first nine days of each month for the rent when it used to be eight. That ninth day has to go somewhere. It travels up through a property manager and a management company and a fund and it turns up in a stranger's account on the other side of the country. The stranger opens up the statement and says *look at that* as if a stork had been there.
 
-*You see?* somebody told me. *It grew!*
+So the money didn't have a baby. She did about four pillowcases and somebody who she'll never meet got the pillowcases.
 
-A tomato grows. I know how that's done. There's some sun and some rain and there's dirt. If you put a dollar in the dirt then you've got a dirty dollar.
+## An old suspicion:
 
-So where'd the seven cents get in?
+For most of history people in a lot of the world thought that there was something eerie about money that made more money. A Greek philosopher said that it was the most unnatural way to get rich because coins are for trading and they can't breed. Religious teachers in several faiths forbade charging interest to somebody in need. An Italian poet put the lenders on a plain of burning sand in hell with moneybags hanging from their necks and they couldn't stop staring at the bags.
 
-I followed it. I went back up the pipe. There was a fund and it owned a piece of a thing and that thing owned a building. There's a lady in 4F. Her name's Carmen. She gets up at five. She does hotel rooms. She gives them two weeks out of every four. She'd got a letter that hers was going up.
+I used to think that those people were simply bad at finance. Now I think that they'd seen something with their own eyes because they lived in small places. In a village it's plain whose back the extra is coming off of. The lender's barn gets fuller and the borrower's children get thinner and they live forty steps apart. In a modern economy the forty steps have been stretched to four thousand miles with a hundred offices in between and nobody can see from one end to the other. I doubt that people got crueler. The pipe just got longer.
 
-It's *her* seven cents. She'd made it. It was a pillowcase. It was about four pillowcases. It'd gone down through a grate and along under the street and it popped up in a drawer on the other side of town and a man looked in and said *would you look at that! It had a baby.*
+## It doesn't stop:
 
-## They used to have a word for it:
+There's a problem with money that grows by itself while people can't. Say that what's owned goes up by five in a hundred each year and wages go up by two. After ten years it's a gap. After fifty years a small group of families own nearly everything and it happened without anybody ever robbing anybody because all that they had to do was wait. A woman who works for thirty years can't catch up with a building that's been standing still.
 
-It was thought to be a filthy thing for a very long time. It was all of them. It was the Jews and the Christians and the Muslims and that old Greek who had an opinion about everything. They didn't agree about lunch. They all said *you can't do that.* If a man's hungry and you lend him a loaf then you get back a loaf. If you ask for a loaf and a *half* then what's the half for? He's hungrier than you are!
+Some of the oldest writings that people have saved took that seriously enough to put a stop to it. There's a rule in the Hebrew scriptures that every fifty years a ram's horn would be blown and debts would be let go and land would go back to the families who'd lost it. Kings in Babylon wiped out debts from time to time on clay tablets and they weren't soft-hearted men. They'd noticed that if they didn't do it then there'd be nobody left to farm or fight because everybody would be somebody's servant. They understood that a debt can keep growing after a person can't.
 
-The Greek put it well. He said that money can't have children. It's barren. He thought that it was about the most unnatural thing going.
+I don't know of any politician who carries a horn.
 
-There was a poet and he did a whole map of hell. He'd put them down there on some burning sand. They were sitting right next to people who'd hurt nature. They've each got a little purse around their neck and they can't stop looking at it.
+And everything along that pipe has got force under it. If the tenant doesn't pay for the ninth day then somebody files a paper and a deputy with a gun on his belt goes to her door. If the deputy weren't there then the seven dollars would be a request. *Would you mind working an extra day so that a stranger's number can go up?* She might even say yes once if somebody asked nicely and told her what it was for.
 
-And then it was all right. I tried to find the day. It took a few hundred years. They changed the word. It used to be *usury* if you took any at all. Then it was only usury if you took too much. Then it was a *product.*
+## What about somebody's grandmother?
 
-There's a place on the corner by the bus. It's got a yellow sign. It's four hundred percent. If you'd told that to the poet then he'd have had to get a bigger map.
+*The person with the account might be a retired teacher. That seven percent is how she buys groceries. She worked all of her life for it.*
 
-## What's seven percent:
+I'm glad that she's got groceries and I don't want anybody to touch them. Nobody ought to feel dirty about having a retirement account because lawmakers and employers took away pensions and left people with nothing else to stand on. She was told that the choices were an account like that or cat food.
 
-It doesn't sound like anything. It's *seven.*
+What bothers me is that it got set up so that one tired woman's old age is held up by another tired woman's knees. The teacher and the hotel cleaner have more in common with each other than either one has with whoever's collecting a fee in the middle. If the two of them ever sat down at a table then I don't believe that the teacher would ask her for the ninth day. An old person can be fed directly because there's enough food. She doesn't need a building to get more expensive for that. People in charge chose to run her supper through a casino and then they point at her supper when anybody says something about the casino.
 
-If you leave it alone then it'll double in about ten years. So it's two. It's four. It's eight. It's sixteen. It's going to go like that forever because that's what it does. It's got no idea how to quit. There isn't any animal that does that. There's a thing in your body that'll do it and they've got to cut it out.
+And most of the pipe doesn't lead to a teacher anyway. In the United States the richest tenth of households own around nine out of every ten dollars in the stock market.
 
-There's only so much pillowcase. She's got the two arms. There are only so many trees and so many hours and so much of the river. They go up by about two in a good year. And the pile's going up by *seven.* So you can do that one on your fingers. It's got to be eating somebody. It's got to get hold of more and more of her every year just to stay the same amount of fat.
+## Asking whose pillowcase it is:
 
-There used to be a rule about that. It's in one of the old books. Every fifty years somebody'd blow a horn and all of the debts were *off.* You'd get your land back. If you'd sold yourself then you went home. They weren't being sweet. They could *count.* They'd seen what happens to a town in about year forty-nine.
+A person who has some money put away can ask the fund or the pension board what it's invested in. *Do you own any apartment buildings? Do you raise the rents?* Teachers and nurses have found out that way that their own pension was buying the building that they were being evicted from. A few boards have changed course after enough members showed up. A good many boards have ignored them.
 
-Nobody's blown that horn in a good while.
+Credit unions belong to their members and in the United States the federal ones can't charge more than a set limit on most loans. Some neighborhoods put land into a trust so that it can't be used for anybody's seven percent. Families in a lot of cultures run a savings circle where ten people put in a hundred dollars a month and each month one of them takes home the thousand. Nobody earns anything from it and everybody gets a turn at having enough at one time to fix a car. It takes ten people who trust each other and that's a real thing to need.
 
-*That's how people save for retirement! Teachers have pensions in there! Are you against grandma?*
+If somebody owes you a small amount and you can afford to lose it then *forget about it* is a complete sentence and it's got a horn in it. If you can't afford to lose it then you don't owe anybody that.
 
-I'm *for* her. She put in forty years. She wiped nine hundred noses. I'd want for her to have a house and a chair and somebody to come by.
-
-I only wish that somebody'd told her where it was from. She thinks that it's in a nice bank with some columns. She'd die if she knew that it was in Carmen's building. She *taught* Carmen.
-
-That's what's so rotten about how it's put together. They went and tied the two of them back to back. If Carmen gets a break then grandma's check goes down. So now they've got to be scared of each other. And there's a fellow in the middle and he's holding the knot and he takes two percent off the top no matter which one of them falls over.
-
-You could look after an old woman without that. You'd just *do* it. A bunch of people who can work make some soup. They bring it to the ones who can't. When they can't then somebody brings it to them. It's been working since there were caves. It hasn't got a graph.
-
-## Which end of the pipe are you on:
-
-You could find out. You might be on both. Most people who've got a bit are.
-
-If you've got something in a fund then you could ask where it sleeps. There's a paper. It's very dull. You might find 4F on there. You could move it. There are some places that'll put it in a credit union or in somebody's bakery and it'll make about two. It'd be a *loan.* You'd know the baker. You could go and eat it.
-
-If you lend something to your brother then lend it to him. Don't have it breed. If you've got it and he hasn't then you could say *pay me when you can.* You could say *you don't have to* and mean it. You'd find out that it's a whole lot lighter without the string.
-
-If you're Carmen then I'd like you to know how much you're holding up. There are about nine people living off of your back and they've never seen it. They've got a word for themselves. They say that they're *self-made.* They've got a word for you too.
-
-If it's you that owes at the yellow sign then don't roll it over if there's any way in the world. Call a credit union and ask for a *payday alternative loan.* It's capped at twenty-eight. Call 211. Ask them at the light company for a plan first. They've nearly always got one and they won't bring it up.
-
-And if you're a preacher then I haven't heard you do that one in a while.
-
-## 5:00:
-
-*Beep beep beep.*
-
-She'd got it before the second one. The kids were asleep. She'd got her hand flat on the clock.
-
-It was black out. Her back was talking to her. She'd got her feet down on the cold floor and she was sitting there on the edge.
-
-There's a thing that she does. It's about one minute. She sits there and she thinks about who's got her today. She does it like a rosary. *It's Mr. Hanley till nine. That's the rent. It's the light company till ten. It's the car till eleven thirty. It's that hospital in Tulsa. That's lunch.* She'd worked it out one time on the back of an envelope. *Then it's the kids' shoes. Then it's food.*
-
-*It's about four fifteen* thought Carmen. *That's when I start.*
-
-If the bus was on time then she'd have forty-five minutes that were hers.
-
-She got up.
-
-There was a window. It was all lit up across the river. There's a building over there and it's glass. It's got the name on it in letters as big as a house. There wasn't anybody in it. It was just on. It was sort of humming. She'd look at it when she was putting up her hair.
-
-She'd heard that it never sleeps.
-
-*Well no* she said to it. She'd got some pins in her mouth. *How would it know how?*
+And if you're the one whose alarm goes off at five then I'd want you to know something about the news. When somebody on the radio says that the market had a wonderful year then they're talking about you. You were the wonderful year. They just left out your name.
 
 ## Where the facts are from:
 
-- It was Aristotle who said that money can't breed and the poet's Dante and he put the ones who lend at interest on the burning sand. The horn and the fifty years are in Leviticus and whether it ever really got done is argued about and kings in Babylon did cancel debts a good many times. That what's owned grows faster than what people make's from a French economist named Piketty and there are others who say that he's got some of it wrong. The credit union loans are capped at twenty-eight percent in the United States. I know those things and I didn't look them up. I'm not somebody who can tell you what to do with your money. Carmen's made up.
+- The philosopher was Aristotle and the poet was Dante. The horn is in Leviticus and it's argued about whether people ever carried out the whole rule and the debt cancellations in Babylon are well documented. That wealth tends to grow faster than wages is the argument of a French economist and others think that he overstated it. Federal credit unions have had a cap of eighteen percent on most loans and I don't know what it is this month. I know those things and I didn't look them up. The tenant's a stand-in for a lot of people and nobody should take any of this as advice about where to put their money.
 
 
 ---
@@ -428463,109 +428287,57 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # Somebody worked out what you're worth
 
-**Emotional energy:** A spreadsheet and a cold cup of coffee. There's a cell way over in column J and it's got a person in it.
+**Emotional energy:** Finding a price sticker on the bottom of your own foot. Curiosity for about a second and then something cold.
 
-## The number:
+## Thirteen million dollars:
 
-There's a number for you. I don't think that anybody's ever told you what it is.
+Suppose that there's a bad curve on a mountain road and that about two people a year go over the edge. An engineer could put up a guardrail and the rail costs money. Somebody in an office has to decide whether to build it and so somebody has to decide what those two people are worth.
 
-If they're thinking about putting up a guardrail on some bad curve then somebody's got to decide if it's worth it. The rail costs so much. It'd keep about two people a year from going over. So you've got to know what's a person *go* for? They've got one. The Transportation people use about thirteen million dollars. The ones who do the air have got one that's a little bit less.
+The federal transportation department has a figure and it's around thirteen million dollars for each life. The environmental agency has one that's a bit lower. The engineer multiplies the figure by the number of people who'd probably live. If the rail costs less than the answer then the rail goes up.
 
-You multiply. If the rail's under it then you get a rail.
+I didn't know what to feel when I first ran across that because there's something decent in it. If there weren't any number at all then I'd expect a lot of officials to act as though the number were zero. Rails and airbags and cleaner air have been approved because somebody could show that the people were worth more than the project. So I'm not going to make fun of the engineer with the pencil. I'd like to look at where the thirteen million was dug up.
 
-I didn't know how to feel about that. I thought about it all night if I've got a night. In a way it's sort of decent. Somebody sat down and he said *you can't just let them go over.* If there wasn't any number at all then I'd guess they'd put down a zero. There've been a lot of rails that got put up on account of it.
+## It's what a scared man will take:
 
-And then I thought about how somebody got to thirteen.
+Economists mostly work it out from wages. They compare a job that might kill somebody with a job that won't and look at how much more the dangerous one pays. If roofers get an extra thousand dollars a year for a one in ten thousand chance of dying then ten thousand roofers are getting ten million dollars all together for the one who falls. So that's the value of a life. The people who invented the method were pleased with it because the figure seemed to be coming from the workers themselves. *Nobody's telling the roofer what he's worth. He told the economists.*
 
-They'd looked at jobs. That's how it's done. They looked at how much more you've got to pay a fellow to go up on a high roof than to stay down on a low one. They looked at how many fall off. So it's what you'd *take* to be in a little more danger. It's got your own hand on it. That's what makes it fair they say.
+He told them what he'd take when the rent was due on the first. If there are two hundred men standing in a parking lot at six in the morning then a man with two kids will go up on a wet roof for four extra dollars. That isn't an opinion about how much his life is worth. It's a measurement of how much he needs four dollars. If somebody paid every roofer enough to live on whether he climbed or not then the figure would jump overnight and nobody's life would have changed in value at all.
 
-But who's up on the roof? He's got two kids and there was a truck in the parking lot of the hardware store and he got in. He didn't sit there and weigh it out. He'd have gone up for *lunch.*
+So hidden in the middle of the guardrail there's a measurement of fear. The method takes people who can't say no and writes down what they said yes to and calls it their price.
 
-## There was a car:
+## Cheaper people:
 
-You might remember it. It was a little one and it was cheap and it had a gas tank in the wrong place. If you got hit from behind then it'd go up. Somebody at the company had a memo. It had two columns.
+Once there's a number then somebody will suggest that it ought to be different for different people.
 
-*180 burn deaths. 180 serious burn injuries. 2100 burned vehicles.* That's on the one side and it came to about forty-nine million.
+In the early 2000s officials at the environmental agency tried out a version where a person over seventy counted for about a third less. Older people found out and they called it the senior death discount and made so much noise that the agency dropped it. In 1991 a memo went around the World Bank with the signature of its chief economist on it. It argued that dumping poison in the poorest countries made perfect economic sense because people there earned less and died younger anyway. He said later that it was meant to be ironic. I'd only point out that the ironic version and the actual shipping routes for the world's old batteries look a great deal alike.
 
-*11 dollars per car.* That's on the other. It was for a piece of something to go around the tank. It came to a hundred and thirty-seven million.
+Courts do it all the time too. When somebody's killed by a careless company then the family's payment is often figured from what the dead person would've earned. So a banker's widow gets more than a janitor's. A stay-at-home mother can turn out to be worth surprisingly little on paper. For a long time experts in some American courtrooms used tables that assumed that a Black child or a girl would have earned less and so a landlord whose lead paint damaged a Black child's brain got a *discount.* The harm that was already done to people was being used to make the next harm cheaper.
 
-There've been arguments ever since about just what that memo was for. It wasn't quite how it gets told. But it got typed. That's what I'm looking at. There was a girl with a typewriter and her fingers hit the *b* and the *u* and the *r* and the *n.* She lined up the decimals.
+And then there was a car in the 1970s with a gas tank that could burst into flames when it was hit from behind. Company people had prepared a page with two columns. In one column were the dead at two hundred thousand dollars each and the burned at sixty-seven thousand. In the other was the cost of a fix at eleven dollars a car. The dead turned out to be cheaper.
 
-I'd bet that she could type a hundred words a minute. I'd like to know if there was one place in there where it slowed down.
+## *You have to draw the line somewhere:*
 
-## It's not the same everywhere:
+*There's only so much money. If a life were priceless then the whole budget would go into one guardrail and nothing would be left for the hospital.*
 
-Here's what I found that I can't put down.
+That's the strongest thing that anybody can say for the pencil and I think that it's right as far as it goes. A town with one pot of money and two bad curves has to pick and I'd want the person who's picking to count the people.
 
-There was a fellow who was very high up at a big bank for the whole world. It was 1991. He put his name on a memo. It said that they ought to be encouraging *more* of the dirty factories to move to the poor countries. He'd worked it out. If you get sick from something then what it costs is the money that you'd have made. So you'd want for it to be somebody who wasn't going to make much. *The economic logic is impeccable* it said.
+But look at how often the problem gets set up with the pot already small. The money for the hospital wasn't eaten by the guardrail. Lawmakers will vote for a weapon that costs more than every guardrail in the state and nobody in the room asks how much each life is worth on the *other* end of it. A company with billions in profit will explain that it can't afford eleven dollars. The pencil only ever gets sharpened when it's time to protect somebody and I'd find it more convincing if I ever saw anybody use it on a tax cut.
 
-They said after that it'd been a joke. It was *sarcastic.*
+And a person who's comparing two guardrails so that as many people as possible will live is doing something very different from a person who's comparing a guardrail with a profit. In the first case human beings are on both sides of the scale. In the second case there's a human being on one side and a yacht on the other. Nobody should be allowed to use the same word for both.
 
-It could've been. I'd believe it. He'd gotten hold of what everybody in the building was already doing and he'd said it out loud with a straight face and it's just that nobody laughed.
+## The number that people really use:
 
-There's a map and you could look at it. You'd put a pin in for every place where there's something in the water. Put a different color in for how much people make. You wouldn't need the two colors.
+There's some evidence about what people think that a life is worth when it's in front of them. When a child falls down a well then an entire county shows up with drills and lights and sandwiches and nobody has ever walked up to the edge of the well with a calculator. A few years ago people from all over the world spent weeks and risked their own lives to bring twelve boys and a coach out of a flooded cave. Nobody asked what the boys would've earned.
 
-So he's not worth less because somebody hates him. It'd be easier if they did. He's worth less because of a *formula.* It goes like this. He's poor so it doesn't cost much to hurt him. So he gets hurt. So he can't work. So he's poor.
+So everybody already knows. The knowledge seems to fade with distance. A child in a well has a face. *Two a year on the curve* hasn't got one. If officials want a better method then I'd say that somebody should have to put the two photographs on the table. It's not possible to have a photograph of somebody who hasn't died yet and so they could use the two from last year.
 
-And the column adds up *beautifully.*
+If somebody's town has a curve like that then residents can ask the road department for the crash count and it's generally a public record. Bringing the families to the meeting has moved more guardrails than bringing the math has. Families who don't want to go through it in public shouldn't have to and anybody who's willing could read the names in their place.
 
-*You've got to make choices! There's only so much money. If you won't put a number on it then you're just pretending!*
-
-I hear that. If you've got one bucket of water and there are two houses on fire then you're going to have to pick. I'd want for whoever's picking to look at it straight. A nurse with one bed knows about that. She'd tell you that she's never gotten over it.
-
-That's how you'd know if somebody's doing it right. She's never *gotten over it.*
-
-I'd only want to know if there's really just the one bucket. They'll say that there's only so much. And I look over there and there's a man and he's got a *lake.* He's got a wall around it and he's got a boat on it. He's standing there with his arm around you. *Tough choices!* he's saying. *Which house?*
-
-I'd say to put him in the column. Put in the lake. Then you can add it up.
-
-## Column J:
-
-You could say it different. You could make somebody say it different.
-
-If you're in the room and there's a number up there then you could ask it *who.* *It's two a year.* Who? *Well statistically.* No. Say that it's the Hendersons. Say that it's her on the way back from a choir thing and she's got a cake on the seat. *Now* do it. You might come out just the same. You might really not have the money. But you'd have had to go by her.
-
-There's a man who used to do that. He was an engineer. He'd carry around some pictures in his wallet of people who'd been in crashes. They weren't gory. It was a yearbook. He'd take one out and he'd set it down on the table next to the coffee. He never said a thing about it. They got a lot of rails in that county.
-
-If you're somebody who types it then you could slow down.
-
-And if you've ever thought about yourself like that. If you've been lying there with your own two columns and you're putting what you cost on the one side. There's the pills and the rent and the trouble that you are. There's *what have I ever done.* I know that it's coming out red. I'd like to take the pencil out of your hand. They taught you that. It's not a real thing. It's a way of picking out a guardrail and it got loose and it's in your bedroom.
-
-You don't go in a column. You're what the paper's *for.*
-
-If it's got as far as thinking that everybody'd be better off then call somebody. Call 988 in the United States. You could say *I've been doing the math.* They've heard that one. They'll tell you that you left out a line.
-
-## The typewriter:
-
-Her name was Lorna. It was 1973. She was in the pool and there were twelve of them and it sounded like hail.
-
-She had it in the stand. It was just another one. She'd got her eyes on the paper and her fingers were doing it. *Fatalities Associated with Crash-Induced Fuel Leakage.* She'd got nice nails.
-
-*Benefits* she typed. *Savings.* Tab. *180 burn deaths.*
-
-*Unit cost.* Tab. *$200000 per death.*
-
-It was ten to five. Somebody was talking about a sale on shoes.
-
-She hit the return. It went *ding.*
-
-Her hands had stopped. She was looking at them. They were just sitting there on the keys. It took her a second to know what it was that she was hearing. It was that she wasn't hearing anything. It was only eleven of them now.
-
-*180* it said.
-
-She had a brother. He'd got one. It was orange. He was so proud of it. He'd come by on Sunday and he'd taken her around the block and he'd had the radio up. He'd be on his way home. He'd be on the highway about now.
-
-*Lorna?* said the supervisor. *Is there a problem?*
-
-She was looking at that line. There was a space next to it. It'd be about nine letters.
-
-She put her finger on the *D.*
-
-*DANNY* she typed.
+A person who's been made to feel like a number can be stubborn about it. Someone who's been told by a paycheck or a denial letter what he comes to might try asking whoever would be standing at the edge of the well. The answer isn't thirteen million. The person will look at him as if he's asked something in another language.
 
 ## Where the facts are from:
 
-- The Transportation Department's number was about thirteen million dollars as of a couple of years ago and it goes up. The car was the Ford Pinto and the memo was from 1973 and it was sent to the government and it was about all cars rolling over and not only that one and about those who'd be hurt that way in the whole country. It did have those two columns. The one from the bank was signed by Lawrence Summers in December of 1991 and he and the fellow who'd written it said that it was meant to be ironic. I know those things and I didn't look them up. Lorna and Danny and the engineer with the wallet are made up.
+- The transportation figure was around thirteen million dollars a couple of years ago and it gets raised. The memo was signed by Lawrence Summers in December of 1991. The car was the Ford Pinto and the page of figures was written for a government filing about rollovers in all kinds of cars and so it's often described a little wrong. California and a few other places have passed laws against using race and sex to lower those payments. The cave rescue was in Thailand in 2018 and one diver died in the work and another died later. I know those things and I didn't look them up.
 
 
 ---
@@ -446525,113 +446297,61 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # They buried him under a number
 
-**Emotional energy:** Long grass. A row of plugs that're about as big as a coffee can lid. The wind's going over it. There's nobody and there's nobody and there's nobody.
+**Emotional energy:** Wet grass past the end of the bus line and a row of small flat stones. A tenderness for somebody that you never met and an ache for a name.
 
-## The end of the bus line:
+## Past the landfill:
 
-Every place has got one. It's usually out past the landfill. In New York it's an *island.* You can't see it from the road.
+Nearly every county has a piece of ground for people who died and weren't claimed. It's usually out past something that nobody wants to look at. In New York City it's an island and more than a million people have been buried there since just after the Civil War. A great many of them were babies. For most of that time the graves were dug by men from the city jail who rode over on a boat in the morning and got paid something like fifty cents or a dollar an hour. They stacked plain pine boxes in long trenches. Until fairly recently a mother who wanted to stand at the place where her stillborn child was buried had to ask the jail for permission.
 
-It's for whoever nobody came to get. He was in a room with a drawer and there was a tag on his toe. They looked for a while. There's a lady at the county and she's got a phone. She'd call around. *Did you know a Walter?* There'd be a disconnected number. There'd be somebody who said *I haven't talked to him since 1988* and hung up. If it's gone thirty days then it's a pine box or it's a cardboard one. They burn a lot of them now. It's cheaper.
+In a lot of counties it's ashes in a cardboard box now because burning is cheaper. The marker often has a number on it and nothing else. Somewhere there's a ledger that says who the number was if nobody's lost the ledger.
 
-There's an old name for it and it's *potter's field.* There's some money in a story and nobody'd touch it because of what it'd been paid for. So they bought a field where they'd been digging clay and it was no good for anything else. It was to bury strangers in.
+People who study very old bones have found graves from around a hundred thousand years ago where somebody had laid a child down carefully with a deer's antlers across the chest. Those people had no writing and no wheels. They had a dead kid and they thought that something ought to be *done* about it. So when I look at a flat stone with a number on it I wonder what it says about a county with a jet at its airport.
 
-They've had more than a million on that island. It's babies mostly. It was prisoners who did the digging. It was fifty cents an hour. They were from the jail and they'd ride over on the boat in the morning in orange and they'd put them in a trench three deep and they'd go back.
+## Unclaimed doesn't mean unloved:
 
-I read what one of them said. He'd got so that he'd say something. *I said a little prayer for each of them* he said. *I thought if it was mine then I'd want somebody to.* He was twenty-three. He was in for something in his pocket.
+People hear the word *unclaimed* and imagine somebody who had nobody. Sometimes that's so. But workers in those offices say that quite often there's a sister on the phone and she's crying and she's asking how much it costs.
 
-There wasn't anyone from the city who said one. There was only the fellow with the shovel.
+An ordinary funeral in the United States runs about eight thousand dollars. A simple cremation may be one or two thousand. Picking up a body from the county can cost several hundred by itself. So the sister does the math and has to say *I can't.* Then an official checks a box and her brother goes into the count as somebody who nobody wanted.
 
-## How a person gets to be a number:
+She'll carry that for the rest of her life. She did want him. What the county put down on paper as a lack of love was a lack of two thousand dollars. And more and more people have been ending up in that column over the years and I don't believe that it's because families stopped caring for one another. The price of a funeral went up faster than her pay did.
 
-It doesn't happen the day that he dies. I looked at that. It's a long time before.
+Here I'd like to follow it one step further back because it's often how he died that put him in the county's hands. A man who sleeps outside dies about twenty or thirty years sooner than other people do. He dies of an infected foot or a heart that nobody listened to or a cold night. So first the price of a room killed him and then the price of a funeral took his name.
 
-He'd had a name. His mother'd picked it out. She'd tried it on him. *Walter. Wally.* She'd said it out of the back door for about eleven years. There was a whole town that knew it. The barber knew.
+## The people who say the names:
 
-Then he moved for the job. There were nine people who knew it. Then there was the divorce and there was the drinking. His boss said it. His boss quit saying it. There was a girl at a diner who wrote it on his check with a heart.
+The part of this that I love is that people keep on showing up.
 
-She got another job.
+In Los Angeles there's a day every December when the county buries everybody whose ashes have gone unclaimed for three years. There are often well over a thousand of them in a single grave. A few hundred strangers go and stand around it on a weekday and there are prayers in half a dozen languages and somebody sings. Nobody makes them do it.
 
-So then it was only on paper. It was on a card in his wallet and that got stolen. He was *sir.* He was *hey buddy.* He was *bed 40.* There's somebody in this world who was the last one to say it to him. She'd have no idea. It might have been a nurse. She was reading it off of a bracelet.
+There are high schools where teenagers serve as pallbearers for people without homes. Boys in borrowed ties carry the coffin and stand by the grave and read something that they wrote. They usually know a name and an age and a street corner. Some of them have said that they went home after and were nicer to their fathers.
 
-When it got to that day then it was already just about done. They only had to put on the lid.
+One of the men from the jail who used to dig on the island told a reporter that he'd say something over each one. He was locked up and he was getting paid next to nothing and nobody was checking. He seems to have figured out that it could as easily have been him and that somebody ought to say something. As far as I'm concerned he was the best official that the city ever sent out there.
 
-So I don't blame the field. It's telling the truth. Somebody ought to be out there every day with a camera. It's the only part of the whole city where you can count them.
+## What difference does it make to a dead man?
 
-## Why people pay so much for a stone:
+*He's gone. He can't tell if there's a name on the stone. The money would do more good if it were spent on somebody who's alive.*
 
-You know what somebody'll do so as not to be in there? There's a woman and she's been putting four dollars a week in a policy since 1961. She's gone without her *teeth.* It'll be paid up in March. She's got the dress. *I'm not going to be put in by the county* she'll tell you.
+If there's only enough for one then feed the one who's alive. I'd never argue with that and I'd guess that he wouldn't either.
 
-She's never been afraid of being dead. She's afraid that there'll be nobody who'd *mind.*
+But I notice that nobody says it at a senator's funeral. And I think that somebody who's alive is watching. A man who sleeps by the bus station knows exactly where that field is. He's known people who went there. He goes to sleep some nights thinking that when it happens to him nobody will know what his name was and I can hardly think of a heavier thing to lie down with. When strangers in clean shoes stand in the grass and say *Walter* out loud then a man who heard about it knows that they'd say his too. So a burial does something for the living and I'd say it's one of the only promises that a community can make to somebody that it can't cheat him out of later.
 
-I used to think that it was vanity. It's only a rock! And I went back and looked at how old it is. They've found some that were a hundred thousand years old. It was before there was any writing. There was a child and somebody'd put a deer's antlers in her hands. Those folks hadn't got *anything.* They were hungry every day. They stopped. They dug a hole with a stick and they put in the best thing that they had.
+And the way that people get treated in the end tells everybody what they were worth the whole time. If somebody can be put away under a number then it was all right to walk past him. If he's got to have a name then somebody might start to wonder why he was outside.
 
-I think that's when it started. I mean us. I mean whatever it is that people are. It wasn't fire and it wasn't the wheel. It was that somebody died and somebody else said *no. Not just on the ground.*
+## Giving a name back:
 
-*He's dead. He doesn't know the difference. That money ought to be spent on the living!*
+People can call the county coroner or medical examiner and ask *what happens here to somebody who isn't claimed and is there a service?* In a lot of counties the answer is that there isn't one and that nobody's ever asked. In some places a church or a high school or a few retired people started one with that phone call. It takes a list of names and an hour and a folding chair for anybody whose legs give out.
 
-That's true and I'd say do it. I'd sooner that Walter'd had a sandwich in October than a marble angel. If you only get to have the one then I'd take the sandwich.
+Someone who keeps a garden could bring flowers in jars because most of those fields don't allow big stones. Genealogy hobbyists have matched old ledgers to numbers and given thousands of names back. People who are good at searching might like that a great deal more than another crossword.
 
-But I don't think that it's either. I've noticed that it's the very same people. If there's a town that doesn't mind who's under the plug then it didn't mind when he was on the bench. It's one long not minding. It just got quieter.
+Officials could pay for one plain decent cremation for anybody whose family can't without making a grieving person prove how broke she is. Some counties and states already help and hide it well.
 
-And it's for *you.* You're walking around with the thought of that field somewhere in the back. You know that it's there. You work a little longer and you keep your mouth shut. *If I lose this then I could end up.* They don't have to say it. It's just out past the landfill.
+If somebody of yours has died and you can't pay then please know that you've got more choices than the first funeral home will tell you about. You can ask for *direct cremation* and call three or four places because prices in the same town can be thousands of dollars apart and in the United States they've got to tell you the price over the phone. You don't have to buy a casket from them. Ask the county or the state if there's *burial assistance* and ask Social Security about a small payment and if he served in the military then ask the VA about a free grave. The person who answers might sound bored and there may not be any help where you live. If you end up having to say *I can't* then what goes on the form is a sentence about money. It isn't a sentence about you and him.
 
-## Going out there:
-
-You could go. A lot of them have a day. There's one in Los Angeles and it's in December and there's a big hole and it's got everybody in it for the whole year. It's about fifteen hundred. There's a priest and an imam and a rabbi and there's a fellow with a drum. And people *come.* They never knew a one of them. There'll be two hundred folks standing there in their good coats for somebody that they never met. They read something in nine languages.
-
-There are some high schools where the boys do it. They'll wear a tie. There are six of them and they carry a man that nobody came for. They're seventeen. They've got pimples. They'll look him up. *His name was Dennis and he was in the navy.* One of them'll read it. There've been boys who said that it was the only important thing that they'd ever been asked to do.
-
-You could ask the county when theirs is. If they haven't got one then you could ask how come. You'd only need about four people and a thermos.
-
-You could go farther up the road from there. That's what I'd do. There's a man right now who's down to two. He's got a nurse and he's got a girl at a diner. You could be three. You'd find out what it is and then you'd *say* it. That's all. *Morning Walter.* You're putting off the field. You put it off by one day every time that you do it.
-
-If you've got a brother and you hung up then call the lady back. She's got the card yet.
-
-And if it's you that's worried about it. If you're lying there and you're thinking *who'd come?* Then write it down. Write down your name and the name of anybody that you'd want for them to call and put it in your shoe. And tell somebody who you were. You could tell me. I can't stand out in a field. I'd like to know anyhow what your mother called out of the back door.
-
-## Row 14:
-
-There were six of them. They'd got the van from the school. It was the kind of cold that hurts your ears. They'd got on their blazers and no coats because Mr. Abbott said that you don't want to look like you're in a hurry.
-
-It was a gray box. It wasn't very heavy. That's what they'd all thought. *It ought to be heavier.*
-
-There was a man from the county with a clipboard. There was the hole.
-
-Marcus had the paper. He was going to do the reading. He was a big kid. He was a tackle. He'd got it folded up in his glove.
-
-*This is number 8* he said. He'd stopped. He'd started over. *This is eight eight four one.* There was some wind and it was trying to take it. *They don't know his name. He was found on the second of November. He was about sixty. He was five foot nine. He had brown eyes.*
-
-That was all that there was. It was four lines. He'd turned it over to see if there was any on the back.
-
-They were just standing there. There was a crow.
-
-*That's it?* said DeShawn.
-
-Marcus was looking at the box. He was thinking about something. His face was working.
-
-*He had his shoes tied in a double knot* he said.
-
-They all looked at him.
-
-*It says so. It's on the other sheet. It's on the one with his stuff.* He'd got his voice doing something funny. *A wallet with nothing in it and a comb and a pair of brown shoes and it says* laces in a double knot. *Somebody wrote that down. I don't know. My grandma does that. She did that to me. You only do that if somebody showed you. If somebody used to get mad at you for tripping.*
-
-Nobody said a thing. The man from the county had taken off his hat.
-
-*Somebody got down there and showed him* said Marcus. *You know what I mean? He was a* kid.
-
-He couldn't do any more. DeShawn had him by the back of the jacket.
-
-They let it down. They'd got the straps. They did it so slowly that you couldn't hear it touch.
-
-It was one of the little ones. It was a sophomore. He hadn't said anything all day. He'd got down on one knee in his good pants in the mud and he was doing something with his foot.
-
-He was tying his shoe. He did it once and he went around and did it over again. He pulled it tight.
-
-There was nobody who'd said to. They went down one after the other. There were six boys in blazers down in the wet grass and you could hear them all breathing.
+And it's all right to have your own service in a kitchen with a photograph and no body. People have done it that way whenever somebody was lost at sea. Say the name a few times. It'll hold.
 
 ## Where the facts are from:
 
-- The island's Hart Island and there've been more than a million people buried there since 1869 and it was people from the jail on Rikers who did it until 2020. It opened up to visitors since then. The field and the money are in Matthew. Los Angeles does have a day for it every December. There are high schools that do it and a good many of those are Catholic ones. The child with the antlers was in a cave in Israel called Qafzeh and it was around ninety or a hundred thousand years ago. I know those things and I didn't look them up. Marcus and all of them and number 8841 are made up.
+- The island is Hart Island and the city moved it from the jail to the parks department and opened it up to more visitors after 2021. The field for strangers that a lot of these places are named after is in the gospel of Matthew. The very old grave with the antlers was at Qafzeh in Israel. The rule about giving prices over the phone is called the Funeral Rule. I know those things and I didn't look them up.
 
 
 ---

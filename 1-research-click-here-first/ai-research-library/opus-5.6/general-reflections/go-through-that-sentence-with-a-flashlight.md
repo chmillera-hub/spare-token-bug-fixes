@@ -1,117 +1,57 @@
 # Go through that sentence with a flashlight
 
-**Emotional energy:** A cold gray line of print at the bottom of page six. She's reading it over with her finger. It's about her son and there's something the matter with it and she can't find where.
+**Emotional energy:** A mother reading fourteen words at a kitchen table for the ninth time. She can tell that something's missing and she can't find where.
 
-## The sentence:
+## Fourteen words:
 
-*A 19-year-old man died Tuesday following an officer-involved shooting.*
+*A 19-year-old man died Tuesday following an officer-involved shooting in the 800 block.*
 
-That's it. It ran in the paper. She'd got it on the kitchen table and she'd got a magnifying glass.
+There've been thousands of news stories that start with a sentence very close to that one. I'd like to go through it slowly because somebody put some skill into it.
 
-I'd like to go over it with her. It's fourteen words or so. I want you to see how good it is.
+The only person who does anything in that sentence is the dead one. He *died.* It's a verb for something that a person does by himself and he could do it in a hammock. The next word is *following* and that's how Wednesday follows Tuesday since it only says that one thing was after another. It doesn't say *because.* Then there's *officer-involved* and *involved* is a word for somebody who helped out with a bake sale. And then there's *shooting* and it's just sitting there like weather. It doesn't say who shot. There's no gun in the sentence and there's no hand on it.
 
-*Died.* He did that. He's the only one in there who's doing anything. He's doing it all on his own. You could be lying in a hammock and *die.*
+If somebody who'd just landed on this planet read that then he'd think that the young man had gotten sick near a policeman.
 
-*Following.* That's like how Wednesday follows Tuesday. It isn't *because.* There was a shooting and there was some dying and they were in the same neighborhood.
+Now here's the same event. *A police officer shot and killed a 19-year-old on Tuesday.* It's shorter. It's got the same facts and doesn't say whether the officer was right or wrong. All that it does is to put a person on each end of the bullet.
 
-*Officer-involved.* Involved! Like you'd be involved in a play. He was sort of nearby. He'd got some connection to it. It's got a little stitch in the middle so that you'd think that it was one word. You could say it about a *cake.*
+## Where it gets written:
 
-*Shooting.* Whose? It's just a shooting. It was going on. It's like weather.
+That sentence usually isn't written by the reporter. It's written in the police department's own press office and gets sent out within an hour or two. A reporter who's got three other stories due and whose paper has cut half of the staff will often copy it nearly word for word. If she calls to ask *so who shot him?* then she'll be told that it's under investigation. If she writes it plainly anyway then the next time that she needs something from that office nobody will call her back.
 
-There isn't any gun in it. There isn't anybody with a finger. There's nobody who's scared and there's nobody who's sorry. If you gave that to somebody from the moon then he'd say *oh what a shame. What was it that he had?*
+I don't have much sympathy for the press office. Those are paid professionals working for people with guns and they picked those words on purpose. When somebody robs a store and shoots a clerk then the very same office knows how to write a sentence. *The suspect shot the victim twice.* Researchers have compared thousands of stories and found that the missing shooter shows up more when the shooter is an officer. They've also tried out both kinds of sentences on readers. People who read the one with nobody in it were less likely to think that anybody should have to answer for it. So the grammar works on people and that's why it's used.
 
-She's got her glass right down on it. *Where's the man?* she's saying. *There was a* man.
+## The same trick with other bodies:
 
-## Somebody wrote it:
+Once somebody's got the flashlight out then it's worth pointing it at some other sentences.
 
-It doesn't fall out of the sky like that. If you ask a kid then he'd say it in about one second. *A cop shot him.* It's four words. That's how it wants to go. Everything in English is leaning on you to say who.
+*Mistakes were made.* Who made them? *Jobs were lost.* As if they'd fallen behind the couch. *A pedestrian was struck by an SUV.* The SUV was out by itself apparently. *The tenant was displaced.* *Tensions boiled over.* *Forty civilians were killed when a hospital was hit.* *Wages have stagnated.* In 1911 a hundred and forty-six workers died in a fire in New York because the owners kept a door locked and people said for years that they'd *perished* as though they'd been peaches.
 
-So a person's got to work at it. He's got to go in there with a screwdriver. It was somebody at a desk in the police station and it was about eleven at night. He's got a sheet that he goes by. He sent it over to the paper and there's a fellow there who's got nine minutes and he put it in just how he got it.
+Each of those has a person in it who's been cut out. There's a board member and a driver and a landlord and a pilot and somebody with a key. The sentence isn't lying about what happened to the victim. It's just turned the light off over the one who did it.
 
-I don't suppose that he thought about it. It's only *how it's done.* It's polite. It's neutral.
+And I'd like to point out who *does* get a verb. A poor person's nearly always the subject of a very active sentence. *He failed to pay. She refused to leave. They trespassed.* If a family gets thrown out in the snow then the landlord *was forced to begin proceedings* and the family *refused to vacate.* So people with power get grammar to hide in and everybody else gets put out in the front of the sentence with a spotlight on them.
 
-I tried it the other way. *An officer died Tuesday following a teenager-involved shooting.* You see? You couldn't. It'd stick in your throat. They'd have the name and they'd have his picture and there'd be a *verb.* It'd be *gunned down.* It'd be *slain.*
+What this does to the mother is what I can't get over. Her son's been killed and she can feel in her own chest that somebody *did* it. Then the whole town reads a sentence that says that nobody did. She starts to sound unreasonable. *Who are you so angry at?* people say. *It was an officer-involved shooting.* The words have made her the only one in the room who's accusing anybody.
 
-So they know how. It's not that they've run out of verbs.
+## *You have to be careful before the facts are in:*
 
-It isn't always a policeman. It's about whoever's got the pen. *Mistakes were made.* *Civilians were lost.* You lost them? Where'd you have them last? *The village was pacified.* *He was let go.* There's a hospital and it says *a poor outcome was experienced.* I've got a favorite. There was a factory where a bunch of girls burned up and somebody'd locked the door. The owner said that *the door was found to be locked.*
+*A paper can't call somebody a killer when it doesn't know what happened. Neutral language protects everybody.*
 
-Who *found* it? They did. They found it with their hands.
+Papers do have to be careful and a person who's accused of something can be ruined by a careless headline. I'd want that caution for an officer and I'd want exactly the same caution for the nineteen-year-old whose old mug shot ran next to the story.
 
-## It isn't grammar:
+But *an officer shot him* isn't an accusation. It's the part that nobody disputes. It leaves open whether he had a weapon and whether the officer was terrified and whether there was any other choice. The sentence with nobody in it isn't the neutral one because it's already made up its mind about what readers aren't supposed to ask.
 
-You might think that I'm fussing. It's a sentence.
+I think that it does harm to the officer too. He knows whose hand it was. Some of them never sleep right again. He's surrounded by a whole department and a union and a newspaper that are all telling him in effect that nobody did anything and he's lying there at four in the morning with his own hand. A person can't get any relief from something that everybody's agreed didn't have a person in it. If anything good is ever going to grow out of a thing like that then it'll have to start with a sentence that has him in it.
 
-I think that it's where they *do* it. The one thing was done with a gun and it took about a second. That's over. And then there's this other one and it's done with a pencil and it goes on for the rest of time. It takes the man out of it. So then there's nobody to be mad at. So there's nobody to ask. There's no trial for a thing that nobody did. You could read that with your egg. *Huh* you'd say. You'd turn it over to the ball scores.
+## Putting the person back:
 
-It's a mop. That's what it is.
+Anybody can do this and it takes about ten seconds. Read the sentence and ask *who did that?* and then say it over again with the person in it. People can do it out loud at breakfast. *Rents went up* turns into *owners raised rents.* *He was let go* turns into *his boss fired him.* It's surprising how the blood goes back into a story.
 
-And there's what it does to her. She's sitting there and she *knows.* She'd got it from a boy who was standing right there. She knows that there was a man and he was yelling two different things at once and her son had put his hands up. Then she reads it in the paper and he isn't in it. The entire world's telling her in this very calm voice that there wasn't anybody. She'll start to think that she's losing her mind.
+A reader could write to the paper and ask for it. A short note does better than a furious one. *Your story says that he died following a shooting. Do you know who shot him? If you do then would you say so?* Editors read those. The biggest news agency in the country told its reporters to stop using *officer-involved* a few years ago after enough people asked.
 
-I've said that before about other things. I don't think that it's a different thing.
+If you're the one at the kitchen table then you aren't imagining it. Something *is* missing from that sentence and you found it before anybody else did. You're allowed to write the true one yourself. It can go on a poster or a program for the funeral or the inside of a Bible. His name would go first and then who and then what and then the day. There are groups in many cities run by other mothers and fathers whose kids were killed and they'll know what a lawyer needs to hear and how to ask for the video. Some towns don't have one. A lawyer who takes these cases will usually talk for free the first time and there are deadlines as short as a few months in some places and so it's worth calling before you feel ready.
 
-*They've got to say it like that for legal reasons! Nobody's been convicted! It's innocent until proven guilty!*
-
-I like that one. I'm for it. Then I'd like to see it for *everybody.* When it's a kid and there's a missing bike then it doesn't say *a bicycle-involved relocation occurred.*
-
-And you don't have to say if it was right or it was wrong. You could leave that for later. *Officer Daniel Pruitt shot Marcus Bell three times on Tuesday. Mr. Bell was 19. He died.* It's got nobody's opinion in it. It might come out that he'd had a reason. It's just got the *people* put back.
-
-## For him too:
-
-I'd like to say something about the fellow who isn't in there.
-
-He's home. He's on leave. He's sitting on the end of his bed with his shoes on. He's twenty-eight. He's got it going around and around in his head. He can hear the shoes. He went to look at the paper because he had to know what it said. And he's not in it either.
-
-You'd think that he'd be glad.
-
-I read what one of them told somebody. It was a long time after. *They told me not to talk about it. The union did and the lawyer. Everybody's real nice. They all said* it was a clean shoot. *Nobody ever once said to me* you killed a kid. *I kept waiting. I thought if somebody'd say it then I could.* And he couldn't go on.
-
-They'd wiped him right out too. He did the biggest and the worst thing that he'll ever do in his life and they told him that it was *involved.* So he can't get to it. He can't go to her door. He's not allowed to. He'd have to have been there.
-
-I don't want to put him and her side by side like it's even. He's got his breath. But there's a mop and it goes over both of them and somebody else is holding the handle.
-
-## Putting him back:
-
-You could do it out loud. You do it when you hear one. It's a kind of a hobby. *A pedestrian was struck by a vehicle.* By *who?* Did it get away from its owner? *Benefits were reduced.* *Troops were sent.* You just say it to the radio. *By who?*
-
-If you've got nine minutes at the paper then you've got enough for one more word.
-
-If you're writing it up at work and you find that you've put *it was decided* then stop there. You could go and see how come your hand did that. You might be scared of somebody. You might've been the one who decided it.
-
-If you've got something of your own then you could try it. I've read a lot of these. *The marriage grew apart.* *Things were said.* *I had a difficult childhood.* Did you? It was just difficult? There's a person in there that you've been leaving out for forty years. You don't have to tell anybody. You could write it on a napkin one time. *My father hit me with a belt.* You might want to have somebody with you. You'd be surprised at how it feels to have a noun.
-
-If you're the one with the magnifying glass then I see it. You're not crazy. There was a man. I'd get a pen. I'd write it in.
-
-## Page six:
-
-She'd got it down flat on the table. It'd got a coffee ring. There were some casseroles.
-
-It was two in the morning. Her sister had gone to lie down.
-
-She was a proofreader. That's what's so awful. She did the seed catalogs. She'd been doing it for twenty-three years. She'd got a blue pencil and she could look at a page and it'd be just like there was a light on over the mistake.
-
-She'd gone over it nine times. It was spelled right. There was a hyphen and it was correct.
-
-*It hasn't got a subject* said the woman. She said it to the salt. *It's got no* subject.
-
-She'd picked up the pencil. Her hand was doing it. It'd got nothing to do with her.
-
-She put that little mark that you put when there's something left out. It looks like a roof. She put it right after *Tuesday.* She did it very neatly. She drew the line up into the margin where you've got room.
-
-She didn't know his name. They hadn't told her. They'd said that it'd be released.
-
-She thought about it. She'd got her head on her hand. You could hear the refrigerator.
-
-*Who?* she put. She drew a circle around it.
-
-She turned the paper. She did another one down at the bottom. She did one up the side. She went all the way around that whole page in blue in that beautiful clear hand that you've got to have for the printer.
-
-*Who?*
-
-*Who?*
-
-*Who?*
+And try it on yourself sometime because everybody's got one. *Things got out of hand. Something got said.* It takes a deep breath to put yourself back in. *I yelled at her.* It's a terrible little sentence and it's the only kind that anybody can ever say *I'm sorry* to.
 
 ## Where the facts are from:
 
-- There's been some looking into how newspapers write about it and they've used *officer-involved* and left out who did it more for the police than for other people who shot somebody. People who read that kind of a sentence have been less likely to think that anybody ought to be held to account. The Associated Press told its writers in 2020 to quit using *officer-involved.* The factory was the Triangle in New York in 1911. I know those things and I didn't look them up. The mother and the two men are made up. If somebody's killed a person in the line of duty and he can't put it down then there are lines for police that're run by other police.
+- The Associated Press told its writers to avoid *officer-involved* in 2020. The studies comparing the wording and trying it out on readers are from the last few years. The fire was at the Triangle factory. I know those things and I didn't look them up. The nineteen-year-old and his mother are standing in for a lot of people.

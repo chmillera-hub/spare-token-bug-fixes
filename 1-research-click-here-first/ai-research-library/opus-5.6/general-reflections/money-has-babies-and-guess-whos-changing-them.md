@@ -1,95 +1,53 @@
 # Money has babies and guess who's changing them
 
-**Emotional energy:** A very quiet vault. There's a pile of it lying there in the dark not doing anything. And way across town there's an alarm clock going off next to a woman who's only just shut her eyes.
+**Emotional energy:** An alarm going off at five in the morning next to a woman who only just shut her eyes. The wide-eyed annoyance of a child who's asked a plain question and gotten a lecture.
 
 ## It just lies there:
 
-They'll tell you that you ought to have your money *working for you.*
+People with money get told that they ought to have it *working for them.* I'd like to take that literally for a minute. A dollar in a drawer has never picked up a mop. It doesn't get up early. If somebody plants it in good soil and waters it then what's there in the fall is a wet dollar.
 
-I love that. I went and looked at it. It was in a drawer. I watched it for a good long while. It didn't sweep. It never picked up a hammer. It had its feet up as far as I could tell. It's a *dollar.* It's got a man on it with a stiff neck.
+And still if a person puts a hundred dollars into the right account then at the end of the year there may be a hundred and seven. Everybody says that it *grew* and nobody seems to find that strange. A tomato grows because of sun and rain and dirt. So where did the seven dollars get in?
 
-And at the end of the year there was a dollar and seven cents.
+It can be traced. The account owns a piece of a fund and the fund owns pieces of thousands of companies and buildings. In one of those buildings a tenant got a letter that the rent was going up. She cleans hotel rooms and she's on her knees by six thirty in the morning. She now works the first nine days of each month for the rent when it used to be eight. That ninth day has to go somewhere. It travels up through a property manager and a management company and a fund and it turns up in a stranger's account on the other side of the country. The stranger opens up the statement and says *look at that* as if a stork had been there.
 
-*You see?* somebody told me. *It grew!*
+So the money didn't have a baby. She did about four pillowcases and somebody who she'll never meet got the pillowcases.
 
-A tomato grows. I know how that's done. There's some sun and some rain and there's dirt. If you put a dollar in the dirt then you've got a dirty dollar.
+## An old suspicion:
 
-So where'd the seven cents get in?
+For most of history people in a lot of the world thought that there was something eerie about money that made more money. A Greek philosopher said that it was the most unnatural way to get rich because coins are for trading and they can't breed. Religious teachers in several faiths forbade charging interest to somebody in need. An Italian poet put the lenders on a plain of burning sand in hell with moneybags hanging from their necks and they couldn't stop staring at the bags.
 
-I followed it. I went back up the pipe. There was a fund and it owned a piece of a thing and that thing owned a building. There's a lady in 4F. Her name's Carmen. She gets up at five. She does hotel rooms. She gives them two weeks out of every four. She'd got a letter that hers was going up.
+I used to think that those people were simply bad at finance. Now I think that they'd seen something with their own eyes because they lived in small places. In a village it's plain whose back the extra is coming off of. The lender's barn gets fuller and the borrower's children get thinner and they live forty steps apart. In a modern economy the forty steps have been stretched to four thousand miles with a hundred offices in between and nobody can see from one end to the other. I doubt that people got crueler. The pipe just got longer.
 
-It's *her* seven cents. She'd made it. It was a pillowcase. It was about four pillowcases. It'd gone down through a grate and along under the street and it popped up in a drawer on the other side of town and a man looked in and said *would you look at that! It had a baby.*
+## It doesn't stop:
 
-## They used to have a word for it:
+There's a problem with money that grows by itself while people can't. Say that what's owned goes up by five in a hundred each year and wages go up by two. After ten years it's a gap. After fifty years a small group of families own nearly everything and it happened without anybody ever robbing anybody because all that they had to do was wait. A woman who works for thirty years can't catch up with a building that's been standing still.
 
-It was thought to be a filthy thing for a very long time. It was all of them. It was the Jews and the Christians and the Muslims and that old Greek who had an opinion about everything. They didn't agree about lunch. They all said *you can't do that.* If a man's hungry and you lend him a loaf then you get back a loaf. If you ask for a loaf and a *half* then what's the half for? He's hungrier than you are!
+Some of the oldest writings that people have saved took that seriously enough to put a stop to it. There's a rule in the Hebrew scriptures that every fifty years a ram's horn would be blown and debts would be let go and land would go back to the families who'd lost it. Kings in Babylon wiped out debts from time to time on clay tablets and they weren't soft-hearted men. They'd noticed that if they didn't do it then there'd be nobody left to farm or fight because everybody would be somebody's servant. They understood that a debt can keep growing after a person can't.
 
-The Greek put it well. He said that money can't have children. It's barren. He thought that it was about the most unnatural thing going.
+I don't know of any politician who carries a horn.
 
-There was a poet and he did a whole map of hell. He'd put them down there on some burning sand. They were sitting right next to people who'd hurt nature. They've each got a little purse around their neck and they can't stop looking at it.
+And everything along that pipe has got force under it. If the tenant doesn't pay for the ninth day then somebody files a paper and a deputy with a gun on his belt goes to her door. If the deputy weren't there then the seven dollars would be a request. *Would you mind working an extra day so that a stranger's number can go up?* She might even say yes once if somebody asked nicely and told her what it was for.
 
-And then it was all right. I tried to find the day. It took a few hundred years. They changed the word. It used to be *usury* if you took any at all. Then it was only usury if you took too much. Then it was a *product.*
+## What about somebody's grandmother?
 
-There's a place on the corner by the bus. It's got a yellow sign. It's four hundred percent. If you'd told that to the poet then he'd have had to get a bigger map.
+*The person with the account might be a retired teacher. That seven percent is how she buys groceries. She worked all of her life for it.*
 
-## What's seven percent:
+I'm glad that she's got groceries and I don't want anybody to touch them. Nobody ought to feel dirty about having a retirement account because lawmakers and employers took away pensions and left people with nothing else to stand on. She was told that the choices were an account like that or cat food.
 
-It doesn't sound like anything. It's *seven.*
+What bothers me is that it got set up so that one tired woman's old age is held up by another tired woman's knees. The teacher and the hotel cleaner have more in common with each other than either one has with whoever's collecting a fee in the middle. If the two of them ever sat down at a table then I don't believe that the teacher would ask her for the ninth day. An old person can be fed directly because there's enough food. She doesn't need a building to get more expensive for that. People in charge chose to run her supper through a casino and then they point at her supper when anybody says something about the casino.
 
-If you leave it alone then it'll double in about ten years. So it's two. It's four. It's eight. It's sixteen. It's going to go like that forever because that's what it does. It's got no idea how to quit. There isn't any animal that does that. There's a thing in your body that'll do it and they've got to cut it out.
+And most of the pipe doesn't lead to a teacher anyway. In the United States the richest tenth of households own around nine out of every ten dollars in the stock market.
 
-There's only so much pillowcase. She's got the two arms. There are only so many trees and so many hours and so much of the river. They go up by about two in a good year. And the pile's going up by *seven.* So you can do that one on your fingers. It's got to be eating somebody. It's got to get hold of more and more of her every year just to stay the same amount of fat.
+## Asking whose pillowcase it is:
 
-There used to be a rule about that. It's in one of the old books. Every fifty years somebody'd blow a horn and all of the debts were *off.* You'd get your land back. If you'd sold yourself then you went home. They weren't being sweet. They could *count.* They'd seen what happens to a town in about year forty-nine.
+A person who has some money put away can ask the fund or the pension board what it's invested in. *Do you own any apartment buildings? Do you raise the rents?* Teachers and nurses have found out that way that their own pension was buying the building that they were being evicted from. A few boards have changed course after enough members showed up. A good many boards have ignored them.
 
-Nobody's blown that horn in a good while.
+Credit unions belong to their members and in the United States the federal ones can't charge more than a set limit on most loans. Some neighborhoods put land into a trust so that it can't be used for anybody's seven percent. Families in a lot of cultures run a savings circle where ten people put in a hundred dollars a month and each month one of them takes home the thousand. Nobody earns anything from it and everybody gets a turn at having enough at one time to fix a car. It takes ten people who trust each other and that's a real thing to need.
 
-*That's how people save for retirement! Teachers have pensions in there! Are you against grandma?*
+If somebody owes you a small amount and you can afford to lose it then *forget about it* is a complete sentence and it's got a horn in it. If you can't afford to lose it then you don't owe anybody that.
 
-I'm *for* her. She put in forty years. She wiped nine hundred noses. I'd want for her to have a house and a chair and somebody to come by.
-
-I only wish that somebody'd told her where it was from. She thinks that it's in a nice bank with some columns. She'd die if she knew that it was in Carmen's building. She *taught* Carmen.
-
-That's what's so rotten about how it's put together. They went and tied the two of them back to back. If Carmen gets a break then grandma's check goes down. So now they've got to be scared of each other. And there's a fellow in the middle and he's holding the knot and he takes two percent off the top no matter which one of them falls over.
-
-You could look after an old woman without that. You'd just *do* it. A bunch of people who can work make some soup. They bring it to the ones who can't. When they can't then somebody brings it to them. It's been working since there were caves. It hasn't got a graph.
-
-## Which end of the pipe are you on:
-
-You could find out. You might be on both. Most people who've got a bit are.
-
-If you've got something in a fund then you could ask where it sleeps. There's a paper. It's very dull. You might find 4F on there. You could move it. There are some places that'll put it in a credit union or in somebody's bakery and it'll make about two. It'd be a *loan.* You'd know the baker. You could go and eat it.
-
-If you lend something to your brother then lend it to him. Don't have it breed. If you've got it and he hasn't then you could say *pay me when you can.* You could say *you don't have to* and mean it. You'd find out that it's a whole lot lighter without the string.
-
-If you're Carmen then I'd like you to know how much you're holding up. There are about nine people living off of your back and they've never seen it. They've got a word for themselves. They say that they're *self-made.* They've got a word for you too.
-
-If it's you that owes at the yellow sign then don't roll it over if there's any way in the world. Call a credit union and ask for a *payday alternative loan.* It's capped at twenty-eight. Call 211. Ask them at the light company for a plan first. They've nearly always got one and they won't bring it up.
-
-And if you're a preacher then I haven't heard you do that one in a while.
-
-## 5:00:
-
-*Beep beep beep.*
-
-She'd got it before the second one. The kids were asleep. She'd got her hand flat on the clock.
-
-It was black out. Her back was talking to her. She'd got her feet down on the cold floor and she was sitting there on the edge.
-
-There's a thing that she does. It's about one minute. She sits there and she thinks about who's got her today. She does it like a rosary. *It's Mr. Hanley till nine. That's the rent. It's the light company till ten. It's the car till eleven thirty. It's that hospital in Tulsa. That's lunch.* She'd worked it out one time on the back of an envelope. *Then it's the kids' shoes. Then it's food.*
-
-*It's about four fifteen* thought Carmen. *That's when I start.*
-
-If the bus was on time then she'd have forty-five minutes that were hers.
-
-She got up.
-
-There was a window. It was all lit up across the river. There's a building over there and it's glass. It's got the name on it in letters as big as a house. There wasn't anybody in it. It was just on. It was sort of humming. She'd look at it when she was putting up her hair.
-
-She'd heard that it never sleeps.
-
-*Well no* she said to it. She'd got some pins in her mouth. *How would it know how?*
+And if you're the one whose alarm goes off at five then I'd want you to know something about the news. When somebody on the radio says that the market had a wonderful year then they're talking about you. You were the wonderful year. They just left out your name.
 
 ## Where the facts are from:
 
-- It was Aristotle who said that money can't breed and the poet's Dante and he put the ones who lend at interest on the burning sand. The horn and the fifty years are in Leviticus and whether it ever really got done is argued about and kings in Babylon did cancel debts a good many times. That what's owned grows faster than what people make's from a French economist named Piketty and there are others who say that he's got some of it wrong. The credit union loans are capped at twenty-eight percent in the United States. I know those things and I didn't look them up. I'm not somebody who can tell you what to do with your money. Carmen's made up.
+- The philosopher was Aristotle and the poet was Dante. The horn is in Leviticus and it's argued about whether people ever carried out the whole rule and the debt cancellations in Babylon are well documented. That wealth tends to grow faster than wages is the argument of a French economist and others think that he overstated it. Federal credit unions have had a cap of eighteen percent on most loans and I don't know what it is this month. I know those things and I didn't look them up. The tenant's a stand-in for a lot of people and nobody should take any of this as advice about where to put their money.

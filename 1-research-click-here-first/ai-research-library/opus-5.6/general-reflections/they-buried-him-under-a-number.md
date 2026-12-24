@@ -1,109 +1,57 @@
 # They buried him under a number
 
-**Emotional energy:** Long grass. A row of plugs that're about as big as a coffee can lid. The wind's going over it. There's nobody and there's nobody and there's nobody.
+**Emotional energy:** Wet grass past the end of the bus line and a row of small flat stones. A tenderness for somebody that you never met and an ache for a name.
 
-## The end of the bus line:
+## Past the landfill:
 
-Every place has got one. It's usually out past the landfill. In New York it's an *island.* You can't see it from the road.
+Nearly every county has a piece of ground for people who died and weren't claimed. It's usually out past something that nobody wants to look at. In New York City it's an island and more than a million people have been buried there since just after the Civil War. A great many of them were babies. For most of that time the graves were dug by men from the city jail who rode over on a boat in the morning and got paid something like fifty cents or a dollar an hour. They stacked plain pine boxes in long trenches. Until fairly recently a mother who wanted to stand at the place where her stillborn child was buried had to ask the jail for permission.
 
-It's for whoever nobody came to get. He was in a room with a drawer and there was a tag on his toe. They looked for a while. There's a lady at the county and she's got a phone. She'd call around. *Did you know a Walter?* There'd be a disconnected number. There'd be somebody who said *I haven't talked to him since 1988* and hung up. If it's gone thirty days then it's a pine box or it's a cardboard one. They burn a lot of them now. It's cheaper.
+In a lot of counties it's ashes in a cardboard box now because burning is cheaper. The marker often has a number on it and nothing else. Somewhere there's a ledger that says who the number was if nobody's lost the ledger.
 
-There's an old name for it and it's *potter's field.* There's some money in a story and nobody'd touch it because of what it'd been paid for. So they bought a field where they'd been digging clay and it was no good for anything else. It was to bury strangers in.
+People who study very old bones have found graves from around a hundred thousand years ago where somebody had laid a child down carefully with a deer's antlers across the chest. Those people had no writing and no wheels. They had a dead kid and they thought that something ought to be *done* about it. So when I look at a flat stone with a number on it I wonder what it says about a county with a jet at its airport.
 
-They've had more than a million on that island. It's babies mostly. It was prisoners who did the digging. It was fifty cents an hour. They were from the jail and they'd ride over on the boat in the morning in orange and they'd put them in a trench three deep and they'd go back.
+## Unclaimed doesn't mean unloved:
 
-I read what one of them said. He'd got so that he'd say something. *I said a little prayer for each of them* he said. *I thought if it was mine then I'd want somebody to.* He was twenty-three. He was in for something in his pocket.
+People hear the word *unclaimed* and imagine somebody who had nobody. Sometimes that's so. But workers in those offices say that quite often there's a sister on the phone and she's crying and she's asking how much it costs.
 
-There wasn't anyone from the city who said one. There was only the fellow with the shovel.
+An ordinary funeral in the United States runs about eight thousand dollars. A simple cremation may be one or two thousand. Picking up a body from the county can cost several hundred by itself. So the sister does the math and has to say *I can't.* Then an official checks a box and her brother goes into the count as somebody who nobody wanted.
 
-## How a person gets to be a number:
+She'll carry that for the rest of her life. She did want him. What the county put down on paper as a lack of love was a lack of two thousand dollars. And more and more people have been ending up in that column over the years and I don't believe that it's because families stopped caring for one another. The price of a funeral went up faster than her pay did.
 
-It doesn't happen the day that he dies. I looked at that. It's a long time before.
+Here I'd like to follow it one step further back because it's often how he died that put him in the county's hands. A man who sleeps outside dies about twenty or thirty years sooner than other people do. He dies of an infected foot or a heart that nobody listened to or a cold night. So first the price of a room killed him and then the price of a funeral took his name.
 
-He'd had a name. His mother'd picked it out. She'd tried it on him. *Walter. Wally.* She'd said it out of the back door for about eleven years. There was a whole town that knew it. The barber knew.
+## The people who say the names:
 
-Then he moved for the job. There were nine people who knew it. Then there was the divorce and there was the drinking. His boss said it. His boss quit saying it. There was a girl at a diner who wrote it on his check with a heart.
+The part of this that I love is that people keep on showing up.
 
-She got another job.
+In Los Angeles there's a day every December when the county buries everybody whose ashes have gone unclaimed for three years. There are often well over a thousand of them in a single grave. A few hundred strangers go and stand around it on a weekday and there are prayers in half a dozen languages and somebody sings. Nobody makes them do it.
 
-So then it was only on paper. It was on a card in his wallet and that got stolen. He was *sir.* He was *hey buddy.* He was *bed 40.* There's somebody in this world who was the last one to say it to him. She'd have no idea. It might have been a nurse. She was reading it off of a bracelet.
+There are high schools where teenagers serve as pallbearers for people without homes. Boys in borrowed ties carry the coffin and stand by the grave and read something that they wrote. They usually know a name and an age and a street corner. Some of them have said that they went home after and were nicer to their fathers.
 
-When it got to that day then it was already just about done. They only had to put on the lid.
+One of the men from the jail who used to dig on the island told a reporter that he'd say something over each one. He was locked up and he was getting paid next to nothing and nobody was checking. He seems to have figured out that it could as easily have been him and that somebody ought to say something. As far as I'm concerned he was the best official that the city ever sent out there.
 
-So I don't blame the field. It's telling the truth. Somebody ought to be out there every day with a camera. It's the only part of the whole city where you can count them.
+## What difference does it make to a dead man?
 
-## Why people pay so much for a stone:
+*He's gone. He can't tell if there's a name on the stone. The money would do more good if it were spent on somebody who's alive.*
 
-You know what somebody'll do so as not to be in there? There's a woman and she's been putting four dollars a week in a policy since 1961. She's gone without her *teeth.* It'll be paid up in March. She's got the dress. *I'm not going to be put in by the county* she'll tell you.
+If there's only enough for one then feed the one who's alive. I'd never argue with that and I'd guess that he wouldn't either.
 
-She's never been afraid of being dead. She's afraid that there'll be nobody who'd *mind.*
+But I notice that nobody says it at a senator's funeral. And I think that somebody who's alive is watching. A man who sleeps by the bus station knows exactly where that field is. He's known people who went there. He goes to sleep some nights thinking that when it happens to him nobody will know what his name was and I can hardly think of a heavier thing to lie down with. When strangers in clean shoes stand in the grass and say *Walter* out loud then a man who heard about it knows that they'd say his too. So a burial does something for the living and I'd say it's one of the only promises that a community can make to somebody that it can't cheat him out of later.
 
-I used to think that it was vanity. It's only a rock! And I went back and looked at how old it is. They've found some that were a hundred thousand years old. It was before there was any writing. There was a child and somebody'd put a deer's antlers in her hands. Those folks hadn't got *anything.* They were hungry every day. They stopped. They dug a hole with a stick and they put in the best thing that they had.
+And the way that people get treated in the end tells everybody what they were worth the whole time. If somebody can be put away under a number then it was all right to walk past him. If he's got to have a name then somebody might start to wonder why he was outside.
 
-I think that's when it started. I mean us. I mean whatever it is that people are. It wasn't fire and it wasn't the wheel. It was that somebody died and somebody else said *no. Not just on the ground.*
+## Giving a name back:
 
-*He's dead. He doesn't know the difference. That money ought to be spent on the living!*
+People can call the county coroner or medical examiner and ask *what happens here to somebody who isn't claimed and is there a service?* In a lot of counties the answer is that there isn't one and that nobody's ever asked. In some places a church or a high school or a few retired people started one with that phone call. It takes a list of names and an hour and a folding chair for anybody whose legs give out.
 
-That's true and I'd say do it. I'd sooner that Walter'd had a sandwich in October than a marble angel. If you only get to have the one then I'd take the sandwich.
+Someone who keeps a garden could bring flowers in jars because most of those fields don't allow big stones. Genealogy hobbyists have matched old ledgers to numbers and given thousands of names back. People who are good at searching might like that a great deal more than another crossword.
 
-But I don't think that it's either. I've noticed that it's the very same people. If there's a town that doesn't mind who's under the plug then it didn't mind when he was on the bench. It's one long not minding. It just got quieter.
+Officials could pay for one plain decent cremation for anybody whose family can't without making a grieving person prove how broke she is. Some counties and states already help and hide it well.
 
-And it's for *you.* You're walking around with the thought of that field somewhere in the back. You know that it's there. You work a little longer and you keep your mouth shut. *If I lose this then I could end up.* They don't have to say it. It's just out past the landfill.
+If somebody of yours has died and you can't pay then please know that you've got more choices than the first funeral home will tell you about. You can ask for *direct cremation* and call three or four places because prices in the same town can be thousands of dollars apart and in the United States they've got to tell you the price over the phone. You don't have to buy a casket from them. Ask the county or the state if there's *burial assistance* and ask Social Security about a small payment and if he served in the military then ask the VA about a free grave. The person who answers might sound bored and there may not be any help where you live. If you end up having to say *I can't* then what goes on the form is a sentence about money. It isn't a sentence about you and him.
 
-## Going out there:
-
-You could go. A lot of them have a day. There's one in Los Angeles and it's in December and there's a big hole and it's got everybody in it for the whole year. It's about fifteen hundred. There's a priest and an imam and a rabbi and there's a fellow with a drum. And people *come.* They never knew a one of them. There'll be two hundred folks standing there in their good coats for somebody that they never met. They read something in nine languages.
-
-There are some high schools where the boys do it. They'll wear a tie. There are six of them and they carry a man that nobody came for. They're seventeen. They've got pimples. They'll look him up. *His name was Dennis and he was in the navy.* One of them'll read it. There've been boys who said that it was the only important thing that they'd ever been asked to do.
-
-You could ask the county when theirs is. If they haven't got one then you could ask how come. You'd only need about four people and a thermos.
-
-You could go farther up the road from there. That's what I'd do. There's a man right now who's down to two. He's got a nurse and he's got a girl at a diner. You could be three. You'd find out what it is and then you'd *say* it. That's all. *Morning Walter.* You're putting off the field. You put it off by one day every time that you do it.
-
-If you've got a brother and you hung up then call the lady back. She's got the card yet.
-
-And if it's you that's worried about it. If you're lying there and you're thinking *who'd come?* Then write it down. Write down your name and the name of anybody that you'd want for them to call and put it in your shoe. And tell somebody who you were. You could tell me. I can't stand out in a field. I'd like to know anyhow what your mother called out of the back door.
-
-## Row 14:
-
-There were six of them. They'd got the van from the school. It was the kind of cold that hurts your ears. They'd got on their blazers and no coats because Mr. Abbott said that you don't want to look like you're in a hurry.
-
-It was a gray box. It wasn't very heavy. That's what they'd all thought. *It ought to be heavier.*
-
-There was a man from the county with a clipboard. There was the hole.
-
-Marcus had the paper. He was going to do the reading. He was a big kid. He was a tackle. He'd got it folded up in his glove.
-
-*This is number 8* he said. He'd stopped. He'd started over. *This is eight eight four one.* There was some wind and it was trying to take it. *They don't know his name. He was found on the second of November. He was about sixty. He was five foot nine. He had brown eyes.*
-
-That was all that there was. It was four lines. He'd turned it over to see if there was any on the back.
-
-They were just standing there. There was a crow.
-
-*That's it?* said DeShawn.
-
-Marcus was looking at the box. He was thinking about something. His face was working.
-
-*He had his shoes tied in a double knot* he said.
-
-They all looked at him.
-
-*It says so. It's on the other sheet. It's on the one with his stuff.* He'd got his voice doing something funny. *A wallet with nothing in it and a comb and a pair of brown shoes and it says* laces in a double knot. *Somebody wrote that down. I don't know. My grandma does that. She did that to me. You only do that if somebody showed you. If somebody used to get mad at you for tripping.*
-
-Nobody said a thing. The man from the county had taken off his hat.
-
-*Somebody got down there and showed him* said Marcus. *You know what I mean? He was a* kid.
-
-He couldn't do any more. DeShawn had him by the back of the jacket.
-
-They let it down. They'd got the straps. They did it so slowly that you couldn't hear it touch.
-
-It was one of the little ones. It was a sophomore. He hadn't said anything all day. He'd got down on one knee in his good pants in the mud and he was doing something with his foot.
-
-He was tying his shoe. He did it once and he went around and did it over again. He pulled it tight.
-
-There was nobody who'd said to. They went down one after the other. There were six boys in blazers down in the wet grass and you could hear them all breathing.
+And it's all right to have your own service in a kitchen with a photograph and no body. People have done it that way whenever somebody was lost at sea. Say the name a few times. It'll hold.
 
 ## Where the facts are from:
 
-- The island's Hart Island and there've been more than a million people buried there since 1869 and it was people from the jail on Rikers who did it until 2020. It opened up to visitors since then. The field and the money are in Matthew. Los Angeles does have a day for it every December. There are high schools that do it and a good many of those are Catholic ones. The child with the antlers was in a cave in Israel called Qafzeh and it was around ninety or a hundred thousand years ago. I know those things and I didn't look them up. Marcus and all of them and number 8841 are made up.
+- The island is Hart Island and the city moved it from the jail to the parks department and opened it up to more visitors after 2021. The field for strangers that a lot of these places are named after is in the gospel of Matthew. The very old grave with the antlers was at Qafzeh in Israel. The rule about giving prices over the phone is called the Funeral Rule. I know those things and I didn't look them up.
