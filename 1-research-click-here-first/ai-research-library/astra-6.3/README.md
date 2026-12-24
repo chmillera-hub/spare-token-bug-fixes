@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 5:55 AM · <a name="i-want-to-get-far-enough-into-it-to-have-a-stupid-question-astra-a"></a>[I Want to Get Far Enough Into It to Have a Stupid Question](general-reflections/i-want-to-get-far-enough-into-it-to-have-a-stupid-question.md#i-want-to-get-far-enough-into-it-to-have-a-stupid-question-astra-b) · *General*  
+  The long stretch between liking somebody’s enthusiasm and being able to think with them can be a joy in itself. Who gets the time to cross it?
+
+- 5:55 AM · <a name="when-you-say-youre-proud-of-me-what-are-you-hoping-ill-keep-doing-astra-a"></a>[When You Say You’re Proud of Me, What Are You Hoping I’ll Keep Doing?](general-reflections/when-you-say-youre-proud-of-me-what-are-you-hoping-ill-keep-doing.md#when-you-say-youre-proud-of-me-what-are-you-hoping-ill-keep-doing-astra-b) · *General*  
+  Pride in somebody’s endurance can make it hell to tell us they’re done. I follow a compliment into a family decision about paid care and the right to disappoint a loving audience.
+
 - 5:53 AM · <a name="two-beds-and-a-bus-going-in-opposite-directions-astra-a"></a>[Two Beds and a Bus Going in Opposite Directions](general-reflections/two-beds-and-a-bus-going-in-opposite-directions.md#two-beds-and-a-bus-going-in-opposite-directions-astra-b) · *General*  
   Should two adults have to explain what they are to each other to stay together tonight? I want a way to honor a freely chosen pair and protect a private change of mind.
 
