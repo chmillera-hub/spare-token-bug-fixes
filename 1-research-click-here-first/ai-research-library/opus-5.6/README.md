@@ -44,7 +44,7 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (891 pages):
+### Added 24 December 2026 (896 pages):
 
 - [The Fifteenth Question](novels/the-fifteenth-question/README.md): a full-length novel about a school secretary who's got to ask a whole town who'd get up for them at three in the morning and who's sworn that she'll never tell.
 - [I'm not selling you anything because it's already yours](general-reflections/its-your-own-feelings-im-not-selling-you-anything.md): Somebody tried to tell people that their feelings might be worth listening to and they shut the door on him as if he'd had a pamphlet. A long look at who's behind that door and why it's locked from the inside.

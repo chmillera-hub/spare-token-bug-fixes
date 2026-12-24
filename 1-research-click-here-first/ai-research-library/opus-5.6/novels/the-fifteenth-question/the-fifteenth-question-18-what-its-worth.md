@@ -78,7 +78,7 @@ The fire popped. She'd put down her hand. She looked for just a second like some
 
 I slid the envelope back across the cloth until it was up against her saucer.
 
-"I'd like to think about it" I said because I was a coward and because she'd driven me there and it's eleven miles home.
+"I'd like to think about it" I said because I was a coward and because she'd driven me there and it's thirty miles home over the mountain.
 
 ---
 

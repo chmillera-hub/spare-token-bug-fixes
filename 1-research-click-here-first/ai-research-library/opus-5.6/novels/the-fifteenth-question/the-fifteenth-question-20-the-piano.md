@@ -67,3 +67,5 @@ I couldn't think what in the world she'd wanted.
 [Back to Quist & Daughter](the-fifteenth-question-19-quist-and-daughter.md)
 
 [The front of the book](README.md)
+
+[On to The Last Forty](the-fifteenth-question-21-the-last-forty.md)

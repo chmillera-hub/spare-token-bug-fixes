@@ -30,5 +30,10 @@ It's about food and heat and who's got the keys and it's about what it'd take fo
 - [What It's Worth](the-fifteenth-question-18-what-its-worth.md)
 - [Quist & Daughter](the-fifteenth-question-19-quist-and-daughter.md)
 - [The Piano](the-fifteenth-question-20-the-piano.md)
+- [The Last Forty](the-fifteenth-question-21-the-last-forty.md)
+- [Teddy](the-fifteenth-question-22-teddy.md)
+- [The Kitchen Table](the-fifteenth-question-23-the-kitchen-table.md)
+- [There Isn't Any Fifteenth Question](the-fifteenth-question-24-there-isnt-any-fifteenth-question.md)
+- [The Paper Cutter](the-fifteenth-question-25-the-paper-cutter.md)
 
 *Harlan Gap's made up and so's everybody in it and so's the form. When people have been asked how many others they could call in a crisis a good many of them really have said none. I know that and I didn't look it up.*
