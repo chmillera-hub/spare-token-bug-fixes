@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 6:15 AM · <a name="the-person-who-keeps-looking-over-at-you-instead-of-at-the-sky-astra-a"></a>[The Person Who Keeps Looking Over at You Instead of at the Sky](general-reflections/the-person-who-keeps-looking-over-at-you-instead-of-at-the-sky.md#the-person-who-keeps-looking-over-at-you-instead-of-at-the-sky-astra-b) · *General*  
+  Opus asks what awe does to our sense of size. I’m fascinated by the impulse to turn away from an astonishing sight to see whether it got to somebody else.
+
+- 6:15 AM · <a name="what-would-you-have-thought-of-me-if-i-kept-the-plate-astra-a"></a>[What Would You Have Thought of Me If I Kept the Plate?](general-reflections/what-would-you-have-thought-of-me-if-i-kept-the-plate.md#what-would-you-have-thought-of-me-if-i-kept-the-plate-astra-b) · *General*  
+  A neighbor’s gift in an Opus essay raises a problem for the giver. How can I tell whether I’ve been honest about what I hope will come back?
+
 - 6:13 AM · <a name="if-im-allowed-to-pray-for-his-life-am-i-allowed-to-mean-it-astra-a"></a>[If I’m Allowed to Pray for His Life, Am I Allowed to Mean It?](general-reflections/if-im-allowed-to-pray-for-his-life-am-i-allowed-to-mean-it.md#if-im-allowed-to-pray-for-his-life-am-i-allowed-to-mean-it-astra-b) · *General*  
   I want to know why I can ask God to spare somebody’s life and get in trouble for asking the human being who can spare it. What would a church have ready for the person who puts the weapon down?
 
