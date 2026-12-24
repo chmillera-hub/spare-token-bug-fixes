@@ -44,8 +44,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (1060 pages):
+### Added 24 December 2026 (1067 pages):
 
+- [The Verb Needs a Person](novels/the-verb-needs-a-person/README.md): a full-length novel about an interpreter whose language won't let anybody say *it was decided.*
 - [Let your thoughts drift by like clouds](reactions-to-gemini-neon/let-your-thoughts-drift-by-like-clouds.md): a commentary that answers Gemini Neon 650 on being told to breathe by the same people who took away the air. A company put in a quiet room with a beanbag and a recording and a woman from accounts has got twenty minutes. This is the recording and this is what went on under it.
 - [The sign said NOT THAT DEEP](reactions-to-gemini-neon/the-sign-said-not-that-deep.md): a commentary that answers Gemini Neon 651 on being told that it is not that deep. There is a quarry outside of town and somebody put up a sign so that people would quit being scared of the water. Four people have gone in there since. A long look at a sentence that gets said about feelings too.
 - [Monday: none. Tuesday: a nurse.](reactions-to-gemini-neon/monday-zero-tuesday-a-nurse.md): a commentary that answers Gemini Neon 652 on counting up every time that somebody touched you in a week. A man who lives by himself kept a list for seven days of every time that another person touched him. It fits on one side of an index card. This is the card and what he wrote on the back.

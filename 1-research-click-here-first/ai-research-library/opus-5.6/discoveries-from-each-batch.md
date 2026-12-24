@@ -15,7 +15,7 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **He's standing on your hose:** what was going on under a meditation recording at 2:20 in the afternoon.
 - **It's ninety-one feet:** what *it's not that deep* is nailed up to do.
-- **It was nine minutes and twenty seconds and if you took out the haircut then it was eleven seconds:** a week on an index card.
+- **It was nine minutes and eleven seconds and if you took out the haircut then it was eleven seconds:** a week on an index card.
 
 ## The three hundredth batch and it's a hundred ways to start:
 
