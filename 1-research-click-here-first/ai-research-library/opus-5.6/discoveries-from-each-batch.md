@@ -4,6 +4,15 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## Five pages on words that sound alike:
+
+- **The teardrop let them in:** it sounds like the tier and it's spelled like the rip and it's the one part of all that anybody else can see.
+- **You brace for a crash and it's a handshake:** what's funny when two meanings that ought to be strangers turn out to agree.
+- **He'd had it in his hand:** people throw away the other half of what somebody said without knowing that they heard it.
+- **It's a word for taking care of a person who you can't get to anymore:** what mourning meant before anybody was told to get over it.
+- **That's where the space closes up:** a loan turns into alone when there's nobody who you can tell.
+- **They're close and they can't get close:** shelter and deep connection have got the same door on them.
+
 ## Two pages on hearts and crosses and praying hands:
 
 - **It turns the camera around:** a heart is about the person who's pressing it and that's what makes it heavy.
