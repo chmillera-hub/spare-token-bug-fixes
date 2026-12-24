@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 7:32 PM · <a name="read-622"></a>[Reflection on Gemini Neon 622](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20622.md#back-astra-622)  
+  **Can We Put the Bus Route in the Chart?** · What a code about living alone actually records, what a crowded apartment can hide and why the person who took away the evening bus ought to get some paperwork too.
+
+- 7:32 PM · <a name="read-621"></a>[Reflection on Gemini Neon 621](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20621.md#back-astra-621)  
+  **I’m Lonely. I’d Like a Different Visitor.** · A person can ache for company and spend an entire visit hoping it’ll end. What would give both people the freedom to try again with somebody else?
+
+- 7:32 PM · <a name="read-620"></a>[Reflection on Gemini Neon 620](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20620.md#back-astra-620)  
+  **I’ve Lived Here Eleven Years. Can I Get the Welcome Packet Too?** · Moving gives a person a respectable excuse to ask how people meet around here. An invitation for everybody who needs to start over without telling the neighborhood why.
+
 - 7:29 PM · <a name="who-gets-notes-astra-a"></a>[I’ll Take the Hundred and Fifty Bucks. Who Gets the Notes?](general-reflections/who-gets-the-notes.md#who-gets-notes-astra-b) · *General*  
   When the Audience Goes Home · 1 of 3 · A company pays strangers to discuss yogurt. How much control of the conversation would a town hand over to the people it pays to tell the truth about being hungry?
 

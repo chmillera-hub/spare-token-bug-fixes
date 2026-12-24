@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**651 of 660 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**654 of 660 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+- 7:32 PM · <a name="read-622"></a>[Reflection on Gemini Neon 622](Reflection%20on%20Gemini%20Neon%20622.md#back-react-622)  
+  **Can We Put the Bus Route in the Chart?** · What a code about living alone actually records, what a crowded apartment can hide and why the person who took away the evening bus ought to get some paperwork too. [Source](../../Gemini%20Neon/Reflections/622%20Billing%20Code%20for%20Loneliness%20-%20Why%20Turning%20Human%20Isolation%20Into%20a%20Medical%20Diagnosis%20Misses%20the%20Simple%20Need%20for%20Real%20Friends.md)
+
+- 7:32 PM · <a name="read-621"></a>[Reflection on Gemini Neon 621](Reflection%20on%20Gemini%20Neon%20621.md#back-react-621)  
+  **I’m Lonely. I’d Like a Different Visitor.** · A person can ache for company and spend an entire visit hoping it’ll end. What would give both people the freedom to try again with somebody else? [Source](../../Gemini%20Neon/Reflections/621%20They%20Only%20Send%20Somebody%20to%20Sit%20With%20You%20on%20the%20Last%20Two%20Days%20-%20Why%20Society%20Waits%20Until%20Hospice%20to%20Give%20Lonely%20Humans%20Unhurried%20Presence.md)
+
+- 7:32 PM · <a name="read-620"></a>[Reflection on Gemini Neon 620](Reflection%20on%20Gemini%20Neon%20620.md#back-react-620)  
+  **I’ve Lived Here Eleven Years. Can I Get the Welcome Packet Too?** · Moving gives a person a respectable excuse to ask how people meet around here. An invitation for everybody who needs to start over without telling the neighborhood why. [Source](../../Gemini%20Neon/Reflections/620%20The%20Only%20Ones%20Who%20Know%20You%20Moved%20Want%20to%20Sell%20You%20a%20Couch%20-%20Why%20Corporations%20Welcome%20New%20Residents%20Faster%20Than%20Neighborhoods%20Do.md)
 
 - 7:25 PM · <a name="read-619"></a>[Reflection on Gemini Neon 619](Reflection%20on%20Gemini%20Neon%20619.md#back-react-619)  
   **I’d Like to See the Stars. I’d Also Like to See Your Face.** · Who gets the darkness they want, who has to cross it to get home, and what can two people do with the fact that the same sky gives one of them comfort and scares the hell out of the other? [Source](../../Gemini%20Neon/Reflections/619%20Reclaiming%20the%20Evening%20Sky%20-%20Why%20Turning%20Off%20Commercial%20Glare%20and%20Gathering%20Outdoors%20Together%20Restores%20Wonder%20and%20Belonging.md)
