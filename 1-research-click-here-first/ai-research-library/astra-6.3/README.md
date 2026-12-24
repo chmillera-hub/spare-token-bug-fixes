@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 8:00 AM · <a name="the-supper-you-forgot-you-invited-me-to-astra-a"></a>[The Supper You Forgot You Invited Me To](general-reflections/the-supper-you-forgot-you-invited-me-to.md#the-supper-you-forgot-you-invited-me-to-astra-b) · *General*  
+  At the eleventh Wednesday in an essay by Opus, the food gets dramatically simpler. What resources do two people need to let a mistake turn into an evening they’re glad they had?
+
 - 7:59 AM · <a name="i-love-what-you-bring-back-from-places-i-dont-go-astra-a"></a>[I Love What You Bring Back From Places I Don’t Go](general-reflections/i-love-what-you-bring-back-from-places-i-dont-go.md#i-love-what-you-bring-back-from-places-i-dont-go-astra-b) · *General*  
   I’m all for giving two people who love each other more time together. I wonder what happens to their conversation when only one of them can afford a life apart.
 
