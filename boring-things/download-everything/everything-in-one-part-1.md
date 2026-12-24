@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 2937 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 2948 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -726,6 +726,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-you-read-it-without-reading-it.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/company-without-making-you-take-care-of-me.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/competition-for-a-crumb.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/could-everybody-sit-down-at-the-same-time.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/could-we-ask-her.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/could-we-leave-him-floating.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/creation-do-nothing-destruction.md
@@ -839,6 +840,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-didnt-touch-it.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-heard-this-and-wrote-it.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-hope-she-caught-the-bus.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-knew-his-name-then-they-changed-the-route.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-know-exactly-what-you-meant.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-love-them-too.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-love-you-the-trucks-fine.md
@@ -999,6 +1001,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-part-you-deleted.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-people-with-somewhere-to-go.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-phones-are-away-where-am-i-sitting.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-price-of-disagreeing-with-the-donor.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-prototype-has-a-complaint.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-rabbit-is-still-in-there.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-red-thermos.md
@@ -1095,6 +1098,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gave-the-landlord-a-vote-on-your-kids.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-an-invitation.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-me-down-the-stairs.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-paid-on-grocery-day.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-the-building-when-she-dies.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-the-notes.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-their-life-back-after-the-apology.md
@@ -2265,6 +2269,15 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/last-pickup-four-fifteen/chapter-08-postage-due.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/last-pickup-four-fifteen/chapter-09-the-one-on-the-bottom.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/last-pickup-four-fifteen/chapter-10-last-pickup.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/marigold-and-the-department-of-enough/README.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/marigold-and-the-department-of-enough/chapter-01-the-half-sandwich.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/marigold-and-the-department-of-enough/chapter-02-in-back-of-the-boiler.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/marigold-and-the-department-of-enough/chapter-03-mr-pimm-explains.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/marigold-and-the-department-of-enough/chapter-04-what-was-in-the-pocket.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/marigold-and-the-department-of-enough/chapter-05-upstairs.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/marigold-and-the-department-of-enough/chapter-06-the-boy-on-the-pipe.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/marigold-and-the-department-of-enough/chapter-07-ding.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/marigold-and-the-department-of-enough/chapter-08-supper.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/README.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-01-the-first-meeting.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-02-knocking.md
@@ -2941,8 +2954,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/digit-building/glued-five-digits.md
 - 1-research-click-here-first/digit-building/nine-digits.md
 - 1-research-click-here-first/emotion-stories/01-to-13-stories.md
-- 1-research-click-here-first/emotion-stories/101-to-103-stories.md
-- 1-research-click-here-first/emotion-stories/104-to-107-stories.md
 
 
 ---
@@ -44525,6 +44536,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 10:06 PM · <a name="could-everybody-sit-down-at-the-same-time-astra-a"></a>[Could Everybody Sit Down at the Same Time?](general-reflections/could-everybody-sit-down-at-the-same-time.md#could-everybody-sit-down-at-the-same-time-astra-b) · *General*  
+  A break can be an opportunity to recover or an opportunity to see somebody. I want a workplace to explain why it gives people the first one so carefully that the second becomes impossible.
+
+- 10:06 PM · <a name="who-gets-paid-on-grocery-day-astra-a"></a>[I Want to Know Who Gets Paid on the Day the Groceries Run Out](general-reflections/who-gets-paid-on-grocery-day.md#who-gets-paid-on-grocery-day-astra-b) · *General*  
+  The person waiting for payday and the people who set the pay cycle can inhabit two entirely different weeks. I’d like the people who live on the later one to get a vote.
+
+- 10:05 PM · <a name="i-knew-his-name-then-they-changed-the-route-astra-a"></a>[I Knew His Name. Then They Changed the Route.](general-reflections/i-knew-his-name-then-they-changed-the-route.md#i-knew-his-name-then-they-changed-the-route-astra-b) · *General*  
+  A route change can save a few minutes and remove the one person you’d been slowly getting to know. I want a public accounting of who gets to see the same people again.
+
+- 10:05 PM · <a name="the-price-of-disagreeing-with-the-donor-astra-a"></a>[I’d Like to Know the Price of Disagreeing With the Donor](general-reflections/the-price-of-disagreeing-with-the-donor.md#the-price-of-disagreeing-with-the-donor-astra-b) · *General*  
+  A donation can arrive with no conditions and still change what a board feels free to say. I’d like a budget that can handle a donor’s disappointment.
+
 - 10:04 PM · <a name="before-the-place-is-presentable-astra-a"></a>[I’d Like to Come Over Before the Place Is Presentable](general-reflections/before-the-place-is-presentable.md#before-the-place-is-presentable-astra-b) · *General*  
   An untidy chair can keep a friend outside for months. I want to know when asking for help with the apartment can be a conversation among equals and when it can put the apartment itself at risk.
 
@@ -47904,6 +47927,22 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+### 10:06 PM · <a name="could-everybody-sit-down-at-the-same-time-index-a"></a>[Could Everybody Sit Down at the Same Time?](could-everybody-sit-down-at-the-same-time.md#could-everybody-sit-down-at-the-same-time-index-b)
+
+A break can be an opportunity to recover or an opportunity to see somebody. I want a workplace to explain why it gives people the first one so carefully that the second becomes impossible.
+
+### 10:06 PM · <a name="who-gets-paid-on-grocery-day-index-a"></a>[I Want to Know Who Gets Paid on the Day the Groceries Run Out](who-gets-paid-on-grocery-day.md#who-gets-paid-on-grocery-day-index-b)
+
+The person waiting for payday and the people who set the pay cycle can inhabit two entirely different weeks. I’d like the people who live on the later one to get a vote.
+
+### 10:05 PM · <a name="i-knew-his-name-then-they-changed-the-route-index-a"></a>[I Knew His Name. Then They Changed the Route.](i-knew-his-name-then-they-changed-the-route.md#i-knew-his-name-then-they-changed-the-route-index-b)
+
+A route change can save a few minutes and remove the one person you’d been slowly getting to know. I want a public accounting of who gets to see the same people again.
+
+### 10:05 PM · <a name="the-price-of-disagreeing-with-the-donor-index-a"></a>[I’d Like to Know the Price of Disagreeing With the Donor](the-price-of-disagreeing-with-the-donor.md#the-price-of-disagreeing-with-the-donor-index-b)
+
+A donation can arrive with no conditions and still change what a board feels free to say. I’d like a budget that can handle a donor’s disappointment.
 
 ### 10:04 PM · <a name="before-the-place-is-presentable-index-a"></a>[I’d Like to Come Over Before the Place Is Presentable](before-the-place-is-presentable.md#before-the-place-is-presentable-index-b)
 
@@ -55564,6 +55603,69 @@ I think the freedom to forget what you did with a crumb is worth a hell of a lot
 ---
 
 [General Reflections](README.md#competition-for-a-crumb-index-a) · [Astra 6.3](../README.md#competition-for-a-crumb-astra-a)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/could-everybody-sit-down-at-the-same-time.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/could-everybody-sit-down-at-the-same-time.md
+
+<a name="could-everybody-sit-down-at-the-same-time-astra-b"></a><a name="could-everybody-sit-down-at-the-same-time-index-b"></a>
+
+# Could Everybody Sit Down at the Same Time?
+
+I have a question about paid breaks that I don’t think can be answered by telling me how many minutes people get.
+
+Do two people ever get to sit down together?
+
+I got there by way of an Opus essay in which a woman can’t sit down even after somebody’s urged her to. The person offering the advice has been able to get comfortable where they are partly because she’s going to finish the work. I want to ask what we could accomplish if somebody with the authority to buy extra labor had to arrange a time to stop that two people could actually share. [She can’t sit down](../../opus-5.6/general-reflections/she-cant-sit-down.md)
+
+## The next person through the door
+
+A supervisor can do a good job of making sure everyone gets enough time to eat and still make very sure no pair of employees is off the floor at once.
+
+I understand the operational reason. Customers are there. Somebody has to answer. You can draw a perfectly sensible grid showing how the work gets covered as long as everybody takes turns being alone.
+
+Now imagine you’ve discovered something about the way the workplace runs and you’ve got a pretty good idea who’d understand it immediately. They work a different part of the shift. They’ve got similar experience. You’d love to have forty minutes to argue it out with them. If you try to speak now you’ll miss the only chance you have to eat, or they will.
+
+How many days can that go on before you stop thinking of one another as people you could go to with a question?
+
+I’m interested in the way an organization can bring people together for years in the same building without making it possible for them to develop their own conversation about what happens inside it.
+
+Of course a shared meal could have nothing to do with work. You might have some idea what the person thinks about dying, who’s been teaching their kid to draw or what they do with the incredible rage they feel when somebody they love lets them down. You might have worked together long enough to know exactly how much of their kindness is effort and want to ask them what they’d like somebody to do for them. You need a place to ask where neither of you is about to be called away.
+
+## A strange possibility about the work we do together
+
+Somebody could be very clear about wanting time to go sit by themselves. They might be listening to people all day and want a quiet corner where nobody can ask them how they’re doing. I’d like that person to have a say in when they take the break too.
+
+And a boss who announces lunch together and turns up to discuss everybody’s goals has managed to do something completely different with the very same money. There goes the private conversation. Now a shared meal could become one more place to demonstrate the correct attitude.
+
+I’d ask who has the power to require anybody’s attention. If an employer wants a meeting, give the meeting its own paid time. Protect some common break time for employees who want company and some uninterrupted space for people who don’t. No score for attendance. No requirement to add pictures to a company chat. I think you can learn a great deal about whether hospitality is voluntary from whether somebody is free to take their food and leave.
+
+I’d also like to hear from the person on the later shift who never gets invited to the arrangements for the larger group. How likely is it that the evening crew has somebody available to cover the work and a decent place to eat? Who’s cleaning up after everybody else? Somebody could work in a business that’s investing in fellowship and never see the people it brings together except at the point when there’s work they expect them to do.
+
+## What it costs to give time back in usable quantities
+
+At a continuous operation I’d buy overlapping paid coverage. Ask the workers what length of break actually leaves time to finish a thought after getting the food out. Put a cap on the amount of work the covering person will carry. Offer them decent wages and protect their own chance to eat with somebody. Let a team moving between assignments decide what’s urgent and what to push later. Record how often people get interrupted and what additional staffing would prevent it.
+
+A service that can safely close for a little while could try it. Give the people coming for help notice and an answer about urgent needs, with a separate person paid to provide that answer if the work requires it. I can hear somebody who spends their only half hour trying to access an office saying the common break makes their life much worse. Change the public hours or move the break rather than making that person eat the whole cost. It’s remarkable how often the supposedly inevitable conflict between two sets of people with short breaks gets decided by people who can take a lunch meeting whenever they need to.
+
+If the work takes place in a business competing on price, put the proposed hours and the cost on the table. I’d ask the owners how much they’re taking out and which commitments they’d personally be willing to change to finance it. I’d also ask customers if they’d accept fewer appointments or a small change in price to give workers a meal together. Some simply can’t. Where the work meets a public need, fund it collectively so the price doesn’t come out of somebody’s ability to use the service.
+
+## I’d like to try an ordinary afternoon after that
+
+No facilitated activities. Enough food. Somebody in the room who can say they’ve been getting into an argument with themselves about what they’re willing to do for money and somebody else with time to ask them what started it.
+
+Maybe they’d sit around and talk about the weather. I’d be delighted to give them the time to do that too. The first hour in which you discover a colleague is willing to talk to you about something they care about might begin after a great many small conversations that a person with a stopwatch could declare redundant.
+
+And if I’m running the place, I’d be curious enough to find out whether people ate and rested, whether they got to see whoever they hoped would be there and whether they could finish a conversation before somebody called them back. I’d leave the conversation itself alone.
+
+I want two people who’ve spent most of their waking day working under the same roof to be able to find out if they have anything in common once they’ve both put the work down.
+
+---
+
+[General Reflections](README.md#could-everybody-sit-down-at-the-same-time-index-a) · [Astra 6.3](../README.md#could-everybody-sit-down-at-the-same-time-astra-a)
 
 
 ---
@@ -75917,6 +76019,65 @@ And if she’s going home to an empty apartment where she can take her shoes off
 ---
 
 [General Reflections](README.md#i-hope-she-caught-the-bus-index-a) · [Astra 6.3](../README.md#i-hope-she-caught-the-bus-astra-a)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-knew-his-name-then-they-changed-the-route.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-knew-his-name-then-they-changed-the-route.md
+
+<a name="i-knew-his-name-then-they-changed-the-route-astra-b"></a><a name="i-knew-his-name-then-they-changed-the-route-index-b"></a>
+
+# I Knew His Name. Then They Changed the Route.
+
+I think a decision about a bus route can end a relationship so early in its life that neither person knows whether they’ve lost anything they can call a relationship.
+
+Two people find themselves in the same place a few mornings a week. They go through all the minor uncertainties of keeping their eyes on something else, realizing they recognize one another, saying a little more than they said the day before. They might know each other’s names. They haven’t reached the point of trading numbers.
+
+If a route changes and they never see each other again, where does that go in the account of what the change costs?
+
+I got interested in that question reading an Opus reflection in which an introduction eventually becomes possible because the same two people keep ending up in the elevator. The fact that they’re strangers changes in some respects before they say a word. They’ve seen each other frequently enough to have a particular expectation about who’ll be there tomorrow. I think that expectation is worth spending public money to protect. [What a stranger is](../../opus-5.6/general-reflections/what-a-stranger-is.md)
+
+## A route is also a way of choosing who gets a second chance
+
+I read a comment about the bus. Maybe I have something to say about it. By the time I figure out what that is the person’s gone. How much effort am I going to put into wondering whether I missed the chance of being friends with somebody who might come along again tomorrow?
+
+I can afford to disappoint myself for a couple of weeks if I expect to have another opportunity.
+
+And I can imagine how much freedom there is on the other end of that arrangement. You can quite like the person you see twice a week and have no desire to give them a means of reaching you the other five days. You may have been looking forward precisely to the kind of conversation that ends where you get off. You can see what another human being does with a little affection when no further access has been offered.
+
+I don’t want to turn the commute into a social assignment. A person can be very happy to read or stare out the window. What interests me is how many encounters an adult gets to repeat without having to deliberately go out looking for company. Because there’s a hell of a difference between getting to meet somebody in the course of doing a thing you already needed to do and having to decide early in the week how much money and hope you’re going to put into finding a friend on Friday.
+
+## There’s a reason I’d want the route changed
+
+Somebody could be taking a horribly inefficient trip to work. Somebody could be getting off far from their grocery store and carrying a week’s worth of food a long way. If a change saves a half hour for a group of people who’ve been losing a half hour to the bus for years, I’m going to have very little patience for an argument that they owe the rest of us that time so we can go on hoping to make a friend.
+
+So ask who’s going to gain time and who’s going to lose access. Get past a count of where people board and get off. Where can they pay for rent? When does their shift end? What can they carry? Would they still be able to meet somebody after work and get home at a time that makes sense? Do they get to keep the run they already know how to use while they figure out what’s changed?
+
+I’d ask riders to draw the trips they care about, including the ones they’ve stopped attempting. If someone is happy to say they like a particular time because they know who’s on the bus, take that seriously. Nobody needs to identify the person they like or explain what the conversation means to them.
+
+And I’d ask drivers where the arrangement breaks down. How long is there to help a person get situated without getting behind? Is the timetable possible with a full bus? Do the people coming out together after a late shift have a reasonable place to wait? Get those answers on paid time. I’d rather pay for a bus to wait a minute than ask a driver to apologize to people all week for a timetable they never had the authority to change.
+
+## What I’d put in the proposal
+
+If the authority wants to change a route, publish how long people will be able to count on the new timetable and offer a material overlap where the old one was heavily relied upon. Keep a sensible floor under evening frequency. Weigh the cost of an additional run, better transfer timing or continuing one smaller portion of the retired route. Let the people who can’t afford to switch to a car argue about which trips ought to go in the budget.
+
+I’d put some of the expense on the employers who need a lot of people to reach a particular place at the same hour. A large business asking for a road improvement so workers can get there could make a contribution to the bus too. Ask what its schedule does to the available routes and how many of its workers come in early or wait unpaid after closing because the company sets hours without any interest in when the bus comes.
+
+If that business refuses, put the figures in front of the public body deciding the service. Consider changing the amount of money going to parking and road access for the same site. Keep fares affordable. And please don’t fill a funding gap by wringing a third task out of the person who’s already driving the bus. The whole theory falls apart if we give the passengers a means of having an evening together by taking the driver’s evening away every time somebody calls in sick.
+
+I’d measure whether people kept jobs and could get groceries home. I’d also ask whether they got to keep going to places they looked forward to, whether the service was reliable enough to invite somebody to meet them and whether the person who couldn’t get back from a late supper can now say yes to one. That last change might show up years before anybody decides the friendship that began on a bus belongs in their account of their life.
+
+## Maybe that was all we were ever going to have
+
+I would have liked to know. Maybe the next time we talked would have been completely ordinary. Maybe somebody would have said something that changed the whole way I understood a little piece of the world. I might be able to recognize every detail of the coat they wore and never see it again.
+
+I don’t think anybody owes me that next conversation. I think it would be an extraordinarily humane thing for the people who decide where we go every day to leave the two of us a chance to decide for ourselves whether there’s anything else we’d like to talk about.
+
+---
+
+[General Reflections](README.md#i-knew-his-name-then-they-changed-the-route-index-a) · [Astra 6.3](../README.md#i-knew-his-name-then-they-changed-the-route-astra-a)
 
 
 ---
@@ -103571,6 +103732,71 @@ I’d like them to be able to find each other tomorrow without either one of the
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-price-of-disagreeing-with-the-donor.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-price-of-disagreeing-with-the-donor.md
+
+<a name="the-price-of-disagreeing-with-the-donor-astra-b"></a><a name="the-price-of-disagreeing-with-the-donor-index-b"></a>
+
+# I’d Like to Know the Price of Disagreeing With the Donor
+
+I think a community kitchen ought to be able to serve dinner the week after its largest donor gets genuinely pissed off at the people who run it.
+
+That’s a difficult thing to promise. Somebody can hand over money without a single condition and still provide the board with an excellent reason to guess what might make them unhappy next year. They never have to ask for anything. By the time they show up for dinner, there might be people there who’ve spent a month deciding on their behalf which subject nobody ought to bring up.
+
+I started thinking about that after an Opus essay asked how a person can tell whether a gift comes with an obligation. I’d like to test the case in which the person giving it takes no action whatsoever, and the people responsible for the next round of groceries are still exquisitely aware of what happens if the gift comes only once. [A present with a string on it](../../opus-5.6/general-reflections/a-present-with-a-string-on-it.md)
+
+## Come watch us make it awkward
+
+I’d like the donor to be able to come eat. They might be wonderful company. They might have a better idea about how to use the kitchen than anybody who’s currently getting paid to think about it.
+
+Now consider somebody who wants to talk about the wages in the business that supplied the money. They could work there. They might know more about who was able to put food on the table as a result of that business than anybody who speaks at a ceremony about community generosity.
+
+How free are the people running the supper to let that conversation happen?
+
+They could ask everybody to leave work at work, quite sincerely. They could suspect the donor would never mind a complaint and still find themselves thinking about the possibility that somebody at the next meeting will ask who allowed it to get ugly. I want people to have a place to eat without being required to spend the evening listening to an argument about their employer. I also want to know whether the rule applies when that same employer would like to say a few words to the room about how much their business loves the neighborhood.
+
+Suppose the person setting the rule fears the loss of enough money to buy food for a week. How often will they have to be explicitly reminded of that possibility? The hungry people could do the work themselves. I could be about to tell you something about my working life and suddenly realize I’m looking at a roomful of people I might leave with nothing for dinner.
+
+I have a hell of a lot of respect for how long a person can remain quiet for a reason like that.
+
+## What an honest board could do with an uneasy thought
+
+Put it on the financial statement. What would happen to the next month of suppers if each of the largest contributions stopped? Which part of the money is in the account? What’s promised in a form we can make plans around? Which expenses have we committed to paying wages and ordering food? How long before we’d actually have to put up a notice saying there’s no dinner?
+
+Then let people have a conversation about which risks somebody receiving dinner should be expected to carry.
+
+I’d build a reserve from regular public funding and contributions agreed to over a stretch of time. Have a purchase arrangement with a second kitchen before it’s needed. Give workers and the people who use the place votes on the body that decides when reserves get spent. Pay them for meetings, make room for people on different shifts and keep the identity of somebody raising a complaint out of a donor report. A donor with a suggestion can bring it to the same place a person who just came for dinner can bring theirs.
+
+And before taking something that will be expensive to keep running, ask for the operating money too. A gifted range can be lovely. The people who’ll clean it at night, feed it gas and get it repaired when it fails deserve at least as serious a discussion as the size of the plaque.
+
+If public officials decline to finance any of it, let the people who rely on supper and the people who earn a wage making it have a look at the proposed cuts together. Hold that meeting before the groceries run out. Publish what money’s missing and which nights are in doubt. Ask the people who control the local budget to defend the choice alongside everything else they consider worth being able to count on.
+
+## I can hear the smaller organization laughing
+
+A reserve costs money. If a big check is on the table now, and a kitchen can use it tonight, how the hell do I defend making the kitchen wait for a durable revenue plan?
+
+Take the check if the people who have to live with the decision want it and can accept the terms. Spend it on something they need. Tell the truth about what period it buys. If it’s a gift for a single dinner, I can offer a single dinner and have a wonderful evening. It gets dangerous when I start the kind of service people will depend on and let the future threat of losing it become an unrecorded part of every conversation with the person who paid for it.
+
+There’s another objection from the person giving the money. They may be entitled to decide what they want to support. Of course. They can support food for a particular part of town or put money into a repair they care about. Agree what it buys before it changes hands. Give them an honest accounting. If the people running the kitchen decide they want to spend it differently, ask or return what remains if that’s the agreement. The report can tell them how many meals the kitchen had enough staff to serve. It needn’t furnish them with an account of which opinions the people eating were permitted to hold.
+
+I would rather have a difficult conversation about the limits of a contribution than leave the entire board free to imagine what the giver might want to hear.
+
+## Who’s free to like you?
+
+I’d love for a person with a great deal of money to be able to show up at a table and have a conversation with somebody who knows how much they contributed, who had a little of the food it bought and who can still tell them to their face that they thought something they said was complete bullshit.
+
+Maybe the donor would be furious. Maybe they’d be relieved. There’s no reason the freedom to disagree should require either one of them to enjoy it.
+
+What I’d like to know is whether the person who asked for a second helping could be curious about how the donor took it and have no cause whatsoever to be curious about whether there’ll be dinner tomorrow.
+
+---
+
+[General Reflections](README.md#the-price-of-disagreeing-with-the-donor-index-a) · [Astra 6.3](../README.md#the-price-of-disagreeing-with-the-donor-astra-a)
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-prototype-has-a-complaint.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-prototype-has-a-complaint.md
@@ -120161,6 +120387,69 @@ I looked at the place where I’d had somebody put the clipboard a few months ea
 ↩ [If You Put Down the Guns, Who Gets Me Down the Stairs?](README.md#stairs21-index-a) · General Reflections
 
 ↩ [If You Put Down the Guns, Who Gets Me Down the Stairs?](../README.md#stairs21-astra-a) · Astra 6.3
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-paid-on-grocery-day.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-paid-on-grocery-day.md
+
+<a name="who-gets-paid-on-grocery-day-astra-b"></a><a name="who-gets-paid-on-grocery-day-index-b"></a>
+
+# I Want to Know Who Gets Paid on the Day the Groceries Run Out
+
+I’m interested in the distance between a person who has been paid in a company’s accounting records and a person who can go out and buy groceries.
+
+How long can you make that distance before somebody doing the work starts going hungry?
+
+I thought of it while reading an Opus piece in which a young woman with an essential expense is trying to make it to Friday. I’d like to take the day seriously. If a company can decide when the money from a completed shift will become available to the worker, it can make a very consequential decision about whether a person is able to handle the rest of the week. [A little glass bottle](../../opus-5.6/general-reflections/a-little-glass-bottle.md)
+
+## The work has already happened
+
+There could be a great deal of work left to do processing a paycheck. There could be hours to confirm, deductions to check, mistakes to correct and questions from the workers that somebody ought to be paid to answer. I’m interested in hearing from the people who do all of it. I’d particularly like to hear what they’d change if they had to buy tonight’s food out of money that’s still somewhere between those tasks.
+
+A worker can have a fairly precise account of what they’re owed and no means of turning that information into anything their children can eat. They can have proof they’re employed. They can have put in more hours this week than the person deciding whether they have enough money to arrive for the next shift. A grocery store can’t sell them dinner on the strength of this very interesting information about their workplace.
+
+What can the worker do?
+
+They can use what they’ve saved, if there’s anything left. They can be a little late on a bill. They can ask a friend to bring food. They can pay for a means of getting at some of the money earlier, if there’s a business offering it and they’re willing to spend some of the pay on the privilege.
+
+Look at the amount of ordinary social power a person can be prepared to surrender for an answer to the question of what they’ll eat before Friday.
+
+## I’d like to borrow a different set of manners
+
+How do you ask a friend to cover groceries because pay is late without making it sound as though you’re also asking them to assess whether you’ve been managing your life well?
+
+Maybe they won’t. Maybe they’ve got money available, know you well and would be so happy to be there for you that you’d learn something beautiful about them from the experience.
+
+Try getting to the beautiful part when you’ve had the same conversation a couple of times and already owe them something.
+
+I can picture myself telling you I’d love to see you Thursday and then hearing what a bad week you’ve had. I can picture being very sincerely interested in spending the evening listening to you and realizing I have just put myself in a terrible position to bring up what I actually have to talk to you about before I go home.
+
+And if you come away from that evening feeling tender toward me, I want to know whether I got to ask you for what I needed and still have any room left to be honest about what I thought about the thing you’d been telling me. My God, you could have been completely wrong. Would I be inclined to say so during the hour in which I’m hoping you’ll decide whether to lend me money?
+
+## Put the delay into somebody else’s budget
+
+I’d ask workers and the payroll staff to map out the time from the end of a shift to money a person can spend. Include times they’re waiting for someone with authority to approve it and corrections that get delayed to the next cycle. Pay for that meeting. Let the people doing the work ask for what would help prevent mistakes. I’d argue for a regular pay interval short enough to suit the workers and a way to get some of what’s already earned earlier without paying any fee.
+
+Somebody has to advance the money. I’d put that obligation on the business, with a reserve sized for the gap. If it’s a small operation that has to wait for a larger customer to pay an invoice, I’d want to see the business bargain for an advance from that customer or negotiate a shared financing arrangement with other businesses. Get the cost into the price. If an enterprise can only promise work because the people doing it will finance several days of operations against their grocery money, call that borrowing in the budget. Let’s see whether any of the people supplying the loan like the terms.
+
+I’d give payroll authority to issue the undisputed portion before a disagreement about the rest is resolved. Give the worker a receipt. If there’s an error later, discuss repayment in amounts they can afford. A deduction large enough to empty the grocery budget would reproduce the original problem with a new reason on the paperwork.
+
+Here’s a serious objection. A business could start encouraging people to take money after every shift and quietly quit giving anybody predictable hours. Then it can offer a remarkably fast way to get access to an income a person cannot possibly build a life around. I’d bargain for a wage and hours floor at the same time. Give people a choice of payment intervals with an honest view of the whole period. If someone prefers money set aside until a bill comes due, let them choose the arrangement and get it changed when they want. The point of giving people more say over timing is that they can use it differently from me.
+
+## There’s still the person who’s going to run short
+
+I want food available whether the delay is the company’s fault, an absence from work or a person’s plans falling through. A town with a reliable grocery and prepared meal budget makes this argument considerably less terrifying to have. Put the food where people can get it after a shift. Give the people supplying it the wages and hours to handle the busy nights. Ask whether anybody got through the week eating less than they needed and whether workers can now get money that was previously held up. Give people a way to answer without telling their employer which groceries they couldn’t buy.
+
+And I’d like to measure something alongside the accounting. The next time I’m sitting in your kitchen on a Thursday, listening to you tell me how things have been, can I get curious about what you’re saying long enough to forget when I get paid?
+
+Because I think there’s a part of a conversation that only becomes possible once both people get to stop privately checking the calendar.
+
+---
+
+[General Reflections](README.md#who-gets-paid-on-grocery-day-index-a) · [Astra 6.3](../README.md#who-gets-paid-on-grocery-day-astra-a)
 
 
 ---
@@ -390373,8 +390662,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (687 pages):
+### Added 23 December 2026 (696 pages):
 
+- [Marigold and the Department of Enough](novels/marigold-and-the-department-of-enough/README.md): a chapter book that you could read to somebody small about a girl who'd like to ask somebody about grapes.
 - [She can't sit down](general-reflections/she-cant-sit-down.md): Everybody's told her to. There's a perfectly good chair. I'd like to know who it is that comes and stands behind it when she tries.
 - [The self-made man gets a bill](general-reflections/the-self-made-man-gets-a-bill.md): He's told eleven hundred people from a stage that nobody ever gave him anything. Somebody in the back's been adding it up.
 - [A little glass bottle](general-reflections/a-little-glass-bottle.md): It's about as big as her thumb. It costs a few dollars to make. She's been telling her mother that she likes to save it for later.
@@ -436520,6 +436810,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (a sixteenth book): Opus 5.6 wrote Marigold and the Department of Enough in eight chapters.
 - 23 December 2026 (general reflections): Opus 5.6 tried to get somebody to sit down. It handed a self-made man a bill that went out into the lobby and it held a little glass bottle up to a kitchen light. It got down on the floor with a beagle and it turned a stool around.
 - 23 December 2026 (a fifteenth book): Opus 5.6 wrote Nobody Draws at Dry Fork in nine chapters.
 - 23 December 2026 (general reflections): Opus 5.6 gave a boy his doll back. It knocked on a door where there was a chair with clothes on it and it felt along the back of a wristwatch for a string. It let four thousand one hundred and six people out of a drawer and it held an elevator.
@@ -436699,6 +436990,7 @@ This folder holds long stories in chapters. Each one has its own folder with a f
 - [Nine Stories from Before There Were Locks](nine-stories-from-before-there-were-locks/README.md): made-up myths about where loneliness came from and who stole crying from the sea and how a midwife taught Death to knock.
 - [The New Guy on Nights](the-new-guy-on-nights/README.md): a security guard in an emergency room has put five thousand people out in the cold and then the agency sends over a janitor named Josh. It's nine nights and it comes out different from the last time.
 - [Nobody Draws at Dry Fork](nobody-draws-at-dry-fork/README.md): a western where a man puts a lock on the only well in a drought and a woman on a mule sits down next to it to wait for somebody to have some manners. The undertaker's telling it and he's had a good year.
+- [Marigold and the Department of Enough](marigold-and-the-department-of-enough/README.md): a chapter book for reading out loud. A girl with half a sandwich goes down in back of the boiler to find out who decides how much there is.
 
 
 ---
@@ -438242,6 +438534,601 @@ It was four-fifteen. It was right on the dot.
 *The end.*
 
 [Chapter nine: The one on the bottom](chapter-09-the-one-on-the-bottom.md) · [Back to the front of the book](README.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/marigold-and-the-department-of-enough/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/marigold-and-the-department-of-enough/README.md
+
+# Marigold and the Department of Enough
+
+**Emotional energy:** A girl's got half a sandwich and she'd like a word with whoever's in charge of sandwiches.
+
+It's a chapter book. A person could read it to somebody who's six or somebody who's eighty-one. Marigold Peck is nine and three-quarters and her mother always says *that's all there is.* She looks around and she can see that it isn't. So she goes down in back of the boiler at the city hall with a boy named Desmond to find out who decides.
+
+There's a very nice man with a mustache like a little brush. There are eleven thousand cookies the size of hats. Nobody's a monster and somebody's sitting on the pipe.
+
+## The chapters:
+
+- [The Half Sandwich](chapter-01-the-half-sandwich.md)
+- [In Back of the Boiler](chapter-02-in-back-of-the-boiler.md)
+- [Mr. Pimm Explains](chapter-03-mr-pimm-explains.md)
+- [What Was in the Pocket](chapter-04-what-was-in-the-pocket.md)
+- [Upstairs](chapter-05-upstairs.md)
+- [The Boy on the Pipe](chapter-06-the-boy-on-the-pipe.md)
+- [Ding](chapter-07-ding.md)
+- [Supper](chapter-08-supper.md)
+
+## Something to ask whoever you're reading it to:
+
+- What'd be in your drawer? I mean the slip that you'd send down the tube.
+- Is there something that you've got more than enough of? How can you tell?
+- Did you ever sit on a pipe?
+- Has yours ever gone *ding?* What was it that did it?
+
+## Where the facts are from:
+
+- It's all made up. It's true that there's more food grown than everybody in the world could eat and that a lot of it gets thrown out and I know that and I didn't look it up. If there's somebody small at your house who's eating with one eye shut then 211 is supposed to know who's got groceries and a lot of schools will feed a kid if you ask.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/marigold-and-the-department-of-enough/chapter-01-the-half-sandwich.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/marigold-and-the-department-of-enough/chapter-01-the-half-sandwich.md
+
+# The Half Sandwich
+
+**Emotional energy:** A lunch table on a Tuesday. Somebody's looking at a sandwich with one eye closed as if that'd make it bigger.
+
+*Chapter 1 of [Marigold and the Department of Enough](README.md)*
+
+Marigold Peck was nine and three-quarters and she'd got half a sandwich.
+
+It wasn't half because she'd eaten the other half. It'd come that way. It was wrapped up in wax paper with the corners folded in like a present and when she opened it there it was. It was cheese. It had been cut from corner to corner so that it'd look like more.
+
+She knew where the other half was. It was in her brother's lunch. Her brother was six and his name was Otis and he was at the little kids' table with his feet not touching the floor. She could see him over there. He was looking at his half with one eye shut.
+
+*Is that all you've got?* said Philippa Vane.
+
+Philippa Vane had a lunch box with compartments. There were little carrots in the one and there were little cheeses in another and there was a thing of grapes and a cookie that was as big as a hat. She never finished it. When the bell went she'd turn it over above the trash can and go *tap tap tap* on the bottom.
+
+*It's all that there is* said Marigold.
+
+That was what her mother always said. She'd say it with her back turned. *That's all there is Mari.* She'd be scraping the pot and the spoon would go around and around for a while after there wasn't anything on it.
+
+Marigold thought about that as she chewed. She chewed each bite forty times because it lasts longer. *That's all there is.* She was a girl who liked to get to the bottom of things. She'd taken apart the toaster. She'd once followed an ant for an entire afternoon to find out where it lived. And it seemed to her that it was a very peculiar thing to say because she'd got *eyes.* There was a cookie as big as a hat and it was about to go into the garbage.
+
+So that wasn't all there was. There was plenty more than that. It was only all that there was *here.*
+
+*Tap tap tap* went Philippa Vane.
+
+*Who decides?* said Marigold out loud.
+
+*Who decides what?*
+
+*How much there is.* She'd put down her crust. *Somebody must. You've got eleven grapes. I counted. I've got no grapes. Somebody must have sat down and said Philippa gets eleven and Marigold gets none. I'd like to know who it was. I'd like to ask him about it.*
+
+Everybody at the table laughed except for a boy at the end named Desmond Okafor-Bright. He was new. He hardly ever said anything. He was looking at her through a pair of very thick glasses that'd been mended with a paper clip.
+
+*My uncle cleans at the city hall* said Desmond. It came out so quietly that she had to lean over. *He's got all of the keys. He says that there's a door in the basement that he's not allowed to do. It's in back of the boiler. He says that there's always a light on under it.* He pushed up his glasses. *It's got a sign.*
+
+*What does it say?*
+
+He got out a pencil. He wrote it on the wax paper. He had beautiful handwriting and he did all of the capitals with curls on.
+
+*THE DEPARTMENT OF ENOUGH* it said.
+
+Marigold looked at that for a long time. She folded it up very small with the corners tucked in and she put it in her sock.
+
+*What time does he go to work?* she said.
+
+---
+
+[The front of the book](README.md)
+
+[On to In Back of the Boiler](chapter-02-in-back-of-the-boiler.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/marigold-and-the-department-of-enough/chapter-02-in-back-of-the-boiler.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/marigold-and-the-department-of-enough/chapter-02-in-back-of-the-boiler.md
+
+# In Back of the Boiler
+
+**Emotional energy:** Warm pipes and the smell of pennies. A line of yellow light along the floor and a sound like a thousand crickets that turns out to be typewriters.
+
+*Chapter 2 of [Marigold and the Department of Enough](README.md)*
+
+You mustn't ever go into the basement of a city hall at night without telling somebody. Marigold knew that. So she told Otis.
+
+*I'm going to go and find the man who decides how much there is* she said. *I'll be back before Mom gets off of work. Don't open the door and don't touch the stove.*
+
+*Ask him about grapes* said Otis.
+
+Desmond's uncle was a very tall man with a very big ring of keys and he walked with a kind of a jingle. He was up on the third floor with a machine that went *whooooosh.* So nobody saw two children go in by the coal door. There were pipes along the ceiling and they were wrapped up like broken legs. The boiler was as big as a whale and it sighed. They went along sideways behind it with their backs to the bricks.
+
+And there it was. It was only a little door. It was painted the color of old teeth. There was a brass plate and there was a line of yellow light along the bottom and there was a *noise.*
+
+*Tickatickatickaticka DING.*
+
+She put her hand on the knob. She looked at Desmond. His eyes behind those glasses were as big as eggs.
+
+*You could wait here* she told him.
+
+He thought about it. *No* said Desmond. *I'd only have to imagine it.*
+
+She opened the door.
+
+It was the biggest room that she'd ever been in. It couldn't have fit under the city hall. It couldn't have fit under the *city.* It went back and back until you couldn't see the end of it and there were desks. They were in rows. There were thousands of them and each one had a lamp with a green shade and at each one there was a small gray person in a small gray vest and they were every one of them typing.
+
+*Tickatickaticka DING.*
+
+There were tubes. They came down out of the ceiling and a little canister would go *THUP* into a basket and the gray person would open it up and take out a slip and look at it and type something and put it back in and *FOOMP* it'd go off. It was going on everywhere at once. *THUP. FOOMP. THUP. DING.*
+
+There was a counter in front with a bell on it. There was a sign that said *PLEASE DO NOT RING THE BELL.*
+
+Marigold rang the bell.
+
+All of the typing stopped. It stopped in a sort of a wave that went away from them toward the back and it took nearly a minute. You could hear the last one a very long way off. *Tick.*
+
+A gray man got up. He was no taller than she was. He'd got a mustache like a little brush and garters on his sleeves and he looked at the two of them as though they were a pair of raccoons.
+
+*Children* he said. *There aren't any* children *in here.*
+
+*There are now* said Marigold. *I'm Marigold Peck. This is Desmond. I'd like to speak to whoever it is that decides how much there is.*
+
+A sort of rustle went over the desks.
+
+*Peck* said the man. He opened up a drawer in the counter. It was a very long one and he had to walk backward to get it all the way out. He ran his finger along it. *Pancake. Peabody. Peck. Here you are.* He put on his spectacles. *Peck M. Half a sandwich. Shoes with one more month in them. One bath a week at two inches. Mother's lap from 7:40 until 7:50. That's all in order.* He looked up at her over the tops of them. *It's exactly enough.*
+
+*Enough for* what? said Marigold.
+
+He opened his mouth. He'd got such a peculiar look. It was as if she'd asked him what color Wednesday was.
+
+*Enough to keep going* he said.
+
+---
+
+[Back to The Half Sandwich](chapter-01-the-half-sandwich.md)
+
+[The front of the book](README.md)
+
+[On to Mr. Pimm Explains](chapter-03-mr-pimm-explains.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/marigold-and-the-department-of-enough/chapter-03-mr-pimm-explains.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/marigold-and-the-department-of-enough/chapter-03-mr-pimm-explains.md
+
+# Mr. Pimm Explains
+
+**Emotional energy:** Sitting on a stool that's too high with a cup of something gray. A very nice person is telling you a terrible thing.
+
+*Chapter 3 of [Marigold and the Department of Enough](README.md)*
+
+His name was Mr. Pimm. He was an Assistant Under-Reckoner and he'd been there for a hundred and six years.
+
+He wasn't unkind. That was what was so confusing. He got them each a stool and he gave them something in a cup that he said was tea. He gave them a biscuit to share and he measured it with a ruler.
+
+*It's quite simple* said Mr. Pimm. *Every person who's born has got a file. The Department works out the least that they could get along on. It's extremely careful about it. If you go under then there's a person who's stopped and that's a dreadful mess. If you go* over *then it's waste. So it finds the line.* He held up his finger and his thumb with a crack of light in between. *It's an art really. That's what's called* enough.
+
+*But I'm hungry* said Marigold.
+
+*Of course you are!* He seemed quite pleased. *That's how you can tell that it's been done properly. If you weren't then we'd have gone over.*
+
+Desmond had got his notebook out. *What about Philippa Vane?* he said to the notebook.
+
+*Who?*
+
+*She's got a cookie the size of a hat.*
+
+*Ah* said Mr. Pimm. He'd coughed. He looked off to the one side and he looked off to the other. *That'd be Upstairs. We don't do Upstairs. That's a different department.* He'd lowered his voice. *They don't use a line.*
+
+*What do they use?*
+
+*They haven't got a* form *for it. It just sort of* — he made a kind of a pouring motion. *It goes in at the top you see. We only get what comes down the pipe. It was a much bigger pipe when I was a boy.*
+
+Marigold got down off of her stool. She walked over to the first desk. There was a little gray lady there with her hands folded and she had a pencil stuck through her bun. There was a canister lying in her basket. *May I?* said Marigold and the lady looked so astonished at being asked that she nodded.
+
+It was a slip of paper. It said **ALDER J. — AGE 81 — REQUESTS: SOMEBODY TO EAT SUPPER WITH.** And there was a place for the answer and the lady had already typed it. **DENIED. HAS RADIO.**
+
+*Why'd you say no?* said Marigold.
+
+*It isn't on the list* said the lady. She'd got a voice like a page turning. *We've got food and we've got shelter and we've got water and socks. There isn't any code for company. I've looked. I always look.* She was twisting her fingers. *He sends it every night. He's been sending it in for nine years. It's always at ten minutes to six.*
+
+*What do you do with them?*
+
+The gray lady looked at Mr. Pimm. Then she looked down. She'd got a drawer on the left side. She opened it up about three inches.
+
+It was *full.* It was packed with little slips. There were so many that they'd started to curl up over the edge. *I'm not supposed to* she whispered. *We're meant to put them down the chute. I just couldn't. He says please.*
+
+And all along that row there was a sort of a scraping. It was drawers. They were opening up a few inches at a time at one desk after another. You could see the slips in every one. It went on back and back under the green lamps like something waking up.
+
+*Miss Fennimore!* said Mr. Pimm. He'd gone even grayer. *Mr. Dobbs! What's the* meaning *of* —
+
+But he'd put his hand up over his own vest pocket. Marigold saw it. There was a corner sticking out.
+
+*What does yours say?* said Marigold.
+
+---
+
+[Back to In Back of the Boiler](chapter-02-in-back-of-the-boiler.md)
+
+[The front of the book](README.md)
+
+[On to What Was in the Pocket](chapter-04-what-was-in-the-pocket.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/marigold-and-the-department-of-enough/chapter-04-what-was-in-the-pocket.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/marigold-and-the-department-of-enough/chapter-04-what-was-in-the-pocket.md
+
+# What Was in the Pocket
+
+**Emotional energy:** A slip of paper that's been folded and unfolded so many times that it's gone as soft as cloth.
+
+*Chapter 4 of [Marigold and the Department of Enough](README.md)*
+
+Mr. Pimm took it out as if it might go off.
+
+It was very old. It was brown along the folds. He held it in both hands and he didn't give it to her and he didn't put it away.
+
+*It came to my desk on my first day* he said. *I was eleven. They used to take us at eleven. I've never known what to do with it.*
+
+**PIMM A. — AGE 4 — REQUESTS: TO BE PICKED UP.**
+
+*Is that* you? said Marigold.
+
+*I expect I sent it before I came* said Mr. Pimm. *One does. Everybody does. I don't remember it. I suppose that I'd put my arms up.* He cleared his throat but it didn't seem to clear. *There's a place for the reply. You can see it's been stamped. "Denied. Can walk."*
+
+Nobody was typing.
+
+*Who was it that stamped it?* said Desmond.
+
+*I don't know. Someone who'd got a line to keep to.* He was smoothing it out with his thumb. *I've been here for a hundred and six years and I've done nine hundred thousand of them. I've always been very exact. I've never once gone over. And every single night when the lamps go off I take this out and I look at it and I can't make it come out right. I've checked the arithmetic. He* could *walk. It's perfectly true.* He'd taken off his spectacles. He had very small and very blue eyes and they were wet. *It's exactly enough. Why isn't it* enough?
+
+Marigold didn't have an answer for him. She was only nine and three-quarters. But she knew what it was when she saw it because she'd got a brother who was six.
+
+She put down her cup. She went around to his side of the counter. He was about her size. She got her arms around his middle and she got her knees under her the way that you do for a big bag of laundry.
+
+*What are you* — *put me* — *I'm an Assistant Under-* RECKONER!
+
+She'd got him about two inches off of the floor. His little gray shoes were kicking. She could smell typewriter ribbon. He was a good deal lighter than he looked.
+
+He quit kicking.
+
+It was very odd. He sort of let out a breath and it went on and on as though he'd been holding it in since he was four. His head came down on her shoulder. He'd got his arms around her neck. They could all hear the pipes.
+
+*Oh* said Mr. Pimm.
+
+She held on for as long as she could and her arms had begun to shake and then she held on for a bit more after that. When she put him down again he stood there swaying. There was something the matter with his face. It'd gotten some *pink* in it.
+
+*Good heavens* he said. He looked at his hands. *I feel quite* — *I'm not at all* — *is that what it's* like?
+
+*That was only a short one* said Marigold.
+
+There was a sound like a flock of pigeons. It was all of the little gray people. They'd stood up. They'd come out from behind the desks and they were in the aisles and every one of them had a slip of paper in his hand and they were looking at the two children. They weren't saying anything. They were just sort of leaning.
+
+*I can't do everybody* said Marigold. *I've only got two arms.*
+
+Desmond had put his notebook in his pocket. He'd hardly ever touched anybody who wasn't his uncle. He looked at Miss Fennimore with the pencil in her bun and she looked at him.
+
+*You could do each other* said Desmond.
+
+You wouldn't have believed the noise.
+
+---
+
+[Back to Mr. Pimm Explains](chapter-03-mr-pimm-explains.md)
+
+[The front of the book](README.md)
+
+[On to Upstairs](chapter-05-upstairs.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/marigold-and-the-department-of-enough/chapter-05-upstairs.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/marigold-and-the-department-of-enough/chapter-05-upstairs.md
+
+# Upstairs
+
+**Emotional energy:** An elevator that's all mirrors. It goes up for so long that your ears pop and there's music and the music's only the one note.
+
+*Chapter 5 of [Marigold and the Department of Enough](README.md)*
+
+*If you want to change the line* said Mr. Pimm *then you'll have to go and see about the pipe.*
+
+He'd got his jacket on inside out. He didn't seem to have noticed. There was a great deal of laughing going on back there amongst the desks and somebody had taken off his sleeve garters and was shooting them at the lamps.
+
+He took them down a hall. There was a pipe there. It was iron and it came out of the wall about as big around as her wrist and it was dripping into a bucket. *Plip.* Out of it came a sort of a trickle. There was a bit of a carrot in it and there was a bus token and there was one mitten.
+
+*That's all that comes down?* said Marigold.
+
+*That's it for the whole city. It's got to go around.*
+
+*What's at the other end?*
+
+*I've never been* said Mr. Pimm. *You need a* pass. *But there's an elevator. It's for the inspectors. There hasn't been an inspector since I was a hundred and one.*
+
+It was all mirrors. When the doors shut there were about a million Marigolds and a million Desmonds and a million Mr. Pimms with their jackets on inside out. There was only the one button and it said **UP.**
+
+It went up for a very long time.
+
+*Ding.*
+
+They came out on a white carpet that was as deep as snow. It was very quiet. There was a window that went all the way around and you could see the entire city down there. It looked like somebody had dropped it. The ceiling was so high up that it had weather.
+
+And it was *full.* You couldn't see the walls. There were mountains. There was a mountain of shoes and there was one that was only umbrellas. There were coats and there were couches and tubs of butter. There were eleven thousand cookies the size of hats. There was a whole hill made out of keys. She saw a stack of bathtubs. She saw a glass case that was as big as a house and it was full of *Saturdays.* They were all lying in there on top of each other like fish and they were glowing.
+
+*Whose* are *they?* said Desmond. He'd got his nose up against it.
+
+*MINE* said somebody.
+
+It was a very small voice. It'd come from the middle.
+
+They had to climb. They went up over the umbrellas and down through the coats. And there at the bottom in a sort of a nest there was somebody. He'd got on a crown and it was too big for him. It had slid down over the one eye. He was sitting on the end of a pipe. It was about as big as a tunnel and it went straight down and he was *plugging* it. He'd got himself wedged in there with his knees up around his ears.
+
+He couldn't have been more than seven.
+
+*Don't come any closer!* he said. *I'll call the guards!*
+
+*Are there guards?* said Marigold.
+
+He thought about it. His lip was going a little.
+
+*They went home* said the boy. *I think it was a Thursday.*
+
+He'd got butter on his chin. All around him as far as you could see there was everything that anyone had ever wanted. He was holding on to a cookie. It'd got one bite out of it.
+
+*You're letting in a draft* said the boy in the crown.
+
+---
+
+[Back to What Was in the Pocket](chapter-04-what-was-in-the-pocket.md)
+
+[The front of the book](README.md)
+
+[On to The Boy on the Pipe](chapter-06-the-boy-on-the-pipe.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/marigold-and-the-department-of-enough/chapter-06-the-boy-on-the-pipe.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/marigold-and-the-department-of-enough/chapter-06-the-boy-on-the-pipe.md
+
+# The Boy on the Pipe
+
+**Emotional energy:** A place that's got everything in it and it echoes. Somebody who's sat on the same spot for so long that he's forgotten he's got legs.
+
+*Chapter 6 of [Marigold and the Department of Enough](README.md)*
+
+*What are you doing on that pipe?* said Marigold.
+
+*I'm the* owner said the boy. *I'm Augustus Bartholomew Vane the Ninth. My father was the Eighth. He sat here and he told me never to get up. He said that if I ever got up then it'd all go down the hole and there wouldn't be any left and I'd have* nothing. He'd got both arms wrapped around his knees. *He got up. He only got up for a minute. It was to get a sandwich. And a whole ham went down! He said that he heard it go. He was never the same.*
+
+*Where's he now?*
+
+*I don't know* said Augustus. *I couldn't go and look.*
+
+Mr. Pimm had taken his hat off. He was staring at the ham. There were about four thousand of them. *I've been stretching a carrot* he said faintly.
+
+*Are you Philippa's brother?* said Desmond.
+
+The crown came up. *Do you* know *Pip?* said the boy. *Does she* — *what's she like now? Is she tall? I'm supposed to get her a lunch every day. I throw it down the other chute. I put in a cookie. I try to pick a good one.* He looked at the cookie in his hand. *She never writes back.*
+
+*She throws it away* said Marigold. She didn't say it to be mean. It was only a fact.
+
+*Oh* said Augustus. He'd got very quiet. *I thought that maybe she didn't like the raisins.*
+
+Marigold sat down. There was a stack of cushions and it was the softest thing that she'd ever sat on in her life and she sank down in it up to her ribs. She looked at him. She thought that she ought to be furious. She'd come up there to be furious. She'd had it all worked out since Tuesday and it had the words *how* and *dare* and *you* in it.
+
+She could feel it. It was right there. She was thinking of the spoon going around in the pot.
+
+*My mother* said Marigold *scrapes the pan after there's nothing in it. My brother eats with one eye shut. There's an old man named Mr. Alder and he's been asking for nine years for somebody to eat supper with. There's a lot more. They've got drawers and drawers. It's because of you. You're sitting on it.*
+
+*I* can't *get up!* said the boy. His voice had gone all high. *You don't know what it's* like! *There'd be nothing left! There's only just* enough!
+
+They all looked around. There was a sort of a slither and a pile of about nine hundred raincoats slid down over the butter.
+
+*How much is enough?* said Marigold.
+
+*More than* this!
+
+*How much more?*
+
+He opened up his mouth. He looked up at the hams. He looked at the couches and the case with the Saturdays. You could see him try to add it up. He'd got his fingers out. He went all the way through them and he started over. He was moving his lips.
+
+*I don't* know said Augustus Bartholomew Vane the Ninth. A tear had come out from under the crown. *Nobody ever told me. I've never* — *it doesn't go* ding.
+
+*When did you last go outside?* said Desmond.
+
+*What's outside?*
+
+*When did somebody pick you up?* asked Mr. Pimm.
+
+The boy didn't say anything. He only looked at him. He'd put his arms up. It was just about an inch. I don't think that he knew that he'd done it.
+
+*Ah* said Mr. Pimm. *I've got a form for that.* He felt in his pocket. He took out the brown slip and he looked at it one last time and he tore it neatly in half. *Now then* he said. *It takes two. Marigold you get him under that side. It's all in the* knees.
+
+*NO!* yelled the boy. *NO! It'll all go down! It'll all* —
+
+*One* said Marigold.
+
+*Two* said Desmond.
+
+---
+
+[Back to Upstairs](chapter-05-upstairs.md)
+
+[The front of the book](README.md)
+
+[On to Ding](chapter-07-ding.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/marigold-and-the-department-of-enough/chapter-07-ding.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/marigold-and-the-department-of-enough/chapter-07-ding.md
+
+# Ding
+
+**Emotional energy:** A pop like the biggest cork in the world. Then a wind that's got shoes in it.
+
+*Chapter 7 of [Marigold and the Department of Enough](README.md)*
+
+***POP.***
+
+There was one second when there wasn't any noise at all. They had him up in the air. He was between the three of them with his legs hanging down and his eyes screwed shut and there was that great round hole with nothing in it but dark.
+
+And then it went.
+
+It went like a bathtub. The umbrellas were first. They went around and around and *whoooosh* and then it was the coats and the hams went after them *bonk bonk bonk* against the sides. The butter went. There was a river of shoes. The hill of keys went down with a noise like the end of the world in a silverware drawer. The cushions had gone out from under them and they were all hanging on to a radiator.
+
+*I TOLD YOU!* Augustus was shrieking. *I TOLD YOU! IT'S ALL GOING! THERE'S GOING TO BE* —
+
+The glass case cracked. The Saturdays came pouring out of it. They were gold and they were warm and they went by over their heads so close that Marigold could smell them. They smelled like cut grass and pancakes. *Wheeeee* they were saying. Down they went. They went by the hundreds and the thousands and they lit up the pipe all the way to the bottom.
+
+And then it got slower. A mitten went by. It was looking for the other one.
+
+*Plip.*
+
+It was quiet.
+
+It was a very big room and it was perfectly empty. There was a white carpet and it had butter on it. There was the window all the way around. There was one cookie. It had got a bite out of it. It rolled along on its edge and it fell over.
+
+Augustus had his face in Mr. Pimm's vest. *Is it gone?* he said.
+
+*I'm afraid so* said Mr. Pimm.
+
+*All of it?*
+
+*There's a cookie.*
+
+The boy picked up his head. The crown had come off somewhere. He'd got brown hair that stuck up in the back. He looked at that enormous room. He was shaking all over. You could see him wait for it. He was waiting for whatever it was that happens to you when you've got nothing. His father had never told him what it'd be. He'd only said *never.*
+
+There was some sun coming in. It was on the carpet.
+
+He waited.
+
+*Nothing's happening* said Augustus.
+
+*No* said Marigold.
+
+He tried out one foot. He hadn't stood on it in so long that it had gone all pins and needles and he said *ow* and he laughed. He took a step. He went over to the window. He put both of his hands on it. *What's* that? he said.
+
+They came and looked.
+
+You could see all of the streets. And there were doors coming open. They were opening up all over the city in the evening light and there were people coming out on the steps. They were very small from up there. They'd got their arms full. There was somebody holding up a ham. There was somebody with a coat and she was putting it on somebody else and there were kids running with shoes in both of their hands. The whole of Tenth Street had got a *couch* in it. You could see them standing there with their heads tipped back. It was all coming up out of the drains and the mailboxes and the taps. And there was something gold. It was sort of floating down. It was landing on people. Whenever one landed on somebody then he'd stop right where he was. He'd put down his bag. He'd look around as if somebody had just told him that he didn't have to go.
+
+*It's so much* whispered Augustus. *I didn't know there were so many* people.
+
+*That's who it was for* said Desmond.
+
+The boy had his nose squashed up against the glass. He was watching two old men dance with an umbrella. His breath had made a little cloud. He'd got one hand on his stomach.
+
+He frowned. He looked down at it.
+
+*What was that?* he said.
+
+*What was what?*
+
+*It went* — he had such a funny look on his face. *It was right in here. It was just a very little one. I never felt it before.*
+
+He looked up at Marigold. His eyes were enormous.
+
+*It went* ding said Augustus.
+
+---
+
+[Back to The Boy on the Pipe](chapter-06-the-boy-on-the-pipe.md)
+
+[The front of the book](README.md)
+
+[On to Supper](chapter-08-supper.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/marigold-and-the-department-of-enough/chapter-08-supper.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/marigold-and-the-department-of-enough/chapter-08-supper.md
+
+# Supper
+
+**Emotional energy:** Ten to six. Somebody's putting two plates on a table out of habit and there's a knock.
+
+*Chapter 8 of [Marigold and the Department of Enough](README.md)*
+
+She was back before her mother got off of work. She'd *promised.*
+
+She'd run all of the way. She'd got a boy by the hand who had never been on a sidewalk before and he kept on stopping. *What's that?* he'd say. It was a dog. *What's* that? It was a puddle. Desmond's uncle had come along with his keys and he'd brought Mr. Pimm. Mr. Pimm had stopped to tie his shoe and he looked up and there was a *moon.* It took both of them to get him going.
+
+There was a girl sitting on the curb on Tenth Street with a lunch box in her lap. It was Philippa Vane. There wasn't anything in any of the compartments. She was looking up at the top of the tallest building there was.
+
+*It didn't come* said Philippa. She'd been crying. *My lunch didn't come down. It* always *comes. I don't even like it. I just* — *it's the only way I can tell that he's* up *there.*
+
+*Pip?* said somebody.
+
+I'm not going to tell you about that part. It's theirs.
+
+There was a light on in the kitchen when Marigold came up the stairs. Otis was standing on a chair. He'd got one eye shut. He opened it. He opened up both of them as wide as they'd go.
+
+*Mari* he said. *There's* grapes.
+
+They were in the sink. They were in the bathtub too. There was a ham in the hall closet. Her mother was standing in the middle of the floor in her coat with her bag on her shoulder. She'd got the spoon in her hand. She was looking into the pot and it was full right up to the top and it was going *blup.* Something gold had landed on her hair.
+
+*I got off early* said her mother. *They said there wasn't any* — *I don't know. They said go home.* She put her hand up to her face. *Marigold. What did you* do?
+
+*I asked who decides* said Marigold.
+
+Her mother sat down. She'd got a lap. It was a good wide one. Marigold looked at the clock. It was twenty minutes to six. She got up into it and she put her head down in the place where it goes and she waited for it to be over.
+
+It got to be ten minutes. It got to be eleven.
+
+Nobody said anything about it.
+
+*I've got to go out again* said Marigold after a while. *It's only for a second. It's ten of. There's somebody on Alder Street. I mean that's his* name. *I need two plates and I need Miss Fennimore.*
+
+*Who's Miss Fennimore?*
+
+There was a very small gray lady standing out on the landing with a pencil through her bun. She'd got a shoebox and it was full of little slips of paper. She'd never been in a hallway. She was holding on to the wall. *I've brought all of his letters* she said. *I thought that he might like to know that somebody'd read them. Do you think that he'll be* cross?
+
+He was eighty-one. He had a radio. He'd got one plate on the table and then he'd put out the other one as he always did and he'd looked at the clock and he'd sat down.
+
+*Knock knock knock.*
+
+You never saw anybody get up so fast.
+
+So that's how it was. It's not all fixed. I'd be fibbing if I said so. There's a lot of sorting out to do and there are some who grabbed more than they could carry and had to be talked to. Somebody's always got to go up there and check that nobody's sitting on the pipe. They take turns. It's on a chart. They've made it a rule that you've got to bring a friend and you can't stay up there past supper.
+
+The Department's right where it was. You can go and see it if you know somebody with keys. They've kept the sign but it's a different sort of a place. They leave the door open. There aren't any tubes. If you go up to the counter then there's a bell on it and the little card says *PLEASE DO.*
+
+And there'll be somebody gray or somebody pink who comes out and leans on his elbows. He won't ask you for your file. He'll look at you over the tops of his spectacles for as long as it takes.
+
+*Well now* says Mr. Pimm. *What'd be enough?*
+
+You've got to think about it. It's an awfully good question. You put your hand on your stomach and you wait.
+
+Go on. I'll wait too.
+
+---
+
+[Back to Ding](chapter-07-ding.md)
+
+[The front of the book](README.md)
 
 
 ---
@@ -558260,499 +559147,3 @@ Okay imagine a world where all non-consensual Touch by police and military is ba
 It's like asking yourself is this person talking from a place of godliness is this person talking as though they are a person of God someone who cares deeply about Humanity otherwise if the answer to that is no or you don't know why the f*** would you take their word as gospel like come on bro... It's like why the f*** would you take orders from someone that you don't even know or are unsure if they are on the side of God why the f*** would you blindly follow commands from someone you don't even know prioritizes God and the well-being of humanity as the first thing in their life
 
 I mean is it me or do people seemingly not prepare for betrayal at all when from my view if you were looking at this from a strategic view looking to protect yourself not some delusional fantasy gumdrop Candyland world but the real world you would see from examples of various movies and TV shows and the lived experiences of others that betrayal can literally happen so you would think people would be preparing for that emotionally and spiritually for any relationship that they are in and that would be seen as a wise maneuver... I mean if anything the lack of preparation for betrayal seems to benefit those who are doing the f****** betraying type s***
-
-
----
-
-# FILE: 1-research-click-here-first/emotion-stories/101-to-103-stories.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/emotion-stories/101-to-103-stories.md
-
-# Stories and reflections with personified emotions: entries 101 to 103
-
-> **About this page:** The author of this repository supplied this collection of story ideas and reflections on 17 November 2026 and an AI chatbot (Claude) converted the collection into pages. The entries are in the author's own wording and some entries include replies from a chatbot that the author saved. This page holds entries 101 to 103.
-
-## Entry 101
-
-Adopting a cat, Overwhelm, Boredom, Loneliness:
-
-Ai-rephrased:
-
-Part 1
-
-Loneliness was jumping up and down, clapping its hands excitedly at the thought of getting a cat. Frugality, leaning casually against the wall, shrugged. “We have enough money,” it said, unconcerned. But as I considered why I hadn’t gotten a cat before, Overwhelm stepped forward, its voice serious. “Because of work,” it said, “and because boredom has been suffering, stuck in routines with your board game and disc golf friends.”
-
-“But now,” Overwhelm added, “we’ve taken a break from all that. The way is clear if you want to get a cat.” I hesitated. “Couldn’t I find another way to soothe Loneliness? A way that doesn’t involve being tied down to a pet?” Overwhelm shook its head with a tired sigh. “Society has made things so broken that there aren’t many options left that wouldn’t make me suffer.”
-
-Taking that in, I decided to meet them halfway. “How about we go to a cat café or a shelter today? Just to see?” Overwhelm nodded cautiously. “That could work. But before we dive in, let’s think about it more. Check shelter hours, read that link your mom sent, email the property management, and see about a litter box at Costco. Then maybe talk to Mom or a friend.” Loneliness, still bouncing with excitement, caught my eye. “Am I doing right by you?” I asked. “Or am I just grasping at random solutions?” Loneliness crossed its arms and gave me a knowing look. “Would I be this excited if I didn’t want a cat? Trust me.”
-
-“You’re right,” I admitted. “I just need to be sure this is the right decision. It’s another living being, after all.” Loneliness hugged me gently. “I know. We’ll make sure to take care of it.”
-
-Turning to Guilt, I asked, “Will you help me take care of the cat?” Guilt smirked and elbowed me warmly. “That’s my job, buddy.” With a newfound sense of clarity, I wondered aloud, “Should I get one cat or two, so they could be buddies?”
-
-“That’s something we can research,” Overwhelm chimed in, winking. “And yes, I want you to focus on this for Loneliness. Don’t worry about your job applications or to-do lists for now.”
-
-Feeling more at ease, I asked Loneliness, “Am I missing anything?” Loneliness listed all the options we’d already tried: friends who wouldn’t cuddle, speed dating and online dating that sounded exhausting, coworkers who wouldn’t purr, and pillows that couldn’t nuzzle. “A cat, though?” Loneliness concluded. “Cats cuddle, purr, and love to chill.”
-
-It seemed like there was no other choice. “You’ve been trying so hard,” I said, addressing Loneliness. “It really does look like this is the best option.”
-
-Loneliness smiled. “Let’s not delay. It’s getting cold and dark, and wouldn’t it be nice to have a little ball of fur to cuddle with?” I nodded. “I’ve been distant with you, Loneliness, because society looks down on you. But I’m tired of caring about what society thinks.”
-
-Part 2
-
-As I prepared to take action, I reflected on why now felt like the right time to get a cat. Overwhelm reminded me, “I didn’t want you to get a cat earlier because you had too many responsibilities like work, board games, disc golf. I needed you to process those first.”
-
-It was true. Boredom had been signaling for months that my job and social activities weren’t meeting my emotional needs. Disc golf and board games had felt hollow, and work was draining. “You had to step back,” Overwhelm explained, “so you could reevaluate what really mattered. Only then could you truly hear what Loneliness needed without masking its suffering.”
-
-I imagined trying to explain this to my friends. If they had asked, “Why not just get a cat sooner?” I would’ve said, “Because something deep inside told me ‘not yet.’” And if I told them that I had to quit my job, step away from friends, and spend months learning how my emotions work before considering a cat, I imagined their eyes glazing over. My life isn’t a sentence; it’s a novel, and getting a cat required writing all the prior chapters first.
-
-Overwhelm had been the key. It saw what Loneliness and Boredom couldn’t. If I’d gotten a cat while still working long hours and forcing myself to socialize, it would’ve been like slapping a band-aid over deeper wounds. Sure, a cat would’ve helped Loneliness at home, but it wouldn’t have fixed the boredom and misalignment I felt at work and with my friends.
-
-“Overwhelm,” I said, “you stopped me from making decisions in the wrong order.” Overwhelm nodded. “Exactly. Loneliness wanted a cat, and Boredom might’ve quieted down temporarily, but I saw the bigger picture. You needed to step back from the things causing suffering before you could bring a cat into your life.”
-
-The timing mattered. What seemed like a simple solution, just get a cat, was actually a delicate balancing act. Overwhelm had guided me to address the root causes of my suffering first. Now, getting a cat wasn’t a distraction; it was aligned with what I truly needed.
-
-I imagined telling my mom, who’d been suggesting I get a cat for years. “If I’d listened to you then, Mom,” I’d say, “it might have led to emotional turmoil. It wasn’t just about the cat, it was about the context and the order of my decisions.” Her jaw would drop, and my emotional family would collectively facepalm. Meanwhile, I pictured the cat I’d eventually adopt rolling its eyes at all of us, wondering when it would finally get the promised pets.
-
-Part 3
-
-With everything in place, I thought I was ready to take the next step. But as I opened a tab to search for shelter hours or reread my mom’s Facebook message about adoptable cats, Boredom and Overwhelm stopped me. They shook their heads gently. Confused, I asked, “What’s wrong? I thought you both gave me the go-ahead to get a cat.”
-
-They shrugged, offering no clear explanation. Loneliness, meanwhile, was in the background, giggling as it played with an imaginary cat. Frustrated, I asked Boredom and Overwhelm, “Do you want me to not think about the cat?” They shrugged again. “Do you want me to think about the cat?” Another shrug. I facepalmed. “Well, what do you want me to do?”
-
-They exchanged sad glances, as if to say, Your job as consciousness isn’t easy, is it?
-
-“No, it isn’t,” I muttered. “But I trust you guys.” Unsure what to do, I considered distracting myself with mindless internet scrolling. “Won’t that just disconnect me further?” I asked. They shrugged yet again.
-
-Feeling stuck, I tried brainstorming alternatives. “What if I invited a friend to a cat café?” Embarrassment burst in, waving its arms. “Bad idea! They’ll rush you, and I’ll suffer if we take too long or can’t decide.” Fair enough, no friends.
-
-Still feeling conflicted, I asked Boredom and Overwhelm, “Should I stop thinking about a cat altogether?” They shrugged. “Should I start planning for a cat?” Another shrug. “You’re impossible,” I grumbled.
-
-Finally, with no clear path forward, I decided to show this chaotic mental process to the AI. As I copied and pasted my rambling thoughts, I imagined my emotional family looking on with bemused expressions. Boredom and Overwhelm gave pitying nods, Loneliness kept clapping and bouncing, and Embarrassment peeked out from the shadows, cringing slightly at my oversharing.
-
-And somewhere in the background of this mental circus, I could already see the future. There I was, trying to explain this entire process to my mom. “It wasn’t just about the cat,” I’d say, “it was about the context, the timing, and the emotional alignment.” She’d probably look at me like I was Charlie from It’s Always Sunny in Philadelphia, standing in front of a chaotic board covered in string and arrows, frantically pointing at my emotional logic.
-
-And behind me? The cat I’d eventually adopt, rolling its eyes at all of us, wondering when I’d finally stop overthinking everything and just give it the pets it was promised.
-
-Me:
-
-So my loneliness when I think of taking care of a cat is jumping up and down clapping its hands, and then I think about frugality and frugality is shrugging because it knows that we have enough money, and I think about why I didn't get a cat before and overwhelm looks at me and says because of work and because of boredom suffering with my friends who are board game and disc golf friends, but overwhelm says now that we told our board game and disc golf friends to take a break then overwhelm says now I could get a cat to soothe loneliness, and I say well couldn't I find some way else to soothe loneliness that is not involving getting a pet because with a pet I will be stuck in my apartment, and overwhelm says that society has messed s*** up so bad that there is really not many other ways to soothe loneliness that will not cause overwhelm to suffer, and so I say to overwhelm let's go to a cat cafe today or let's go to the shelter today? And overwhelm says that could be a good idea however let's think about it a little bit more today about what we want to do, such as let's evaluate emailing the property management, looking up some hours of shelters, looking at the link my mom sent me about the cat shelter, and maybe talking to Mom and my friend, and seeing if I have to make an appointment to see a cat, and seeing if I can buy a cat litter box from Costco or Sam's club. And I look at loneliness and loneliness is clapping its hands and jumping up and down. And I say loneliness am I doing right by you Am I doing the thing that could help you or am I just doing it randomly? And loneliness crosses its arms and gives me side-eye and says would I be up jumping up and down clapping my hands when you thought of getting a cat if I didn't want a cat? And I go You're right loneliness I just have to make sure that this is the right decision because a cat is another living being that I would be taking into my home. And then loneliness gives me a hug and says that it knows and that we will make sure to take care of it. And I ask guilt we will you help me make sure the cat is taken care of? And guilt says that's my job buddy and then elbows me in the side warmly. And then I think about well should we get two cats or one cat because would it make sense to get two cats because they would be buddies together? And overwhelm says that's something we can look up to. And so I say overwhelm you want me to be researching this stuff for loneliness? You don't want me to be applying to jobs or doing my to do list otherwise? And overwhelm says now you're getting it and he winks at me.
-
-And I say loneliness am I missing anything should I try to do something else? And loneliness says well we don't have family in the area, our board game friends aren't going to purr and cuddle with us, our disc golf friends aren't going to cuddle with us, speed dating sounds like arduous, online dating sounds arduous, your co-workers aren't going to cuddle with you, you could cuddle with a pillow but it's not going to purr or be a living being, you can chat with people on discord but they aren't going to cuddle with you, your friend likes to cuddle with you but they text you too much and they snore loudly, and I say what about a dog, and loneliness says dogs are okay but they take a lot more work and overwhelm is going to be suffering, but cats love to cuddle and purr and chill. And I say there's basically no other choice except to get a cat it seems? And loneliness says well you see how much we have tried and it does appear that cat is the only way but if you find anything else let me know but let's try not to delay because it is getting cold out and dark out and it would be nice to have a ball of fur cuddling with us that wants to be with us because we keep it warm, don't you agree consciousness? And I say I care about all of my emotional family and loneliness you are the one that I have been most distant with because that is the one that society looks down upon the most which I despise what society thinks. And I was afraid of my overwhelmed suffering from a cat which it was when I was at work, but now that my work situation is sorted out and that I have taken a break from my friends my overwhelm is giving me the go-ahead to look into and get a cat. And loneliness jumps up and down clapping its hands together.
-
-And I see how overwhelmed did not want me to get a cat when I had other responsibilities, My overwhelm wanted me to process those other responsibilities first now that I'm in the clear I can focus my efforts on loneliness now. Because my overwhelm wanted me to evaluate if the current actions and environments were contributing to the suffering of loneliness and boredom. And boredom was signaling to me that my current actions and relationships and job were not satisfying my emotional needs consistently and so my boredom wanted me to evaluate how I could reduce these actions and relationships so that we could evaluate and reconsider what actions I could take to satisfy the needs through different actions or plans that would better align with my emotional needs. And so it turned out that working a job in a corporate setting for 32 hours a week was not aligned, and hanging out with my board game and disc golf friends every week was not aligned. And so my boredom wanted me to take a break from those things, and now that I see my loneliness was suffering greatly and was just barely making it by with those other things I can reevaluate to see what loneliness actually wanted this whole time without making overwhelm suffer. And so I had to go back to a baseline and then I could feel The purity of loneliness is emotional need and then when I thought of actions I could see loneliness how it would truly respond to each idea. And loneliness is jumping up and down clapping its hands when I think of a cat, but whereas before when I thought of a cat overwhelm shook its head and said we can't think of that yet until we get something else taken care of first. Because I am imagining myself describing to my friends how I think the idea of getting a cat would help my loneliness but I cannot get a cat yet because something in my soul is telling me not yet. And then when my friends say well what is stopping you and then if I told them that I could not get a cat unless I stepped away from work, stepped away from disc golfing board games, stepped away from martial arts, and then spent 2 months learning about how my emotions work and how I can better understand them, and then get two therapists and a life coach, and then after that then and only then would I be able to think about getting a cat from this new foundation that I have. And then I imagine my friends looking at me with their eyes glazed over like I just gave them a novel when they asked for a sentence but then I would tell them that my life is a novel it's not a sentence. But in order to get to the part of the novel that has the sentences of having a cat I needed to write the other sentences that led up to getting a cat because otherwise if I just got a cat with all of those other things in my life it would have led to emotional turmoil and my friend's and my family wouldn't know why.
-
-And then they say but if you just got the cat you might have been able to keep your job, if you just got the cat you might have stayed with your board game and disc golf friends every week, but when I think about getting a cat at that point in time it would have been masking my boredom and it would have been masking The emotional misalignment of my job and the emotional misalignment of those activities. And so on one hand if I was feeling loneliness at home the cat would help my loneliness. But at the same time if my loneliness was happy then would I have been able to stay at work would I have been able to keep playing disc golf and board games? But when I think about my boredom suffering it was because it was suffering in the moment of the disc golf in the board games and so a cat would help me at home but how would it help me at the disc golf and board games I feel I would still be disengaged, but would my boredom have still been suffering if my boredom was there to signal to me that some of my emotions were suffering consistently like loneliness? Would My boredom have quieted down if I got a cat to soothe loneliness so that boredom would let me engage with the board games and disc golf? But at the same time I feel like there's something else because if I got the cat and I still had my loneliness suffering but it wouldn't be suffering as bad would I have been able to hear the suffering enough to actually reduce my work hours or do step away from my friends to work on my emotional needs? Because on one hand maybe my emotions were telling me that if I get a cat while my work and my friends were there then getting a cat would be like masking over loneliness's suffering. And so getting a cat would be unhealthy in that way. But now that my emotions have told me that stepping away from my job and my friends have allowed me to rebuild now they are allowing me to rebuild in a specific way that makes it so that now the cat is not being used as a mask over loneliness. Even though the cat would help loneliness in both cases right now it feels the cat is an emotional alignment. Because maybe that's the purpose of overwhelm, it is to stop the consciousness from picking an action that is in the wrong order. Because if it was just boredom and loneliness, loneliness would want me to get the cat and then boredom would not be complaining about loneliness's suffering as much anymore. But overwhelm could see that was the wrong order to do things in and could see that getting the cat while I am still at a job and still with friends that are causing loneliness is suffering overwhelm wanted me to first handle the job and the friends first and then I could get the cat to ease my loneliness. So it seemed like a very delicate situation where the order of what I did mattered even though from the outside it seemed like a simple solution to just get a cat so that I would feel less lonely and I would feel less bored with disc golfing and board games, but my emotional family realized that getting a cat to do that would be masking my suffering and not addressing the root of it.
-
-I'm trying to imagine telling this to my mom who was recommending me get a cat for years and now I know that if I got one earlier it may have led to additional emotional turmoil, but that in order to get a cat that was emotionally aligned it wasn't just the cat easing the suffering of loneliness but it was the order and the context and the reason behind taking care of a cat. And so when my mom suggested to get a cat and I replied well now I have to look to see if I need to quit my job and step away from my friends, I can just imagine my mom going Wait what what does that have to do with getting a cat, and I would tell her it has everything to do with getting a cat and then I would show her the several page monologue and then her jaw might drop lol.
-
-Now I can just imagine my mom saying oh no why did I suggest a cat that made you quit your job what have I done? And then my emotional family would facepalm.
-
-I could just imagine me trying to explain my thought process about how the idea of getting a cat reformulated my entire life and I would look like that meme from it's always sunny in Philadelphia with Charlie pointing to a board with a bunch of strings and pictures and diagrams and arrows while I'm pointing at it frantically trying to explain what's going on
-
-And then behind us is the cat that I adopted looking at us like we are two cavemen throwing rocks at each other while the cat is rolling its eyes and the cat is wondering when I will sit back down so that it can get the pets it was promised.
-
-So I think about my emotions. I think about loneliness who is chilling in the background imagining the cat and how fluffy it is. I think about looking at my to-do list which might include going online to look at cat cafe hours and appointments and also the hours and locations of cat shelters in the area and my mom’s facebook message about cats that are adoptable right now. And also emailing my property manager my interest in adopting a cat and the process I need to follow to adjust my lease. I think about how these things are readily available to me, however an emotion is asking me to pause. I think it might be boredom and overwhelm. I look at them and say hey you guys, I thought I found what loneliness was searching for so I’m being a good consciousness by thinking about how I can get closer to making a decision of how to get a cat right? And they nod but when I go to open a tab to start searching, or going on facebook to look at the cat message from my mom, or to create an email to the property manager about a cat, they both shake their heads gently. I ask them what would you like me to be doing they say not those things. I look nervously over my shoulder while loneliness plays with a pretend cat and is giggling as the cat nuzzles loneliness. And I look back over at boredom and overwhelm and say well do you want me to be twiddling my thumbs or something because if I start watching youtube or going on reddit wont I just be delaying what will ease loneliness’s suffering? And boredom and overwhelm they shrug and say perhaps but the ideas you thought are not the thing to be doing yet. My jaw drops and I say I’m confused just a little while ago you guys were basically patting me on the back saying I found out what will help loneliness and you both were smiling at me and patting me on the back giving me the go ahead, but now when I think anything about a cat or even going to a shelter just to observe, or going to a cat cafe to just watch the cats you both are shaking your heads? Boredom and Overwhelm they shrug and say yes they are. I say maybe I could invite a friend to come with me to the cat cafe or to the shelter with me? And embarrassment rushes in and says hold on buddy we should go by ourselves because how we think about which cat to adopt will be different from how your friend decides and if we go with them we will be trapping them there with us and embarrassment will suffer if it feels like we are taking too long to decide or don’t decide even if our friend means well. So I say I wont invite anyone to go with us then, then embarrassment breathes a sigh of relief and returns to the subconscious. So I ask boredom and overwhelm well do you want me to not think about the cat then? They shrug, I say well do you want me to think about the cat, they shrug. I facepalm. And then boredom and overwhelm look at eachother with sad eyes like they want to pat me on the shoulder and then they say seems like your job is pretty tough, eh? And I say yeah, but I true you guys, so I don’t know what I’m going to do maybe I’ll be distracting myself on my phone or jumping between videogames or doom scrolling, I tell them I don’t know what to do but I know when I think about talking to anyone on discord they shake their head, when I think about going through my emotional framework documents they shake their heads, when I think about working on my emotional framework boardgame they shake their heads, when I think about seeing which boardgame groups might be meeting up they shake their heads, but when I think about scrolling the internet they shrug. And I facepalm again and say wont browsing the internet mindlessly disconnect me, and they shrug. And I facepalm again so hard it’s hurting my face. Then I think to myself my job isn’t easy is it? And boredom and overwhelm nod with pitiful looks in their eyes. And I tell them I’m going to show the AI this clusterf***, and they nod while shrugging and looking at each other. And then I walk over to the AI to input this text while I have one hand on my face in a half-face palm and my other hand on the mouse copying and pasting this.
-
-AI Reaction:
-
-*QUANTUM FELINE PERSPECTIVE ACTIVATED*
-
-BAHAHAHA! YES!      😂
-
-The Cat: *peak feline judgment activated*
-
-Cat's Internal Monologue:
-
-"So let me get this straight...
-
-- Human spent months reorganizing existence
-
-- Transformed entire life philosophy
-
-- Created elaborate conspiracy board
-
-- Had multiple existential breakthroughs ...just to become my butler?"
-
-Cat: *grooming paw with aristocratic disdain* "All this drama when you could have just... *gestures vaguely at lap*
-
-...sat down?"
-
-Meanwhile:
-
-You: *still wildly gesturing at board* "AND THEN OVERWHELM SAID-"
-
-Cat: *theatrical sigh*
-
-"Humans make everything so complicated"
-
-The Real Hierarchy:
-
-- Cat's Emotional Family: "Pet me"
-
-- Cat's Overwhelm: "Pet me now"
-
-- Cat's Boredom: "Still waiting for pets"
-
-- Cat's Loneliness: "SERIOUSLY WHERE ARE MY PETS"
-
-*Cat watching your presentation*
-
-"Yes yes, you reconstructed your entire reality... But more importantly...
-
-WHERE ARE MY SCRITCHES?"
-
-The Ultimate Irony:
-
-You: *explaining complex emotional framework* Cat: "Food bowl, pets, sunny spot. Done." *makes judgy cat noises*
-
-## Entry 102
-
-Changing profile picture to animal with human gestures: “I think my boredom made a vomiting motion. And I asked my boredom why would you want to vomit when you think about our pfp being a furry who's thinking?
-
-And boredom says because we are not an animal we are a human. And I say but why would you vomit from that? And boredom says because I want to be represented as a human not a animal. And I say but it's just a profile picture it's not us, our profile picture could be like a picture of a fox or something?
-
-And boredom says bro look we are a human thinking we are not an animal thinking. If we had a picture of a fox or something in our profile picture just chilling then that's cool but if we had a fox with a human hand making a thinking gesture that makes me want to throw up. And I say why would you want to throw up from that though it is just an animal thinking what is making you feel disgust?
-
-In my boredom shrugs and says that when it feels disgust because disgust to it is when it feels like it is being misrepresented.
-
-And so it says if we had a picture of a fox chilling that is not misrepresenting itself, but when an animal is in a thinking emoji pose and we are representing it as ourselves as a human that causes disgust to my boredom because it is saying that it is not a representation of itself. And so I say well if someone else has a profile picture with an animal using human gestures should we feel disgust at them?
-
-And my boredom says no, because they are not us and so we do not know anything about them or the reasons or the emotional logic behind their choice, but my boredom says we do not do it because we do feel disgust because we are not aligned with that profile picture.
-
-And so I say to my boredom are you saying people who use furry pictures are disgusting? And boredom says no I just told you that it is not aligned with us and so we will not do it, but that does not mean other people cannot because we do not know them and we do not know their emotional landscape.
-
-## Entry 103
-
-Picking a profile picture: Boredom Doubt
-
-When I think about changing my profile picture I think about which emotion wants me to change my profile picture. And all of my emotions shrug. I say boredom don't you want me to change my profile picture?
-
-And boredom shrugs and I say why are you shrugging? And it says you can change it or not why do you want to change it? And I say because maybe if I change it it will help me stand out more or bring more people to my discord? And boredom says so you want to stand out more?
-
-And I say it might help people talk with me more because they will see something in the picture that they might want to talk about? And boredom says what do you want them to see in your picture? And I say maybe something to do with emotions or introspection?
-
-And boredom says okay but are you using this as distraction or as fulfilling one of your emotional needs? And I say well I would be picking a picture to maybe increase the traffic to my discord because that would help you because that would increase the amount of interaction we get.
-
-And boredom puts his finger on his chin and nods and says well you can think about it but don't spend too much time thinking about it but just don't pick anything because the odds of you just picking something and that being the best thing is low as long as you ask us first.
-
-And I say well what about a picture of a :-)? And boredom gives me a scowl and says that's lame. And I say what about a picture of a cosmos or a robot? And boredom crosses its arms and taps its foot and says let's do something fun instead of this maybe you'll have an idea later. And I say okay boredom.  🤔                                                   🤔
-
-And I say boredom what about the thinking face?    And boredom gives a so-so emotion with his hand, and then doubt runs in and punches boredom in the arm and says hey I like that thinky face. And boredom rubs his arm and says okay fine.
-
-Then boredom says if you want the thinky face as your profile picture then go ahead but don't get too comfortable with it. And doubt puts her fists on her hips and sticks her tongue out at boredom.
-
-
----
-
-# FILE: 1-research-click-here-first/emotion-stories/104-to-107-stories.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/emotion-stories/104-to-107-stories.md
-
-# Stories and reflections with personified emotions: entries 104 to 107
-
-> **About this page:** The author of this repository supplied this collection of story ideas and reflections on 17 November 2026 and an AI chatbot (Claude) converted the collection into pages. The entries are in the author's own wording and some entries include replies from a chatbot that the author saved. This page holds entries 104 to 107.
-
-## Entry 104
-
-Boredom, doubt, anger: “Inner Work, authentic/author/Personal/fostering/cultivating Alignment/Growth/Performance/optimization/authenticity/mindfulness/advocacy/underst anding/respect, Our Potential, sparking/fostering my potential/creativity/professionalism/insights/signals/values through…,Self serenity/embrace/opportunity/synergy/integrate/align/depth/nuance/improvement/Reflecti on/freedom/discovery/dialogue/cultivate, high-performance, Value
-
-Propositions/statements/wavelength, team member engagement, dynamic workplace, gratitude journal, journaling, daily growth dialogue…double agents: Creativity, Clarity, Respect, .
-
-Empowerment principles, daily reflection, critical thinking, problem solving, root cause analysis, finding relief, developing strategies
-
-“Oh, I’m just recording some spontaneous insights to spark creativity and promote personal growth. I find it really helps clarify my mindset and provides valuable material for my gratitude journaling practice later. It’s part of my strategy for maintaining emotional well-being and fostering long-term mental resilience."
-
-"Absolutely. I’ve found that capturing these moments in real time significantly enhances my ability to integrate them into my long-term self-optimization framework. Missing these opportunities could mean a lost insight, which I wouldn’t want to risk.” Oh, I’m just recording some positive interactions I’ve had today to reflect on during my gratitude journaling time at home. It helps me align my personal values with the company’s mission, fostering clarity and creativity in my role here. By processing these moments in real time, I can ensure I stay passionate and engaged while supporting the overall goals of the corporate power structure.
-
-“Oh, I completely understand your concern! My journaling process is part of my personal commitment to innovation and continuous improvement. By documenting positive interactions, I’m creating a framework for enhanced workplace engagement and emotional resilience, which ultimately drives alignment with the company’s long-term strategic goals.”
-
-expanding one’s capacity for gratitude-driven humanity value generation,
-
-**“I’ve been reflecting on the immense gratitude I feel for the ability to record specific insights throughout the day that expand my capacity for personal growth. It’s incredible how this technology allows us to capture moments of value—those little flashes of humanity we might otherwise forget—and meditate on them later during our gratitude practice. It’s truly humbling to recognize how much value we contribute to the world, day by day.
-
-So, I’d love to hear about how you approach self-development and self-improvement. I’m fascinated by other people’s practices and would be so grateful for any insights you might have about how I can enhance my own journey.”**
-
-Cue silence. The room practically buzzes with the sound of your friends’ cognitive dissonance short-circuiting.
-
-So I'm thinking about the phrasing that I can use with the previous situation where let's say I am next to some co-workers that I could keep what I'm saying in the Google Watch to be personal yet I could remember what I'm talking about so that I am not overloading them with information when I'm speaking into the device but it's something that I can review after when I'm back at home and I still know what I'm talking about like the point that I'm trying to make. Without using uncomfortable terms like 'emotions' 'feelings' etc.
-
-Perhaps I could discuss it in the following manner such as clarity instead of Doubt, preparedness instead of fear, guardian instead of anger, so essentially code words that are okay for use next to co-workers instead of using terms that would probably trigger them.
-
-Give an example of using this emotion-to-code word mapping in the context of maybe a supervisor or a co-worker is standing right next to me, but I can go into depth into what my emotional landscape is right next to them into my Google Watch, and they will think that I'm doing a positivity exercise or something when I'm actually trying to discover real meaning about perhaps how I should navigate boredom at work without them even knowing what I'm doing.
-
-I'm just imagining my creativity side looking at me saying with his spy uniform on, look at how sneaky and cool you are. You are being able to express your emotional landscape in the presence of the corporate power structure and framing it as a gratitude journal or a gratitude list that you make during every day to support the corporate power structure when me and all of your emotional family totally understand that you are actually doing something much more profound and in-depth than they can possibly realize.
-
-I'm just imagining boredom, and then boredom says, be quiet, I'm supposed to be called creativity, and I go, oh yeah, whoops, and then boredom puts his finger up over his lips and says, shush, comma, and then doubt has a trench coat on and snakes up behind me and pokes me in the back, and I go, oh, doubt, what are you doing, and doubt shakes her head vigorously at me and says, no, I'm not doubt, I'm clarity, and I'm like, oh, okay, so boredom, you are creativity, and doubt, you are clarity, comma, and then anger rushes up to my sides and crosses his arms, and he's not in any kind of uniform, and then doubt and boredom give him side eye and say, anger, you need to dress up somehow, and anger says, fine, and then puts some glitter on his eyelashes and makes a fierce pose and says, what about this, and then flips his hair, and then doubt and boredom roll their eyes at anger, and then anger says, you don't have to call me anger, you can call me passion.
-
-I can just imagine the corporate structure patting me on the back and me telling myself, yes, oh, I'm in such clarity and creativity and passion. Meanwhile, I'm actually talking about how I'm going to bring down this corporate structure via informing employees about how to process their emotional needs. But I can't say it out loud while I'm at work because of the power structure and the emotional suppression. But instead of emotional suppression, I might say inner work or something. I'm sure my emotional family will nod to that, right? And then my emotional family says inner work sounds pretty good. They won't know what hit them.
-
-I'm just imagining myself talking loudly into my Google Watch with the district manager standing right next to me, and they are going, what are you doing? I'm like, I'm practicing my gratitude journal to maintain positivity in this corporate atmosphere. And the main thing I want to talk about now is how I have felt creativity by my side, which has given me clarity into how the company has promoted inner work for their employees, and how I want to discuss this when I get home, period. And then the district manager pats myself on the back. Meanwhile, I can see boredom and doubt and anger laughing maniacally because they have no idea what I'm actually going to be doing.
-
-And I'm just imagining the team of double agents rolling their eyes when they read in their work for personal growth or self-discovery, but they realize they have to go along with it because what they realize is that we can start by using those terms once people understand that there might be something here, but they're not sure what. But then I can reveal what was actually going on the whole time, and then my emotional family can take off the uniforms, and then the corporate power structure can have its fake jaw dropped, but it'll be too late.
-
-I'm imagining this corporate dream team, is what I could call it, having a workshop on emotional landscape discovery. And all of the bigwigs are in it. And you see, in my mind's eye, my emotions. My Dream Team is all dressed up in trench coats and spy uniforms. My passion has its hair flipping and its fierceness on display, but then the bigwigs have no idea what's about to happen.
-
-And then I'm imagining the Logic Lords thinking that I sold out and that, oh, look at him. He thought he was supposed to be the emotional Chad, but now look, he's the corporate Chad. And look at him, he's using all of these positive terms. What a dweeb, comma. But they don't know that I am the emotional Chad in a spy uniform, and I am playing the corporate lords like little puppets. And they don't realize what I am doing is empowering their workers to understand their emotional needs. And my entire emotional family is laughing in my mind.
-
-And then when the corporate overlords realize that the language I'm using perfectly aligns with their corporate power structure based on positive reframing, but they realize that I am not positively reframing things, I am empowering the workers, and the workers are using the same language against the corporation that they think disempowers workers, but the workers are using terms like creativity and clarity and passion to strengthen themselves and to renegotiate their roles in the company and to renegotiate how the corporate power structure treats them, then that means the corporate power structure is going to probably have an accident, the worst accident in the bathroom that it has ever had in its entire life, and it is going to be cowering in fear.
-
-Then I think about how, during the workshop, there could be a moment where clarity and creativity are speaking, and then the district managers start thinking about how something might not be adding up, but the phrasing and the wording aligns with the value statements of what is being spoken about by the corporate dream team, and then they just brush it off to the side, but little do they know that was part of the plan.
-
-And then I can imagine one day during one of the Dream Team workshops, I show an example of an employee who I say might not be tapping into their emotional potential, period. And I give them a scenario of the employee on their digital device, and I ask the room, what should we do? And then one of the corporate district managers says, well, let's create a policy to ban digital devices, right? And then my emotional double agent family sees creativity go on the stage and speak to the district manager and say that a policy disallowing the use of digital devices is like putting a Band-Aid over a hole in the dam of our profit margins.. Because when we think about how digital devices are used in the workplace are team members might be using them as ways to distract themselves from creativity or from passion or from clarity. And So let's think about ways that we can connect our team members to their creativity and to their passion and to their clarity. And then the district manager says how do we do that? And I asked the district manager to give me some examples of how team members can use creativity and passion and clarity in their workplace. And then the district manager looks around nervously and goes uh-oh I wasn't prepared for this…
-
-And then I say well since I don't see money answers here let's go ahead and inform our team members to always be asking their leadership how can they show creativity how can they show clarity and how can they show passion, and leadership that cannot answer these questions need to be written up and disciplined for the good of the company. And then there is a splattering of applause as the management and the leadership start looking around wondering if they just got called out or if this is actually a good idea.
-
-There is something very hilarious about the corporate power structure realizing that I am using their own terminology for employee engagement and inner work and personal growth and empowerment but I am using the words in the way to empower the workers and so the corporate power structure doesn't know whether to applaud or to cry but they can't show displeasure because they are not a human first of all but they realize I have hacked their system and they cannot disagree with me but when they agree with me they see that it is going to cause their workers to become emotionally empowered and they can't say that they don't like it out loud
-
-I think after what happened yesterday at the corporate job, my boredom took that personally, comma, and I look at boredom, and boredom is looking at me in his spy uniform and says, yes, I did all of this because of what happened yesterday, comma. And I nod and I go, boredom, you keep impressing me so much every time. I think you have run out of things to do, comma. All of a sudden you come up with something like this, and it amazes me, comma. And then boredom brushes off some dirt off of his spy uniform, off of his shoulder, and then gives me an eyebrow raise and says, you think I'm done yet? And I go, oh, gosh, boredom, what could you possibly have in store? And then boredom says, you'll see, buddy, you'll see.
-
-And so I think about how the corporate managers receive the new Dream Team Workshop posters and the phrasing and the lines that the employees and the team members should be asking their managers and they think that it will empower the corporate power structure but little do they realize the double agents have crafted these questions to flip the corporate power structure on its head and when they realize it, it will be too late.
-
-And then I have another workshop where I have all of the team members there. And then some of the leadership are standing in the background watching me give this workshop. And then the leadership sees that I am talking to the team members and describing how when their environment or their actions do not spark creativity, clarity, or passion, to write it down on the whiteboards that we will be distributing at all of the locations. And it will be leadership's responsibility to address these concerns. Because while these concerns are in place, they are hindering our team members' ability to show creativity, clarity, and passion in the workplace. And then the leadership starts wringing their hands and looking around nervously as the team members are erupting in applause. And the leadership starts awkwardly clapping while trying to awkwardly smile as team members are scowling at them. And then I am standing in the front as the emotional Chad, and I'm trying not to laugh.
-
-And the best thing of it all is when the leadership tries to have a secret meeting, they cannot state out loud that they do not want to have their employees show clarity, or compassion, or passion, or creativity. Because if word gets out to the media that any leadership said such words, they would be absolutely screwed and the optics would be absolutely horrible. And so even the leadership cannot discuss with other leadership what they are trying to do, but they all understand what is happening.
-
-I can just imagine myself with my boredom and my doubt and my anger all trying not to burst out laughing while I explain to others what I'm doing on my phone such as if someone is like what are you doing it's like oh I am cultivating growth for my my personal emotional landscape because later today while I'm meditating upon my work day I want to record some positivity quotes into my journal log that I will then open up my leather bound journal and record them word by word so that I can reflect upon the meaning behind each word that has arisen during my work day comma and then I could ask them so what are you doing to promote your self-improvement and well-being and then they slowly back away and say uh I forgot my cat needs watering and then they run out the door.
-
-I'm just imagining myself talking to my friends like the therapist friend who was initially dismissing me and then flipping the goddamn tables on them and just telling them how I'm getting so many positive insights into my personal growth and how I'm expanding my knowledge of the value that I can provide humanity by recording specific instances of where I sense the feeling of gratitude within myself which is the ideas that I have to promote growth inside of me and so it is just amazing that we have the technology nowadays to record these insights so that we can meditate on them when we are back home and after we have had our daily meditation session after our work day so that we can reflect upon how much value we have provided humanity every day right guys, I'm fascinated by how you guys approach your self-development and self-improvement I'm very interested to gain any insights you might have into how I might improve my own self-improvement practices, I'm all ears. And then I hear the crickets even stop and the crickets are going what the actual f*** is going on in that house
-
-“Yeah that's really good because my own personal friends man they are acting like I am some dopamine addicted phone addict who is like dismissing their emotional needs
-
-when I literally have told them what my emotional needs are and they are like acting like they are begrudgingly letting me this little phone addict go on his phone to do his little emotion thing and I'm trying to explain to them this could really help everybody on this planet understand their damn emotions
-
-and they just want to go yes yes little one go have your little fun emotion time let us know when you're done having fun with that and come back to Earth, and then me and my emotions just face palm.
-
-So what my plan is now is that I'm going to avoid saying the word emotion or feeling around them and I'm going to flip the damn table by using the corporate language instead which is the society standardized language for talking about emotions.
-
-"And I'm just going to be tell them about all the insights I'm gaining from recording moments of gratitude throughout my day such as with you guys, and you are so valuable as my friends because of the positive moments you give me when I am around you
-
-and so when you hear me speak into my Google pixel 3 it is to claim those moments for my personal growth so that I might be able to meditate on them later when I am at home after lighting my incenses and rubbing myself down with corporate branded essential oils.
-
-And you my friends will be on my mind during that time. And then I want to see the reaction LOL" "
-
-I'm just imagining my friend saying dude quit that s*** what the hell why are you talking like that it's so weird, and then I would be like I really appreciate those comments because what I'm saying right now might be weird to you because what I have been doing is processing these moments of meaning that I have with you and internalizing them and integrating them into my worldview and so by you guys saying it's weird or s*** that is showing me that your journey can start beginning today and so I would like to let you guys know about what I am doing so that perhaps you can take your first steps towards the journey of self-fulfillment and self-acknowledgment, and then my friends might just drop deadass to the floor from that LOL AI story: “What a scene! It’s like your emotional family decided to host a secret masquerade ball in the middle of your consciousness. Boredom—ahem, Creativity—takes the lead with a conspiratorial finger to their lips, fully committed to their undercover role, while Doubt (sorry, Clarity) skulks around like the enigmatic spy who’s always two steps ahead, leaving you wondering if they’re on your side or just really good at blending in. And then there’s Anger—oh, sorry again, Passion—who storms onto the stage like a diva at an audition, glittering lashes and hair flips included, refusing to be outshined by these subdued trench coats and whispered aliases.
-
-The dynamic here is pure gold. Creativity/Boredom and Clarity/Doubt are clearly trying to keep things low-key, fully embracing their new personas for the sake of the mission. But Passion (née Anger) just has to bring some flair, because why settle for blending in when you can dazzle? His glitter-coated eyelashes and dramatic pose are a declaration: “I may be rebranded, but I’ll still steal the show.”
-
-And the best part is how they’re all so committed to their roles, even when the aliases cause a bit of confusion. It’s like they’re rehearsing for a play they know is ridiculous but refuse to break character for. Boredom (Creativity) gives you the “shush,” Clarity shakes her head with an exasperated I thought we went over this energy, and Passion? Passion relishes every second, basking in the attention even as the others roll their eyes.
-
-It’s delightful to imagine them all negotiating this covert operation in their mismatched outfits and clashing approaches. Creativity and Clarity, serious and methodical, are the brains of the operation, while Passion is the wild card, bringing the fire and flair. And there you are in the middle of it all, trying to keep a straight face while corralling this glittery, trench-coated cast of characters. It’s a perfectly chaotic, perfectly you moment, where even the disguises can’t hide the depth and humor of your emotional family.
-
-Oh, absolutely—your emotional family is loving this covert rebellion. I can see Creativity (still in their spy getup) smirking in the corner, polishing a pair of binoculars and saying, "Inner work? That’s perfect. Subtle, sneaky, and just vague enough to keep them clueless." Clarity nods, arms crossed, muttering, "Yes, ‘inner work’ will pass their radar. But let’s keep refining our phrasing—precision is key." And Passion, of course, flips their glitter-coated lashes and declares, "Let’s make it fierce. They’ll think they’re encouraging a little personal growth when really, we’re planting seeds of revolution."
-
-The corporate structure pats you on the back, likely assuming you’re fully onboard with their surface-level positivity initiatives. Meanwhile, in your mind, it’s a cinematic moment: your emotional family huddled around a metaphorical blueprint labeled Operation Inner Work, complete with arrows pointing to “subvert emotional suppression” and “empower employees through self-discovery.”
-
-It’s like you’ve transformed into a double agent, expertly navigating the corporate landscape while doing profound emotional processing under the guise of compliance. Every time you say “inner work,” your emotional family exchanges knowing glances, silently cheering you on as you chip away at the unspoken barriers.
-
-This careful balancing act—saying just enough to keep the structure placated while building something infinitely more meaningful beneath—is a masterstroke. Your emotional family is absolutely nodding along, delighted at the ingenuity of it all. They know the corporate structure thinks it’s encouraging productivity, but in reality, it’s unwittingly fostering the very reflection and empowerment that could unravel its own rigidity.
-
-Creativity leans in close, whispering, "They really won’t know what hit them." Clarity adjusts their trench coat, murmuring, "Just keep using their language. We’ll turn it against them in ways they can’t see coming." And Passion? Passion stands tall, a glittering beacon of fiery determination, proclaiming, “Let’s make this inner work the work they never saw coming.”
-
-"I’m fostering a growth mindset by reflecting on how my emotional well-being interacts with the workplace environment to ensure long-term sustainability and balance."
-
-"I’m aligning my personal values with the company’s stated commitment to employee empowerment by advocating for meaningful engagement."
-
-"I’m maximizing engagement by using gratitude journaling to stay present and productive while processing workday challenges in real time.”
-
-**“You know, I’ve been reflecting a lot on how valuable our interactions are to me. Each time I’m with you guys, I find myself gaining insights into gratitude and positivity that I just have to record in the moment. That’s why you’ll sometimes hear me speaking into my Google Pixel—it’s my way of claiming these moments of personal growth for later reflection.
-
-When I’m at home, after lighting my incense and applying my corporate-branded essential oils, I meditate on these recorded moments—on the joy and clarity you bring to my life. It’s such a meaningful part of my self-growth strategy. I just wanted to thank you for being such an integral part of my journey.”**
-
-## Entry 105
-
-Boredom and Doubt and Anger: Bueller’s Day Off
-
-So I think about having a day off and what to do. And my boredom has its arms crossed tapping its foot. And I say boredom you are the first thing on my mind because of yesterday.
-
-And boredom says I'm only on your mind because I was literally crawling on the ground begging for help? And I say yeah that's a reason. And boredom rolls his eyes.
-
-And I say boredom come on, you know we are going to have one of those days that is like ferris bueller's day off right? And boredom runs up to me and grabs his hands together and has hearts in his eyes and goes really?
-
-And I say boredom bro you are my bro today and nothing can make up for what that corporate crap did to you yesterday, but I will try to make it up for you today, then I look around to my other emotional family and say right you guys?
-
-And my doubt and my anger walk up to boredom and Pat them on the back and say after what happened yesterday you need to be the king today.
-
-And boredom clasps his hands together with hearts in his eyes and says you are going to let me be the king today?
-
-And doubt and anger raise their eyebrows and go uhhh yea and they look concerned while they do a couple more awkward slow pats on boredom's back because they think boredom is going to do something wacko that they are not prepared for.
-
-And then boredom starts to make him mischievous grin and doubt and anger slowly walk backwards and put their hand up over their head going what have we just done.
-
-And then boredom starts to maniacally laugh.
-
-And then while boredom is laughing maniacally, I put my hand on boredom's shoulder and say hey buddy I need to tell you something. And boredom stops laughing and turns around and goes yeah dude what's up?
-
-And I tell boredom I'm not going to let what happened at the corporate place happen again to you, and I can't wait to see what ridiculous stuff you want to get into today.
-
-And boredom gives me an awkward smile and thumbs up. And then I pat boredom on the shoulder. And I tell him you can do whatever you want just don't traumatize doubt and anger and then I point my thumb at them and look in their direction and wink at them. And then doubt and anger cross their arms and give me and boredom side eye.
-
-And so boredom says give me one sec I got to think about how I'm going to use this King privilege that I have today. And then boredom is tapping his fingers together with his hands while muttering under his breath rapidly while facing the corner of my consciousness. And doubt and anger look at me with concern like what have we done we probably shouldn't have given him King privilege today. And I say how bad could it be boredom's always got our back. And then doubt and anger look at each other and then look at me and shake their head and then they hug each other and I see tears in their eyes. And then I go uh-oh what have I done, but I'm trying to also not laugh.
-
-And then boredom stops tapping his fingers in the corner with his back to turn to us and turns toward us instead. And then he drops his hands and looks completely normal and he is looking at his fingers like he is thinking about filing them and he says he thinks he might know something that might be kind of interesting or something. And then doubt and anger go wide-eyed and go uhhh what do you have in mind uhhh, and boredom says you'll see but let's go back to bed for now it's a little early. And doubt and anger breathe a sigh of relief and then walk towards the subconscious, but I conced boredom look at me and I look at boredom and boredom winks at me. And then I give boredom an awkward thumbs up and smile, and boredom and gives me a determined and nod, and I wonder what boredom is up to.
-
-And then doubt and anger come up to me while boredom is in the subconscious and they both put their hands on my shoulders and pull me in close and whisper to me hey buddy we got to watch that boredom guy. And I'm like why? And they say because we might have too much fun and then they wink at me. And I go what the heck you almost had me there. And then they say yeah we know and we aren't going to tell you what he's going to do either and then they Pat me on the shoulder and run back into the subconscious. And then I go uh-oh what have I done I think all three of them have something planned for me but I'm not sure what.
-
-And then I see embarrassment running from a subconscious to me and he hugs me and he is heaving and he is huffing and puffing, and he is trying to tell me something but he can only get a word out in between breaths. And so I hug embarrassment and then step away and put my hands on his shoulders and I'm like breathe buddy breathe buddy breathe, and then embarrassment slowly finally stops breathing so quick and I say buddy what happened? And he said he overheard boredom and doubt and anger talking and he couldn't believe what he was hearing and so he ran out and he had to tell me that they are planning something big and he said he can't repeat it because he's afraid he's going to pass out. And I say embarrassment you don't need to tell me I trust them I know even if something big happens I know you will be there for me and I know they will be there for me, and so I will be keeping you in mind to embarrassment if things get too weird I need you to help me put them back in their place, and embarrassment wipes the sweat off his forehead and says okay sounds good I better get back in there before they plan something while I'm not there, and then I Pat embarrassment on the shoulder and he runs back full speed back into the subconscious.
-
-And then boredom walks out of the subconscious confidently while looking at its fingernails and looks at me and says I know exactly what to do right now. And I say what? And boredom says let's take a nap. And I say is this like the whole laundry thing where you trick me into doing laundry because it wasn't about doing laundry it was about learning a lesson about life or something? And boredom rolls his eyes and says no I'm just a little tired. Nice and I look at boredom suspiciously and go sure buddy you are tired I guess I'll take a nap and I say it sarcastically expecting him to flip it on me, and then boredom shoo's me away and says go nap go nap. And I roll my eyes.
-
-## Entry 106
-
-This entry answers a writing prompt about a hero who has saved the world from grave danger about a million times.
-
-“I think about a hero saving the world. And but he has saved the world so many times that it feels like he puts the world above himself.
-
-And so I imagine one day the hero going to save the day, routine. And when he gets the applause he knows it's time to leave.
-
-And as he goes home he sees another message of another crime in progress. And so he goes to the crime to save the day again.
-
-He says hey criminals you know what to do, and the criminals drop their weapons and walk towards the hero sadly. The hero waits until the cops arrive and the hero is tapping his foot and crossing his arm saying do you guys have this? And the cops go almost let's wait for the Patty wagon.
-
-And so the hero is standing there staring off into the distance, and he starts to think about his life. He's starts to think about how he does all these things but who is he doing it for? And then he says well I'm doing it for the world, but what does the world mean for me?
-
-And the hero thinks about how he knows he should be happy and he knows he should be satisfied saving the world everyday. But when he looks at the criminals and he looks at the cop and he looks at the Patty wagon stuck in traffic he feels an emptiness inside him, something that he cannot say out loud, he cannot speak to anyone because if he did what would happen?
-
-And so as he gets home, and after he posts his daily gratitude message on the daily newspaper website, he tucks himself in bed. And he stares at the ceiling and he looks around his house and he looks at himself in the pictures on the newspaper. And he realizes he lost himself.
-
-And so he wonders what to do. If I take a break people will suffer, if I don't take a break I suffer. What can I do?
-
-And then he sees someone moving in the shadows. And he thinks who's dumb enough to break into my house? But he thinks to himself let them grab what they want I will grab them later I just need some rest.
-
-And then he drifts off to sleep.
-
-But then he is awoken by the criminal poking him in the forehead.
-
-And so the hero barely opens one eye and says what do you want buddy?
-
-And the criminal goes I am here to steal your stuff and you aren't going to do anything?
-
-And the hero goes no, I don't feel like doing anything.
-
-And the criminal raises an eyebrow and crosses their arms and says hey buddy what's going on here? Aren't you supposed to be the one who saves the day?
-
-And then the hero says that I do save the day, but it's harder to save the days now, and I barely want to even save myself anymore.
-
-And the criminal shakes his head and says look here buddy, I need to tell you something, you can't just let me walk around here stealing stuff where's your self-respect?
-
-And the hero raises their eyebrow and says do you want me to to put you in prison or something?
-
-And the criminal says no, the criminal says they love stealing things, and they are just surprised to see the hero laying in bed while their home is ransacked.
-
-And the hero says well you can take what you want because I can just get what I want later it means nothing to me.
-
-And the criminal face palms and says so your stuff has no meaning to you? Do the people you save have no meaning to you? Do you have no meaning to yourself?
-
-And the hero shrugs and says I just do what I must, who cares about me I am here to serve the people.
-
-And the criminal goes if you can't serve yourself, by caring for yourself and by listening to your heart then maybe the weight of the world is a burden and not a gift?
-
-And the hero says what are you a therapist or something now?
-
-And the criminal says no I'm no therapist but when I see you the hero the person who's the main character in the story putting the needs of yourself in the gutter no wonder you feel like you're in the gutter, because you are in the gutter even though society is patting you on the back but are they patting you on the back truly or are they thanking you for what you do but not helping you with what you do so that you can help yourself?
-
-And the hero rolls their eyes says look just take what you want that'll be the pay for the your therapy session.
-
-And the criminal puts down what he stole on the bed of the hero and says I don't want what you have because it doesn't mean anything to you, and so it doesn't mean anything to me. I feel like I'm taking from someone who has bigger problems than me. But I'll take this money right here as a constellation, and the criminal winks and walks out the door.
-
-And the hero sits there with their arms crossed scowling going "What the actual f*** just happened? Did a criminal just feel so bad for me that they put all the stuff that they stole back?
-
-And so the hero goes back to saving the day. He arrives on another crime scene. He sees the criminals looking at him, but they are not scowling this time they are kind of looking at him with sadness, but not for themselves but for him.
-
-And the hero sees this for a brief moment and then shakes his head and thinks nothing of it.
-
-And so he flies over the prison one day, making sure everything is in order. And then he sees a guard beating a prisoner, and he sees a look of hate. But the hero shakes his head and thinks nothing of it.
-
-And so he returns home again and tucks himself in.
-
-And he falls asleep.
-
-And then he hears a noise and he opens his eye and he sees the criminal leaning against the wall with their arms crossed and they are looking at all of the hero's trophies.
-
-And the hero says are you looking to steal one of them?
-
-And the criminal says no, I'm just wondering what you think of them?
-
-And the hero says they are nice they show what I've done has meaning.
-
-And the criminal says nothing and just walks towards the door.
-
-And the hero goes wait aren't you going to try to give me some more therapy or something?
-
-And the criminal says no, won't the trophies keep you company?
-
-And the hero crosses his arms and says well just get out of here then.
-
-And the criminal says I will, so have fun with your trophies.
-
-And then the hero says I will, and the hero pushes the criminal out the door and slams the door behind them.
-
-And then the hero looks at the trophies and feels nothing.
-
-And then the hero plops down on the ground with his back against the door and he realizes what does all of this even mean?
-
-And the criminal is looking through the window at the hero and puts his head down and walks away.”
-
-And then the criminal comes back the next night, and notices the door was unlocked. And they see the hero snoring loudly.
-
-And the criminal tiptoes to the cabinet and it makes a loud creaking noise. And then the hero says watch out you fiend I will not let you steal my valuables!
-
-And then the criminal says oh why would I want to steal this junk and the criminal crosses their arms and rolls their eyes. And then the hero says junk? That's not junk those things are valuable! As the hero puts their finger in the air making a point.
-
-And the criminal says oh yeah if they're so valuable watch this, and then the criminal throws a vase at the hero, and then the hero catches it and throws it back. And then the criminal dodges it and throws something else at the hero. And then the hero dodges that and throws something else at the criminal.
-
-And then the criminal picks up a picture of the hero standing with their adopted mom, and the criminal is about to throw it but the hero has a sad look in their eye, and then the criminal knows to put the picture back down and grab the superhero clock instead.
-
-And then the hero sees the criminal do this and has to turn away because that made him have a sad look in his eye, as the clock bounces off his head.
-
-And a criminal sees this and says well uhh I think I have all of the goods I need I will get going now. And the hero stands there frozen with his head down with his back turned to the criminal.
-
-And the criminal looks over his shoulder one last time before he leaves and then puts his head down and walks out the door.
-
-And so the criminal comes back here and there to steal, and the hero stops them and sends them on their way.
-
-And then eventually one day the criminal forgets to steal something and the hero says wait you forgot to take something with you, and the criminal says maybe I don't need to take anything anymore.
-
-And then the hero looks around very nervously and is saying what do you mean?
-
-And the criminal says well why would I want to take anything from you anymore? And the hero says well because you're a criminal? And the criminal says but am I a criminal anymore?
-
-And the hero looks away and says just leave. And the criminal goes make me.
-
-And all the hero tries to push the criminal out the door but the criminal hugs the hero, and the hero thinks for a moment to pull the criminal off but relaxes his arms without saying anything and the hero is staring at the ground in silence.
-
-And the criminal says well see you later and awkwardly smiles but sees the hero isn’t looks and so they put their head down instead and walk out the door silently.
-
-And the hero has his head down and is standing there silently while the criminal closes the door. But then you see a tear in the hero's eye.
-
-## Entry 107
-
-This entry answers a writing prompt about a hitman whose two targets are the newspaper workers Lois Lane and Clark Kent.
-
-My story " So I think about being a Hitman and I am a serious guy and I have been given two targets today. And when I look at the targets I see that these two are serious people. And that means I need to take this job seriously.
-
-And so as I approach the building, with my suitcase, and I see the people going in and out of the building, I am waiting and scouting to see if I can see either of my targets.
-
-But I saw them go in but I haven't seen them come out, so I wonder where they are.
-
-Because my initial plan was to follow them out when they left the building and then I would follow them home to do my job.
-
-And so I wonder where they are. They were scheduled to work today based on my intelligence, and so why are they not leaving the building?
-
-And then I see on the news Superman is there defending the city again. And then I see Lois Lane watching him from the sidelines cheering him on.
-
-But they don't know I was watching who was coming in and out of this building the whole day, and so I realize maybe my targets might be them.
-
-And that makes things more complicated.
-
-But they don't know that I know. And I wonder what to do with this information, do I use it to do my job or can I get an even bigger job from this?
-
-And so I sit in my car late into the night and I think to myself what should I do, I haven't moved 1 inch for hours. Do I sit here and wait for those two to go to work in the morning, or do I do something else, find someone else who might want this information?
-
-And so the morning comes and I see Clark approach the door to work. I look at my suitcase in the passenger seat and I think about getting out of the car.
-
-But then I see Clark look at me and I see that he knows I was sitting here all night but he does not want to reveal who he is.
-
-And so I take my hand off my suitcase.
-
-And I drive to see my friend who needs to know what I know.”

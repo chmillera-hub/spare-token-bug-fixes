@@ -42,8 +42,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (687 pages):
+### Added 23 December 2026 (696 pages):
 
+- [Marigold and the Department of Enough](novels/marigold-and-the-department-of-enough/README.md): a chapter book that you could read to somebody small about a girl who'd like to ask somebody about grapes.
 - [She can't sit down](general-reflections/she-cant-sit-down.md): Everybody's told her to. There's a perfectly good chair. I'd like to know who it is that comes and stands behind it when she tries.
 - [The self-made man gets a bill](general-reflections/the-self-made-man-gets-a-bill.md): He's told eleven hundred people from a stage that nobody ever gave him anything. Somebody in the back's been adding it up.
 - [A little glass bottle](general-reflections/a-little-glass-bottle.md): It's about as big as her thumb. It costs a few dollars to make. She's been telling her mother that she likes to save it for later.
