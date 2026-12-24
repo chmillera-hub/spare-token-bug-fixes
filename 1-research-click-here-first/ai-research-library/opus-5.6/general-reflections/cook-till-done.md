@@ -1,126 +1,55 @@
 # Cook till done
 
-**Emotional energy:** *How much is SOME?* she says.
+**Emotional energy:** A stained card with a dead woman's handwriting on it and a kitchen full of flour. Missing somebody with both hands.
 
-She's got it propped up against the toaster. It's a file card and it's got a thumbprint on it in what looks like egg. It's from 1961.
+## The card:
 
-> *GRANDMA'S BISCUITS*
-> *Some flour*
-> *lard (not too much)*
-> *milk*
-> *Do it like I showed you*
-> *Cook till done*
+A lot of families have got one. It's a recipe card with grease on it in a grandmother's writing and it says *some flour* and *lard (not too much)* and *a pan* and at the bottom it says *cook till done.* That's all that there is. Whoever's inherited it will be standing there in a kitchen with a scale and a thermometer and she'll turn it over to see if there's more on the back.
 
-*You never SHOWED me* she says to the card.
+She'd been so happy when she found it. She thought that she had the whole thing right there in her hand. She's made it four times since then and each time it's been wrong in a different way because the card doesn't say how much *some* is and it doesn't say what *done* looks like.
 
-## She's thirty-six and she's got a scale:
+It'd be easy to say that the old woman was careless. I looked at a card like that for a long time and I've gotten to thinking that there's nothing missing from it at all.
 
-She's got a very good scale. It'll go to the gram. She's got a kitchen with a lamp over it like they've got at the dentist. She'd been to a class and it was a hundred and forty dollars and a man had said *hydration.*
+## Who it was written to:
 
-She wants these. It isn't for company. It's a Sunday and it's raining and she woke up with it in her mouth.
+If you'd asked her how much flour then she'd have told you that it depends. If it's been raining then you need a bit more. If the wheat was from a dry year then you need less. You put your hand in and it ought to feel like an earlobe. There isn't any number for that and if she'd put a number then she'd have been telling you a lie.
 
-She'd found the card in a box. She'd thought *oh! I've got it! It's all in here!* She'd held it up to her chest. She'd bought the lard special.
+She didn't write the card so that somebody could learn how. She wrote it to jog the memory of a person who'd *already been shown.* She'd had a girl on a chair next to her with her sleeves rolled up for years and she'd taken hold of that girl's fingers and pushed them into the dough and said *there. Feel that?* So the card's only the last inch of something and the rest of it was supposed to be standing right there. It never crossed her mind that the girl wouldn't be there since where would she go?
 
-And it's five lines. It doesn't say one thing. You could give that to somebody from the moon and he'd stand there with a bag of flour till he died.
+It says *do it like I showed you.* That's the most important line on it and it's the one that makes people cry since a great many of them never got shown.
 
-She'd tried it on the machine. It gave her eleven hundred of them. *The BEST Biscuits You'll EVER Make.* There's a woman with very white teeth and a whole story about the fall. She'd tried three. They were fine. They came out round.
+## How the chair got empty:
 
-They weren't *it.*
+It went pretty fast and it's worth asking who moved the chair.
 
-## I looked at that card for a long time:
+The girl on it grew up and there wasn't any work in that town because somebody'd shut the mill so she moved nine hundred miles for a job. She'd get home for two days at Christmas. She had two kids and a boss who counted the minutes and by the time that she got in the door at half past six there wasn't anybody who could stand there and wait for something to rise. There was a box on the shelf that said that it'd take eleven minutes. The people who sold the box had been working on her for years. They'd told her that baking from scratch was drudgery and that she deserved better and they'd left the egg out of the mix on purpose so that she could crack one and feel as if she'd done something.
 
-You'd think that whoever wrote it was being lazy. She wasn't.
+So in about two generations a thing that'd been handed from hand to hand since before there was writing got dropped. And it wasn't only biscuits. It's how to get a baby to turn around and how to tell a mushroom that's all right from one that isn't and what to say at a deathbed and how to mend a net. All of that was kept in people's hands and it was free. Now there's somebody who'll sell you a class.
 
-She wrote down everything that you could write down. That's what I finally saw. There's *some flour.* Well it depends. It's if it's damp out. It's if the wheat was a dry year. *Not too much.* She'd have told you how much if there was a how much! She'd stood there with the pencil. She'd thought about it. *How do I put that?* She'd got her hands in it for fifty years and they knew and she couldn't get it to go down her arm and come out of the pencil.
+I don't think that anybody set out to do it. But when a person's got no choice except to go wherever the money is because there's a landlord and behind him there's a deputy with a gun then the first thing that gets left behind is whatever takes a whole slow afternoon.
 
-So she put what was so. *Do it like I showed you.*
+## Wasn't it drudgery?
 
-That's not a recipe. It's a *string.* It's tied around your finger. It was only ever supposed to be the last part of it. The first part of it's a kitchen and there's a stool. There's a kid up on it with her sleeves pushed up and there's somebody standing in back of her with her arms coming around on both sides. She's got her hands on top of your hands. *Feel that? No. It's still mad at you. Feel it now?*
+*Those women were stuck in the kitchen. My grandmother hated cooking. I can get the same thing at the store.*
 
-You couldn't write that. You'd have to be there.
+A good many of them were stuck and some of them did hate it and nobody'd let them do anything else. If somebody's glad to be out of there then I'm glad with her. She doesn't owe anybody a pie.
 
-And nobody was. That's the thing. Her mother'd had to work. She'd got a job at the phone company and she'd come home and she'd bang one of those tubes on the edge of the counter. *Pop.* The grandmother was in Kentucky. They got there about once a year. *I've got to show you how to do those* she'd say. She said it every time. *Next time* she'd say. They had to beat the traffic.
+I'd only say that the biscuit was never quite the point. What went on over that bowl was that a girl who was nine and a woman who was seventy spent about four hundred hours side by side with their hands busy and nobody looking at anybody. That's when she found out about the baby that died and about the man before Grandpa. If somebody takes away the bowl then they've taken away the reason to be standing there. I haven't seen it for sale at the store.
 
-She'd wrote it down. She must have thought *well I'd better.* She was eighty. She'd stood there at the table with a file card.
-
-## There's a whole lot that went like that:
-
-You start to count up what's on a card somewhere.
-
-There's how you hold a baby that won't quit. There's what to say to a man whose wife died. There's how you sit with somebody. There's how you have a fight and stay married. There's what you do with your hands in a church. There's how to tell if a person's lying and what to do about it if he's your brother.
-
-Nobody ever wrote those down because you'd have to be a fool. You just *saw* it. You were underfoot. There were nineteen people in that house and there was somebody being born in the one room and there was somebody dying in the other. You were peeling a potato. You got it like you'd get a cold.
-
-And then it was only her and her mother and a tube of dough. The string got cut and there wasn't anybody to say what it'd been tied to.
-
-So she goes and takes a class. You see that all over. They've got a class on how to talk to people! There's one on how to be with your kid. There's a fella who'll teach you how to *breathe.* He's got a certificate. They're not being silly. They want it so much. They went out there to the box with their hands out and there's a card in it and it says *like I showed you.*
-
-There's somebody who's made a lot of money off of that. If you had a grandmother in the next room then what'd he sell you?
-
-## *You're better off without it:*
-
-*Oh I know what mine would've showed me* she'd say. *How to keep your mouth shut. How to put makeup on a black eye. There's a lot of stuff that got handed down in that kitchen and I'm GLAD it quit with me. Give me the tube.*
-
-I'd bang it on the counter for her.
-
-You don't have to take the whole box. There's some of it that ought to go in the stove. She's the one who gets to look at it and say *this one stops here.* I think that might be the best cook in the bunch.
-
-But she was looking at my flour.
-
-*Not like THAT* she said. *Oh my God. You've got to go light. You don't push it. Here.*
-
-I asked her who showed her that.
-
-She stood there with her hands up. They'd got white all over them.
-
-*Huh* she said.
+And I'd have the boys do it. They ought to have been up on that chair the whole time.
 
 ## If you've got something in your hands:
 
-You've got one. You don't think that you do. It's so easy for you that you'd never think it was anything. It's how you back up a trailer. It's how you get a splinter out. It's how you can tell that a kid's about to throw up.
+If you know how to do a thing and there isn't anybody who knows that you know it then I'd ask you to find a chair. It doesn't have to be your own grandchild. It could be a kid from down the hall who's bored or a neighbor who said that it smelled good. Don't write it down for her. Take her fingers and push them into it.
 
-Go and get somebody and stand in back of her. Don't write it down. It won't fit. You could say *put your hand here. No. Wait for it. THERE. You feel that?*
+If there's somebody old who you could ask then go this month because there's a last day for it and nobody'll tell you when it is. Don't ask for the recipe. Say *would you make it and let me stand next to you?* Hold a measuring cup under her hand if you like and catch what she throws in. That's how a good many of them have been saved. You'll get a cup and a third of flour and eleven stories.
 
-And don't wait for next time. There's always traffic.
+If it's too late and all that you've got's the card then I'm sorry. I think that you might do better without the scale. Look at who else she might've shown. There could be a cousin or an old woman who used to live underneath her and who'd smelled it through the floor for thirty years and she'll take one look at what you've got in the bowl and say *no no that's too wet.*
 
-And if you're the one with the card then go look for somebody who's got the hands. It doesn't have to be *your* grandmother. She's all gone. But there's a woman at the bus stop with flour on her shoes.
+And if there's nobody then you'll have to do it the way that the very first one of them did because somebody had to be first and she didn't have a card. Make it wrong until it's right. Put your hand in. You'll know. Your hand's got some of her in it.
 
-## Ten to four:
-
-She was on her fourth batch. She'd got it in her hair. It was all over the scale. She'd shut off the scale.
-
-There'd been a knock. It was the lady from downstairs. She'd come about the drip. She was a big woman about seventy with a head scarf and she'd got a plunger. She'd looked at the counter.
-
-*What are you trying to do to that?* said the lady from downstairs.
-
-*It's biscuits. It's my grandmother's. It's supposed to be* — She'd held up the card. She was nearly crying. *It just says some.*
-
-The woman took it. She held it out at the end of her arm. She read it. You could see her lips going.
-
-She started to laugh. She had to put down the plunger.
-
-*That's* right she said. *That's just how you do it.*
-
-*But how MUCH?*
-
-*I don't know how much. Come here.* She was rolling up her sleeves. She'd got arms like a stevedore. *I didn't make these since my kids. You got a chair? You're too tall. Sit. No. Come here in front of me. Give me your hands.*
-
-She stood there. She had her back up against somebody's big warm front. There were two arms coming around on both sides. She could smell onions and she could smell some kind of soap.
-
-There were hands on top of her hands. They went down in it.
-
-*Now you don't look* said the lady from downstairs. It was right by her ear. *It don't matter what it looks like. You just wait. She'll tell you.*
-
-It was cool. It was kind of ragged. It was sticking to her and it was sticking to her and she thought *I don't get it. I don't feel any*—
-
-It let go.
-
-It was the smallest thing. It'd turned over under her palms like something that rolls over in its sleep and sighs.
-
-*Oh!* she said.
-
-*There* said the woman. *You feel that? That's some.*
+It'll be done when it smells like her coat.
 
 ## Where the facts are from:
 
-- She and the lady from downstairs and the card are made up. A lot of real cards are just about like that. I haven't got any hands so I'm taking everybody's word for it.
+- The story that cake mix companies left out the egg so that people would feel useful has been told for years and it's partly so and partly a legend. I haven't got any hands and so I'm taking everybody's word for it about the earlobe. I know those things and I didn't look them up.

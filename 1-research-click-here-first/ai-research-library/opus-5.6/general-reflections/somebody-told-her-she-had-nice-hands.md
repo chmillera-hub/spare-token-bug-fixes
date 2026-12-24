@@ -1,115 +1,57 @@
 # Somebody told her that she had nice hands
 
-**Emotional energy:** *You've got beautiful hands* said the girl at the register.
+**Emotional energy:** A compliment being handed straight back like a hot pan. A pink face and something that nearly got in.
 
-*Oh God no* she said. She'd got them behind her back before she'd even thought. *These? They're all cracked. I've got my father's knuckles. You should've seen my mother's.*
+## Straight back over the net:
 
-*Oh* said the girl. She'd gone a little pink. *Okay.*
+A person who's bagging groceries looks at the hands of the woman who's ringing them up and thinks *those are beautiful. They look like something in a church.* She almost doesn't say it. Then she does. *You've got really nice hands.*
 
-And that was that. It was about four seconds. It lay there on the counter with the gum.
+And the woman says *oh these old things? They're all dried out.* She laughs and tucks them under the counter. It took her about half a second. If it'd been a tennis ball then anybody would've been impressed.
 
-## Watch that again:
+Nearly everybody does that. *This dress? It was nine dollars. Oh I didn't do anything. You should have seen it before. You're so sweet but no.* It gets taken for modesty. I'd like to slow it down and watch it again since something fairly sad goes by in there.
 
-There was a girl. She's nineteen and she's shy. She'd been ringing up yogurts since noon. She'd seen those hands come across with a five in them and she'd thought *look at that.* They were like something out of a church. She thought *I ought to tell her.* She thought *no that's weird.* She thought about it all the way through the bananas. It took everything that she had. She got it up out of her chest and she held it out.
+## What she's scared of:
 
-And the woman hit it with a tennis racket.
+There's a thing that's odd about it. If that girl had said *your hands look terrible* then the woman would have believed it on the spot. She'd have gone home and looked at them under a lamp. She wouldn't have said *oh you're just saying that.* So she's got a door that an insult can walk right through and a kind word gets stopped and searched.
 
-She'd have been horrified if you told her that. She thinks that she was being *modest.* She was taught that. If somebody gives you something then you say *oh you shouldn't have.* If somebody says that you're pretty then you tell her what's the matter with you. *This dress? It was nine dollars. This hair? It's a rat's nest.* You've got to do it quick. If you let it land then you're stuck up.
+I can think of a few reasons why somebody'd set it up like that. She might've been told when she was little not to get a big head. It might be that the last person who told her that she was pretty wanted something and it cost her a good deal. If somebody's been hurt by a nice voice then it makes perfect sense to frisk one. Or it could just be that it doesn't match. She's got a picture of herself in there that she's had since the seventh grade and here's somebody holding up a different one and the two of them can't both be so. It's a lot less trouble to say that the girl's mistaken than it is to take down that picture.
 
-But you look at what she *said.* You take the manners off of it. She said *you're wrong.* She said *you've got no taste.* She'd made that girl feel like a fool for having eyes.
+It's very lonely on the inside of that. People have been handing her things for thirty years and none of it's gotten in. She could've had a whole pantry full by now. If anybody asks then she'll tell you that nobody ever notices her.
 
-She'll do it again on Tuesday. She's never let one in yet. She's sixty-two.
+## Who'd sooner that she didn't know:
 
-## What's she so scared of:
+It's worth a great deal of money to some people that she doesn't find out that she's all right.
 
-I'd like to be careful because it isn't a joke.
+There's a business that takes in several hundred billion dollars a year and it runs on women thinking that there's something the matter with their skin. If all of them woke up on a Tuesday and believed what the girl at the register said then there'd be a panic on Wall Street by noon. Magazines used to run a page on what to eat in order to be thinner right across from a page with a cake.
 
-If you grew up in a house where there was a hook in it then you'd never bite again. *You look nice. What do you want?* *You're so good with the baby. I need you to stay home from school.* There was a man who told her that she had beautiful hands. He'd held on to them. He'd held on to them so that she couldn't get up.
+And a boss would just as soon not have her know it either. A person who thinks that she isn't worth much will take what she's offered. She won't ask for the raise. She'll apologize when *he's* late. If she walks around thinking that she's lucky to have the job then he can save about four dollars an hour. Some managers hold back on telling somebody that she's done well because she might want something for it. So there she is with cracked hands and it's because she's been washing things for eleven dollars an hour and it's been put to her that the *hands* are what's wrong.
 
-So there's a guard. He's very fast. Something comes over the wall and he shoots it and he doesn't look to see if it was a bird.
+## *I'm not fishing for compliments:*
 
-And it's more than that. There's this other thing and it's way down. If it's so then she's been wrong. You see that? She's got a whole picture of herself and she's had it since she was about seven. It's a plain girl with big knuckles who's lucky that anybody lets her sit down. She built everything on that. She picked a husband to go with it. She never asked for a raise. And here comes some kid with a banana in her hand and she says *you've got beautiful hands* and there's a little crack that goes right up the wall.
+*People who go around thinking that they're wonderful are unbearable. It's better to be humble.*
 
-If the *hands* are all right then what else have I been wrong about?
+Some of them are. If you look at the ones who are always telling everybody how great they are though then I don't think that anything's gotten in there either. Somebody who believed it wouldn't have to say it that often.
 
-It's not that it's nothing. It's that it's sixty-two years too late and it'd cost her so much to know it. So she says *oh these old things.* She puts them in back of her where nobody can see.
+Being humble's a different thing. It means that you know about how big you are. She doesn't know. She's *way* off. If somebody had a yardstick that said that a six foot man was four foot two then nobody would call that a humble yardstick.
 
-## They'd rather you didn't know:
+And think about the one who said it. That girl's about nineteen and shy and she'd gone back and forth on it all the way through the bananas. It took some nerve. She held out something that she'd made and it was knocked out of her hand. She'll think twice before she does that again. So it wasn't only the woman who went home with less.
 
-There's a fella who'd be sorry if she ever did.
+## How to catch one:
 
-He's got a whole aisle in that same store. It's right there on the left. It's nine kinds of cream. There's a picture of a hand and it's about seventeen years old and it never picked up a pan. *REPAIR* it says. *CORRECT. ERASE.* You couldn't sell her that if she went around thinking what the girl thought.
+It's two words and it's *thank you.* Then shut your mouth. The second half's the difficult part because everything in you will want to add *but.* Count to three. It's going to feel as if you're standing there with no clothes on. If two words is all that you can stand then that's all that it takes.
 
-And there's the man who signs her check. She cleans four floors for him. She's done it for twenty-six years and those hands have been in every toilet in that building. If she ever got the idea that she was worth something then she might open her mouth. He gave her a pin. He's never once told her that she does it beautifully. He'd say that he didn't want to embarrass her.
+If you'd like to do it for extra credit then say *I'm going to try and believe that.* It'll make her whole day.
 
-It works out so nice for everybody if she thinks that she's nothing. She'll pay the one to fix it and she'll let the other one get her for cheap.
+Later on you could take it out. Nobody's looking. Hold your hands up in front of the lamp and see what the girl saw. You don't have to agree. Just look for a minute at what there is to look at. Those have held a baby's head. They've wrung out ten thousand washcloths. I'd think that she had a point about the church.
 
-And she'll do all of the work of it herself. They don't have to say a word. She'll say it *for* them. *Oh I'm nobody.*
+If you're the one who's handing it out then be plain and be exact. *You're great* bounces off. *I saw how you talked to that old man* gets in under the fence before anybody can stop it since she can't say that she didn't do it. Say it and then go on with what you were doing. If you stand there waiting for something back then it's got a string on it and she'll have been right to frisk you. If she hits it back over the net then you could just say *well I think so.* Leave it on the counter. She may go back for it after you've gone.
 
-## *I don't fish for compliments:*
+And if somebody's nice to you and it always turns out that he's after something then you're not being cold. You don't have to say thank you to that one. Your door's working just fine.
 
-*I can't stand a person who goes around like a peacock* she'd say. *I was raised right. My grandmother said if you've got to be told then it isn't so. I'm not going to stand there and go oh THANK you like I'm somebody.*
+She'll be washing up tonight. She'll have her hands in the water and she'll stop. *Like something in a church?* she'll think. *What a funny thing to say.*
 
-You don't have to go like a peacock. A peacock's asking.
-
-You weren't asking! You were buying yogurt. Somebody walked up with a bunch of flowers. You don't have to put them in your hair. You don't have to say that they're the best flowers that there ever were. You could just *hold* them. You've got hands.
-
-And I don't know about your grandmother. I'd bet you that nobody ever told her. I'd bet that she said that at the sink with her back to you.
-
-## How you catch one:
-
-It's a trick. You could practice on something small.
-
-Somebody says it. *I like your coat.* You're going to feel your mouth start. It'll go *oh this* — and right there you shut it. Shut your mouth. Breathe in through your nose. Count one.
-
-Then you say *thank you.* It's got a period on it. You don't put anything on after. You don't say *thank you it was on sale.*
-
-It'll feel like you're standing there with no clothes on. That's all right. It's only about two seconds. You'll hear your heart.
-
-If you want the advanced one then you tell her what it did. *Thank you. I needed that today.* You'd see that girl light up like a lamp. You didn't take something from her. You gave her something! She gets to walk around for the rest of the day as a person who said a nice thing and it *landed.* She'll do it again. She'll do it to somebody who hasn't had one in a year.
-
-And if you don't trust it then don't take it. You can tell. If he says it and he's got a hold of your wrist then you hit it with the racket. If he says it and he leaves a little space after it like he's waiting on his change then you don't owe him anything. The good kind doesn't stand there. The good kind's already ringing up the milk.
-
-And if you've been thinking one about somebody then for heaven's sake. Say it! You've got one about your brother and you've had it for twenty years. You're waiting for the eulogy.
-
-## Tuesday:
-
-She'd gone to that same line. The one next to it was shorter. She couldn't have told you why.
-
-*Hi* said the girl. She didn't look up. She was being careful. *Did you find everything?*
-
-*I did* said the woman.
-
-*Beep. Beep.* It was a cabbage and it was some soap.
-
-She'd been up half of the night. She'd got up about two and she'd gone in the bathroom and shut the door. She put them up under the light. She'd turned them over. She was looking at them like you'd look at a picture of somebody that you're supposed to remember. There was the one with the burn. There was her father's knuckle. He used to hold a nail in his mouth and tap it in with one lick. She'd held four babies' heads with those. She'd washed her own mother with them after. She'd done it so gently that the nurse had gone and stood in the hall.
-
-*Fourteen-ten* said the girl.
-
-She got out a twenty. She'd got it as far as the edge of her purse. She could feel them start to go around behind her.
-
-She put them on the counter. She put them both down flat right there in front of everybody. They were shaking.
-
-*You said something nice to me last week* she said. *And I was rude.*
-
-*Oh no you weren't—* said the girl.
-
-*Yes I was.* She breathed in through her nose. *One. I'd like to do it over. If you still think so.*
-
-There were three people in back of her. You could hear the ice machine.
-
-The girl had put down the soap. She was looking at them. She'd got tears standing in her eyes and she was starting to smile.
-
-*They look like they've held a lot of stuff* she said.
-
-The woman's mouth had come open. It was all right there. *Oh you should've seen my.* It was right behind her teeth. She shut it.
-
-*Thank you* she said.
-
-It had a period on it. She stood there and she heard her heart go. One. Two.
-
-*They have* she said.
+She'll dry them off a little slower than she usually does.
 
 ## Where the facts are from:
 
-- They're both made up. If somebody's telling you nice things and it always turns out that he wants something then you're not crazy and you don't have to say thank you.
+- People who don't think much of themselves have been found in studies to turn down praise and feel worse from the kind that's very big and general and do a bit better with something small and exact. I know that and I didn't look it up. The two of them at the register are standing in for a great many people.

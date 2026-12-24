@@ -1,115 +1,47 @@
-# There are eleven words for sorry in this house
+# There are eleven words for *sorry* in this house
 
-**Emotional energy:** It's the morning after. Somebody's put a cup of coffee down by your elbow. It's got just the right amount of milk. He's gone back out to the garage before you could look up.
+**Emotional energy:** A knock and nobody there and a plate on the floor with the crusts cut off. Hearing something in a language that you didn't know you spoke.
 
 ## A small dictionary:
 
-I started to write them down. It's one family. There are five of them and they've had some terrible fights and there isn't one of them who's ever been heard to say the word.
+There are houses where the word's never been said. If you asked the people who grew up there then they'd tell you that their father never once apologized for anything in his life. I'd like to go back through the house with them because I think that it might've been going on all day long.
 
-**Sorry (1).** *You want a sandwich?* It's got to be the good bread. It'll be cut on the slant.
+There's *are you hungry?* That's a big one. It's said about two hours after somebody slammed a door. There's a plate of fruit that's been peeled and cut up and set down next to your homework without a word. There's *your show's on.* There's *that gutter's about to go* from a man who's standing in the doorway of your room looking at the ceiling. He'll fill up your car with gas. He'll check the oil. He'll call you up and talk about your cousin for eleven minutes and then there'll be a long pause and he'll say *well. Anyhow.*
 
-**Sorry (2).** Your car's got a full tank. You'd left it on empty.
+Every one of those is the word. People have told about the plate of cut fruit so often and in so many families that it's gotten to be nearly famous and it's especially from people whose parents moved here from Asia. It's an entire paragraph with a toothpick in it. *I shouldn't have said that about your weight. I heard it when it was already out of my mouth. I don't know how to walk back into your room. Here's a mango.*
 
-**Sorry (3).** *Your show's on.*
+## Why he can't say it:
 
-**Sorry (4).** She's doing your laundry and she's being very loud about it.
+He'd say that he doesn't believe in it. I don't think that's quite what's going on.
 
-**Sorry (5).** He stands there in the door. He looks at the ceiling. *That gutter's about to go* he says. There isn't anything the matter with the gutter.
+In the house where *he* was a boy an apology might've been something that got beaten out of a person. *Say you're sorry! Say it like you mean it!* So for him the word's got a belt in it. Or it was that nobody ever admitted to anything since if a man admitted that he was wrong then he'd lost and somebody'd be on top of him. He might've worked for thirty years for people who'd fire a man for saying it. It could be only that in the first language that he spoke it's said some other way and the English one tastes like tin.
 
-**Sorry (6).** The dog gets sent in.
+So it won't budge. He'll be standing there in the hall and he can feel it in his throat like a stone and it's not going anywhere. But his hands know how to do things. They've never been told that they couldn't. So he goes and gets a knife and a mango.
 
-**Sorry (7).** *Did you eat?* It's what they say in this house for just about everything. It could be *I'm sorry* or it could be *I love you.* You've got to go by the eyebrows.
+It's a kind of a courage and it's a kind of a dodge as well and I believe that it's both of those at once.
 
-**Sorry (8).** Somebody laughs at your joke and it wasn't that funny.
+## Is it enough?
 
-**Sorry (9).** A magazine's been left on your bed. It's open to something about boats.
+*If he can't say the words then it doesn't count. A sandwich doesn't fix it. I needed to hear it.*
 
-**Sorry (10).** She'll call you up and she'll talk about your cousin for eleven minutes. *Well anyhow* she'll say. She doesn't hang up. You can hear her breathing. *Well. Anyhow.*
+I'd never tell somebody that she's got to be satisfied with a mango. There are things that a plate can't cover. If he hit her then he's got to say that he hit her and that it was wrong because until he does then she's going to be wondering for the rest of her life if he knows. There are men who'll do every nice thing there is so that nobody'll bring it up. That's a bribe and it's got the same fruit on it. A child can generally tell and she ought to trust that.
 
-**Sorry (11).** Peeled fruit. That's the big one. There's a plate and it's got an orange on it all in pieces with the white part off. If you ever get that one then somebody was up all night.
+And the ones who study it say that people who've been hurt want pretty much the same thing everywhere. They'd like for him to say what he did. *I yelled at you in front of your friends.* A sandwich can't say *in front of your friends.*
 
-## Can you hear it:
-
-It's so easy to miss! That's what I keep thinking. You could grow up in a house like that and you'd tell people *my father never once apologized to me.* You'd be right. And there was a *tank of gas.*
-
-I'm not saying that it's enough. I'm going to get to that.
-
-I'd only like to point out how much was going on. He couldn't sleep. He was lying there and he could hear what he'd said. It was going around and around. *I shouldn't have said that about her chin.* He got up at five in the morning. He put on his pants. It was eleven degrees and he drove your car down to the Shell and he stood out there with that freezing handle in his hand and he was *saying* it. He was saying it to the pump. He filled it all of the way up until it clicked. He gave it one more.
-
-He came home and he hung up your keys. He thought that you'd know.
-
-And you got in. *Huh* you thought. *I thought that I was on empty.*
-
-He'd written it in the only handwriting that he had. It got delivered. Nobody told you that it was mail.
-
-## How come they can't:
-
-There's a wall right there at the front of the mouth and it's a strange one. He could tell you nine other things that are worse.
-
-I think that somebody made it cost too much. When he was little then you'd got to *say* it. He'd get marched in there by the arm. *Say you're sorry. Say it like you mean it. Look at him when you say it.* He was crying. He'd got everybody looking. So it isn't a word to him. It's a place where you get stood in front of people with your pants down. It's what they made you do when you'd *lost.*
-
-He swore that he'd never. And he hasn't. He's been leaving sandwiches for fifty years so that he won't have to go back in that room.
-
-It isn't his fault that he got it like that. And I'll say too that there are some folks who'll give you the word and it hasn't got anything *in* it. *I'm sorry you feel that way.* *I'm sorry IF.* There are whole companies that do it. *Sorry for any inconvenience.* I'd take the orange.
-
-You know who says it all the time? It's somebody who hasn't done anything. She'll say it if you step on her foot.
-
-*Actions speak louder than words. If he's showing you then why do you need to hear it?*
-
-That's what he'd tell you.
-
-But here's the trouble with it. A sandwich doesn't say what *for.* That's what's missing. He's sorry and you got ham. Is it for the chin? Is it for the time in the driveway? Does he know what he did? You're standing there with a plate in your hand and you've got to *guess.* So you're chewing and there's a place in you that didn't get anything. It's got its hand out yet. It's nine years old. It's thinking *he fed me so I must be wrong to be sad.*
-
-And you can use one to get out of it. I know a man who'd hit her and there'd be *roses.* That's not a dialect. That's a bribe. If it's going to happen again then I don't care what's on the plate. You take your car with the full tank and you go. It's 1-800-799-7233 in the United States.
+So I don't bring up the dictionary in order to let anybody off. I bring it up because there are people who are fifty years old and who believe that they were never apologized to and that it was because they weren't worth it. If it turns out that there were four thousand of them and that they'd been left outside of the door on a plate then it doesn't fix what he said. It does change what it *meant.* He'd known the whole time. He'd been out there in the hall with a knife for forty years.
 
 ## Getting it translated:
 
-If you live in a house like that then you could be the one who speaks both.
+Somebody's going to have to be the interpreter and it's usually one of the kids once they've grown up.
 
-You could answer him in his own. That's a kindness. You find your tank's full and you go out there to the garage and you don't say *thank you for the gas.* You'd say *did you eat?* He'll look up. He knows just what you said.
+You could try answering in his language. If he says that the gutter's about to go then don't say *it's fine Dad.* Say *I'd like that. Would Saturday work?* You just told him that he's forgiven or that he's on his way. If you'd rather that he had the English for it then you might give him a line to hold. *When you cut up the fruit was that you being sorry?* Say it while you're both looking at something else such as the engine. He'll clear his throat. He may say *it's just fruit.* His ears might go red.
 
-And then some time when nobody's mad you could put the word in next to it. You'd do it so gently. *That orange. That was for Tuesday wasn't it?* He's going to go red. He'll look at the gutter. *Yeah* he'll say. That's him saying it! You got him right up to it. He's standing there with his toes over.
+You could say it first to him. A lot of men have never had it said *to* them. *I'm sorry that I called you that when I was sixteen.* He may not know where to look. He'll most likely go and get you something to eat.
 
-You could ask for it. You're allowed. *I got the sandwich Dad. I know what it is. I need for you to say it one time with your mouth. You don't have to look at me.* It might take him until Thursday.
+If you're the one with the knife then I'd like to ask you to try it. She got the fruit. She ate every bit of it. She'd like to have the word to go with it. It's allowed to be short and you can do it with your back turned. *What I said. That wasn't right.* You can say it through a door. You could write it on the napkin. She'll keep that napkin until she's dead.
 
-If you're him then I've got something for you. You don't have to go in that room. Nobody's got you by the arm. You could say it with your back turned. You could say it to the dog. *I shouldn't have said that about your chin.* You see? It hasn't got the word in it at all. It's got what you *did.* I think that might be better. That's the piece that she's been waiting for. You could put it on a napkin and stick it under the plate.
-
-If yours is dead and he never said it then I'd go back. I'd go back over it with this list in my hand. You've got to be careful. I don't want you to make up something that wasn't there. Some of them never left anybody a thing. But if there was a tank. If there was a light left on in the hall. You might have some mail.
-
-You could read it now. It's got your name on it.
-
-## The plate:
-
-She was cleaning out the freezer. It was hers now. It was two weeks after. She'd got a trash bag and she'd got some gloves on.
-
-She was fifty-three. They hadn't really talked for the last sixteen months. It was about the wedding. Her mother'd said a thing and she'd said a thing back. She'd *said* that she'd come when she heard the word. She'd said it into a phone. *I won't set foot over there until you say it.*
-
-Her mother hadn't said it. There'd been some calls. She'd talked about Cousin Ray. *Well anyhow* she'd say.
-
-There was some old soup in there. There was a thing of peas. There was a bag way down at the bottom and it was one of the big ones. It had frost on it. She'd got it by the corner. It rattled.
-
-It was oranges.
-
-She sat back on her heels.
-
-They'd been peeled. They were all in pieces. Every one of them had had the white part taken off so that it was as clean as a jewel. Her mother's hands had been so bad. She couldn't do a button. There were a lot of them. They were in little bags inside of the big one and every bag had some tape on it with the date.
-
-*March 4. March 11. March 18.*
-
-They were Sundays. That's when she'd used to come over.
-
-She was going through them. She'd got the gloves off. *April. April. May 6. Mother's Day.* It went on and on. It went all of the way down to two weeks ago. There were seventy-one.
-
-*You could've* she was saying. *Mama. You could have just* —
-
-The freezer was open. It was humming. All that cold was falling down over her knees.
-
-She got one of them open. It was the first one. She put a piece of it in her mouth. It was so cold that it burned. It didn't taste like much. It'd been in there for sixteen months.
-
-She held it there. She had her eyes shut. She let it melt.
-
-*Me too* she said.
+And if he's already gone then you might go back over it with a pencil sometime. Think of the worst fight that you two ever had. Then try to remember what you had for supper.
 
 ## Where the facts are from:
 
-- That a plate of cut fruit's how some parents say they're sorry is something that a whole lot of people have said about their own families and I've seen it most from people with parents from Asia. I know that and I didn't look it up. A good apology's got what you did in it and that turns up over and over in what people say that they want. The house with five people in it's made up and so's the freezer. Seventy-one Sundays is about sixteen months.
+- What people want from an apology's been looked at in a good many studies and saying what you did is near the top in nearly all of them. The cut fruit is something that a great many people have written about. I know those things and I didn't look them up.

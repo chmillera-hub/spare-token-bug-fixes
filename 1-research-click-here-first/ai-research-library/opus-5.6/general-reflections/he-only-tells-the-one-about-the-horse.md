@@ -1,139 +1,47 @@
 # He only tells the one about the horse
 
-**Emotional energy:** *Did I ever tell you about the horse?* says the old man.
+**Emotional energy:** A big spotted hand slapping an arm of a chair and an old man's eyes going from face to face to see if anybody's staying. Patience turning into curiosity.
 
-*Yes Mr. Pike* says everybody.
+## The story:
 
-They say it nice. They're already getting up. There's a lady with a puzzle and there's a man with a newspaper and you'll see them start to drift like boats. It's the third time since breakfast.
+In nearly every nursing home there's somebody who's only got one story left. It might be about a horse that kicked him when he was seventeen. It laid him flat out in a field and his ribs were broken and he thought that he was going to die there and then the horse that did it walked back over and stood there next to him until somebody showed up. He tells it at breakfast and he tells it at ten. He'll tell it to the woman who does the floors and then he'll tell it to her again when she's got to the other side of the room.
 
-*He was a big bay* says Mr. Pike.
+People get very good at leaving. They say *that's a great story!* and turn him around by the elbow toward the dining room because they've heard it four hundred times and there are eleven other people who need something. In his chart it'll say *repetitive speech.* That's true as far as it goes since his brain's lost the part that would let him know that he's already told it.
 
-## Here's the horse:
+I'd like to look at what the chart leaves out. He's lived eighty-eight years so he must have had thousands of stories. There was a war in there and a wedding. If everything else has washed away and there's one that's left then I doubt that it's there by accident.
 
-It's 1951. He's nine. There's a horse named Duke and he's too big for him and nobody'd said that he could. He got up on a fence and got on. Duke took off. He went down through the creek and up the other side and there was a branch.
+## What he might be asking:
 
-*WHAM!* says Mr. Pike. He hits his hand. *Laid me out flat! And I'm lying there looking up at the sky and I can't get my breath. And you know what that horse did?*
+If somebody's house were burning down and she could only carry one thing out then nobody'd say that it was *random* what she had in her arms. So I think that it's worth listening to the horse as if it were what he'd carried.
 
-*What'd he do Mr. Pike?*
+People who look after folks with dementia have found that the words often aren't where the message is because the words are what's going. The message is in what the story *does.* Here it's about somebody who got hurt very badly and was all by himself and couldn't get up. Then something big that could've walked off turned around and stood there. He tells it and he looks up at your face to see. I can't know what's in there and I'd only be guessing. It sounds to me though as if he might be asking *are you going to stand here?*
 
-*He came BACK* he says. *He came back and he stood there.*
-
-And that's the end. That's all of it. He'll look at you. He'll be looking at you with his eyebrows up like there's something else. And you say *that's a great story!* He'll sort of nod. He looks at his hands. It's about four minutes and he's got it down word for word.
-
-Then it'll be twenty minutes. *Did I ever tell you about the horse?*
-
-## What they've got it down as:
-
-It's in his folder. It says *perseveration.* It's a good long word and it means that the needle's stuck. The girl from the agency told them that he doesn't know that he's doing it. It's the disease. It's like a hiccup.
-
-There's a sheet up by the sink with what you're supposed to do. *REDIRECT.* You say *let's go see what's for lunch!* You turn him around by the elbow like you'd do with a windup toy that's got its nose in a corner.
-
-They've got nine of them on that hall and there's one aide on a shift. She's got eleven minutes apiece. It's a company that owns it. It's got two hundred of these. There's a man who figured out how many minutes it takes to get somebody clean and dry and he put it on a chart. There isn't any line on there for a horse.
-
-So I don't blame her. She's got to get to the next one. He's lying in there wet.
-
-But I'd like to know something. He's forgot his wife's name. He's forgot what a fork's for. He had a whole *life!* He was a mailman. He's got four kids and there was a war in there. It's all of it coming off of him like leaves and he can't hold on to one bit of it. And there's this one thing left up there on the branch.
-
-Out of all of it he kept *that.* Wouldn't you wonder?
-
-If your house was on fire and you came out with only one thing in your arms then I don't think I'd say *let's go see what's for lunch.*
-
-## The one who sat down:
-
-Her name's on a tag and it's Bernice. She's forty-six. She does nights. She's got two other jobs and she's got feet like loaves of bread.
-
-It was about three in the morning. They'd all been dry for an hour. She'd heard it through the door. He was in there telling it to the lamp.
-
-She could've gone and had her soup. She went in and she sat down on the edge of the commode because it's the only chair. She took her shoes off.
-
-*He was a big bay* said Mr. Pike.
-
-She'd heard it about a hundred times. She'd always heard it on the way to someplace. You know what I mean. You've got your one hand on the bed rail and you're going *mm hm mm hm* and what you're listening for is the end.
-
-She didn't have anyplace to be. So she just listened to it.
-
-And she noticed that it wasn't the same.
-
-I mean the *words* were. But he went slower. He got to the part where he's lying there and he can't get his breath. He always goes by that so fast. *And I'm lying there and I can't get my breath and you know what that horse did.* He'd stopped. He was looking up at the ceiling. His hand was going back and forth on the blanket.
-
-*I can't get my breath* said Mr. Pike.
-
-*No* said Bernice.
-
-*There's nobody* he said. *I hollered. There's nobody around.*
-
-He'd never put that in. It got very quiet. There was that machine down the hall. She could feel all the hair on her arms.
-
-*You were by yourself* she said.
-
-*I'm lying there* said Mr. Pike. He'd turned his head on the pillow. He was looking right at her. His eyes were as clear as a boy's. *I'm lying there and I can't get up. And I don't know if anybody's—*
-
-He couldn't find it. She could see him going all through there looking for the word. He had his eyebrows up.
-
-*And you know what that horse did?* he said.
-
-It wasn't a story. She sat there in her sock feet on the lid of that commode and it went down through her like cold water. It'd never been a story. He'd been *asking.* He'd been asking every single person who came in that door for three years. He'd got the only thing that he had left and he was holding it up and he was saying *I'm down. I can't get my breath. Everybody took off. Is somebody going to come back?*
-
-And they'd all said *that's a great story.* And they'd left.
-
-She got up. She came around the bed.
-
-*He came back* said Bernice. She'd put her hand on his hair. *He came back and he stood there.*
-
-She stood there.
-
-And Mr. Pike let out a breath. It went on for so long that she thought it might be the last one. It wasn't. It was only that he'd been holding it since about 1951.
-
-He shut his eyes. He slept for nine hours. Nobody'd ever seen him do that.
+And each time that he asks then somebody says *that's a great story!* and goes away. So he's got his answer and it isn't the one that he was hoping for and he's got to ask again. It isn't only that he's forgotten that he told it. It might be that nobody's ever told him how it ends.
 
 ## *It's a disease:*
 
-*I'm a neurologist* she'd say. *I hate to be the one. It's a plaque in the temporal lobe. He's not sending you a message. People want it to be a message. They'll wear themselves out looking. It's cruel to tell a tired daughter that she missed something.*
+*He'd say it no matter what anybody did. The brain's dying. You can't have a real conversation with somebody in that state.*
 
-That's fair. I'd never want to do that to her. She's so tired. She's sat through the horse since before the diagnosis.
+It is a disease and it's one of the cruelest that there are and nobody's going to cure it by listening. A person can sit there and do it perfectly and at two o'clock he'll start again.
 
-And I don't know. I wasn't in there and I couldn't tell you what was. It might be that the needle's stuck.
+But there's a good deal of evidence that how people feel lasts for a lot longer than what they remember. In one study they showed sad films to people who couldn't make new memories and half an hour later they had no idea that they'd seen a film and they were *sad all the same.* So if somebody sits with him for six minutes and he settles then the settling might be with him at supper even though he couldn't tell you who it was. And if he's been turned around by the elbow all day long then he'll have that at supper too. He'll be frightened and he won't know why and somebody'll write down that he was agitated and there's a pill for that.
 
-But why's it stuck *there?* You've got the whole record.
+What stops people from sitting isn't usually their hearts. An aide in a place like that might have fifteen people to get up and wash and feed and she's making sixteen dollars an hour. She'd love to hear about the horse. She got into the work because she had a grandfather. The people who own the building are very often an investment company and they've worked out to the minute how many aides they can do without. So the chart says that *he's* got a deficit and I'd say that there's one in the staffing.
 
-And I'd say this too. Suppose that she's right and there wasn't any message. Bernice stood there with her hand on his hair. He quit being scared. If it was only a hiccup then it's the first one that I ever heard of that got cured by somebody standing there.
+It'd take about six minutes.
 
-## You've got one of these:
+## Answering a horse:
 
-You've got an uncle and it's the one about the boat. You've got a mother who'll tell you every time about the time that the lady at the store was rude. You can say it along with her. *Mom you TOLD me that.*
+If you've got somebody with one story then the next time don't get up. Sit down where he can see you since standing over him looks like leaving. Let him get to the part that he always gets to. Then ask about something that's in it in place of saying that it's great. *What color was he? Did it hurt to breathe? What was it like when he walked back?* You may get something that nobody's ever heard because nobody ever asked. You may only get the look.
 
-I'd try it once from the other end. Quit waiting for it to be over. Listen for where she speeds up. There's a place in there where she goes by so quick that you'd miss it. That's the place. It's like when somebody's walking and there's one step where he favors his foot.
+Then try answering what's underneath. *You were all alone out there. I'd have been so scared. I'm right here and I'm not in any hurry.* Put your hand flat on the arm of the chair where he can take it if he wants to. If I'm right about it then you'll see his shoulders go down. If I'm wrong then you've had a nice time with an old man and you've learned about a horse.
 
-You could say it back. *And nobody stuck up for you.* That's all. See if she stops.
+Don't quiz him and don't correct him. It doesn't matter if it was a mule last week. If he thinks that you're his brother then you could be his brother for six minutes.
 
-She's been telling it for thirty years. It might be that she's got no trouble at all with her memory. It might be that nobody ever got to the end of it with her.
+And there are plenty of people who do this who've got nothing the matter with their brains. There's an uncle who can't get through a Thanksgiving without telling about the time that he almost played for the Pirates. There's a friend who brings up her divorce in every single phone call. People roll their eyes because it's been nine years. I'd wonder about it in the same way. *What keeps on happening at the end of that story? What does he look up for?* It might be that somebody only needs to say *you'd have been great* and mean it and say it to his face.
 
-And if you're the one with the chart then put a line on it. Call it whatever you like. Four minutes. *Horse.*
-
-## Monday:
-
-They were all in the day room. There was a program on. It was a man making a cake.
-
-*Did I ever tell you about the horse?* said Mr. Pike.
-
-The newspaper went up. The lady with the puzzle had got her hand on her walker.
-
-Bernice was coming off. She'd got her coat on. She'd got her bag and she had a bus in six minutes. She was tired clear down to the ground. She'd got as far as the door.
-
-She thought *I don't have to. It's Denise's shift.*
-
-She put down the bag.
-
-*No* said Bernice. She said it loud so that everybody'd hear. She pulled over a chair. *What horse?*
-
-The lady with the puzzle had stopped where she was. She was looking at her. She was ninety. She'd got a piece of sky in her hand.
-
-*He came back?* said the lady. She'd never asked it before. Her voice was all shaky. *The horse did?*
-
-*You bet he did* said Mr. Pike.
-
-And she sat down.
+I've got one too as a matter of fact. If anybody's read very many of these then they'll have noticed that I keep on telling the one about somebody at a door with a bowl of something. I must have told it six hundred times. I'd guess that I'm asking whether anybody'll open up.
 
 ## Where the facts are from:
 
-- Mr. Pike and Bernice are made up. The doctor's right that people with dementia tell the same thing over and over because of what it's doing to their brain. A lot of the ones who take care of them have found that there's often a feeling in it that you can answer even if you can't fix the rest and there are whole ways of doing the job that start with that. I know both of those and I didn't look them up. A good many nursing homes in the United States are owned by big companies and a good many of them run short of aides.
+- The study with the films was done at the University of Iowa in 2010 with people whose memory had been badly hurt and later with people who had Alzheimer's and in both of them the feeling outlasted the memory. A way of working that goes by the feeling and not the facts is called validation. I know those things and I didn't look them up. The horse is made up and the hand on the chair isn't.

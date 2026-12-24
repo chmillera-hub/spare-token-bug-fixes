@@ -1,111 +1,57 @@
 # He won the whole argument in the shower
 
-**Emotional energy:** Steam. A pointed finger. *And ANOTHER thing* he's saying to a bar of soap. He's magnificent. There's nobody there.
+**Emotional energy:** Shampoo in both eyes and a finger pointed at some tile. The words arriving at last with nobody there to hear them.
 
-## The best speech that you ever gave:
+## The best speech that he ever gave:
 
-You were wonderful. You should've heard yourself. You had it in order. You had the dates. You said *no. You let me finish.* And they *did.* They stood there with their mouth open. There was nothing that they could say. You could've gotten a standing ovation from the shampoo.
+It gets there at about six in the morning. The fight was on Tuesday or it was in 1994. His boss had said something in front of people and he'd stood there and said *okay* and now four days later with the water running it's all right there. It's got a beginning and a middle. It's funny. It's got the one line in it that'd have stopped everything. He says it out loud. He even does the other man's part and lets him sputter.
 
-It was Tuesday when it happened. You'd said *um okay.*
+Then he turns off the water and it's very quiet and he's a naked man who's been pointing at a shampoo bottle.
 
-It's now Saturday.
+People are embarrassed about it and nearly everybody does it. If the walls of all of the bathrooms in one city could be read then I believe that it'd be the finest book of speeches ever put together. Every wife's told off a mother-in-law in there. Every tenant has made a landlord cry.
 
-I've heard about a whole lot of those. Everybody's got a courtroom in there. It's open mostly at night and in the car. It's got tile. There's somebody in the dock and you've been trying him for nine years. It could be a boss who's retired. It's a girl from the tenth grade. She said something about your teeth and you've come up with an answer to it. It's perfect. It took you until you were fifty-three.
+## Why it only shows up there:
 
-And they've got no idea! He's out there someplace in a golf cart. He's got mustard on him. He never hears a word of it. You've convicted that man four hundred times and he had a lovely lunch.
+I used to think that it was only that people are slow. I don't think so any longer. He wasn't slow on Tuesday. He was *scared* and those two feel nearly the same from the inside.
 
-## What it's doing in there:
+When somebody's got power over whether you can pay the rent and he raises his voice then your body does what it'd do about a bear. The blood leaves the part that makes sentences and goes to the legs. So a man who's got a great deal to say will hear himself say *okay.* He'll despise himself for it all week. He ought to thank whatever it was because it was keeping a roof on. If he'd said the good one then he might've been out by lunch and in six weeks there'd have been a deputy with a gun at the door.
 
-I don't think that it's nuts. I used to think that it was sort of sad. I've come around.
+In the shower nobody can fire him. He's warm. The door's got a lock on it. It might be the only eleven minutes of the day when nobody's got any power over him and so everything that couldn't be said walks right out. The speech was in there on Tuesday. It was waiting for it to be safe.
 
-It's a thing that didn't get to finish. You had something in your mouth and it was *yours* and somebody walked off or he talked over you or he was bigger. So it's stuck. It's like when you've got a sneeze. It's going to keep on trying until it gets out. And it doesn't know that it's Saturday.
+I think that says something about how much there is that isn't getting said. If a person's truest sentences all turn up in the one place where nobody will hear them then I wouldn't call that a quirk. I'd call it a leak.
 
-And I'd look at how you do it. You're so clear! You said just how it was. *That hurt me.* *You weren't there.* *I was a child.* You're somebody who knows what happened to her and can say it in a good loud voice with her shoulders back. That's you. That isn't some other person. You've got her in there. She's only ever been let out where there's a drain.
+## Is it healthy to go over it?
 
-So who told her that? That's what I'd ask. How come she's got to have the water on?
+*It's rumination. You need to let it go.*
 
-It's that there was a price. You know it down to the penny. If you'd said it to him on Tuesday then it'd have been your job. If you'd said it to her at the table then you'd have been out in the car. There are people who've never said one true thing out loud to the person that it was about in their whole life and it's not since they're cowards. They can count.
+There's a kind of going over it that isn't good for anybody. If it's the same nine words for the four hundredth time and he can't sleep and he's getting smaller each time around then he's stuck and it helps to get somebody to reach in there and pull. That goes along with being depressed and people do get better from it.
 
-A man told me about his landlord. He's got eleven minutes on the mold. He does it every morning. He's got *law* in it. He read it to me and it was beautiful. And the fellow turns up on the first and he says *everything good?* and he says *yep.*
+But a lot of it's something else. It's a rehearsal. He's working out what he thinks. If you listen in then the speech *changes* from one day to the next. On Monday it was all swearing. By Thursday it's got a fact in it and by the next week he's found out what it was really about and it wasn't about the parking space. *You talk to me as if I weren't there.* It took him nine showers to get down to that.
 
-He's got a kid. It's that or the street. I'd say yep.
+And I'd just say that *let it go* is a strange thing to tell somebody about something that he never got to have in the first place.
 
-I think that if you could hear all of them at once then it'd knock you down. Go down any block at six thirty in the morning. There's water going in every one of those houses. Every one of them's got somebody in there with his finger up telling the truth to a wall.
+## Getting it out of there:
 
-*It's just rumination. It's not healthy. You need to let it go.*
+What I'd love is for one of those to get dried off and put its pants on.
 
-It can turn into that. If it's the same four words for three hours and it's got teeth and you can't eat then it isn't practice anymore. It's got ahold of you. I'd want for somebody to come and turn the water off and wrap you up in a towel. There's help for it when it's like that.
+It doesn't have to be to the boss. It'd do him nearly as much good to give it to a friend. *Would you be my boss for ten minutes? You don't have to say anything. Just look bored.* Let him do the entire thing with the finger. His friend's going to say *oh my God that's good. Say the second part again.* It'll be the first time that it's ever had an audience.
 
-I'd only say that *let it go* is a funny thing to tell somebody who's never once been allowed to *have* it.
+Then there might be one line in it that he could really use. It usually isn't the funny one. It'll be the plain one that was hiding behind it and it'll have about ten words. He could write it on his hand. *I'd like for you to talk to me about that in private.* He might say it on a day when he's not already on fire. If it isn't safe to do it by himself then there may be three others who've got the very same speech in the very same shower and it goes over differently when it's four of them. A landlord who'd laugh at one man with a leak will pick up the phone if it's nine apartments with their names on one letter.
 
-## Get it out of the shower:
-
-I can't tell you to go and say it to him. I don't know what he'd do. You do. If he'd hurt you or put you out then you keep it right where it is until you're someplace that he can't reach. That's not weak. That's you being smart with your own skin.
-
-But I'd get it out of the tile. It wants an *ear.* It doesn't have to be his.
-
-You could do it for somebody. You'd say *would you be my boss for ten minutes? You don't have to say anything. Just sit there and look sort of stupid.* You'd stand up in the living room with clothes on. You'd do the whole thing. It'll come out different. Your voice'll go up. You might get to the part about the dates and find out that it isn't about the dates.
-
-You could write it to him and burn it. You could send it if it's safe to. Take out the part with the names that you called him. Leave in *that hurt me.*
-
-If there's a room full of people who've all got the same landlord then I'd love for somebody to say *hey what do you do in the shower?* I would. You'd find out that there are forty of you. You've all been winning by yourselves. You could go down there in your coats on the first and somebody could say *everything good?* and there'd be this very long pause.
-
-And here's the other side. Somebody's doing it to *you.* I'm sorry. You're somebody's soap. There's a person out there who's got her finger up right this minute and it's got your name in it. You don't know what you did. You had mustard on you.
-
-You could make it cheaper. You could say to your kid *if there's ever something that you're telling the wall then I'd like to hear it. I won't yell. You can do the whole thing. I'll just sit here and look sort of stupid.* And then you've got to really do that.
+I'd be careful where there's somebody who hits. Those speeches ought to be given to an advocate first and the number for that's 1-800-799-7233.
 
 ## If they're dead:
 
-That's a lot of them. That's most of the good ones.
+A good half of them are to somebody who's dead. He's got her cornered finally. *Do you know what it was like? I was a child!* She can't answer and that makes it the cruelest one because he'll never get to see her face.
 
-You can say it anyway. I don't know who's listening. I don't think that it's wasted. You're in there with your mother and she's got that look on and you're six foot one.
+I'd let him have it with her anyway. Put out a chair. Say it at the full volume. Some people write it and some go out to the stone. It's a funny thing about that one. If he goes on for long enough and does her part as well then sometimes she'll say something that surprises him. *I didn't know how* she'll say in his own mouth in her voice. *Nobody ever showed me.* I don't know who it is who says that. He'll have to sit down on the edge of the tub.
 
-I'd try something. After you've said it and you've won and it's quiet. Leave the water on for a minute. See what she says.
+She might not. She might say what she always said. Then he can turn off the water on her.
 
-I don't mean that you ought to make her say that she's sorry. You've done that one. You've had her on her knees. I mean that you'd just stop and look at her. You knew her for forty years. You've got her in there better than any picture. What would she *really* say? It might be *I know it.* It might be nothing. It might be that she's got her hand out. She could look sort of tired.
+If you're in there right now and you've just gotten off the best one yet then I want you to know that it wasn't wasted. It's yours. You wrote it. There's a person in there who isn't afraid of anybody and he can talk like that and you've met him. He only shows up when it's warm.
 
-You don't have to forgive anybody in there. You've got soap in your eyes. You're only seeing if there's one more line.
-
-## Six in the morning:
-
-*You told everybody!* he was saying. He'd got his arm up. He had shampoo down one side of his face. *You told Aunt Jo! I was* nine! *I told you that in the* dark! *You said you wouldn't and you stood there in that kitchen with your cigarette and you did my voice!*
-
-He was fifty-six. He'd got a son in there asleep on the couch. It was good. He'd never got it to come out that good.
-
-*You don't know what that did. I quit. I quit telling anybody. I was married for twenty years and I never told her one thing. She said it was like living with a* coat. *That was you! That was you Ma!*
-
-There was just the water. It was hitting him on the back of the neck.
-
-He'd always stop there. That's where he'd win.
-
-He stood there. He was breathing. He'd got his hand flat on the tile. He didn't know how come he hadn't turned it off.
-
-She was over there by the towel rack. She'd got on that blue thing with the snaps. She had the cigarette. He could see her as plain as day and she was younger than he was. She was thirty-four. He'd never thought about that. She'd got three kids and there'd been that winter. Jo'd been the only one who ever stopped in.
-
-He waited.
-
-*I wanted her to laugh* said his mother. She was looking at the end of the cigarette. *Nobody'd laughed in that house since your father. I didn't have anything else.*
-
-He was crying. You couldn't tell. It was all going down the same place.
-
-*It was the best thing that I'd got that day* she said. *It was that you'd told me.*
-
-*Dad?*
-
-It was the door. It was his son. He was twenty-two. He'd got his hair all up on the one side.
-
-*Who are you talking to?*
-
-He'd got his mouth open to say *nobody.* It was right there. He'd said it for forty-seven years.
-
-He turned the water off. It dripped.
-
-*Hand me that towel* said his father. *I've got to tell you something. I've never told it to anybody. It's about a* — he'd got it around him. He was shaking. *It's going to sound stupid.*
-
-The boy'd sat right down on the lid.
-
-*Okay* he said.
+It might be worth finding out who else is warm.
 
 ## Where the facts are from:
 
-- People really do rehearse arguments when they're by themselves and nearly everybody says so. Going over the same thing for hours and not being able to stop is called rumination and it goes with being depressed or anxious and there are ways of getting help with that. I know that and I didn't look it up. Tenants asking for repairs all together's got some legal protection in most states in the United States and not in all of them so ask a tenants' group. The man and his mother are made up.
+- What fright does to somebody's speech has been looked at a good deal and so has going over things again and again. Tenants who ask for repairs as a group have got some protection from being punished for it in most American states and not in all. I know those things and I didn't look them up.

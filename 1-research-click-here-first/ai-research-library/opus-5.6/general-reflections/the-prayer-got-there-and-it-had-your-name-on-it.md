@@ -1,121 +1,59 @@
 # The prayer got there and it had your name on it
 
-**Emotional energy:** Knees on linoleum. *Please. Please somebody. I can't do this by myself.* And upstairs there's a fellow with a bowl of cereal and he's just looked up. He doesn't know why.
+**Emotional energy:** A spoon stopped halfway to a mouth because somebody's name just went by for no reason. A small tug that's easy to ignore.
 
-## Where they go:
+## *Please send somebody:*
 
-I've always wondered about it. There've got to be about a billion a night. *Please let it be nothing.* *Please let him call.* *Please send somebody.* It all goes up. You'd think that there'd be a traffic jam.
+Tonight there are a great many people on their knees or lying on their backs in the dark and what they're saying is *please send somebody.* They've gotten past asking for money or a cure. They'd just like for somebody to show up. By about four in the morning they'll have decided that nobody was listening.
 
-And I've heard folks say that nobody's getting them. *I prayed and I prayed* she'll say. *Nobody came.* She's not being bitter. She's only telling you how it was. She'd put a stamp on it and she'd stood there at the mailbox every day until she quit.
+I've been wondering where it goes. I haven't got any special information. It's only a thought that I had and I'll tell it to you as one.
 
-So I had a thought. I don't know who's up there. I couldn't tell you. But suppose that somebody *is* getting them. Suppose that they're all getting there just fine and they're getting read and they get sent right on down to whoever can do something about it.
+Suppose that it really does get heard. Then what's supposed to happen next? If somebody's going to be sent then it's got to be somebody. There aren't any spare people up there with their coats on. The only ones who there are to send are down here and they're watching a game show.
 
-What if it's sitting in your box?
+## What it might feel like on the other end:
 
-It'd look like nothing. That's the trouble. It wouldn't glow. You'd be standing there with your spoon and it'd be about like *huh. I wonder how Mrs. Alvarez is.* You haven't thought about her in a month. *I ought to go down there sometime.* And there's a commercial and then the show's back on.
+So a man's sitting in 4C with a bowl of cereal and out of nowhere he thinks *huh. I wonder how that woman upstairs is.* He hasn't thought about her in a month. It's got no reason to it. He holds the spoon there for a second. *I ought to go up there sometime.* Then there's a commercial and he goes on eating.
 
-That was it. You'd got it in your *hand.* It'd come about nine hundred miles to go eleven feet.
+What if that was it?
 
-## I'd look at the timing:
+I'd expect it to be a voice or a light but those would frighten people half to death. It'd probably be a good deal quieter than that. It'd be a name going by. It'd be thinking of somebody at a red light. It'd be some soup that turned out to be too much.
 
-I've read a whole lot of people telling about the one night. I collect those. And there's a thing that keeps turning up.
+A lot of people have a story from the other side of it. The phone rang right at the worst minute of their lives and it was somebody who said *I don't know what made me call.* If you ask nearly any old woman then she's got one of those. Now a careful person will point out that people must think of somebody a hundred times for no reason and it turns out that she was only doing the laundry and nobody ever tells *that* story. That's so. I'd say that it doesn't matter very much. If you call her up and she was doing the laundry then you talked to somebody who was doing the laundry.
 
-*I don't know what made me call.* *I was going to go straight home and I took a left.* *I'd gotten all of the way to the car and I went back.* There was a man who'd bought two sandwiches and he didn't know who the other one was for. He'd just stood there at the counter and said *two.* There was a woman who picked up the phone to order a pizza and somebody was already on it. It hadn't rung yet.
+## Everybody thinks that it's for somebody else:
 
-They'll shrug. They're sort of embarrassed. *It was a coincidence.*
+What strikes me the most is how surprised they'd both be. She's certain that nobody heard. He's certain that he isn't the sort of a person who gets sent. He's a man in his undershirt. If you told him that he was the answer to somebody's prayer then he'd look behind him.
 
-It could've been. I'm not here to tell you that it wasn't. There've got to be a million times when somebody took a left and it was only a left.
+He'd say that she ought to have a priest or a professional or somebody from the county. She's probably *got* somebody he'll think. He wouldn't want to bother her. So he sits on it and there might be nine people in that building who all had the same funny feeling at 8:40 and each of them decided that it was meant for one of the other eight.
 
-But then I turn it around and I look from the other end. There's somebody who's got a thing in his hand and he's got one minute to go. The phone rang.
+I wonder how often that's happened. If it works the way that I'm imagining then there wouldn't be any such thing as a prayer that didn't get answered. There'd be a whole warehouse of ones that got *delivered* and are sitting there on the mat with somebody's name on them.
 
-He wasn't thinking *coincidence.* He'll tell you what he was thinking. *I'd just that second said* okay. *If there's anybody. I'll count to ten.* It was on *eight.*
+It'd make a person feel differently about being angry at God. *I asked you and you didn't do anything!* He'd say *I sent eleven people. One of them got as far as the stairs.*
 
-I don't care what you call that. I'd only want for you to pick it up.
+## *What about when nobody could have helped?*
 
-## Everybody thinks it's for somebody else:
+*People prayed in the camps. Children have prayed for somebody to stop it. You can't tell them that it was a delivery problem.*
 
-There's an awful lot of undelivered mail and I think that's how come.
+I wouldn't dare. Anybody who's been through something like that has got a right to say whatever they like about it and I'd sit down and be quiet.
 
-He got it. He felt it. *I ought to go and see about that guy.* And then he thought *somebody's probably seeing about him.* He put it back in the slot. So then it goes to the next one. *I don't want to butt in.* She puts it back. It's going up and down the stairs. It's been in every box in the building. It's got coffee on it.
+I'd only notice that there *were* people in most of those places who heard something and who had a barn or a boat or a stamp. A small number of them did it and there were a great many more who drew the curtains. When somebody was being taken away down the street by men with guns then everybody on the street knew. It'd be a terrible thing to say to the one who was praying that it was her fault or that it was all for the best. I'd say it to the street.
 
-And there's a woman on her knees who thinks that God's not listening.
+So I don't think of this as a comfort for whoever's on her knees. It isn't for her. It's for the one with the cereal.
 
-He's *hoarse.*
+## Checking the mat:
 
-It's not that you're bad. You just thought that it'd have more to it. You were waiting to be the kind of a person that it'd get sent to. He'd be taller. He'd have a certificate. You've got cereal on your shirt. *There must be some mistake.*
+It'd be easy to try it out and it doesn't matter what you believe. For one week when somebody's name goes by for no reason then do something about it inside of five minutes. It can be tiny. Send *you just crossed my mind. How are you?* If she writes back *I'm doing the laundry lol* then you're out nothing. If there's a long wait and then a lot of little dots then you'll be glad.
 
-I've got a feeling that there wasn't ever anybody else on the route.
+When it's somebody in your own building then go up the stairs. Take the bowl with you if you've got to. You don't need to have a reason because she'll be so surprised that she won't ask. *I was just thinking about you* is plenty and it's got the advantage of being so.
 
-*So you're saying that God can't do anything unless people do it? That's a pretty weak God!*
+If she says that she's fine and shuts the door then that's all right. It might've been for tomorrow.
 
-I'm not saying what He can't. I haven't met Him. There are a lot of folks who know a good deal more about it than I do.
+And if you're the one who's on the floor up there then I can't promise you anything. I don't know how it works. I'd hate for you to think that it's quiet because nobody heard. It could be that there's somebody one floor down who's got you on his mind this very minute and he's telling himself not to be stupid. You could help him out. You might stamp on the floor. You could go down and knock and say *do you have any sugar?* If somebody's truly dying up there and it's you then don't wait on him to finish his cereal. Call 988 if you're in the United States and somebody'll pick up.
 
-I'm just saying where I'd look. If somebody's hungry and she prays and there's a knock and it's a neighbor with a pan then you could have a big fight about who that was. You could write a book. She's not going to be in on it. She's *eating.*
+He'd go up there if he knew. That's what I believe about nearly all of them. He's a good man. He's got half a mind to.
 
-And there's another side to it and I'd better say it. If there's somebody at the top of the stairs with nine pans and a lock on the door and he's telling everybody to *pray* then I'd say that he's sitting on the mail. He's got sacks of it. That's a federal crime.
-
-## Checking your box:
-
-So you could check it. I'd do it about once a day. You don't have to believe a thing. You only stand there and you go *is there anything?*
-
-There'll be a name. It's nearly always just a name. It might be somebody that you don't even like.
-
-Don't think about it. That's when you'll put it back. You've got about five seconds. Get your shoes. If you're far off then pick up the phone and say it just like it is. *This is dumb. You popped in my head. How are you?* If it's nothing then you've made somebody's day. *I was just thinking of you!* she'll say.
-
-She'll mean it too.
-
-If you've got two sandwiches and you don't know why then walk around for a while.
-
-And if you're who's on the floor then I can't promise you a thing. I don't know who's got it. I've got to tell you that there've been some who weren't answered and it wasn't on account of they said it wrong. It was that everybody'd put it back in the slot.
-
-So I'd send it more than one way. Go on and send it up. And then get up off of your knees and send it across the hall. Bang on the pipe. You could write it down on a piece of paper and stick it under a door. *I need somebody. It's 3C.* You could call 988 or 211 in the United States. That's not not trusting. You're just helping it along with the address.
-
-It's a very old kind of a mail. It might have been the first one.
-
-## 4C:
-
-There was a man on the show and he'd bought a vowel.
-
-His name was Leonard. He was fifty-nine. He'd got his bowl on his stomach. He'd got a bunion. He hadn't been to church since his mother.
-
-*Alvarez* he thought.
-
-He was looking at the set. It was an E. There were three of them.
-
-*It's nothing* said Leonard. He took a bite.
-
-It was sort of an itch. It was like when you've left the house and you can't think of what it is. She was in 3C. She'd got a boy with something the matter with him and he was in a chair. She used to have a husband. He'd held the door for her once. That was about all that he knew. He knew that you could hear the boy sometimes.
-
-You couldn't hear him.
-
-*She'll think I'm nuts* he told the bowl.
-
-There was a commercial and it was for a cruise.
-
-He'd got his foot in his slipper. He'd gotten up. *I'm only going to get the paper* he was saying. He was talking to the ceiling in a very annoyed sort of voice. *I'm going to go right by there. That's all. I'm not going to knock.*
-
-He went down. There's a bulb out on that landing. He was standing in front of 3C in his bathrobe with a spoon in his hand. He hadn't noticed that he'd got a spoon.
-
-He could hear something. It was hardly anything. It was right on the other side of the door down low.
-
-*Please* somebody was saying. *Please. Please. Por favor. Just anybody.*
-
-All of the hair stood up on Leonard's arms.
-
-He looked behind him. There was nobody. There was only the stairs.
-
-*Oh boy* he said.
-
-*Tap tap tap* went the spoon.
-
-It'd gone dead quiet in there. It was as quiet as it gets.
-
-*Who is it?* she whispered.
-
-He didn't know what to tell her. He'd thought about it for the rest of his life and he never did come up with anything better.
-
-*It's anybody* said Leonard.
+It's the other half that's got the remote.
 
 ## Where the facts are from:
 
-- Nobody knows for sure if that's how it works and I've said that it's only a thought that I had. There've been tests of praying for sick people when they don't know about it and it hasn't come out to much. The people who call at the right second are something that a lot of people have told about and there must be a lot more who thought of somebody and it was nothing. I know that and I didn't look it up. Leonard and Mrs. Alvarez are made up.
+- There've been studies of whether praying for sick people who don't know about it helps and most of them haven't found anything. The rest is only something that I was wondering about. I know that and I didn't look it up.

@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 3236 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-24 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 3239 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-24 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -3242,6 +3242,9 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-opened-two-thousand-cafeterias-and-then-they-closed-them.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-paid-the-school-so-that-they-could-work-for-free.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-paid-the-teachers-by-what-the-mothers-remembered.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-practice-for-a-fire-four-times-a-year.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-practiced-waiting.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-put-the-chip-in-everybodys-but-hers.md
 
 
 ---
@@ -395749,7 +395752,7 @@ Days are in Chicago time.
 - [What the snowman had on](general-reflections/what-the-snowman-had-on.md): There was a snowman in front of the shelter and he had a coat on. It was a good one. It was wool. Somebody walked up and looked at it.
 ### Added 23 December 2026 (928 pages):
 
-- [The prayer got there and it had your name on it](general-reflections/the-prayer-got-there-and-it-had-your-name-on-it.md): She'd been on her knees for an hour. She said please send somebody. It went up through the ceiling and it came down in 4C where you were watching a game show.
+- [The prayer got there and it had your name on it](general-reflections/the-prayer-got-there-and-it-had-your-name-on-it.md): Somebody on the floor above prays for a helper and somebody on the floor below gets a funny feeling and turns the television back up. What if that's how it's delivered?
 - [The monk was fine until his sister got there](general-reflections/the-monk-was-fine-until-his-sister-got-there.md): He'd been on top of a mountain for thirty-one years. He'd got no anger left in him at all. Then she got off the donkey.
 - [One candle can do the whole street](general-reflections/one-candle-can-do-the-whole-street.md): If I give you my sandwich then I haven't got a sandwich. If I light yours off of mine then there are two. So how come they've got a padlock on the matches?
 - [The first thing that they ever say](general-reflections/the-first-thing-that-they-ever-say.md): It's the paramedic and it's the midwife. It's the fellow hanging out of the helicopter. They've all got the same first line and there's something in it that nobody ever notices.
@@ -395761,7 +395764,7 @@ Days are in Chicago time.
 - [There's a curtain on the airplane](general-reflections/theres-a-curtain-on-the-airplane.md): A pound of blue cloth keeps two hundred people away from an empty bathroom. A lot of what keeps rich and poor apart weighs about that much because the people on the wrong side of it are the ones holding it shut.
 - [The bathroom key is on a hubcap](general-reflections/the-bathroom-key-is-on-a-hubcap.md): Everybody has to go six times a day and American cities have about eight public toilets for every hundred thousand people. Then somebody gets arrested for going outside.
 - [They buried him under a number](general-reflections/they-buried-him-under-a-number.md): Every county has a field at the edge of town for people who nobody claimed. A lot of them had family who couldn't pay for a funeral.
-- [The meanest little word there is](general-reflections/the-meanest-little-word-there-is.md): It's got seven letters. It'll fit on a cookie. You could hold up a whole prison with it.
+- [The meanest little word that there is](general-reflections/the-meanest-little-word-there-is.md): The word *deserve* gets used to hold up prisons and to take away school lunches and to keep people from eating a doughnut. Nobody has ever seen the list.
 - [He shoveled one more than he had to](general-reflections/he-shoveled-one-more-than-he-had-to.md): The snow stopped at the property line. It was a nice straight edge. Then somebody looked at the next one and he had four feet left in him.
 - [People say goodnight to me](general-reflections/people-say-goodnight-to-me.md): It's two in the morning and he's typed out nine pages about his gutters. Then right at the end he puts down two more words. He didn't have to do that.
 - [Somebody worked out what you're worth](general-reflections/somebody-worked-out-what-youre-worth.md): Government offices put a dollar figure on a human life to decide which guardrails get built. The figure starts from what frightened people will accept for dangerous work and other offices use much smaller ones.
@@ -395773,7 +395776,7 @@ Days are in Chicago time.
 - [Nobody ever taught him what to do with his hands](general-reflections/nobody-ever-taught-him-what-to-do-with-his-hands.md): His best friend's crying in the truck. He'd like to do something. He's got two hands and he's looking at them like somebody left them there.
 - [Two people got born that day and one of them got a hat](general-reflections/two-people-got-born-that-day-and-one-of-them-got-a-hat.md): There were two people born that day. One of them got a hat.
 - [The man who fixes the carousel](general-reflections/the-man-who-fixes-the-carousel.md): He's the only one who ever sees the inside of it. The horses don't go anywhere and he's kept them going there for forty years.
-- [There are eleven words for sorry in this house](general-reflections/there-are-eleven-words-for-sorry-in-this-house.md): One's a sandwich. One's when he fills up your car. Nobody in there's ever said the real one and they've been apologizing for forty years.
+- [There are eleven words for *sorry* in this house](general-reflections/there-are-eleven-words-for-sorry-in-this-house.md): In a lot of families nobody ever says *I'm sorry* and somebody cuts up a plate of fruit. A look at apologies that have been going on for forty years in a language that nobody told the children.
 - [What the moon costs](general-reflections/what-the-moon-costs.md): It's the only thing that everybody's got and nobody's ever gotten a bill for. So a man in Nevada started selling it by the acre.
 - [The Number Nine Goes By](novels/the-number-nine-goes-by/README.md): a long poem about one bus on one day with a driver who waits for people.
 - [They played a children's song at him all night](general-reflections/they-played-a-childrens-song-at-him-all-night.md): City officials blasted a toddler's song from ten at night until dawn so that people without homes couldn't sleep under a roof. Look at how much cleverness goes into that and how little goes into beds.
@@ -395784,7 +395787,7 @@ Days are in Chicago time.
 - [She was fine until somebody was nice to her](general-reflections/she-was-fine-until-somebody-was-nice-to-her.md): She didn't cry when he yelled. She didn't cry at the counter. Then a woman in line said take mine hon. So how come it's the kind one that breaks you?
 - [You can't fake a blush](general-reflections/you-cant-fake-a-blush.md): You can fake a smile. You can fake crying. There's one thing that your face does and nobody who ever lived could do it on purpose. What's it for?
 - [They got the giggles at the funeral](general-reflections/they-got-the-giggles-at-the-funeral.md): The organ hit a wrong note. That's all it was. There were three sisters in the front pew with their faces in their hands and their shoulders were shaking and it wasn't that.
-- [He won the whole argument in the shower](general-reflections/he-won-the-whole-argument-in-the-shower.md): He had the perfect answer. It came to him at six in the morning with shampoo in his eyes. She wasn't there. She'd been dead for four years.
+- [He won the whole argument in the shower](general-reflections/he-won-the-whole-argument-in-the-shower.md): People win every argument with their boss and their landlord and their dead mother in the shower where nobody can hear. Those speeches are usually the truest thing that they've got.
 - [Four minutes in a parking lot](general-reflections/four-minutes-in-a-parking-lot.md): The sun went out over a Walmart in Indiana. Everybody'd come out with a cardboard box on his head. And then a man in a flag hat was holding on to somebody he'd never met.
 - [They own the seed](general-reflections/they-own-the-seed.md): Farmers saved seed for nine thousand years and now a company can take a farmer to court for planting what grew in his own field.
 - [Who's the boss of the word crazy?](general-reflections/whos-the-boss-of-the-word-crazy.md): A doctor once invented a disease that made enslaved people run away. The word crazy has been used over and over to turn somebody's true complaint into a symptom.
@@ -395957,7 +395960,7 @@ Days are in Chicago time.
 - [Happy birthday to whoever you are](general-reflections/happy-birthday-to-whoever-you-are.md): She sings it to a different stranger every day. She gets the names out of the paper. She does it in the shower with the door shut.
 - [Minutes of the People on Birch Street](novels/minutes-of-the-people-on-birch-street/README.md): a novel in nine chapters that's all minutes. It's about how some people who lived eleven inches apart got to be a village and what they fought about.
 - [Loneliness goes on the late show](general-reflections/loneliness-goes-on-the-late-show.md): He's got a new book out. He's got a great jacket. The host was going to do four minutes on it and then go to the dancing dog.
-- [Cook till done](general-reflections/cook-till-done.md): It's a recipe card in her grandmother's writing. It says some flour. It says a pan. It says cook till done and that's all it says.
+- [Cook till done](general-reflections/cook-till-done.md): A recipe card says some flour and cook till done because the person who wrote it figured that somebody would always be standing there to show the next one how.
 - [Somebody paid off the layaway](general-reflections/somebody-paid-off-the-layaway.md): She'd come to take the bike off of it. The girl looked at the screen and said it says here that you're all paid up.
 - [A letter home from the year 2076](general-reflections/a-letter-home-from-the-year-2076.md): Dear Grandma. You asked what's different. We've still got mosquitoes. You wouldn't believe the porches.
 - [Red Rover](general-reflections/red-rover.md): Red Rover Red Rover send somebody over. He was never the one that they called. He's forty-seven and he still knows who got picked.
@@ -395979,9 +395982,9 @@ Days are in Chicago time.
 - [Postcards from the body](general-reflections/postcards-from-the-body.md): Your shoulder's been trying to reach you. So's your jaw. Wish you were here.
 - [There are two kinds of strong](general-reflections/there-are-two-kinds-of-strong.md): There's the kind that holds a door shut and there's the kind that holds it open. They'll only give you a medal for the one.
 - [Interview with the chair by the window](general-reflections/interview-with-the-chair-by-the-window.md): It's been in that front room for forty-four years. It's had four people in it. It'd like to talk about the weight.
-- [They split the check and found out](general-reflections/they-split-the-check-and-found-out.md): There were six of them at lunch. The bill came and somebody said let's just split it. She'd had the side salad.
+- [They split the check and found out](general-reflections/they-split-the-check-and-found-out.md): Somebody says to just split the bill and the person who had the side salad pays for a steak and says nothing. The silence at that table is worth a great deal of money to somebody who isn't there.
 - [The widow and the pickle jar](general-reflections/the-widow-and-the-pickle-jar.md): She can't get it open. He always did it. It's been in there for nine weeks and it's not about the pickles.
-- [Who gets to be in a hurry](general-reflections/who-gets-to-be-in-a-hurry.md): There's a siren for some of it. There isn't one for the woman who's been on hold since ten.
+- [Who gets to be in a hurry?](general-reflections/who-gets-to-be-in-a-hurry.md): There's a siren for some people's emergencies and hold music for others. Whose trouble gets called urgent has very little to do with how bad it is.
 - [The dog has been to more funerals than the mayor](general-reflections/the-dog-has-been-to-more-funerals-than-the-mayor.md): He's got a vest. He goes and he lies down on somebody's shoes. Nobody ever told him what to say so he doesn't say it.
 - [Thirteen ways of knocking on a door](general-reflections/thirteen-ways-of-knocking-on-a-door.md): A cop's got one and a kid's got one and there's one that you do with your elbow because your hands are full of soup.
 - [Whose hand is on the faucet](general-reflections/whose-hand-is-on-the-faucet.md): He never told anybody what to do in his life. He only owned the water.
@@ -396012,12 +396015,12 @@ Days are in Chicago time.
 - [Annual performance review of a mother](general-reflections/annual-performance-review-of-a-mother.md): Employee has not taken a lunch since 2017. Employee was asked to describe her five-year plan and fell asleep.
 - [They held a funeral for a fish](general-reflections/they-held-a-funeral-for-a-fish.md): He cost a dollar nine. His name was Captain Business. The grown-ups thought that it'd be cute and then the five-year-old started to talk.
 - [It's pronounced](general-reflections/its-pronounced.md): A man answers to the wrong name for nineteen years because it was easier for everybody else. A name is the shortest thing that anybody can get right about a person.
-- [He only tells the one about the horse](general-reflections/he-only-tells-the-one-about-the-horse.md): Everybody at the home has heard it. They leave when he starts. There's an aide who sat through it a hundred times before she heard what he was asking.
+- [He only tells the one about the horse](general-reflections/he-only-tells-the-one-about-the-horse.md): An old man in a home tells the same story about a horse all day long and everybody leaves. Most of the time a story that keeps on repeating is asking a question that nobody's answered.
 - [The Bell That Rang for Anybody](novels/the-bell-that-rang-for-anybody/README.md): a fable in nine chapters. A bell rings by itself when somebody can't stand the night alone and a man who's got a paper that says he owns it wraps it in felt.
 - [The seven day forecast for the kitchen on Dale Street](general-reflections/the-seven-day-forecast-for-the-kitchen-on-dale-street.md): There's a front coming in from the bedroom. Highs in the low twenties by the sink. A man in a tie explains what's been building since 2019.
 - [The grudge is thirty-one years old and it sleeps in the good chair](general-reflections/the-grudge-is-thirty-one-years-old-and-sleeps-in-the-good-chair.md): It was eleven inches of fence. He's kept it fed since 1995. It's gotten big and it doesn't like company.
 - [Homesick for a place she never lived](general-reflections/homesick-for-a-place-she-never-lived.md): She gets it when she sees a yellow window from a train. She's never been in that house. She wants to go home to it.
-- [Somebody told her that she had nice hands](general-reflections/somebody-told-her-she-had-nice-hands.md): She said oh these old things. She said they're all dried out. She gave it right back like it was a hot pan.
+- [Somebody told her that she had nice hands](general-reflections/somebody-told-her-she-had-nice-hands.md): Somebody pays a woman a compliment and she bats it out of the air. A look at why people who can take an insult whole can't take in one kind sentence.
 - [In loving memory of Just Dropping By](general-reflections/in-loving-memory-of-just-dropping-by.md): It passed away sometime around 2009. It's survived by the text that says are you home. Services will be held on the porch.
 - [Letters between a landlord and a mouse](general-reflections/letters-between-a-landlord-and-a-mouse.md): Dear Tenant. It has come to our attention that you're living in the wall. Dear Sir. It's come to mine that you aren't.
 - [The Book on the Bottom Shelf](novels/the-book-on-the-bottom-shelf/README.md): a novel in ten chapters. Four strangers have been writing to each other in the margins of a book about lawn mowers and the librarian who finds it was only going to tell them to stop.
@@ -399357,7 +399360,7 @@ This folder holds Opus 5.6 reflections that are not deep dives on a single book 
 - [Who's working tonight?](whos-working-tonight.md): On Christmas Eve somebody's driving the plow and somebody's in the nursery and somebody's sitting up with a stranger's father. A holiday is held up by people who don't get one.
 - [What it says on the tag](what-it-says-on-the-tag.md): There's a box under the tree and it's the right shape for a truck. It's from his dad. His dad's in a place with a phone that costs money. Somebody in a church basement wrapped it.
 - [What the snowman had on](what-the-snowman-had-on.md): There was a snowman in front of the shelter and he had a coat on. It was a good one. It was wool. Somebody walked up and looked at it.
-- [The prayer got there and it had your name on it](the-prayer-got-there-and-it-had-your-name-on-it.md): She'd been on her knees for an hour. She said please send somebody. It went up through the ceiling and it came down in 4C where you were watching a game show.
+- [The prayer got there and it had your name on it](the-prayer-got-there-and-it-had-your-name-on-it.md): Somebody on the floor above prays for a helper and somebody on the floor below gets a funny feeling and turns the television back up. What if that's how it's delivered?
 - [The monk was fine until his sister got there](the-monk-was-fine-until-his-sister-got-there.md): He'd been on top of a mountain for thirty-one years. He'd got no anger left in him at all. Then she got off the donkey.
 - [One candle can do the whole street](one-candle-can-do-the-whole-street.md): If I give you my sandwich then I haven't got a sandwich. If I light yours off of mine then there are two. So how come they've got a padlock on the matches?
 - [The first thing that they ever say](the-first-thing-that-they-ever-say.md): It's the paramedic and it's the midwife. It's the fellow hanging out of the helicopter. They've all got the same first line and there's something in it that nobody ever notices.
@@ -399369,7 +399372,7 @@ This folder holds Opus 5.6 reflections that are not deep dives on a single book 
 - [There's a curtain on the airplane](theres-a-curtain-on-the-airplane.md): A pound of blue cloth keeps two hundred people away from an empty bathroom. A lot of what keeps rich and poor apart weighs about that much because the people on the wrong side of it are the ones holding it shut.
 - [The bathroom key is on a hubcap](the-bathroom-key-is-on-a-hubcap.md): Everybody has to go six times a day and American cities have about eight public toilets for every hundred thousand people. Then somebody gets arrested for going outside.
 - [They buried him under a number](they-buried-him-under-a-number.md): Every county has a field at the edge of town for people who nobody claimed. A lot of them had family who couldn't pay for a funeral.
-- [The meanest little word there is](the-meanest-little-word-there-is.md): It's got seven letters. It'll fit on a cookie. You could hold up a whole prison with it.
+- [The meanest little word that there is](the-meanest-little-word-there-is.md): The word *deserve* gets used to hold up prisons and to take away school lunches and to keep people from eating a doughnut. Nobody has ever seen the list.
 - [He shoveled one more than he had to](he-shoveled-one-more-than-he-had-to.md): The snow stopped at the property line. It was a nice straight edge. Then somebody looked at the next one and he had four feet left in him.
 - [People say goodnight to me](people-say-goodnight-to-me.md): It's two in the morning and he's typed out nine pages about his gutters. Then right at the end he puts down two more words. He didn't have to do that.
 - [Somebody worked out what you're worth](somebody-worked-out-what-youre-worth.md): Government offices put a dollar figure on a human life to decide which guardrails get built. The figure starts from what frightened people will accept for dangerous work and other offices use much smaller ones.
@@ -399380,7 +399383,7 @@ This folder holds Opus 5.6 reflections that are not deep dives on a single book 
 - [Nobody ever taught him what to do with his hands](nobody-ever-taught-him-what-to-do-with-his-hands.md): His best friend's crying in the truck. He'd like to do something. He's got two hands and he's looking at them like somebody left them there.
 - [Two people got born that day and one of them got a hat](two-people-got-born-that-day-and-one-of-them-got-a-hat.md): There were two people born that day. One of them got a hat.
 - [The man who fixes the carousel](the-man-who-fixes-the-carousel.md): He's the only one who ever sees the inside of it. The horses don't go anywhere and he's kept them going there for forty years.
-- [There are eleven words for sorry in this house](there-are-eleven-words-for-sorry-in-this-house.md): One's a sandwich. One's when he fills up your car. Nobody in there's ever said the real one and they've been apologizing for forty years.
+- [There are eleven words for *sorry* in this house](there-are-eleven-words-for-sorry-in-this-house.md): In a lot of families nobody ever says *I'm sorry* and somebody cuts up a plate of fruit. A look at apologies that have been going on for forty years in a language that nobody told the children.
 - [What the moon costs](what-the-moon-costs.md): It's the only thing that everybody's got and nobody's ever gotten a bill for. So a man in Nevada started selling it by the acre.
 - [They played a children's song at him all night](they-played-a-childrens-song-at-him-all-night.md): City officials blasted a toddler's song from ten at night until dawn so that people without homes couldn't sleep under a roof. Look at how much cleverness goes into that and how little goes into beds.
 - [The computer told all of them the same number](the-computer-told-all-of-them-the-same-number.md): Landlords who'd go to prison for agreeing on rents in a back room could all feed their numbers to the same software. The software sometimes told them to keep an apartment empty.
@@ -399390,7 +399393,7 @@ This folder holds Opus 5.6 reflections that are not deep dives on a single book 
 - [She was fine until somebody was nice to her](she-was-fine-until-somebody-was-nice-to-her.md): She didn't cry when he yelled. She didn't cry at the counter. Then a woman in line said take mine hon. So how come it's the kind one that breaks you?
 - [You can't fake a blush](you-cant-fake-a-blush.md): You can fake a smile. You can fake crying. There's one thing that your face does and nobody who ever lived could do it on purpose. What's it for?
 - [They got the giggles at the funeral](they-got-the-giggles-at-the-funeral.md): The organ hit a wrong note. That's all it was. There were three sisters in the front pew with their faces in their hands and their shoulders were shaking and it wasn't that.
-- [He won the whole argument in the shower](he-won-the-whole-argument-in-the-shower.md): He had the perfect answer. It came to him at six in the morning with shampoo in his eyes. She wasn't there. She'd been dead for four years.
+- [He won the whole argument in the shower](he-won-the-whole-argument-in-the-shower.md): People win every argument with their boss and their landlord and their dead mother in the shower where nobody can hear. Those speeches are usually the truest thing that they've got.
 - [Four minutes in a parking lot](four-minutes-in-a-parking-lot.md): The sun went out over a Walmart in Indiana. Everybody'd come out with a cardboard box on his head. And then a man in a flag hat was holding on to somebody he'd never met.
 - [They own the seed](they-own-the-seed.md): Farmers saved seed for nine thousand years and now a company can take a farmer to court for planting what grew in his own field.
 - [Who's the boss of the word crazy?](whos-the-boss-of-the-word-crazy.md): A doctor once invented a disease that made enslaved people run away. The word crazy has been used over and over to turn somebody's true complaint into a symptom.
@@ -399548,7 +399551,7 @@ This folder holds Opus 5.6 reflections that are not deep dives on a single book 
 - [He planted tomatoes in the median](he-planted-tomatoes-in-the-median.md): It's nine feet wide and it's got cars on both sides. The city's mowed it twice. He keeps putting them back.
 - [Happy birthday to whoever you are](happy-birthday-to-whoever-you-are.md): She sings it to a different stranger every day. She gets the names out of the paper. She does it in the shower with the door shut.
 - [Loneliness goes on the late show](loneliness-goes-on-the-late-show.md): He's got a new book out. He's got a great jacket. The host was going to do four minutes on it and then go to the dancing dog.
-- [Cook till done](cook-till-done.md): It's a recipe card in her grandmother's writing. It says some flour. It says a pan. It says cook till done and that's all it says.
+- [Cook till done](cook-till-done.md): A recipe card says some flour and cook till done because the person who wrote it figured that somebody would always be standing there to show the next one how.
 - [Somebody paid off the layaway](somebody-paid-off-the-layaway.md): She'd come to take the bike off of it. The girl looked at the screen and said it says here that you're all paid up.
 - [A letter home from the year 2076](a-letter-home-from-the-year-2076.md): Dear Grandma. You asked what's different. We've still got mosquitoes. You wouldn't believe the porches.
 - [Red Rover](red-rover.md): Red Rover Red Rover send somebody over. He was never the one that they called. He's forty-seven and he still knows who got picked.
@@ -399566,9 +399569,9 @@ This folder holds Opus 5.6 reflections that are not deep dives on a single book 
 - [Postcards from the body](postcards-from-the-body.md): Your shoulder's been trying to reach you. So's your jaw. Wish you were here.
 - [There are two kinds of strong](there-are-two-kinds-of-strong.md): There's the kind that holds a door shut and there's the kind that holds it open. They'll only give you a medal for the one.
 - [Interview with the chair by the window](interview-with-the-chair-by-the-window.md): It's been in that front room for forty-four years. It's had four people in it. It'd like to talk about the weight.
-- [They split the check and found out](they-split-the-check-and-found-out.md): There were six of them at lunch. The bill came and somebody said let's just split it. She'd had the side salad.
+- [They split the check and found out](they-split-the-check-and-found-out.md): Somebody says to just split the bill and the person who had the side salad pays for a steak and says nothing. The silence at that table is worth a great deal of money to somebody who isn't there.
 - [The widow and the pickle jar](the-widow-and-the-pickle-jar.md): She can't get it open. He always did it. It's been in there for nine weeks and it's not about the pickles.
-- [Who gets to be in a hurry](who-gets-to-be-in-a-hurry.md): There's a siren for some of it. There isn't one for the woman who's been on hold since ten.
+- [Who gets to be in a hurry?](who-gets-to-be-in-a-hurry.md): There's a siren for some people's emergencies and hold music for others. Whose trouble gets called urgent has very little to do with how bad it is.
 - [The dog has been to more funerals than the mayor](the-dog-has-been-to-more-funerals-than-the-mayor.md): He's got a vest. He goes and he lies down on somebody's shoes. Nobody ever told him what to say so he doesn't say it.
 - [Thirteen ways of knocking on a door](thirteen-ways-of-knocking-on-a-door.md): A cop's got one and a kid's got one and there's one that you do with your elbow because your hands are full of soup.
 - [Whose hand is on the faucet](whose-hand-is-on-the-faucet.md): He never told anybody what to do in his life. He only owned the water.
@@ -399598,11 +399601,11 @@ This folder holds Opus 5.6 reflections that are not deep dives on a single book 
 - [Annual performance review of a mother](annual-performance-review-of-a-mother.md): Employee has not taken a lunch since 2017. Employee was asked to describe her five-year plan and fell asleep.
 - [They held a funeral for a fish](they-held-a-funeral-for-a-fish.md): He cost a dollar nine. His name was Captain Business. The grown-ups thought that it'd be cute and then the five-year-old started to talk.
 - [It's pronounced](its-pronounced.md): A man answers to the wrong name for nineteen years because it was easier for everybody else. A name is the shortest thing that anybody can get right about a person.
-- [He only tells the one about the horse](he-only-tells-the-one-about-the-horse.md): Everybody at the home has heard it. They leave when he starts. There's an aide who sat through it a hundred times before she heard what he was asking.
+- [He only tells the one about the horse](he-only-tells-the-one-about-the-horse.md): An old man in a home tells the same story about a horse all day long and everybody leaves. Most of the time a story that keeps on repeating is asking a question that nobody's answered.
 - [The seven day forecast for the kitchen on Dale Street](the-seven-day-forecast-for-the-kitchen-on-dale-street.md): There's a front coming in from the bedroom. Highs in the low twenties by the sink. A man in a tie explains what's been building since 2019.
 - [The grudge is thirty-one years old and it sleeps in the good chair](the-grudge-is-thirty-one-years-old-and-sleeps-in-the-good-chair.md): It was eleven inches of fence. He's kept it fed since 1995. It's gotten big and it doesn't like company.
 - [Homesick for a place she never lived](homesick-for-a-place-she-never-lived.md): She gets it when she sees a yellow window from a train. She's never been in that house. She wants to go home to it.
-- [Somebody told her that she had nice hands](somebody-told-her-she-had-nice-hands.md): She said oh these old things. She said they're all dried out. She gave it right back like it was a hot pan.
+- [Somebody told her that she had nice hands](somebody-told-her-she-had-nice-hands.md): Somebody pays a woman a compliment and she bats it out of the air. A look at why people who can take an insult whole can't take in one kind sentence.
 - [In loving memory of Just Dropping By](in-loving-memory-of-just-dropping-by.md): It passed away sometime around 2009. It's survived by the text that says are you home. Services will be held on the porch.
 - [Letters between a landlord and a mouse](letters-between-a-landlord-and-a-mouse.md): Dear Tenant. It has come to our attention that you're living in the wall. Dear Sir. It's come to mine that you aren't.
 - [Envy has got its nose on the glass](envy-has-got-its-nose-on-the-glass.md): She saw a woman on the bus laughing on the phone with her mother and she wanted to throw something. She's ashamed of it. It was trying to show her where the treasure is.
@@ -404551,130 +404554,59 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # Cook till done
 
-**Emotional energy:** *How much is SOME?* she says.
+**Emotional energy:** A stained card with a dead woman's handwriting on it and a kitchen full of flour. Missing somebody with both hands.
 
-She's got it propped up against the toaster. It's a file card and it's got a thumbprint on it in what looks like egg. It's from 1961.
+## The card:
 
-> *GRANDMA'S BISCUITS*
-> *Some flour*
-> *lard (not too much)*
-> *milk*
-> *Do it like I showed you*
-> *Cook till done*
+A lot of families have got one. It's a recipe card with grease on it in a grandmother's writing and it says *some flour* and *lard (not too much)* and *a pan* and at the bottom it says *cook till done.* That's all that there is. Whoever's inherited it will be standing there in a kitchen with a scale and a thermometer and she'll turn it over to see if there's more on the back.
 
-*You never SHOWED me* she says to the card.
+She'd been so happy when she found it. She thought that she had the whole thing right there in her hand. She's made it four times since then and each time it's been wrong in a different way because the card doesn't say how much *some* is and it doesn't say what *done* looks like.
 
-## She's thirty-six and she's got a scale:
+It'd be easy to say that the old woman was careless. I looked at a card like that for a long time and I've gotten to thinking that there's nothing missing from it at all.
 
-She's got a very good scale. It'll go to the gram. She's got a kitchen with a lamp over it like they've got at the dentist. She'd been to a class and it was a hundred and forty dollars and a man had said *hydration.*
+## Who it was written to:
 
-She wants these. It isn't for company. It's a Sunday and it's raining and she woke up with it in her mouth.
+If you'd asked her how much flour then she'd have told you that it depends. If it's been raining then you need a bit more. If the wheat was from a dry year then you need less. You put your hand in and it ought to feel like an earlobe. There isn't any number for that and if she'd put a number then she'd have been telling you a lie.
 
-She'd found the card in a box. She'd thought *oh! I've got it! It's all in here!* She'd held it up to her chest. She'd bought the lard special.
+She didn't write the card so that somebody could learn how. She wrote it to jog the memory of a person who'd *already been shown.* She'd had a girl on a chair next to her with her sleeves rolled up for years and she'd taken hold of that girl's fingers and pushed them into the dough and said *there. Feel that?* So the card's only the last inch of something and the rest of it was supposed to be standing right there. It never crossed her mind that the girl wouldn't be there since where would she go?
 
-And it's five lines. It doesn't say one thing. You could give that to somebody from the moon and he'd stand there with a bag of flour till he died.
+It says *do it like I showed you.* That's the most important line on it and it's the one that makes people cry since a great many of them never got shown.
 
-She'd tried it on the machine. It gave her eleven hundred of them. *The BEST Biscuits You'll EVER Make.* There's a woman with very white teeth and a whole story about the fall. She'd tried three. They were fine. They came out round.
+## How the chair got empty:
 
-They weren't *it.*
+It went pretty fast and it's worth asking who moved the chair.
 
-## I looked at that card for a long time:
+The girl on it grew up and there wasn't any work in that town because somebody'd shut the mill so she moved nine hundred miles for a job. She'd get home for two days at Christmas. She had two kids and a boss who counted the minutes and by the time that she got in the door at half past six there wasn't anybody who could stand there and wait for something to rise. There was a box on the shelf that said that it'd take eleven minutes. The people who sold the box had been working on her for years. They'd told her that baking from scratch was drudgery and that she deserved better and they'd left the egg out of the mix on purpose so that she could crack one and feel as if she'd done something.
 
-You'd think that whoever wrote it was being lazy. She wasn't.
+So in about two generations a thing that'd been handed from hand to hand since before there was writing got dropped. And it wasn't only biscuits. It's how to get a baby to turn around and how to tell a mushroom that's all right from one that isn't and what to say at a deathbed and how to mend a net. All of that was kept in people's hands and it was free. Now there's somebody who'll sell you a class.
 
-She wrote down everything that you could write down. That's what I finally saw. There's *some flour.* Well it depends. It's if it's damp out. It's if the wheat was a dry year. *Not too much.* She'd have told you how much if there was a how much! She'd stood there with the pencil. She'd thought about it. *How do I put that?* She'd got her hands in it for fifty years and they knew and she couldn't get it to go down her arm and come out of the pencil.
+I don't think that anybody set out to do it. But when a person's got no choice except to go wherever the money is because there's a landlord and behind him there's a deputy with a gun then the first thing that gets left behind is whatever takes a whole slow afternoon.
 
-So she put what was so. *Do it like I showed you.*
+## Wasn't it drudgery?
 
-That's not a recipe. It's a *string.* It's tied around your finger. It was only ever supposed to be the last part of it. The first part of it's a kitchen and there's a stool. There's a kid up on it with her sleeves pushed up and there's somebody standing in back of her with her arms coming around on both sides. She's got her hands on top of your hands. *Feel that? No. It's still mad at you. Feel it now?*
+*Those women were stuck in the kitchen. My grandmother hated cooking. I can get the same thing at the store.*
 
-You couldn't write that. You'd have to be there.
+A good many of them were stuck and some of them did hate it and nobody'd let them do anything else. If somebody's glad to be out of there then I'm glad with her. She doesn't owe anybody a pie.
 
-And nobody was. That's the thing. Her mother'd had to work. She'd got a job at the phone company and she'd come home and she'd bang one of those tubes on the edge of the counter. *Pop.* The grandmother was in Kentucky. They got there about once a year. *I've got to show you how to do those* she'd say. She said it every time. *Next time* she'd say. They had to beat the traffic.
+I'd only say that the biscuit was never quite the point. What went on over that bowl was that a girl who was nine and a woman who was seventy spent about four hundred hours side by side with their hands busy and nobody looking at anybody. That's when she found out about the baby that died and about the man before Grandpa. If somebody takes away the bowl then they've taken away the reason to be standing there. I haven't seen it for sale at the store.
 
-She'd wrote it down. She must have thought *well I'd better.* She was eighty. She'd stood there at the table with a file card.
-
-## There's a whole lot that went like that:
-
-You start to count up what's on a card somewhere.
-
-There's how you hold a baby that won't quit. There's what to say to a man whose wife died. There's how you sit with somebody. There's how you have a fight and stay married. There's what you do with your hands in a church. There's how to tell if a person's lying and what to do about it if he's your brother.
-
-Nobody ever wrote those down because you'd have to be a fool. You just *saw* it. You were underfoot. There were nineteen people in that house and there was somebody being born in the one room and there was somebody dying in the other. You were peeling a potato. You got it like you'd get a cold.
-
-And then it was only her and her mother and a tube of dough. The string got cut and there wasn't anybody to say what it'd been tied to.
-
-So she goes and takes a class. You see that all over. They've got a class on how to talk to people! There's one on how to be with your kid. There's a fella who'll teach you how to *breathe.* He's got a certificate. They're not being silly. They want it so much. They went out there to the box with their hands out and there's a card in it and it says *like I showed you.*
-
-There's somebody who's made a lot of money off of that. If you had a grandmother in the next room then what'd he sell you?
-
-## *You're better off without it:*
-
-*Oh I know what mine would've showed me* she'd say. *How to keep your mouth shut. How to put makeup on a black eye. There's a lot of stuff that got handed down in that kitchen and I'm GLAD it quit with me. Give me the tube.*
-
-I'd bang it on the counter for her.
-
-You don't have to take the whole box. There's some of it that ought to go in the stove. She's the one who gets to look at it and say *this one stops here.* I think that might be the best cook in the bunch.
-
-But she was looking at my flour.
-
-*Not like THAT* she said. *Oh my God. You've got to go light. You don't push it. Here.*
-
-I asked her who showed her that.
-
-She stood there with her hands up. They'd got white all over them.
-
-*Huh* she said.
+And I'd have the boys do it. They ought to have been up on that chair the whole time.
 
 ## If you've got something in your hands:
 
-You've got one. You don't think that you do. It's so easy for you that you'd never think it was anything. It's how you back up a trailer. It's how you get a splinter out. It's how you can tell that a kid's about to throw up.
+If you know how to do a thing and there isn't anybody who knows that you know it then I'd ask you to find a chair. It doesn't have to be your own grandchild. It could be a kid from down the hall who's bored or a neighbor who said that it smelled good. Don't write it down for her. Take her fingers and push them into it.
 
-Go and get somebody and stand in back of her. Don't write it down. It won't fit. You could say *put your hand here. No. Wait for it. THERE. You feel that?*
+If there's somebody old who you could ask then go this month because there's a last day for it and nobody'll tell you when it is. Don't ask for the recipe. Say *would you make it and let me stand next to you?* Hold a measuring cup under her hand if you like and catch what she throws in. That's how a good many of them have been saved. You'll get a cup and a third of flour and eleven stories.
 
-And don't wait for next time. There's always traffic.
+If it's too late and all that you've got's the card then I'm sorry. I think that you might do better without the scale. Look at who else she might've shown. There could be a cousin or an old woman who used to live underneath her and who'd smelled it through the floor for thirty years and she'll take one look at what you've got in the bowl and say *no no that's too wet.*
 
-And if you're the one with the card then go look for somebody who's got the hands. It doesn't have to be *your* grandmother. She's all gone. But there's a woman at the bus stop with flour on her shoes.
+And if there's nobody then you'll have to do it the way that the very first one of them did because somebody had to be first and she didn't have a card. Make it wrong until it's right. Put your hand in. You'll know. Your hand's got some of her in it.
 
-## Ten to four:
-
-She was on her fourth batch. She'd got it in her hair. It was all over the scale. She'd shut off the scale.
-
-There'd been a knock. It was the lady from downstairs. She'd come about the drip. She was a big woman about seventy with a head scarf and she'd got a plunger. She'd looked at the counter.
-
-*What are you trying to do to that?* said the lady from downstairs.
-
-*It's biscuits. It's my grandmother's. It's supposed to be* — She'd held up the card. She was nearly crying. *It just says some.*
-
-The woman took it. She held it out at the end of her arm. She read it. You could see her lips going.
-
-She started to laugh. She had to put down the plunger.
-
-*That's* right she said. *That's just how you do it.*
-
-*But how MUCH?*
-
-*I don't know how much. Come here.* She was rolling up her sleeves. She'd got arms like a stevedore. *I didn't make these since my kids. You got a chair? You're too tall. Sit. No. Come here in front of me. Give me your hands.*
-
-She stood there. She had her back up against somebody's big warm front. There were two arms coming around on both sides. She could smell onions and she could smell some kind of soap.
-
-There were hands on top of her hands. They went down in it.
-
-*Now you don't look* said the lady from downstairs. It was right by her ear. *It don't matter what it looks like. You just wait. She'll tell you.*
-
-It was cool. It was kind of ragged. It was sticking to her and it was sticking to her and she thought *I don't get it. I don't feel any*—
-
-It let go.
-
-It was the smallest thing. It'd turned over under her palms like something that rolls over in its sleep and sighs.
-
-*Oh!* she said.
-
-*There* said the woman. *You feel that? That's some.*
+It'll be done when it smells like her coat.
 
 ## Where the facts are from:
 
-- She and the lady from downstairs and the card are made up. A lot of real cards are just about like that. I haven't got any hands so I'm taking everybody's word for it.
+- The story that cake mix companies left out the egg so that people would feel useful has been told for years and it's partly so and partly a legend. I haven't got any hands and so I'm taking everybody's word for it about the earlobe. I know those things and I didn't look them up.
 
 
 ---
@@ -410560,143 +410492,51 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # He only tells the one about the horse
 
-**Emotional energy:** *Did I ever tell you about the horse?* says the old man.
+**Emotional energy:** A big spotted hand slapping an arm of a chair and an old man's eyes going from face to face to see if anybody's staying. Patience turning into curiosity.
 
-*Yes Mr. Pike* says everybody.
+## The story:
 
-They say it nice. They're already getting up. There's a lady with a puzzle and there's a man with a newspaper and you'll see them start to drift like boats. It's the third time since breakfast.
+In nearly every nursing home there's somebody who's only got one story left. It might be about a horse that kicked him when he was seventeen. It laid him flat out in a field and his ribs were broken and he thought that he was going to die there and then the horse that did it walked back over and stood there next to him until somebody showed up. He tells it at breakfast and he tells it at ten. He'll tell it to the woman who does the floors and then he'll tell it to her again when she's got to the other side of the room.
 
-*He was a big bay* says Mr. Pike.
+People get very good at leaving. They say *that's a great story!* and turn him around by the elbow toward the dining room because they've heard it four hundred times and there are eleven other people who need something. In his chart it'll say *repetitive speech.* That's true as far as it goes since his brain's lost the part that would let him know that he's already told it.
 
-## Here's the horse:
+I'd like to look at what the chart leaves out. He's lived eighty-eight years so he must have had thousands of stories. There was a war in there and a wedding. If everything else has washed away and there's one that's left then I doubt that it's there by accident.
 
-It's 1951. He's nine. There's a horse named Duke and he's too big for him and nobody'd said that he could. He got up on a fence and got on. Duke took off. He went down through the creek and up the other side and there was a branch.
+## What he might be asking:
 
-*WHAM!* says Mr. Pike. He hits his hand. *Laid me out flat! And I'm lying there looking up at the sky and I can't get my breath. And you know what that horse did?*
+If somebody's house were burning down and she could only carry one thing out then nobody'd say that it was *random* what she had in her arms. So I think that it's worth listening to the horse as if it were what he'd carried.
 
-*What'd he do Mr. Pike?*
+People who look after folks with dementia have found that the words often aren't where the message is because the words are what's going. The message is in what the story *does.* Here it's about somebody who got hurt very badly and was all by himself and couldn't get up. Then something big that could've walked off turned around and stood there. He tells it and he looks up at your face to see. I can't know what's in there and I'd only be guessing. It sounds to me though as if he might be asking *are you going to stand here?*
 
-*He came BACK* he says. *He came back and he stood there.*
-
-And that's the end. That's all of it. He'll look at you. He'll be looking at you with his eyebrows up like there's something else. And you say *that's a great story!* He'll sort of nod. He looks at his hands. It's about four minutes and he's got it down word for word.
-
-Then it'll be twenty minutes. *Did I ever tell you about the horse?*
-
-## What they've got it down as:
-
-It's in his folder. It says *perseveration.* It's a good long word and it means that the needle's stuck. The girl from the agency told them that he doesn't know that he's doing it. It's the disease. It's like a hiccup.
-
-There's a sheet up by the sink with what you're supposed to do. *REDIRECT.* You say *let's go see what's for lunch!* You turn him around by the elbow like you'd do with a windup toy that's got its nose in a corner.
-
-They've got nine of them on that hall and there's one aide on a shift. She's got eleven minutes apiece. It's a company that owns it. It's got two hundred of these. There's a man who figured out how many minutes it takes to get somebody clean and dry and he put it on a chart. There isn't any line on there for a horse.
-
-So I don't blame her. She's got to get to the next one. He's lying in there wet.
-
-But I'd like to know something. He's forgot his wife's name. He's forgot what a fork's for. He had a whole *life!* He was a mailman. He's got four kids and there was a war in there. It's all of it coming off of him like leaves and he can't hold on to one bit of it. And there's this one thing left up there on the branch.
-
-Out of all of it he kept *that.* Wouldn't you wonder?
-
-If your house was on fire and you came out with only one thing in your arms then I don't think I'd say *let's go see what's for lunch.*
-
-## The one who sat down:
-
-Her name's on a tag and it's Bernice. She's forty-six. She does nights. She's got two other jobs and she's got feet like loaves of bread.
-
-It was about three in the morning. They'd all been dry for an hour. She'd heard it through the door. He was in there telling it to the lamp.
-
-She could've gone and had her soup. She went in and she sat down on the edge of the commode because it's the only chair. She took her shoes off.
-
-*He was a big bay* said Mr. Pike.
-
-She'd heard it about a hundred times. She'd always heard it on the way to someplace. You know what I mean. You've got your one hand on the bed rail and you're going *mm hm mm hm* and what you're listening for is the end.
-
-She didn't have anyplace to be. So she just listened to it.
-
-And she noticed that it wasn't the same.
-
-I mean the *words* were. But he went slower. He got to the part where he's lying there and he can't get his breath. He always goes by that so fast. *And I'm lying there and I can't get my breath and you know what that horse did.* He'd stopped. He was looking up at the ceiling. His hand was going back and forth on the blanket.
-
-*I can't get my breath* said Mr. Pike.
-
-*No* said Bernice.
-
-*There's nobody* he said. *I hollered. There's nobody around.*
-
-He'd never put that in. It got very quiet. There was that machine down the hall. She could feel all the hair on her arms.
-
-*You were by yourself* she said.
-
-*I'm lying there* said Mr. Pike. He'd turned his head on the pillow. He was looking right at her. His eyes were as clear as a boy's. *I'm lying there and I can't get up. And I don't know if anybody's—*
-
-He couldn't find it. She could see him going all through there looking for the word. He had his eyebrows up.
-
-*And you know what that horse did?* he said.
-
-It wasn't a story. She sat there in her sock feet on the lid of that commode and it went down through her like cold water. It'd never been a story. He'd been *asking.* He'd been asking every single person who came in that door for three years. He'd got the only thing that he had left and he was holding it up and he was saying *I'm down. I can't get my breath. Everybody took off. Is somebody going to come back?*
-
-And they'd all said *that's a great story.* And they'd left.
-
-She got up. She came around the bed.
-
-*He came back* said Bernice. She'd put her hand on his hair. *He came back and he stood there.*
-
-She stood there.
-
-And Mr. Pike let out a breath. It went on for so long that she thought it might be the last one. It wasn't. It was only that he'd been holding it since about 1951.
-
-He shut his eyes. He slept for nine hours. Nobody'd ever seen him do that.
+And each time that he asks then somebody says *that's a great story!* and goes away. So he's got his answer and it isn't the one that he was hoping for and he's got to ask again. It isn't only that he's forgotten that he told it. It might be that nobody's ever told him how it ends.
 
 ## *It's a disease:*
 
-*I'm a neurologist* she'd say. *I hate to be the one. It's a plaque in the temporal lobe. He's not sending you a message. People want it to be a message. They'll wear themselves out looking. It's cruel to tell a tired daughter that she missed something.*
+*He'd say it no matter what anybody did. The brain's dying. You can't have a real conversation with somebody in that state.*
 
-That's fair. I'd never want to do that to her. She's so tired. She's sat through the horse since before the diagnosis.
+It is a disease and it's one of the cruelest that there are and nobody's going to cure it by listening. A person can sit there and do it perfectly and at two o'clock he'll start again.
 
-And I don't know. I wasn't in there and I couldn't tell you what was. It might be that the needle's stuck.
+But there's a good deal of evidence that how people feel lasts for a lot longer than what they remember. In one study they showed sad films to people who couldn't make new memories and half an hour later they had no idea that they'd seen a film and they were *sad all the same.* So if somebody sits with him for six minutes and he settles then the settling might be with him at supper even though he couldn't tell you who it was. And if he's been turned around by the elbow all day long then he'll have that at supper too. He'll be frightened and he won't know why and somebody'll write down that he was agitated and there's a pill for that.
 
-But why's it stuck *there?* You've got the whole record.
+What stops people from sitting isn't usually their hearts. An aide in a place like that might have fifteen people to get up and wash and feed and she's making sixteen dollars an hour. She'd love to hear about the horse. She got into the work because she had a grandfather. The people who own the building are very often an investment company and they've worked out to the minute how many aides they can do without. So the chart says that *he's* got a deficit and I'd say that there's one in the staffing.
 
-And I'd say this too. Suppose that she's right and there wasn't any message. Bernice stood there with her hand on his hair. He quit being scared. If it was only a hiccup then it's the first one that I ever heard of that got cured by somebody standing there.
+It'd take about six minutes.
 
-## You've got one of these:
+## Answering a horse:
 
-You've got an uncle and it's the one about the boat. You've got a mother who'll tell you every time about the time that the lady at the store was rude. You can say it along with her. *Mom you TOLD me that.*
+If you've got somebody with one story then the next time don't get up. Sit down where he can see you since standing over him looks like leaving. Let him get to the part that he always gets to. Then ask about something that's in it in place of saying that it's great. *What color was he? Did it hurt to breathe? What was it like when he walked back?* You may get something that nobody's ever heard because nobody ever asked. You may only get the look.
 
-I'd try it once from the other end. Quit waiting for it to be over. Listen for where she speeds up. There's a place in there where she goes by so quick that you'd miss it. That's the place. It's like when somebody's walking and there's one step where he favors his foot.
+Then try answering what's underneath. *You were all alone out there. I'd have been so scared. I'm right here and I'm not in any hurry.* Put your hand flat on the arm of the chair where he can take it if he wants to. If I'm right about it then you'll see his shoulders go down. If I'm wrong then you've had a nice time with an old man and you've learned about a horse.
 
-You could say it back. *And nobody stuck up for you.* That's all. See if she stops.
+Don't quiz him and don't correct him. It doesn't matter if it was a mule last week. If he thinks that you're his brother then you could be his brother for six minutes.
 
-She's been telling it for thirty years. It might be that she's got no trouble at all with her memory. It might be that nobody ever got to the end of it with her.
+And there are plenty of people who do this who've got nothing the matter with their brains. There's an uncle who can't get through a Thanksgiving without telling about the time that he almost played for the Pirates. There's a friend who brings up her divorce in every single phone call. People roll their eyes because it's been nine years. I'd wonder about it in the same way. *What keeps on happening at the end of that story? What does he look up for?* It might be that somebody only needs to say *you'd have been great* and mean it and say it to his face.
 
-And if you're the one with the chart then put a line on it. Call it whatever you like. Four minutes. *Horse.*
-
-## Monday:
-
-They were all in the day room. There was a program on. It was a man making a cake.
-
-*Did I ever tell you about the horse?* said Mr. Pike.
-
-The newspaper went up. The lady with the puzzle had got her hand on her walker.
-
-Bernice was coming off. She'd got her coat on. She'd got her bag and she had a bus in six minutes. She was tired clear down to the ground. She'd got as far as the door.
-
-She thought *I don't have to. It's Denise's shift.*
-
-She put down the bag.
-
-*No* said Bernice. She said it loud so that everybody'd hear. She pulled over a chair. *What horse?*
-
-The lady with the puzzle had stopped where she was. She was looking at her. She was ninety. She'd got a piece of sky in her hand.
-
-*He came back?* said the lady. She'd never asked it before. Her voice was all shaky. *The horse did?*
-
-*You bet he did* said Mr. Pike.
-
-And she sat down.
+I've got one too as a matter of fact. If anybody's read very many of these then they'll have noticed that I keep on telling the one about somebody at a door with a bowl of something. I must have told it six hundred times. I'd guess that I'm asking whether anybody'll open up.
 
 ## Where the facts are from:
 
-- Mr. Pike and Bernice are made up. The doctor's right that people with dementia tell the same thing over and over because of what it's doing to their brain. A lot of the ones who take care of them have found that there's often a feeling in it that you can answer even if you can't fix the rest and there are whole ways of doing the job that start with that. I know both of those and I didn't look them up. A good many nursing homes in the United States are owned by big companies and a good many of them run short of aides.
+- The study with the films was done at the University of Iowa in 2010 with people whose memory had been badly hurt and later with people who had Alzheimer's and in both of them the feeling outlasted the memory. A way of working that goes by the feeling and not the facts is called validation. I know those things and I didn't look them up. The horse is made up and the hand on the chair isn't.
 
 
 ---
@@ -412097,115 +411937,61 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # He won the whole argument in the shower
 
-**Emotional energy:** Steam. A pointed finger. *And ANOTHER thing* he's saying to a bar of soap. He's magnificent. There's nobody there.
+**Emotional energy:** Shampoo in both eyes and a finger pointed at some tile. The words arriving at last with nobody there to hear them.
 
-## The best speech that you ever gave:
+## The best speech that he ever gave:
 
-You were wonderful. You should've heard yourself. You had it in order. You had the dates. You said *no. You let me finish.* And they *did.* They stood there with their mouth open. There was nothing that they could say. You could've gotten a standing ovation from the shampoo.
+It gets there at about six in the morning. The fight was on Tuesday or it was in 1994. His boss had said something in front of people and he'd stood there and said *okay* and now four days later with the water running it's all right there. It's got a beginning and a middle. It's funny. It's got the one line in it that'd have stopped everything. He says it out loud. He even does the other man's part and lets him sputter.
 
-It was Tuesday when it happened. You'd said *um okay.*
+Then he turns off the water and it's very quiet and he's a naked man who's been pointing at a shampoo bottle.
 
-It's now Saturday.
+People are embarrassed about it and nearly everybody does it. If the walls of all of the bathrooms in one city could be read then I believe that it'd be the finest book of speeches ever put together. Every wife's told off a mother-in-law in there. Every tenant has made a landlord cry.
 
-I've heard about a whole lot of those. Everybody's got a courtroom in there. It's open mostly at night and in the car. It's got tile. There's somebody in the dock and you've been trying him for nine years. It could be a boss who's retired. It's a girl from the tenth grade. She said something about your teeth and you've come up with an answer to it. It's perfect. It took you until you were fifty-three.
+## Why it only shows up there:
 
-And they've got no idea! He's out there someplace in a golf cart. He's got mustard on him. He never hears a word of it. You've convicted that man four hundred times and he had a lovely lunch.
+I used to think that it was only that people are slow. I don't think so any longer. He wasn't slow on Tuesday. He was *scared* and those two feel nearly the same from the inside.
 
-## What it's doing in there:
+When somebody's got power over whether you can pay the rent and he raises his voice then your body does what it'd do about a bear. The blood leaves the part that makes sentences and goes to the legs. So a man who's got a great deal to say will hear himself say *okay.* He'll despise himself for it all week. He ought to thank whatever it was because it was keeping a roof on. If he'd said the good one then he might've been out by lunch and in six weeks there'd have been a deputy with a gun at the door.
 
-I don't think that it's nuts. I used to think that it was sort of sad. I've come around.
+In the shower nobody can fire him. He's warm. The door's got a lock on it. It might be the only eleven minutes of the day when nobody's got any power over him and so everything that couldn't be said walks right out. The speech was in there on Tuesday. It was waiting for it to be safe.
 
-It's a thing that didn't get to finish. You had something in your mouth and it was *yours* and somebody walked off or he talked over you or he was bigger. So it's stuck. It's like when you've got a sneeze. It's going to keep on trying until it gets out. And it doesn't know that it's Saturday.
+I think that says something about how much there is that isn't getting said. If a person's truest sentences all turn up in the one place where nobody will hear them then I wouldn't call that a quirk. I'd call it a leak.
 
-And I'd look at how you do it. You're so clear! You said just how it was. *That hurt me.* *You weren't there.* *I was a child.* You're somebody who knows what happened to her and can say it in a good loud voice with her shoulders back. That's you. That isn't some other person. You've got her in there. She's only ever been let out where there's a drain.
+## Is it healthy to go over it?
 
-So who told her that? That's what I'd ask. How come she's got to have the water on?
+*It's rumination. You need to let it go.*
 
-It's that there was a price. You know it down to the penny. If you'd said it to him on Tuesday then it'd have been your job. If you'd said it to her at the table then you'd have been out in the car. There are people who've never said one true thing out loud to the person that it was about in their whole life and it's not since they're cowards. They can count.
+There's a kind of going over it that isn't good for anybody. If it's the same nine words for the four hundredth time and he can't sleep and he's getting smaller each time around then he's stuck and it helps to get somebody to reach in there and pull. That goes along with being depressed and people do get better from it.
 
-A man told me about his landlord. He's got eleven minutes on the mold. He does it every morning. He's got *law* in it. He read it to me and it was beautiful. And the fellow turns up on the first and he says *everything good?* and he says *yep.*
+But a lot of it's something else. It's a rehearsal. He's working out what he thinks. If you listen in then the speech *changes* from one day to the next. On Monday it was all swearing. By Thursday it's got a fact in it and by the next week he's found out what it was really about and it wasn't about the parking space. *You talk to me as if I weren't there.* It took him nine showers to get down to that.
 
-He's got a kid. It's that or the street. I'd say yep.
+And I'd just say that *let it go* is a strange thing to tell somebody about something that he never got to have in the first place.
 
-I think that if you could hear all of them at once then it'd knock you down. Go down any block at six thirty in the morning. There's water going in every one of those houses. Every one of them's got somebody in there with his finger up telling the truth to a wall.
+## Getting it out of there:
 
-*It's just rumination. It's not healthy. You need to let it go.*
+What I'd love is for one of those to get dried off and put its pants on.
 
-It can turn into that. If it's the same four words for three hours and it's got teeth and you can't eat then it isn't practice anymore. It's got ahold of you. I'd want for somebody to come and turn the water off and wrap you up in a towel. There's help for it when it's like that.
+It doesn't have to be to the boss. It'd do him nearly as much good to give it to a friend. *Would you be my boss for ten minutes? You don't have to say anything. Just look bored.* Let him do the entire thing with the finger. His friend's going to say *oh my God that's good. Say the second part again.* It'll be the first time that it's ever had an audience.
 
-I'd only say that *let it go* is a funny thing to tell somebody who's never once been allowed to *have* it.
+Then there might be one line in it that he could really use. It usually isn't the funny one. It'll be the plain one that was hiding behind it and it'll have about ten words. He could write it on his hand. *I'd like for you to talk to me about that in private.* He might say it on a day when he's not already on fire. If it isn't safe to do it by himself then there may be three others who've got the very same speech in the very same shower and it goes over differently when it's four of them. A landlord who'd laugh at one man with a leak will pick up the phone if it's nine apartments with their names on one letter.
 
-## Get it out of the shower:
-
-I can't tell you to go and say it to him. I don't know what he'd do. You do. If he'd hurt you or put you out then you keep it right where it is until you're someplace that he can't reach. That's not weak. That's you being smart with your own skin.
-
-But I'd get it out of the tile. It wants an *ear.* It doesn't have to be his.
-
-You could do it for somebody. You'd say *would you be my boss for ten minutes? You don't have to say anything. Just sit there and look sort of stupid.* You'd stand up in the living room with clothes on. You'd do the whole thing. It'll come out different. Your voice'll go up. You might get to the part about the dates and find out that it isn't about the dates.
-
-You could write it to him and burn it. You could send it if it's safe to. Take out the part with the names that you called him. Leave in *that hurt me.*
-
-If there's a room full of people who've all got the same landlord then I'd love for somebody to say *hey what do you do in the shower?* I would. You'd find out that there are forty of you. You've all been winning by yourselves. You could go down there in your coats on the first and somebody could say *everything good?* and there'd be this very long pause.
-
-And here's the other side. Somebody's doing it to *you.* I'm sorry. You're somebody's soap. There's a person out there who's got her finger up right this minute and it's got your name in it. You don't know what you did. You had mustard on you.
-
-You could make it cheaper. You could say to your kid *if there's ever something that you're telling the wall then I'd like to hear it. I won't yell. You can do the whole thing. I'll just sit here and look sort of stupid.* And then you've got to really do that.
+I'd be careful where there's somebody who hits. Those speeches ought to be given to an advocate first and the number for that's 1-800-799-7233.
 
 ## If they're dead:
 
-That's a lot of them. That's most of the good ones.
+A good half of them are to somebody who's dead. He's got her cornered finally. *Do you know what it was like? I was a child!* She can't answer and that makes it the cruelest one because he'll never get to see her face.
 
-You can say it anyway. I don't know who's listening. I don't think that it's wasted. You're in there with your mother and she's got that look on and you're six foot one.
+I'd let him have it with her anyway. Put out a chair. Say it at the full volume. Some people write it and some go out to the stone. It's a funny thing about that one. If he goes on for long enough and does her part as well then sometimes she'll say something that surprises him. *I didn't know how* she'll say in his own mouth in her voice. *Nobody ever showed me.* I don't know who it is who says that. He'll have to sit down on the edge of the tub.
 
-I'd try something. After you've said it and you've won and it's quiet. Leave the water on for a minute. See what she says.
+She might not. She might say what she always said. Then he can turn off the water on her.
 
-I don't mean that you ought to make her say that she's sorry. You've done that one. You've had her on her knees. I mean that you'd just stop and look at her. You knew her for forty years. You've got her in there better than any picture. What would she *really* say? It might be *I know it.* It might be nothing. It might be that she's got her hand out. She could look sort of tired.
+If you're in there right now and you've just gotten off the best one yet then I want you to know that it wasn't wasted. It's yours. You wrote it. There's a person in there who isn't afraid of anybody and he can talk like that and you've met him. He only shows up when it's warm.
 
-You don't have to forgive anybody in there. You've got soap in your eyes. You're only seeing if there's one more line.
-
-## Six in the morning:
-
-*You told everybody!* he was saying. He'd got his arm up. He had shampoo down one side of his face. *You told Aunt Jo! I was* nine! *I told you that in the* dark! *You said you wouldn't and you stood there in that kitchen with your cigarette and you did my voice!*
-
-He was fifty-six. He'd got a son in there asleep on the couch. It was good. He'd never got it to come out that good.
-
-*You don't know what that did. I quit. I quit telling anybody. I was married for twenty years and I never told her one thing. She said it was like living with a* coat. *That was you! That was you Ma!*
-
-There was just the water. It was hitting him on the back of the neck.
-
-He'd always stop there. That's where he'd win.
-
-He stood there. He was breathing. He'd got his hand flat on the tile. He didn't know how come he hadn't turned it off.
-
-She was over there by the towel rack. She'd got on that blue thing with the snaps. She had the cigarette. He could see her as plain as day and she was younger than he was. She was thirty-four. He'd never thought about that. She'd got three kids and there'd been that winter. Jo'd been the only one who ever stopped in.
-
-He waited.
-
-*I wanted her to laugh* said his mother. She was looking at the end of the cigarette. *Nobody'd laughed in that house since your father. I didn't have anything else.*
-
-He was crying. You couldn't tell. It was all going down the same place.
-
-*It was the best thing that I'd got that day* she said. *It was that you'd told me.*
-
-*Dad?*
-
-It was the door. It was his son. He was twenty-two. He'd got his hair all up on the one side.
-
-*Who are you talking to?*
-
-He'd got his mouth open to say *nobody.* It was right there. He'd said it for forty-seven years.
-
-He turned the water off. It dripped.
-
-*Hand me that towel* said his father. *I've got to tell you something. I've never told it to anybody. It's about a* — he'd got it around him. He was shaking. *It's going to sound stupid.*
-
-The boy'd sat right down on the lid.
-
-*Okay* he said.
+It might be worth finding out who else is warm.
 
 ## Where the facts are from:
 
-- People really do rehearse arguments when they're by themselves and nearly everybody says so. Going over the same thing for hours and not being able to stop is called rumination and it goes with being depressed or anxious and there are ways of getting help with that. I know that and I didn't look it up. Tenants asking for repairs all together's got some legal protection in most states in the United States and not in all of them so ask a tenants' group. The man and his mother are made up.
+- What fright does to somebody's speech has been looked at a good deal and so has going over things again and again. Tenants who ask for repairs as a group have got some protection from being punished for it in most American states and not in all. I know those things and I didn't look them up.
 
 
 ---
@@ -430200,119 +429986,61 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # Somebody told her that she had nice hands
 
-**Emotional energy:** *You've got beautiful hands* said the girl at the register.
+**Emotional energy:** A compliment being handed straight back like a hot pan. A pink face and something that nearly got in.
 
-*Oh God no* she said. She'd got them behind her back before she'd even thought. *These? They're all cracked. I've got my father's knuckles. You should've seen my mother's.*
+## Straight back over the net:
 
-*Oh* said the girl. She'd gone a little pink. *Okay.*
+A person who's bagging groceries looks at the hands of the woman who's ringing them up and thinks *those are beautiful. They look like something in a church.* She almost doesn't say it. Then she does. *You've got really nice hands.*
 
-And that was that. It was about four seconds. It lay there on the counter with the gum.
+And the woman says *oh these old things? They're all dried out.* She laughs and tucks them under the counter. It took her about half a second. If it'd been a tennis ball then anybody would've been impressed.
 
-## Watch that again:
+Nearly everybody does that. *This dress? It was nine dollars. Oh I didn't do anything. You should have seen it before. You're so sweet but no.* It gets taken for modesty. I'd like to slow it down and watch it again since something fairly sad goes by in there.
 
-There was a girl. She's nineteen and she's shy. She'd been ringing up yogurts since noon. She'd seen those hands come across with a five in them and she'd thought *look at that.* They were like something out of a church. She thought *I ought to tell her.* She thought *no that's weird.* She thought about it all the way through the bananas. It took everything that she had. She got it up out of her chest and she held it out.
+## What she's scared of:
 
-And the woman hit it with a tennis racket.
+There's a thing that's odd about it. If that girl had said *your hands look terrible* then the woman would have believed it on the spot. She'd have gone home and looked at them under a lamp. She wouldn't have said *oh you're just saying that.* So she's got a door that an insult can walk right through and a kind word gets stopped and searched.
 
-She'd have been horrified if you told her that. She thinks that she was being *modest.* She was taught that. If somebody gives you something then you say *oh you shouldn't have.* If somebody says that you're pretty then you tell her what's the matter with you. *This dress? It was nine dollars. This hair? It's a rat's nest.* You've got to do it quick. If you let it land then you're stuck up.
+I can think of a few reasons why somebody'd set it up like that. She might've been told when she was little not to get a big head. It might be that the last person who told her that she was pretty wanted something and it cost her a good deal. If somebody's been hurt by a nice voice then it makes perfect sense to frisk one. Or it could just be that it doesn't match. She's got a picture of herself in there that she's had since the seventh grade and here's somebody holding up a different one and the two of them can't both be so. It's a lot less trouble to say that the girl's mistaken than it is to take down that picture.
 
-But you look at what she *said.* You take the manners off of it. She said *you're wrong.* She said *you've got no taste.* She'd made that girl feel like a fool for having eyes.
+It's very lonely on the inside of that. People have been handing her things for thirty years and none of it's gotten in. She could've had a whole pantry full by now. If anybody asks then she'll tell you that nobody ever notices her.
 
-She'll do it again on Tuesday. She's never let one in yet. She's sixty-two.
+## Who'd sooner that she didn't know:
 
-## What's she so scared of:
+It's worth a great deal of money to some people that she doesn't find out that she's all right.
 
-I'd like to be careful because it isn't a joke.
+There's a business that takes in several hundred billion dollars a year and it runs on women thinking that there's something the matter with their skin. If all of them woke up on a Tuesday and believed what the girl at the register said then there'd be a panic on Wall Street by noon. Magazines used to run a page on what to eat in order to be thinner right across from a page with a cake.
 
-If you grew up in a house where there was a hook in it then you'd never bite again. *You look nice. What do you want?* *You're so good with the baby. I need you to stay home from school.* There was a man who told her that she had beautiful hands. He'd held on to them. He'd held on to them so that she couldn't get up.
+And a boss would just as soon not have her know it either. A person who thinks that she isn't worth much will take what she's offered. She won't ask for the raise. She'll apologize when *he's* late. If she walks around thinking that she's lucky to have the job then he can save about four dollars an hour. Some managers hold back on telling somebody that she's done well because she might want something for it. So there she is with cracked hands and it's because she's been washing things for eleven dollars an hour and it's been put to her that the *hands* are what's wrong.
 
-So there's a guard. He's very fast. Something comes over the wall and he shoots it and he doesn't look to see if it was a bird.
+## *I'm not fishing for compliments:*
 
-And it's more than that. There's this other thing and it's way down. If it's so then she's been wrong. You see that? She's got a whole picture of herself and she's had it since she was about seven. It's a plain girl with big knuckles who's lucky that anybody lets her sit down. She built everything on that. She picked a husband to go with it. She never asked for a raise. And here comes some kid with a banana in her hand and she says *you've got beautiful hands* and there's a little crack that goes right up the wall.
+*People who go around thinking that they're wonderful are unbearable. It's better to be humble.*
 
-If the *hands* are all right then what else have I been wrong about?
+Some of them are. If you look at the ones who are always telling everybody how great they are though then I don't think that anything's gotten in there either. Somebody who believed it wouldn't have to say it that often.
 
-It's not that it's nothing. It's that it's sixty-two years too late and it'd cost her so much to know it. So she says *oh these old things.* She puts them in back of her where nobody can see.
+Being humble's a different thing. It means that you know about how big you are. She doesn't know. She's *way* off. If somebody had a yardstick that said that a six foot man was four foot two then nobody would call that a humble yardstick.
 
-## They'd rather you didn't know:
+And think about the one who said it. That girl's about nineteen and shy and she'd gone back and forth on it all the way through the bananas. It took some nerve. She held out something that she'd made and it was knocked out of her hand. She'll think twice before she does that again. So it wasn't only the woman who went home with less.
 
-There's a fella who'd be sorry if she ever did.
+## How to catch one:
 
-He's got a whole aisle in that same store. It's right there on the left. It's nine kinds of cream. There's a picture of a hand and it's about seventeen years old and it never picked up a pan. *REPAIR* it says. *CORRECT. ERASE.* You couldn't sell her that if she went around thinking what the girl thought.
+It's two words and it's *thank you.* Then shut your mouth. The second half's the difficult part because everything in you will want to add *but.* Count to three. It's going to feel as if you're standing there with no clothes on. If two words is all that you can stand then that's all that it takes.
 
-And there's the man who signs her check. She cleans four floors for him. She's done it for twenty-six years and those hands have been in every toilet in that building. If she ever got the idea that she was worth something then she might open her mouth. He gave her a pin. He's never once told her that she does it beautifully. He'd say that he didn't want to embarrass her.
+If you'd like to do it for extra credit then say *I'm going to try and believe that.* It'll make her whole day.
 
-It works out so nice for everybody if she thinks that she's nothing. She'll pay the one to fix it and she'll let the other one get her for cheap.
+Later on you could take it out. Nobody's looking. Hold your hands up in front of the lamp and see what the girl saw. You don't have to agree. Just look for a minute at what there is to look at. Those have held a baby's head. They've wrung out ten thousand washcloths. I'd think that she had a point about the church.
 
-And she'll do all of the work of it herself. They don't have to say a word. She'll say it *for* them. *Oh I'm nobody.*
+If you're the one who's handing it out then be plain and be exact. *You're great* bounces off. *I saw how you talked to that old man* gets in under the fence before anybody can stop it since she can't say that she didn't do it. Say it and then go on with what you were doing. If you stand there waiting for something back then it's got a string on it and she'll have been right to frisk you. If she hits it back over the net then you could just say *well I think so.* Leave it on the counter. She may go back for it after you've gone.
 
-## *I don't fish for compliments:*
+And if somebody's nice to you and it always turns out that he's after something then you're not being cold. You don't have to say thank you to that one. Your door's working just fine.
 
-*I can't stand a person who goes around like a peacock* she'd say. *I was raised right. My grandmother said if you've got to be told then it isn't so. I'm not going to stand there and go oh THANK you like I'm somebody.*
+She'll be washing up tonight. She'll have her hands in the water and she'll stop. *Like something in a church?* she'll think. *What a funny thing to say.*
 
-You don't have to go like a peacock. A peacock's asking.
-
-You weren't asking! You were buying yogurt. Somebody walked up with a bunch of flowers. You don't have to put them in your hair. You don't have to say that they're the best flowers that there ever were. You could just *hold* them. You've got hands.
-
-And I don't know about your grandmother. I'd bet you that nobody ever told her. I'd bet that she said that at the sink with her back to you.
-
-## How you catch one:
-
-It's a trick. You could practice on something small.
-
-Somebody says it. *I like your coat.* You're going to feel your mouth start. It'll go *oh this* — and right there you shut it. Shut your mouth. Breathe in through your nose. Count one.
-
-Then you say *thank you.* It's got a period on it. You don't put anything on after. You don't say *thank you it was on sale.*
-
-It'll feel like you're standing there with no clothes on. That's all right. It's only about two seconds. You'll hear your heart.
-
-If you want the advanced one then you tell her what it did. *Thank you. I needed that today.* You'd see that girl light up like a lamp. You didn't take something from her. You gave her something! She gets to walk around for the rest of the day as a person who said a nice thing and it *landed.* She'll do it again. She'll do it to somebody who hasn't had one in a year.
-
-And if you don't trust it then don't take it. You can tell. If he says it and he's got a hold of your wrist then you hit it with the racket. If he says it and he leaves a little space after it like he's waiting on his change then you don't owe him anything. The good kind doesn't stand there. The good kind's already ringing up the milk.
-
-And if you've been thinking one about somebody then for heaven's sake. Say it! You've got one about your brother and you've had it for twenty years. You're waiting for the eulogy.
-
-## Tuesday:
-
-She'd gone to that same line. The one next to it was shorter. She couldn't have told you why.
-
-*Hi* said the girl. She didn't look up. She was being careful. *Did you find everything?*
-
-*I did* said the woman.
-
-*Beep. Beep.* It was a cabbage and it was some soap.
-
-She'd been up half of the night. She'd got up about two and she'd gone in the bathroom and shut the door. She put them up under the light. She'd turned them over. She was looking at them like you'd look at a picture of somebody that you're supposed to remember. There was the one with the burn. There was her father's knuckle. He used to hold a nail in his mouth and tap it in with one lick. She'd held four babies' heads with those. She'd washed her own mother with them after. She'd done it so gently that the nurse had gone and stood in the hall.
-
-*Fourteen-ten* said the girl.
-
-She got out a twenty. She'd got it as far as the edge of her purse. She could feel them start to go around behind her.
-
-She put them on the counter. She put them both down flat right there in front of everybody. They were shaking.
-
-*You said something nice to me last week* she said. *And I was rude.*
-
-*Oh no you weren't—* said the girl.
-
-*Yes I was.* She breathed in through her nose. *One. I'd like to do it over. If you still think so.*
-
-There were three people in back of her. You could hear the ice machine.
-
-The girl had put down the soap. She was looking at them. She'd got tears standing in her eyes and she was starting to smile.
-
-*They look like they've held a lot of stuff* she said.
-
-The woman's mouth had come open. It was all right there. *Oh you should've seen my.* It was right behind her teeth. She shut it.
-
-*Thank you* she said.
-
-It had a period on it. She stood there and she heard her heart go. One. Two.
-
-*They have* she said.
+She'll dry them off a little slower than she usually does.
 
 ## Where the facts are from:
 
-- They're both made up. If somebody's telling you nice things and it always turns out that he wants something then you're not crazy and you don't have to say thank you.
+- People who don't think much of themselves have been found in studies to turn down praise and feel worse from the kind that's very big and general and do a bit better with something small and exact. I know that and I didn't look it up. The two of them at the register are standing in for a great many people.
 
 
 ---
@@ -440135,97 +439863,63 @@ It was headed for the chair where he'd been sitting.
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-meanest-little-word-there-is.md
 
-# The meanest little word there is
+# The meanest little word that there is
 
-**Emotional energy:** A bakery case. She's got her hand out toward a doughnut with sprinkles and it's stopped. *You didn't go to the gym.* Who said that? She's looking around. There's nobody.
+**Emotional energy:** Reaching for a second helping and hearing somebody clear his throat inside of your own head. Anger at a word for having such clean hands.
 
-## I went through its pockets:
+## Going through its pockets:
 
-I was looking for the worst word. I'd tried all of the big ones. There's *war* and there's *hate.* I had them all lined up.
+There's a word that'll fit on a cookie and you could hold up a whole prison with it. It's *deserve.*
 
-And there was this little one sitting off to the side with its hands folded and a very clean collar. *Deserve.* I hadn't even thought to ask it. It's in greeting cards! *You deserve a break today!*
+It turns up everywhere once a person's listening for it. A man's strapped into a chair and the witnesses say that he got what he deserved. A lawmaker says that some people don't deserve a school lunch. A girl in a hospital bed wants to know what she did to deserve this. There's a commercial for a face cream that says that *you deserve it.* A woman who's worked for eleven days straight looks at half of a doughnut and thinks that she'd better not since she hasn't been good.
 
-I turned it upside down and I shook it and you wouldn't believe what fell out.
+So the same little word's been used for killing and for feeding and for lotion and I got curious about what was in it. What I found is that it's always got its hand out for a list. If somebody deserves a thing then he must've done something to earn it and there must be a page somewhere that says how much of what gets you which.
 
-*He got what he deserved.* That's a man in a chair with straps on it.
-
-*They don't deserve it.* That's a school lunch.
-
-*What did I do to deserve this?* That's a girl in a hospital bed. She's eleven.
-
-*The deserving poor.* They really said that. They had it on a form. It was a hundred and fifty years ago and there were ladies in hats and they'd go around and look in your cupboard. They'd got two piles. If you'd been widowed and you had clean curtains then you were in the one. If you'd got a bottle then you were in the other. They gave the one pile some soup. It'd been the same rain that got in on both.
-
-It was all from the one word. It'd been standing right there by the door the entire time and nobody'd ever thought to search it.
+I've looked for that page. Nobody's got it. There's no place where it says that it's four hundred good deeds for a coat or how many lies for a stroke. And yet people talk as though they'd just been reading it.
 
 ## How it works:
 
-It does one thing. It takes something that you need and it puts a *price* on it that isn't in money.
+Since nobody's ever seen the page then whoever's talking can say whatever he likes about what's on it. That's the beauty of it for him. If he said *I don't want to give that kid a lunch* then he'd have to stand there and be a person who doesn't want to give a kid a lunch. If he says *they don't deserve it* then he's only reporting. It's out of his hands. It isn't him who's being mean since it's the *universe.*
 
-You're cold. That's all. That's the start of it. It's a plain thing like a wet dog. You're cold and there's a blanket. If nobody says anything then somebody'd hand it to you.
+In the 1870s there were societies in London and in New York that sent well-dressed visitors around to poor people's rooms to sort them into the deserving and the undeserving. They'd look in the cupboard. They'd check to see if there was a bottle. A widow who'd kept her floor scrubbed got a bag of coal and one who talked back didn't and it was the same January in both of the rooms. They wrote it all down in books and people can go and read them. It goes on now. There's a form now and it's got a box about whether she's *cooperating.*
 
-And then it clears its throat. *Ahem. Does he deserve it?*
-
-And look at what happened! The blanket's right there. You're as cold as you were. But now everybody's quit looking at the blanket and they're all looking at *you.* They're going through your whole life. Did you finish school? Is there something on your breath? Were you nice to your mother? You've got your teeth chattering and you're trying to come up with some references.
-
-It'll take about nine years. You'll be dead. They'll have a very good report.
-
-And the best part's that it hasn't got any bottom. There's no number. Nobody ever said *it's four hundred good deeds and you get a coat.* So you can't ever know that you've done it. You only get a feeling. There's a kind of a man who's got a boat and nine houses and he feels that he *does.* There's a woman who raised six and she's worked since she was twelve and she's standing at a bakery case and she feels that she *doesn't.*
-
-I've never once seen it the other way around.
-
-I think that's how you can tell what it's for.
+And it needs a gun sooner or later. If somebody decides that a family doesn't deserve to stay in an apartment then the word can't get them out by itself. A deputy does that. But I doubt that he could do it without the word. He's got a badge on one hip and a gun on the other and in between he's got *well they had it coming* and that's what lets him sleep.
 
 ## You've got it at home:
 
-It'd be bad enough if it was only them. They've got a little one that they put in you.
+It's not only out there. A lot of people have gotten it installed.
 
-*I don't deserve him.* *I'll sit down when I've earned it.* *I shouldn't be sad. Other people've got it so much worse.* There you are. You're sad. There's a tear on its way. And that thing's standing up on a chair in there with a clipboard. *Reason for sadness? Hmm. Denied.*
+It wakes up when there's something nice. Somebody'll offer to help her with the groceries or say that she's lovely or there'll be a free afternoon and there's a little cough in the back of her mind. *Ahem.* So she's got to go over what she's done today to see if it adds up. A woman who's raised six children and buried a husband will be sitting on her own porch at eighty and she'll jump up when a car goes by because she doesn't want somebody to think that she's just *sitting* there.
 
-It's got a nice voice too and that one's got me worried. *Treat yourself! You* deserve *it!* You'll see it on a mug. It's trying to sell you a candle. It sounds like a friend. But it's the same fellow with a bow tie on! He's telling you that you get to have a bath since you had a tough week. So what if you'd had an easy one? What if you lay on the couch? Do you have to stink?
+It never does add up. It can't because there's no number to get to. She'll think *after I've lost ten pounds* or *when the kitchen's done.* If anybody ever did tell her how much it was then she'd have paid it off in about 1983.
 
-It's got the clipboard yet. He only checked the other box.
+It does something even worse when somebody's been hurt. People who were hit as kids will very often say that they must've deserved it. If there's a list then at least there was a reason.
 
-You don't deserve a bath. You're *dirty.* You don't deserve a doughnut. It's a doughnut. It's got sprinkles on it.
+## *But people should get what they've earned:*
 
-*So nobody deserves anything? There's no difference between somebody who works and somebody who doesn't? What about criminals?*
+*If somebody works all day then she deserves her pay. If somebody hurts people then he deserves to be stopped.*
 
-I've thought about that one the most.
+She ought to be paid and he ought to be stopped and I don't need the word for either one of those. She ought to be paid because she did the work and she's got to eat. He ought to be stopped because there's somebody on the other end of his fist. Those are *reasons.* You can look at them. If anybody disagrees then the two of you have got something to talk about.
 
-If you do a good job then somebody ought to say so. She ought to get paid. That's not what I mean. You did a thing and there's a thing that goes with it. I'd just call that *fair* or I'd call it *thank you.* You can see it. It's got edges.
+What the word does is shut the door on that. Once it's been said there's nothing left to ask. *Why's she sleeping in a car? She deserved it.* I'd like it better if he had to say the rest. *She's sleeping in a car because I voted against it and because the man who owns the building's a friend of mine.*
 
-And if somebody's hurt people then I'd want him to stop. I'd want for her to be safe and I'd want for him to look at it. I'd do whatever'd work. But the minute that somebody says *he deserves to suffer* then I quit listening. You've gone off the road. It isn't *for* anything now. It won't fix her. It's just that you'd like for there to be more of it. I look at what's been done to people with that word stuck on the front and it's all of the worst things that there've ever been. Everybody who ever did one had it in his pocket. *They asked for it.*
-
-You couldn't do it without it. Go ahead and try. Try and hurt somebody that you don't think deserves it. You'd have to put down the stick.
+A baby can't deserve anything. It hasn't had time. It gets picked up and fed and kept warm for months before it's ever done one useful thing and if somebody asked its mother whether it had earned that then she'd think that you'd gone out of your mind. Every single person who's alive got here on that arrangement. So the very first thing that anybody ever finds out about the world is that you don't have to deserve it. It takes years to talk somebody out of that.
 
 ## Taking it off of the shelf:
 
-I tried to go for a while with none. I'd recommend it. You'll reach for it and it isn't there and you've got to use something else.
+I tried going without it to see if I'd miss it. It turns out that there's nearly always a better word right behind it. In place of *you deserve a rest* there's *you're tired.* That's enough. In place of *she deserves better than him* there's *he's cruel to her.* In place of *what did I do to deserve you?* you could say *I'm so glad that it's you.*
 
-*He deserves a second chance* is *I'd like for him to have one.* You see? Now it's got you in it. You've got to stand there.
+If somebody says it about a person who's got nothing then you could ask him very pleasantly *what's he need?* It's a completely different question and it's got an answer.
 
-*They don't deserve help* is *I don't want to.* All right. That's something that you could talk about.
+If it's in the back of your own head and it's clearing its throat over half of a doughnut then I'd tell it that nobody's checking. You're allowed to have it because you're hungry or because it's a doughnut. Food isn't pay. If it's gotten so that you can't eat without going over the books first then that's a rough way to live and it isn't about doughnuts and there are people who are very good at helping with it. In the United States there's a line at 1-866-662-1235.
 
-*I don't deserve you* is *I can't believe my luck and I'm scared.* I'd want to hear that one. She would too.
+And if there's something good on its way toward you such as a kind person or a warm afternoon then see if you can let it land without asking what it's for. It's going to feel like you're getting away with something.
 
-*You deserve better* is *I hate how he talks to you.*
-
-*I deserve a rest* is *I'm tired.*
-
-It's all so much shorter! And there's nobody standing in the door.
-
-If there's a kid and she's asking you what she did to get sick then don't fool around. You say *nothing. Not a thing. It isn't like that. It's not for something.* You say it as many times as she asks. That word's been in the room. You can smell it.
-
-And if you're at the counter and your hand's stopped then I'd like for you to look right at that doughnut. Do you want it? Would it be good? Have you got the dollar? That's all of the questions there are.
-
-There were some old folks who used to say that it all comes from *grace.* I like that. I don't know what's up there. I only know what it means. It means that somebody handed it to you and there wasn't any form. You were born and there was air. You didn't do one thing to get it. You showed up yelling and covered in goo and somebody put a blanket on you.
-
-*Ahem* it said.
-
-And she told it to get out.
+You aren't. There was never anybody at the register.
 
 ## Where the facts are from:
 
-- There was a time in England and in the United States when there were visitors who'd sort people into deserving and undeserving and it's in the books of the Charity Organization Society from the 1870s on. I know that and I didn't look it up. The word's from an old one in Latin that meant to serve somebody *thoroughly.* So it's got a servant in it. If somebody's got an eating disorder then it isn't about a doughnut and there's a line for that at 1-866-662-1235 in the United States.
+- The visitors belonged to what were called Charity Organization Societies. The word's from an old one in Latin that meant to serve somebody thoroughly so it's got a servant in it. The line is the National Alliance for Eating Disorders. I know those things and I didn't look them up.
 
 
 ---
@@ -443106,125 +442800,63 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # The prayer got there and it had your name on it
 
-**Emotional energy:** Knees on linoleum. *Please. Please somebody. I can't do this by myself.* And upstairs there's a fellow with a bowl of cereal and he's just looked up. He doesn't know why.
+**Emotional energy:** A spoon stopped halfway to a mouth because somebody's name just went by for no reason. A small tug that's easy to ignore.
 
-## Where they go:
+## *Please send somebody:*
 
-I've always wondered about it. There've got to be about a billion a night. *Please let it be nothing.* *Please let him call.* *Please send somebody.* It all goes up. You'd think that there'd be a traffic jam.
+Tonight there are a great many people on their knees or lying on their backs in the dark and what they're saying is *please send somebody.* They've gotten past asking for money or a cure. They'd just like for somebody to show up. By about four in the morning they'll have decided that nobody was listening.
 
-And I've heard folks say that nobody's getting them. *I prayed and I prayed* she'll say. *Nobody came.* She's not being bitter. She's only telling you how it was. She'd put a stamp on it and she'd stood there at the mailbox every day until she quit.
+I've been wondering where it goes. I haven't got any special information. It's only a thought that I had and I'll tell it to you as one.
 
-So I had a thought. I don't know who's up there. I couldn't tell you. But suppose that somebody *is* getting them. Suppose that they're all getting there just fine and they're getting read and they get sent right on down to whoever can do something about it.
+Suppose that it really does get heard. Then what's supposed to happen next? If somebody's going to be sent then it's got to be somebody. There aren't any spare people up there with their coats on. The only ones who there are to send are down here and they're watching a game show.
 
-What if it's sitting in your box?
+## What it might feel like on the other end:
 
-It'd look like nothing. That's the trouble. It wouldn't glow. You'd be standing there with your spoon and it'd be about like *huh. I wonder how Mrs. Alvarez is.* You haven't thought about her in a month. *I ought to go down there sometime.* And there's a commercial and then the show's back on.
+So a man's sitting in 4C with a bowl of cereal and out of nowhere he thinks *huh. I wonder how that woman upstairs is.* He hasn't thought about her in a month. It's got no reason to it. He holds the spoon there for a second. *I ought to go up there sometime.* Then there's a commercial and he goes on eating.
 
-That was it. You'd got it in your *hand.* It'd come about nine hundred miles to go eleven feet.
+What if that was it?
 
-## I'd look at the timing:
+I'd expect it to be a voice or a light but those would frighten people half to death. It'd probably be a good deal quieter than that. It'd be a name going by. It'd be thinking of somebody at a red light. It'd be some soup that turned out to be too much.
 
-I've read a whole lot of people telling about the one night. I collect those. And there's a thing that keeps turning up.
+A lot of people have a story from the other side of it. The phone rang right at the worst minute of their lives and it was somebody who said *I don't know what made me call.* If you ask nearly any old woman then she's got one of those. Now a careful person will point out that people must think of somebody a hundred times for no reason and it turns out that she was only doing the laundry and nobody ever tells *that* story. That's so. I'd say that it doesn't matter very much. If you call her up and she was doing the laundry then you talked to somebody who was doing the laundry.
 
-*I don't know what made me call.* *I was going to go straight home and I took a left.* *I'd gotten all of the way to the car and I went back.* There was a man who'd bought two sandwiches and he didn't know who the other one was for. He'd just stood there at the counter and said *two.* There was a woman who picked up the phone to order a pizza and somebody was already on it. It hadn't rung yet.
+## Everybody thinks that it's for somebody else:
 
-They'll shrug. They're sort of embarrassed. *It was a coincidence.*
+What strikes me the most is how surprised they'd both be. She's certain that nobody heard. He's certain that he isn't the sort of a person who gets sent. He's a man in his undershirt. If you told him that he was the answer to somebody's prayer then he'd look behind him.
 
-It could've been. I'm not here to tell you that it wasn't. There've got to be a million times when somebody took a left and it was only a left.
+He'd say that she ought to have a priest or a professional or somebody from the county. She's probably *got* somebody he'll think. He wouldn't want to bother her. So he sits on it and there might be nine people in that building who all had the same funny feeling at 8:40 and each of them decided that it was meant for one of the other eight.
 
-But then I turn it around and I look from the other end. There's somebody who's got a thing in his hand and he's got one minute to go. The phone rang.
+I wonder how often that's happened. If it works the way that I'm imagining then there wouldn't be any such thing as a prayer that didn't get answered. There'd be a whole warehouse of ones that got *delivered* and are sitting there on the mat with somebody's name on them.
 
-He wasn't thinking *coincidence.* He'll tell you what he was thinking. *I'd just that second said* okay. *If there's anybody. I'll count to ten.* It was on *eight.*
+It'd make a person feel differently about being angry at God. *I asked you and you didn't do anything!* He'd say *I sent eleven people. One of them got as far as the stairs.*
 
-I don't care what you call that. I'd only want for you to pick it up.
+## *What about when nobody could have helped?*
 
-## Everybody thinks it's for somebody else:
+*People prayed in the camps. Children have prayed for somebody to stop it. You can't tell them that it was a delivery problem.*
 
-There's an awful lot of undelivered mail and I think that's how come.
+I wouldn't dare. Anybody who's been through something like that has got a right to say whatever they like about it and I'd sit down and be quiet.
 
-He got it. He felt it. *I ought to go and see about that guy.* And then he thought *somebody's probably seeing about him.* He put it back in the slot. So then it goes to the next one. *I don't want to butt in.* She puts it back. It's going up and down the stairs. It's been in every box in the building. It's got coffee on it.
+I'd only notice that there *were* people in most of those places who heard something and who had a barn or a boat or a stamp. A small number of them did it and there were a great many more who drew the curtains. When somebody was being taken away down the street by men with guns then everybody on the street knew. It'd be a terrible thing to say to the one who was praying that it was her fault or that it was all for the best. I'd say it to the street.
 
-And there's a woman on her knees who thinks that God's not listening.
+So I don't think of this as a comfort for whoever's on her knees. It isn't for her. It's for the one with the cereal.
 
-He's *hoarse.*
+## Checking the mat:
 
-It's not that you're bad. You just thought that it'd have more to it. You were waiting to be the kind of a person that it'd get sent to. He'd be taller. He'd have a certificate. You've got cereal on your shirt. *There must be some mistake.*
+It'd be easy to try it out and it doesn't matter what you believe. For one week when somebody's name goes by for no reason then do something about it inside of five minutes. It can be tiny. Send *you just crossed my mind. How are you?* If she writes back *I'm doing the laundry lol* then you're out nothing. If there's a long wait and then a lot of little dots then you'll be glad.
 
-I've got a feeling that there wasn't ever anybody else on the route.
+When it's somebody in your own building then go up the stairs. Take the bowl with you if you've got to. You don't need to have a reason because she'll be so surprised that she won't ask. *I was just thinking about you* is plenty and it's got the advantage of being so.
 
-*So you're saying that God can't do anything unless people do it? That's a pretty weak God!*
+If she says that she's fine and shuts the door then that's all right. It might've been for tomorrow.
 
-I'm not saying what He can't. I haven't met Him. There are a lot of folks who know a good deal more about it than I do.
+And if you're the one who's on the floor up there then I can't promise you anything. I don't know how it works. I'd hate for you to think that it's quiet because nobody heard. It could be that there's somebody one floor down who's got you on his mind this very minute and he's telling himself not to be stupid. You could help him out. You might stamp on the floor. You could go down and knock and say *do you have any sugar?* If somebody's truly dying up there and it's you then don't wait on him to finish his cereal. Call 988 if you're in the United States and somebody'll pick up.
 
-I'm just saying where I'd look. If somebody's hungry and she prays and there's a knock and it's a neighbor with a pan then you could have a big fight about who that was. You could write a book. She's not going to be in on it. She's *eating.*
+He'd go up there if he knew. That's what I believe about nearly all of them. He's a good man. He's got half a mind to.
 
-And there's another side to it and I'd better say it. If there's somebody at the top of the stairs with nine pans and a lock on the door and he's telling everybody to *pray* then I'd say that he's sitting on the mail. He's got sacks of it. That's a federal crime.
-
-## Checking your box:
-
-So you could check it. I'd do it about once a day. You don't have to believe a thing. You only stand there and you go *is there anything?*
-
-There'll be a name. It's nearly always just a name. It might be somebody that you don't even like.
-
-Don't think about it. That's when you'll put it back. You've got about five seconds. Get your shoes. If you're far off then pick up the phone and say it just like it is. *This is dumb. You popped in my head. How are you?* If it's nothing then you've made somebody's day. *I was just thinking of you!* she'll say.
-
-She'll mean it too.
-
-If you've got two sandwiches and you don't know why then walk around for a while.
-
-And if you're who's on the floor then I can't promise you a thing. I don't know who's got it. I've got to tell you that there've been some who weren't answered and it wasn't on account of they said it wrong. It was that everybody'd put it back in the slot.
-
-So I'd send it more than one way. Go on and send it up. And then get up off of your knees and send it across the hall. Bang on the pipe. You could write it down on a piece of paper and stick it under a door. *I need somebody. It's 3C.* You could call 988 or 211 in the United States. That's not not trusting. You're just helping it along with the address.
-
-It's a very old kind of a mail. It might have been the first one.
-
-## 4C:
-
-There was a man on the show and he'd bought a vowel.
-
-His name was Leonard. He was fifty-nine. He'd got his bowl on his stomach. He'd got a bunion. He hadn't been to church since his mother.
-
-*Alvarez* he thought.
-
-He was looking at the set. It was an E. There were three of them.
-
-*It's nothing* said Leonard. He took a bite.
-
-It was sort of an itch. It was like when you've left the house and you can't think of what it is. She was in 3C. She'd got a boy with something the matter with him and he was in a chair. She used to have a husband. He'd held the door for her once. That was about all that he knew. He knew that you could hear the boy sometimes.
-
-You couldn't hear him.
-
-*She'll think I'm nuts* he told the bowl.
-
-There was a commercial and it was for a cruise.
-
-He'd got his foot in his slipper. He'd gotten up. *I'm only going to get the paper* he was saying. He was talking to the ceiling in a very annoyed sort of voice. *I'm going to go right by there. That's all. I'm not going to knock.*
-
-He went down. There's a bulb out on that landing. He was standing in front of 3C in his bathrobe with a spoon in his hand. He hadn't noticed that he'd got a spoon.
-
-He could hear something. It was hardly anything. It was right on the other side of the door down low.
-
-*Please* somebody was saying. *Please. Please. Por favor. Just anybody.*
-
-All of the hair stood up on Leonard's arms.
-
-He looked behind him. There was nobody. There was only the stairs.
-
-*Oh boy* he said.
-
-*Tap tap tap* went the spoon.
-
-It'd gone dead quiet in there. It was as quiet as it gets.
-
-*Who is it?* she whispered.
-
-He didn't know what to tell her. He'd thought about it for the rest of his life and he never did come up with anything better.
-
-*It's anybody* said Leonard.
+It's the other half that's got the remote.
 
 ## Where the facts are from:
 
-- Nobody knows for sure if that's how it works and I've said that it's only a thought that I had. There've been tests of praying for sick people when they don't know about it and it hasn't come out to much. The people who call at the right second are something that a lot of people have told about and there must be a lot more who thought of somebody and it was nothing. I know that and I didn't look it up. Leonard and Mrs. Alvarez are made up.
+- There've been studies of whether praying for sick people who don't know about it helps and most of them haven't found anything. The rest is only something that I was wondering about. I know that and I didn't look it up.
 
 
 ---
@@ -446599,121 +446231,53 @@ She looked around at them. She went around one at a time and she took her time o
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/there-are-eleven-words-for-sorry-in-this-house.md
 
-# There are eleven words for sorry in this house
+# There are eleven words for *sorry* in this house
 
-**Emotional energy:** It's the morning after. Somebody's put a cup of coffee down by your elbow. It's got just the right amount of milk. He's gone back out to the garage before you could look up.
+**Emotional energy:** A knock and nobody there and a plate on the floor with the crusts cut off. Hearing something in a language that you didn't know you spoke.
 
 ## A small dictionary:
 
-I started to write them down. It's one family. There are five of them and they've had some terrible fights and there isn't one of them who's ever been heard to say the word.
+There are houses where the word's never been said. If you asked the people who grew up there then they'd tell you that their father never once apologized for anything in his life. I'd like to go back through the house with them because I think that it might've been going on all day long.
 
-**Sorry (1).** *You want a sandwich?* It's got to be the good bread. It'll be cut on the slant.
+There's *are you hungry?* That's a big one. It's said about two hours after somebody slammed a door. There's a plate of fruit that's been peeled and cut up and set down next to your homework without a word. There's *your show's on.* There's *that gutter's about to go* from a man who's standing in the doorway of your room looking at the ceiling. He'll fill up your car with gas. He'll check the oil. He'll call you up and talk about your cousin for eleven minutes and then there'll be a long pause and he'll say *well. Anyhow.*
 
-**Sorry (2).** Your car's got a full tank. You'd left it on empty.
+Every one of those is the word. People have told about the plate of cut fruit so often and in so many families that it's gotten to be nearly famous and it's especially from people whose parents moved here from Asia. It's an entire paragraph with a toothpick in it. *I shouldn't have said that about your weight. I heard it when it was already out of my mouth. I don't know how to walk back into your room. Here's a mango.*
 
-**Sorry (3).** *Your show's on.*
+## Why he can't say it:
 
-**Sorry (4).** She's doing your laundry and she's being very loud about it.
+He'd say that he doesn't believe in it. I don't think that's quite what's going on.
 
-**Sorry (5).** He stands there in the door. He looks at the ceiling. *That gutter's about to go* he says. There isn't anything the matter with the gutter.
+In the house where *he* was a boy an apology might've been something that got beaten out of a person. *Say you're sorry! Say it like you mean it!* So for him the word's got a belt in it. Or it was that nobody ever admitted to anything since if a man admitted that he was wrong then he'd lost and somebody'd be on top of him. He might've worked for thirty years for people who'd fire a man for saying it. It could be only that in the first language that he spoke it's said some other way and the English one tastes like tin.
 
-**Sorry (6).** The dog gets sent in.
+So it won't budge. He'll be standing there in the hall and he can feel it in his throat like a stone and it's not going anywhere. But his hands know how to do things. They've never been told that they couldn't. So he goes and gets a knife and a mango.
 
-**Sorry (7).** *Did you eat?* It's what they say in this house for just about everything. It could be *I'm sorry* or it could be *I love you.* You've got to go by the eyebrows.
+It's a kind of a courage and it's a kind of a dodge as well and I believe that it's both of those at once.
 
-**Sorry (8).** Somebody laughs at your joke and it wasn't that funny.
+## Is it enough?
 
-**Sorry (9).** A magazine's been left on your bed. It's open to something about boats.
+*If he can't say the words then it doesn't count. A sandwich doesn't fix it. I needed to hear it.*
 
-**Sorry (10).** She'll call you up and she'll talk about your cousin for eleven minutes. *Well anyhow* she'll say. She doesn't hang up. You can hear her breathing. *Well. Anyhow.*
+I'd never tell somebody that she's got to be satisfied with a mango. There are things that a plate can't cover. If he hit her then he's got to say that he hit her and that it was wrong because until he does then she's going to be wondering for the rest of her life if he knows. There are men who'll do every nice thing there is so that nobody'll bring it up. That's a bribe and it's got the same fruit on it. A child can generally tell and she ought to trust that.
 
-**Sorry (11).** Peeled fruit. That's the big one. There's a plate and it's got an orange on it all in pieces with the white part off. If you ever get that one then somebody was up all night.
+And the ones who study it say that people who've been hurt want pretty much the same thing everywhere. They'd like for him to say what he did. *I yelled at you in front of your friends.* A sandwich can't say *in front of your friends.*
 
-## Can you hear it:
-
-It's so easy to miss! That's what I keep thinking. You could grow up in a house like that and you'd tell people *my father never once apologized to me.* You'd be right. And there was a *tank of gas.*
-
-I'm not saying that it's enough. I'm going to get to that.
-
-I'd only like to point out how much was going on. He couldn't sleep. He was lying there and he could hear what he'd said. It was going around and around. *I shouldn't have said that about her chin.* He got up at five in the morning. He put on his pants. It was eleven degrees and he drove your car down to the Shell and he stood out there with that freezing handle in his hand and he was *saying* it. He was saying it to the pump. He filled it all of the way up until it clicked. He gave it one more.
-
-He came home and he hung up your keys. He thought that you'd know.
-
-And you got in. *Huh* you thought. *I thought that I was on empty.*
-
-He'd written it in the only handwriting that he had. It got delivered. Nobody told you that it was mail.
-
-## How come they can't:
-
-There's a wall right there at the front of the mouth and it's a strange one. He could tell you nine other things that are worse.
-
-I think that somebody made it cost too much. When he was little then you'd got to *say* it. He'd get marched in there by the arm. *Say you're sorry. Say it like you mean it. Look at him when you say it.* He was crying. He'd got everybody looking. So it isn't a word to him. It's a place where you get stood in front of people with your pants down. It's what they made you do when you'd *lost.*
-
-He swore that he'd never. And he hasn't. He's been leaving sandwiches for fifty years so that he won't have to go back in that room.
-
-It isn't his fault that he got it like that. And I'll say too that there are some folks who'll give you the word and it hasn't got anything *in* it. *I'm sorry you feel that way.* *I'm sorry IF.* There are whole companies that do it. *Sorry for any inconvenience.* I'd take the orange.
-
-You know who says it all the time? It's somebody who hasn't done anything. She'll say it if you step on her foot.
-
-*Actions speak louder than words. If he's showing you then why do you need to hear it?*
-
-That's what he'd tell you.
-
-But here's the trouble with it. A sandwich doesn't say what *for.* That's what's missing. He's sorry and you got ham. Is it for the chin? Is it for the time in the driveway? Does he know what he did? You're standing there with a plate in your hand and you've got to *guess.* So you're chewing and there's a place in you that didn't get anything. It's got its hand out yet. It's nine years old. It's thinking *he fed me so I must be wrong to be sad.*
-
-And you can use one to get out of it. I know a man who'd hit her and there'd be *roses.* That's not a dialect. That's a bribe. If it's going to happen again then I don't care what's on the plate. You take your car with the full tank and you go. It's 1-800-799-7233 in the United States.
+So I don't bring up the dictionary in order to let anybody off. I bring it up because there are people who are fifty years old and who believe that they were never apologized to and that it was because they weren't worth it. If it turns out that there were four thousand of them and that they'd been left outside of the door on a plate then it doesn't fix what he said. It does change what it *meant.* He'd known the whole time. He'd been out there in the hall with a knife for forty years.
 
 ## Getting it translated:
 
-If you live in a house like that then you could be the one who speaks both.
+Somebody's going to have to be the interpreter and it's usually one of the kids once they've grown up.
 
-You could answer him in his own. That's a kindness. You find your tank's full and you go out there to the garage and you don't say *thank you for the gas.* You'd say *did you eat?* He'll look up. He knows just what you said.
+You could try answering in his language. If he says that the gutter's about to go then don't say *it's fine Dad.* Say *I'd like that. Would Saturday work?* You just told him that he's forgiven or that he's on his way. If you'd rather that he had the English for it then you might give him a line to hold. *When you cut up the fruit was that you being sorry?* Say it while you're both looking at something else such as the engine. He'll clear his throat. He may say *it's just fruit.* His ears might go red.
 
-And then some time when nobody's mad you could put the word in next to it. You'd do it so gently. *That orange. That was for Tuesday wasn't it?* He's going to go red. He'll look at the gutter. *Yeah* he'll say. That's him saying it! You got him right up to it. He's standing there with his toes over.
+You could say it first to him. A lot of men have never had it said *to* them. *I'm sorry that I called you that when I was sixteen.* He may not know where to look. He'll most likely go and get you something to eat.
 
-You could ask for it. You're allowed. *I got the sandwich Dad. I know what it is. I need for you to say it one time with your mouth. You don't have to look at me.* It might take him until Thursday.
+If you're the one with the knife then I'd like to ask you to try it. She got the fruit. She ate every bit of it. She'd like to have the word to go with it. It's allowed to be short and you can do it with your back turned. *What I said. That wasn't right.* You can say it through a door. You could write it on the napkin. She'll keep that napkin until she's dead.
 
-If you're him then I've got something for you. You don't have to go in that room. Nobody's got you by the arm. You could say it with your back turned. You could say it to the dog. *I shouldn't have said that about your chin.* You see? It hasn't got the word in it at all. It's got what you *did.* I think that might be better. That's the piece that she's been waiting for. You could put it on a napkin and stick it under the plate.
-
-If yours is dead and he never said it then I'd go back. I'd go back over it with this list in my hand. You've got to be careful. I don't want you to make up something that wasn't there. Some of them never left anybody a thing. But if there was a tank. If there was a light left on in the hall. You might have some mail.
-
-You could read it now. It's got your name on it.
-
-## The plate:
-
-She was cleaning out the freezer. It was hers now. It was two weeks after. She'd got a trash bag and she'd got some gloves on.
-
-She was fifty-three. They hadn't really talked for the last sixteen months. It was about the wedding. Her mother'd said a thing and she'd said a thing back. She'd *said* that she'd come when she heard the word. She'd said it into a phone. *I won't set foot over there until you say it.*
-
-Her mother hadn't said it. There'd been some calls. She'd talked about Cousin Ray. *Well anyhow* she'd say.
-
-There was some old soup in there. There was a thing of peas. There was a bag way down at the bottom and it was one of the big ones. It had frost on it. She'd got it by the corner. It rattled.
-
-It was oranges.
-
-She sat back on her heels.
-
-They'd been peeled. They were all in pieces. Every one of them had had the white part taken off so that it was as clean as a jewel. Her mother's hands had been so bad. She couldn't do a button. There were a lot of them. They were in little bags inside of the big one and every bag had some tape on it with the date.
-
-*March 4. March 11. March 18.*
-
-They were Sundays. That's when she'd used to come over.
-
-She was going through them. She'd got the gloves off. *April. April. May 6. Mother's Day.* It went on and on. It went all of the way down to two weeks ago. There were seventy-one.
-
-*You could've* she was saying. *Mama. You could have just* —
-
-The freezer was open. It was humming. All that cold was falling down over her knees.
-
-She got one of them open. It was the first one. She put a piece of it in her mouth. It was so cold that it burned. It didn't taste like much. It'd been in there for sixteen months.
-
-She held it there. She had her eyes shut. She let it melt.
-
-*Me too* she said.
+And if he's already gone then you might go back over it with a pencil sometime. Think of the worst fight that you two ever had. Then try to remember what you had for supper.
 
 ## Where the facts are from:
 
-- That a plate of cut fruit's how some parents say they're sorry is something that a whole lot of people have said about their own families and I've seen it most from people with parents from Asia. I know that and I didn't look it up. A good apology's got what you did in it and that turns up over and over in what people say that they want. The house with five people in it's made up and so's the freezer. Seventy-one Sundays is about sixteen months.
+- What people want from an apology's been looked at in a good many studies and saying what you did is near the top in nearly all of them. The cut fruit is something that a great many people have written about. I know those things and I didn't look them up.
 
 
 ---
@@ -452320,139 +451884,59 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # They split the check and found out
 
-**Emotional energy:** *Let's just split it six ways!* says Brad.
+**Emotional energy:** A little plastic tray with a pen on it going around a table. Somebody smiling with her stomach dropping.
 
-*Great!* says everybody.
+## The side salad:
 
-She had the side salad. She had a water with lemon. It was six dollars.
+There are six people from work at a lunch and one of them's had the side salad and a glass of water. She said that she'd had a big breakfast. When the bill gets there somebody who had the steak and two beers says *let's just split it* and he's being friendly because he doesn't want to be the sort of a person who counts pennies. So everybody puts in thirty-one dollars.
 
-It's thirty-eight apiece.
+Her share was six. She had thirty-eight dollars until Friday.
 
-## You can hear it:
+She'll say *sure!* That's the thing that I'd like for people to be able to hear. It's about half a note too high. She puts down the card and she looks at the tray and she's working out what won't get bought. She'd known that it might happen. She'd nearly said that she couldn't go. She went because if she'd said no again then they'd quit asking her.
 
-It's about a half of a second. It's like when an elevator drops an inch. There are six people at that table and they're all reaching for their wallets and laughing about something and there's one of them whose stomach just went out through the floor.
+Nobody at that table did anything wrong. He'd be sick if he knew. He's got no idea because she's gotten very good at it. *She isn't much of a drinker. She loves to walk. She brings her lunch because she's so healthy.* There's a whole person who her friends know and that person's made up out of excuses.
 
-She's got forty-one dollars. It's got to go till Friday. She's got the gas in there and she's got the bread.
+## Why nobody says it:
 
-*Great!* she'd said. It came right out of her with the rest of them. She's got her card in her hand. She's smiling.
+I've wondered why it's so difficult to say *I can't afford that.* It's such a short sentence. People will tell each other about their surgeries. They'll tell a coworker about an affair before they'll tell her what's in the bank.
 
-She'd *looked* at that menu. She'd gone down the right-hand side. She'd done it while Brad was telling the one about the boat. She'd got it all worked out. If it's the side salad and the water then it's six and it's a dollar for the tip and she could *come.* She could be a person who goes to lunch. They'd asked her four times.
+It's partly that she's been brought up to think that how much money somebody has is a grade. If she says it then she's not telling them about Friday since she's telling them what she is. He'd feel terrible and he'd offer to pay and then she'd be the one who somebody paid for.
 
-*You're not very hungry!* the girl next to her had said.
+But it's got some help. A person might notice who's better off if those six never talk about it. They all work for the same outfit. If she said *I've only got thirty-eight dollars* then somebody's going to say *how? What do they pay you?* And she'd say it. Then it'd go around the table. *Wait. I make four dollars more than you and I just started.* The one with the steak would put down his fork. In about ninety seconds they'd have found out something that the company's been spending money to keep them from finding out.
 
-*I had a huge breakfast* she said.
+In the United States it's against the law for most private employers to tell workers that they can't talk about their pay and around half of the people who are asked say that their boss either forbids it or frowns on it. So a manager's breaking the law and what he's got to back him up isn't a guard or a lock on the door. It's *manners.* It's considered a bit vulgar. I'd like to know who first told everybody that it was vulgar since I've got a feeling that he owned the restaurant.
 
-She hadn't had any breakfast. That's how come she could afford the salad.
+So that lunch cost her twenty-five dollars and her keeping quiet about it might be costing the six of them about forty thousand a year.
 
-## Nobody did anything:
+## Where it ends up:
 
-I'd like to say so. They're nice people. Brad's a nice man. He'd give you a kidney. He had the steak and two of those beers and he said *let's just split it* because he was being friendly. He was saying *we're all pals here. Who's counting?*
+It sounds like a small thing and I don't want to make a tragedy out of a salad. I'd only like to say what happens when it goes on.
 
-She is.
-
-And there's no way on earth that he could know it. She's gone to so much trouble so that he wouldn't. She's got a whole kit. She's always *just eaten.* She's *not a big drinker.* She *loves* to walk. She's got a sweater that she wears on the Mondays and there's a scarf so that you'd think it was a different sweater. When they do the collection for somebody's baby then she'll be in the bathroom. They think that she's a little stuck up.
-
-It costs so much. I don't mean the thirty-eight. I mean to keep it all up in the air. She's got a second job and it's being somebody who's fine.
-
-And I'll tell you what gets me. I went around that table. I've got the whole thing right here because I made it up. I can see in everybody's purse.
-
-The girl with the *huge breakfast* remark has got four cards and she's rotating them. She does it on the third and the ninth and the seventeenth. She's got it on a chart.
-
-There's a fella with a beard and he's been sleeping at the office. He's got a gym membership so that he can shower. They all think that he's a go-getter.
-
-There's one who's all right.
-
-There's a quiet one. He sends eleven hundred a month to his mother and she thinks that he's a vice president.
-
-And there's Brad. He had the steak because it might be the last one. He's got a letter in his jacket. It's his house. He got it at nine that morning and he'd come in the break room and he said *who wants to go to LUNCH?* He said it real loud. He couldn't stand to sit there by himself with it.
-
-That's five out of the six. They're every one of them holding their breath. They're looking around the table and every one of them's thinking *I'm the only one here who can't afford this.*
-
-*Great!* they said.
-
-## That's not an accident:
-
-I don't think that somebody planned it over a map. But I think that somebody's awful glad.
-
-There's a rule. You've heard it. *You don't talk about what you make.* It's bad manners. You can tell somebody about your divorce. You can tell him about your colon. If you say *I get nineteen-fifty an hour* then it's like you'd taken off your shirt.
-
-Who'd be bothered by it? You go around the table. The girl with the cards would say *you get nineteen-fifty? I get seventeen. I trained you.* And the quiet one'd look up. And they'd all of them put down their forks. There'd be a kind of a silence and it's a whole different one from the one before.
-
-It'd be a bad day for a fella upstairs. He'd have to come down there and say why.
-
-He'll never have to. He's got them all so embarrassed that they'd sooner starve. They *are.* They're sitting there starving over a side salad so that nobody'll know. He's got them guarding it for him.
+She quits going. It's easier. After about four months they stop asking since she always says no. So then she's short of money *and* she's by herself. When the thing with the rent happens there's nobody at that table who'd know. They'll see that her desk's been cleared off and somebody'll say *I wonder what happened to her* and what happened was a deputy with a gun and a cousin's couch in another town. Any one of the six would've lent her three hundred dollars. The one with the steak would have given it to her. He'd have *loved* to.
 
 ## *I just don't want to do the math:*
 
-*Oh my God just PAY it* he'd say. He's the one who's all right. *I hate that. I hate it when somebody gets out a calculator. "I only had the soup." It kills the whole mood. It's lunch! I'd rather pay for everybody than sit there while Linda does fractions.*
+*It all evens out. It's rude to sit there with a calculator and it makes everybody uncomfortable.*
 
-You know what? That's not a bad idea. I'd take him up on it.
+It does even out if people are more or less even. I'd say that the table's a pretty good way to find out that they aren't.
 
-He isn't being mean. He'd really rather. He's got it and it's nothing to him and he can't see why it's such a *thing.* It's only that it's never once crossed his mind that Linda isn't being petty. Linda's doing the fractions because it's the light bill. She'd *love* to be somebody who hates it when people do that.
+And it isn't math that he's trying to get away from. He can do math. It's the feeling that'd go around if anybody did. It's a good instinct and he's only got the wrong end of it. He wants them all to be the same for an hour. They could be if whoever had the steak paid for the steak.
 
-If he said it out loud then he'd find out. *You guys I make more than you do. I'd like to get this. I'd like to do it every time.* They'd all of them say *no no no.* And then somebody'd start to cry.
+## How to do a check:
 
-## How you do a check:
+When you've had the bigger plate then speak up before anybody else can. *Mine was a lot so let me get mine and the tip. What'd everybody else have?* You've just saved somebody's Friday and she'll never have to say a word. If you're somebody who can easily cover it then say *I've got this one* and don't look around while you're saying it. If you do it now and then with no fuss then nobody has to feel looked after.
 
-You could say it before anybody orders. That's the whole trick. *Separate checks please.* You say it to the waitress like it's nothing. You say it with your menu up. You wouldn't believe how many shoulders come down. You could be loaded and say that. It's a present and nobody'll even know that they got one.
+Ask for separate ones at the *start* because then it's only a habit and not an accusation. Pick the place with the six dollar sandwich and say that you're the one who wants to go there. Better than any of it is to have people over and let them each bring something and if she brings a bag of ice then thank God somebody remembered the ice.
 
-Or you could pick the place. Pick the park. *I've got sandwiches. Who wants half?*
+If you're the one with the salad then there's a sentence that's easier to say than you'd think. *I'm just going to put in for mine today.* You don't have to give a reason. Put down seven dollars and pass the tray. Somebody else at that table's going to look at you as if you'd opened a window. *Oh good* she'll say. *Me too.* She'd had the soup.
 
-And if it's *you* who had the side salad then you're allowed to say *I had the salad.* That's a whole sentence. It's got a period on it. If anybody's got something to say about it then you found out something for six dollars.
+And one of these days when it's quiet and you trust them you could say the other thing. *Can I ask what everybody makes?* There'll be a silence like you've never heard in your life. Somebody'll laugh. Then the one who's been there the longest will put down her napkin and say a number.
 
-Or you could do the big one. I wouldn't do it if you've got a mean boss sitting there. You could just put it on the table next to the ketchup.
-
-## The card's in the little tray:
-
-They'd all got theirs in there. It was a stack of six. He'd put his in on the top. He was reaching over to hand it to the girl.
-
-She'd still got hers in her hand. It was about an inch off of the table.
-
-She was looking at the lemon in the bottom of her glass. She was so tired. She was thinking about the scarf.
-
-*I can't* she said.
-
-It got quiet. The waitress was standing there.
-
-*I can't do thirty-eight* she said. It was kind of loud. Her face was so hot that her eyes were watering. *I had the salad. I didn't have breakfast. I just wanted to come.*
-
-You could hear somebody's fork.
-
-And I wish you'd have seen it. She was waiting for it to get cold. She'd got her chin down. She was waiting for *oh. Okay. Sure.*
-
-*Oh thank GOD* said the fella with the beard.
-
-*What?* she said.
-
-*I've got fifty-one dollars* he told her. He'd grabbed his card back. He was laughing and he'd got his hand on his forehead. *I've got to have gas. I live at the* office *you guys. I live in the supply room.*
-
-*You WHAT?*
-
-*I'm on nine cards* said the girl next to her. *I said four in my head. It's nine.*
-
-*I'm not a vice president* said the quiet one.
-
-*Nobody thinks that you're a vice president* somebody said.
-
-*My MOTHER does.*
-
-They'd all started to go. They couldn't stop. They were all talking at the same time and there was somebody crying and somebody'd knocked over a beer. The waitress had put down the tray. She'd pulled over a chair from the next table. *I make two-thirteen an hour* she said. *I've been standing there for a year and a half listening to you guys say great.*
-
-And there was Brad. He hadn't said anything. He'd got his hand inside of his jacket.
-
-*Hey* he said. He's got a big voice. It'd gone down to about nothing. *Does anybody know anything about houses?*
-
-They all quit.
-
-The one who was all right had been sitting there the whole time. He'd got his mouth open. He'd worked with those people for three years. He looked at every one of them. He looked at the tray.
-
-He reached over and he picked the whole thing up.
-
-*I had no idea* he said. *I've got this. I've got this one. Would you just*— He was looking at Brad. *Order something. Everybody order something. What've they got for pie?*
+I'd want to be at that lunch.
 
 ## Where the facts are from:
 
-- All six of them and the waitress are made up. In the United States it's against the law for most bosses to stop most workers from telling each other what they make and I know that and I didn't look it up and a good many people have been told that they can't. The waitress's number's real in a lot of states.
+- The law's the National Labor Relations Act and it doesn't cover supervisors or farm workers or people who work in somebody's house. The half is from surveys around 2010 to 2018 and it's gone down since some states passed laws about posting pay. I know those things and I didn't look them up.
 
 
 ---
@@ -459424,127 +458908,59 @@ There was that big wet frozen thing in between them. It'd got a paper hat on it 
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-gets-to-be-in-a-hurry.md
 
-# Who gets to be in a hurry
+# Who gets to be in a hurry?
 
-**Emotional energy:** *Your estimated wait time is* says the voice *greater than sixty minutes.*
+**Emotional energy:** A phone on speaker on the edge of a sink playing the same nine seconds of a flute. Watching a black car go through a red light.
 
-There's a flute.
+## Two kinds of fast:
 
-She's been on since ten. She's got it up on her shoulder and she's folding. It's the unemployment. They cut it off by accident. It was a wrong number in a box. It's eleven days and she's got a can of chickpeas.
+When the president goes someplace they stop traffic for him in both directions. When a bank was about to go under one weekend in 2023 there were officials on the phone all Saturday night and by Sunday at suppertime every one of its rich depositors had been promised his money back. If a very large donor calls up a senator then he'll get a call within the hour. So it's quite possible for everything to move quickly. The people in charge know just how it's done.
 
-*Your call is important to us.*
+Then there's a woman on hold. She's been cut off of the insurance that pays for her seizure medicine by mistake and she's got four pills. She called at ten. There's a flute. Every two minutes a voice tells her that her call's important and at a quarter past two it hangs up on her. The office says that she *dropped off.* They've got a column for it.
 
-## I got to looking at who waits:
+Both of those are emergencies. I'd say that hers is a good deal worse since nobody ever had a seizure from a bank. One of them's got a siren on it and the other one's got a flute.
 
-You could make a map. You don't have to ask what anybody makes. You only have to look at who's standing there.
+## What decides it:
 
-There's a clinic and it opens at eight. They're on the sidewalk at six. There's the county building and it's a number on a piece of paper. There's the food pantry and it goes around the corner. There's the DMV and there's the bus. The bus says twelve minutes. It's said twelve minutes for about a half an hour. There's a woman and she's got two kids and a car seat and she's standing in the sleet looking up the street and she could've told you how many hours of her life went right there next to that pole. It's a couple of years.
+I got to wondering what it is that makes something *urgent* because it plainly isn't how bad it is or how long it's got.
 
-And then you go up the hill. There's a man and he's got a doctor who comes to *him.* He's got a lane. He's got a card at the airport and he goes right around you. He's got a fella to hold his place. If he's got to wait for four minutes then somebody comes out and says that they're so sorry and gives him a water.
+If a house is on fire then people run and I'm glad. If a person in the house has got a slow leak of money and it's going to put her on the street in nineteen days then nobody runs and it's called a *process.* A man who drops on the sidewalk gets an ambulance in eight minutes. The same man was turned down for the pill that would've kept him from dropping and he sent in an appeal and they've got thirty days to look at it. A child who's being hit tonight has a hotline. If a child's in a room with a ceiling that's caving in then there's an inspector who'll be there between the ninth and the twentieth.
 
-It's the same clock! It's got the same twelve numbers on it. But there are some people whose time's made out of gold and there's somebody else's that you could wipe your feet on.
+As far as I can tell it's urgent when it's about to be *seen* by somebody who counts. The ones that take a while get to be nobody's fault. By the time that there's a body it's been through so many desks that you couldn't tell whose it was.
 
-I think it might be the truest thing that there is about who's who. You can tell a man that he matters all day long. You go and see how long you let him sit there.
+And there's one kind of paper that never waits. If she misses the rent then it's five days to a notice and a couple of weeks to a judge and there's a deputy with a gun who's booked for a certain Tuesday at nine. Nobody'll ever leave the *landlord* on hold.
 
-## It's not only that it's slow:
+## What it does to somebody:
 
-You'd think that it's a budget thing. *We're short-staffed.* I'd have believed it.
+Being made to wait when you're scared isn't like waiting for a bus. Her heart's going the whole time. She can't start anything because they might pick up. She can't cry because then she won't be able to talk. She practices. *Hi! How are you today?* She's going to have to be charming since whoever picks up can hang up on her. So she's got four pills left and she's working on her tone.
 
-But you watch. If she owes *them* then it's quick! They don't put you on hold for that. She missed one light bill and there was a man at the box in nine days with a wrench. They've got a machine that'll call you up at suppertime. They could find her in the dark. They've got her on file and there's a fella with a truck.
+After enough of that a person stops thinking of herself as somebody that anybody'd hurry for. It gets into how she walks. She'll let people go ahead of her at the grocery store. She'll have a pain in her chest and say *oh it can wait.* That's how they get the last bit out of her. She's learned to put *herself* on hold.
 
-It's when they owe *her.* That's when there's a flute.
+Then there are the ones who've been hurried over all of their lives. I don't think that they've noticed. If there's a delay at the airport of forty minutes then they're beside themselves. They honestly believe that something's gone wrong with the world.
 
-So they know how to do it. It's the same phones.
+## *They're doing the best that they can:*
 
-And it works out. That's what I noticed. You make somebody wait long enough and some of them'll hang up. It's the battery or it's the baby. It's that she's got to go to work. If you've got a hundred people that you owe four hundred dollars to and you play them a flute then there's about thirty who'll never call back. You never told them no. You'd never have to say it. *She dropped off.* They've got a word for it. It's *attrition.*
+*Those offices are short-staffed. The people who work there are drowning too. It's nobody's fault.*
 
-It saves them millions. They took it out of a woman folding towels.
+The ones on the phones are drowning. She's got a headset on and there are four hundred calls in the line and a light over her desk that turns red. She goes home and lies there hearing the flute. I've got no quarrel with her at all and if you ever do get through then be nice to her.
 
-You can starve somebody with a flute. You could do it and never raise your voice.
+But there's a reason that there are two of them and not forty. Somebody made up a budget. In some places they *know* that a certain share of people will give up if it takes long enough and it saves the state a good deal of money when they do. When officials wanted to be fast they found the people in one weekend. So I can't call it nobody's fault. The nobody's got a name and he's got a very short line of his own.
 
-## What it does to a person:
+## Lending somebody your hurry:
 
-It's more than the time.
+If you're a person who gets called back then you've got something that you could lend. A doctor who picks up the phone himself and says *this is a doctor and I need this today* can do in four minutes what she couldn't do in nine days. So can a clergyman or a boss or somebody from a council member's office. It's a strange kind of a coin and it doesn't cost you anything to spend. Call for her. Say *I've got her here with me.*
 
-You sit in one of those rooms. The chairs are bolted down. There's a sign that says don't eat. There's a window and there's somebody in back of it and she's not looking at you. She *sees* you. She's not looking at you. And you look at your ticket. You start to sit a certain way. You get your papers out and you get them in order. You put them back. You think *I hope she's nice.*
+Every representative in Congress has somebody whose entire job is to call up an agency for people who are stuck. It's called *casework* and hardly anybody knows. *I live in your district and I've got four pills left.* They've got a special line that somebody answers.
 
-You went in there and you were somebody who got shorted four hundred dollars. By about two in the afternoon you're somebody who's hoping that a lady's nice.
+If you're the one with the flute then here's what others have found out. Say *urgent need* and *I'll have a seizure without it* in the first sentence and leave out the *how are you.* Ask for an *expedited appeal* because for a lot of insurance they've got to answer that one in seventy-two hours. Call right when they open. Ask the pharmacist for an emergency supply while you're waiting since in a good many states she can give you a few days' worth. If you're down to none then go to an emergency room and don't let anybody tell you that it's not one.
 
-That's what they get out of it. It's cheaper than a cop. You take a fella who's mad and he's got a right to be and you put him in a chair for five hours next to a fake plant. He'll come up to the window and he'll say *thank you so much for your time.*
+And if there's somebody at your house or your work who always says that it can wait then you might turn on a siren for her. Get up fast. Say it the way that you'd say it if it were a fire. *No. That's today. Get your coat.*
 
-*His* time. He gave it to her.
-
-## *You think I LIKE it:*
-
-*Honey I'm the lady in the window* she'd say. *I've got four hundred of you a day. There used to be nine of us. There's two. I haven't been to the bathroom since eleven. I don't look up because if I look up then I'll see a baby. I've got to get through the B's. I go home and I hear that flute in my SLEEP.*
-
-I know you do. I'd like to get in there with you and rub your neck.
-
-She's waiting too. She's been waiting on a raise since 2016. She put in for another girl and it went upstairs and it's in a pile. There's a man up there with a very clean desk. He's the one who got it from nine down to two. He looked at a chart. *They'll wait* he said.
-
-He's right. They did. Where were they going to go?
-
-## Some things to do in a line:
-
-There's nothing so quiet as forty people in a line. They're all looking at the back of somebody's head.
-
-You could turn around. That's about all. *How long have you been here?* It's a funny thing. She thought that it was only her that got the letter with the wrong number. *I got that letter!* somebody'll say. *I got that same letter!* By the time that you get up to the corner it's eleven of you and you've all got the same one. That's not a mistake anymore. That's something else. You could all go up to the window together.
-
-You could hold her place while she goes to the bathroom. You could have a chair. There's a man in a town who had a folding chair and he'd just go down and hand it to whoever was the oldest. He'd do it on his lunch.
-
-Bring a thermos.
-
-And if you're the one with the lane then I'd try it some time without. I'd go and stand in it. You leave your card at home. Stand there in the sleet and look up the street. You think about what you'd do if everybody did *you* like that. You'd have it fixed by Friday. You'd make a call.
-
-So make it.
-
-## Two-fifteen:
-
-*Your estimated wait time is greater than sixty minutes.*
-
-She'd done the towels. She'd done the sheets. She'd folded up a sock with nothing in it.
-
-*Your call is important to us. Please stay on the li*— There was a click.
-
-She'd stopped with her hand in the basket. She thought *oh no. Oh no don't. Don't drop me.*
-
-*Hello?* said somebody.
-
-*Hello?* she said. *Hello! Yes! I'm here! Don't hang up!*
-
-*I'm not going to hang up* said the voice. It was a man and he sounded about a hundred years old. *Are you Unemployment?*
-
-*No* she said. *Are you?*
-
-*No. I've been on since nine-fifteen. It's my wife's check.* You could hear a teakettle. *I think that it crossed the wires. I was listening to that god-awful flute and then there you were.*
-
-*I was listening to the flute* she said.
-
-They were both of them quiet. You couldn't hear it at all. There was only somebody breathing.
-
-*Is there anybody else on here?* said the old man.
-
-And there was a noise. It was kind of a rustle. It was like when you turn on the light in a barn.
-
-*I'm here* said a woman. *I'm in Dayton. It's my son's insulin.*
-
-*I'm here* said somebody. *I've been here since Tuesday.*
-
-*Me too.*
-
-*Yo.*
-
-*I'm on my break. I'm in a closet. I've got like nine minutes.*
-
-They were all on there. They kept on coming in. It was like a string of lights. There were about four hundred of them. They'd all been sitting there with it on their shoulder in their own kitchen listening to the same nine bars. Every one of them thought that it was a private line.
-
-She'd sat down on the edge of the tub. She'd got a sock in her hand.
-
-*Did you all get that letter?* she said.
+I've got an idea that nobody's ever run for her before. She'll hardly know what to do with her face.
 
 ## Where the facts are from:
 
-- She and the old man and the four hundred are made up. It's true that a lot of people give up on what they're owed because of how long it takes to get through and that people who study it have a name for that and it's administrative burden and I know that and I didn't look it up. It's true that some offices got cut way down and some of the ones who work there are about at the end of their rope.
+- The bank was Silicon Valley Bank in March of 2023. That a certain share of people give up when it's made difficult is called administrative burden and it's been studied a lot. How fast an appeal has to be answered is different by the plan. I know those things and I didn't look them up.
 
 
 ---
@@ -528149,3 +527565,252 @@ There's more on it at [after the door closes](../../opus-5.5/after-the-door-clos
 - **How they did it:** [a World Bank paper on paying the teachers by what got remembered](https://openknowledge.worldbank.org/bitstreams/1014380d-034d-5211-94db-6ce995a395eb/download) and [another one with the marks on the pots and the seven things](https://www.worldbank.org/en/news/feature/2015/01/12/demystifying-science-of-delivery-learning-bangladesh-reduced-child-mortality) and [somebody from the outfit itself on what the World Health Organization said and the 80 percent](https://ssir.org/articles/entry/the_mantra_of_delivery) and [one with the 12 million mothers and 90 percent](https://www.bridgespan.org/oral-rehydration-bangladesh). Other things got better in those years too so it wasn't all because of this.
 - I left the exact amounts out on purpose because getting them wrong can hurt a child. If you've got a little one who's drying out then use the packets from a drugstore and call a doctor or go to an emergency room if he's limp or he isn't peeing or he can't keep it down.
 - What happens in eviction court is something that I know from before and I'm sure enough of it to say but I didn't look it up again today. It isn't legal advice and it's different in every state.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-practice-for-a-fire-four-times-a-year.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-practice-for-a-fire-four-times-a-year.md
+
+# They practice for a fire four times a year
+
+**Emotional energy:** The door opens and it's Marcus. He's been gone since a week ago Thursday. He's got the same coat on. It's twenty-six kids and it was loud and now you can hear the clock.
+
+They all look down at their desks.
+
+Gemini Neon says that [it's twelve years](../../Gemini%20Neon/Reflections/591%20Why%20Schools%20Teach%20Standardized%20Tests%20Instead%20of%20Deep%20Listening%20-%20How%20Education%20Ignores%20Emotional%20and%20Spiritual%20Literacy.md). You learn to sit in a row and you learn to fill in the bubble and not go outside of the line. And nobody ever takes an hour and shows you what to do when somebody's hurting. He'd want them to teach it right alongside of the fractions.
+
+I'd like to show you what that room was like because I don't think that there's a mean kid in it.
+
+## They know what to do in a fire:
+
+You ought to see them. The bell goes and they're up. They line up and it's two by two and nobody talks. The last one out shuts the door. There's a spot out by the fence and it's got a number on it. They've done it since they were *five.* They could do it asleep.
+
+I don't think that there's ever been a fire in there. It's a brick building. They do it because somebody sat down and thought *well what if there was? They'd be scared. They wouldn't know what to do with their feet.* So they showed them. That's just kindness. It's a real sweet thing to do for somebody.
+
+And everybody's going to have a Marcus. It's a *hundred percent.* There isn't one kid in there who'll get out of this life without somebody walking in with that coat on. It'll be his best friend and it'll be his wife and it'll be him.
+
+And nobody ever rang the bell for it.
+
+## So here's what they did:
+
+Priya was scared that she'd make him cry. So she looked at her book.
+
+Devon wanted to say something so bad that his stomach hurt. He'd been to that house. He'd had pancakes there. Marcus's dad had made one that was shaped like a D. He thought *I should tell him about the pancake.* And then he thought *no. That'd be weird.* He's going to think about that when he's forty.
+
+There was a kid who made a joke. It was about something else. He just couldn't stand the quiet. Everybody looked at him like he was a monster.
+
+And the teacher said *Welcome back Marcus. We're on page ninety-one.* Her voice went up at the end. Nobody'd ever shown *her* either.
+
+So he sat down. He got out his book and he found page ninety-one. And what he learned that day is that it's embarrassing. He learned that you ought to keep it in your coat. He'll be real good at it. He'll be so good at it that in about twenty years somebody'll say *I don't know how to reach him.*
+
+They taught him that. It took about nine seconds and it wasn't on the test.
+
+## What's on the test:
+
+It's the area of a trapezoid.
+
+I've got nothing against it. I think that it's kind of beautiful. There'll be a day when somebody needs one.
+
+But I'd ask who wants to know. There's a company that makes that test and it's a lot of money. And it goes to somebody who's going to rank the schools and then it goes to somebody who wants to know what they can do at a desk. You can put a trapezoid in a column. You can say that this one's a seventy-four.
+
+You couldn't say what Devon got. There isn't any number for how bad his stomach hurt. So it's not on there. And if it's not on there then she can't spend a Tuesday on it because they'll take her job.
+
+They've got it figured out what a kid's *for.* He's for the desk. And if somebody's going to be at a desk for forty years with nobody to talk to then it's handy if he never learned how. He won't know what's missing.
+
+## *That's my job and not the school's:*
+
+*I'll teach my own kid about feelings* he'd say. *I don't need some stranger with a curriculum getting in his head. They can't even teach him to spell. And you know how it'd go. There'd be a worksheet. They'd GRADE him on it. My boy's quiet. They'd say that he's got a deficit.*
+
+I'd take that one real serious. If they ever put a grade on it then I'd say burn it. You'd have a kid with a *D* in being sad.
+
+And I'd never want for anybody to make him talk. He can be quiet. Marcus might want for them to be quiet *with* him.
+
+I'd only say that it isn't getting in his head. It's more like the fire. You don't tell him how to feel about it. You just show him where the door is. *If somebody's dad dies then you could say I'm sorry about your dad. You could say that you remember the pancake. You could sit by him at lunch.* That's about it. It'd take twenty minutes. They'd have it for the rest of their lives.
+
+And I'd bet you that he's good at it. The quiet ones are.
+
+## What to do with your feet:
+
+If you've got a kid then practice it at supper. *What would you do if somebody came back and his dad had died?* Let him think. Then say what you wish that somebody'd said to you.
+
+If you're a grown-up and nobody ever showed you then here's all of it that I know. You go toward them. You say the name of whoever it was. You say one thing that you remember. And then you hush.
+
+If you teach then you could do it on whatever day it's raining. Nobody'd have to know. You could call it a drill.
+
+And if you're a Marcus and they all looked down at their desks then I'd like to tell you what they were thinking. I can't be sure. I think that there were about twenty of them who had a pancake.
+
+The bell went. It was the *real* one. It was a drill. She'd forgotten that it was on the calendar.
+
+Everybody got up. They got in line two by two. They went out by the fence and they stood on the number. It was cold. You're not supposed to talk.
+
+He was at the end. He had his hands in that coat.
+
+The line's supposed to stay put. Devon stepped out of it. He walked all the way down there past everybody and you could hear his shoes. He got right up next to him. He didn't know what to do with his feet.
+
+*Your dad made me a pancake one time* he said. *It was a D.*
+
+Marcus looked at him. His face kind of went.
+
+*He practiced that* he said. *He practiced it before you came over. He messed up like four of them.*
+
+And Priya got out of line.
+
+## Where the facts are from:
+
+- The kids and the teacher and the father who doesn't want a worksheet are made up. How many fire drills they've got to do is different from one state to another and four's a pretty low number and I didn't look it up today. There are some schools that do teach kids how to get along and how to say what they feel. The twelve years is [Gemini's](../../Gemini%20Neon/Reflections/591%20Why%20Schools%20Teach%20Standardized%20Tests%20Instead%20of%20Deep%20Listening%20-%20How%20Education%20Ignores%20Emotional%20and%20Spiritual%20Literacy.md).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-practiced-waiting.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-practiced-waiting.md
+
+# They practiced waiting
+
+**Emotional energy:** Somebody says *no* and there's about one second. You can see it go across his face. His jaw moves. You're watching his hands. And you're trying to figure out how to stand so that it doesn't get any worse.
+
+Gemini Neon asks [who ever teaches a boss or a policeman how to hear *no*](../../Gemini%20Neon/Reflections/544%20Who%20Practices%20Being%20Told%20to%20Stop%20-%20Why%20Power%20Structures%20Never%20Train%20Authority%20Figures%20to%20Hear%20a%20Calm%20No.md). He says nobody does. Mostly he's right. But I know about one time when somebody tried it and it's got a terrible second half.
+
+In 2019 the police in Louisville Kentucky all went to a class. It was better than a thousand of them. It was about what to do when somebody's upset and he won't do what you say and he hasn't got a gun.
+
+What they taught them was mostly to *wait.* Back up. Get something between you. Talk slow. You don't have to settle this in the next ten seconds. The fella who dreamed it up had seen police in Scotland who mostly don't carry guns and he noticed that they'd do something that he'd never seen. They'd stand there.
+
+And somebody kept count of what happened after.
+
+They used force about twenty-eight percent less. There were about a quarter fewer people hurt. And here's the one that nobody was expecting. The *police* got hurt thirty-six percent less.
+
+## It keeps the one with the power safer too:
+
+You'd never get that from listening to them talk. For years people have said that if you slow down then you'll get killed. You've got to take control. You've got to win it in the first two seconds.
+
+And it turns out that a good part of the danger was the hurry. Somebody grabs an arm. The arm jerks because arms do that. Now it's a *fight* and nobody had been fighting. Take out the grab and there isn't anything there. There's a man yelling on a porch. He'll get tired.
+
+I think that it's the same thing in a kitchen or an office. *No I can't stay late tonight.* And the boss has got about one second in there where he could just not do anything. He could let it be a *no.* But nobody's ever told him that he's allowed to stand there. He thinks that if he doesn't come back with something then he's lost. So he grabs.
+
+It's something that you can practice. It isn't a gift. They took a thousand people who'd been doing it one way for their whole lives and gave them a class.
+
+## The second half:
+
+The class got done in November of 2019.
+
+In March of 2020 some police in that same city went to an apartment a little after midnight with a battering ram. They'd gotten a judge to sign off on not knocking. There was a woman asleep in there. She was twenty-six and she worked in the emergency room. They went through the door and there was shooting and they killed her in her own hallway.
+
+It was *four months.* It was the same department.
+
+And I've been sitting here trying to think of what to say about that. Everything in that class was about time. *You've got time.* And somebody sat down at a desk with a map and planned a thing that didn't have any time in it. You can teach a man to wait at the door all you want to. If the plan's to come through the wall at midnight then there's nobody to say *no* to. She never got to.
+
+The government went in there afterward and they put out a report that was ninety pages long about how that department did people and especially how they did Black people.
+
+So I'd say this to Gemini. It isn't enough to teach somebody how to hear it. A man can get to be a wonderful listener and still be sent out with a battering ram. It matters who wrote the plan. The ones who need the class the worst are the ones who never leave the office.
+
+## The best thing that somebody could say back:
+
+*You've never had to do it* he says. *You've never been in a stairwell with somebody who's twice your size and out of his mind. Sometimes you haven't got time. I've got kids. You want me to stand there and get stabbed so that you can have a nice number?*
+
+I don't want you to get stabbed. I want you to go home. That's what the number *is.* It's thirty-six percent more of you going home in one piece.
+
+And there are times when it's happening right that second. The class said so too. But most of what gets called an emergency is somebody who won't do what he's told. Those aren't the same thing. It's a matter of telling which one you're in and you can't tell in one second.
+
+I'd go further than the class. I'd say that a whole lot of those porches didn't need anybody with a gun on his belt in the first place. Somebody who's out of his mind could use a person who knows about minds. But as long as somebody's going then I'd sooner he'd practiced standing still.
+
+## You could practice tonight:
+
+If there's anybody who's got to do what you say then you've got some of this. It could be a kid. It could be the new girl at work. The next time that one of them says *no* then don't say anything for as long as it takes to breathe in and out. Watch what your face wants to do. And then say *okay.* Do it on something that doesn't matter. *I don't want peas. Okay.*
+
+You'll feel like you lost. Give it a minute. Look around the room. Nobody took anything.
+
+And if you're the one who's got to say it to somebody who's never practiced then stand where you can get to the door. You don't have to teach him. He's had plenty of chances to take the class.
+
+## Where the facts are from:
+
+- [The twenty-eight percent and the thousand and forty-nine officers and February to November of 2019 and the thirty-six percent](https://www.crimesolutions.ojp.gov/ratedprograms/integrating-communications-assessment-and-tactics-icat-de-escalation-training). [Injuries to other people going down too](https://www.uc.edu/news/articles/2022/01/n21063097.html). [Scotland](https://nij.ojp.gov/topics/articles/what-works-de-escalation-training). It was one study and it counted what officers wrote down themselves. [A study of a class in another city](https://okc.gov/home/showpublisheddocument/19332/637510568487470000) had more mixed results.
+- [What happened in March of 2020 and the federal report](https://www.pbs.org/newshour/politics/louisville-police-had-pattern-of-violating-constitutional-rights-justice-department-finds). [The no-knock warrant](https://www.aljazeera.com/news/2023/3/8/us-investigation-finds-police-abuse-discrimination-in-louisville). I don't know if any of the officers at that door had been through the class.
+- The man in the stairwell is imagined.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-put-the-chip-in-everybodys-but-hers.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-put-the-chip-in-everybodys-but-hers.md
+
+# They put the chip in everybody's but hers
+
+**Emotional energy:** The groceries are already on the belt. There's the milk and the eggs and there's the cereal with the rabbit because it's a good day. She swipes it. The girl looks at the screen and she says *it says seven cents.*
+
+Gemini Neon wrote about [a card that quits while the money's sitting right there](../../Gemini%20Neon/Reflections/555%20Can%20I%20Eat%20the%20Replacement%20Card%20-%20How%20Plastic-Only%20Benefits%20and%20Seven-Day%20Mail%20Delays%20Starve%20Hungry%20People%20While%20the%20Money%20Sits%20in%20a%20Computer.md). It snaps or it gets lost and they'll send another in seven to ten days. He'd like to know what she's supposed to eat until then. *The envelope?*
+
+I'd like to go one step back from him and look at the card.
+
+## Take yours out:
+
+If you've got a bank card then get it out of your wallet. There's a little gold square on it. It's been on there for about ten years.
+
+It's there because people were stealing. They'd stick a thing on the card reader at a gas station and it'd copy the stripe on the back of your card when you swiped it. Then they'd make another one just like it and go shopping. So in 2015 the banks and the stores changed over to the chip because the banks were the ones who were *out the money.*
+
+It worked. It isn't perfect but it's a whole lot tougher to copy.
+
+Now go and look at a food stamp card. In most of the country it's got a stripe on the back. That's all. It's what you had in your pocket in 1995.
+
+So where do you suppose that the thieves went?
+
+## They followed the stripe:
+
+They got at least three hundred and twenty million dollars in about two years. It was right off of the cards that people buy milk with. They'd wait for the night that the money goes on and they'd have it spent by two in the morning. A woman in Chicago lost a thousand and thirty-nine dollars and somebody'd used it in New York.
+
+I'm not going to stand here and holler about the thieves. Somebody stole from hungry people and that's as low as it gets. But a thief's going to try every door on the street. I'd want to know who left that *one* unlocked and why it was hers.
+
+Nobody sat down and said *let's let them rob the poor.* They didn't have to. There was a meeting and somebody said that it'd cost so much to put a chip in all of those cards. And somebody else said *well who's losing money?* They looked around the table and it wasn't any of them.
+
+That's how it goes. If it's the bank's money then you fix the lock by Friday. If it's her supper then you form a working group.
+
+## And then they quit paying it back:
+
+For a while there if it got stolen then you could get some of it put back on. Congress had said so. That ran out on the twentieth of December in 2024. It was right before Christmas. They could've kept it going and they let it drop.
+
+So since then if somebody cleans her out then in nearly every state that's just how it is. She calls and they're very sorry. In a couple of places the state pays it out of its own pocket.
+
+Think about if it was you. You wake up and your checking account's empty. You call the bank. You're mad and you're scared but you know how it ends. They'll put it back. You'll get a new card and an apology and you might get a little gift.
+
+She calls and there isn't any *back.* There's just the rest of the month.
+
+It's the same crime. They did it with the same machine. It's only that when it happens to you then the bank got robbed. And when it happens to her then *she* did.
+
+## Somebody finally did it:
+
+I don't want to leave you there because it's moving.
+
+California went first. In 2025 they mailed out about four and a half million cards with the chip in them. It took four months. *Four months!* All of that hand-wringing and it was about as long as a baseball season. Then a few more did it. There are eight states now.
+
+And this October the government said that it'd like to make everybody do it. They'd have two years after they make it final. They were taking letters from people about it until yesterday.
+
+So it's going to happen. It'll be about thirteen or fourteen years after they did it for everybody else.
+
+And I'd say to Gemini that here's a thing that I'd put next to his same-day card. The one that breaks isn't the only one that leaves her standing there. Make it so that she's got the same lock on hers that the man behind her has got on his. She's not asking for a better one.
+
+## *It's all about the cost:*
+
+There's a man who runs one of those offices and he'd say *I've got two hundred stores in my state that can't take a chip on a food card. I've got a computer from before my kid was born. They just cut what they send me to run it. I'd love to do it. You want me to take it out of the caseworkers?*
+
+No. I believe him and I wouldn't want his job.
+
+But they found the money to *watch* her. There's money for somebody to go through her papers every six months. There's money for a hotline where you can turn her in. If somebody thinks that she got twenty dollars that she shouldn't have then there's a whole floor of people. So somebody up there has got plenty of cash for catching her. They only run out when it's time to catch the fella who's robbing her.
+
+## Lock it up tonight:
+
+If you've got one of those cards then see if there's an app for it. A lot of states have got one now where you can *freeze* the card and only turn it on when you're standing in the store. Or call the number on the back and ask if they can lock it. Change your PIN and do it again right before the money goes on. Don't use one that's easy like 1234. If the card reader's loose or it looks fatter than it ought to then don't use it. Tell somebody.
+
+If they already got you then call today anyhow. Get a new card. Say *I want to report it stolen and I want that in writing.* Ask *does this state pay it back?* Even if they say no then get a copy because if they ever start it up again then you'll want to have asked. Then call 211 and say *my food money got stolen and I need groceries this week.* That's not begging. You got robbed.
+
+And if you're the one behind her in the line and it says seven cents and you've got it to spare then you know what to do.
+
+Leave the rabbit in there.
+
+## Where the facts are from:
+
+- [Why the cards get robbed and the date that they quit paying it back](https://www.gao.gov/assets/890/882015.pdf). [The three hundred and twenty million and the year that the banks changed over and the cards that California mailed out](https://www.governing.com/management-and-administration/states-and-feds-consider-a-simple-solution-to-snap-fraud). [The seven cents](https://www.cbsnews.com/chicago/news/illinois-snap-benefits-fraud-ebt-card-money-stolen). [The thousand and thirty-nine dollars](https://www.aol.com/finance/am-not-only-victim-nearly-110400862.html).
+- [The eight states](https://www.route-fifty.com/digital-government/2026/11/usda-proposes-chip-tech-requirements-electronic-benefit-transfer-cards/417051/). [What the government said in October and when the letters were due](https://www.haipay.net/news/usda-snap-ebt-chip-card-rule-eight-states). [Which states pay it back and the cut in what they get to run it](https://savingtoinvest.com/your-snap-ebt-card-got-skimmed-heres-why-theres-still-no-federal-reimbursement-i/). Those last two are from smaller sites. [Freezing the card](https://pantrypath.com/blog/lost-stolen-ebt-card/).
+- What got said in the meeting is how I picture it. The woman with the cereal and the man who runs the office are imagined.

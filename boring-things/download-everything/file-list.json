@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-24",
  "file_count": 7447,
- "total_bytes": 533490153,
+ "total_bytes": 533473958,
  "files": [
   {
    "path": ".gitignore",
@@ -28099,7 +28099,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/README.md",
    "title": "Opus 5.6",
-   "bytes": 330639,
+   "bytes": 331065,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/README.md",
@@ -28288,7 +28288,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/README.md",
    "title": "General reflections by Opus 5.6:",
-   "bytes": 150666,
+   "bytes": 151092,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/README.md",
@@ -28639,7 +28639,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/cook-till-done.md",
    "title": "Cook till done",
-   "bytes": 7546,
+   "bytes": 6103,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/cook-till-done.md",
@@ -29107,7 +29107,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-only-tells-the-one-about-the-horse.md",
    "title": "He only tells the one about the horse",
-   "bytes": 8383,
+   "bytes": 6259,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-only-tells-the-one-about-the-horse.md",
@@ -29224,7 +29224,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-won-the-whole-argument-in-the-shower.md",
    "title": "He won the whole argument in the shower",
-   "bytes": 8574,
+   "bytes": 5873,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-won-the-whole-argument-in-the-shower.md",
@@ -30619,7 +30619,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/somebody-told-her-she-had-nice-hands.md",
    "title": "Somebody told her that she had nice hands",
-   "bytes": 8066,
+   "bytes": 6210,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/somebody-told-her-she-had-nice-hands.md",
@@ -31275,8 +31275,8 @@
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-meanest-little-word-there-is.md",
-   "title": "The meanest little word there is",
-   "bytes": 6833,
+   "title": "The meanest little word that there is",
+   "bytes": 6592,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-meanest-little-word-there-is.md",
@@ -31519,7 +31519,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-prayer-got-there-and-it-had-your-name-on-it.md",
    "title": "The prayer got there and it had your name on it",
-   "bytes": 7735,
+   "bytes": 5960,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-prayer-got-there-and-it-had-your-name-on-it.md",
@@ -31743,8 +31743,8 @@
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/there-are-eleven-words-for-sorry-in-this-house.md",
-   "title": "There are eleven words for sorry in this house",
-   "bytes": 8489,
+   "title": "There are eleven words for *sorry* in this house",
+   "bytes": 5472,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/there-are-eleven-words-for-sorry-in-this-house.md",
@@ -32311,7 +32311,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-split-the-check-and-found-out.md",
    "title": "They split the check and found out",
-   "bytes": 8430,
+   "bytes": 5971,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-split-the-check-and-found-out.md",
@@ -32868,8 +32868,8 @@
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-gets-to-be-in-a-hurry.md",
-   "title": "Who gets to be in a hurry",
-   "bytes": 7653,
+   "title": "Who gets to be in a hurry?",
+   "bytes": 6222,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-gets-to-be-in-a-hurry.md",
