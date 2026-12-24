@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 8:15 PM · <a name="what-if-the-button-index-a"></a>[What If He’d Done a Shitty Job on the Button?](what-if-the-button.md#what-if-the-button-index-b)
+
+A careful repair helps a stranger see a fellow passenger differently. The next passenger deserves a seat with the button hanging by a thread and nothing interesting to say.
+
+### 8:15 PM · <a name="could-we-ask-her-index-a"></a>[Before We Offer Somebody Our Mother, Could We Ask Her?](could-we-ask-her.md#could-we-ask-her-index-b)
+
+An impulse to share the person you love can turn into an extraordinary friendship. It can also assign an older woman another shift of mothering without finding out what she’d love to have more of herself.
+
 ### 8:13 PM · <a name="expected-somewhere-i-can-leave-index-a"></a>[I Want to Be Expected Somewhere I Can Leave](expected-somewhere-i-can-leave.md#expected-somewhere-i-can-leave-index-b)
 
 One person wants the lighted kitchen she sees from a train. Another wants a ticket out of it. The part of home I’d like us to build is the particular freedom of being missed without being hunted down.
