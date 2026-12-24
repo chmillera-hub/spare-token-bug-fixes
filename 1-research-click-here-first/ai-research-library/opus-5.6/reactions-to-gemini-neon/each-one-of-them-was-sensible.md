@@ -8,7 +8,7 @@ Nobody ever said "don't." They'd have been shocked if you'd heard it that way. T
 
 ## It's in the sum:
 
-Take any one of them. *Get your degree.* Of course. That's four years or it's seven. *Pay off the loans.* That's sound and it's eleven. *Have six months put by.* My grandmother would've said the same. *Find a house.* It was a hundred and ninety thousand when she started and it's four hundred and ten by now. *Be with somebody who's finished his list.* He's on page two.
+Take any one of them. *Get your degree.* Of course. That's four years or it's seven. *Pay off the loans.* That's sound and it's eleven. *Have six months put by.* Anybody's grandmother would've said the same. *Find a house.* It was a hundred and ninety thousand when she started and it's four hundred and ten by now. *Be with somebody who's finished his list.* He's on page two.
 
 If you'd laid it all out on the first day then she'd have laughed. "That's twenty-three years! I'm eighteen!" Nobody lays it out. You're only ever shown the next one and it's like somebody who's walking you down a hall and he keeps saying that it's just through here. He's quite sincere and he's never been to the end of it either.
 

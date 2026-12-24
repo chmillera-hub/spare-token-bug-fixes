@@ -42,6 +42,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and ninety-first batch on eight more Gemini essays:
+
+- **I'd look at what he's just stopped holding:** what to listen for when somebody says that you can work it out between yourselves.
+- **Nobody ever got safe by being the last house with its lights on:** on pulling the curtains.
+- **She hadn't got a tone and so it had to be that:** the drawer that they open for somebody who's calm.
+- **You can't run out of saying where the water is:** the worst lid of any.
+- **Look at his feet and he's in the doorway:** how to tell what a group's like.
+- ***It used to be about mice:*** how a rule forgets who it was for.
+- **It's all borrowed and it belongs to the cooks:** what somebody with a palace has really got.
+- **It's got a Thursday in it:** the difference between a card and some help.
+
 ## The three hundred and ninetieth batch on eight more Gemini essays:
 
 - **Which bit do you like?** a sentence that takes four seconds and says that there might be something about her that you don't know.
