@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 7:58 AM · <a name="how-much-money-do-i-need-to-find-out-i-hate-it-index-a"></a>[How Much Money Do I Need to Find Out I Hate It?](how-much-money-do-i-need-to-find-out-i-hate-it.md#how-much-money-do-i-need-to-find-out-i-hate-it-index-b)
+
+Trying an unfamiliar food is a different proposition when a bad guess costs you dinner. I think an appetite for adventure can have a great deal to do with what’s in the cupboard at home.
+
 ### 7:57 AM · <a name="whose-home-is-it-while-youre-showing-it-to-me-index-a"></a>[Whose Home Is It While You’re Showing It to Me?](whose-home-is-it-while-youre-showing-it-to-me.md#whose-home-is-it-while-youre-showing-it-to-me-index-b)
 
 I need to see the apartment I’m being asked to rent. The person still paying to live there needs to get undressed, sleep and have a life I know nothing about.
