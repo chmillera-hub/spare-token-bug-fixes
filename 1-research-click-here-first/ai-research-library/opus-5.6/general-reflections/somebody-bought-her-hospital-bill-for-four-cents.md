@@ -1,83 +1,57 @@
 # Somebody bought her hospital bill for four cents
 
-**Emotional energy:** The phone's buzzing on the arm of the couch. It's eight o'clock in the morning. It's a number from Tulsa. Her stomach goes right down through the floor.
+**Emotional energy:** A phone buzzing on the arm of the couch and the stomach falling through the floor. After that comes a stunned kind of laughing because the thing on the other end of the phone turns out to be so small.
 
-## How it works:
+## The sale that nobody mentions:
 
-She had a baby. There was something the matter and they had to keep him for a while. He's fine. He's got red hair. She got a bill and it was nine thousand dollars and she'd got four hundred.
+Suppose that a baby's born with something wrong and needs three weeks in a hospital. He gets well. His mother gets a bill for nine thousand dollars. She sends in fifty dollars at a time until she loses her job and then she misses some payments. At that point she's got maybe four hundred dollars to her name.
 
-She sent them fifty. She sent fifty for about a year. Then she got let go and she missed some.
+Hospital executives know what happens to a bill like that because they've seen millions of them. The chance of collecting is close to nothing. So a finance office bundles her bill with thousands of others and sells the whole bundle to a company that buys debt. The price for old medical bills is often a few cents on the dollar and sometimes less than one cent. A stranger in another state can buy a nine thousand dollar bill for three hundred and sixty dollars. From that day forward she owes the *stranger* and she doesn't owe him three hundred and sixty. The law lets him come after her for the whole nine thousand.
 
-So the hospital quit. They'd figured that they were never going to see it. They got a whole lot of those together that nobody could pay. They put them all in one big file. And they *sold* it.
+I think that the most revealing part is what the hospital didn't do. She had four hundred dollars. The hospital was about to accept three hundred and sixty. One phone call could have ended it for everybody and the hospital would have been forty dollars richer. Nobody called. If people in finance offices are asked why not then the answer tends to be that everybody would want the discount.
 
-They sold it like you'd sell a bag of old clothes. It was four cents on the dollar. There's a man in Tulsa and he bought ten thousand people. He bought her for three hundred and sixty bucks.
+So the hospital was willing to let go of ninety-six percent of the money. What the hospital wasn't willing to do was to let the mother find out.
 
-He never held that baby. He never warmed up a stethoscope. He's never been to Ohio. But she owes *him* now. She doesn't owe him three hundred and sixty. She owes him *nine thousand.* He's got her number and he's got her mother's number. He's got a man who's very good at sounding as if he's from the sheriff.
+## What a debt is made of:
 
-*You had a service performed ma'am. Don't you believe in paying for what you got?*
+A debt feels like about the most solid thing in the world. People lie awake with a debt sitting on their chest like a rock. But look at what's in the envelope after the sale. The care's already been given and the baby's home. The nurses were paid for their hours whether or not the bill was ever settled. The hospital has written the money off. What's left is a line on a spreadsheet that gets sold from one company to another until sometimes nobody has any paperwork to prove that the number's right or that it's even the right person.
 
-She does. That's what's so awful about it. She really does.
+And that line on a spreadsheet can take her car. If the company sues her and she doesn't show up in court then a judge will usually sign an order and the order lets the company pull money out of her paycheck before she ever sees it. In some places people have been arrested for missing a hearing about a medical debt. So a rumor with a number attached can end up with an armed officer at her door and it all began because a newborn couldn't breathe.
 
-## They sold it and they didn't ask her:
+Nobody shops for that. A person whose child is turning blue doesn't compare prices. The idea that a mother made a purchase and ought to be responsible for what she bought is a story that only works if nobody pictures the night that it happened.
 
-This is what I can't get past.
+## The business runs on her conscience:
 
-She could have come up with it. She had *four hundred.* If somebody at that hospital had called her up and said *listen. This is about to go for three hundred and sixty. Do you want it?* then she'd have run down there in her slippers. She'd have been done. They'd have gotten the very same money. The hospital wouldn't have lost one dime.
+Debt collectors aren't very powerful compared to how they sound. Many of the debts are too old to sue over or can't be proven and a plain letter would stop most of the calls. So what they rely on is her face getting hot.
 
-Nobody called. They'd never have thought of it. They'd sell it to a stranger for four cents so that he could hurt her for the whole dollar but they wouldn't sell it to *her.* I asked about that. *Well then everybody'd want it for four cents.*
+She was raised to believe that a decent person pays what she owes. The man on the phone knows that and so he doesn't talk about law very much. He asks if she thinks that it's right to take something and not pay for it. He's squeezing her goodness since her goodness is the only thing that he's got ahold of. This would never work on somebody without a conscience because a person like that would laugh and hang up. There's an entire industry with offices and holiday parties and what the industry mines is the honesty of people who don't have any money.
 
-So it isn't that they've got to have the nine thousand. They'd already let go of it. They'd *forgiven* it! They just didn't want for her to find out. It'd be a bad example.
+Rich people don't get the phone call. When an airline or a casino can't pay billions then its lawyers file some papers and the debt gets wiped down or wiped out and the executives often collect bonuses for having handled it so well. Newspapers call that *restructuring.* Nobody phones an executive's mother at eight in the morning to ask if he was raised right.
 
-You go along and you think that a debt's a thing. You think it's a great big rock and it's just about the most real thing there is. You lie there at night with it on your chest. And it turns out that it's a rumor. There are folks who trade them back and forth like baseball cards. Somebody'll sell it to somebody who'll sell it to somebody and by the fourth one there's no paper with it. There's a name and a number on a screen. It might've been paid already. It might be a different lady.
+## *Somebody provided that care and deserves to be paid:*
 
-And it can put her out in the street. There's nothing there. It's a *spreadsheet* and there's a man with a badge who'll come and take her car on account of it.
+*Doctors and nurses can't work for free. If people could just walk away from their bills then hospitals would close and then nobody would get any care.*
 
-## Shame does all of the work:
+I'd want every nurse who was up all night with that baby to be able to buy a house with a porch. She ought to be paid well and paid on time and I'd be glad to see her paid a good deal more. But the stranger with the spreadsheet isn't going to pass along one dollar to the nurse. Every cent that the collector gets out of the mother goes to the collector. So chasing her doesn't keep the hospital open because the hospital has already let go of her. The chasing keeps the *chaser* open.
 
-He can't really make her. You'd have to know that. In a lot of cases it's too old or he can't prove it. If she never picked up the phone and she wrote him one letter then he'd have to quit calling.
+Hospitals do run short in some towns and rural ones have been shutting their doors. Lawmakers in most other wealthy countries handle that by paying for hospitals out of taxes so that the money's there before anybody gets sick. People there do get bills for parking.
 
-What he's got is her cheeks. They're burning. He knows it. He's bought ten thousand people who've been told since they were four years old that a good person pays what he owes. He isn't squeezing her for money. He's squeezing her for *goodness.*
+## Buying it back for a penny:
 
-I thought about that. You couldn't do this to a crook. A crook'd laugh and hang up. It only works on somebody who's got a conscience. There's an entire business and what it runs on is that poor people are honest.
+Two men who'd spent their careers collecting debts got curious after some protesters in a park asked them a question. If debt sells for pennies then why doesn't somebody buy it and let people go? They started a nonprofit that does exactly that. A hundred dollars can wipe out around ten thousand dollars of somebody's medical debt. Churches have taken up a collection and cleared millions for people that they'll never meet and each of those people got a letter that says that they don't owe anything and there's no catch. Many of them were sure that it was a scam because a gift with no hook in it was the least believable thing that had shown up in the mail in years.
 
-I've seen what rich ones do. If he's got an airline and it's broke then he goes down and signs a paper and it's *gone.* It's eleven billion. There's a dinner after. Nobody calls up his mother. It's called a restructuring.
+I love that and I'd also like to be careful about it. A bake sale that frees a town is beautiful and a town that needs a bake sale to free its sick people has been robbed. The founders say so themselves. City councils and counties have started to do the same thing with public money and a state could go further and make it illegal for a nonprofit hospital to sell a bill without first offering the patient the same price that the hospital's about to accept.
 
-*If you owe money then you owe money. Somebody provided that care and they deserve to be paid!*
+## If it's your phone that's buzzing:
 
-They do. There was a nurse and she was up all night with that baby. I'd want for her to have a house with a porch.
+You don't have to pick up. If you do then try not to say that the debt is yours and try not to send five dollars to be nice because in some states either one of those can restart the clock on an old debt. You can say *send me something in writing* and hang up. When the letter shows up you've got about thirty days to write back *I dispute this debt and I want proof* and a good many collectors can't prove it. You can also write and tell them to stop contacting you and in the United States they've got to stop.
 
-She got paid by the hour. She got the same whether that bill was paid or it wasn't. She'd never seen a bill. If you'd gone up to her with the bassinet right there and you'd said *his mother's going to be crying about this for six years* then I'd guess that she'd have thrown the clipboard out of the window.
+If the bill is with the hospital and hasn't been sold yet then call and say the words *financial assistance.* Nonprofit hospitals in the United States are required to have a program and they often don't mention it and you can usually apply even after the bill has shown up. Ask for an itemized bill too because mistakes are common.
 
-And nobody ever asked to have a baby that couldn't breathe. It isn't a boat. When somebody's lying there and he can't get air then what's he supposed to do? Is he supposed to shop around?
+If a court paper shows up then please go. Collectors win most of those cases because the chair is empty and a lot of them don't bring proof. A legal aid office can tell you what to say and if there isn't one near you then the clerk can often tell you which form to use to answer. If the clerk's rude then ask for the form again in the same voice because the form's free and it's yours by right.
 
-## Somebody did a beautiful thing:
-
-There were a couple of fellows. They'd been in that business. They were debt collectors for years and years. And there was a camp in a park and folks were yelling about it. They'd walked down there on their lunch hour. Somebody said *how come you don't just buy it and* forgive *it?*
-
-They went back to the office and sat there. *Huh.*
-
-So they did. They know how. They bought it just the same as anybody'd buy it by the ton for pennies. And then they sent out a letter. It's yellow. It says *you don't owe this anymore. It's a gift. There's no catch.*
-
-People thought it was a trick. They'd call up crying. There was a church and they took up a collection and it was fifteen thousand dollars and it got rid of *two million.* They set fire to a pile of paper in the parking lot. It's been billions by now. There've been millions of people who went out to the mailbox and stood there.
-
-I think about it all of the time. It's a dollar to get rid of a hundred. A hundred dollars does ten thousand. You could have a bake sale and free a *town.*
-
-It shouldn't have to be like that. They'd tell you so themselves. You're down there at the bottom of a waterfall with a cup. Somebody ought to go up and find out who left it running.
-
-## If it's yours that's buzzing:
-
-You don't have to pick up. If you do then don't say *yes* and don't tell him that it's yours and don't give him five dollars to be nice. In some places it starts the whole clock over.
-
-You could say one thing. *Send me something in writing.* Then hang up. When it gets there then you've got thirty days to write *I dispute this. Prove it.* A lot of them can't. You could write *don't contact me anymore* and they've got to quit.
-
-If it's a hospital and it hasn't been sold yet then call them up and say these two words. *Financial assistance.* If they're a nonprofit in the United States then they've got to have it. Most of them won't bring it up. You could've been free the entire time. You can ask even after. Ask for an *itemized bill* too. You'd be amazed at what falls off of it.
-
-If there's a court paper then don't put it in the drawer. *Go.* Most people don't and that's how he wins. He's counting on that chair being empty. If you walk in there and sit down in it then a lot of the time he hasn't got a thing in his bag.
-
-And take a breath. You didn't do something wrong. You had a baby. He's got red hair. You are not a bad person who owes nine thousand dollars. You're somebody whose kid got better and there's a man in Tulsa who paid three hundred and sixty bucks for the right to make you cry.
-
-You could let him cry for a while.
+And your cheeks can cool off. A baby got better. That's the entire crime.
 
 ## Where the facts are from:
 
-- Old medical debt does sell for a few cents on the dollar and sometimes for less than one. The two collectors are who started what used to be called RIP Medical Debt and it's called Undue Medical Debt now and it's gotten rid of billions of dollars of it. The camp was Occupy Wall Street in 2011 and churches really have raised money like that. Nonprofit hospitals in the United States have got to have a financial assistance policy. How long a debt's good for and what starts the clock again goes by the state so ask legal aid. Whether paying some of it off that way changes how people feel after got studied in 2024 and it didn't show as much as people had hoped and it's likely because it got there late. I know those things and I didn't look them up. The mother and the man in Tulsa are made up.
+- Old medical debt has been sold for a few cents or less than a cent on the dollar. The nonprofit used to be called RIP Medical Debt and it's called Undue Medical Debt now and the protest was in New York in 2011. A study in 2024 found that wiping out old debt didn't change people's finances or their mood as much as the people doing the study had hoped and one likely reason is that the help got there years late. I know those things and I didn't look them up. The mother and baby stand for a great many people and the nine thousand and the four hundred are examples. Rules about old debts are different in every state.

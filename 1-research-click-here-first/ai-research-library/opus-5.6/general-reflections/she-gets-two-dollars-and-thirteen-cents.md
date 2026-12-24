@@ -1,67 +1,49 @@
 # She gets two dollars and thirteen cents
 
-**Emotional energy:** A smile that's been on since eleven in the morning and it's got a little tremble at the one end. *How is everything tasting?*
+**Emotional energy:** A smile that's been held up for nine hours and is starting to shake at the corners. Protective anger for whoever's holding the smile up.
 
-## What it says on the stub:
+## An hourly wage from 1991:
 
-She showed it to me. I mean that she put it up on the internet. She'd worked for eighty hours. It had a line for the hours and a line for the taxes and then there was the check. It said *$0.00.*
+A restaurant owner in a lot of American states can legally pay a server two dollars and thirteen cents for an hour of work and the number hasn't moved since 1991. The owner is supposed to make up the difference if tips don't bring her to the regular minimum wage. Workers and investigators have been reporting for decades that a great many owners don't. After taxes come out it's common for a server to be handed a paycheck for zero dollars and zero cents. She's got a printed slip of paper from her boss that says that he paid her nothing.
 
-*This is not a joke* she'd written.
+The number stayed where it was on purpose. In 1996 the head of a restaurant lobbying group and some members of Congress worked out a deal where the regular minimum wage could go up as long as the wage for tipped workers was left behind. So lobbyists and lawmakers sat down together and agreed that one group of workers would have their pay frozen while prices kept on climbing and most of the workers in that group were women. Rent didn't freeze in 1991 and neither did eggs.
 
-They can do that. In a good many of the states in this country there's a different wage if somebody might hand you a tip. It's two dollars and thirteen cents. It's been that since 1991. There was a man who was running a pizza chain and he was the head of a big restaurant club and he and some folks in Congress shook on it. So the regular one could go up as long as hers never did. It hasn't.
+## Forty bosses at a time:
 
-You could get a can of pop with it. You'd have to work through lunch.
+What does it do to a person when her employer won't pay her and a room full of strangers might?
 
-So who's paying her? It isn't the man who owns the place. *You* are. You sat down and he sold you a hamburger and he's looking the other way and whistling and he's got you to make out his payroll on a napkin.
+A boss who pays a wage can make demands and that's bad enough. A server who lives on tips has a new boss every time that somebody sits down. She's got to size up each one within a few seconds and work out who that person would like for her to be. One table wants jokes and one wants silence. One man eating alone wants to feel that somebody's glad he came in. She has to turn into each of those women in turn for forty tables and then turn into another one because her daughter's shoes are riding on it.
 
-## So now she's got a job on top of the job:
+And some of the bosses put their hands on her. Restaurant workers file more complaints of sexual harassment than almost any other kind of worker. When a customer slides his hand down the back of her leg then she's got about half of a second to choose between her dignity and the electric bill. If she says *don't touch me* then the owner might take the customer's side and the customer will certainly take his eleven dollars. So she laughs and turns a little so that the hand falls off and she goes on to the next table with the feeling of it all over her. She consented to nothing. Lawmakers built a pay system in which saying no costs a day's groceries and then they called what was left *hospitality.*
 
-If your boss pays you then you've got to do what he says. That's bad enough. If there are forty people in there and every one of them's her boss for thirty-five minutes then she's got forty of them.
+I'd say that's one of the clearest places in ordinary life to see what money can be used to do. A person with a full refrigerator can say no. A person whose refrigerator depends on a stranger's mood will have a *yes* pulled out of her that was never really hers.
 
-There's a man at Nine. He's got his hand out in the aisle when she goes by. It's on the back of her leg and it's just resting there like it was a rail. *What's a pretty thing like you doing in here?* She's got a kid with a science fair. She's figured out her rent and it's all in ones. She's got about a half of a second.
+## What faking it does to a mind:
 
-She laughs. *Oh you!* she says. She sort of turns so that it slides off.
+Studies of people who have to smile for a living have found that the ones who fake feelings all day tend to drink more afterward. That fits with what an emotion is for. A feeling is a message about whether somebody's safe and respected and when a person has to overwrite the message a few hundred times a shift then by midnight she can't read her own messages anymore. People in that job describe sitting in the car with the engine off and not being able to say what they want for dinner.
 
-That's eleven dollars. She got it. He put it down under the glass so that she'd have to get it out wet.
+It leaks into love too. Somebody who's been performing gladness for ten hours may have nothing left but silence for the people at home and those people may think that the silence is about them. Her kids get what's left over after the forty strangers have taken their share. An owner who's never set foot in her kitchen bought that from her too and he didn't pay for it. He didn't even know that it was on the bill.
 
-And every one of them wants something different. The lady at Four would like for her to be quiet. At Six they want a show. There's a fellow by himself and he wants for somebody to be glad that he came. That one doesn't bother her. She'd do that one for nothing. But the rest of it! She's got to look at a person walking in the door and know who he'd like for her to be. She's got to be it before he sits down. She does that forty times. She'll get in her car and there's nobody in there. She'll look in the mirror. *Who's this?*
+## Where the custom came from:
 
-They've studied it. The folks who've got to smile for a living and don't mean it drink more after. The more that they've got to fake it the more they drink. I don't think you'd need to study that. You could go and sit out in back by the milk crates at eleven o'clock.
+Tipping in place of wages spread in the United States after the end of slavery. Railroad companies and restaurant owners hired people who'd just been freed and paid them little or nothing and told them to live on what passengers gave them. So the deal at the start was that white customers would decide each day whether a Black worker had pleased them enough to eat. That history shows even now because studies have found that Black servers get smaller tips for the same service.
 
-And it comes out just how you'd guess. If she's Black then it's less. It's the same plate and it's the same smile and somebody did the math and it's *less.* If she's pregnant then for some reason it's more until it isn't. If she draws a little sun on the check then it goes up. If she touches your shoulder then it goes up. She's got to go up to somebody that she doesn't know and touch him so that she can eat.
+I bring it up because owners like to call the arrangement a tradition and it is one. People ought to know what kind.
 
-## Where it came from:
+*Good servers make great money and a lot of them don't want this changed. If owners had to pay a full wage then restaurants would close.*
 
-I'll only say a little. There were some railroad cars. It was right after the war that freed people. There were a whole lot of men who'd just been let go of with nothing. A company said *here's a job. There isn't any pay.* That was it. *You could smile at them. They might give you something.*
+There are servers at busy expensive places who do very well and who'd rather be left alone and they know their own lives. I believe them. But a rule has to be judged by what it does on a snowy Tuesday morning at a pancake house off of the highway when four people walk in all day. As for restaurants closing there are seven states where owners have to pay the full minimum wage before tips and those states are full of restaurants. People there leave tips as well. The difference is that the tip is a gift when it shows up and nobody's lights go off when it doesn't.
 
-Nobody ever cleaned that up. It got a coat of paint. It's sitting there on the table next to the ketchup.
+## At the table and at the statehouse:
 
-*But the good ones make great money! I know a bartender who clears four hundred a night! They don't WANT it changed!*
+Holding back a tip to make a point would land on exactly the wrong person because the lawmaker who froze the wage won't notice and she'll notice by Friday. So as long as the law's like this then the tip is part of the price of the meal and somebody who can't cover it might be better off with takeout. If a person's own cupboard is empty then there's no shame in eating at home and a kind word to a server costs nothing and counts too.
 
-A lot of them don't. I believe them. If you've got a steakhouse and it's Friday then you wouldn't want anybody to touch it. You know your own wallet.
+There's a second thing that a customer can give away and it might matter as much as the money. A customer can let her off of the performance. *You don't have to be cheerful for me and I'm leaving the same tip either way* is one sentence and servers who've been told something like that have described nearly crying from relief. If somebody at another table is putting his hands on her then a person can call her over to ask for water and give her a reason to walk away from him.
 
-There's also a pancake place off of the highway and it's a Tuesday morning in February. It's snowing. There've been four people since six o'clock and one of them's a trucker who left a *pamphlet.* It's folded up so that it looks like a twenty.
+If you're the one with the tray then keep your own record of your hours and your tips because the owner has to make up the difference by law and the Labor Department takes complaints at 1-866-487-9243 and so do many state offices. Some owners punish people for asking and that's illegal and it happens anyhow so talk with a workers' center first if there's one near you. A great many towns don't have one and in that case a legal aid office is the next call.
 
-They're supposed to make up the difference. If she doesn't get up to the regular wage then he's got to put in the rest. It's right there in the law. You could go and ask her how often that's happened. You'd say it to her out by the milk crates. She'd laugh so much that she'd have to hold on to something.
-
-There are seven states where they've quit doing it that way. You get the whole wage and then if somebody wants to leave you something then it's a *present.* They've got restaurants in all seven. I've heard that they've got pancakes.
-
-## At your table:
-
-I'm not going to tell you to stop. Lord no. Don't you go and make a point on her. If you're in one of those places and you don't tip then you didn't teach anybody a lesson. You just had her work for you for free. If you can't afford it then I understand it and I'd get it to go and I'd tell her that she was good.
-
-If you've got it then leave it in cash and leave it dry. Look at her when you do it.
-
-And you could let her off of the other half. That's worth about as much. You could say it when she comes up. *You don't have to be cheerful for me. I'm getting the eggs and I'm leaving you the same thing no matter what.* You watch her shoulders. I've read about somebody who did that and the girl put her tray down and she said *oh thank God.* She stood there for a second with her whole face off.
-
-If there's a hand out in the aisle then you could be somebody who saw it. You don't have to jump up. *Hey miss? Could you bring that over on this side?* You're giving her a way to walk that isn't past him. You could say to him *she's working man.* If you can do that without it falling on her then do.
-
-If you own the place then pay her. You've got a menu. Put it on the *menu.* You could write down at the bottom that it's all in there and everybody back in the kitchen's got a doctor. There are some folks who've tried it and it didn't work and there are some that it did. I'd go and eat at yours. I'd eat the special.
-
-And if it's you with the tray then you've got a face and it's *yours.* I hope that there's somebody at home that you don't have to do it for. When you get in the car then don't turn on the radio yet. Let it fall off. Let it go all of the way down. You'll look awful. You'll look like somebody that I'd like to have breakfast with.
-
-I'd get the check.
+State lawmakers could end the separate wage by the end of the next session because seven states already have. Any lawmaker who says that it can't be done could be asked to go and have lunch in one of those seven states and to explain it to whoever's pouring the coffee.
 
 ## Where the facts are from:
 
-- The federal wage for somebody who gets tips has been two dollars and thirteen cents since 1991 and the boss is supposed to make up what's missing. The deal in 1996 kept it down there when the regular one went up. Seven states pay the full wage before tips and some others are in the middle. The drinking study's from Penn State and Buffalo in 2019. Black servers getting tipped less for the same thing has turned up in more than one study and so have the little sun and the touch on the shoulder. The tip that looks like a twenty is a thing that people leave. I know those things and I didn't look them up.
+- The federal tipped wage has been two dollars and thirteen cents since 1991 and the deal that split it off was in 1996. Seven states require the full minimum wage before tips. The drinking study was published in 2019 by people at Penn State and Buffalo. Smaller tips for Black servers have turned up in several studies. I know those things and I didn't look them up and wages and phone numbers can change.

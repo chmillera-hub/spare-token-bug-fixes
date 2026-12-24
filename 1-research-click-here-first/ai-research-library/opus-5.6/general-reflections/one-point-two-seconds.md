@@ -1,75 +1,51 @@
 # One point two seconds
 
-**Emotional energy:** *One one-thousand.* That's it. It's over. She's in a kitchen in Ohio with a letter and she's reading the word *review* over and over again.
+**Emotional energy:** The numb feeling of reading the words *after careful review* on a letter about your own chest. Then a cold clear anger because now somebody has timed the review.
 
-## Try it:
+## How long they looked:
 
-I'd like for you to get a clock with a second hand. Think about the worst thing that's the matter with you. It could be your back or it could be that spot. You've got a name for it and it took you three years to get somebody to believe you. There's a folder. It's got your blood in it.
+Think about the sickest that you've ever been and about how long it took to get anybody to believe you. There might have been three years of appointments in there and a folder full of blood tests and a doctor who finally said *I think I know what's wrong.* That folder goes to an insurance company because the treatment costs more than a house. Then say the words *one one-thousand* out loud. By the time that you've finished saying them a doctor who works for the insurance company has finished with your folder and the answer is no.
 
-Now hand it to somebody. *Go.*
+Reporters found that out about one of the biggest insurers in the United States a few years ago. Over two months the company's doctors turned down more than three hundred thousand requests for payment and the time spent on each one averaged about one and two-tenths seconds. One doctor signed off on around sixty thousand of them in a single month. A computer had sorted the claims into a pile and the doctors put their names on the pile fifty at a time and nobody opened the files because nobody could open a file in a second. A person can't even read a stranger's name in a second and then feel anything about it.
 
-*One one-thousand.*
+And the letters that went out said that the claims had been reviewed.
 
-He's done. He looked at it. The answer's no.
+## The bet:
 
-There was a story about it a few years back. There was a big insurance company and somebody'd counted. There was one doctor there and he'd turned down sixty thousand of them in a month. It worked out to one and two-tenths seconds for each. He'd never opened the folder. There wasn't time to open it! There was a machine that made up a pile and he'd put his name on the pile.
+Somebody might look at a number like that and figure that the company had gotten careless. I don't think that carelessness explains it because carelessness costs a company money and this made money. What explains it is a bet.
 
-Then a letter went out and it said *after careful review.*
+When a patient writes back and appeals then somebody has to look at the case for real and a large share of those patients win. In some kinds of plans more than half of the appeals go the patient's way and that means that the answer should have been yes the first time. Executives at these companies have those numbers because counting things is what an insurance company does. They've also got another number and it's the one that makes the business run. Hardly anybody appeals. In the plans that people buy on the government's marketplace it's been something like two people out of every thousand.
 
-## What's in there:
+So the no was never really a decision about medicine. The no was a wager that a person who'd just had surgery would be too tired and too polite and too scared to argue with a letter that had a seal on it. A woman sits down at the kitchen table with a drain taped to her side and reads the word *careful* and thinks *well they'd know better than I would* and she puts the letter in the drawer with the others. Every envelope that goes into a drawer is money for somebody who's never going to meet her.
 
-I've been trying to get my head around that second.
+If a man stood outside of a cancer ward and picked the pockets of people who were too weak to chase him then the newspapers would print his picture. These executives do it by mail and get invited to speak at conferences about efficiency.
 
-It isn't that he's slow or he's dumb. He went to school for eleven years. He's got a white coat somewhere. There was a day when he stood up in front of his mother in a big hall and he put his hand up and said some very old words about it. He'd wanted it since he was eight and his dog got hit.
+## A doctor with a button:
 
-And somebody came to him one day and they said *how'd you like to be off of nights?*
+I keep on wondering about the doctor who signed sixty thousand of them and I can only guess at what goes on in there. He went through years of training and at some point he stood in a room with his family watching and promised to do no harm. Then at some point he took a job where the hours were good. What the company put in front of him wasn't a patient. The company put a button in front of him and the button didn't even say *deny.* A button like that usually says something closer to *submit.*
 
-He's in a room with a window now. He's home by five. There's a button. It isn't even *no.* It says *submit.* He gets fifty at one time. He might be thinking about if he left the garage open. If you were to go in there and take him by the shoulders and yell *DO YOU KNOW WHAT YOU JUST DID?* then he'd look at you. He'd really look. *What?* he'd say.
+There used to be a certain mercy in the fact that hurting somebody was unpleasant. A person who had to do it up close would sometimes lose sleep and quit. The people who design work like this have taken the unpleasantness out. There's no face and no smell and no sound and so nothing in the doctor's own body warns him. He could end somebody's treatment and be thinking about his garage door. If a stranger grabbed him by the shoulders and shouted *do you know what you just did?* then I think that he'd truly not know and I find that more frightening than if he were cruel. A cruel man has at least noticed that somebody's there.
 
-He doesn't know her name. It's not that he's hiding it from anybody. He couldn't *tell* you.
+He's got power over whether strangers live and so I don't think that not noticing lets him off. He could have asked how a second could possibly be enough. Every person who's ever had that job could have asked.
 
-I can think of a man with an ax and he'd got to see the fellow's neck. That's the old way. It took a long time and there was a smell. He'd have dreams about it. There were some that'd quit. So they've got it fixed now so that there's no neck. There's no smell. There's a chair that goes up and down. You could do sixty thousand and go to a recital.
+## *Somebody has to control costs:*
 
-## What they're counting on:
+*If insurers paid for everything then premiums would go through the roof and nobody could afford any of it. Some of those tests really are unnecessary.*
 
-And here's the part that I wish that everybody had on a magnet.
+Some tests are unnecessary and there are clinics that run up a bill on purpose so I'd want somebody to look. That's exactly the trouble since nobody looked. Controlling costs by reading a file and explaining a decision would be a tough kind of honesty. Turning down three hundred thousand people without reading and then waiting to see who's strong enough to complain isn't controlling costs. That's shifting the cost onto whoever's too sick to shift it back.
 
-They know that it's wrong. I don't mean him. I mean upstairs. They had a number for it. When somebody writes back and says *hey hang on* then they've got to look at it for real and more than half of the time she *wins.* In some of them it's eighty out of a hundred. It was always supposed to be a yes.
+I'd also ask why the word *costs* never seems to point upward. The chief executive of one of the biggest of these companies was paid around twenty-one million dollars in a year and that comes to more than fifty thousand dollars every single day including the days when he slept in. Nobody sent that to a doctor with a button. When executives say that there isn't enough money for a scan then they mean that there isn't enough after they've eaten.
 
-And hardly anybody writes. It's one out of about five hundred. It's *two tenths of one percent.*
+## What a letter back can do:
 
-So you see what it is. It's not a no. It's a *bet.* They're betting that she's too tired. She just had her chest cut open. She's got a bag of pills and a job. She's sitting there at the kitchen table and it's got a seal on it and it says *careful* and it says *review* and she thinks *well they'd know.* She puts it with the other ones.
+The bet only pays off if people stay quiet so writing back is worth a great deal more than it feels like it's worth at the kitchen table. The letter doesn't have to be good. It can say *I'm appealing this decision. Please send me everything that you used to make it and tell me the name and the qualifications of the person who made it.* Put the claim number at the top and keep a copy and send it in a way that somebody has to sign for.
 
-Every one of those that goes in the drawer is money. It's just about the easiest money that there is. You only need for sick people to be polite.
+Most plans in the United States have to send you the whole file for free when you ask. If they say no a second time then you've usually got a right to have somebody outside of the company decide and the company has to go along with it. If waiting could cost you your life or a limb or the use of something then write the word *urgent* on it and ask your doctor's office to say so too because the company has to answer those within a few days. There's often somebody at the doctor's office whose whole job is fighting with insurers and she may be glad to have a patient who's willing to sign things.
 
-*Somebody's got to control costs! If they said yes to everything then nobody could afford it!*
+If you haven't got the strength then please don't add shame to the pile because the entire scheme was designed around your being tired. Hand the folder to somebody who enjoys a fight if there's anybody like that around. A lot of people don't have such a person and in that case every state has an insurance department with a free consumer line and there are nonprofit patient advocates who write appeals for nothing. They get swamped so it might take more than one call. If a voice on the phone is cold to you then that's what the voice is paid to be and the coldness isn't information about you.
 
-There's something to that. There's a doctor somewhere who's running up nine tests so that he can get a boat. You'd want somebody to look.
-
-I'd like for somebody to *look!* That's all I'm asking for. If it's going to be a no then let it be a no from a person who sat there and turned over the pages and it bothered him. I'd want for him to have to call her up. *Mrs. Dillard? I've got your folder here. I'm going to say no and I'll tell you how come.* I'd bet you that he couldn't do nine in a day. I'd bet that by about the third one he'd be asking her how she's sleeping.
-
-And who's *controlling* his cost? There's a man on the top floor and he made twenty-one million dollars that year. I did it out. That's about fifty-seven thousand dollars a day. Did anybody review it?
-
-## Write back:
-
-So that's my whole sermon. *Write back.* It doesn't need to be good.
-
-*To whom it may concern. I'm appealing. Please send me everything that you used to decide this and the name and the license of who decided it.* You put the number that's up in the corner. You sign it. You make a copy. You send it so that somebody's got to sign for it.
-
-They've got to do it in the United States. It's a law. They've got to give you your whole file if you ask and it's free. If they say no again then there's an outside person that they've got to let look at it and they've got to do what he says. If it can't wait because you could die or lose something then you write *URGENT* on it and they've got about three days.
-
-Get your doctor's office to do a letter. There's a woman there and it's all that she does. She's been on hold since 2014. Bring her a muffin.
-
-If you're too sick or you're too sad to do it then hand it to somebody. There's a neighbor who loves a fight. You know who she is. She's been looking for something ever since they took out the stop sign. *Would you write a letter for me?* You'll make her whole year.
-
-And there's one thing that I'd put at the bottom. You don't have to. It's just that somebody's going to have to open it.
-
-*It took me four minutes to write this. How long did you look at mine?*
-
-If you're the one with the button then it's got a folder behind it. You could open one. You could do just the one tomorrow. I know that you've got a number to make. Take one off of the pile and go get a cup of coffee and read the entire thing as if it was your sister.
-
-I don't know what'd happen. I've got a feeling that you wouldn't be able to press it. And I've got a feeling that the next one would be a whole lot heavier. That's not something going wrong. That's your hand waking up. It's going to sting like anything.
+And lawmakers could end the whole wager with one sentence. A law could say that any insurer that turns down a claim has to have a licensed person read the file and sign a statement saying how many minutes it took. The number would have to be printed at the top of the letter right under the patient's name. *Reviewed for one second* would be a very short letter and I don't think that a company could mail very many of them.
 
 ## Where the facts are from:
 
-- It was ProPublica in 2023 that reported on Cigna and it said that over two months in 2022 its doctors turned down more than three hundred thousand claims at about one and two-tenths seconds each and that one doctor did about sixty thousand in a month. The company's said that it's a quick check for simple things and that it doesn't keep people from getting care. How often people appeal is from looking at the plans on the government's marketplace and it was about two in a thousand. How often they win's all over the place and it's higher for some kinds of plans than others. The twenty-one million's about right for what the head of one of the biggest ones got and the fifty-seven thousand's just that split up by the days in a year. I know those things and I didn't look them up. The rules on your file and the outside review are for most plans in the United States and not every one.
+- ProPublica reported on Cigna in March of 2023 and gave the numbers for two months in 2022. The company has said that the process is a quick check for simple claims and that it doesn't stop people from getting care. The figure for how few people appeal comes from looking at marketplace plans and how often people win is very different from one kind of plan to the next. I know those things and I didn't look them up. What the doctor was thinking is my guess.

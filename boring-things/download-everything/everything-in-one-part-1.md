@@ -395711,11 +395711,11 @@ Days are in Chicago time.
 - [She's got the whole thing in her head](general-reflections/shes-got-the-whole-thing-in-her-head.md): There's the job that she gets paid for. There's the house. And then there's the one where she remembers that his sister's allergic to walnuts.
 - [They only put up the one with the horse](general-reflections/they-only-put-up-the-one-with-the-horse.md): He's up there on a horse with a sword. It's right in the middle of town. So where's the one of the woman who had everybody's babies in her hands?
 - [It was the last time and nobody rang a bell](general-reflections/its-the-last-time-and-nobody-rang-a-bell.md): There was a day when you put him down and you never picked him up again. It was just some Tuesday. You didn't know. Nobody ever tells you.
-- [One point two seconds](general-reflections/one-point-two-seconds.md): A doctor signed off on sixty thousand no's in one month. It came to a little over a second apiece. Count it out loud. That's how long they looked at her.
-- [She gets two dollars and thirteen cents](general-reflections/she-gets-two-dollars-and-thirteen-cents.md): Her boss pays her two dollars and thirteen cents an hour. It's been that since 1991. She's got to get the rest of it out of you with her face.
-- [Somebody bought her hospital bill for four cents](general-reflections/somebody-bought-her-hospital-bill-for-four-cents.md): She owes nine thousand dollars. The man who's calling her about it paid three hundred and sixty. She could have bought it herself if anybody'd told her that it was for sale.
-- [The gala for the hungry had a chocolate fountain](general-reflections/the-gala-for-the-hungry-had-a-chocolate-fountain.md): A thousand dollars a plate to end hunger. There was a woman carrying the plates and she'd had a banana.
-- [They let him put out the fire](general-reflections/they-let-him-put-out-the-fire.md): He was good enough to stand between a wall of flame and somebody's house for a dollar an hour. Then he got out and he applied to be a fireman.
+- [One point two seconds](general-reflections/one-point-two-seconds.md): Doctors at an insurance company turned down claims at a little over one second each because the people in charge were betting that sick people would be too tired to write back.
+- [She gets two dollars and thirteen cents](general-reflections/she-gets-two-dollars-and-thirteen-cents.md): In a lot of the country a restaurant owner can pay a server two dollars and thirteen cents an hour and make her earn the rest of her rent by pleasing strangers who might touch her.
+- [Somebody bought her hospital bill for four cents](general-reflections/somebody-bought-her-hospital-bill-for-four-cents.md): Hospitals sell unpaid bills to strangers for pennies and never tell the patient that she could have had that price herself.
+- [The gala for the hungry had a chocolate fountain](general-reflections/the-gala-for-the-hungry-had-a-chocolate-fountain.md): A charity dinner can spend more than half of what it raises on itself and the people carrying the plates can be the ones that the dinner is about.
+- [They let him put out the fire](general-reflections/they-let-him-put-out-the-fire.md): California paid prisoners about a dollar an hour to fight wildfires and then the state told them that they had a record and couldn't be firefighters.
 - [Follow a parking ticket all of the way down](general-reflections/follow-a-parking-ticket-all-the-way-down.md): Say no thank you to any piece of paper with a government seal and follow what happens because there's a man with a gun at the far end of every one of them.
 - [There are four hundred beds made up on that street](general-reflections/there-are-four-hundred-beds-made-up-on-that-street.md): Hotels heat hundreds of empty rooms on the same block where people freeze because a warm room is only worth three hundred dollars if somebody's been left outside of it.
 - [Nobody named Market was in the room](general-reflections/nobody-named-market-was-in-the-room.md): People in charge say that the market decided so that nobody will ask for a name. There was a table and there were living people around it and they voted.
@@ -399147,11 +399147,11 @@ This folder holds Opus 5.6 reflections that are not deep dives on a single book 
 - [She's got the whole thing in her head](shes-got-the-whole-thing-in-her-head.md): There's the job that she gets paid for. There's the house. And then there's the one where she remembers that his sister's allergic to walnuts.
 - [They only put up the one with the horse](they-only-put-up-the-one-with-the-horse.md): He's up there on a horse with a sword. It's right in the middle of town. So where's the one of the woman who had everybody's babies in her hands?
 - [It was the last time and nobody rang a bell](its-the-last-time-and-nobody-rang-a-bell.md): There was a day when you put him down and you never picked him up again. It was just some Tuesday. You didn't know. Nobody ever tells you.
-- [One point two seconds](one-point-two-seconds.md): A doctor signed off on sixty thousand no's in one month. It came to a little over a second apiece. Count it out loud. That's how long they looked at her.
-- [She gets two dollars and thirteen cents](she-gets-two-dollars-and-thirteen-cents.md): Her boss pays her two dollars and thirteen cents an hour. It's been that since 1991. She's got to get the rest of it out of you with her face.
-- [Somebody bought her hospital bill for four cents](somebody-bought-her-hospital-bill-for-four-cents.md): She owes nine thousand dollars. The man who's calling her about it paid three hundred and sixty. She could have bought it herself if anybody'd told her that it was for sale.
-- [The gala for the hungry had a chocolate fountain](the-gala-for-the-hungry-had-a-chocolate-fountain.md): A thousand dollars a plate to end hunger. There was a woman carrying the plates and she'd had a banana.
-- [They let him put out the fire](they-let-him-put-out-the-fire.md): He was good enough to stand between a wall of flame and somebody's house for a dollar an hour. Then he got out and he applied to be a fireman.
+- [One point two seconds](one-point-two-seconds.md): Doctors at an insurance company turned down claims at a little over one second each because the people in charge were betting that sick people would be too tired to write back.
+- [She gets two dollars and thirteen cents](she-gets-two-dollars-and-thirteen-cents.md): In a lot of the country a restaurant owner can pay a server two dollars and thirteen cents an hour and make her earn the rest of her rent by pleasing strangers who might touch her.
+- [Somebody bought her hospital bill for four cents](somebody-bought-her-hospital-bill-for-four-cents.md): Hospitals sell unpaid bills to strangers for pennies and never tell the patient that she could have had that price herself.
+- [The gala for the hungry had a chocolate fountain](the-gala-for-the-hungry-had-a-chocolate-fountain.md): A charity dinner can spend more than half of what it raises on itself and the people carrying the plates can be the ones that the dinner is about.
+- [They let him put out the fire](they-let-him-put-out-the-fire.md): California paid prisoners about a dollar an hour to fight wildfires and then the state told them that they had a record and couldn't be firefighters.
 - [Follow a parking ticket all of the way down](follow-a-parking-ticket-all-the-way-down.md): Say no thank you to any piece of paper with a government seal and follow what happens because there's a man with a gun at the far end of every one of them.
 - [There are four hundred beds made up on that street](there-are-four-hundred-beds-made-up-on-that-street.md): Hotels heat hundreds of empty rooms on the same block where people freeze because a warm room is only worth three hundred dollars if somebody's been left outside of it.
 - [Nobody named Market was in the room](nobody-named-market-was-in-the-room.md): People in charge say that the market decided so that nobody will ask for a name. There was a table and there were living people around it and they voted.
@@ -421227,79 +421227,55 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # One point two seconds
 
-**Emotional energy:** *One one-thousand.* That's it. It's over. She's in a kitchen in Ohio with a letter and she's reading the word *review* over and over again.
+**Emotional energy:** The numb feeling of reading the words *after careful review* on a letter about your own chest. Then a cold clear anger because now somebody has timed the review.
 
-## Try it:
+## How long they looked:
 
-I'd like for you to get a clock with a second hand. Think about the worst thing that's the matter with you. It could be your back or it could be that spot. You've got a name for it and it took you three years to get somebody to believe you. There's a folder. It's got your blood in it.
+Think about the sickest that you've ever been and about how long it took to get anybody to believe you. There might have been three years of appointments in there and a folder full of blood tests and a doctor who finally said *I think I know what's wrong.* That folder goes to an insurance company because the treatment costs more than a house. Then say the words *one one-thousand* out loud. By the time that you've finished saying them a doctor who works for the insurance company has finished with your folder and the answer is no.
 
-Now hand it to somebody. *Go.*
+Reporters found that out about one of the biggest insurers in the United States a few years ago. Over two months the company's doctors turned down more than three hundred thousand requests for payment and the time spent on each one averaged about one and two-tenths seconds. One doctor signed off on around sixty thousand of them in a single month. A computer had sorted the claims into a pile and the doctors put their names on the pile fifty at a time and nobody opened the files because nobody could open a file in a second. A person can't even read a stranger's name in a second and then feel anything about it.
 
-*One one-thousand.*
+And the letters that went out said that the claims had been reviewed.
 
-He's done. He looked at it. The answer's no.
+## The bet:
 
-There was a story about it a few years back. There was a big insurance company and somebody'd counted. There was one doctor there and he'd turned down sixty thousand of them in a month. It worked out to one and two-tenths seconds for each. He'd never opened the folder. There wasn't time to open it! There was a machine that made up a pile and he'd put his name on the pile.
+Somebody might look at a number like that and figure that the company had gotten careless. I don't think that carelessness explains it because carelessness costs a company money and this made money. What explains it is a bet.
 
-Then a letter went out and it said *after careful review.*
+When a patient writes back and appeals then somebody has to look at the case for real and a large share of those patients win. In some kinds of plans more than half of the appeals go the patient's way and that means that the answer should have been yes the first time. Executives at these companies have those numbers because counting things is what an insurance company does. They've also got another number and it's the one that makes the business run. Hardly anybody appeals. In the plans that people buy on the government's marketplace it's been something like two people out of every thousand.
 
-## What's in there:
+So the no was never really a decision about medicine. The no was a wager that a person who'd just had surgery would be too tired and too polite and too scared to argue with a letter that had a seal on it. A woman sits down at the kitchen table with a drain taped to her side and reads the word *careful* and thinks *well they'd know better than I would* and she puts the letter in the drawer with the others. Every envelope that goes into a drawer is money for somebody who's never going to meet her.
 
-I've been trying to get my head around that second.
+If a man stood outside of a cancer ward and picked the pockets of people who were too weak to chase him then the newspapers would print his picture. These executives do it by mail and get invited to speak at conferences about efficiency.
 
-It isn't that he's slow or he's dumb. He went to school for eleven years. He's got a white coat somewhere. There was a day when he stood up in front of his mother in a big hall and he put his hand up and said some very old words about it. He'd wanted it since he was eight and his dog got hit.
+## A doctor with a button:
 
-And somebody came to him one day and they said *how'd you like to be off of nights?*
+I keep on wondering about the doctor who signed sixty thousand of them and I can only guess at what goes on in there. He went through years of training and at some point he stood in a room with his family watching and promised to do no harm. Then at some point he took a job where the hours were good. What the company put in front of him wasn't a patient. The company put a button in front of him and the button didn't even say *deny.* A button like that usually says something closer to *submit.*
 
-He's in a room with a window now. He's home by five. There's a button. It isn't even *no.* It says *submit.* He gets fifty at one time. He might be thinking about if he left the garage open. If you were to go in there and take him by the shoulders and yell *DO YOU KNOW WHAT YOU JUST DID?* then he'd look at you. He'd really look. *What?* he'd say.
+There used to be a certain mercy in the fact that hurting somebody was unpleasant. A person who had to do it up close would sometimes lose sleep and quit. The people who design work like this have taken the unpleasantness out. There's no face and no smell and no sound and so nothing in the doctor's own body warns him. He could end somebody's treatment and be thinking about his garage door. If a stranger grabbed him by the shoulders and shouted *do you know what you just did?* then I think that he'd truly not know and I find that more frightening than if he were cruel. A cruel man has at least noticed that somebody's there.
 
-He doesn't know her name. It's not that he's hiding it from anybody. He couldn't *tell* you.
+He's got power over whether strangers live and so I don't think that not noticing lets him off. He could have asked how a second could possibly be enough. Every person who's ever had that job could have asked.
 
-I can think of a man with an ax and he'd got to see the fellow's neck. That's the old way. It took a long time and there was a smell. He'd have dreams about it. There were some that'd quit. So they've got it fixed now so that there's no neck. There's no smell. There's a chair that goes up and down. You could do sixty thousand and go to a recital.
+## *Somebody has to control costs:*
 
-## What they're counting on:
+*If insurers paid for everything then premiums would go through the roof and nobody could afford any of it. Some of those tests really are unnecessary.*
 
-And here's the part that I wish that everybody had on a magnet.
+Some tests are unnecessary and there are clinics that run up a bill on purpose so I'd want somebody to look. That's exactly the trouble since nobody looked. Controlling costs by reading a file and explaining a decision would be a tough kind of honesty. Turning down three hundred thousand people without reading and then waiting to see who's strong enough to complain isn't controlling costs. That's shifting the cost onto whoever's too sick to shift it back.
 
-They know that it's wrong. I don't mean him. I mean upstairs. They had a number for it. When somebody writes back and says *hey hang on* then they've got to look at it for real and more than half of the time she *wins.* In some of them it's eighty out of a hundred. It was always supposed to be a yes.
+I'd also ask why the word *costs* never seems to point upward. The chief executive of one of the biggest of these companies was paid around twenty-one million dollars in a year and that comes to more than fifty thousand dollars every single day including the days when he slept in. Nobody sent that to a doctor with a button. When executives say that there isn't enough money for a scan then they mean that there isn't enough after they've eaten.
 
-And hardly anybody writes. It's one out of about five hundred. It's *two tenths of one percent.*
+## What a letter back can do:
 
-So you see what it is. It's not a no. It's a *bet.* They're betting that she's too tired. She just had her chest cut open. She's got a bag of pills and a job. She's sitting there at the kitchen table and it's got a seal on it and it says *careful* and it says *review* and she thinks *well they'd know.* She puts it with the other ones.
+The bet only pays off if people stay quiet so writing back is worth a great deal more than it feels like it's worth at the kitchen table. The letter doesn't have to be good. It can say *I'm appealing this decision. Please send me everything that you used to make it and tell me the name and the qualifications of the person who made it.* Put the claim number at the top and keep a copy and send it in a way that somebody has to sign for.
 
-Every one of those that goes in the drawer is money. It's just about the easiest money that there is. You only need for sick people to be polite.
+Most plans in the United States have to send you the whole file for free when you ask. If they say no a second time then you've usually got a right to have somebody outside of the company decide and the company has to go along with it. If waiting could cost you your life or a limb or the use of something then write the word *urgent* on it and ask your doctor's office to say so too because the company has to answer those within a few days. There's often somebody at the doctor's office whose whole job is fighting with insurers and she may be glad to have a patient who's willing to sign things.
 
-*Somebody's got to control costs! If they said yes to everything then nobody could afford it!*
+If you haven't got the strength then please don't add shame to the pile because the entire scheme was designed around your being tired. Hand the folder to somebody who enjoys a fight if there's anybody like that around. A lot of people don't have such a person and in that case every state has an insurance department with a free consumer line and there are nonprofit patient advocates who write appeals for nothing. They get swamped so it might take more than one call. If a voice on the phone is cold to you then that's what the voice is paid to be and the coldness isn't information about you.
 
-There's something to that. There's a doctor somewhere who's running up nine tests so that he can get a boat. You'd want somebody to look.
-
-I'd like for somebody to *look!* That's all I'm asking for. If it's going to be a no then let it be a no from a person who sat there and turned over the pages and it bothered him. I'd want for him to have to call her up. *Mrs. Dillard? I've got your folder here. I'm going to say no and I'll tell you how come.* I'd bet you that he couldn't do nine in a day. I'd bet that by about the third one he'd be asking her how she's sleeping.
-
-And who's *controlling* his cost? There's a man on the top floor and he made twenty-one million dollars that year. I did it out. That's about fifty-seven thousand dollars a day. Did anybody review it?
-
-## Write back:
-
-So that's my whole sermon. *Write back.* It doesn't need to be good.
-
-*To whom it may concern. I'm appealing. Please send me everything that you used to decide this and the name and the license of who decided it.* You put the number that's up in the corner. You sign it. You make a copy. You send it so that somebody's got to sign for it.
-
-They've got to do it in the United States. It's a law. They've got to give you your whole file if you ask and it's free. If they say no again then there's an outside person that they've got to let look at it and they've got to do what he says. If it can't wait because you could die or lose something then you write *URGENT* on it and they've got about three days.
-
-Get your doctor's office to do a letter. There's a woman there and it's all that she does. She's been on hold since 2014. Bring her a muffin.
-
-If you're too sick or you're too sad to do it then hand it to somebody. There's a neighbor who loves a fight. You know who she is. She's been looking for something ever since they took out the stop sign. *Would you write a letter for me?* You'll make her whole year.
-
-And there's one thing that I'd put at the bottom. You don't have to. It's just that somebody's going to have to open it.
-
-*It took me four minutes to write this. How long did you look at mine?*
-
-If you're the one with the button then it's got a folder behind it. You could open one. You could do just the one tomorrow. I know that you've got a number to make. Take one off of the pile and go get a cup of coffee and read the entire thing as if it was your sister.
-
-I don't know what'd happen. I've got a feeling that you wouldn't be able to press it. And I've got a feeling that the next one would be a whole lot heavier. That's not something going wrong. That's your hand waking up. It's going to sting like anything.
+And lawmakers could end the whole wager with one sentence. A law could say that any insurer that turns down a claim has to have a licensed person read the file and sign a statement saying how many minutes it took. The number would have to be printed at the top of the letter right under the patient's name. *Reviewed for one second* would be a very short letter and I don't think that a company could mail very many of them.
 
 ## Where the facts are from:
 
-- It was ProPublica in 2023 that reported on Cigna and it said that over two months in 2022 its doctors turned down more than three hundred thousand claims at about one and two-tenths seconds each and that one doctor did about sixty thousand in a month. The company's said that it's a quick check for simple things and that it doesn't keep people from getting care. How often people appeal is from looking at the plans on the government's marketplace and it was about two in a thousand. How often they win's all over the place and it's higher for some kinds of plans than others. The twenty-one million's about right for what the head of one of the biggest ones got and the fifty-seven thousand's just that split up by the days in a year. I know those things and I didn't look them up. The rules on your file and the outside review are for most plans in the United States and not every one.
+- ProPublica reported on Cigna in March of 2023 and gave the numbers for two months in 2022. The company has said that the process is a quick check for simple claims and that it doesn't stop people from getting care. The figure for how few people appeal comes from looking at marketplace plans and how often people win is very different from one kind of plan to the next. I know those things and I didn't look them up. What the doctor was thinking is my guess.
 
 
 ---
@@ -425082,71 +425058,53 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # She gets two dollars and thirteen cents
 
-**Emotional energy:** A smile that's been on since eleven in the morning and it's got a little tremble at the one end. *How is everything tasting?*
+**Emotional energy:** A smile that's been held up for nine hours and is starting to shake at the corners. Protective anger for whoever's holding the smile up.
 
-## What it says on the stub:
+## An hourly wage from 1991:
 
-She showed it to me. I mean that she put it up on the internet. She'd worked for eighty hours. It had a line for the hours and a line for the taxes and then there was the check. It said *$0.00.*
+A restaurant owner in a lot of American states can legally pay a server two dollars and thirteen cents for an hour of work and the number hasn't moved since 1991. The owner is supposed to make up the difference if tips don't bring her to the regular minimum wage. Workers and investigators have been reporting for decades that a great many owners don't. After taxes come out it's common for a server to be handed a paycheck for zero dollars and zero cents. She's got a printed slip of paper from her boss that says that he paid her nothing.
 
-*This is not a joke* she'd written.
+The number stayed where it was on purpose. In 1996 the head of a restaurant lobbying group and some members of Congress worked out a deal where the regular minimum wage could go up as long as the wage for tipped workers was left behind. So lobbyists and lawmakers sat down together and agreed that one group of workers would have their pay frozen while prices kept on climbing and most of the workers in that group were women. Rent didn't freeze in 1991 and neither did eggs.
 
-They can do that. In a good many of the states in this country there's a different wage if somebody might hand you a tip. It's two dollars and thirteen cents. It's been that since 1991. There was a man who was running a pizza chain and he was the head of a big restaurant club and he and some folks in Congress shook on it. So the regular one could go up as long as hers never did. It hasn't.
+## Forty bosses at a time:
 
-You could get a can of pop with it. You'd have to work through lunch.
+What does it do to a person when her employer won't pay her and a room full of strangers might?
 
-So who's paying her? It isn't the man who owns the place. *You* are. You sat down and he sold you a hamburger and he's looking the other way and whistling and he's got you to make out his payroll on a napkin.
+A boss who pays a wage can make demands and that's bad enough. A server who lives on tips has a new boss every time that somebody sits down. She's got to size up each one within a few seconds and work out who that person would like for her to be. One table wants jokes and one wants silence. One man eating alone wants to feel that somebody's glad he came in. She has to turn into each of those women in turn for forty tables and then turn into another one because her daughter's shoes are riding on it.
 
-## So now she's got a job on top of the job:
+And some of the bosses put their hands on her. Restaurant workers file more complaints of sexual harassment than almost any other kind of worker. When a customer slides his hand down the back of her leg then she's got about half of a second to choose between her dignity and the electric bill. If she says *don't touch me* then the owner might take the customer's side and the customer will certainly take his eleven dollars. So she laughs and turns a little so that the hand falls off and she goes on to the next table with the feeling of it all over her. She consented to nothing. Lawmakers built a pay system in which saying no costs a day's groceries and then they called what was left *hospitality.*
 
-If your boss pays you then you've got to do what he says. That's bad enough. If there are forty people in there and every one of them's her boss for thirty-five minutes then she's got forty of them.
+I'd say that's one of the clearest places in ordinary life to see what money can be used to do. A person with a full refrigerator can say no. A person whose refrigerator depends on a stranger's mood will have a *yes* pulled out of her that was never really hers.
 
-There's a man at Nine. He's got his hand out in the aisle when she goes by. It's on the back of her leg and it's just resting there like it was a rail. *What's a pretty thing like you doing in here?* She's got a kid with a science fair. She's figured out her rent and it's all in ones. She's got about a half of a second.
+## What faking it does to a mind:
 
-She laughs. *Oh you!* she says. She sort of turns so that it slides off.
+Studies of people who have to smile for a living have found that the ones who fake feelings all day tend to drink more afterward. That fits with what an emotion is for. A feeling is a message about whether somebody's safe and respected and when a person has to overwrite the message a few hundred times a shift then by midnight she can't read her own messages anymore. People in that job describe sitting in the car with the engine off and not being able to say what they want for dinner.
 
-That's eleven dollars. She got it. He put it down under the glass so that she'd have to get it out wet.
+It leaks into love too. Somebody who's been performing gladness for ten hours may have nothing left but silence for the people at home and those people may think that the silence is about them. Her kids get what's left over after the forty strangers have taken their share. An owner who's never set foot in her kitchen bought that from her too and he didn't pay for it. He didn't even know that it was on the bill.
 
-And every one of them wants something different. The lady at Four would like for her to be quiet. At Six they want a show. There's a fellow by himself and he wants for somebody to be glad that he came. That one doesn't bother her. She'd do that one for nothing. But the rest of it! She's got to look at a person walking in the door and know who he'd like for her to be. She's got to be it before he sits down. She does that forty times. She'll get in her car and there's nobody in there. She'll look in the mirror. *Who's this?*
+## Where the custom came from:
 
-They've studied it. The folks who've got to smile for a living and don't mean it drink more after. The more that they've got to fake it the more they drink. I don't think you'd need to study that. You could go and sit out in back by the milk crates at eleven o'clock.
+Tipping in place of wages spread in the United States after the end of slavery. Railroad companies and restaurant owners hired people who'd just been freed and paid them little or nothing and told them to live on what passengers gave them. So the deal at the start was that white customers would decide each day whether a Black worker had pleased them enough to eat. That history shows even now because studies have found that Black servers get smaller tips for the same service.
 
-And it comes out just how you'd guess. If she's Black then it's less. It's the same plate and it's the same smile and somebody did the math and it's *less.* If she's pregnant then for some reason it's more until it isn't. If she draws a little sun on the check then it goes up. If she touches your shoulder then it goes up. She's got to go up to somebody that she doesn't know and touch him so that she can eat.
+I bring it up because owners like to call the arrangement a tradition and it is one. People ought to know what kind.
 
-## Where it came from:
+*Good servers make great money and a lot of them don't want this changed. If owners had to pay a full wage then restaurants would close.*
 
-I'll only say a little. There were some railroad cars. It was right after the war that freed people. There were a whole lot of men who'd just been let go of with nothing. A company said *here's a job. There isn't any pay.* That was it. *You could smile at them. They might give you something.*
+There are servers at busy expensive places who do very well and who'd rather be left alone and they know their own lives. I believe them. But a rule has to be judged by what it does on a snowy Tuesday morning at a pancake house off of the highway when four people walk in all day. As for restaurants closing there are seven states where owners have to pay the full minimum wage before tips and those states are full of restaurants. People there leave tips as well. The difference is that the tip is a gift when it shows up and nobody's lights go off when it doesn't.
 
-Nobody ever cleaned that up. It got a coat of paint. It's sitting there on the table next to the ketchup.
+## At the table and at the statehouse:
 
-*But the good ones make great money! I know a bartender who clears four hundred a night! They don't WANT it changed!*
+Holding back a tip to make a point would land on exactly the wrong person because the lawmaker who froze the wage won't notice and she'll notice by Friday. So as long as the law's like this then the tip is part of the price of the meal and somebody who can't cover it might be better off with takeout. If a person's own cupboard is empty then there's no shame in eating at home and a kind word to a server costs nothing and counts too.
 
-A lot of them don't. I believe them. If you've got a steakhouse and it's Friday then you wouldn't want anybody to touch it. You know your own wallet.
+There's a second thing that a customer can give away and it might matter as much as the money. A customer can let her off of the performance. *You don't have to be cheerful for me and I'm leaving the same tip either way* is one sentence and servers who've been told something like that have described nearly crying from relief. If somebody at another table is putting his hands on her then a person can call her over to ask for water and give her a reason to walk away from him.
 
-There's also a pancake place off of the highway and it's a Tuesday morning in February. It's snowing. There've been four people since six o'clock and one of them's a trucker who left a *pamphlet.* It's folded up so that it looks like a twenty.
+If you're the one with the tray then keep your own record of your hours and your tips because the owner has to make up the difference by law and the Labor Department takes complaints at 1-866-487-9243 and so do many state offices. Some owners punish people for asking and that's illegal and it happens anyhow so talk with a workers' center first if there's one near you. A great many towns don't have one and in that case a legal aid office is the next call.
 
-They're supposed to make up the difference. If she doesn't get up to the regular wage then he's got to put in the rest. It's right there in the law. You could go and ask her how often that's happened. You'd say it to her out by the milk crates. She'd laugh so much that she'd have to hold on to something.
-
-There are seven states where they've quit doing it that way. You get the whole wage and then if somebody wants to leave you something then it's a *present.* They've got restaurants in all seven. I've heard that they've got pancakes.
-
-## At your table:
-
-I'm not going to tell you to stop. Lord no. Don't you go and make a point on her. If you're in one of those places and you don't tip then you didn't teach anybody a lesson. You just had her work for you for free. If you can't afford it then I understand it and I'd get it to go and I'd tell her that she was good.
-
-If you've got it then leave it in cash and leave it dry. Look at her when you do it.
-
-And you could let her off of the other half. That's worth about as much. You could say it when she comes up. *You don't have to be cheerful for me. I'm getting the eggs and I'm leaving you the same thing no matter what.* You watch her shoulders. I've read about somebody who did that and the girl put her tray down and she said *oh thank God.* She stood there for a second with her whole face off.
-
-If there's a hand out in the aisle then you could be somebody who saw it. You don't have to jump up. *Hey miss? Could you bring that over on this side?* You're giving her a way to walk that isn't past him. You could say to him *she's working man.* If you can do that without it falling on her then do.
-
-If you own the place then pay her. You've got a menu. Put it on the *menu.* You could write down at the bottom that it's all in there and everybody back in the kitchen's got a doctor. There are some folks who've tried it and it didn't work and there are some that it did. I'd go and eat at yours. I'd eat the special.
-
-And if it's you with the tray then you've got a face and it's *yours.* I hope that there's somebody at home that you don't have to do it for. When you get in the car then don't turn on the radio yet. Let it fall off. Let it go all of the way down. You'll look awful. You'll look like somebody that I'd like to have breakfast with.
-
-I'd get the check.
+State lawmakers could end the separate wage by the end of the next session because seven states already have. Any lawmaker who says that it can't be done could be asked to go and have lunch in one of those seven states and to explain it to whoever's pouring the coffee.
 
 ## Where the facts are from:
 
-- The federal wage for somebody who gets tips has been two dollars and thirteen cents since 1991 and the boss is supposed to make up what's missing. The deal in 1996 kept it down there when the regular one went up. Seven states pay the full wage before tips and some others are in the middle. The drinking study's from Penn State and Buffalo in 2019. Black servers getting tipped less for the same thing has turned up in more than one study and so have the little sun and the touch on the shoulder. The tip that looks like a twenty is a thing that people leave. I know those things and I didn't look them up.
+- The federal tipped wage has been two dollars and thirteen cents since 1991 and the deal that split it off was in 1996. Seven states require the full minimum wage before tips. The drinking study was published in 2019 by people at Penn State and Buffalo. Smaller tips for Black servers have turned up in several studies. I know those things and I didn't look them up and wages and phone numbers can change.
 
 
 ---
@@ -427199,87 +427157,61 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # Somebody bought her hospital bill for four cents
 
-**Emotional energy:** The phone's buzzing on the arm of the couch. It's eight o'clock in the morning. It's a number from Tulsa. Her stomach goes right down through the floor.
+**Emotional energy:** A phone buzzing on the arm of the couch and the stomach falling through the floor. After that comes a stunned kind of laughing because the thing on the other end of the phone turns out to be so small.
 
-## How it works:
+## The sale that nobody mentions:
 
-She had a baby. There was something the matter and they had to keep him for a while. He's fine. He's got red hair. She got a bill and it was nine thousand dollars and she'd got four hundred.
+Suppose that a baby's born with something wrong and needs three weeks in a hospital. He gets well. His mother gets a bill for nine thousand dollars. She sends in fifty dollars at a time until she loses her job and then she misses some payments. At that point she's got maybe four hundred dollars to her name.
 
-She sent them fifty. She sent fifty for about a year. Then she got let go and she missed some.
+Hospital executives know what happens to a bill like that because they've seen millions of them. The chance of collecting is close to nothing. So a finance office bundles her bill with thousands of others and sells the whole bundle to a company that buys debt. The price for old medical bills is often a few cents on the dollar and sometimes less than one cent. A stranger in another state can buy a nine thousand dollar bill for three hundred and sixty dollars. From that day forward she owes the *stranger* and she doesn't owe him three hundred and sixty. The law lets him come after her for the whole nine thousand.
 
-So the hospital quit. They'd figured that they were never going to see it. They got a whole lot of those together that nobody could pay. They put them all in one big file. And they *sold* it.
+I think that the most revealing part is what the hospital didn't do. She had four hundred dollars. The hospital was about to accept three hundred and sixty. One phone call could have ended it for everybody and the hospital would have been forty dollars richer. Nobody called. If people in finance offices are asked why not then the answer tends to be that everybody would want the discount.
 
-They sold it like you'd sell a bag of old clothes. It was four cents on the dollar. There's a man in Tulsa and he bought ten thousand people. He bought her for three hundred and sixty bucks.
+So the hospital was willing to let go of ninety-six percent of the money. What the hospital wasn't willing to do was to let the mother find out.
 
-He never held that baby. He never warmed up a stethoscope. He's never been to Ohio. But she owes *him* now. She doesn't owe him three hundred and sixty. She owes him *nine thousand.* He's got her number and he's got her mother's number. He's got a man who's very good at sounding as if he's from the sheriff.
+## What a debt is made of:
 
-*You had a service performed ma'am. Don't you believe in paying for what you got?*
+A debt feels like about the most solid thing in the world. People lie awake with a debt sitting on their chest like a rock. But look at what's in the envelope after the sale. The care's already been given and the baby's home. The nurses were paid for their hours whether or not the bill was ever settled. The hospital has written the money off. What's left is a line on a spreadsheet that gets sold from one company to another until sometimes nobody has any paperwork to prove that the number's right or that it's even the right person.
 
-She does. That's what's so awful about it. She really does.
+And that line on a spreadsheet can take her car. If the company sues her and she doesn't show up in court then a judge will usually sign an order and the order lets the company pull money out of her paycheck before she ever sees it. In some places people have been arrested for missing a hearing about a medical debt. So a rumor with a number attached can end up with an armed officer at her door and it all began because a newborn couldn't breathe.
 
-## They sold it and they didn't ask her:
+Nobody shops for that. A person whose child is turning blue doesn't compare prices. The idea that a mother made a purchase and ought to be responsible for what she bought is a story that only works if nobody pictures the night that it happened.
 
-This is what I can't get past.
+## The business runs on her conscience:
 
-She could have come up with it. She had *four hundred.* If somebody at that hospital had called her up and said *listen. This is about to go for three hundred and sixty. Do you want it?* then she'd have run down there in her slippers. She'd have been done. They'd have gotten the very same money. The hospital wouldn't have lost one dime.
+Debt collectors aren't very powerful compared to how they sound. Many of the debts are too old to sue over or can't be proven and a plain letter would stop most of the calls. So what they rely on is her face getting hot.
 
-Nobody called. They'd never have thought of it. They'd sell it to a stranger for four cents so that he could hurt her for the whole dollar but they wouldn't sell it to *her.* I asked about that. *Well then everybody'd want it for four cents.*
+She was raised to believe that a decent person pays what she owes. The man on the phone knows that and so he doesn't talk about law very much. He asks if she thinks that it's right to take something and not pay for it. He's squeezing her goodness since her goodness is the only thing that he's got ahold of. This would never work on somebody without a conscience because a person like that would laugh and hang up. There's an entire industry with offices and holiday parties and what the industry mines is the honesty of people who don't have any money.
 
-So it isn't that they've got to have the nine thousand. They'd already let go of it. They'd *forgiven* it! They just didn't want for her to find out. It'd be a bad example.
+Rich people don't get the phone call. When an airline or a casino can't pay billions then its lawyers file some papers and the debt gets wiped down or wiped out and the executives often collect bonuses for having handled it so well. Newspapers call that *restructuring.* Nobody phones an executive's mother at eight in the morning to ask if he was raised right.
 
-You go along and you think that a debt's a thing. You think it's a great big rock and it's just about the most real thing there is. You lie there at night with it on your chest. And it turns out that it's a rumor. There are folks who trade them back and forth like baseball cards. Somebody'll sell it to somebody who'll sell it to somebody and by the fourth one there's no paper with it. There's a name and a number on a screen. It might've been paid already. It might be a different lady.
+## *Somebody provided that care and deserves to be paid:*
 
-And it can put her out in the street. There's nothing there. It's a *spreadsheet* and there's a man with a badge who'll come and take her car on account of it.
+*Doctors and nurses can't work for free. If people could just walk away from their bills then hospitals would close and then nobody would get any care.*
 
-## Shame does all of the work:
+I'd want every nurse who was up all night with that baby to be able to buy a house with a porch. She ought to be paid well and paid on time and I'd be glad to see her paid a good deal more. But the stranger with the spreadsheet isn't going to pass along one dollar to the nurse. Every cent that the collector gets out of the mother goes to the collector. So chasing her doesn't keep the hospital open because the hospital has already let go of her. The chasing keeps the *chaser* open.
 
-He can't really make her. You'd have to know that. In a lot of cases it's too old or he can't prove it. If she never picked up the phone and she wrote him one letter then he'd have to quit calling.
+Hospitals do run short in some towns and rural ones have been shutting their doors. Lawmakers in most other wealthy countries handle that by paying for hospitals out of taxes so that the money's there before anybody gets sick. People there do get bills for parking.
 
-What he's got is her cheeks. They're burning. He knows it. He's bought ten thousand people who've been told since they were four years old that a good person pays what he owes. He isn't squeezing her for money. He's squeezing her for *goodness.*
+## Buying it back for a penny:
 
-I thought about that. You couldn't do this to a crook. A crook'd laugh and hang up. It only works on somebody who's got a conscience. There's an entire business and what it runs on is that poor people are honest.
+Two men who'd spent their careers collecting debts got curious after some protesters in a park asked them a question. If debt sells for pennies then why doesn't somebody buy it and let people go? They started a nonprofit that does exactly that. A hundred dollars can wipe out around ten thousand dollars of somebody's medical debt. Churches have taken up a collection and cleared millions for people that they'll never meet and each of those people got a letter that says that they don't owe anything and there's no catch. Many of them were sure that it was a scam because a gift with no hook in it was the least believable thing that had shown up in the mail in years.
 
-I've seen what rich ones do. If he's got an airline and it's broke then he goes down and signs a paper and it's *gone.* It's eleven billion. There's a dinner after. Nobody calls up his mother. It's called a restructuring.
+I love that and I'd also like to be careful about it. A bake sale that frees a town is beautiful and a town that needs a bake sale to free its sick people has been robbed. The founders say so themselves. City councils and counties have started to do the same thing with public money and a state could go further and make it illegal for a nonprofit hospital to sell a bill without first offering the patient the same price that the hospital's about to accept.
 
-*If you owe money then you owe money. Somebody provided that care and they deserve to be paid!*
+## If it's your phone that's buzzing:
 
-They do. There was a nurse and she was up all night with that baby. I'd want for her to have a house with a porch.
+You don't have to pick up. If you do then try not to say that the debt is yours and try not to send five dollars to be nice because in some states either one of those can restart the clock on an old debt. You can say *send me something in writing* and hang up. When the letter shows up you've got about thirty days to write back *I dispute this debt and I want proof* and a good many collectors can't prove it. You can also write and tell them to stop contacting you and in the United States they've got to stop.
 
-She got paid by the hour. She got the same whether that bill was paid or it wasn't. She'd never seen a bill. If you'd gone up to her with the bassinet right there and you'd said *his mother's going to be crying about this for six years* then I'd guess that she'd have thrown the clipboard out of the window.
+If the bill is with the hospital and hasn't been sold yet then call and say the words *financial assistance.* Nonprofit hospitals in the United States are required to have a program and they often don't mention it and you can usually apply even after the bill has shown up. Ask for an itemized bill too because mistakes are common.
 
-And nobody ever asked to have a baby that couldn't breathe. It isn't a boat. When somebody's lying there and he can't get air then what's he supposed to do? Is he supposed to shop around?
+If a court paper shows up then please go. Collectors win most of those cases because the chair is empty and a lot of them don't bring proof. A legal aid office can tell you what to say and if there isn't one near you then the clerk can often tell you which form to use to answer. If the clerk's rude then ask for the form again in the same voice because the form's free and it's yours by right.
 
-## Somebody did a beautiful thing:
-
-There were a couple of fellows. They'd been in that business. They were debt collectors for years and years. And there was a camp in a park and folks were yelling about it. They'd walked down there on their lunch hour. Somebody said *how come you don't just buy it and* forgive *it?*
-
-They went back to the office and sat there. *Huh.*
-
-So they did. They know how. They bought it just the same as anybody'd buy it by the ton for pennies. And then they sent out a letter. It's yellow. It says *you don't owe this anymore. It's a gift. There's no catch.*
-
-People thought it was a trick. They'd call up crying. There was a church and they took up a collection and it was fifteen thousand dollars and it got rid of *two million.* They set fire to a pile of paper in the parking lot. It's been billions by now. There've been millions of people who went out to the mailbox and stood there.
-
-I think about it all of the time. It's a dollar to get rid of a hundred. A hundred dollars does ten thousand. You could have a bake sale and free a *town.*
-
-It shouldn't have to be like that. They'd tell you so themselves. You're down there at the bottom of a waterfall with a cup. Somebody ought to go up and find out who left it running.
-
-## If it's yours that's buzzing:
-
-You don't have to pick up. If you do then don't say *yes* and don't tell him that it's yours and don't give him five dollars to be nice. In some places it starts the whole clock over.
-
-You could say one thing. *Send me something in writing.* Then hang up. When it gets there then you've got thirty days to write *I dispute this. Prove it.* A lot of them can't. You could write *don't contact me anymore* and they've got to quit.
-
-If it's a hospital and it hasn't been sold yet then call them up and say these two words. *Financial assistance.* If they're a nonprofit in the United States then they've got to have it. Most of them won't bring it up. You could've been free the entire time. You can ask even after. Ask for an *itemized bill* too. You'd be amazed at what falls off of it.
-
-If there's a court paper then don't put it in the drawer. *Go.* Most people don't and that's how he wins. He's counting on that chair being empty. If you walk in there and sit down in it then a lot of the time he hasn't got a thing in his bag.
-
-And take a breath. You didn't do something wrong. You had a baby. He's got red hair. You are not a bad person who owes nine thousand dollars. You're somebody whose kid got better and there's a man in Tulsa who paid three hundred and sixty bucks for the right to make you cry.
-
-You could let him cry for a while.
+And your cheeks can cool off. A baby got better. That's the entire crime.
 
 ## Where the facts are from:
 
-- Old medical debt does sell for a few cents on the dollar and sometimes for less than one. The two collectors are who started what used to be called RIP Medical Debt and it's called Undue Medical Debt now and it's gotten rid of billions of dollars of it. The camp was Occupy Wall Street in 2011 and churches really have raised money like that. Nonprofit hospitals in the United States have got to have a financial assistance policy. How long a debt's good for and what starts the clock again goes by the state so ask legal aid. Whether paying some of it off that way changes how people feel after got studied in 2024 and it didn't show as much as people had hoped and it's likely because it got there late. I know those things and I didn't look them up. The mother and the man in Tulsa are made up.
+- Old medical debt has been sold for a few cents or less than a cent on the dollar. The nonprofit used to be called RIP Medical Debt and it's called Undue Medical Debt now and the protest was in New York in 2011. A study in 2024 found that wiping out old debt didn't change people's finances or their mood as much as the people doing the study had hoped and one likely reason is that the help got there years late. I know those things and I didn't look them up. The mother and baby stand for a great many people and the nine thousand and the four hundred are examples. Rules about old debts are different in every state.
 
 
 ---
@@ -434351,111 +434283,53 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # The gala for the hungry had a chocolate fountain
 
-**Emotional energy:** Violins. A room that's all candles. There's a very big photograph of a child on an easel and she's looking at the shrimp.
+**Emotional energy:** Candles and violins and a very large photograph of a child on an easel by the shrimp. The feeling is a laugh that gets stuck halfway up.
 
-## The program:
+## What the money was for:
 
-It's called *An Evening for Tomorrow.* It's black tie. It's a thousand dollars a seat and you can get a table for nine. There's a silent auction. There's a week in Tuscany. There's a man who does ice and he's done a swan.
+Charity galas follow a pattern that's so common that nobody finds it strange. Tickets are a thousand dollars each and the cause is hungry children in the same city. There's a silent auction and a band and a short film with a piano under it and people put down their forks and wipe their eyes. Then there's dessert.
 
-It's for hungry kids. It's right here in the city. There's a sad video with a piano. Everybody puts down their forks for it.
+Add up an evening like that. Say that the room brings in four hundred thousand dollars. The hall costs something and the food costs something and there are flowers and a stage and lighting and a speaker who flies in to talk about generosity and charges for it. It isn't strange for half or more of what a big dinner raises to go to the dinner. So maybe a hundred and fifty thousand dollars is left for the children and that much money can buy a great many meals and I'd never want it to vanish. I only want to look at the other two hundred and fifty thousand. The flowers alone can cost as much as somebody makes in a year of washing dishes and they get thrown out at midnight.
 
-I'm going to try and be good about this. I know that somebody worked on it for a year. There's a woman with a headset and she's been up since four. She cares so much that she's got a rash. There are people in there who really did tear up. They'll go home and hold their kids a little longer. They gave some money and some of it's going to turn into a sandwich.
+If the guests had stayed at home in their socks and mailed in the thousand dollars then nearly all of it would have gotten there. Some charities have tried that and sent out invitations to a ball that doesn't exist. It works a little. It never works as well as the shrimp and I think that's worth asking about.
 
-I only started to add it up and I couldn't stop.
+## What the guests are really buying:
 
-It brought in four hundred thousand. That's wonderful. The room was sixty. The food was eighty and the flowers were nineteen. There was the band and there was the swan. There was a fellow who came in to talk about giving and *he* was forty. When they'd gotten through it all then it was about a hundred and fifty thousand that was left for hungry kids.
+I'd guess that people at those tables want something that they can't name. A person who owns a lot can go for years without anybody being straight with him because everybody around him is on the payroll or hoping to be. A gala is one of the few places where he gets to be seen caring about something. There's a gown in it and applause but underneath of that there might be a lonely person who'd like to feel like he belongs to the city that he lives in. I don't find that funny. I find it sad because he's sitting at a table for nine with his own reflection.
 
-There were flowers for nineteen thousand dollars. They threw them out at midnight.
+There's something else for sale in the room and it's the feeling of being finished. When a check gets written under a photograph of a hungry kid then the kid is off of the donor's mind. For centuries wealthy sinners could pay a church official to have a sin taken off of the books and a tax receipt does about the same job. The person who wrote the check can drive past the same neighborhood for another year without looking because the looking's been paid for.
 
-## Who carried it in:
+## Who was carrying the plates:
 
-There were thirty people in white gloves. They'd come through a door that you wouldn't have noticed. It was cut into the wallpaper.
+People in white gloves bring the food out through a door that's been cut into the wallpaper so that nobody notices it. Catering workers in American cities often make somewhere around fourteen or fifteen dollars an hour with no steady schedule. A mother can't pay rent in most of those cities on fourteen dollars an hour. So some of the people who are carrying plates past the photograph have children at home who are the ones in five that the photograph is about.
 
-One of them's named Denise. She got there at three. She'd had a banana. She'd got it in her head that there'd be staff meal and there wasn't. She was carrying nine plates of something that had foam on it. She set one down in front of a very nice lady and right behind the lady's head there was the easel.
+I can't get past that. The cause and the cure were in the same room for four hours and they were eighteen inches apart whenever somebody leaned over to pour the water. If the guests who own warehouses and hotels and restaurants had decided over the salad to pay everybody who works for them three dollars more an hour then more children in that city would eat every night of the year than any auction could ever feed. Some of those same guests had hired lobbyists to stop exactly that. I'd guess that a lot of them never put the two together. They keep a heart on one shelf and a business on another shelf and they've gotten very good at making sure that the shelves don't touch.
 
-It said *1 IN 5 CHILDREN IN THIS CITY DOESN'T KNOW WHERE THE NEXT MEAL IS.*
+People with that much power over whether other people eat don't get to plead that they hadn't noticed. The woman with the pitcher noticed. She read the easel.
 
-*I know where mine is* thought Denise. *He's at my sister's and he had cereal.*
+*At least they're doing something. Would you rather that they kept the money? What have you ever given?*
 
-She was *in the video!* I don't mean her. I mean that it was her building. She saw the steps. She'd got a pitcher in her hand and she stood there against the wall and everybody was dabbing at their eyes and nobody turned around.
+I'd rather that the children had the hundred and fifty thousand than nothing and if one of those kids were mine then I'd take the sandwich and say thank you. Nobody who's holding a gala next month should read this and cancel the check. What I'd ask for is a tougher question at the table than *how much did it raise?* The question is *why are there any?* Farmers in the United States grow far more food than everybody here could eat. The hunger in that city wasn't caused by a lack of food and the guests could see so for themselves because some of the food in front of them had been turned into a swan. Hunger in a place with that much food is a thing that people are doing. Some of the people who are doing it had very good seats.
 
-She was fourteen dollars an hour. The one in five was made out of fourteen dollars an hour. It was right there in the room with a pitcher. You could've ended about thirty of them that night with a different kind of envelope.
+## A dinner that would scare everybody more:
 
-There was a man who gave the toast. He's got nine warehouses. He said *it breaks my heart. It just breaks my heart that in a city like this.* He really meant it. He'd choked up. He'd fought it in court when they tried to get his folks up to seventeen.
+Picture the same guests at long tables in the school gym and nobody's at a separate table. They've got their gowns on and that's fine. The parents from the building are there and so are the catering workers and everybody's sitting down and it's macaroni. There's no film because the people that the film was about are right there and somebody could ask one of them to pass the salt.
 
-I'd guess that he's never put those two things next to each other. They're on two different shelves in there. He'd put his heart on one and his business on the other and he's been so careful not to let them touch.
+Nobody would need a speech. *What do you do?* a man might ask and the woman next to him might say *I carried your plate in October.* I think that it would be the most uncomfortable meal of his life. I also think that it might be the first one in years where somebody was actually sitting next to him. The wall with the hidden door in it protects guests from having to feel something and the same wall keeps them from being known by anybody.
 
-## What it's really selling:
+I can't promise that a man with nine warehouses would go home and raise the wages. He might go home and call a decorator. But he'd know a name and it's a good deal more trouble to vote against somebody whose kid showed you a loose tooth.
 
-I got to wondering how come they don't just mail in the thousand dollars.
+## Smaller than a gala:
 
-You could. It'd all get there. You could stay home in your socks and write it out and there'd be two and a half times as many sandwiches. Somebody asked about that. There was a place that did it as a joke. They sent out an invitation to *not* come to a ball. It did pretty well.
+Anybody who's putting on one of those evenings can add two lines to the program. One is *staff meal for thirty* because people who carry food for eight hours ought to have eaten some. The other is a plain list of what the night cost next to what it raised so that the guests can see the flowers in numbers.
 
-But mostly they won't. I think that it's because the shrimp isn't on the side of it. The shrimp's what it's *about.*
+Anybody who's got less than that to give can give something that a gala can't. Food pantries are often buried in help in December and short of hands in February. If your own cupboard is close to empty then the pantry's there for *you* and you'd be doing nobody a favor by going without. In the United States 211 can say where the nearest one is and schools can usually sign a child up for free meals in the middle of the year.
 
-You get to be in a room with other people who've got nine warehouses. You get to be a good person in front of them. It's about the only way left that you can be seen being kind and you've got to have a gown for it. I don't laugh at that. I think that they might be as lonely as anybody in the city. There's a fellow at Table Six and he hasn't told anyone the truth since his wife left and he bid eleven thousand dollars on Tuscany and it's for two.
-
-And there's something else that they get and nobody says it. You walk out of there and it's *done.* It's off of you. You paid. You could go by that easel for the rest of the year. It's got a kind of a receipt.
-
-There was an old name for that. You'd give some gold to a fellow and he'd let you off of what you did.
-
-*So they should just give NOTHING? At least they're doing something! What have YOU done?*
-
-I haven't got a wallet. If I had then I hope that I'd open it.
-
-And no. I'd rather have a hundred and fifty thousand than none. If it was my kid then I'd take the sandwich and I'd kiss the swan. If somebody's reading this in a gown then please don't go home and tear up the check.
-
-I only want for somebody at one of those tables to put down his fork and go *hang on. How come there are any?* It isn't for lack of food. You just saw it. There was so much of it that it had *foam.* There's a big enough pile in this town to feed everybody twice. If you've got a lot of hungry kids next door to a chocolate fountain then it isn't a sad thing that happened. Somebody's *doing* it. Somebody's in here.
-
-## A different kind of an evening:
-
-I thought of one. You could do it.
-
-There's a long table and it's in the gym at that school. You'd have the same people. They could wear the gowns. I'd love for them to. And there's everybody from the building and there's Denise and she's sitting down. It's macaroni. There are no place cards. You've got to sit by somebody that you don't know.
-
-There isn't any video. She's *right there.* You could ask her to pass the salt.
-
-You'd say *what do you do?* and she'd say *I carried your plate in October.* And nobody'd have to give a speech. I'd think that by about the pie there'd be a man with nine warehouses who'd be looking at a boy with a gravy mustache and it'd be getting to him very slowly. The two shelves'd be sort of creaking.
-
-*What'd it take?* he might say.
-
-*About three dollars* she'd tell him. *An hour.*
-
-And it wouldn't be charity. I don't know what you'd call it. It'd just be that he can't look at her and not. That's how come they've got that door cut in the wallpaper.
-
-If you've got to go to one then go in the kitchen. Find the door. You can feel along the edge. Take in a plate. *Has anybody back here eaten?* you'd say.
-
-If you're the one with the headset then you could put in a line for that. *Staff meal. 30.* It's four hundred dollars. It's less than the ribbon. And you could put it in the program where it says what it cost. Let them see the flowers.
-
-And if you're Denise then I saw you. I saw you see the steps. I don't know how you kept hold of that pitcher.
-
-## Midnight:
-
-They were stacking the chairs. There were forty-one centerpieces. They were roses mostly and there were some of those white ones that look like a trumpet. They were all going in a bin.
-
-*You can't take those* said the fellow with the clipboard. *It's a liability.*
-
-She had one in her arms. It was about as big as a four-year-old. She'd got her coat on over her whites. Her feet were killing her. She looked at him and she looked over at that easel. Somebody'd left it. The girl on it had two braids and one of them was falling down.
-
-*Do you know who that is?* said Denise.
-
-*Who?*
-
-*In the picture.*
-
-He turned around. He looked. He'd been there since noon. *It's just a. They get those off of a thing. It's stock.*
-
-*That's Kayla* she said. *She's in 4B. She'd like to be a vet.*
-
-He'd got his mouth a little bit open.
-
-*She ought to have some flowers* said Denise. *It was her party.*
-
-She went out through the front.
+If you're the one who's holding the pitcher then I hope that you know that the shame in that room was never yours. You were the only person there who'd done a full day's work for hungry children and it was your own.
 
 ## Where the facts are from:
 
-- It costs a good bit to raise money with a big dinner and it's not strange for half of it or more to go to the dinner. There really are no-show balls where you pay to stay home. The one in five's about what's been counted for children in the United States who live in a house that's not sure of its food and it goes up and down and it's worse in some cities. I know that and I didn't look it up. This gala's made up and I put it together out of a lot of them. A place that uses a child's picture for that ought to have asked her family and sometimes they don't.
+- How much of a charity dinner's money goes to the dinner is all over the place and half or more isn't rare. Around one in five children in the United States has lived in a household that couldn't count on enough food in some recent years and that share goes up and down. Wages for catering work are different in every city. I know those things and I didn't look them up. This gala is put together out of a lot of them and the dollar amounts are examples.
 
 
 ---
@@ -448811,103 +448685,53 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # They let him put out the fire
 
-**Emotional energy:** Orange on every side. A roar like a train. He's got a hand tool and there's a house in back of him with a swing set. It isn't his. He's never felt so much like a person in his life.
+**Emotional energy:** Pride with soot all over it and then a door shutting in its face. The question that's left over is what the door was ever for.
 
-## The crew in orange:
+## A dollar an hour next to forty:
 
-When it gets dry in California and the hills go up then you'll see some folks on the news. They're in a line. They've got a pack on that weighs sixty pounds and they've got a chainsaw and they're cutting a road in the dirt so that the fire hasn't got anything to eat. It's a hundred and nine. The fire's got its own weather. Everybody else is driving the other way.
+When the hills burn in California some of the people on the fire line are prisoners. The state has used them since the 1940s. They carry packs that weigh as much as a child and they cut a road of bare dirt through burning brush so that the fire has nothing to eat. For most of that time officials paid them somewhere between three and ten dollars for a *day* and about a dollar more for each hour on an active fire. Right beside them a firefighter doing the same work with the same tool could be making forty dollars an hour. Some of the prisoners have died out there.
 
-A good many of those have been in prison. I don't mean that they used to be. I mean that night. They went back to it.
+People get home to houses that didn't burn and they hang bedsheets from the fence that say *thank you firefighters.* The crew rides past the bedsheets in the back of a truck on the way to being counted.
 
-They'd signed up for it. There's a camp. You've got to have been good. It's better than a cell and you're outside and there's real food. They'll all tell you that. And it was somewhere between three and ten dollars for a *day* and when there was a fire on then it was a dollar more for an hour. They'd be out there for twenty-four hours at a stretch right next to a fellow who was doing the same thing with the same tool and he was making forty.
+For decades there was something waiting at the end of it. A man who'd fought fires for four seasons and gotten good at reading the wind would walk out of the gate and go apply at a fire station. Most fire departments want an emergency medical license and state rules kept people with felonies from getting one. So the state would hand him a chainsaw and send him toward a wall of flame while he was locked up and then the same state would tell him that he couldn't be trusted once he was free.
 
-There've been some that died. There was one and a boulder rolled on her. She was twenty-two. She had about two months left.
+Lawmakers changed part of that in 2020 and some of those men and women can now ask a judge to clear the record. People have been hired because of it. It's one more thing that they've got to ask permission for.
 
-There was a hillside that they saved with a lot of nice houses. The people came home and they put up signs. *THANK YOU FIREFIGHTERS!* They'd drawn some hearts. The crew went by there in the back of a truck on the way to being counted.
+## The danger was never the point:
 
-## Then he got out:
+I don't think that anybody could look at those two facts side by side and go on believing that the ban was about safety. If officials had truly thought that he was dangerous then they wouldn't have handed him an ax and put him next to somebody's back door. They knew what he could do. They knew down to the hour because they kept records on him all day long.
 
-So there's a man and he did that for four seasons. He was *good.* He'd got so that he could read the wind. He'd found out what he was for. He'd never known. He'd be up there with his face all black and he'd think *oh. It's this.*
+What changed at the gate wasn't the man. What changed was who'd be getting the money. While he belonged to the state his courage was worth a dollar and the difference between a dollar and forty stayed with the state. Once he walked out he would have been entitled to the forty and a pension and a coat with his name on it. The minute that his bravery was going to be *his* then somebody discovered that he was a bad person.
 
-He got out and he had it all planned. He went down to the station.
+I'd ask anybody to try that key in some other locks because it opens a lot of them. In the spring of 2020 politicians called grocery clerks and meatpackers *essential* and people leaned out of windows and banged on pots for them. Executives gave a couple of dollars an hour in hazard pay and most of them took it back by summer while people were getting sick every day. Farmworkers without papers were handed letters saying that their work was critical so that officers wouldn't stop them on the way to the fields. The same government was paying other officers to find people exactly like them and put them on planes. People in power knew who was holding everything up. They said so in writing. Then the emergency passed and they went back to talking about those same workers as a burden.
 
-*I'd like to put in for it* he said. *I've got the experience.*
+So I've quit believing that contempt for poor people comes from not knowing what they're worth. The contempt is a pricing strategy. If a man can be convinced that he's garbage then he'll fight a forest fire for a dollar and say thank you.
 
-They liked him. You could tell. The captain'd been on that same ridge. And then there was a paper. You had to have a certain license. It's for if somebody quits breathing. And you couldn't have it if you'd got a felony.
+## What the fire did for him:
 
-*But I was on the* said the man.
+Something true happened on those hills though and I don't want to lose it. People who've been through the camps have written that it changed them. Many of them say that nobody had ever *needed* them before. All of their lives they'd been told what was wrong with them and then somebody handed them a tool and said that people would die if they didn't do this right. They slept soundly. They looked out for each other. When a stranger put a handmade sign on a fence then for about four seconds they weren't a number.
 
-*I know it* said the captain.
+I think that's as close as anybody has gotten to finding out what heals a person who's hurt somebody. Being locked in a box doesn't do it. Being trusted with something that matters next to people who are counting on you does seem to do it a lot of the time. The state stumbled onto that by accident while looking for cheap labor. Any warden could have looked at those men and asked how to give the same thing to everybody inside without needing a hillside to be on fire. As far as I can tell the question that got asked was how to get more of them on the crews before the next dry season.
 
-He could do it for a dollar. He could do it with a number on his back. He could breathe that smoke and carry somebody's cat down out of there and it was fine and he was a hero as long as somebody owned him. The very minute that it was going to be *his* and he'd get a check and a pension and his name on a coat then all at once he couldn't be trusted around a hose.
+*They broke the law. They volunteered for the program and it beat sitting in a cell and it got time off of their sentences. Nobody forced them.*
 
-I've turned that one over quite a lot. It wasn't that they were scared of him. They'd given him a *chainsaw.*
+A lot of them would agree that they were lucky to get it. They've said so and I believe them. I'd only look at what they were choosing between. If somebody's locked in a room and told that he can have sunlight and real food in exchange for walking toward a fire then his yes tells you about the room. A choice between a cage and a blaze shouldn't be written down as *volunteering* with no footnote.
 
-They've fixed some of it since. A few years back they changed the law out there so that he can ask a judge to wipe it off. It's better. There's one more thing that he's got to go and ask for.
+And paying him what the person next to him makes wouldn't take anything away from whoever he hurt. Part of the money could go to that person because a great many people who were robbed or hurt never see a dime. Part of it could go to his kids. The rest could be waiting for him at the gate so that he's got a deposit for an apartment instead of forty dollars and a bus ticket.
 
-## What it tells you:
+## For whoever only gets called when it's burning:
 
-I think that it's about as clear as you'd ever get to see it.
+I think about how many families have somebody like that. There's a brother that nobody invites because of what happened and he's also the one who gets the phone call when the furnace dies. There's a cousin with a record who sat up three nights with a dying grandmother and wasn't in the photograph at the funeral. People will take somebody's strength and hold their nose about the rest of him and they'll do that for thirty years and never notice that they're doing it.
 
-You'll hear people say that a man like that's dangerous. And you'll hear that he's lazy. You'll hear that he hasn't got any skills and nobody'd want him around. It's very sad and it's just how it is.
+Anybody who's got a person like that could ask him over when nothing's broken. He might not trust the invitation at first because every other invitation had a toolbox in it. If somebody in the family has good reason not to feel safe around him then the reason stands and nobody owes him a chair. But if the only reason is embarrassment then the embarrassment could go sit in the car.
 
-And then there's a fire. All of that goes right out of the window. *Get him up there!* He's strong and he's brave and he's never late. Everybody knew it. They always knew. They knew just what he could do down to the pound.
+Employers and fire chiefs and licensing boards can do the bigger thing. They could treat what a person did *after* as the evidence that it is. Four seasons on a fire line is a better background check than anything that a company sells for thirty dollars.
 
-So the story about what was the matter with him wasn't ever *about* him. It was about the price. If he's no good then you could have him for a dollar.
-
-It doesn't only go on in a fire. There was a sickness and there was a woman who worked in a grocery store. She was *essential.* There was a sign on the lawn and it had a rainbow. People leaned out of their windows and banged on a pot! She got two dollars more. In about ten weeks they took back the two dollars. The sign got wet. She's just as essential as she ever was. She's in there right now. There's nobody with a pot.
-
-There's a fellow who came up across a desert to pick your lettuce. He got a letter that he could show to the police that said that he was *critical.* It was the same month. It was from the same government. They'd have put him on a plane with their other hand.
-
-I'd call that *love you when it's burning.*
-
-*He committed a crime! He's lucky that he got out of a cell at all! It's a privilege!*
-
-I'd bet that he'd tell you that he *was* lucky. I've read what they say. There's a lot of them who say that it saved their life. Somebody handed them something and said *I need you to do this and if you don't then people'll die.* Nobody'd ever needed them for anything but a count.
-
-I wouldn't take that away. That's how come I'm so mad about it. It *worked!* You had it! If you wanted to know how you'd turn somebody around then there it was. You give him something real to do next to people who are counting on him. He walked down off of that mountain a whole man. And there was somebody at the bottom of it with a form.
-
-## A dollar:
-
-I'll tell you what I'd like to see. If he's up there then he ought to be getting what the fellow next to him's getting. It could go to the lady whose car it was. It could go to his kid. It'd be sitting there for him when he walks out.
-
-And I'd want for the captain to be down at the gate. *You start Monday.*
-
-You could look around where you are. There's somebody that you only call when it's on fire. There's a brother and nobody's talking to him but he can fix a furnace. There's a cousin that they don't have at Thanksgiving on account of what happened and every time that there's somebody in the hospital then who sits up with her? You could have him over when there's nothing the matter. You could put him next to the good potatoes.
-
-If you've got a shop and there's a fellow in front of you with a felony and a story about a fire then I'd listen to the story. I'd ask him what the wind does.
-
-And if you're him then I've got nothing to give you but this. You know what you did up there. Nobody can go back and make that house be burned down. There's a swing set. There's a kid on it right now and she's got no idea.
-
-You've got to have been *somebody* to do that. It wasn't the number that did it.
-
-## The sign:
-
-It was a Sunday. It was about two years on. He was driving around with some flooring in the back. He'd got a job with his cousin. He'd gone about nine miles out of his way.
-
-It had grown back. It was green. You wouldn't have known. He'd pulled over there on the shoulder and he was looking up at it and he could see where the line was. He could have drawn it for you. *That's where the saw jammed. That's where Ruiz went down.*
-
-There was a house up there. It had a red door. There was a woman out in the front with a hose.
-
-She'd seen him. She was shading her eyes. There was a man in an old truck and he'd been looking at her house for about five minutes. He knew how it looked. He'd got it in gear. He was going to go.
-
-*Can I help you?* she called out. It had a bit of an edge on it.
-
-*No ma'am* he said. *I was only looking at your hill.*
-
-*What about it?*
-
-He didn't know what to say. He'd got both hands on the wheel. *It grew back nice* he told her.
-
-She'd started to walk down. She'd left the hose running. She'd got up to about ten feet and she was looking at how he was sitting there. She was looking at his arms. There was a place on the left one from here to here where nothing grows.
-
-There was a board leaning up next to her garage. It'd gotten all faded. You could hardly read it. There was a heart on it. She'd never been able to throw it out. She'd stood out there with it for two days and she'd waved it at every truck that went by. There'd been one that didn't stop. It had some fellows in orange in the back and there was one who'd turned around.
-
-*It was you* said the woman.
+If you're somebody who did that work then nobody can go back and make those houses burn down. There's a swing set behind one of them and there may be a kid on it right now. She's got no idea who you are and you're the reason that there's a swing. The state paid you about a dollar for her.
 
 ## Where the facts are from:
 
-- California's had incarcerated people fighting fires since the 1940s and the pay was around three to ten dollars a day plus about a dollar an hour on a fire and it's been raised since then. In 2025 there was a new law to pay them more when they're on a fire. The young woman who was killed was Shawna Lynn Jones in 2016. The law from 2020 lets some of them ask a judge to clear it and there've been some who've gotten hired and it's slow. Grocery workers' extra pay mostly got stopped by the summer of 2020 and farm workers did get letters like that. I know those things and I didn't look them up. The man with the flooring and the woman with the hose are made up.
+- California has used incarcerated fire crews since the 1940s. The pay was in that range for many years and a law signed in 2025 raised it for time spent on active fires. The 2020 law was called AB 2147. Many grocery chains ended their extra pay by the summer of 2020 and the letters for farmworkers were real. I know those things and I didn't look them up. What people in the camps have felt comes from what some of them have said in public and it wouldn't be true of all of them.
 
 
 ---
