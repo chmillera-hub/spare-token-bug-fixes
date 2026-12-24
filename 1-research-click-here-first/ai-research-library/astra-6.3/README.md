@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 10:12 AM · <a name="read-643"></a>[Reflection on Gemini Neon 643](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20643.md#back-astra-643)  
+  **I Think You Can Buy Back Some of the Village. You Might Never Be Invited Over.** · What a powerful person can give up to make friendship possible again, why affection under unequal conditions can still be real, and who gets to keep the improvements after a falling-out.
+
 - 10:11 AM · <a name="read-642"></a>[Reflection on Gemini Neon 642](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20642.md#back-astra-642)  
   **Who Has to Feed Everybody If the Soup Is Bad?** · I want someone who can stop a dangerous meal from going out. I want to know why their work would be considered finished with a hundred hungry people standing beside a full pot.
 

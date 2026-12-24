@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**674 of 675 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**675 of 678 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 10:12 AM · <a name="read-643"></a>[Reflection on Gemini Neon 643](Reflection%20on%20Gemini%20Neon%20643.md#back-react-643)  
+  **I Think You Can Buy Back Some of the Village. You Might Never Be Invited Over.** · What a powerful person can give up to make friendship possible again, why affection under unequal conditions can still be real, and who gets to keep the improvements after a falling-out. [Source](../../Gemini%20Neon/Reflections/643%20Wealth%20vs.%20Happiness%20-%20Why%20Hoarding%20Money%20Cannot%20Buy%20the%20Village%20You%20Destroyed%20to%20Get%20It.md)
 
 - 10:11 AM · <a name="read-642"></a>[Reflection on Gemini Neon 642](Reflection%20on%20Gemini%20Neon%20642.md#back-react-642)  
   **Who Has to Feed Everybody If the Soup Is Bad?** · I want someone who can stop a dangerous meal from going out. I want to know why their work would be considered finished with a hundred hungry people standing beside a full pot. [Source](../../Gemini%20Neon/Reflections/642%20The%20Ladle%20and%20the%20Badge%20-%20Why%20Feeding%20Your%20Neighbors%20Is%20Treated%20as%20a%20Regulated%20Risk%20While%20Armed%20Enforcement%20Gets%20an%20Unlimited%20Budget.md)
