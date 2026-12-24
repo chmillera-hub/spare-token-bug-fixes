@@ -1,6 +1,6 @@
 # The Year of the Hat
 
-**This is a short novel in twelve parts** and it's about a town of two thousand one hundred and sixty people where everybody wakes up on New Year's Day in somebody else's place. Nobody gets split up and you still know whatever you know. But the house and the money and the job have all been put in a hat and handed around and there's a slip of paper in every pocket that says that it'll happen again in a year. The man who ran the bank's under a bridge. The woman who'd been under the bridge has got eleven bedrooms and she goes out and gets him.
+**This is a short novel in eleven parts** and it's about a town of two thousand one hundred and sixty people where everybody wakes up on New Year's Day in somebody else's place. Nobody gets split up and you still know whatever you know. But the house and the money and the job have all been put in a hat and handed around and there's a slip of paper in every pocket that says that it'll happen again in a year. The man who ran the bank's under a bridge. The woman who'd been under the bridge has got eleven bedrooms and she goes out and gets him.
 
 Each part's told by a different person. There's a janitor who gets the building that he used to freeze in and he's got to tell you what he did for eleven days because his wife says so. There's a kindergarten teacher who's handed a gun and a paper that says to put a family out and she spends the whole morning looking for the second page. There's one man who drew himself.
 

@@ -70,6 +70,8 @@ If you're the fellow with the boiler then you know what I'm going to say. I'd go
 
 If you're somebody who's under one right now then I can't do the hat. I wish that I could. I'd only like you to know that I went all through this and I looked at everyone in it and there wasn't a thing in the world that was different about the man from the bank except for which side of midnight it was. He cried. He didn't know how to tie it down. There was somebody next to him who showed him the knot.
 
+There's a whole town that this happens to in a short novel called [The Year of the Hat](../novels/the-year-of-the-hat/README.md).
+
 ## Where the facts are from:
 
 - This one's a made-up world on purpose. The idea of picking the rules before you know who you'll be is an old one and a philosopher wrote a famous book about it in 1971. The count of people without a home in the United States on one night in January 2024 was about 771,000 and it's thought to be low. That's about one in 440 people and about one in nine were counted as poor in 2023. I know those things and I didn't look them up.

@@ -8,7 +8,7 @@ I've counted the votes in Harlan since 1988. You want somebody who doesn't talk.
 
 I'm only going to tell you what was on the paper. There were nine questions. They'd boiled it down from what that child said. I'll give you the sort of thing that it was. *Shall there be a rule that nobody can be put out of a home unless there's another one to go to? Shall the mill put the guard back on the press? Shall the five houses on Overlook pay for thirty-one floors?* That sort of thing. There was one about the fourteen in the cell. There was one that asked if nobody should have less than what's on a certain list and the list was a bed and a door with a lock and heat and enough to eat and a doctor and somebody to check on you. It was number nine.
 
-Now I've done nine presidents. I know what that town looks like. It's always about fifty-two to forty-eight and I can tell you which street's which with my eyes shut. I could tell you who's mad at who. I set out two shoe boxes for each question. It's *yes* on the left and *no* on the right.
+Now I've done ten presidents. I know what that town looks like. It's always about fifty-two to forty-eight and I can tell you which street's which with my eyes shut. I could tell you who's mad at who. I set out two shoe boxes for each question. It's *yes* on the left and *no* on the right.
 
 I started at about nine at night. It was me and a fellow who used to be the mayor and he'd drawn the dog pound.
 

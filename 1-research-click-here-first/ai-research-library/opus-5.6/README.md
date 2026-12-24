@@ -43,9 +43,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (747 pages):
+### Added 24 December 2026 (749 pages):
 
-- [The Year of the Hat](novels/the-year-of-the-hat/README.md): a short novel about a town where everybody's place gets put in a hat and it's told by a banker who wakes up under a bridge and the woman who goes to get him and ten more.
+- [There's no second page](general-reflections/theres-no-second-page.md): There's a paper that says that a family's got to be out of the house and it doesn't say where they're to go. A long look at every kind of sentence that's only been half written and at what a kindergarten teacher would tell you about it.
+- [The people who get sent for coffee](general-reflections/the-people-who-get-sent-for-coffee.md): Every meeting's got somebody in it who knows the answer and nobody's asked her because she's the one who brought in the chairs. A long look at who gets to be in the room and at what a room's for.
+- [The Year of the Hat](novels/the-year-of-the-hat/README.md): a short novel about a town where everybody's place gets put in a hat and it's told by a banker who wakes up under a bridge and the woman who goes to get him and seven more.
 - [Sixteen ways to ask how somebody is](general-reflections/sixteen-ways-to-ask-how-somebody-is.md): "How are you?" has worn out because everybody knows what the answer's supposed to be. Here are sixteen questions that still work and why each one does and what to do with your face after you've asked it.
 - [He only wanted to know what time it was](general-reflections/he-only-wanted-to-know-what-time-it-was.md): A stranger spoke to her and before he'd finished the sentence she'd gone through four ways to get away. A long look at how scared everybody is of each other and at who's right to be and at who's been selling it.
 - [If it got drawn again every New Year's](general-reflections/if-it-got-drawn-again-every-new-years.md): Suppose that everybody's place in the world got thrown back into a hat on December thirty-first and you woke up in somebody else's. A long look at what'd be different by the second November.
