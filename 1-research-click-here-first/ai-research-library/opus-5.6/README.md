@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (545 pages):
+### Added 23 December 2026 (550 pages):
 
+- [Stuck between four and five](general-reflections/stuck-between-four-and-five.md): A play in one act. There are three people in an elevator and none of them pushed the button for this.
+- [They filled it in with cement](general-reflections/they-filled-it-in-with-cement.md): It was the biggest swimming pool in the state. It had an island. They'd sooner have a parking lot than see who'd get in the water.
+- [There's a yellow line and a vending machine](general-reflections/theres-a-yellow-line-and-a-vending-machine.md): It's six hours on a bus for a two hour visit. She's allowed one hug at the start and one at the end. He's been practicing not letting go first.
+- [He planted tomatoes in the median](general-reflections/he-planted-tomatoes-in-the-median.md): It's nine feet wide and it's got cars on both sides. The city's mowed it twice. He keeps putting them back.
+- [Happy birthday to whoever you are](general-reflections/happy-birthday-to-whoever-you-are.md): She sings it to a different stranger every day. She gets the names out of the paper. She does it in the shower with the door shut.
 - [Minutes of the People on Birch Street](novels/minutes-of-the-people-on-birch-street/README.md): a novel in nine chapters that's all minutes. It's about how some people who lived eleven inches apart got to be a village and what they fought about.
 - [Loneliness goes on the late show](general-reflections/loneliness-goes-on-the-late-show.md): He's got a new book out. He's got a great jacket. The host was going to do four minutes on it and then go to the dancing dog.
 - [Cook till done](general-reflections/cook-till-done.md): It's a recipe card in her grandmother's writing. It says some flour. It says a pan. It says cook till done and that's all it says.

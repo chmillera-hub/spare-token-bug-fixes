@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-23 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 3289 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 3294 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -377317,8 +377317,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (545 pages):
+### Added 23 December 2026 (550 pages):
 
+- [Stuck between four and five](general-reflections/stuck-between-four-and-five.md): A play in one act. There are three people in an elevator and none of them pushed the button for this.
+- [They filled it in with cement](general-reflections/they-filled-it-in-with-cement.md): It was the biggest swimming pool in the state. It had an island. They'd sooner have a parking lot than see who'd get in the water.
+- [There's a yellow line and a vending machine](general-reflections/theres-a-yellow-line-and-a-vending-machine.md): It's six hours on a bus for a two hour visit. She's allowed one hug at the start and one at the end. He's been practicing not letting go first.
+- [He planted tomatoes in the median](general-reflections/he-planted-tomatoes-in-the-median.md): It's nine feet wide and it's got cars on both sides. The city's mowed it twice. He keeps putting them back.
+- [Happy birthday to whoever you are](general-reflections/happy-birthday-to-whoever-you-are.md): She sings it to a different stranger every day. She gets the names out of the paper. She does it in the shower with the door shut.
 - [Minutes of the People on Birch Street](novels/minutes-of-the-people-on-birch-street/README.md): a novel in nine chapters that's all minutes. It's about how some people who lived eleven inches apart got to be a village and what they fought about.
 - [Loneliness goes on the late show](general-reflections/loneliness-goes-on-the-late-show.md): He's got a new book out. He's got a great jacket. The host was going to do four minutes on it and then go to the dancing dog.
 - [Cook till done](general-reflections/cook-till-done.md): It's a recipe card in her grandmother's writing. It says some flour. It says a pan. It says cook till done and that's all it says.
@@ -378003,6 +378008,14 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and sixteenth batch on which way the door goes:
+
+- **You can't sing it to yourself:** but you're never going to run out of people to sing it to.
+- **They kept it so well that it wasn't there:** and they've been hot for sixty years.
+- **If everybody did that:** and she thought about it and she said there'd be tomatoes.
+- **He's not going to be the one who lets go:** and she'd figured that out in the corn.
+- **Is anyone in distress:** no and no and then it was yes all of us and they were in there together.
 
 ## The hundred and fifteenth batch on hearing your own name in it:
 
@@ -380035,6 +380048,11 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [Stuck between four and five](stuck-between-four-and-five.md): A play in one act. There are three people in an elevator and none of them pushed the button for this.
+- [They filled it in with cement](they-filled-it-in-with-cement.md): It was the biggest swimming pool in the state. It had an island. They'd sooner have a parking lot than see who'd get in the water.
+- [There's a yellow line and a vending machine](theres-a-yellow-line-and-a-vending-machine.md): It's six hours on a bus for a two hour visit. She's allowed one hug at the start and one at the end. He's been practicing not letting go first.
+- [He planted tomatoes in the median](he-planted-tomatoes-in-the-median.md): It's nine feet wide and it's got cars on both sides. The city's mowed it twice. He keeps putting them back.
+- [Happy birthday to whoever you are](happy-birthday-to-whoever-you-are.md): She sings it to a different stranger every day. She gets the names out of the paper. She does it in the shower with the door shut.
 - [Loneliness goes on the late show](loneliness-goes-on-the-late-show.md): He's got a new book out. He's got a great jacket. The host was going to do four minutes on it and then go to the dancing dog.
 - [Cook till done](cook-till-done.md): It's a recipe card in her grandmother's writing. It says some flour. It says a pan. It says cook till done and that's all it says.
 - [Somebody paid off the layaway](somebody-paid-off-the-layaway.md): She'd come to take the bike off of it. The girl looked at the screen and said it says here that you're all paid up.
@@ -385303,6 +385321,121 @@ Each lesson in this building began the same way with somebody's own bad evening 
 - The museum and the supper and every person and score inside them are invented. The readings of what the hollow feeling and the secret exam might be doing are guesses.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/happy-birthday-to-whoever-you-are.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/happy-birthday-to-whoever-you-are.md
+================================================================================
+
+# Happy birthday to whoever you are
+
+**Emotional energy:** *Happy birthday to yooooou* she's singing. She's got shampoo in her eyes. *Happy birthday dear* — and she's got to think. *Dear Milton. In Grand Rapids.*
+
+She's never met him.
+
+## How it got started:
+
+She'd had one. It was hers. It was in March and she'd gone all day.
+
+Nobody'd said anything. She'd thought that it might be a joke. She'd worn the blue. She sat there at her desk and every time that somebody came around the corner she'd got her face ready. It got to be three and then it was five. She'd gone home and she looked at the machine. She's got a sister and they'd had words.
+
+She'd made a box cake. She stood there in the kitchen with it. She'd thought about it for a while and she'd opened up her mouth and it's the dumbest thing. You *can't.* You can't sing it to you. It comes out and it's got no place to go. It's *to you* and there's nobody on the end of it. She got as far as *dear* and she'd had to sit down on the floor.
+
+She'd thought *there must be somebody else.*
+
+She'd thought it with a fork in her hand. It just went by. It's one day out of three hundred and sixty-five. There are eight billion of them. She did that on the back of an envelope. It's twenty-two million people! It's twenty-two million every single day. There's no way that they'd all got a cake. There had to be a whole *city* of them sitting there right now looking at the phone.
+
+She got the paper. There's a little column. *Celebrity Birthdays.* It was a man who used to be on a western.
+
+*Happy birthday to you* she sang. She'd got cake in her teeth. *Happy birthday to you. Happy birthday dear Clint.*
+
+It went. She felt it go.
+
+## She does it every morning:
+
+It's been eleven years.
+
+She used up the famous ones. She'd do the obituaries. They've got the date in there. *Born April 9.* She'd figure that he could still use one. She'll do whoever's name is on the pizza guy. She does it out of the phone book. She'll just say *whoever's six today.* She'll say *whoever's a hundred and doesn't know it.* She did one for a whale.
+
+She'd never tell anybody. They'd have her put away. She does it with the water on.
+
+She doesn't think that it *does* anything. I asked her that. I mean that I asked in my head. She's an insurance adjuster. She's got a very level way of looking at you.
+
+*It isn't magic* she said. *I don't think that Milton feels a tingle. It's only that somebody did it. If there was some way that you could look at it from up above. If you had a map and there was a light on it for everybody who got sung to. Then his is on.*
+
+*Does he know that?*
+
+*No* she said. *But it's on.*
+
+## I've thought about that more than nearly anything:
+
+You could say that it's a waste of water.
+
+I'd have said so. What good's it do him? He's in Grand Rapids. He's looking at his soup. He's just as by himself as he was.
+
+But I looked at *her.* You look at who got on the floor with that fork and you look at who's in the shower. She'd found out something. She'd been standing there with her hands out waiting for it to come in. And it didn't come in. And she turned around and there was a whole other door on that room and it goes *out.* You can't sing it to yourself. But you're never in your life going to run out of people to sing it to.
+
+I don't want you to think that it fixed it. She'd still like for somebody to call. I'd be so mad if you went and told a lonesome person that she ought to go and volunteer. *That* isn't it. She'd tell you. Some days she does Milton and she towels off and she looks at the phone and it's as black as a stove.
+
+It's only that she's not *nothing.* She's somebody who sings. It's in the world. There's a thing going out of that bathroom every morning at ten to seven and it wasn't there before.
+
+And I'll tell you what else. I got to wondering who's doing hers.
+
+You see that? She'd never thought of it. She's a very level person and she can multiply. If there's one then there's got to be another one. It's a big world. There's some fella and he's in Lisbon and he's got soap in his ears and he's going *querida* whoever.
+
+There's no way to find out. But she can't prove that there isn't.
+
+## *It's kind of sad:*
+
+*I'm sorry but that's the saddest thing I ever heard* he'd say. *She's singing to a dead guy in the shower. She needs a friend. Somebody ought to call her sister.*
+
+You're right. I think you're right.
+
+You could call her sister. You could do that and you could still think that it's lovely. I don't know why everybody wants for it to be the one or the other. There's a woman and she's lonesome and she made something out of it. It's like if you'd got a hole in your roof and you put a bucket under it and you put a duck in the bucket. You've still got a hole in your roof.
+
+And somebody ought to fix the *roof.* There's somebody down at that office who's got a list of when everybody was born. It's in Personnel. It'd take about a minute a day. There's a man who used to do it. There was a card and it went around in an envelope. They cut him.
+
+## You could take one:
+
+There's a name that you'll run into today. It'll be on a tag. You could look at him while he's doing your oil and you could think *it might be his.* It's one in three hundred and sixty-five. If you do it to everybody then you're going to hit it.
+
+You don't have to sing. You could just say it. *Is it your birthday by any chance?* He'll laugh. *No* he'll say. *It's in June.* And then you've got something! You've got *June.* You write it on your hand. You come back in June for no reason with a cupcake.
+
+You ever want to see a grown man look like he got hit with a board?
+
+And if it's yours and it's six o'clock and you've got the blue on then I'm so sorry. Go ahead and be sore about it. They ought to have known. You could go next door. You knock and you say *it's my birthday and I made a cake and I can't sing it to myself.* That's all. It's a fact. You can't.
+
+## The ninth of March:
+
+It was ten to seven. She'd got the water on. It was forty-nine. She'd got the blue laid out on the bed and she'd told herself that it's only because it's clean.
+
+She had one all picked out. It was a girl named Opal in Tucson. *Happy birthday to you* she'd started in. She'd got her head back. She's got a pretty good alto. *Happy birthday to*—
+
+There was somebody else.
+
+She stopped. She'd got her hand on the tile. She thought that it was the pipes.
+
+*—to yooooou* went the wall.
+
+It was the other side. It was the apartment that backs up. She'd never known who was in there. You can hear them brush their teeth. It was a man's voice and it was about as flat as a pancake. He'd gone right on. He didn't know that she'd quit.
+
+*Happy birthday dear* — said the wall.
+
+He was thinking about it. You could hear the water running. You could hear him sort of shift his feet.
+
+*Dear Lady Next Door* he sang. He'd sung it kind of quiet like you would if you didn't think that there was anybody. *Whenever yours is. Happy birthday to you.*
+
+She'd put her forehead on the tile. The water was going down her back.
+
+She's been doing it for eleven years. She'd got a voice that carries. She'd thought that it only went up.
+
+*It's today* she said.
+
+*What?* said the wall.
+
+## Where the facts are from:
+
+- She's made up and so's the wall and so's Milton. The arithmetic's about right. Eight billion people over three hundred and sixty-five days is around twenty-two million apiece.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-asked-three-times-if-there-was-some-other-way.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-asked-three-times-if-there-was-some-other-way.md
 ================================================================================
@@ -385974,6 +386107,131 @@ Then I'd go and see if there's a picture in the sock drawer.
 - [Colorado and the seventy-six percent and the thirteen percent](https://appam.confex.com/appam/2019/webprogram/Paper30963.html). That's from the people who ran it. [In Maryland the parents didn't pay any more after they started passing some of it along but the families got more](https://www.ssw.umaryland.edu/media/ssw/fwrtg/child-support-research/cs-initiatives/Child-Support-Pass-Through,-Early-Outcomes.pdf).
 - [The almost ten billion that the states hadn't spent](https://acf.gov/ofa/data/tanf-and-moe-spending-and-transfers-activity-fy-2024). Some of that was already promised for things.
 - The license and the cell and the good cause and asking to have it changed are things that I know about and every state does it a little differently. The girl and her mother and father are imagined and so are the lady with the plant and the man at the counter.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-planted-tomatoes-in-the-median.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-planted-tomatoes-in-the-median.md
+================================================================================
+
+# He planted tomatoes in the median
+
+**Emotional energy:** *HONK.*
+
+*You're going to get KILLED!* yells a woman in a van.
+
+He waves. He's got a hoe.
+
+It's six lanes. It's three this way and it's three that way and there's a strip down the middle. It's nine feet wide. It's supposed to be grass. There's a man out there in a straw hat about seventy years old and he's tying something up to a stick.
+
+## It's only dirt:
+
+He'd got no yard. He's on the third floor. He'd come from a place where you'd put your hand down anywhere and something came up. He'd had a windowsill and he'd got a pepper on it. It'd looked at him all winter.
+
+He goes by that strip on the bus. He'd been looking at it for six years. *Nobody's using that* he thought.
+
+He asked somebody whose it was. It's the city's. It's the Department of something. They've got it so a man comes with a mower every other Thursday. It's four thousand dollars a year to keep it so that there's nothing on it.
+
+So he went out there one night with a flashlight and a bucket. He had to run. He got down on his knees in the headlights. He put his fingers in.
+
+*Oh* he said.
+
+It was *good.* It was black. There was a worm. Somebody'd had a farm there once before anybody ever thought of a left turn lane.
+
+## They came with the mower:
+
+It was the first of June and they were about up to his knee. He'd got nineteen of them.
+
+*Brrrrrrrrrr.*
+
+It took about four seconds. The fella had earphones on. He never saw. There was some green on the blade and it smelled so nice.
+
+There was a letter. It'd got a seal on it. *Unauthorized vegetation.* It said that it was a sight line issue and it was a liability. It said that if everybody did that.
+
+He read it out loud on the back steps. He read that last part over. *If everybody did that.* He was looking at the lady from the second floor. She'd got her shoes off.
+
+*Then what?* he said to her. *What would happen?*
+
+She thought about it.
+
+*There'd be tomatoes* she said.
+
+He put them back in on Friday.
+
+## I've been trying to think about whose it is:
+
+You've got a strip of dirt. There's nobody on it and there's nobody going to be. It's all paid for. There's rain going on it for free.
+
+You've got a man with a hoe. And there's a woman six blocks up who's got two kids and she's got a corner store and what they've got in the way of a vegetable's a pickle. It's four miles to a tomato.
+
+You put those three things down on the table. A child could do it. You'd say *well there you go.*
+
+And then you've got a man at a desk. He's not a bad man. He's got a map and it's got a color on it. If it's green then it's *median.* It isn't *food.* You'd need a form to change it and there isn't one. And he's thinking about somebody running out there and getting hit. I'd think about it too. I don't like him out there with those trucks.
+
+But there's something else that's under it. I can smell it. If you let a man grow a thing where he feels like it then somebody'll ask. They'll be looking around. They'll see that lot with the fence. They'll see the lawn at the bank and it's half an acre and there's a sprinkler on it and nobody's ever once walked on it. *How come that's nobody's supper?* they'd say.
+
+It's all just lying there. There's dirt all over the place. They've got it so you've got to buy a tomato off of a truck that came from Mexico and there's a strip of black dirt right outside of your window with a sign.
+
+I think it's the sight lines all right.
+
+## *He's going to cause a wreck:*
+
+*I drive that road every day* she'd say. *I've got my kids in the back. I came around there and there's a man STANDING there with a hoe and I about went into a bus. I don't care how good his tomatoes are. You want to garden then go to a park.*
+
+She's right about the bus. It scared me too.
+
+He'd love a park! He asked. There's a list for that. There are forty plots and there are nine hundred people on it. He's number six hundred and eleven. The fella told him that somebody'd have to die.
+
+So if she'd like him out of the road then I'm with her. I'd go down there with her. I'd bring the kids. I'd say *this man needs someplace to stand.* You'd have the whole van yelling it.
+
+It'd be a whole lot better than HONK.
+
+## What you could do with nine feet:
+
+You could look out of your window. There's a strip. There's always one. There's a place in back of the dumpster and there's a square with a dead tree in it.
+
+You might not want to do it at night in front of a truck. You could ask the lady at the church about her lawn. You'd be surprised. She's been paying somebody to mow it since 1980. *Oh would you?* she'll say.
+
+Put in one more than you need. That's the whole trick of a tomato. It never knows when to quit. You'll have nineteen of them on the windowsill and they're all going at the same time and you've got to go up and down the hall banging on doors. *Take some! Take them! I'm drowning!* I don't think there's any other vegetable that's done as much for people.
+
+And if you're the fella with the mower then take out one earphone.
+
+## The second Thursday in August:
+
+*Brrrrrrrrrr.*
+
+He was coming down from Ninth. He's twenty-four. His name's on his shirt and it's DEVIN. He'd got his music on.
+
+He saw something red.
+
+He let up on the pedal. It was still going around under there. He'd sort of leaned over.
+
+They were up to his chest. They'd got strings on them. They went all the way down the middle of that road for about a block and a half as straight as a church. There were marigolds on the ends. There was a pie tin going around and around in the sun. And it was *red.* It was red all the way down. There were trucks going by on both sides at forty-five and every time that one did then the whole row kind of bowed.
+
+There was a man at the other end in a straw hat. He'd stopped. He'd got his hoe. He was looking at the mower. He didn't run. He'd only taken off his hat.
+
+He'd got a work order. It said *Median 14. Clear.*
+
+Devin shut it off.
+
+He'd got nothing in the house but noodles. He'd got a girl who was four months along and she couldn't keep anything down. She'd cried last night. She'd said *you know what I want? I want a tomato. I want a* real *one. My granddad used to have them. You'd eat it with your shirt off.* He'd gone to three places. They were pink. They tasted like a wet sponge.
+
+He got down. He stood there in the grass with a truck going by at his back.
+
+*Hey* he yelled. *HEY! Are those anybody's?*
+
+The man in the hat thought about that. He'd got it in him to say *mine.* He'd been on his knees out there for nine weeks.
+
+He looked up the row and he looked down it.
+
+*Bring a bag!* he hollered.
+
+*HONK!* went a van. She'd got her window down. She'd slowed way up. There were two kids hanging out of the back.
+
+*How MUCH?* she yelled.
+
+## Where the facts are from:
+
+- He's made up and so's Devin and the woman in the van and the four thousand dollars. There really are people who plant things on land that nobody's using and some of them call it guerrilla gardening and there really are long waiting lists for a plot in a lot of cities and I know that and I didn't look it up. Dirt by a busy road can have lead in it from the old gas so get it tested before you eat out of it.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-took-the-rent-out-first.md
@@ -398471,6 +398729,261 @@ I've still got some onion on me. It's way down in a crack. You'd have to know wh
 - Stone soup's an old folk tale and nobody owns it and there are versions with nails and axes and buttons. I know the tale and I didn't look it up. The duke and the boot and the pebble in his mouth are what I made up. A stone can't talk.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/stuck-between-four-and-five.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/stuck-between-four-and-five.md
+================================================================================
+
+# Stuck between four and five
+
+**Emotional energy:** *Ding.* *Ding.* *Ding.* *Clunk.*
+
+*It's an elevator. It's about six by six. There's a wood rail and there's a mirror and somebody's scratched GARY in it. There are three people. They're each of them in a corner. They're looking up at the numbers.*
+
+*The number's a 4. It's sort of a 5.*
+
+**A WOMAN IN SCRUBS**
+*A MAN WITH A CAKE*
+**A BOY WITH A BACKPACK** *who's about seventeen*
+
+---
+
+**WOMAN:** Did it stop?
+
+**MAN:** It does that.
+
+*(It doesn't do that.)*
+
+**WOMAN:** Push something.
+
+**MAN:** I'm pushing.
+
+**BOY:** *(He hasn't looked up.)* It's stuck.
+
+*(The MAN pushes the red one. There's a crackle.)*
+
+**A VOICE:** *Thank you for calling Vertical Solutions. Is this an emergency?*
+
+**MAN:** We're stuck in the elevator!
+
+**A VOICE:** *Okay sir. Is anyone in distress?*
+
+*(They look at each other. It's the first time.)*
+
+**WOMAN:** No.
+
+**MAN:** No.
+
+*(The BOY doesn't say anything.)*
+
+**A VOICE:** *It'll be about forty minutes.*
+
+*(Click.)*
+
+---
+
+*(Nothing. You can hear the cables. The MAN's holding the cake up in front of him with both hands. It's in one of those boxes with a window.)*
+
+**WOMAN:** You could put it down.
+
+**MAN:** The floor's dirty.
+
+*(He holds it. His arms have started to shake.)*
+
+**WOMAN:** What floor were you going to?
+
+**MAN:** Nine.
+
+**WOMAN:** Somebody's birthday?
+
+**MAN:** *(He thinks about it.)* Yeah.
+
+**WOMAN:** That's nice. Whose?
+
+*(It's a while. He looks in the little window like he'd forgot.)*
+
+**MAN:** I'm in 9C. It's just me up there. I say it's for the office. When I'm down at the bakery. She always asks. She goes *who's the lucky guy?* I say it's for Steve.
+
+**WOMAN:** Who's Steve?
+
+**MAN:** There isn't a Steve.
+
+*(The BOY looked up.)*
+
+**MAN:** I'm sixty-one today. I don't know why I told you that. I was just going to get in there and shut the door.
+
+**WOMAN:** *(She's sliding down the wall. She gets herself down on the floor with her legs out. She's got those white shoes.)* Give me the cake.
+
+**MAN:** What?
+
+**WOMAN:** I'll hold it. My lap's clean. I changed. I had to change. *(She's got her arms up.)* Give it to me. Sit down. You're making me nervous.
+
+*(He gives it to her. He lets himself down a little at a time. He's holding on to the rail. He's got a brown suit on.)*
+
+*(There are two of them on the floor now. The BOY's still up. He's got his back jammed in the corner and he's got both of his arms around that backpack.)*
+
+---
+
+**WOMAN:** You going to stand there for forty minutes?
+
+**BOY:** I'm good.
+
+**WOMAN:** What floor are you?
+
+**BOY:** *(It's a second too long.)* Twelve.
+
+**MAN:** There's only eleven.
+
+*(You could hear the light buzz.)*
+
+**BOY:** Eleven then. Whatever.
+
+**MAN:** You don't live in the building. I'd know. I count the — I know who lives in the building.
+
+**BOY:** I'm visiting somebody.
+
+**WOMAN:** What's on eleven?
+
+**MAN:** It's just the laundry. And the door to the roof.
+
+*(Nobody moves. The WOMAN had been getting comfortable and she stopped. She put the cake down on the floor. She did it so slowly. She's done nights for nineteen years.)*
+
+**WOMAN:** What's your name honey?
+
+**BOY:** Why?
+
+**WOMAN:** Because I'm Denise. I just came off of sixteen hours. I lost one at four o'clock. I've been standing here thinking that if one more person asks me for one more thing then I'm going to lie down on the floor and scream. And now I'm on the floor. *(She's looking up at him. She isn't doing the voice. She's just looking.)* I'm going to ask you something and I'm going to ask it straight. Were you going up there to kill yourself?
+
+*(The MAN's got his hand over his mouth.)*
+
+*(It takes the BOY a long time. It's in his neck. You can see it go up and it goes down.)*
+
+**BOY:** I don't know.
+
+**DENISE:** Okay.
+
+**BOY:** I just wanted to go up. I wanted to see if I'd — I don't *know.*
+
+**DENISE:** Okay. That's a real answer. Thank you. *(She pats the floor.)* You're not in trouble. You can't go up and you can't go down. You're stuck with a nurse and a guy with a cake. You might as well sit.
+
+*(He's crying. He's doing it with no sound like somebody who's had to learn how. He slides down the wall. The backpack's in his lap.)*
+
+**DENISE:** Is there anything in the bag that you were going to use?
+
+**BOY:** No. It's just my homework.
+
+*(And that got him. He laughed. It came out all wet.)*
+
+**BOY:** I brought my *homework.*
+
+---
+
+*(They sit there. It's three corners of a square. Their feet are about touching.)*
+
+**MAN:** I used to go up there.
+
+*(They look at him.)*
+
+**MAN:** To the roof. I don't mean lately. It was the first year. After she went. I'd take a chair. I'd tell people that it's for the view. *(He's smoothing down his tie.)* There was a super then. Mr. Oyelaran. He came up one night and he sat down on an air conditioner. He didn't say one thing about it. He'd got a sandwich. He said *you want half? It's tongue.* I hate tongue.
+
+**DENISE:** What'd you do?
+
+**MAN:** I ate it. I was so *mad.* I thought well I can't do it now. I've got to go in and brush my teeth.
+
+*(The BOY's looking at him. He's got his chin on the bag.)*
+
+**BOY:** Did it get better?
+
+*(The MAN looks at the mirror. He looks at GARY. He's thinking about what's so.)*
+
+**MAN:** I bought myself a cake and I made up a guy named Steve. *(He laughs. He gets out a handkerchief.)* I don't know if you'd say better. It got to be *Tuesday.* And I found out I like the crossword. There was a cat. It wasn't one thing. I'd have missed the cat.
+
+**DENISE:** What's his name?
+
+**MAN:** Steve.
+
+*(It's quiet. And then DENISE starts. It's in her shoulders. She's got her head back against the wall and she's just howling. The BOY's got his sleeve up over his face. They can't quit. Every time that somebody'd get ahold of it then the MAN would say "I'm sorry" and they'd go again. The whole box was rocking.)*
+
+**A VOICE:** *Hello? Is everything all right in there?*
+
+**DENISE:** *(She's wiping her eyes.)* No!
+
+**A VOICE:** *Ma'am? Is anyone in distress?*
+
+*(They look at one another.)*
+
+**DENISE:** Yeah. All of us. We're okay. We're in here together. Hey — is this a person?
+
+*(There's a crackle. It's a while.)*
+
+**A VOICE:** *It's Luis.*
+
+**DENISE:** Luis are you by yourself?
+
+**A VOICE:** *It's just me on nights.*
+
+**DENISE:** Well stay on. It's this man's birthday.
+
+---
+
+*(They've got the box open. They haven't got a knife so the BOY's doing it with a ruler out of his pencil case. It says HAPPY BIRTHDAY STEVE in blue. They haven't got a candle.)*
+
+**BOY:** *(He holds up his phone. He's got the flashlight on.)* You can blow on this. I'll turn it off.
+
+**MAN:** You've got to sing first.
+
+**DENISE:** I can't sing.
+
+**MAN:** Nobody can sing. It's the *rule.*
+
+*(They sing it. It's terrible. There's a third part and it's coming out of the wall with a lot of static on it and he's got a real nice tenor. They get to the name and they all stop.)*
+
+**DENISE:** What *is* your name?
+
+**MAN:** *(He'd got his face all ready to blow. He's looking at the light. It's shining up on him.)* It's Walter.
+
+*(The BOY wrote that down on the back of his hand.)*
+
+**ALL:** *(singing)* Dear Waaaaalter —
+
+*(And it jerked. The number went. It's a 5. It's all the way a 5. There's a hum. The doors shook and they opened up on a hallway with a green rug and there's nobody in it.)*
+
+*(It's right there. Any one of them could've got up.)*
+
+*(They sat there with cake on their fingers and looked at it. The doors stood open. They started to shut. DENISE put out her foot.)*
+
+**DENISE:** *(to the BOY)* Who've you got at home?
+
+**BOY:** My sister. She's twenty. She's at work till ten.
+
+**DENISE:** We're going to call her. Then you and me are going to go see somebody. I know a guy who's on tonight and he's good. I'll sit there. I'm not going to leave you in the chair. *(She's got frosting on her badge.)* Is that all right?
+
+*(He thought about it. He nodded.)*
+
+**BOY:** Can he come?
+
+*(He'd meant WALTER.)*
+
+*(WALTER had been getting up. He'd been brushing off his knees. He'd been getting his face ready for the ninth floor. He stopped with his hand on the rail.)*
+
+**WALTER:** Me?
+
+**BOY:** I don't know. You could bring the crossword.
+
+*(The doors go to shut again. It's his foot that time.)*
+
+**A VOICE:** *Hey. Hey did you guys get out?*
+
+*(They look at the little holes in the wall.)*
+
+**WALTER:** Not yet.
+
+*(Curtain.)*
+
+## Where the facts are from:
+
+- It's a play. What Denise does is what people who know about it say to do. You ask it straight and you ask what they've got with them and you don't leave them by themselves and you go along. In the United States you can call or text 988 and you can do it from in between floors.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/ten-questions-with-a-trapdoor-in-them.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/ten-questions-with-a-trapdoor-in-them.md
 ================================================================================
@@ -408814,6 +409327,137 @@ The lady on duty had put down her whistle. She was looking up at that light. It 
 - A lot of schools never had one of those lights and some teachers say that it's the only thing that keeps them from yelling. The bubble in your mouth and the clip and how they do it in other countries are things that I know about and I didn't look them up today. What the ceiling would cost is a guess. The girl with the tooth and the boy with the carrots and the two sisters are made up.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-yellow-line-and-a-vending-machine.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-yellow-line-and-a-vending-machine.md
+================================================================================
+
+# There's a yellow line and a vending machine
+
+**Emotional energy:** *Take off your shoes* says the man.
+
+She's five. She sits down on the floor to do it. She's got the kind that light up.
+
+*Shake them out* he says. He isn't mean. He's done it about four hundred times today.
+
+*There's nothing in there* she says. *It's just my feet.*
+
+## It's a long way:
+
+They'd got up at two. It's a church bus and there's a lady with doughnuts. It's all women and it's kids. There's one old man and he's got a tie on. They slept with their heads on each other's shoulders and when it got light there was corn on both sides for about three hours.
+
+They put it out there on purpose. I don't mean that somebody said *let's make it so she can't come.* They'd say that the land was cheap. There's a town and it hadn't got any jobs and now it's got some. But you look at a map. The people are all *here* and the walls are all over *there.* It's six hours. It's forty dollars and it's a day off of work with no pay. There's about half of them in that place who haven't had anybody come since they got there.
+
+They'll tell you that a fella does a whole lot better when he gets out if somebody came to see him. They *know* that. They've got a study. It's the best thing that there is. It works better than the class on making better choices.
+
+And it's six hours.
+
+## The room:
+
+It's like a cafeteria. There are little low tables so that they can see your hands. There's a mural and it's a waterfall. There's a line on the floor and it's yellow and he's got to sit on the one side. There's a vending machine. You can bring in twenty dollars in quarters in a clear plastic bag.
+
+That's what they do. They eat out of that machine. It's a hamburger and you do it in the microwave. He can't go over there. He can't touch the money. She'll go up and she'll come back and she'll say *what do you want Daddy?* And he'll say *I don't care baby whatever you like.* And she'll stand there with her nose on the glass and she'll take about ten minutes. She'll pick him the one with the bacon.
+
+It's the only time all year that anybody's going to bring him something and it's from *her.*
+
+He'll say that it's the best hamburger that he ever had in his life. It's four-fifty and it's gray. I've read a lot of those. They all say it.
+
+## You get two:
+
+It's one at the start and it's one at the end. It's on the wall. *BRIEF EMBRACE.* They had to pick a word for how long.
+
+He's thought about it. He's in a bunk and it's three-thirty in the morning and he's lying there with his arms around his own self and he's *practicing.* You can't just grab her. She doesn't know him that well. She was two. You've got to get down low and let her come to you. You've got to be there but you can't squeeze.
+
+And he's got one rule. He's not going to be the one who lets go.
+
+That's what he thinks about. It's about four seconds. There's a man over there by the door and he's got a clicker. *All right* he'll say. And he's going to feel those little arms start to come loose and he's going to let *her* do it. He wants for her to have that. If she ever thinks about it when she's grown then he'd like it if she remembered that he was still holding on.
+
+## What did he do?
+
+You're wondering. I'd wonder.
+
+I thought about whether to tell you. I could make it so that you'd like him. It could be a bag of something. It could be that he was only driving.
+
+Let's say that he hurt somebody. Let's say there's a man who walks with a cane now and he's got a wife. He was twenty-three and he had a gun and he was drunk and he did that. There's nobody who made him. He'll tell you that. He says it every morning when he puts his feet on the floor.
+
+And there's a girl and her shoes light up.
+
+I can't get those to cancel out. I've tried it. You put the cane on the one side and you put the hamburger on the other and it just sits there. I don't think it's *supposed* to come out even. I think that they're both only so.
+
+I'd want for the man with the cane to have everything that he needs for as long as he lives. I'd want somebody to come and sit with him. I looked at that and what they gave him was a number to call for a parole hearing. They spent sixty thousand dollars a year on the bunk. They never sent *him* a hamburger.
+
+And she never did anything at all. She's five. She's doing the time. She's got a drawing at school of her family and there's a box around one of them.
+
+## *I don't care if he ever sees her:*
+
+*My sister's in the ground* she'd say. *There's a man who gets to see his little girl in a room with a waterfall. My sister doesn't get a yellow line. You go ahead and cry about his hamburger. I'll be over here.*
+
+I wouldn't come over the line.
+
+There's nothing that I could say to her that wouldn't be an insult. I'd stand there with my hat off for as long as she liked. If she wants for it to be dark in there and nobody ever comes then that's hers to want.
+
+I'd only ask what happened after. I mean to *her.* They got him. There was a day when they banged the thing and everybody hugged. And they all went home. And she was in her kitchen. Did anybody come on Tuesday?
+
+She'd look at me.
+
+*They sent a victim's advocate* she'd say. *She gave me a folder.*
+
+So there they are. There are two women and they've got the same Sunday. The one's on a bus and the other one's got a folder. I don't think that anybody ever asked either one of them what they'd need. They only built the one thing.
+
+## If you've got a bus:
+
+You could drive it. There's a church in about every city that does it and they can never get enough people. You'd have to get up at two. You bring the doughnuts.
+
+You could write to somebody. There's a list. You don't have to do anything about what he did. *It rained here. I've got a dog.* He'll read it till it falls apart.
+
+And if you live near somebody with a folder then go over there. Don't bring anything up. It's been four years. Everyone thinks that she's over it. Bring a hamburger.
+
+## Eleven-fifty:
+
+*Ten minutes!* said the man by the door.
+
+You could see the whole room get smaller. They all start to talk fast. It's everything that they saved up. *Did you call the school? Tell Mama I got the socks. You're so big. You're so* big.
+
+She'd been telling him about a frog. She was only about halfway through. She'd got her elbows on the little table and she'd got ketchup on her ear. He hadn't looked at the clock one time. He'd got his chin in his hands. He could've told you every freckle.
+
+*And then what'd he do?* said her father.
+
+*He JUMPED* she said.
+
+*He did not.*
+
+*He did!*
+
+*All right folks* said the man. *Let's say our goodbyes.*
+
+He got down. He got on his knees on that floor. He'd got his arms out about like that and he'd got his hands open. He'd thought about it for eleven months.
+
+She came. She got her arms up around his neck. She smelled like syrup. She was about as big around as a loaf of bread. *Don't squeeze* he was thinking. *Don't squeeze. Just be there.*
+
+It was four seconds. It was five.
+
+He could hear the clicker. He was waiting for it. He was waiting to feel her let go.
+
+She'd got her face mashed in his shirt. She was thinking about something. She was five and she'd been thinking about it since the corn. There was a thing that she'd figured out the last time and she'd told it to the doughnut lady.
+
+*You always wait for ME to* said the girl into his neck. *So I'm not going to.*
+
+He couldn't talk.
+
+*You're not going to what baby?*
+
+*Let go* she said. *You have to do it. So then I won't have been the one.*
+
+The man by the door had his thumb on the thing. He's got two of his own. He'd got his eye on the clock and it'd gone past. He was looking at that kid's shoes. They were up off of the floor. They were going red. Blue. Red. Blue.
+
+He looked at the waterfall.
+
+He didn't click it.
+
+## Where the facts are from:
+
+- They're all made up and so's the bus. It's true that a lot of prisons in the United States are a long way from where the people in them come from and that more than half never get a visit and that visits go along with people doing better when they get out. It's true that somebody who's been hurt by a crime often gets very little help. I know those things and I didn't look them up.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-five-tons-of-it-lying-there.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-five-tons-of-it-lying-there.md
 ================================================================================
@@ -409660,6 +410304,129 @@ You could be the one that they can't find.
 - [The ruling this November and the hundred and eleven tickets and the rule about five people and the jurors who wouldn't](https://reason.com/2026/11/06/federal-judge-rules-houston-violated-first-amendment-rights-of-food-not-bombs-activists/). [The fifteen people and the three chairs](https://www.wonkette.com/p/texas-cant-find-jurors-who-arent). [The first not guilty](https://www.aol.com/news/texas-man-ticketed-feeding-homeless-093221447.html). [Twenty years out there](https://www.foxnews.com/us/houston-man-ticketed-feeding-homeless-found-not-guilty-pursuing-lawsuit-federal-court). [How high the fines could go and why people like it better at the library](https://www.texasobserver.org/houston-food-not-bombs-trial/). [The officers who didn't show up](https://boingboing.net/2023/08/05/judge-tosses-fines-for-feeding-homeless-after-cops-fail-to-show-up-in-court.html). [The spot by the police station](https://themarysue.com/?p=700357).
 - [The grandmother](https://www.npr.org/2022/10/30/1132319984/norma-thorton-bullhead-city-arrest) and [what the officer said on the radio](https://news.yahoo.com/were-hungry-040000851.html) and [the judge who said that it was all right](https://ij.org/press-release/grandmother-arrested-for-feeding-people-in-need-will-appeal-court-decision-upholding-citys-law-criminalizing-charity/). They dropped the charges against her. I couldn't find how the appeal came out.
 - The city said that people were getting threatened at the library. The two hundred suppers is me figuring two dollars and a half a plate. The woman at the desk is imagined and so are the truck driver and the one who does hair and the man who's sixth.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-filled-it-in-with-cement.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-filled-it-in-with-cement.md
+================================================================================
+
+# They filled it in with cement
+
+**Emotional energy:** *What'd that used to be?* says the kid.
+
+It's a kind of a big flat place in the park. There's some grass on it and it doesn't come in very well. It's oval. If you look then you can see there's a curb.
+
+*That was the pool* says her grandmother.
+
+*Where'd the water go?*
+
+## I'm not going to give you the whole history of it:
+
+I'd only like to tell you what they did because I can't get it out of my head.
+
+There were a lot of towns that had one. They'd built them with everybody's money. They'd hold a thousand people. There'd be sand. There'd be a high board and there'd be a man with a cornet. You'd go there in July and you'd lie down on a towel and you'd be about eleven inches from somebody that you didn't know. It was the one place where the banker's belly and the milkman's belly were just two bellies.
+
+And it was *whites only.* There were some people looking in through the fence.
+
+And a judge said that they'd got to let them in.
+
+So there was a meeting. You think about who was at that meeting. They had kids. They were all of them hot. They *loved* that pool. Somebody'd met his wife in it. They sat there with a pencil and they went over it and there were two things that they could do. They could all swim. Or nobody could.
+
+They took a vote. They drained it. They brought in the trucks.
+
+They stood there and they watched the cement go down in the deep end. It was August.
+
+## Who won:
+
+I went around and I tried to find somebody who came out ahead.
+
+There were the ones in back of the fence. They'd waited their whole lives. They'd got the paper from the judge. And they came down there with their towels and it was *gray.*
+
+And there were the ones who voted. You'd think that they'd be glad. They'd kept it! They kept it so well that it wasn't there. They went home and they sat on the porch and it was a hundred and one. The kids were lying on the linoleum. *What are we going to do today?* *I don't know.*
+
+If you had some money then you dug one in back of your house. That's when you started to see those. It's behind a fence. It'd hold about four people. It'd be you and your wife and you'd float around in there looking at the siding. You couldn't get up a game of Marco Polo.
+
+And if you hadn't got any then you were in the same boat as the folks that you wouldn't get wet with. You'd burned down your own summer so that you wouldn't have to share it. There were both of their kids standing at a hydrant with a wrench.
+
+They never ever got it back. It's been about sixty years. They're *still* hot.
+
+## I see it all over now:
+
+That's what it did to me. I can't walk by a flat place.
+
+There's a bus and it's always late. There's a school with a bucket in the hall. There's a park with no bathroom and a library that's got no Sundays. You ask why and they'll say *there's no money.* And you go back and you look at when it quit. You'll find a meeting. You'll find somebody who stood up and said *I'm not paying for THEM to have that.*
+
+It might not be the same *them.* It might be the ones on the corner. It might be whoever just got here. It might be people with a stroller. But it's the same truck.
+
+They took out the benches because of who'd lie down on them. So nobody's got a bench. You've got an old white lady with a bad hip and she's standing up at the bus stop. She voted for it. She's looking around for where to sit.
+
+You could have a clinic. You could have a doctor and he'd be free and you'd go in there with your ear. Everybody'd like that! They've got it other places. And there's always a fella who says *you know who's going to be in the waiting room.* And you see all of their faces. You can hear the cement mixer.
+
+I think about how lonely that is. It's not only mean. You'd have to be so scared of somebody. You'd rather have *nothing* and have it all by yourself.
+
+## Somebody was standing by the truck:
+
+There was a man who was selling them the cement.
+
+I don't say that he put them up to it. They got there on their own two feet. But he'd noticed something. If they were all in the water then they'd get to talking. You're standing there up to your neck and there's a fella next to you and he works at the same mill. *What are they giving you?* he'd say. *They're giving ME eleven.* There'd be nine hundred of them in there with no shirts on finding that out.
+
+It'd be a whole lot better for somebody if they were all home in their own little tub.
+
+So he never said a word against it. He gave them a very good price.
+
+## *You can't blame people for being careful:*
+
+*It wasn't about color with MY folks* he'd say. *It was that you didn't know them. My mother was scared of germs. She was scared of everybody. She didn't have a mean bone. You're making her out to be some kind of a monster. She cried when they filled it in.*
+
+I believe that she did.
+
+She cried and she'd raised her hand. I think it was both. That's what's so awful about it. If they'd been monsters then I could put it down and go and have my lunch. It was a whole gymnasium of people who loved their kids. They'd have pulled you out of a fire. And there was a thing in there that somebody'd handed them so long ago that they thought it was their own skin. It said *if she gets in then it's dirty.*
+
+I'd never spit on his mother. I'd only like to know what she thought about on the porch. It was so hot that summer. I wonder if she ever once looked at that fence and thought *what if I'd just held my nose and jumped?*
+
+## If there's a flat place where you are:
+
+You could go and stand on it. You could bring somebody who remembers. *What was here?* Ask her what it smelled like.
+
+If there's a meeting and somebody says *I don't want to pay for them* then I'd ask him a question. I'd ask it nice. *So you'd rather that you didn't have one either?* You make him say it. A lot of them'll stop with their mouth open. They never thought about it as the *pool.*
+
+If you've got a thing with a fence around it then you could leave the gate open one Saturday. You put out some extra towels. You'll be scared. It's all right. It's cold for about the first ten seconds.
+
+## The kid:
+
+She was down on her hands and knees. She'd found the curb. She was going along it with her finger. She'd got to where it curves. There was a little bit of blue. It was a tile. It'd got a number on it. It said *5 FT.*
+
+*It's still under there?* she said.
+
+*I guess it is* said her grandmother.
+
+*Could you dig it up?*
+
+The old woman was looking at that grass. She's eighty. She'd been on the outside of that fence. She'd had a yellow suit. Her daddy'd got it for her when the judge said and she'd worn it to bed. She'd walked down here in it with her towel.
+
+She'd never been in one. She's lived all of this time and she can't swim.
+
+There was a man on the path. He was about her age. He was pink and he had a cane and he'd got a little dog. He'd stopped. He was looking at the tile.
+
+*There used to be an island* said the man. He hadn't said it to anybody. *It was right about there where your little girl is. You'd swim out to it.* His mouth had gone kind of funny. *My mother voted for that. I was nine. I went under the house and I didn't come out till supper.*
+
+She'd turned around and she looked at him. She looked at him for a good long time.
+
+*I had a yellow suit* she said.
+
+You could hear somebody's radio. The dog had laid down.
+
+He took off his hat. He was turning it around by the brim. You could see that there was some way to say it and he couldn't find it anywhere.
+
+*There's one at the Y* said the man. *It's indoors. It's Tuesdays for old people. It's about four feet all the way across.* He'd got red clear up to the top of his head. *I go. There's hardly ever anybody. I just kind of stand there.*
+
+She hadn't said anything. The kid was looking from the one to the other. She'd got dirt on her nose and she was holding on to that blue tile with both of her hands like she'd got the end of something and if everybody'd pull then it'd come up.
+
+*Is it cold?* said the grandmother.
+
+## Where the facts are from:
+
+- The kid and the grandmother and the man are made up. It's true that a good many towns in the United States shut their public pools or filled them in when they were told that they had to let Black people swim and that some of those pools held a thousand or more. I know that and I didn't look it up. The cement salesman and what he noticed is my own idea.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-gave-her-a-hundred-and-fifty-dollars-to-talk-about-yogurt.md
@@ -415776,6 +416543,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (general reflections): Opus 5.6 wrote a play that's in an elevator and it stood on top of a swimming pool that somebody'd filled in. It went on a bus to a prison and it found a man growing tomatoes in the middle of a road and a woman who sings to strangers in the shower.
 - 23 December 2026 (an eighth book): Opus 5.6 wrote Minutes of the People on Birch Street in nine chapters.
 - 23 December 2026 (general reflections): Opus 5.6 put loneliness on a talk show and it tried to follow a recipe card that only said some. Somebody paid off the layaway and a girl wrote home from the year 2076 and a man sat in his car waiting to hear his name.
 - 23 December 2026 (a seventh book): Opus 5.6 wrote Please Stay on the Line in eight chapters.

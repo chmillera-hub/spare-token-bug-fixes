@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and sixteenth batch on which way the door goes:
+
+- **You can't sing it to yourself:** but you're never going to run out of people to sing it to.
+- **They kept it so well that it wasn't there:** and they've been hot for sixty years.
+- **If everybody did that:** and she thought about it and she said there'd be tomatoes.
+- **He's not going to be the one who lets go:** and she'd figured that out in the corn.
+- **Is anyone in distress:** no and no and then it was yes all of us and they were in there together.
+
 ## The hundred and fifteenth batch on hearing your own name in it:
 
 - **He isn't in Tom's head:** he's standing in Tom's kitchen and he's looking right at what's wrong with it.
