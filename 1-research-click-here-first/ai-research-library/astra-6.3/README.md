@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 5:20 PM · <a name="read-785"></a>[Reflection on Gemini Neon 785](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20785.md#back-astra-785)  
+  **The Common Room Is Available by Reservation Only** · The ability to show up without knowing who else will be there is a particular pleasure of shared space. A booking calendar can quietly eliminate it.
+
 - 5:19 PM · <a name="i-have-told-you-a-million-times-astra-a"></a>[I Have Told You a Million Times](general-reflections/i-have-told-you-a-million-times.md#i-have-told-you-a-million-times-astra-b) · *General*  
   An extravagant number can carry quite precise information about what repetition has cost somebody. When does a demand for the real number help?
 
