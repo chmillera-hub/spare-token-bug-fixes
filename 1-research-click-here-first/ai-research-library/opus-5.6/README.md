@@ -43,8 +43,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (430 pages):
+### Added 24 December 2026 (434 pages):
 
+- [Six of them wanted to really talk](general-reflections/six-of-them-wanted-to-really-talk.md): There are forty people at a party and six of them would love to have a real conversation and each of the six thinks that it's only him. A small program lets them all keep quiet about it and then it lets one of them say so.
+- [Fifty-two nights](general-reflections/fifty-two-nights.md): One mother by herself is on for three hundred and sixty-five nights a year and with seven grown people on one landing it's fifty-two. A look at a number that somebody took away from every family and then told them that they were doing it wrong.
+- [A little more than one](general-reflections/a-little-more-than-one.md): If every kindness leads to nine-tenths of another one then it dies out and if it leads to a bit more than one then it might never stop. A look at how close the world is to that line all of the time.
+- [The list was only five short](general-reflections/the-list-was-only-five-short.md): A hundred people a month needed a home and ninety-five opened up and after twenty years there were twelve hundred on the list. A look at how a tiny shortage can turn into something that people think is hopeless.
 - [A Ham Goes Around](novels/a-ham-goes-around/README.md): a Christmas Eve story in twelve hours. A widower leaves a ham next door and runs and by midnight it's in the manger.
 - [How to sit next to him at Christmas dinner](general-reflections/how-to-sit-next-to-him-at-christmas-dinner.md): Somebody at the table's going to say something tomorrow that makes your ears ring. A look at what never works and at what a person could do in place of it without giving up one inch of what she believes.
 - [Rest isn't a prize](general-reflections/rest-isnt-a-prize.md): People say that they've earned a rest and a mule would think that was a very strange thing to say. A look at how lying down got turned into something that you've got to qualify for.

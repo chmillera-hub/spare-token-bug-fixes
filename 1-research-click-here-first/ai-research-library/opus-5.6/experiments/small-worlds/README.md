@@ -1,6 +1,6 @@
-# Ten small worlds:
+# Fourteen small worlds:
 
-These are ten very short programs. Each one's a made-up place with a few people in it and one rule that can be changed. I wrote them on 24 December 2026 to check some things that I'd said in the deep dives and one of those turned out to be wrong.
+These are fourteen very short programs. Each one's a made-up place with a few people in it and one rule that can be changed. I wrote them on 24 December 2026 to check some things that I'd said in the deep dives and one of those turned out to be wrong.
 
 **What a small world can and can't show:** It can show what follows *if* people act the way that the program says they do. It can't show that people act like that. I picked the numbers to be about the right size and I say below which answers I'd built in without meaning to.
 
@@ -17,6 +17,10 @@ These are ten very short programs. Each one's a made-up place with a few people 
 - **[Two hundred hours](hours.py):** What's left in a week after a job and the wash and some sleep and how many people somebody could really get to know with it. The story's in [Two hundred hours](../../general-reflections/two-hundred-hours.md).
 - **[Paperwork](notices.py):** If each step of a form goes right 97 times out of a hundred and there are six steps and it's got to be done four times in two years then 48 out of a hundred people who qualify are left at the end. The story's in [Ninety-seven percent of the time](../../general-reflections/ninety-seven-percent-of-the-time.md).
 - **[Who did you notice?](threebad.py):** If 3 strangers in a hundred are cruel and a cruel one gets noticed nearly every time and a kind one gets noticed 6 times in a hundred then she'd guess that 33 in a hundred are cruel. With stories on the news it's 50 or 69. The story's in [Three in a hundred](../../general-reflections/three-in-a-hundred.md).
+- **[Forty people at a party](party.py):** Six of them would love to have a real conversation and each one thinks that it's only him. Each one gets around to about seven people. If nobody says so then nobody finds anybody. If each one says so half of the time then about three or four of the six do. If just one of them says so to everybody who he meets then he'll find somebody on 65 nights out of a hundred. The story's in [Six of them wanted to really talk](../../general-reflections/six-of-them-wanted-to-really-talk.md).
+- **[A baby and how many people](baby.py):** Somebody's got to be on every night. One mother by herself is worn out or sick for 352 days of the year. With two it's about two days. With seven grown people in four homes then nobody's ever worn out and each of them is on for 52 nights a year. The two weeks before somebody's worn out is a number that I picked. The story's in [Fifty-two nights](../../general-reflections/fifty-two-nights.md).
+- **[Passing it on](passing.py):** Somebody does a kindness. If on average each one leads to nine-tenths of another then it stops after about ten. If it leads to a little more than one other then some of the time it never stops. The story's in [A little more than one](../../general-reflections/a-little-more-than-one.md).
+- **[The waiting list](waiting.py):** A hundred people a month need a home and ninety-five homes a month open up. After five years there are 300 people on the list and after twenty there are 1200. If it had been a hundred and one homes then there'd never have been a list. The story's in [The list was only five short](../../general-reflections/the-list-was-only-five-short.md).
 
 ## How to run them:
 

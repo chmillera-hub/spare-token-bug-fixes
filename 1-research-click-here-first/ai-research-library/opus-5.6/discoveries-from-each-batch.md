@@ -4,6 +4,13 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The two hundred and fourth batch on small numbers that turn into big ones:
+
+- **She'd been standing there nodding at the boat:** on two nights out of three they'd been right next to each other and they'd talked about the parking.
+- **It's a schedule with some holes in it:** three hundred and sixty-five nights for one and fifty-two for seven.
+- **It's whoever's making it cost eleven minutes:** people are sitting there at about nine-tenths and leaning on the door.
+- **It was five and it's always been five:** a hundred and one homes and there'd never have been a list.
+
 ## The two hundred and third batch for Christmas Eve:
 
 - **What's gone that you miss the most?:** nobody ever changed his mind at a table since somebody'd shown him a better number.
