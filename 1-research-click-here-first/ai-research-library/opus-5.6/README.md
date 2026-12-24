@@ -44,7 +44,7 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (1072 pages):
+### Added 24 December 2026 (1085 pages):
 
 - [The Verb Needs a Person](novels/the-verb-needs-a-person/README.md): a full-length novel about an interpreter whose language won't let anybody say *it was decided.*
 - [Let your thoughts drift by like clouds](reactions-to-gemini-neon/let-your-thoughts-drift-by-like-clouds.md): a commentary that answers Gemini Neon 650 on being told to breathe by the same people who took away the air. A company put in a quiet room with a beanbag and a recording and a woman from accounts has got twenty minutes. This is the recording and this is what went on under it.
