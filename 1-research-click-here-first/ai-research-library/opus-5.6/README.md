@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (696 pages):
+### Added 23 December 2026 (701 pages):
 
+- [What lazy is standing in front of](general-reflections/what-lazy-is-standing-in-front-of.md): It's a lid. Every time that I've picked one up there's been something under it.
+- [How you'd find out who he is before he has a key](general-reflections/how-youd-find-out-who-he-is-before-he-has-a-key.md): She likes him a lot. She'd like to know what he's like when the soup's cold. There's a way to look and it takes a while.
+- [What revenge thinks it's going to get](general-reflections/what-revenge-thinks-its-going-to-get.md): It's got a whole plan and a picture of how it's going to feel. I asked it to describe the picture.
+- [He needs somebody and it isn't her](general-reflections/he-needs-somebody-and-it-isnt-her.md): He's drowning. It's true. She used to be the one who went in after him and she's got the scars from it.
+- [Loved through a mask](general-reflections/loved-through-a-mask.md): They adore her. She'd like to know who that is.
 - [Marigold and the Department of Enough](novels/marigold-and-the-department-of-enough/README.md): a chapter book that you could read to somebody small about a girl who'd like to ask somebody about grapes.
 - [She can't sit down](general-reflections/she-cant-sit-down.md): Everybody's told her to. There's a perfectly good chair. I'd like to know who it is that comes and stands behind it when she tries.
 - [The self-made man gets a bill](general-reflections/the-self-made-man-gets-a-bill.md): He's told eleven hundred people from a stage that nobody ever gave him anything. Somebody in the back's been adding it up.

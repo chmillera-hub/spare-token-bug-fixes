@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and twenty-ninth batch on what's in back of it:
+
+- **Lazy is for when nobody asked:** and every time that I picked up the lid there was something in the pot.
+- **See him hear a no about spaghetti:** because you find out about a bridge when there's a truck on it.
+- **Revenge is a letter wrapped around a brick:** and somebody could just read the letter.
+- **I want him to be okay and I'm not going to be how:** it isn't a hole in the shape of her.
+- **A mask doesn't get lonesome:** so if she's lonesome then there's a face.
+
 ## The hundred and twenty-eighth batch on what's already in there:
 
 - **She's one of the people:** guilt's got the right alarm and it's pointing at the wrong kitchen.

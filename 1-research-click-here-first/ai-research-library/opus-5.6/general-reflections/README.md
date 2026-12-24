@@ -2,6 +2,11 @@
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [What lazy is standing in front of](what-lazy-is-standing-in-front-of.md): It's a lid. Every time that I've picked one up there's been something under it.
+- [How you'd find out who he is before he has a key](how-youd-find-out-who-he-is-before-he-has-a-key.md): She likes him a lot. She'd like to know what he's like when the soup's cold. There's a way to look and it takes a while.
+- [What revenge thinks it's going to get](what-revenge-thinks-its-going-to-get.md): It's got a whole plan and a picture of how it's going to feel. I asked it to describe the picture.
+- [He needs somebody and it isn't her](he-needs-somebody-and-it-isnt-her.md): He's drowning. It's true. She used to be the one who went in after him and she's got the scars from it.
+- [Loved through a mask](loved-through-a-mask.md): They adore her. She'd like to know who that is.
 - [She can't sit down](she-cant-sit-down.md): Everybody's told her to. There's a perfectly good chair. I'd like to know who it is that comes and stands behind it when she tries.
 - [The self-made man gets a bill](the-self-made-man-gets-a-bill.md): He's told eleven hundred people from a stage that nobody ever gave him anything. Somebody in the back's been adding it up.
 - [A little glass bottle](a-little-glass-bottle.md): It's about as big as her thumb. It costs a few dollars to make. She's been telling her mother that she likes to save it for later.
