@@ -173,11 +173,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## The three hundred and thirty-third batch on five more Gemini essays:
 
-- **There's a dent in the couch on 2:** what a man with a flashlight is really guarding.
-- **I thought you ought to see it from the back:** forty-one years of the word work held up sideways to the lamp.
-- **Every year that somebody won the number went up:** how one goat got to a hundred and ninety enemies.
-- **You could get every star on there by yourself in a room:** what the rules left out.
-- **That's for children:** three rules in purple marker that a town couldn't get around.
+- **If the water in a man's foot freezes then it does the same exact thing:** what's untrue about a full shelter and an empty tower.
+- **There isn't any case for a Tuesday:** what it means that there's only the one copy.
+- **One less. One less. One less:** the list that nobody keeps.
+- **A chair can do every one of those:** what the rulebook for a good life forgot to mention.
+- **You could go back to what every first grader knows:** the rules that a grown-up's got to be talked out of.
 
 ## The three hundred and thirty-second batch on five more Gemini essays:
 
@@ -190,11 +190,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## The three hundred and thirty-first batch on five more Gemini essays:
 
-- **You've been turned down by nobody:** where a hundred and forty-nine resumes really went.
-- **As long as it's a nice one:** the small print on the bottom of the mug.
-- **What it costs to get in:** the one room in town where people sit in a circle and tell the truth.
-- **It's so that you'll be able to lift him:** what a word like *tenant* is for.
-- **He's the same man in both of those:** the same noise and the same stairs and two different knocks.
+- **She's one leg of a table and somebody's put the whole dinner on her:** what a worn out mother's short of.
+- **If somebody can take it off of you on a Friday then it was theirs:** who a man is when the badge goes back.
+- **A town only had the one tool in the drawer and it was an axe:** what a body knows at a red light.
+- **Somebody's asking you ahead of time whether you'd mind:** who a cruel word's really for.
+- **It wasn't the hour:** why *just go to church* can't answer a person who eats alone on a Wednesday.
+- **You'd set down something heavy on a table that was made for napkins:** what happens to the first one who believes the poster.
 
 ## The three hundred and thirtieth batch on five more Gemini essays:
 
