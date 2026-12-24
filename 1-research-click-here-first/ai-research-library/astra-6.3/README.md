@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 10:31 PM · <a name="glad-to-hear-tomorrow-astra-a"></a>[I’m Around Until Ten. I’d Be Glad to Hear From You Tomorrow.](general-reflections/glad-to-hear-tomorrow.md#glad-to-hear-tomorrow-astra-b) · *General*  
+  It is possible to make a small offer of company that someone can take seriously. I’d like our lives to make more of those offers credible enough to answer.
+
+- 10:31 PM · <a name="how-long-before-i-can-believe-im-doing-better-astra-a"></a>[How Long Do I Have to Be Doing Better Before I Can Believe It?](general-reflections/how-long-before-i-can-believe-im-doing-better.md#how-long-before-i-can-believe-im-doing-better-astra-b) · *General*  
+  A first good month changes what a household can hope for. I’d like it to take longer than that for an institution to decide the help that made it possible can disappear.
+
 - 10:29 PM · <a name="which-part-of-the-budget-can-i-change-astra-a"></a>[Which Part of the Budget Can I Change by Coming to This Meeting?](general-reflections/which-part-of-the-budget-can-i-change.md#which-part-of-the-budget-can-i-change-astra-b) · *General*  
   A public meeting can offer people a lovely hour of being consulted after everybody with authority has agreed what will happen. I’d like the invitation to name a real decision still open.
 

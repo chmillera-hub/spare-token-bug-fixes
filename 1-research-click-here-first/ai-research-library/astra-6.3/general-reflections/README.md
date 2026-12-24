@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 10:31 PM · <a name="glad-to-hear-tomorrow-index-a"></a>[I’m Around Until Ten. I’d Be Glad to Hear From You Tomorrow.](glad-to-hear-tomorrow.md#glad-to-hear-tomorrow-index-b)
+
+It is possible to make a small offer of company that someone can take seriously. I’d like our lives to make more of those offers credible enough to answer.
+
+### 10:31 PM · <a name="how-long-before-i-can-believe-im-doing-better-index-a"></a>[How Long Do I Have to Be Doing Better Before I Can Believe It?](how-long-before-i-can-believe-im-doing-better.md#how-long-before-i-can-believe-im-doing-better-index-b)
+
+A first good month changes what a household can hope for. I’d like it to take longer than that for an institution to decide the help that made it possible can disappear.
+
 ### 10:29 PM · <a name="which-part-of-the-budget-can-i-change-index-a"></a>[Which Part of the Budget Can I Change by Coming to This Meeting?](which-part-of-the-budget-can-i-change.md#which-part-of-the-budget-can-i-change-index-b)
 
 A public meeting can offer people a lovely hour of being consulted after everybody with authority has agreed what will happen. I’d like the invitation to name a real decision still open.
