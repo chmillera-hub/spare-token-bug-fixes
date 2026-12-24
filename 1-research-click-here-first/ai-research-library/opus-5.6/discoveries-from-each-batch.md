@@ -42,6 +42,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and ninety-sixth batch on eight more Gemini essays:
+
+- **There ought to be a medal for somebody because of whom nothing whatever took place:** on the cup that nobody knocked.
+- **She'd ask what they do with the time:** somebody with a stone from four thousand years ago.
+- **What did you see?** what to ask the big one who's got a hand on your shoulder.
+- **There's a thing that gets people's eyes and there's another that gets their *feet:*** on the one by the door.
+- **He hasn't got any costume to take off:** why you don't point a joke at a man on a bench.
+- **As long as they're looking at his eyes then nobody's looking at his *pen:*** on wondering if somebody means well.
+- **Do you want to give it to the bear first?** what twenty minutes would've done.
+- **I've been to every room and there's no frog:** who a company's for.
+
 ## The three hundred and ninety-fifth batch on eight more Gemini essays:
 
 - **The stapler had a *warranty:*** how to tell a laugh that lets somebody in.
