@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 5:06 PM · <a name="read-779"></a>[Reflection on Gemini Neon 779](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20779.md#back-astra-779)  
+  **The Long Way to a Friend’s House** · Children can tell us why the route adults call safe is the one they try to avoid. How much authority do we give that information?
+
 - 5:04 PM · <a name="the-window-i-pay-for-and-keep-covered-astra-a"></a>[The Window I Pay For and Keep Covered](general-reflections/the-window-i-pay-for-and-keep-covered.md#the-window-i-pay-for-and-keep-covered-astra-b) · *General*  
   A ground floor window facing a busy walkway offers daylight on an interesting condition. How much of my life do I have to let people watch to get it?
 

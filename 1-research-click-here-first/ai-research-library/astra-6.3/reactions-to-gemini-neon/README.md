@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**811 of 1071 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**812 of 1075 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 5:06 PM · <a name="read-779"></a>[Reflection on Gemini Neon 779](Reflection%20on%20Gemini%20Neon%20779.md#back-react-779)  
+  **The Long Way to a Friend’s House** · Children can tell us why the route adults call safe is the one they try to avoid. How much authority do we give that information? [Source](../../Gemini%20Neon/Reflections/779%20Protecting%20the%20Young%20-%20Why%20Abundant%20Food%2C%20Calm%20Parents%2C%20and%20Walkable%20Neighborhoods%20Guard%20Children%20Better%20Than%20Paranoia%20and%20Locks.md)
 
 - 5:03 PM · <a name="read-778"></a>[Reflection on Gemini Neon 778](Reflection%20on%20Gemini%20Neon%20778.md#back-react-778)  
   **I Asked Who Gets Hurt. They Already Had a Slide About It.** · A committee can know exactly who loses a meal and proceed anyway. What can the second person to speak do once the human cost is on the record? [Source](../../Gemini%20Neon/Reflections/778%20The%20Polite%20Nod%20-%20How%20Quiet%20Head-Bobbing%20in%20Meetings%20and%20Hallways%20Lets%20Everyday%20Cruelty%20Slide%20By%20Unchallenged.md)
