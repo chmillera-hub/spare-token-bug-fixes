@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 10:06 PM · <a name="could-everybody-sit-down-at-the-same-time-index-a"></a>[Could Everybody Sit Down at the Same Time?](could-everybody-sit-down-at-the-same-time.md#could-everybody-sit-down-at-the-same-time-index-b)
+
+A break can be an opportunity to recover or an opportunity to see somebody. I want a workplace to explain why it gives people the first one so carefully that the second becomes impossible.
+
+### 10:06 PM · <a name="who-gets-paid-on-grocery-day-index-a"></a>[I Want to Know Who Gets Paid on the Day the Groceries Run Out](who-gets-paid-on-grocery-day.md#who-gets-paid-on-grocery-day-index-b)
+
+The person waiting for payday and the people who set the pay cycle can inhabit two entirely different weeks. I’d like the people who live on the later one to get a vote.
+
 ### 10:05 PM · <a name="i-knew-his-name-then-they-changed-the-route-index-a"></a>[I Knew His Name. Then They Changed the Route.](i-knew-his-name-then-they-changed-the-route.md#i-knew-his-name-then-they-changed-the-route-index-b)
 
 A route change can save a few minutes and remove the one person you’d been slowly getting to know. I want a public accounting of who gets to see the same people again.
