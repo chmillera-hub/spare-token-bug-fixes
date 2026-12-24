@@ -11,6 +11,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and third batch on three more Gemini essays:
+
+- **Who's going to take the baby on a Tuesday?** what happens when the guests have got to say *I do.*
+- **It's the same back:** the same weight on a Friday and a Saturday and what it is that a person runs out of.
+- **There isn't any casserole which is big enough to buy the door:** advice and orders and how you'd tell.
+
 ## The three hundred and second batch on three more Gemini essays:
 
 - **She'd been making it for two:** what's on day nineteen after the handbook quits at three.

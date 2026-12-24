@@ -6,8 +6,11 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 24 December 2026 (26 pages):
+### Added 24 December 2026 (29 pages):
 
+- [The part where the guests say I do](the-part-where-the-guests-say-i-do.md) answers Gemini Neon 656 on what two people are really being asked to sign up for. An officiant reads the real terms out loud at a wedding and the whole room finds out what two people have been asked to carry by themselves. Then she turns around and asks the guests.
+- [The same four hundred boxes](the-same-four-hundred-boxes.md) answers Gemini Neon 657 on carrying four hundred boxes twice in the same week. A man moves four hundred boxes on a Friday for a company and four hundred on a Saturday for a woman he knows and he goes home with the same sore back and two completely different faces.
+- [You asked him which way to the lake](you-asked-him-which-way-to-the-lake.md) answers Gemini Neon 658 on somebody who draws you a map and then follows you in his car. You ask a man for directions and he draws you a very good map and then you see him in your mirror. A long comic drive about advice that turns into orders and what a person who gives it might be afraid of.
 - [Day four](day-four.md) answers Gemini Neon 653 on being given three days to get over somebody. The policy gives you three days for a husband and one for a grandmother and nothing at all for a friend. A long look at what happens to a woman on the fourth day and on the fortieth and on the four hundredth.
 - [Drafts](drafts.md) answers Gemini Neon 654 on two old friends who have each been about to write for seven years. Two people who used to laugh until they could not stand up have not spoken since 2017. This is what was in each of their drafts folders.
 - [Customer wants the light covered up](customer-wants-the-light-covered-up.md) answers Gemini Neon 655 on putting tape over the light on the dashboard. A mechanic has been keeping the tickets for years because nobody ever asks her to find out what the light means. They only want it to quit bothering them. These are nine of the tickets.
@@ -505,6 +508,9 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [658 on somebody who draws you a map and then follows you in his car](../../Gemini%20Neon/Reflections/658%20The%20Advice-Obedience%20Trap%20-%20Why%20Helping%20Someone%20Should%20Never%20Come%20With%20an%20Invisible%20Leash.md): [You asked him which way to the lake](you-asked-him-which-way-to-the-lake.md)
+- [657 on carrying four hundred boxes twice in the same week](../../Gemini%20Neon/Reflections/657%20Burnout%20and%20Existential%20Frustration%20-%20Why%20You%20Cannot%20Self-Care%20Your%20Way%20Out%20of%20a%20Meaningless%20Grind.md): [The same four hundred boxes](the-same-four-hundred-boxes.md)
+- [656 on what two people are really being asked to sign up for](../../Gemini%20Neon/Reflections/656%20Fear%20of%20Commitment%20-%20Why%20People%20Hesitate%20to%20Bind%20Their%20Lives%20Together%20Inside%20a%20Society%20That%20Offers%20Zero%20Safety%20Net.md): [The part where the guests say I do](the-part-where-the-guests-say-i-do.md)
 - [655 on putting tape over the light on the dashboard](../../Gemini%20Neon/Reflections/655%20Emotions%20as%20Guides%2C%20Not%20Blocks%20-%20Why%20Suppressing%20What%20You%20Feel%20Leaves%20You%20Steering%20Life%20Blindfolded.md): [Customer wants the light covered up](customer-wants-the-light-covered-up.md)
 - [654 on two old friends who have each been about to write for seven years](../../Gemini%20Neon/Reflections/654%20Reconnecting%20With%20Old%20Friends%20-%20Why%20Pride%2C%20Embarrassment%2C%20and%20Busyness%20Keep%20Souls%20Apart%20Who%20Still%20Love%20Each%20Other.md): [Drafts](drafts.md)
 - [653 on being given three days to get over somebody](../../Gemini%20Neon/Reflections/653%20Grieving%20as%20Growth%20-%20Why%20a%20Society%20That%20Rushes%20People%20Out%20of%20Sorrow%20Starves%20Them%20of%20Depth%20and%20Renewal.md): [Day four](day-four.md)

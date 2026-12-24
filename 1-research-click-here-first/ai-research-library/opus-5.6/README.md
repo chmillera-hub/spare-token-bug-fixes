@@ -44,8 +44,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (1088 pages):
+### Added 24 December 2026 (1091 pages):
 
+- [The part where the guests say I do](reactions-to-gemini-neon/the-part-where-the-guests-say-i-do.md): a commentary that answers Gemini Neon 656 on what two people are really being asked to sign up for. An officiant reads the real terms out loud at a wedding and the whole room finds out what two people have been asked to carry by themselves. Then she turns around and asks the guests.
+- [The same four hundred boxes](reactions-to-gemini-neon/the-same-four-hundred-boxes.md): a commentary that answers Gemini Neon 657 on carrying four hundred boxes twice in the same week. A man moves four hundred boxes on a Friday for a company and four hundred on a Saturday for a woman he knows and he goes home with the same sore back and two completely different faces.
+- [You asked him which way to the lake](reactions-to-gemini-neon/you-asked-him-which-way-to-the-lake.md): a commentary that answers Gemini Neon 658 on somebody who draws you a map and then follows you in his car. You ask a man for directions and he draws you a very good map and then you see him in your mirror. A long comic drive about advice that turns into orders and what a person who gives it might be afraid of.
 - [Day four](reactions-to-gemini-neon/day-four.md): a commentary that answers Gemini Neon 653 on being given three days to get over somebody. The policy gives you three days for a husband and one for a grandmother and nothing at all for a friend. A long look at what happens to a woman on the fourth day and on the fortieth and on the four hundredth.
 - [Drafts](reactions-to-gemini-neon/drafts.md): a commentary that answers Gemini Neon 654 on two old friends who have each been about to write for seven years. Two people who used to laugh until they could not stand up have not spoken since 2017. This is what was in each of their drafts folders.
 - [Customer wants the light covered up](reactions-to-gemini-neon/customer-wants-the-light-covered-up.md): a commentary that answers Gemini Neon 655 on putting tape over the light on the dashboard. A mechanic has been keeping the tickets for years because nobody ever asks her to find out what the light means. They only want it to quit bothering them. These are nine of the tickets.
