@@ -8,7 +8,7 @@ Good. That's good. Just a sip. You don't want to give it to him all at once. Wet
 
 I'm Wellness. She doesn't hear from me a great deal. I'm sort of the doctor in here but I've got no office and my mail gets opened by other people. I haven't any opinions about the memo. I only know about bodies. I know what they need and I know what it sounds like when they're not getting it.
 
-He's been down since Sunday. He says that it was the hip. He'd pulled the rug over himself and he'd been getting the water out of the cat's dish. (He'd shared it. He wants it known.) He's cold all the way in. So what you'd like to do is to warm up the middle of him first. Don't rub the hands. Get your coat off Gail. Put it over his chest. Now get down there with him. I know that it's filthy. You're the warmest thing in the house.
+He's been down since Sunday. He says that it was the hip. It'd been going on him for weeks and he couldn't get down the hill to the post anymore and he'd stood at the window and watched her wait and he couldn't get the sash up to holler. Then on Sunday it gave out. He'd pulled the rug over himself and he'd been getting the water out of the cat's dish. (He'd shared it. He wants it known.) He's cold all the way in. So what you'd like to do is to warm up the middle of him first. Don't rub the hands. Get your coat off Gail. Put it over his chest. Now get down there with him. I know that it's filthy. You're the warmest thing in the house.
 
 There. That's right.
 

@@ -6,7 +6,7 @@
 
 *She waited six minutes.*
 
-I'm Guilt. I keep the other list. Efficiency's got the one for what's next and I've got the one for what already was. I've got it here. *October 27. Waited six minutes. Left the bag. October 20. Waited five. March. Never looked.* I'm reading it to her while they set his hip. I've got a very soft voice. She's told people that I'm a stone but I'm not. I'm more like somebody with a lamp who keeps going back out to the road.
+I'm Guilt. I keep the other list. Efficiency's got the one for what's next and I've got the one for what already was. I've got it here. *November 3. Waited six minutes. Left the bag. October 27. Waited six. Left the bag. March. Never looked.* I'm reading it to her while they set his hip. I've got a very soft voice. She's told people that I'm a stone but I'm not. I'm more like somebody with a lamp who keeps going back out to the road.
 
 They hate me. It's all right. I'd hate me. There's a whole shelf of books about how to get me to leave. And I'd like to say something for myself if I could because I don't get the chance. I'm only here because she's *good.* If there was a woman who left an old man on a floor for two days and I didn't turn up then you'd want to back away from her very slowly. I don't hurt her because she's bad. I hurt her because she'd never want to do it again. That's all that I'm for. I hold it up to the light until she's got it and then she *does* something and then I can go home.
 
