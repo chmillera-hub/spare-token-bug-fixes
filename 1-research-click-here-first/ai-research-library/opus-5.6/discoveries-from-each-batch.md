@@ -11,6 +11,14 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and thirty-fourth batch on five more Gemini essays:
+
+- **There isn't any reset for him either:** why you'd want to go slow in the game that counts.
+- **She'd put a heart on him and then she let him go by:** one flake in nine hundred and four.
+- **He hadn't got any hook on it:** what nine clever faces did when somebody meant it.
+- **I'm a 10 and I think that's what the trouble is:** a loyalty test done in pencil.
+- **He can't read music:** how a tune gets by the one who's posted at the front.
+
 ## The three hundred and thirty-third batch on five more Gemini essays:
 
 - **There's a dent in the couch on 2:** what a man with a flashlight is really guarding.
