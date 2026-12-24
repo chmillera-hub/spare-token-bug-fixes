@@ -10,6 +10,7 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They put the stranger in a headlock:** out of everybody on the hill they picked the one who was helping.
 - **That's giving an awful lot of credit to the mallet:** if he wins no matter what then he wins on the day when nobody gets to swing it.
 - **One story's for the grave and one's for Tuesday:** the first says that you're loved even when nobody got there and the second says get there.
+- **Watch what happens when you say no:** somebody who was helping says all right and somebody who was buying lets you know what else could go away.
 
 ## The two hundred and fifth batch from the spiritual pages:
 

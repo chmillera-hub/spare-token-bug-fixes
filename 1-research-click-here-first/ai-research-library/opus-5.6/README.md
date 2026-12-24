@@ -43,8 +43,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (453 pages):
+### Added 24 December 2026 (454 pages):
 
+- [He saved his life and he didn't send a bill](reactions-to-gemini-neon/he-saved-his-life-and-he-didnt-send-a-bill.md): a commentary that answers Gemini Neon 633 on people who want the soldiers to finish. Somebody stops a hammer and people say that he's put himself over the man who he saved. A look at every counter that ever taught a person that whoever helps you has got you and at a fellow who saves a life and then sits down in the dirt.
 - [You can keep the original and I'll keep the one where he lives](general-reflections/you-can-keep-the-original-and-ill-keep-the-one-where-he-lives.md): Somebody made a story where Jesus doesn't get nailed to anything and some people hollered to put him back. A look at what *put him back* is asking for and at the invisible angels who'd have to grab the helper so that the hammer could finish.
 - [But What About](novels/but-what-about/README.md): a handbook in thirteen short chapters about what people say after the word but. Who'd fix the roof and who'd work and what about the bad ones.
 - [What he meant when he said that Jesus loves you](general-reflections/what-he-meant-when-he-said-that-jesus-loves-you.md): A stranger at a bus stop says that Jesus loves you and walks off and it can land like a hug or like the first half of a threat. A look at what he might have been trying to say and at what it'd sound like if he'd said it himself.
