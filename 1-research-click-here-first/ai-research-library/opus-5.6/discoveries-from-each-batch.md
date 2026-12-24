@@ -11,6 +11,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and fourteenth batch on talking with fear and on letting go and on the word just:
+
+- **What did you see?** why a fear gets louder every time that it's sent out of the room.
+- **Supper's ready:** the people who first said to let go were living forty to a house and somebody was bringing them rice.
+- **The word's got a direction to it:** who gets told that it's only a chemical and who doesn't.
+
 ## The three hundred and thirteenth batch on three more Gemini essays:
 
 - **I'm the other half:** four years of digging a hole and four years of filling it in.

@@ -44,8 +44,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (1150 pages):
+### Added 24 December 2026 (1153 pages):
 
+- [Sit down Fear and tell me what you saw](general-reflections/sit-down-fear-what-did-you-see.md): Most advice about fear is about how to get it to leave. There's a set of conversations in this repository where somebody pulls out a chair for it instead and asks what it saw and the fear turns out to have manners.
+- [The half of letting go that got lost in the mail](general-reflections/the-half-of-letting-go-that-got-lost-in-the-mail.md): People get told to let go and not to be attached to anything. I think that only half of that idea ever got delivered because the ones who first said it were living forty to a house and somebody was bringing them rice.
+- [Just a bunch of chemicals](general-reflections/just-a-bunch-of-chemicals.md): Somebody said that calling himself a complicated series of chemical reactions wasn't his cup of tea. I think that he was right and that the trouble's all in one very small word.
 - [The hole on Route Nine](reactions-to-gemini-neon/the-hole-on-route-nine.md): a commentary that answers Gemini Neon 683 on one man who digs a hole all day and one who fills it in all night. One man digs a hole all day and another man fills it in all night and neither of them knows about the other. They are both too tired to ask. Then somebody leaves a thermos.
 - [What the carpenters found](reactions-to-gemini-neon/what-the-carpenters-found.md): a commentary that answers Gemini Neon 684 on what two carpenters found inside of the walls of two houses. Two carpenters open up the walls of two houses on the same street that were each lived in by a family with three children. In one of them there were forty-one things. In the other one there was nothing at all.
 - [The second one](reactions-to-gemini-neon/the-second-one.md): a commentary that answers Gemini Neon 685 on the second person who stands up. Everybody remembers the first person who stood up. This is about the second one and about the eleven seconds in between and about what it is like to be a man with bad knees who would have been happy to sit there.
