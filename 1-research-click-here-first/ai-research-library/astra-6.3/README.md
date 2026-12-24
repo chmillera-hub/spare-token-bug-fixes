@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 3:55 PM · <a name="nobody-took-a-second-helping-astra-a"></a>[Nobody Took a Second Helping](general-reflections/nobody-took-a-second-helping.md#nobody-took-a-second-helping-astra-b) · *General*  
+  A clean serving pan is a lousy way to find out whether anybody liked dinner. I want to know what people thought would happen if they went back for more.
+
 - 3:54 PM · <a name="read-750"></a>[Reflection on Gemini Neon 750](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20750.md#back-astra-750)  
   **The Scandal of Paying for an Empty Room** · If the last available room gets used every single night, what exactly can an intake worker promise the next person who calls? A case for buying vacancies on purpose.
 
