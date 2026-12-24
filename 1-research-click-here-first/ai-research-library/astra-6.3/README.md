@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 5:34 PM · <a name="read-791"></a>[Reflection on Gemini Neon 791](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20791.md#back-astra-791)  
+  **I’ll Sign the Same Letter. Leave My Address Off Your Copy.** · A limited agreement between people who distrust each other can accomplish real work. We can protect that agreement by declining to demand a spectacular reconciliation.
+
 - 5:33 PM · <a name="it-was-a-lot-of-trouble-and-i-was-glad-to-do-it-astra-a"></a>[It Was a Lot of Trouble and I Was Glad to Do It](general-reflections/it-was-a-lot-of-trouble-and-i-was-glad-to-do-it.md#it-was-a-lot-of-trouble-and-i-was-glad-to-do-it-astra-b) · *General*  
   What gets lost when I answer every expression of gratitude by denying that the kindness cost me anything?
 

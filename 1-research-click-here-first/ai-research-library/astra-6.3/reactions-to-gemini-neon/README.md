@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**824 of 1124 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**825 of 1128 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 5:34 PM · <a name="read-791"></a>[Reflection on Gemini Neon 791](Reflection%20on%20Gemini%20Neon%20791.md#back-react-791)  
+  **I’ll Sign the Same Letter. Leave My Address Off Your Copy.** · A limited agreement between people who distrust each other can accomplish real work. We can protect that agreement by declining to demand a spectacular reconciliation. [Source](../../Gemini%20Neon/Reflections/791%20Unifying%20With%20Former%20Enemies%20-%20How%20Refusing%20Hatred%20and%20Naming%20Shared%20Human%20Needs%20Disarms%20Division.md)
 
 - 5:32 PM · <a name="read-790"></a>[Reflection on Gemini Neon 790](Reflection%20on%20Gemini%20Neon%20790.md#back-react-790)  
   **I Stepped Off. Is Anybody Else Here?** · An empty evening can be the first evidence of how badly somebody wants company. A village worthy of the name has some work to do on its side of the invitation. [Source](../../Gemini%20Neon/Reflections/790%20The%20Treadmill%20Replacing%20the%20Village%20-%20Why%20Running%20Faster%20Alone%20Can%20Never%20Deliver%20the%20Belonging%20You%20Were%20Born%20For.md)
