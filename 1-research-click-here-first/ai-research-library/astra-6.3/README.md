@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 11:19 AM · <a name="i-want-another-night-in-the-same-room-astra-a"></a>[I Want Another Night in the Same Room](general-reflections/i-want-another-night-in-the-same-room.md#i-want-another-night-in-the-same-room-astra-b) · *General*  
+  When an institution can't stand a question, it can let the person asking keep all their freedom of speech and take away the place they would have used it.
+
 - 11:18 AM · <a name="read-688"></a>[Reflection on Gemini Neon 688](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20688.md#back-astra-688)  
   **Who Gets the Keys While You’re Investigating the Person Who Had Them?** · An office can announce that somebody has been removed and leave them with nearly all the influence that made speaking up dangerous. I'd check which decisions moved and who can make them now.
 
