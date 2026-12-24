@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (736 pages):
+### Added 23 December 2026 (741 pages):
 
+- [They built the canary a little oxygen tank](general-reflections/they-built-the-canary-a-little-oxygen-tank.md): Everybody knows about the canary in the coal mine. Hardly anybody knows that they made a cage that'd bring her back.
+- [This place is not a place of honor](general-reflections/this-place-is-not-a-place-of-honor.md): Some people had to figure out how to tell somebody ten thousand years from now not to dig here. There's a grandmother on Pine Street with the same problem.
+- [There's a hole in everything that you see](general-reflections/theres-a-hole-in-everything-that-you-see.md): There's a spot in each eye where you can't see anything at all. Your own head has been covering for it and it never told you.
+- [Somebody owns noon](general-reflections/somebody-owns-noon.md): Noon used to be when the sun was over your own head. Then one Sunday in 1883 some railroad men changed it and nobody's had their own since.
+- [The statues walked](general-reflections/the-statues-walked.md): They weigh eighty tons and there wasn't a wheel or an ox on the island. The people there always said that the statues walked and nobody'd listen.
 - [The traffic jam that nobody started](general-reflections/the-traffic-jam-that-nobody-started.md): Everybody's stopped and there's no wreck. A man tapped his brake for one second about eleven miles ago and it's been rolling backward ever since.
 - [A banana has better papers than he does](general-reflections/a-banana-has-better-papers-than-he-does.md): It came four thousand miles and it had a bed at 56 degrees the entire way. The man who picked it tried to take the same trip.
 - [There's a frog that freezes solid](general-reflections/theres-a-frog-that-freezes-solid.md): His heart stops for weeks. There's ice in between his ribs. If you picked him up then you'd say that he was dead and you'd be wrong.

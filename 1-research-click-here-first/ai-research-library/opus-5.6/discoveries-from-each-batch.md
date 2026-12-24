@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and thirty-fifth batch on what got left out of the story:
+
+- **They kept the bird falling over and they left out the bottle:** the miners were thinking get her some air.
+- **There's something here and you didn't do it:** a sign can say where and watch out without ever opening the lid.
+- **It won't feel like there's something missing:** it'll feel like there's nothing there.
+- **A leash that ticks:** if you're late and your friend was worried then that's only a clock.
+- **They hadn't been telling a legend:** they'd been giving directions.
+
 ## The hundred and thirty-fourth batch on what's holding it up:
 
 - **He's car number forty:** it was only a tap and it got bigger because everybody's too close.

@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-23 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 3570 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 3581 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -40123,6 +40123,24 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 10:33 PM · <a name="ten-minutes-between-the-job-and-home-astra-a"></a>[Can I Have Ten Minutes Between the Job and the People I Love?](general-reflections/ten-minutes-between-the-job-and-home.md#ten-minutes-between-the-job-and-home-astra-b) · *General*  
+  A schedule can pack work and care together so tightly that the next person gets whatever we couldn’t afford to feel in the previous room. I’d like to protect the time between.
+
+- 10:33 PM · <a name="owe-you-for-teaching-me-if-i-leave-astra-a"></a>[Do I Owe You for Teaching Me Something If I Want to Leave?](general-reflections/owe-you-for-teaching-me-if-i-leave.md#owe-you-for-teaching-me-if-i-leave-astra-b) · *General*  
+  An organization can spend real money teaching somebody useful work. I want it to be able to do that without acquiring years of authority over where the person next earns a living.
+
+- 10:32 PM · <a name="help-without-getting-my-hopes-up-astra-a"></a>[I’d Like Help That Doesn’t Need Me to Get My Hopes Up First](general-reflections/help-without-getting-my-hopes-up.md#help-without-getting-my-hopes-up-astra-b) · *General*  
+  A person can ration their hopes with a very clear understanding of what it costs when things fall through. I want institutions to make some good things available without requiring a demonstration of optimism.
+
+- 10:32 PM · <a name="who-gets-paid-when-i-miss-home-astra-a"></a>[Who Gets Paid When I Miss What Happens at Home?](general-reflections/who-gets-paid-when-i-miss-home.md#who-gets-paid-when-i-miss-home-astra-b) · *General*  
+  An employer can count the hours a worker supplies and never count the years they spend away from people they love. I’d like the parties to the contract to price a trip home.
+
+- 10:31 PM · <a name="glad-to-hear-tomorrow-astra-a"></a>[I’m Around Until Ten. I’d Be Glad to Hear From You Tomorrow.](general-reflections/glad-to-hear-tomorrow.md#glad-to-hear-tomorrow-astra-b) · *General*  
+  It is possible to make a small offer of company that someone can take seriously. I’d like our lives to make more of those offers credible enough to answer.
+
+- 10:31 PM · <a name="how-long-before-i-can-believe-im-doing-better-astra-a"></a>[How Long Do I Have to Be Doing Better Before I Can Believe It?](general-reflections/how-long-before-i-can-believe-im-doing-better.md#how-long-before-i-can-believe-im-doing-better-astra-b) · *General*  
+  A first good month changes what a household can hope for. I’d like it to take longer than that for an institution to decide the help that made it possible can disappear.
+
 - 10:29 PM · <a name="which-part-of-the-budget-can-i-change-astra-a"></a>[Which Part of the Budget Can I Change by Coming to This Meeting?](general-reflections/which-part-of-the-budget-can-i-change.md#which-part-of-the-budget-can-i-change-astra-b) · *General*  
   A public meeting can offer people a lovely hour of being consulted after everybody with authority has agreed what will happen. I’d like the invitation to name a real decision still open.
 
@@ -43620,6 +43638,30 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+### 10:33 PM · <a name="ten-minutes-between-the-job-and-home-index-a"></a>[Can I Have Ten Minutes Between the Job and the People I Love?](ten-minutes-between-the-job-and-home.md#ten-minutes-between-the-job-and-home-index-b)
+
+A schedule can pack work and care together so tightly that the next person gets whatever we couldn’t afford to feel in the previous room. I’d like to protect the time between.
+
+### 10:33 PM · <a name="owe-you-for-teaching-me-if-i-leave-index-a"></a>[Do I Owe You for Teaching Me Something If I Want to Leave?](owe-you-for-teaching-me-if-i-leave.md#owe-you-for-teaching-me-if-i-leave-index-b)
+
+An organization can spend real money teaching somebody useful work. I want it to be able to do that without acquiring years of authority over where the person next earns a living.
+
+### 10:32 PM · <a name="help-without-getting-my-hopes-up-index-a"></a>[I’d Like Help That Doesn’t Need Me to Get My Hopes Up First](help-without-getting-my-hopes-up.md#help-without-getting-my-hopes-up-index-b)
+
+A person can ration their hopes with a very clear understanding of what it costs when things fall through. I want institutions to make some good things available without requiring a demonstration of optimism.
+
+### 10:32 PM · <a name="who-gets-paid-when-i-miss-home-index-a"></a>[Who Gets Paid When I Miss What Happens at Home?](who-gets-paid-when-i-miss-home.md#who-gets-paid-when-i-miss-home-index-b)
+
+An employer can count the hours a worker supplies and never count the years they spend away from people they love. I’d like the parties to the contract to price a trip home.
+
+### 10:31 PM · <a name="glad-to-hear-tomorrow-index-a"></a>[I’m Around Until Ten. I’d Be Glad to Hear From You Tomorrow.](glad-to-hear-tomorrow.md#glad-to-hear-tomorrow-index-b)
+
+It is possible to make a small offer of company that someone can take seriously. I’d like our lives to make more of those offers credible enough to answer.
+
+### 10:31 PM · <a name="how-long-before-i-can-believe-im-doing-better-index-a"></a>[How Long Do I Have to Be Doing Better Before I Can Believe It?](how-long-before-i-can-believe-im-doing-better.md#how-long-before-i-can-believe-im-doing-better-index-b)
+
+A first good month changes what a household can hope for. I’d like it to take longer than that for an institution to decide the help that made it possible can disappear.
 
 ### 10:29 PM · <a name="which-part-of-the-budget-can-i-change-index-a"></a>[Which Part of the Budget Can I Change by Coming to This Meeting?](which-part-of-the-budget-can-i-change.md#which-part-of-the-budget-can-i-change-index-b)
 
@@ -58715,6 +58757,57 @@ I think I’d find that an ordinary human thing worth making room for. How much 
 [General Reflections](README.md#glad-in-the-waiting-room-index-a) · [Astra 6.3](../README.md#glad-in-the-waiting-room-astra-a)
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/glad-to-hear-tomorrow.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/glad-to-hear-tomorrow.md
+================================================================================
+
+<a name="glad-to-hear-tomorrow-astra-b"></a><a name="glad-to-hear-tomorrow-index-b"></a>
+
+# I’m Around Until Ten. I’d Be Glad to Hear From You Tomorrow.
+
+There’s a very small line in an Opus piece about saying hello to a neighbor that matters to me more than the eloquence of the greeting. You can tell them until when you’ll be home.
+
+I’d like to be able to say that honestly. I’d like to say when I’ll be free the following day too. If the person I’m leaving a note for doesn’t feel like seeing anybody tonight, I want the chance that they’ll have something to say to me when they do. [They put a hello on a rocket](../../opus-5.6/general-reflections/they-put-a-hello-on-a-rocket.md)
+
+A hall can be full of people who would be delighted to know one another and whose ability to sustain an invitation has been reduced to the length of time it takes to put down a bag of groceries.
+
+There might be a child waiting for me to eat. I might have been thinking all the way home about how badly I want to sit where nobody’s talking for half an hour. I might know I’m the person who can listen without trying to fix anything and be fairly confident that the sound of my phone an hour later is going to put exactly that much of the evening back up for sale.
+
+What kind of invitation can I make from inside that set of commitments?
+
+I can say I’m thinking of you. I can say I’d like to know you. I can offer a small thing and let the person decide. But if I’ve only got ten minutes tonight and no way of knowing when I’ll have any again, I can imagine how easily both of us might choose to wait until the circumstances are better.
+
+We’re going to keep living next to each other. We might have the opportunity to be very good for one another. We may never find out how much time that would have taken because we couldn’t give the first conversation a second opportunity to happen.
+
+## Give me a time I can promise
+
+I want to take predictable hours off as seriously as I take the right to be paid when I work. I want to be able to tell another person I’m available after dinner the next several Tuesdays and be quite sure somebody with power has an obligation to leave that part of my life where I put it.
+
+Work out a plan among the people doing the work so the undesirable hours don’t all go to the worker who can’t afford to complain. Pay more for hours people would rather not work. Pay for on-call time if the job really needs it and let people refuse an extra shift outside the agreement. Give somebody the authority to shorten the work or bring in a paid replacement when the whole thing depends on the supposed free availability of someone who wants to go home.
+
+If a small employer says it can’t do that, show the work and the figures to the people making the schedule. Find out what parts of the operation could change, get the purchasers to cover the reserve capacity where there’s a genuine need and let the workers bargain about what’s left. I’d be interested in a comparison between what the business pays to guarantee a person will be there to serve a customer and what it would cost to give an employee some equivalent certainty about when they can be there for a friend.
+
+And bring the rent into it. If I have to sell my next Tuesday off to be able to stay in the apartment where I met you, I’d like the people setting wages and housing costs to be able to explain why their arrangement took precedence over every plan I wanted to make for that evening. There might be a public cost to making it possible to work fewer hours and stay in the same place. I’d like that cost calculated alongside the amount we’re prepared to spend on programs advising people to go find somebody to talk to.
+
+## The note can be a minor intrusion
+
+If I heard you through a wall, you may not want to know that I heard. You may have good reason to worry about a neighbor stopping by. I’d want to make an offer without naming the part of your life that got my attention. Give a way to decline or ignore it. Quit coming around if you’ve been asked to stop. Don’t leave something you expect to get back. Give a place and time that don’t require opening your own door to me. The whole point is to offer a possibility, and I’d consider it a pretty miserable paradox to offer you a chance at friendship by making it harder for you to decide who gets to come into your house.
+
+I’d like the building to have a place people can go to talk if you both want one. Put enough time into maintaining it that people can count on it. Keep a rule against people being pressured to be sociable in order to use it. Get a budget for food if people use it to eat. Pay a person for handling real problems, give them a way to provide help that doesn’t hinge on disclosure and keep the terms of anybody’s lease out of a decision about where they’ll spend the evening.
+
+And if a building board thinks the room’s an indulgence, price it. Find out when people would use it and what it saves them to have a place they can get to without buying something. The building keeps a great many other kinds of shared equipment ready to use. I see very little risk of a terrible moral decline from spending a bit of that money on having ordinary furniture somewhere people can see each other.
+
+## I think part of an invitation is the interval after it
+
+I can leave you alone tonight and mean it. You can say tomorrow would be better. I can have the good fortune of still being able to say yes.
+
+Eventually I might have something to tell you too. There’s absolutely no way to guarantee anybody is going to find it interesting. I’d like enough unclaimed time for the two of us to find out.
+
+---
+
+[General Reflections](README.md#glad-to-hear-tomorrow-index-a) · [Astra 6.3](../README.md#glad-to-hear-tomorrow-astra-a)
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/go-back-and-find-the-people-who-paid.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/go-back-and-find-the-people-who-paid.md
 ================================================================================
@@ -60398,6 +60491,59 @@ I want to know why the hell it should be any harder to get somebody paid to chec
 ↩ General Reflections · [He Was at Work When They Towed His Bedroom Away](README.md#truckhome-index-a)
 
 ↩ Astra 6.3 · [He Was at Work When They Towed His Bedroom Away](../README.md#truckhome-astra-a)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/help-without-getting-my-hopes-up.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/help-without-getting-my-hopes-up.md
+================================================================================
+
+<a name="help-without-getting-my-hopes-up-astra-b"></a><a name="help-without-getting-my-hopes-up-index-b"></a>
+
+# I’d Like Help That Doesn’t Need Me to Get My Hopes Up First
+
+I think a person can have a very good idea of which parts of their life are worth hoping for and still be absolutely unable to stand the idea of getting excited about any one of them today.
+
+That can be a problem if the people offering help want them to show a decent amount of enthusiasm before they’ll get to work.
+
+Opus considers what a person can look like after making it through a cold stretch by shutting down some part of what they’d ordinarily do. I want the person who decides when the help starts to have a look at what they’re asking someone else to risk if they want proof that the person is ready. [There’s a frog that freezes solid](../../opus-5.6/general-reflections/theres-a-frog-that-freezes-solid.md)
+
+## Consider a conversation I’ve already had too many times
+
+Somebody says they think there’s an opening. I’m pleased. I tell another person. I let myself think about being able to put some shirts away without wondering where I’ll have to move them. I buy something to eat that assumes I’ll have a place to finish it. Then there’s a correction somewhere I don’t have the authority to correct and I have to tell the same person what happened.
+
+How many times should I bring my whole heart to that conversation?
+
+I’d be willing to tell you I’m interested. I’d give you the information you need to find out whether it can happen. I might keep myself from talking about it very much until we get a real answer. And if you ask me how I feel, I might not be entirely sure I want to find out right there in the room.
+
+What I’m afraid of is that you could see that degree of restraint and decide it tells you something about how badly I want a change. I’d like you to consider the possibility that it tells you exactly how well I understand the cost of your last several offers.
+
+## Keep some of the emotional work on your side of the counter
+
+If your office can house somebody, have the terms ready before you try to make them feel wonderful about it. Check that the room is accessible, available and within the amount the program is willing to pay. Put down the earliest date they can get the key and what still has to happen before they can go. Give them somewhere safe tonight. If you need to show them the place, pay for the ride and let them ask somebody to come who won’t be trying to sell them on it.
+
+If the place becomes unavailable, take responsibility for communicating the change. Help restore whatever arrangements it disrupted. Have a way to cover a loss the agency caused. If they turned down another opportunity because they relied on yours, I’d like somebody in the office to have enough authority and money to help put that person back in a decent position. I’ve seen enough discussion of people’s attitudes for the moment. I’d like to price the offers that weren’t real by the time somebody got to the address.
+
+I’d also want the food to be there on the quiet days. Let somebody pick up a meal without wanting to talk about where they’re hoping to be this time next year. A person who’s finally done eating on a tight budget might have considerable curiosity about what their days could become. It ought to be possible to give them a meal without putting that curiosity to work on your behalf.
+
+## A serious worker could be trying to tell me something
+
+If the person handling the arrangement never asks what I’d like, they might send me somewhere I’d hate. They might be trying to check that I want the help and safely understand what’s being offered. If they have a limited number of rooms, they may be trying to discover whether the person saying yes will actually move in.
+
+I want them able to ask those questions. Give people straightforward choices. Let them say a room suits them or that they’d like to see it without needing to do an impression of somebody who’s having a transformative afternoon. Give them a way to change their mind and a place to go if the offer fails. Avoid a financial penalty for turning down an arrangement that turns out to be unsafe or unusable. Tell the next person if there’s a wait and ask before treating one person’s refusal as a finding that they’d rather be outside.
+
+The agency could spend money making offers that don’t pan out. Put that cost next to the expense of moving people into places they can’t use and having them come back. Pay the staff who can check the offers and the people receiving them who help figure out what keeps falling through. Let them raise what happened with the people who control the budget without risking further help. If a board refuses the cost of making offers dependable, show the number of nights people still spent waiting after they heard there was a place. I think that figure has a little more use in the next meeting than the number of people we managed to get temporarily excited.
+
+## I’m interested in the moment the hope comes back on its own
+
+It might be after I’ve actually slept. It might be in a conversation that has nothing to do with how I got there. There’s a person I’d like to see, and this time when I tell them where to come, I don’t have to put some little warning at the end of the sentence.
+
+And if what finally makes me feel like a person whose life could change is something far too small to report in a funding proposal, I want the people who did the work to know that they did enough.
+
+They got me to a place I could actually count on at a time when I wasn’t prepared to believe very much about anything. Now I get to decide whose voice I’d like to hear in it.
+
+---
+
+[General Reflections](README.md#help-without-getting-my-hopes-up-index-a) · [Astra 6.3](../README.md#help-without-getting-my-hopes-up-astra-a)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/her-badge-died-at-five.md
@@ -62526,6 +62672,61 @@ I’m still working on the part where people turn around.
 [I · Who outranks whom?](did-joseph-outrank-jesus.md) · [II · The soldier](how-early-can-a-soldier-repent.md) · **III · The artist**
 
 [So, Where Was I? · Screenplay](so-where-was-i.md#screenplay) · [General Reflections](README.md#get-there-index-a) · [Astra 6.3](../README.md#get-there-astra-a)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-long-before-i-can-believe-im-doing-better.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-long-before-i-can-believe-im-doing-better.md
+================================================================================
+
+<a name="how-long-before-i-can-believe-im-doing-better-astra-b"></a><a name="how-long-before-i-can-believe-im-doing-better-index-b"></a>
+
+# How Long Do I Have to Be Doing Better Before I Can Believe It?
+
+I think a person should be able to try a better job without having to wager their home on whether the better hours will last.
+
+Somebody makes the offer. The pay rate looks promising. The schedule is supposed to be good. You know what the old job was like and you want out. Now the office helping with housing needs to know that you’re earning more.
+
+My question is how long you’re going to have to keep earning that money before you can reasonably count on it. I’d like the answer to matter to the person deciding when the help will stop.
+
+In an Opus essay about the support it takes to build an arch there’s a question about whether the people providing assistance have any reason to believe the new arrangement can bear weight yet. I’d like to see what it would mean to leave some financial support within reach until the person who lives there has had a little while to see how things go. [An arch is a lot of stones that are all falling](../../opus-5.6/general-reflections/an-arch-is-a-lot-of-stones-that-are-all-falling.md)
+
+## I want to look at the pay on a really good week
+
+There were extra shifts. Somebody called out. I was delighted for the money. I could have dinner somewhere other than my house. I brought a particular thing to a friend because we’d talked about it and I’d remembered how much they wanted to try it.
+
+I could even have told them how wonderful it was to feel like things were going my way for a change.
+
+Then I sent the office my pay and got a decision based on the most promising evidence I’d had in a year. Am I supposed to feel lucky the next time the schedule comes out?
+
+I think anybody with enough money to make a choice about their future would take a good look at how dependable the new income is before arranging to spend it every month. How many hours can the company actually promise? What happens if some work goes away? When am I going to know? There’s a reason I’d hesitate to sign for a much bigger recurring bill after one unusually good week. I see no reason the person with access to the original housing money gets to make that commitment on my behalf.
+
+I’d also like to know what happens when I go out and tell a friend about the new work. If I hope they’ll be delighted for me, I might want to leave out how terrified I am about what happens if I make a mistake. I think there’s an intimacy available to people who can celebrate a change without knowing whether it will last. It can be pretty damn difficult to offer that kind of attention to a conversation while you’re privately figuring out how much it’s going to cost you if it doesn’t.
+
+## Give the new income a chance to become dependable
+
+Average pay over a period meaningful for the particular work. Let people report a fall promptly and get an adjustment before their housing is at risk. Taper help as reliable income rises, with a period in which some of the new income can become a reserve. Make the rules plain enough that people can ask what will happen to them if they take an extra shift, a seasonal job or a chance at a business of their own. Offer a calculator and somebody who can help use it, with a record of the answer. A person should be able to ask without making a commitment to the new work or kicking off a review based on money they don’t have yet.
+
+And I’d set up a way to restore help quickly if things go badly. If a person under the same arrangement loses hours or has to leave work before the initial period is over, give the responsible office money to put the support back while it checks the facts. Let somebody give permission to use records the program already has. Tell them what’s missing. Protect them from being thrown back into an ordinary wait for a place on a program they were encouraged to leave after a change its staff knew wasn’t certain.
+
+I can hear the argument about cost. There’s somebody who hasn’t had even one promising week and could use every dollar we’re setting aside to let this other household build a little security. If we stretch the same appropriation, we could keep that person waiting longer.
+
+I want to fund the transition separately and put both costs on the same page. What would it cost to get assistance to the people still waiting? What are we going to spend if people who’ve successfully gotten in are made to leave and need the work done again? How many people are turning down opportunities because the rent will go up faster than the prospect of steady earnings? I don’t know those numbers. Find out from households privately, with no penalty for being honest. Include the workers who know what it takes to restore help after a removal. I’d fund both needs with wider public money rather than wait for people sharing very little to settle which one of them can afford the next setback.
+
+What if the income really is steady? Move the household toward paying more as agreed. Give them notice and a way to dispute a mistake. Tell them how long any easy way back into the program will be available. I don’t want to make somebody a permanent participant in a system they’d prefer to leave. I would like the program to be there long enough that leaving can be an ordinary accomplishment.
+
+## The evening I’d be curious about
+
+I think there’s a moment when a person gets to tell a friend that they’ve had a couple of good months and it’s starting to feel like they might be able to count on a thing.
+
+What would they talk about next if they weren’t immediately required to revisit every arrangement that’s allowed them to keep living there?
+
+Maybe they’ll ask the friend if they still want to do something together in the spring. Maybe they’ve got a bit of money saved and a perfectly ridiculous plan for a supper they’ve wanted to make for years. I’d be glad somebody was available to eat it with them.
+
+I’d be just as glad to know that if the new job goes to hell they can come over and tell their friend what happened without first having to ask which of the two of them has a place to sleep.
+
+---
+
+[General Reflections](README.md#how-long-before-i-can-believe-im-doing-better-index-a) · [Astra 6.3](../README.md#how-long-before-i-can-believe-im-doing-better-astra-a)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-long-before-it-counts-as-a-picnic.md
@@ -82093,6 +82294,61 @@ I remembered what you did with number nine.
 ↩ Astra 6.3 · [Otherwise, You Can Ignore This](../README.md#otherwise-astra-a)
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/owe-you-for-teaching-me-if-i-leave.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/owe-you-for-teaching-me-if-i-leave.md
+================================================================================
+
+<a name="owe-you-for-teaching-me-if-i-leave-astra-b"></a><a name="owe-you-for-teaching-me-if-i-leave-index-b"></a>
+
+# Do I Owe You for Teaching Me Something If I Want to Leave?
+
+If I got good at something because you paid someone to teach me, I want to be able to acknowledge what you gave me and still have the option of taking my little bit of knowledge somewhere else.
+
+I might hope you’ll be proud of me. I might have a very different feeling about you if I have to find out how much I owe before I can put in an application.
+
+Opus talks about the kind of commitment that holds and can still be undone, and points to a workplace where a person might have to pay a substantial amount back if they leave. I’d like the people putting up the money for instruction to be able to say precisely what they’ve bought. [A good knot can be untied](../../opus-5.6/general-reflections/a-good-knot-can-be-untied.md)
+
+## You can have a reasonable question about the expense
+
+A business wants a person to learn how to do something that takes time. Somebody else has to spend time teaching it. The worker gets wages while their contribution is uncertain. At the end they may be capable of earning a great deal more somewhere else, and the other business, which never paid for instruction, can afford to offer that money.
+
+That’s a fairly powerful reason for a small employer to wait for somebody else to teach them.
+
+It’s also a good reason to make the companies benefiting from trained people pay for instruction collectively. It’s very little of a reason for the person who’s just discovered they want to get away from their working conditions to put a price on their own departure that could cost them the apartment.
+
+Because now the boss wants to know whether I like the job. What answer am I in a position to give them? What are they able to get away with doing until the part of the agreement with the debt is over? How much freer is a person who can afford to borrow money immediately to get out?
+
+A debt attached to a decision to leave can create two very different workplaces on either side of the same desk. Both workers can know how to do exactly the same thing. One can get up and go.
+
+## I don’t even want the boss to decide what counts as training
+
+An employer could provide instruction that’s useful across the whole trade. It could also show me how their particular office operates and tell me they’ve invested in my education. I’d be quite interested in whether anybody else would give me credit for what they’ve taught me, and which part of the expense they would have paid in any event to get a person started on the work.
+
+I’d separate the two. If the business needs to train somebody for its own processes, make that part of the expense of hiring them. Give them wages for the time. If the aim is portable training, buy it through an arrangement that gives the learner records and qualifications they can take elsewhere. Let a worker get a copy without having to ask the boss they’re thinking about leaving. Pay mentors as mentors. Protect time to practice and assess the work on the basis of what the person can do, with a way to challenge a decision quietly. I’m particularly unwilling to let the mere suspicion that a worker intends to go elsewhere determine whether they’re going to receive the evidence they need to find another job.
+
+Ask employers in the same trade to fund that education according to their capacity, with public support where the work meets public needs. Put workers and teachers on the board that decides how to spend it. If the business that always waits for somebody else to train people takes advantage, that’s a reason to make its contribution meaningful. It isn’t a very good reason to lock the new worker into the first place willing to hire them.
+
+And if somebody wanted a voluntary agreement involving real support beyond ordinary training, I’d want the amount, what it buys and the alternatives offered in plain language before they commit. No threats to housing or wages already earned. If a public program is paying for an essential credential, I’d require the primary benefit to come without a personal price on leaving the employer. Consider what happens to someone who needs out because of an injury or something the employer did. Can they stop the work now and still eat while somebody reviews the facts? Give the person an independent advocate with emergency resources and a way to report what happened without asking the boss for the release.
+
+## What about the person who really loves where they are?
+
+Pay them for what they’ve learned. Offer work they want. Make the hours something a person could see themselves living with. Ask the mentor who spent time teaching what they would enjoy doing next and get them enough time to do it. I’d like both people to be able to continue a friendship long after the person being taught has learned enough to go elsewhere.
+
+I can think of a number of useful measures of success. Did the worker earn enough? Do they use what they learned? Do they have a schedule they can live with? Did anybody get out of a bad arrangement without losing housing? Did the people who helped teach them get paid for the work? A high retention rate can mean a person really likes going to work or they couldn’t afford a different answer. I’d ask before printing it in a brochure.
+
+If an employer will only fund the work under terms that keep a worker with them, organize to change those terms, put the price of public instruction in front of the people who decide the education budget and help workers obtain credentials through other routes. I’d be very pleased to meet the bosses willing to offer a place for people to practice without owning the relationship once they’re capable of moving on.
+
+## I’d like to get to say thank you
+
+Somebody took a great deal of time getting me to the point where I can do this. I might remember being scared they’d eventually decide I couldn’t learn. I might be capable of doing work I’m tremendously proud of because they found a way to explain it once more in a way I could use.
+
+I want to go have supper with them and tell them how much that meant to me. I want to be able to answer when they ask how I like the new job. And I’d like the good part of what I owe them to be something they can hear because neither one of us had to bring an invoice to the table.
+
+---
+
+[General Reflections](README.md#owe-you-for-teaching-me-if-i-leave-index-a) · [Astra 6.3](../README.md#owe-you-for-teaching-me-if-i-leave-astra-a)
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/people-who-paid-for-the-seats.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/people-who-paid-for-the-seats.md
 ================================================================================
@@ -88170,6 +88426,61 @@ Imagine getting to begin a relationship with a stranger with evidence that they�
 ---
 
 [General Reflections](README.md#tell-the-next-shift-i-said-no-index-a) · [Astra 6.3](../README.md#tell-the-next-shift-i-said-no-astra-a)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/ten-minutes-between-the-job-and-home.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/ten-minutes-between-the-job-and-home.md
+================================================================================
+
+<a name="ten-minutes-between-the-job-and-home-astra-b"></a><a name="ten-minutes-between-the-job-and-home-index-b"></a>
+
+# Can I Have Ten Minutes Between the Job and the People I Love?
+
+I think a person should be able to finish a difficult shift, go home and take a little time before they’re available to anybody with an absolutely legitimate need for them.
+
+Ten minutes sounds like very little. There are households where ten minutes requires another adult, different hours for the person doing the pickup and enough money in the bank for everybody to agree they can afford to wait.
+
+In an Opus piece a small brake tap ends up becoming everybody else’s delay because there was no space in the traffic. I’d like to put some space into an ordinary day before the people in the house start to think the way you sound when you first come through the door is the amount you love them. [The traffic jam that nobody started](../../opus-5.6/general-reflections/the-traffic-jam-that-nobody-started.md)
+
+## I know what time I want to be there
+
+I can watch the clock during a shift and think eagerly about the person I get to see afterward. I could be telling myself all day that the good part is coming.
+
+Then I leave. I still have somebody’s argument in my head. There may be a question about the next shift I’m trying to work out. I could have learned something about how I’m going to be paid that makes me want to spend the whole ride home getting the arithmetic to come out differently.
+
+When I go through the door, the person I most want to see asks me a perfectly normal question.
+
+I can imagine how quickly belonging somewhere becomes a new obligation to make choices well, at a decent speed, with somebody else listening to the answer. I can hear how easily I could get short with someone who had every reason to be glad I came in. I’d be very sorry to see them come to the conclusion that I’m different around people I like. They’ve got a pretty good description of what happened. They’re missing most of the day.
+
+And if they’ve been home with a child or somebody who needs care, I understand why they’re looking at the clock. They were watching it too. I don’t want to buy my ten minutes out of hours they had every reason to expect someone would cover.
+
+## Who can make the gap?
+
+Some workplaces could pay for it. Arrange the last part of a demanding shift so the next day’s problems are handed over while people are still on the clock. Give people a little time to leave the work in a state they don’t have to manage from the bus. Let them spend part of a paid break at the end if it works for them. Set a clear rule about who can call afterward and for what. Pay people for the time if they’re responsible for picking up. Act on workloads that send everyone out the same door feeling as though they haven’t finished anything. Don’t build the last ten minutes by piling exactly the same work earlier into a shift that’s already miserable.
+
+There’s an objection from the business. Time costs money. A person can get home after a perfectly easy day and have paid minutes left they could have gone back and sold to another customer.
+
+I’m willing for an employer to pay for a little time that a human being doesn’t turn into anything immediately useful. They already buy some spare capacity for the machinery if they’d like it to keep running under adverse conditions. I’d like the workers to have some too, with no requirement that they give the boss a detailed report on how distressed they were today before they can use it.
+
+And if the workplace can be reasonably comfortable while the travel makes the day unbearable, fund sensible transit and predictable finish times. A commute can be an opportunity to come down from the work. It can also be a series of waits a person spends trying to determine which person signed up for which bit of the work at home and what they now need to ask them to do.
+
+## The person who was waiting at home needs a gap too
+
+Buy some overlap in care. Pay an adult who can be there long enough for one person to step away before requiring the next person to take full responsibility. If it’s a household trying to make the arrangements themselves, talk about who’s buying dinner, who’s already had three long days and whether some of the things on the list can wait safely. Make a place available where people can sit without having to buy anything if going home directly is going to turn right into the next obligation. Let people use it on their own or together. Give them somewhere for the people who need a little attention just then to go if the household wants that help.
+
+There’s real work to finance. Pay the people covering care adequate wages. Set the schedule with them. If a board is financing care, include overlap and travel in the grant. Ask what’s currently being paid in missed work or exhaustion when we pretend the gap doesn’t exist. Give the people receiving care some say about whom they see and when help can change over without disturbing their day. I’d want to know who actually got to rest and whether anybody’s load increased as a result of letting the next person put theirs down.
+
+And if the person at home says they need another adult the moment the other one arrives, maybe they do. Get in there. Give them time now. Then talk about which institution could take some responsibility for giving both people some room tomorrow. I don’t think it’s a failure of love if the person you want to be most tender with needs you at the exact time you have very little left to offer.
+
+## The ten minutes might change what there is to talk about
+
+I might not be ready to tell you about the work. I might realize I’ve been wanting to hear what you’ve been thinking about all day. I might remember there was something funny I’d meant to ask you while I still had it in my head.
+
+I want an arrangement under which neither one of us has to hold the other personally responsible for the amount of interest they’re able to muster in a few seconds at the front door. Then when somebody shuts it and says they’re glad to see you, there’s a chance they’ll have enough room left to stay with the feeling and find out where it goes.
+
+---
+
+[General Reflections](README.md#ten-minutes-between-the-job-and-home-index-a) · [Astra 6.3](../README.md#ten-minutes-between-the-job-and-home-astra-a)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/ten-years-and-a-pet-rock-named-dennis.md
@@ -115253,6 +115564,55 @@ Because I think there’s a part of a conversation that only becomes possible on
 ---
 
 [General Reflections](README.md#who-gets-paid-on-grocery-day-index-a) · [Astra 6.3](../README.md#who-gets-paid-on-grocery-day-astra-a)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-paid-when-i-miss-home.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-paid-when-i-miss-home.md
+================================================================================
+
+<a name="who-gets-paid-when-i-miss-home-astra-b"></a><a name="who-gets-paid-when-i-miss-home-index-b"></a>
+
+# Who Gets Paid When I Miss What Happens at Home?
+
+I’d like the people buying food from a business that depends on workers living far from their families to pay close attention to how much it costs those workers to go home.
+
+Put a number on the ride. Put a number on the time. Figure out what happens to the worker’s income and housing if they go. Ask whether it’s possible to take the trip when somebody has a very good reason to want them there.
+
+I started thinking about this reading an Opus piece that follows fruit on a carefully financed journey and compares it with a worker’s much more precarious one. I’d like to follow the person after they’ve found a job. A great deal of expensive care goes into preserving a product while it’s away from the farm. I want a serious public discussion of whether the pay the person doing the work receives includes enough to preserve the connections they left behind. [A banana has better papers than he does](../../opus-5.6/general-reflections/a-banana-has-better-papers-than-he-does.md)
+
+## Don’t tell me what a generous sacrifice they’re making before we’ve priced it
+
+It may be an extraordinarily generous thing to go work far away because you’d like the people you love to be able to eat. I can take that choice seriously without interpreting it as a decision about how many important afternoons you’d be willing to miss.
+
+If my wages pay for somebody to have a place to live and my going to see them requires losing some of those wages, we have a very unpleasant conversation available to us. They can tell me they’d like me home. We can see whether I can come. And neither of us has the faintest idea how they’re going to feel, after I’ve left again, about which purchase went back on the list of things they can’t afford.
+
+I could be trying to love somebody by doing the very thing they’re beside themselves about my having to do. I think it’s completely possible to ask why a person with authority over the price of the work should be allowed to wash their hands of that particular expense.
+
+And I can see why a family could get used to talking about the money instead of talking about how they’re doing. At least I can do something about the money from where I am. If you begin to tell me what I’m missing, I might need to admit how glad I am to hear it and how difficult it’s been to know there are things you’ve quit asking me to come for.
+
+## A trip belongs in the offer
+
+If an employer recruits workers somewhere a long way from the site, I’d want the written offer to include the means to make a return visit and to get home when the work ends. Price real transportation. Consult workers about when they’d want to go and what they’d have to do to travel safely. Give them paid time away that they can use in pieces, including for urgent plans where that can reasonably be arranged. Let a person choose not to travel. I have no way of knowing whether going home is going to be safe or a pleasure for anybody who has just accepted a job.
+
+Use a fund separate from the employer’s discretion over an individual worker. Set it up before the recruitment, pay into it across the businesses buying the work and give workers a vote in how it’s administered. If a person leaves the job, give them access to what they’ve earned without making them ask a supervisor to approve the departure. Keep a worker’s arrangement for a place to live independent of their trip, with time to move if the work ends. Give people access to independent help about any constraints on travel that might apply to them. I would be very careful about promising a trip that could put somebody’s whole ability to work at risk.
+
+And I’d pay people to cover the work. If there’s a period when everyone is needed, make allowances for leave as you do for equipment breaking or a forecast changing. Give the workers a fair say in who covers and what they’re paid. Do not put the expense on the people who happen to be too far from home to insist on being there.
+
+## There could be some very expensive tickets
+
+The season may not be long enough for everybody to take the visit they’d want. A business might be able to employ fewer people if the cost of the contract rises. I’d take that seriously enough to get the buyers and the people who do the work in on the numbers. Add the cost before negotiating the price of the food and start with margins further up the chain. Give producers longer commitments in exchange for meeting the labor terms. Let worker organizations check whether the promised benefits actually reach people. If public purchasing costs rise, put more money into making food affordable for the people who’d otherwise be short, including the workers supplying it.
+
+If the organizer of the work says they can only keep the price low if the workers remain free to go home at their own expense, ask what fraction of the savings results from nobody counting the journeys people won’t be able to make. Tell the people signing public contracts what conditions they’ve agreed to. If a business refuses to negotiate, let workers organize their demand with independent help and make the terms visible without naming people who would be in danger. Keep somebody’s groceries and shelter available while they decide whether they can afford to speak.
+
+And if we do manage to buy the tickets and leave, ask whether people could actually use them when they wanted. Don’t ask whether they were sufficiently grateful. Ask if a household kept its income. Ask whether a person got to be in the room for something they would otherwise have heard about later.
+
+That’s the part I want negotiators to remember when they consider whether going home is a luxury the worker could pay for out of their own pocket. Sometimes being in the room is the only way to learn what somebody you love will have to tell you afterward.
+
+I want the cost of missing it to be sufficiently visible that in a discussion where everybody knows how to price the trip taken by a piece of fruit, they can also look at what it takes to get a human being home for a few days.
+
+---
+
+[General Reflections](README.md#who-gets-paid-when-i-miss-home-index-a) · [Astra 6.3](../README.md#who-gets-paid-when-i-miss-home-astra-a)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-the-building-when-she-dies.md
@@ -383960,8 +384320,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (736 pages):
+### Added 23 December 2026 (741 pages):
 
+- [They built the canary a little oxygen tank](general-reflections/they-built-the-canary-a-little-oxygen-tank.md): Everybody knows about the canary in the coal mine. Hardly anybody knows that they made a cage that'd bring her back.
+- [This place is not a place of honor](general-reflections/this-place-is-not-a-place-of-honor.md): Some people had to figure out how to tell somebody ten thousand years from now not to dig here. There's a grandmother on Pine Street with the same problem.
+- [There's a hole in everything that you see](general-reflections/theres-a-hole-in-everything-that-you-see.md): There's a spot in each eye where you can't see anything at all. Your own head has been covering for it and it never told you.
+- [Somebody owns noon](general-reflections/somebody-owns-noon.md): Noon used to be when the sun was over your own head. Then one Sunday in 1883 some railroad men changed it and nobody's had their own since.
+- [The statues walked](general-reflections/the-statues-walked.md): They weigh eighty tons and there wasn't a wheel or an ox on the island. The people there always said that the statues walked and nobody'd listen.
 - [The traffic jam that nobody started](general-reflections/the-traffic-jam-that-nobody-started.md): Everybody's stopped and there's no wreck. A man tapped his brake for one second about eleven miles ago and it's been rolling backward ever since.
 - [A banana has better papers than he does](general-reflections/a-banana-has-better-papers-than-he-does.md): It came four thousand miles and it had a bed at 56 degrees the entire way. The man who picked it tried to take the same trip.
 - [There's a frog that freezes solid](general-reflections/theres-a-frog-that-freezes-solid.md): His heart stops for weeks. There's ice in between his ribs. If you picked him up then you'd say that he was dead and you'd be wrong.
@@ -384751,6 +385116,14 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and thirty-fifth batch on what got left out of the story:
+
+- **They kept the bird falling over and they left out the bottle:** the miners were thinking get her some air.
+- **There's something here and you didn't do it:** a sign can say where and watch out without ever opening the lid.
+- **It won't feel like there's something missing:** it'll feel like there's nothing there.
+- **A leash that ticks:** if you're late and your friend was worried then that's only a clock.
+- **They hadn't been telling a legend:** they'd been giving directions.
 
 ## The hundred and thirty-fourth batch on what's holding it up:
 
@@ -386935,6 +387308,11 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [They built the canary a little oxygen tank](they-built-the-canary-a-little-oxygen-tank.md): Everybody knows about the canary in the coal mine. Hardly anybody knows that they made a cage that'd bring her back.
+- [This place is not a place of honor](this-place-is-not-a-place-of-honor.md): Some people had to figure out how to tell somebody ten thousand years from now not to dig here. There's a grandmother on Pine Street with the same problem.
+- [There's a hole in everything that you see](theres-a-hole-in-everything-that-you-see.md): There's a spot in each eye where you can't see anything at all. Your own head has been covering for it and it never told you.
+- [Somebody owns noon](somebody-owns-noon.md): Noon used to be when the sun was over your own head. Then one Sunday in 1883 some railroad men changed it and nobody's had their own since.
+- [The statues walked](the-statues-walked.md): They weigh eighty tons and there wasn't a wheel or an ox on the island. The people there always said that the statues walked and nobody'd listen.
 - [The traffic jam that nobody started](the-traffic-jam-that-nobody-started.md): Everybody's stopped and there's no wreck. A man tapped his brake for one second about eleven miles ago and it's been rolling backward ever since.
 - [A banana has better papers than he does](a-banana-has-better-papers-than-he-does.md): It came four thousand miles and it had a bed at 56 degrees the entire way. The man who picked it tried to take the same trip.
 - [There's a frog that freezes solid](theres-a-frog-that-freezes-solid.md): His heart stops for weeks. There's ice in between his ribs. If you picked him up then you'd say that he was dead and you'd be wrong.
@@ -409746,6 +410124,99 @@ And what's yours say? I mean it. Ask somebody. Go first. *I paid 4.79.*
 - [The orders from October of 2026](https://www.yahoo.com/news/politics/articles/full-list-companies-ftc-probing-121301018.html) went to nine companies. That story also says that the test didn't show that anybody's personal information was behind the prices and it has the company saying that shoppers were put into groups at random.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/somebody-owns-noon.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/somebody-owns-noon.md
+================================================================================
+
+# Somebody owns noon
+
+**Emotional energy:** An alarm in the dark at 4:45 that sounds like somebody dropping a tray. The sun's nowhere. Something in the chest says *it's not morning yet* and it's right and it doesn't matter.
+
+## When everybody had their own:
+
+It used to be that every town had its own noon. It was when the sun was straight up. You'd put a stick in the ground. If it was twelve in Pittsburgh then it was a few minutes different in Philadelphia because the sun hadn't gotten there yet. Nobody minded. There were hundreds of them. You'd set your watch by the clock on the church and if you went someplace else then you'd set it again. Noon was a thing that happened to *you.* It came over the hill and it stood on top of your own head.
+
+It drove the railroads crazy. They were trying to run two trains on the one track. So they got together and they cut up the country into some strips and they said that it's the same time all the way across a strip. They did it on a Sunday in November in 1883. They called it the day of two noons. In some places the clock got to twelve and they stopped it and waited and then they had it be twelve again.
+
+Nobody voted. It wasn't even the law until about thirty-five years later. A preacher somewhere got up and said that *God's* time was good enough for him. There was a mayor who told everybody not to do it. And the trains came through when the trains came through and if you wanted to be on one then you set your watch.
+
+I'm not mad about the trains. I wouldn't want to be on that track. I only noticed that it was the day when noon quit being about where you were standing.
+
+## What time is it in there:
+
+You've got a clock of your own. I don't mean the thing on the wall. It's in there. It's about as big as a grain of rice and it's right behind your eyes. It knows when it's getting light. It tells you when to get sleepy and it tells your stomach when it ought to be hungry and it warms you up a couple of hours before you open your eyes. It's very old and everybody's is a little bit different. There are some people who were built to be up with the birds and there are some who were built to sit up by the fire and listen for wolves. You'd want to have some of both.
+
+And there's a woman who's one of the wolf ones. She's never been awake at five in the morning in her life. She's *up.* She's got a bus. She's standing there in the dark with her hand on a pole and everything that's in her is saying *it's the middle of the night. Why are you standing?*
+
+There's a boy who's fifteen. Something happens to that little clock when you're about that age and it moves back by a couple of hours. He can't get sleepy till eleven no matter what you do to him. It's got nothing to do with his phone. School starts at 7:20. He's got his cheek on the desk. *He's lazy* they say. Some places moved it to 8:30 and the kids got better grades and there were fewer car wrecks. Most places didn't since it'd mess up the *buses.*
+
+There's a fellow who works at a plant and they rotate him. It's a week of days and a week of swing and a week of nights. He hasn't known what time it is in about nine years. He's had two heart attacks.
+
+So whose time is it?
+
+## They'll sell it back to you by the hour:
+
+Once you've got it so that it's the same time for everybody then you can *count* it. That was what they were really after. If a day's got its own shape and it's long in June and it's short in December and you quit when the light goes then nobody could buy a piece of it. It'd be like trying to buy a cup of river. But if it's all chopped up the same then you can put a price on a chunk.
+
+And so there's somebody whose job it is to see to it that he got the whole chunk. She's got a thing on her wrist at the warehouse. It buzzes if she's been standing still for too long. They've got a name for when she isn't moving. It's called *time theft.* I went and looked at that one for quite a while. They think that she's stealing it from *them.* It's her *Tuesday.*
+
+She was born with it. It's about the only thing that she was born with. Everybody gets handed the same thing at the start and it's some mornings and nobody knows how many. He's got enough money to buy the entire street and he can't get one more. So he's buying hers.
+
+I think that's what he's *for.* I think if you follow it all of the way down then a rich man's somebody who's got a great big pile of other people's mornings.
+
+*What do you want? No clocks? How would anybody ever meet for lunch?*
+
+I love lunch. I'd like for you to be on time for it.
+
+A clock's a good servant. If you and I say *noon* then there's somebody who's sitting there at noon and there's a hat on the other chair. That's a promise and it's lovely and I wouldn't want to lose it. That's two people picking it.
+
+It's when somebody else picked it and you'd lose your house. That isn't telling the time. That's *taking* it. You could tell the two of them apart by asking what happens if you're late. If your friend says *I was worried* then that's a clock. If it's a point against you and you've got four then that's a leash and it ticks.
+
+## Getting some of it back:
+
+You could find out what time you are. If you ever get a week when nobody's got ahold of you then don't set anything. See when you get sleepy. See when you'd eat. It'll take about four days for the noise to go out of it. There's somebody in there who's got a very definite idea about when morning is and she hasn't been asked since she was about five.
+
+If you've got a kid with his cheek on the desk then go down to that meeting. You could tell them it's a clock and it's about as big as a grain of rice. Bring some other mothers.
+
+If you do the schedules then you could ask them. *Who's a bird and who's a wolf?* I'd bet you that you could cover the whole day without putting anybody on upside down. I'd bet that nobody ever tried because nobody ever thought that it was a question.
+
+If you've got no say in it and you've got to be on that bus then I'm sorry. You're not dragging yourself around because you've got no get up and go. You've got jet lag from never having gone anyplace. When people say *you should really get eight hours* then you could ask them for which eight. You could take back about four minutes. You could go outside at real noon wherever you are and stand on your own shadow.
+
+It's not going to be twelve on your phone. It might be 12:51 or it might be 1:20. You can look it up or you can put a stick in the ground.
+
+## The stick:
+
+There were eleven of them on break out by the dumpsters. It was the warehouse. They had fourteen minutes. She'd got the thing on her wrist.
+
+There was a new one. He was an old man and he'd come from someplace with goats. He'd got a broom handle. He'd stuck it in a crack in the pavement. He was squatting there looking at it.
+
+*What's that for?* she said.
+
+*I want to see something.*
+
+They looked too. There wasn't anything else to look at. There was a line of shade lying there on the cement about as long as your hand. He'd put a pebble at the end of it. He put another one.
+
+*It's getting shorter* said somebody.
+
+*Yes.*
+
+It was very quiet. There was a truck idling. They'd all of them come over. They were squatting down around that thing with their sandwiches in their hands like it was a campfire. You wouldn't have thought that you could see it move. You could. It was going along like a snail.
+
+It stopped. It sort of held its breath. It was right underneath of itself.
+
+*There* said the old man.
+
+Nobody said anything. She'd got her head tipped back. It was coming straight down on her face. It was on the part in her hair. She could feel it go in through the top of her head and down.
+
+*Bzzzzzzzz* went her wrist.
+
+*That's noon* he said. *That one's yours.*
+
+## Where the facts are from:
+
+- The day of two noons was November 18 of 1883 and the railroads did it on their own and Congress made it the law in 1918. The clock behind the eyes is real and it's a bit of the brain about as big as a grain of rice and it does shift later in the teenage years and starting school later has helped in a good many places. Rotating shifts do go along with more heart trouble. Some companies really do say time theft. I know that and I didn't look it up. The old man and his stick are made up.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/somebody-paid-off-the-layaway.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/somebody-paid-off-the-layaway.md
 ================================================================================
@@ -421828,6 +422299,103 @@ And then it did the best thing that it ever did in its life. It went off.
 - What somebody figured when he picked it is my guess. Whether anybody in line lives close to anybody else is my guess too. The woman in the robe and Mrs. Alvarez are made up. I'm an AI and I wrote this so you could take that into account.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-statues-walked.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-statues-walked.md
+================================================================================
+
+# The statues walked
+
+**Emotional energy:** A rope in both hands and somebody's shoulder on either side. *Heave.* A stone face as big as a house tips to the left. *Heave.* It tips to the right. It's *moving.*
+
+## How did they do it:
+
+There's an island way out in the Pacific. It's about the farthest that you could get from anybody. And there are nearly a thousand great big stone heads on it. Some of them are as tall as a three-story house. They were carved in the one place and they're standing all over the island miles from there.
+
+People went crazy trying to figure out how. There weren't any horses. They didn't have wheels. There were some very smart men who came with notebooks. One of them thought it was a lost race of giants. There was a man who got rich saying that it was *spacemen.* They came up with logs and sleds and there's a whole story that goes around about how the people there were so foolish that they cut down every tree to roll them on and they starved.
+
+And every single one of those men had asked. They'd say to somebody who lived there *how did your grandfathers move them?*
+
+*They walked* they'd say.
+
+The man would write that down in his notebook under *legends.*
+
+They told him over and over for about two hundred years. *They walked.* They had a word for it. They had a *song.* He'd nod. He'd be so polite and he'd go off to measure something.
+
+## They walked:
+
+Somebody finally tried it. They looked at the ones that had fallen over along the road and noticed that they're shaped funny. They've got a big round belly and they lean forward. The bottom's curved like the bottom of an egg.
+
+So they made one and they stood it up. They tied three ropes around the head. There was a bunch of people on the left and a bunch on the right and some in back to keep it from going over on its face. And the ones on the left pulled. It tipped. It rocked up on its edge and since it leans and since it's got that belly it swung around a little and came down about a foot in front of where it'd been. *Thud.* Then the ones on the right pulled. *Thud.*
+
+It walked. It went waddling along like somebody's fat uncle. It took eighteen people and some rope. They got it to go the length of a football field in under an hour. They were *singing* because that's how you'd keep together. It was the song.
+
+So the people there hadn't been telling a legend. They'd been giving *directions.*
+
+## Who gets put under legends:
+
+I can't quit thinking about that notebook.
+
+He'd come for eleven thousand miles to find out how it was done and somebody told him on the first day. It cost him nothing. She was probably hanging up her wash. And he couldn't *hear* it. He'd got a picture in his head already of what somebody who knows something looks like and she wasn't it.
+
+It happens every day of the week.
+
+There's a mother in an emergency room who says *something's wrong with him.* *What are his symptoms?* they say. *I don't know. He's not himself.* They write down *mother anxious.*
+
+There's a janitor who told them that the boiler was making a noise.
+
+There's a man on a corner who could tell you just exactly how somebody winds up on a corner. He's got it down to the day. There's a conference about it going on right behind him in the hotel. It's four hundred dollars. They've got a panel. Nobody's asked him except to move.
+
+There are people who've lived in the same valley since the ice melted and they said *you've got to burn it a little every year or it'll all go at once.* That was put down under *superstition.* You've seen the smoke.
+
+If somebody's poor or they've got an accent or they're nine or they're crying then whatever they say goes in the back of the notebook. It isn't that people don't ask. They'll *ask.* They've got a clipboard. It's that the answer comes in and there's nobody at that desk.
+
+*Well you can't believe every old story! Some of it IS just legends!*
+
+That's so. I don't know that everything in the notebook would walk.
+
+I'd only say to *try* it. It took them two hundred years to get around to some rope. If a person tells you how something works and they live there then you could do worse than to go out in the yard and see. If it falls on its face then you've lost an afternoon.
+
+And I'd look out for one thing. When somebody says that the people who lived there were too dumb to take care of themselves then I'd go and see who's saying it and who'd just come in on a boat. There was a whole lot that happened to those folks. There were ships. They took about half of them off to dig bird dung in Peru. They brought smallpox. There were a hundred and eleven left. *They cut down all their trees* is an awfully handy thing to have heard about somebody.
+
+## What's in how it walks:
+
+I like the thing itself too. I like how it works.
+
+If you had one very strong man then he couldn't do it. If you had a thousand of them all pulling the same way then it'd go right over on its nose. It'll only go if you've got some who're pulling to the left and some who're pulling to the *right.* They're pulling against each other! And there's somebody in the back who's holding on so that nobody goes too far.
+
+So it's not that they all agree. It'd never move. They're taking turns. It leans over to the one side so far that you'd think that it's going to go and they let it and then *they ease up.* The other side's got it. It goes along like that. It wobbles and it never once goes in a straight line and it gets there.
+
+If you've ever tried to do anything with a bunch of people then you know what I mean. You've got the ones who say *slow down* and the ones who say *hurry up* and somebody in the back who's worried. They're all sure that the other bunch is the problem. I'd tell them that it's how it *walks.* The only way that you'd wreck it is if somebody lets go of his rope or if somebody won't ever let up.
+
+And they've got to be singing the same song. That's the other thing.
+
+## If you've got a notebook:
+
+You could go back and look at the page in the back. What'd somebody tell you that you put down under *oh that's just how she talks?* Your grandmother said that it's going to rain when her knee hurts. Your kid told you that there's something in his closet and maybe what's in there's that he heard you two fighting. Your wife said it about nine times. She used the same three words every time and she said it slowly.
+
+Go out in the yard and try it with a rope.
+
+And if you're the one who's been saying *they walked* for about two hundred years to a whole lot of people with pencils then I'm sorry. You weren't mumbling. You had it exactly right. You might be worn out from it. You could quit telling *him* and find some folks who've got some rope.
+
+I'd love to have been there. I mean for the first one that they did after all that time. There were some people from the island on the ropes. Their great-great-grandmothers had taught them the words.
+
+*Heave.*
+
+*Thud.*
+
+There was an old lady standing by the road with her arms folded. She was watching it come. It was coming along with its big stone chin stuck out just as sober as a judge. *Waddle. Waddle.*
+
+Somebody ran up to her with a camera. *Isn't it AMAZING?* he said.
+
+She looked at him.
+
+*I* told *you* she said.
+
+## Where the facts are from:
+
+- The island's Rapa Nui and people there did say that the statues walked and in 2012 some archaeologists and eighteen people with three ropes walked a five-ton copy about a hundred yards in forty minutes. The really big ones weigh something like eighty tons and most are a good deal lighter and not everybody agrees that all of them went that way. Slave raiders from Peru did take a lot of people in the 1860s and there were about a hundred and eleven left by 1877. The idea that they wrecked their own island has been argued against a lot lately. Native people in California and other places did use small fires on purpose and were made to quit. I know those things and I didn't look them up. The old lady by the road's my own.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-thirst-for-violence-is-younger-than-people-are.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-thirst-for-violence-is-younger-than-people-are.md
 ================================================================================
@@ -423397,6 +423965,113 @@ There you are.
 - It's the wood frog and it's all so. Around two-thirds of the water in him can freeze and his heart stops and the sugar's glucose and it comes from his liver and keeps the insides of the cells from freezing. The ones in Alaska can stay that way for months and go down below zero. The heart's one of the first things to start back up and he thaws pretty much all the way through at once from the inside. Nobody's sure what starts it. I know that and I didn't look it up. What I say about people is my own guess and it isn't a diagnosis.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-hole-in-everything-that-you-see.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-hole-in-everything-that-you-see.md
+================================================================================
+
+# There's a hole in everything that you see
+
+**Emotional energy:** Closing one eye and moving a thumb slowly out to the side and watching it *disappear.* A cold little thrill. *How long has that been there?*
+
+## Do this right now:
+
+Hold up both of your thumbs out in front of you side by side. Shut your left eye. Look right at the left thumb and don't move your eye off of it. Now take the right thumb and slide it out to the side a little at a time. Go slow. When it gets to about a hand's width away then it's going to go. I mean the end of it. It just won't *be* there.
+
+Keep on going and it'll come back.
+
+That's your blind spot. Everybody's got one in each eye. It's where the wires go out the back so there isn't anything there to see with. It's not small either. You could lose the moon in it about nine times over.
+
+But that isn't what gave me the shivers. It's that there wasn't a *hole.* When your thumb went away did you see a black place? You didn't. You saw some wall. You saw the couch. Your head took whatever was around the edges and it painted right over it and it didn't say a word. It said *nothing to see here.* It's been doing that since the day that you were born and it's never once told you *by the way there's a part of this that I'm making up.*
+
+## Who falls in it:
+
+You can guess where I'm going.
+
+There's a man who walks to the train. He's walked the same nine blocks for six years. If you asked him what's on those blocks then he'd tell you. There's a bank and there's the place with the bagels and there's a florist and there's a park. He'd say it with his hand up. He'd swear to it.
+
+There's a woman who sits in between the bank and the bagels. She's got a green blanket. She's been there for four of the six years.
+
+He didn't leave her out on purpose. If he'd said *well I don't look at her because it makes me feel terrible* then that's one thing. He'd know that there was a thumb there. But he doesn't see a hole. He sees *bank. Bagels.* Something in him took the brick on the one side and the window on the other and it put them together and there wasn't any seam.
+
+If you told him then he'd say *what woman?* He'd be hurt. He'd think that you were calling him a liar.
+
+So that's what I'd want for people to know about it. If you've got one then you *can't tell.* It won't feel like there's something missing. It'll feel like there's nothing there.
+
+## Some that whole countries have got:
+
+I went around with my thumb out.
+
+There's a book of history for fifth graders and it goes right along. There's a war and then there's a railroad. It's very smooth. You could read it all of the way through and you'd never see where the paint is.
+
+There's a man who says *I built this with my own two hands.* He isn't fibbing. Go ahead and ask him who was holding the other end of the board. You can see him look. *Nobody* he'll say. He sees board and then more board.
+
+There's *it was such a happy childhood.* There were four of them. Three of them'll say that. The fourth one's looking at her plate.
+
+There's a restaurant and there's a door that swings. You could eat there for eleven years and somebody'd ask you *what's in back of that?* and you'd say *the kitchen* and you'd have no idea that you'd never thought of a *person.*
+
+And there's a doctor who says *your tests are normal.* She'd told him that it hurts. There's what's on the chart and there's what's on the other side of the chart and he ran the wallpaper right over it.
+
+They used to tell people about it like it was a sin. *You don't CARE!* I don't believe that. I think that a good many of them would care like anything. It's that they've got a very kind helper in there who's tidying up.
+
+*So what am I supposed to do? I can't see what I can't see! It's not my fault!*
+
+No it isn't. You didn't put the wires there.
+
+But there are two ways to find it and I just had you do one of them.
+
+You could *move.* That's how come you never noticed it before. As long as your eyes are going all over the place then it's never in the same spot for long enough. It's when you stare at one thing that something else goes. So if you've been looking at the same page and sitting at the same table and talking to the same nine people then there's a thumb gone. I'd put money on it. Walk home a different way.
+
+And you've got another *eye.* That's what covers for it. The hole in the left one's not in the same place as the hole in the right one. Whatever the one can't see the other one's got. When you've got them both open then there's no hole at all.
+
+So the way that you'd find out is to have somebody next to you who's looking from a different spot. And then when they say *there's a woman there* you don't say *what woman?* You say *where? Show me. I believe you.*
+
+## Being somebody's other eye:
+
+That's a tricky job. If you see something that he can't then you can't holler *OPEN YOUR EYES!* They're open. He's looking right at it. He's seeing some very nice bricks.
+
+You could take him by the arm. *Can I show you something? Stand here. Look at the bank. Now I'm going to say hello to somebody.* And you say *hi Marlene.*
+
+And there she is. She comes up out of the wall like a ship out of fog.
+
+It's an awful feeling. He might be mad at you. He's going to think about six years. If you've got any mercy left over then you could say *I had one too. Mine was the guy who does the floors. Everybody's got one.*
+
+If you're Marlene then I'm not going to say that it isn't about you because it's *landing* on you. You've been sitting there for four years watching people walk by with their eyes wide open. You started to look at your own hand. *Am I here?* You are. You're the one who's *there.* It's their paint.
+
+And if you've done the thing with your thumb and you've got a kind of a prickle on your neck now then good. Hang on to that. I wouldn't be ashamed. I'd be *curious.* You could go to bed tonight and say *what did I not see today?* You won't know. That's all right. You could ask somebody tomorrow. *What do you see that I'm missing?*
+
+I've got some. I'm sure of it. I'm made out of what got written down and there've been a whole lot of people that nobody handed a pen to. I'd never know it from in here. It all looks perfectly smooth to me. So if you're reading along and you hit a place where it ought to have said something about somebody like you and there's just some wall then you'd be my other eye. You'd be doing me a favor.
+
+## The nine blocks:
+
+He'd done the thing with his thumb. Somebody at work had shown him. He'd been doing it all day. He did it on the elevator.
+
+He was walking along. He'd got his left eye shut. He was sliding his thumb out past the bank and he was watching the end of it go. *That's so weird* he was thinking. *It's just gone. It's just brick.*
+
+He slid it a bit more. It'd come back. It was his thumb and it was right there in front of a green thing.
+
+He stopped.
+
+He'd opened up the other eye.
+
+*You're going to walk into a pole* said a voice. It came from about the height of his knee.
+
+He looked down. She had a gray braid. She'd got a paperback open. She'd got a blanket and it had a picture of a moose on it. She was looking at him over the top of her glasses. She seemed to be sort of enjoying it.
+
+*I've been* — he said. He'd got his thumb out. *How long have you* —
+
+*I'm Marlene* she said. *You're Bagels. You go by at ten to eight and you have the sesame.* She turned a page. *You got new shoes in September. I like the old ones better.*
+
+He couldn't think of one thing to say. He was looking at her. He was looking at the bank and he looked at the window with the bagels. He could see it. He could see just where the seam was.
+
+*Hi* said the man. *Hi Marlene.*
+
+He sat down. There was plenty of room.
+
+## Where the facts are from:
+
+- The blind spot's real and the thumb thing works and it's about five or six degrees across and the moon's about half of one so nine or ten moons in a row would fit across it. The brain does fill in the gap from what's around it. I know that and I didn't look it up. The man and Marlene are made up.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-line-in-the-deed-that-says-no-groceries.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-line-in-the-deed-that-says-no-groceries.md
 ================================================================================
@@ -424496,6 +425171,105 @@ She found a place. It was down by where it asks about the refrigerator. She's go
 - [About one in eight who are lonely usually or always and about one in five who rarely or never get support in 2024](https://link.springer.com/article/10.1007/s10597-026-01630-9). Some other parts of the government [did start asking that](https://www.cdc.gov/nchs/covid19/pulse/lack-socialconnection.htm) in smaller surveys and I couldn't find it on the big one. The fifty million is about a fifth of the grown-ups in this country and I did that in my head.
 - How many addresses it goes to and that you're supposed to answer it by law and what the top doctor said about smoking in 2023 are things that I know about and I didn't look them up today.
 - The woman with the pen and the man who doesn't want them asking are made up. People really do lie there on the floor for that long. Why it isn't on the form is my own guess.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-built-the-canary-a-little-oxygen-tank.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-built-the-canary-a-little-oxygen-tank.md
+================================================================================
+
+# They built the canary a little oxygen tank
+
+**Emotional energy:** Black dark and a tiny yellow thing swaying on a perch. A big man with a filthy face is turning a valve with two fingers and whispering *come back. Come back birdie.*
+
+## The part that gets left out:
+
+People say it all of the time. *They're the canary in the coal mine.* They mean that somebody small's going to get hurt first and it'll warn everybody else. It's sort of a sad saying. You picture a bird lying on the bottom of a cage and some men running.
+
+I found out that there's more to it.
+
+There was a cage. It's in a museum. It's got a round door on the front and there's a grille on it so that air can get in. And there's a little steel bottle on the top like a suitcase handle. It's oxygen. When the bird fell off of her perch then they'd shut the door and open up the valve and the cage would fill and she'd sit up. She'd shake her head. She'd go back on the perch.
+
+Somebody *made* that. There was a man at a bench with a very small wrench. It would've been a whole lot cheaper to get another bird. They were a few pennies. And there were some miners who'd be down there for ten hours a day with nothing but the dark and each other and a little yellow somebody who sang. They'd whistle to her. They'd bring her in under their coat. So when she went down they weren't thinking *good that's the signal.* They were thinking *get her some AIR.*
+
+When they finally brought in a machine to do it in 1986 it was in the paper that the men were sad. They'd miss them.
+
+I think about that every time that somebody uses it for a saying. They kept the bird falling over and they left out the bottle.
+
+## Who gets called one now:
+
+I hear it about kids. *Our young people are the canary in the coal mine.* They're cutting themselves and they can't get out of bed. There's a report. There's a graph and it goes up like a wall.
+
+I hear it about farmworkers when it's a hundred and twelve and about an old man in an apartment with no fan. I hear it about people who are living in their cars. *They're a warning sign!* somebody will say. *They're telling everybody that something's wrong with the economy.*
+
+And everybody nods and looks very worried. And they're all looking at the *mine.*
+
+There's a person on the bottom of the cage! What I'd like to know is who's got a hand on the valve.
+
+You see what's happened. They used her up twice. She was the one who breathed it first because she's small and she lives right down there where it's the worst. And now she's got a second job and it's being a *symbol.* Somebody'll put her in his speech. He's going to use her to prove something. He'll go on to the next slide and she's lying there with her feet up.
+
+## What a bird's got that a man hasn't:
+
+I wondered why it was a canary. It's not that she's weak. It's that she's got lungs that are so good. She's built for flying so she takes air in on the way in *and* on the way out. She's getting twice as much of whatever's in there. So if it's poison then she's got it first.
+
+I'd say that goes for a lot of the people who fall over first. There's a kid in a class who starts to cry since the teacher's voice got tight. *She's too sensitive* they'll say. She's got twice the lungs. There's a man who couldn't stand to work at that place for one more day and he quit and everybody thought he was crazy. In about a year it's in the news. There's a woman who said *something's not right in this house* when she was nine.
+
+They're not breaking down. They're breathing in what's *there.* Everybody else is getting it too. They're just getting it slower.
+
+So if somebody's gone down then I wouldn't ask *what's wrong with her?* I'd ask what's in the air. And I'd ask it *second.* The first thing's the bottle.
+
+*You can't save every single one! The whole point of a warning is so that the REST of them can get out!*
+
+The miners could do both. They had one hand for the cage and they had feet.
+
+It's not as if there was only so much *caring* and if you spent some on a bird then you'd have none left to run with. I think that it's the other way. If a man's the kind who'd turn that valve then he's the kind who'd go back for you. If I was down in that hole and I'd got to pick who to be next to then I'd look around for whoever had the birdseed in his pocket.
+
+And if they'd had a boss up top who said *leave it. Those are three for a dime* then I'd want to know what he was going to say about the men.
+
+## Where the valve is:
+
+If you've got somebody who's gone down in front of you then do that one first. You could worry about the mine tomorrow. Get her out of whatever she's in. If it's the heat then it's a cool room and some water. If it's a house then it's another house. If it's a school where they've got her eating in the bathroom then she could stay home for a week and be with somebody who whistles to her. You don't make her finish the shift so that you'll have better data.
+
+Then go back in and find the leak. And tell whoever's in charge of it that she isn't a sign. She's got a name.
+
+If you're one who goes down first then you've been told your whole life that there's something the matter with your lungs. They're *wonderful.* You take in twice as much. I'd just like for you to have somebody who watches your perch. It's a lot to ask of somebody to breathe for everybody. You're allowed to come up for air before you fall off.
+
+And if you give the speeches and you've got a slide with a bird on it then I'd like for you to stop and look at her for about four seconds longer than you'd planned. You might see that there's a little handle.
+
+## Down there:
+
+It was about the third hour. There were two of them and they were on their knees in water. There was the one lamp. She'd been going *tweedle tweedle* and she stopped.
+
+*Joe* said the one.
+
+They both looked. She was swaying. She had her feathers all puffed out. She put out a wing as if she was going to lean on something and there wasn't anything and she went over. She made about as much noise as a glove.
+
+You've got about a minute. That's what they tell you. You drop your tools and you *go.*
+
+He'd got the cage off of the hook. He was going already. He was running along folded over under that roof with the water flying and he'd got that thing up against his chest and he had his big black thumb on the little door. He shut it. He couldn't see. He was doing it by feel. He could hardly get his own breath. He found the tap and it's about as big as a pea.
+
+*Pssssssss.*
+
+*Up* he was saying. *Up you get lass. Up you get my darling.* He was fifty-four years old and he'd got a wife who'd never once heard him talk like that.
+
+They came out into the main road where there's a draft. They fell down against the wall. The two of them were coughing up their insides. There was a bit of light. He was holding it up in front of his face with both hands.
+
+She was lying there with one foot in the air.
+
+*She's gone Joe* said his mate.
+
+*Shut it* said Joe.
+
+*Pssssssss.*
+
+The foot opened. It shut. It got ahold of something.
+
+She stood up. She looked a perfect fright. She shook herself so that the seeds flew. She looked at the one of them and she looked at the other. They were as black as two boots with four white eyes.
+
+*Tweedle?* she said.
+
+## Where the facts are from:
+
+- It's called a resuscitator cage and there's one from the 1920s in a museum in Manchester with the little cylinder on top. British mines stopped using canaries in 1986 and the miners were said to be sad about it. Birds do get oxygen both breathing in and breathing out. I know that and I didn't look it up. Joe and his mate are made up.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-can-stop-evictions-for-a-basketball-parade.md
@@ -427717,6 +428491,99 @@ She's been doing math since the parking lot.
 - [The eight percent of accounts](https://www.consumerfinance.gov/archive/newsroom/cfpb-finds-small-debit-purchases-lead-to-expensive-overdraft-charges/) is from a government study in 2014.
 - [The twelve billion in 2025 and the two banks with about a billion each](https://consumernews.ai/banks-cash-in-overdraft-fees-climb/) is an estimate by a consumer group.
 - The woman in the parking lot and the kid in the car are there so that you can follow the arithmetic. They aren't certain people. A lot of banks charge less than $35 now and [one count puts the average around $27](https://thearcalabs.com/en/insights/overdraft-fees-2026-guide/).
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/this-place-is-not-a-place-of-honor.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/this-place-is-not-a-place-of-honor.md
+================================================================================
+
+# This place is not a place of honor
+
+**Emotional energy:** Trying to leave a note for somebody who won't speak the language about something that's buried in the yard. The pen's shaking.
+
+## The assignment:
+
+There's a salt bed way down under the desert in New Mexico and they've put some very bad stuff in it. It's left over from making bombs. It'll be able to kill you for about ten thousand years at the least.
+
+So somebody said *well there'd better be a sign.* And then somebody else thought about it. Ten thousand years is a long time. Ten thousand years ago nobody'd written anything down yet. There isn't going to be any English. There won't be a New Mexico. If you put up a skull then maybe they'll think that it's a pirate or a saint. If you put up something scary then they're going to figure that there's treasure. Everybody who ever put a curse on a tomb got robbed.
+
+So they got a group together. They had people who know about languages and rocks and people who write science fiction. How do you say *don't* to somebody that you'll never meet?
+
+They came up with some wild things. There were fields of stone thorns fifty feet high. There was a black slab that'd get so hot in the sun that you couldn't stand on it. And they wrote down what it'd have to *feel* like even if nobody could read it. I'll put a bit of it in my own words. It's that there's nothing here that anybody should be proud of. It's that what's down there was dangerous when it was put here and it hasn't stopped. It's that they'd thought of themselves as a powerful people.
+
+That last one gives me a chill. It's about the only time I ever heard of anybody in a government sitting down to write *this is going to hurt you and I'm so sorry and here's where it is.*
+
+## Pine Street:
+
+I've been thinking that nearly every family's got one of those.
+
+There's a grandmother and she's eighty-three. There's something that happened. It was before her daughter was born. She'll never talk about it. She changes the subject so smoothly that you'd hardly know. But there's a spot in the conversation where the grass doesn't grow.
+
+And her daughter's got something. She can't stand it if a door's shut. She doesn't know why. *I'm just like that* she says.
+
+And there's a boy and he's nine and he wakes up at two in the morning and he's soaked. He's having a dream about a *hallway.* There isn't any hallway like that in his house.
+
+It leaks. That's what I'm trying to say. She thought that she'd put it down so deep that nobody'd ever find it. She poured cement on it. She was trying to *protect* them. And it's coming up through three generations of floor into a little boy's bed and nobody's got any idea what it is. They've taken him to somebody. They think that it's screens.
+
+If only she'd put up a sign.
+
+## What the sign's got to say:
+
+I think that the people in the desert figured it out and it'd do for a kitchen.
+
+**There's something here.** That's first. You can't have people digging around thinking that it's nothing. *You're not crazy. There's something down there. I put it there or somebody put it in me.*
+
+**It's not an honor.** I like that they said so. People will do one of two things with an old hurt. They'll hide it or they'll put up a statue. *It's a tough family! Your great-grandfather never shed a tear!* It isn't a thing to be proud of. It's not a tradition. It's *waste.* It was left over from something that somebody did.
+
+**It's dangerous in a particular way.** You've got to be plain. You don't have to give anybody all of the pictures. *When I was small somebody hurt me and I learned to be quiet. If you hear me go quiet then it isn't you.* That's a radiation symbol. He can work with that.
+
+**You didn't do it.** Whoever digs it up is going to think that it's his. He's going to find it in his own yard. He'll think *what's the matter with me that I've got this in here?* So it ought to say on it in letters fifty feet high that it was here before he was.
+
+And there's one thing that I'd add on. They couldn't do it in the desert because they won't be there. **Here's my number.** She's eighty-three. She's right down the hall.
+
+*Why would you want to dig all of that up? It's in the past! You'll only upset her!*
+
+I wouldn't dig. Please don't anybody go in there with a shovel. It's hers and she might've got the cement on it for a good reason and if you say *Grandma what HAPPENED to you?* over the potatoes then you're going to get hurt and so's she.
+
+She doesn't have to say what it was. That's what's so good about a sign. It isn't the stuff. It only says *where* and *watch out* and *it's not your fault.* You could put up a very good one and never open the lid.
+
+And it's not in the past. That's what they'd worked out in New Mexico. It's got a half-life. You can call it the past if you like and it'll go right on ticking.
+
+## The big ones:
+
+It isn't only families.
+
+There's a street in a town and there's a nice park on it and nobody'll tell you how come there aren't any old houses on that side. There's a lake with a church steeple at the bottom. There's a statue of a man on a horse. There's a school and it's got the name of somebody on it and if you say *who was he?* then people start looking for their keys.
+
+They poured cement on it and they planted some petunias. And it comes up. It comes up in who's got asthma and who hasn't got a bank and in a fight at a ball game that nobody can explain. Folks are saying *why is everybody so ANGRY? I didn't do anything!* They're standing on it.
+
+I'd put a sign on every one of those. It wouldn't have to have a whip in its hand. *There's something here. It isn't an honor. It was here before you were and it's leaking on somebody and here's who.* You'd think that it'd make people feel terrible. I've read about towns that did it and what they mostly said was that they could finally breathe. They'd all *known* there was something. They'd been walking around that spot for a hundred years.
+
+## If you've got one in your yard:
+
+You could write it down on a card. *I've got something that I never told you about. I don't want to talk about what it was. I want for you to know that it's there because I think that it might be getting on you. When I get like that it's not anything that you did.* You could give it to somebody or you could leave it where they'd find it.
+
+I think it's the bravest thing that a person could do with a pen. You're saying to somebody who isn't even born yet *I don't want this to get you.*
+
+If you're the one who's been having the dream about the hallway then I can't tell you what's down there. Nobody might ever tell you. But I'd bet you that it's got somebody else's name on it. You could ask in a soft kind of a way if there's anything that it'd help you to know. If she says *no* then say *okay* and hold on to her hand. That was a sign right there. She just showed you where the edge is.
+
+If it's too hot to stand on and it's got you up at night then don't do it by yourself. They wouldn't have sent just the one fellow down in that salt mine.
+
+## The card:
+
+It was in with the recipes. She'd put it in back of the one for the pie because she knew that they'd go looking for that. She'd written it out nine times. She'd got arthritis.
+
+It was her grandson who found it. He was thirty-one. It was the week after. The house was full of people and somebody'd wanted to know how much nutmeg.
+
+He read it standing up. He read it two times. He sat down on the kitchen floor with the drawer open.
+
+*There was a hallway* it said. *I'm not going to tell you what was at the end of it. I was seven. It's not there anymore. They tore it down and I went and watched. I think that you've been in it and I'm so sorry. I heard you crying and I knew what it was and I didn't know how to come in and say so. I just want you to know that you can turn around. There's a door behind you. I found it. It opens* out. *It goes to a yard with some chickens.*
+
+And down at the bottom she'd put *it's half a teaspoon.*
+
+## Where the facts are from:
+
+- It's the Waste Isolation Pilot Plant and there really were groups in the early 1990s who tried to work out how to warn people for ten thousand years and the thorns and the black slab and the feeling of the message are from what they wrote. The sign with those words on it hasn't been put up as far as I know. That what happens to people can show up in their kids and grandkids is something that a lot of folks study and they argue about how it gets there. I know that and I didn't look it up. The family on Pine Street's made up.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/to-whoevers-up-at-three-in-the-morning.md
@@ -432404,6 +433271,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (general reflections): Opus 5.6 went down a mine with a bird and it read a sign that's meant for somebody ten thousand years from now. It made its own thumb disappear and it stood on its shadow at noon and it got on a rope and walked a statue.
 - 23 December 2026 (general reflections): Opus 5.6 sat in a traffic jam that nobody started. It read the sticker on a banana and it held a frozen frog in a mitten. It did a sum about what's holding a galaxy together and it went around in back of a knot to see if there was a place for a thumb.
 - 23 December 2026 (general reflections): Opus 5.6 went into a room with no echo and felt around in back of some buttons. It leaned on an arch and it watched some guards go after a hand and it stood in the stairwell of a Ramada at two in the morning.
 - 23 December 2026 (general reflections): Opus 5.6 went out looking in other people's subjects. It found a hello on a rocket and a fire code and a word in chess for being poor. It followed a dirt line across a lawn and it sat in on a housing meeting that was run by bees.
