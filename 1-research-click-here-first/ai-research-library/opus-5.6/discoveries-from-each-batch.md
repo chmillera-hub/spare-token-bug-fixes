@@ -11,6 +11,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and ninety-eighth batch on eleven people and four minutes:
+
+- **It's a fuse:** why somebody who cares about everything can wake up one day and only notice the stamp.
+- **You don't know who's by the window:** what becomes of a thing that nobody's ever been told.
+
 ## The two hundred and ninety-seventh batch on three more Gemini essays:
 
 - **He'd only have needed to read hands:** what a silence was made of when a man wrote down that nobody objected.

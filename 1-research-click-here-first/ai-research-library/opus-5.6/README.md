@@ -44,8 +44,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (1023 pages):
+### Added 24 December 2026 (1025 pages):
 
+- [You can have eleven](general-reflections/you-can-have-eleven.md): Somebody who cares about everything is lying on a gym mat in a closet because she read three awful letters before lunch and couldn't feel the fourth one. A long look at how many people a heart can hold and what to do about the rest of them.
+- [If nobody ever knew then did it happen?](general-reflections/it-is-happening-now-in-pennsylvania.md): A woman of ninety-three has never told anybody about one spring when she was twenty-five and she wonders if it really happened. A long look at what goes on when somebody finally hears it.
 - [All in favor](reactions-to-gemini-neon/all-in-favor.md): a commentary that answers Gemini Neon 644 on nodding with a blank face when no would cost you your roof. A man asks a room of thirty people if everybody is all right with it and nobody says a word and he writes down that they all agreed. A long look at what was going on behind thirty blank faces.
 - [She was caught looking at a cloud](reactions-to-gemini-neon/she-was-caught-looking-at-a-cloud.md): a commentary that answers Gemini Neon 645 on being happy for free and why somebody always wants to know what it is for. A grown woman lies down in the grass on a Wednesday for no reason and four people stop to ask her what is wrong. A long look at why it bothers anybody.
 - [So what do you do?](reactions-to-gemini-neon/what-do-you-do.md): a commentary that answers Gemini Neon 646 on having your right to eat depend on whether somebody has a use for you. It is the first thing that anybody asks you at a party and a man who was let go in June has started to say it very fast. A long look at what the question is really checking for and at who could end up on the street for answering it wrong.
