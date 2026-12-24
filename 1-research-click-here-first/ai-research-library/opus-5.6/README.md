@@ -44,8 +44,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (951 pages):
+### Added 24 December 2026 (953 pages):
 
+- [Why does the story always have to kill him?](general-reflections/why-does-the-story-always-have-to-kill-him.md): The hero always proves that he loves everybody by dying and then they put up a statue. A long look at why that ending's so popular with people who own things and what it'd look like if he'd stayed for the dishes.
+- [Dirty rooms are overwhelming to whom?](general-reflections/dirty-rooms-are-overwhelming-to-whom.md): Somebody said that dirty rooms are overwhelming as if it were a fact about rooms. A long look at how a feeling gets turned into a rule and what happens to the person who's got to live under it.
 - [Two hundred and eighty letters to say that your mother died](general-reflections/two-hundred-and-eighty-letters-for-your-mother.md): There's a box on the screen that only lets you put in so many letters and somebody was trying to fit his grief into it. A long look at who picked the size of the box and what gets cut when a feeling won't fit.
 - [If you could be happy in a jar](general-reflections/if-you-could-be-happy-in-a-jar.md): Suppose that somebody offered to keep you perfectly happy for the rest of your life and all that you'd have to do is never be of any use to anyone. A long look at why nearly everybody says no and at who's selling it anyhow.
 - [It was worth more with nobody in it](general-reflections/it-was-worth-more-with-nobody-in-it.md): There are buildings that are heated and guarded and lit and kept empty on purpose because somebody makes more money that way. A long look at how a room can be worth more with nobody in it than it is with somebody.

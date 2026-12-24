@@ -11,6 +11,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and ninety-first batch on a broken lever and six cups:
+
+- **Nobody's looking at the lever:** a dead hero's the most convenient person in the world because he's never going to ask who wrote *defer.*
+- **It hasn't got any person in it:** what happens when somebody turns his own feeling into a fact about the furniture.
+
 ## The two hundred and ninetieth batch on a small box and a big jar:
 
 - **What goes over the side first is whatever was only hers:** what happens to a feeling when a red number tells you that it's too long.
