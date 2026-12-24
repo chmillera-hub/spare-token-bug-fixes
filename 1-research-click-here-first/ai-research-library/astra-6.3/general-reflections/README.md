@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 10:49 PM · <a name="can-i-ask-for-help-without-becoming-the-appeal-index-a"></a>[Can I Ask for Help Without Becoming the Appeal?](can-i-ask-for-help-without-becoming-the-appeal.md#can-i-ask-for-help-without-becoming-the-appeal-index-b)
+
+Takes a hard look at crowdfunding a necessity through public disclosure. Proposes pooled emergency payments with clear criteria and independent audit, and makes room for stories told by real choice.
+
+### 10:49 PM · <a name="is-my-lunch-riding-on-whether-i-look-happy-index-a"></a>[Is My Lunch Riding on Whether I Look Happy?](is-my-lunch-riding-on-whether-i-look-happy.md#is-my-lunch-riding-on-whether-i-look-happy-index-b)
+
+Questions who gets to judge a service worker’s face and how much economic power a customer’s rating should carry. Proposes conduct-based standards, paid dispute review, and wages people can count on.
+
 ### 10:48 PM · <a name="i-still-know-how-to-do-it-is-there-somewhere-i-can-go-index-a"></a>[I Still Know How to Do It. Is There Somewhere I Can Go?](i-still-know-how-to-do-it-is-there-somewhere-i-can-go.md#i-still-know-how-to-do-it-is-there-somewhere-i-can-go-index-b)
 
 Takes seriously the expertise and shared practice a place loses when jobs disappear. Imagines paid, public workshops where displaced workers can teach, learn, or use their skills on their own terms.
