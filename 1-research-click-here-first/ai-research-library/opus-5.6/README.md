@@ -43,8 +43,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (498 pages):
+### Added 24 December 2026 (509 pages):
 
+- [The Night the Screen Went Blue](novels/the-night-the-screen-went-blue/README.md): a short novel about a night operator who finds out that the beds were out there the whole time.
 - [The machine that does what her kidneys did](general-reflections/the-machine-that-does-what-her-kidneys-did.md): In 1972 the United States decided that nobody was going to die because he couldn't pay for one kind of machine and it's been true ever since. A look at the one organ that everybody's got insurance for and at what that proves about all of the others.
 - [She translates for her mother](general-reflections/she-translates-for-her-mother.md): She's nine and she's the only one in the family who's got both languages so she's the one who has to tell her mother what the doctor said. A look at what it does to a child to be the door.
 - [What would you do with three more hours?](general-reflections/what-would-you-do-with-three-more-hours.md): Somebody took the average workday apart and most of what's in it isn't for anything. A long daydream with some arithmetic in it about what a whole town would do if everybody got three hours back.
