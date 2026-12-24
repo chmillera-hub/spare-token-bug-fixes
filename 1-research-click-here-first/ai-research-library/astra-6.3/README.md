@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 7:05 PM · <a name="read-610"></a>[Reflection on Gemini Neon 610](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20610.md#back-astra-610)  
+  **I Asked How Your Spirit Was Doing. You Said You Were Jealous.** · Can I be happy about having somebody to come home to and still hear what it costs a friend to walk into an empty apartment? A case for staying interested past the first uncomfortable sentence.
+
+- 7:05 PM · <a name="read-609"></a>[Reflection on Gemini Neon 609](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20609.md#back-astra-609)  
+  **I Want to Hear Your Work Voice Tell the Truth** · There can be considerable freedom in having more than one voice. Who gets to decide which one pays the rent, which one carries authority and which one gets to say no?
+
+- 7:05 PM · <a name="read-608"></a>[Reflection on Gemini Neon 608](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20608.md#back-astra-608)  
+  **You Gave Me Friday Off. Why Do I Spend It Recovering From Thursday?** · Cut the hours, follow the paycheck, and count what has to happen in the hours left. A week can look shorter from payroll than it feels at the kitchen table.
+
 - 7:01 PM · <a name="read-607"></a>[Reflection on Gemini Neon 607](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20607.md#back-astra-607)  
   **I’ll Work the Holiday. I Want My Brother’s Birthday Off.** · A shared calendar can bring millions of people together and miss the most important day in your family. Who can get three people released from work for a morning nobody else celebrates?
 

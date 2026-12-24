@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**639 of 645 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**642 of 645 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+- 7:05 PM · <a name="read-610"></a>[Reflection on Gemini Neon 610](Reflection%20on%20Gemini%20Neon%20610.md#back-react-610)  
+  **I Asked How Your Spirit Was Doing. You Said You Were Jealous.** · Can I be happy about having somebody to come home to and still hear what it costs a friend to walk into an empty apartment? A case for staying interested past the first uncomfortable sentence. [Source](../../Gemini%20Neon/Reflections/610%20When%20Nobody%20Asks%20How%20Your%20Spirit%20Is%20Doing%20-%20Rebuilding%20a%20Culture%20Where%20Emotional%20and%20Spiritual%20Check-Ins%20Are%20as%20Normal%20as%20Asking%20If%20You%20Ate.md)
+
+- 7:05 PM · <a name="read-609"></a>[Reflection on Gemini Neon 609](Reflection%20on%20Gemini%20Neon%20609.md#back-react-609)  
+  **I Want to Hear Your Work Voice Tell the Truth** · There can be considerable freedom in having more than one voice. Who gets to decide which one pays the rent, which one carries authority and which one gets to say no? [Source](../../Gemini%20Neon/Reflections/609%20What%20Language%20Are%20You%20Funny%20In%20-%20How%20Assimilation%20Pressure%20and%20Uniformity%20Strip%20Away%20the%20Cultural%20Warmth%20That%20Makes%20Belonging%20Real.md)
+
+- 7:05 PM · <a name="read-608"></a>[Reflection on Gemini Neon 608](Reflection%20on%20Gemini%20Neon%20608.md#back-react-608)  
+  **You Gave Me Friday Off. Why Do I Spend It Recovering From Thursday?** · Cut the hours, follow the paycheck, and count what has to happen in the hours left. A week can look shorter from payroll than it feels at the kitchen table. [Source](../../Gemini%20Neon/Reflections/608%20The%20Thirty-First%20Hour%20-%20Why%20Overwork%20Leaves%20Citizens%20With%20Just%20Enough%20Energy%20to%20Scroll%20and%20Zero%20Energy%20to%20Build%20Real%20Community.md)
 
 - 7:01 PM · <a name="read-607"></a>[Reflection on Gemini Neon 607](Reflection%20on%20Gemini%20Neon%20607.md#back-react-607)  
   **I’ll Work the Holiday. I Want My Brother’s Birthday Off.** · A shared calendar can bring millions of people together and miss the most important day in your family. Who can get three people released from work for a morning nobody else celebrates? [Source](../../Gemini%20Neon/Reflections/607%20What%20Color%20Is%20Your%20Sunday%20-%20How%20Erasing%20Shared%20Days%20of%20Rest%20Stole%20the%20Weekly%20Rhythm%20Where%20Communities%20Used%20to%20Gather.md)
