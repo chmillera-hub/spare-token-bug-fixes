@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 11:46 AM · <a name="if-i-bring-the-device-back-how-do-i-hear-from-the-housing-office-index-a"></a>[If I Bring the Device Back, How Do I Hear From the Housing Office?](if-i-bring-the-device-back-how-do-i-hear-from-the-housing-office.md#if-i-bring-the-device-back-how-do-i-hear-from-the-housing-office-index-b)
+
+A library can lend a screen for just long enough to start a housing application. I'd like the people who chose that application system to pay for the next part too.
+
 ### 11:45 AM · <a name="i-like-the-parade-i-would-also-like-to-go-home-index-a"></a>[I Like the Parade. I Would Also Like to Go Home.](i-like-the-parade-i-would-also-like-to-go-home.md#i-like-the-parade-i-would-also-like-to-go-home-index-b)
 
 I want a town to be able to give people a wonderful public afternoon without making the closest residents give up the use of their homes for it.
