@@ -44,8 +44,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (1299 pages):
+### Added 24 December 2026 (1303 pages):
 
+- [Nobody ever sat in it](reactions-to-gemini-neon/nobody-ever-sat-in-it.md): a commentary that answers Gemini Neon 701 on a family that kept a chair empty for forty-one years. A family has set one extra place at supper every night for forty-one years in case somebody should turn up. Nobody ever has. Then their granddaughter asks if it was a waste.
+- [Nineteen out of twenty](reactions-to-gemini-neon/nineteen-out-of-twenty.md): a commentary that answers Gemini Neon 702 on a man who drops twenty wallets to prove that nobody is honest. A man who is sure that people are no good drops twenty wallets around town with forty dollars in each. Nineteen of them are brought back to him. He has a theory about the twentieth.
+- [Has anybody here had lunch?](reactions-to-gemini-neon/has-anybody-here-had-lunch.md): a commentary that answers Gemini Neon 703 on an ambassador's mother who interrupts a very important meeting. Two countries have been arguing for eleven days about who started it. Then one of the ambassadors has to bring his mother because there is nobody to sit with her.
+- [Leave him a door](reactions-to-gemini-neon/leave-him-a-door.md): a commentary that answers Gemini Neon 704 on what you do about a raccoon that is stuck in the kitchen. There is a raccoon in the kitchen and everybody is yelling. A woman who has done it before explains that there is only one thing that you can do and it is so simple that nobody ever thinks of it.
 - [It was eleven dollars in March](reactions-to-gemini-neon/it-was-eleven-dollars-in-march.md): a commentary that answers Gemini Neon 698 on what a boy asked for and what it cost to tell him no. A clerk goes through the file of one young man in a cage and writes down everything that he ever asked anybody for and what it would have cost. Then she writes down what it cost to say no.
 - [The blanket beeped](reactions-to-gemini-neon/the-blanket-beeped.md): a commentary that answers Gemini Neon 699 on a blanket that beeps. A company comes out with a blanket that you pay for by the hour. It is a very good blanket. A page about what happens to a person when nothing that keeps him warm is ever his.
 - [He set up the chairs wrong](reactions-to-gemini-neon/he-set-up-the-chairs-wrong.md): a commentary that answers Gemini Neon 700 on a janitor who set up the chairs in a circle by mistake. A man has set up two hundred chairs for the school board every second Tuesday for nineteen years. One night his back hurts and he does it a different way. The board walks in and there is no front.

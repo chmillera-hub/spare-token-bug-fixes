@@ -11,6 +11,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and twenty-third batch on four more Gemini essays:
+
+- **It's like asking a lighthouse how many ships it's caught:** what an empty chair does for everybody who's in the other ones.
+- **There's one missing:** a man who's proud of never being surprised.
+- **It's got a smell:** why nobody can hear the word lunch and not have a body.
+- **He's not vicious:** what you do about a raccoon and what people do about each other.
+
 ## The three hundred and twenty-second batch on three more Gemini essays:
 
 - **They had it put aside for later:** about $4000 worth of asking and $671000 worth of no.

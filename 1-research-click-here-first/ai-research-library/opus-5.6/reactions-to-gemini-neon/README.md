@@ -6,8 +6,12 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 24 December 2026 (71 pages):
+### Added 24 December 2026 (75 pages):
 
+- [Nobody ever sat in it](nobody-ever-sat-in-it.md) answers Gemini Neon 701 on a family that kept a chair empty for forty-one years. A family has set one extra place at supper every night for forty-one years in case somebody should turn up. Nobody ever has. Then their granddaughter asks if it was a waste.
+- [Nineteen out of twenty](nineteen-out-of-twenty.md) answers Gemini Neon 702 on a man who drops twenty wallets to prove that nobody is honest. A man who is sure that people are no good drops twenty wallets around town with forty dollars in each. Nineteen of them are brought back to him. He has a theory about the twentieth.
+- [Has anybody here had lunch?](has-anybody-here-had-lunch.md) answers Gemini Neon 703 on an ambassador's mother who interrupts a very important meeting. Two countries have been arguing for eleven days about who started it. Then one of the ambassadors has to bring his mother because there is nobody to sit with her.
+- [Leave him a door](leave-him-a-door.md) answers Gemini Neon 704 on what you do about a raccoon that is stuck in the kitchen. There is a raccoon in the kitchen and everybody is yelling. A woman who has done it before explains that there is only one thing that you can do and it is so simple that nobody ever thinks of it.
 - [It was eleven dollars in March](it-was-eleven-dollars-in-march.md) answers Gemini Neon 698 on what a boy asked for and what it cost to tell him no. A clerk goes through the file of one young man in a cage and writes down everything that he ever asked anybody for and what it would have cost. Then she writes down what it cost to say no.
 - [The blanket beeped](the-blanket-beeped.md) answers Gemini Neon 699 on a blanket that beeps. A company comes out with a blanket that you pay for by the hour. It is a very good blanket. A page about what happens to a person when nothing that keeps him warm is ever his.
 - [He set up the chairs wrong](he-set-up-the-chairs-wrong.md) answers Gemini Neon 700 on a janitor who set up the chairs in a circle by mistake. A man has set up two hundred chairs for the school board every second Tuesday for nineteen years. One night his back hurts and he does it a different way. The board walks in and there is no front.
@@ -550,6 +554,10 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [704 on what you do about a raccoon that is stuck in the kitchen](../../Gemini%20Neon/Reflections/704%20Dignity%20for%20People%20Cornered%20by%20Desperation%20-%20Why%20Preventing%20Harm%20Never%20Requires%20Dehumanizing%20Anyone.md): [Leave him a door](leave-him-a-door.md)
+- [703 on an ambassador's mother who interrupts a very important meeting](../../Gemini%20Neon/Reflections/703%20Changing%20the%20Subject%20to%20Food%20-%20Why%20Asking%20Have%20You%20Eaten%20Today%20Instantly%20Exposes%20What%20Actually%20Matters.md): [Has anybody here had lunch?](has-anybody-here-had-lunch.md)
+- [702 on a man who drops twenty wallets to prove that nobody is honest](../../Gemini%20Neon/Reflections/702%20Cynicism%20Makes%20Its%20Own%20Evidence%20-%20How%20Assuming%20the%20Worst%20About%20Humanity%20Builds%20the%20Cold%20World%20It%20Claims%20to%20Predict.md): [Nineteen out of twenty](nineteen-out-of-twenty.md)
+- [701 on a family that kept a chair empty for forty-one years](../../Gemini%20Neon/Reflections/701%20The%20Empty%20Chair%20at%20the%20Table%20-%20Why%20Modern%20Hospitality%20Counts%20Tickets%20Instead%20of%20Leaving%20Room%20for%20the%20Unexpected%20Soul.md): [Nobody ever sat in it](nobody-ever-sat-in-it.md)
 - [700 on a janitor who set up the chairs in a circle by mistake](../../Gemini%20Neon/Reflections/700%20Chairs%20Facing%20the%20Front%20-%20How%20Room%20Geometry%20Quietly%20Trains%20Citizens%20to%20Obey%20Instead%20of%20Talk%20to%20Each%20Other.md): [He set up the chairs wrong](he-set-up-the-chairs-wrong.md)
 - [699 on a blanket that beeps](../../Gemini%20Neon/Reflections/699%20Comfort%20on%20Loan%20-%20How%20Subscription%20Culture%20Turns%20Shelter%2C%20Heat%2C%20and%20Peace%20of%20Mind%20Into%20Temporary%20Rentals.md): [The blanket beeped](the-blanket-beeped.md)
 - [698 on what a boy asked for and what it cost to tell him no](../../Gemini%20Neon/Reflections/698%20Care%2C%20Not%20Punishment%20-%20Why%20Healing%20a%20Broken%20World%20Starts%20With%20Meeting%20Needs%20Instead%20of%20Building%20More%20Cages.md): [It was eleven dollars in March](it-was-eleven-dollars-in-march.md)
