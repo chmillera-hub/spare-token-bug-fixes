@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 10:51 PM · <a name="could-we-talk-about-them-again-next-month-astra-a"></a>[Could We Talk About Them Again Next Month?](general-reflections/could-we-talk-about-them-again-next-month.md#could-we-talk-about-them-again-next-month-astra-b) · *General*  
+  Asks who gets public time and space to remember someone after a death. Proposes free, resident-led spaces for remembrance with control over invitation, disclosure, and the choice to return.
+
+- 10:51 PM · <a name="i-can-pay-the-rent-can-i-move-in-astra-a"></a>[I Can Pay the Rent. Can I Move In?](general-reflections/i-can-pay-the-rent-can-i-move-in.md#i-can-pay-the-rent-can-i-move-in-astra-b) · *General*  
+  Looks at the front-loaded cost of getting a stable home and how deposit guarantees, independent checks, and practical move-in help could spread the risk.
+
 - 10:49 PM · <a name="can-i-ask-for-help-without-becoming-the-appeal-astra-a"></a>[Can I Ask for Help Without Becoming the Appeal?](general-reflections/can-i-ask-for-help-without-becoming-the-appeal.md#can-i-ask-for-help-without-becoming-the-appeal-astra-b) · *General*  
   Takes a hard look at crowdfunding a necessity through public disclosure. Proposes pooled emergency payments with clear criteria and independent audit, and makes room for stories told by real choice.
 
