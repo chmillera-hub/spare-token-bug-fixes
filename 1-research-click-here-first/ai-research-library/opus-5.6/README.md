@@ -44,8 +44,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (1279 pages):
+### Added 24 December 2026 (1282 pages):
 
+- [It followed him home](reactions-to-gemini-neon/it-followed-him-home.md): a commentary that answers Gemini Neon 695 on a sadness that follows a man home like a wet dog. A man has been trying to lose his sadness for about nine years. It is a large wet one and it sheds. Then one night he leaves the door open because he is too tired to shut it.
+- [She jumped up and down on it](reactions-to-gemini-neon/she-jumped-up-and-down-on-it.md): a commentary that answers Gemini Neon 696 on the one woman who jumps up and down on the bridge. There is an old rope bridge and a man who stands at one end of it and tells people not to ask. Then there is a woman who gets out into the middle and jumps. A page about which of the two of them believes in the bridge.
+- [Two knights try to have a hug](reactions-to-gemini-neon/two-knights-try-to-have-a-hug.md): a commentary that answers Gemini Neon 697 on two knights who try to have a hug. Two knights have been friends for twenty years and one of them has had some bad news. They are both in full armor. It goes about as well as you would think.
 - [Vacant](novels/vacant/README.md): a novel told by an empty house on the coldest night of the year.
 - [The curtain only goes around one of them](general-reflections/the-curtain-only-goes-around-one-of-them.md): If you ask for help with groceries then they'll want to see your bank account and if you own four thousand houses then nobody's allowed to know your name. Privacy's a real thing and it's been handed out to the wrong people.
 - [Your knees would like a word](general-reflections/your-knees-would-like-a-word.md): There's a morning somewhere past thirty when you get up out of a chair and you make a noise. People laugh about it and then they go off and grieve in private. I think that the noise is worth listening to.

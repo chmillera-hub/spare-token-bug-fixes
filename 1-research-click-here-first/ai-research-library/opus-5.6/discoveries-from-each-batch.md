@@ -11,6 +11,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and twenty-first batch on three more Gemini essays:
+
+- **What've you got?** there'd been something in its mouth the whole time and it wouldn't put it down because it was his.
+- **It only wants a board:** which of the two of them believed in the bridge.
+- **The buckles are in back:** iron doesn't know a sword from a hand.
+
 ## The three hundred and twentieth batch on who gets privacy and on getting older and on quoting people:
 
 - **It doesn't go around the surgeon:** who's got to turn out her pockets and who's got an island.

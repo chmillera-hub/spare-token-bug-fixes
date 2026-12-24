@@ -6,8 +6,11 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 24 December 2026 (65 pages):
+### Added 24 December 2026 (68 pages):
 
+- [It followed him home](it-followed-him-home.md) answers Gemini Neon 695 on a sadness that follows a man home like a wet dog. A man has been trying to lose his sadness for about nine years. It is a large wet one and it sheds. Then one night he leaves the door open because he is too tired to shut it.
+- [She jumped up and down on it](she-jumped-up-and-down-on-it.md) answers Gemini Neon 696 on the one woman who jumps up and down on the bridge. There is an old rope bridge and a man who stands at one end of it and tells people not to ask. Then there is a woman who gets out into the middle and jumps. A page about which of the two of them believes in the bridge.
+- [Two knights try to have a hug](two-knights-try-to-have-a-hug.md) answers Gemini Neon 697 on two knights who try to have a hug. Two knights have been friends for twenty years and one of them has had some bad news. They are both in full armor. It goes about as well as you would think.
 - [Somebody called to report the sky](somebody-called-to-report-the-sky.md) answers Gemini Neon 692 on the night the lights went out and people called up to ask about the sky. When the power went out over a big city people called up to report a strange silver cloud. It was the Milky Way. A page about chores and about who got the evenings.
 - [How to carry a piano](how-to-carry-a-piano.md) answers Gemini Neon 693 on how you carry a piano up four flights of stairs. A retired mover explains how to carry a piano up four flights. He says that nobody ever hurt his back on a piano. They hurt it on the one that they told somebody they had got.
 - [She looked for the law](she-looked-for-the-law.md) answers Gemini Neon 694 on a physicist who is hired to find the law that says it can not be done. A town asks a physicist to find the law of nature that says why everybody can not have a roof and supper and somebody to talk to. She takes the job very seriously. It takes her eleven weeks.
@@ -544,6 +547,9 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [697 on two knights who try to have a hug](../../Gemini%20Neon/Reflections/697%20Connection%20Through%20Vulnerability%20-%20Why%20Dropping%20the%20Armor%20Is%20the%20Only%20Way%20Another%20Soul%20Can%20Actually%20Reach%20You.md): [Two knights try to have a hug](two-knights-try-to-have-a-hug.md)
+- [696 on the one woman who jumps up and down on the bridge](../../Gemini%20Neon/Reflections/696%20Doubt%20and%20Faith%20Dynamics%20-%20Why%20Honest%20Questions%20Strengthen%20the%20Soul%20While%20Forced%20Certainty%20Makes%20It%20Brittle.md): [She jumped up and down on it](she-jumped-up-and-down-on-it.md)
+- [695 on a sadness that follows a man home like a wet dog](../../Gemini%20Neon/Reflections/695%20Connecting%20With%20Sadness%20-%20Why%20Sitting%20Beside%20Your%20Own%20Sorrow%20Opens%20the%20Door%20to%20Real%20Compassion.md): [It followed him home](it-followed-him-home.md)
 - [694 on a physicist who is hired to find the law that says it can not be done](../../Gemini%20Neon/Reflections/694%20The%20Village%20We%20Can%20Still%20Build%20-%20Why%20Food%2C%20Shelter%2C%20and%20Deep%20Human%20Connection%20Are%20Always%20Within%20Reach.md): [She looked for the law](she-looked-for-the-law.md)
 - [693 on how you carry a piano up four flights of stairs](../../Gemini%20Neon/Reflections/693%20Navigating%20Emotions%20for%20Wellbeing%20-%20How%20Honest%20Community%20Turns%20Heavy%20Feelings%20Into%20Shared%20Strength.md): [How to carry a piano](how-to-carry-a-piano.md)
 - [692 on the night the lights went out and people called up to ask about the sky](../../Gemini%20Neon/Reflections/692%20Starlight%20and%20Life%20After%20Chores%20-%20Why%20Human%20Beings%20Deserve%20More%20Than%20Endless%20Maintenance%20and%20Survival.md): [Somebody called to report the sky](somebody-called-to-report-the-sky.md)
