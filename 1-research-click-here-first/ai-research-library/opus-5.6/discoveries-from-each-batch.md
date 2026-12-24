@@ -11,6 +11,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and twenty-sixth batch on four more Gemini essays:
+
+- **That's as good a wrong idea as I've seen in this building in ten years:** the only kind of a win where they can all have it.
+- **They'd hold their coats open for you:** what the man on the box never tells you to check.
+- **She hadn't put down a room:** four things that a baby would ask for and all of them are people.
+- **It was fine until you said something:** why everybody looks at her and nobody looks where she's pointing.
+
 ## The three hundred and twenty-fifth batch on four more Gemini essays:
 
 - **They only let her put it down:** where a thing goes after you've been told that you were heard.

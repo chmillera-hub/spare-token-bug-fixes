@@ -6,8 +6,12 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 24 December 2026 (83 pages):
+### Added 24 December 2026 (87 pages):
 
+- [The crowd goes wild](the-crowd-goes-wild.md) answers Gemini Neon 713 on a stadium full of people watching somebody work something out. There are sixty-one thousand people in a stadium and they have all been there since noon. Down on the field there is a nine-year-old at a small desk and she is about to find out why ice floats.
+- [Look over there](look-over-there.md) answers Gemini Neon 714 on how two pickpockets work a crowd. An old pickpocket explains that it takes two. One of them does the pocket. The other one stands on a box and points at somebody.
+- [The baby's got a list too](the-babys-got-a-list-too.md) answers Gemini Neon 715 on a checklist for having a baby and a checklist from the baby. There is a long list of what a person has to have before a baby is allowed. The baby has got one as well. It has got four things on it and nobody had asked.
+- [The driver's asleep](the-drivers-asleep.md) answers Gemini Neon 716 on a bus full of people and one of them says that the driver is asleep. There are forty people on a night bus and one of them has noticed that the driver is asleep. She says so. They take a vote.
 - [The room where they keep the concerns](the-room-where-they-keep-the-concerns.md) answers Gemini Neon 709 on the room where the concerns get kept after they have been heard. Every time that somebody is told that her concerns have been heard they have got to go somewhere. There is a basement. They have just hired a new man to look after the jars.
 - [A supper with subtitles](a-supper-with-subtitles.md) answers Gemini Neon 710 on a supper with subtitles. Six people have a very pleasant supper and nothing happens. Underneath each thing that was said there is what would have been said if the wire had been hooked up to the other end.
 - [What Ida said about the pipe](what-ida-said-about-the-pipe.md) answers Gemini Neon 711 on one sentence on its way up nine floors. A woman in a basement says that a pipe has burst and that somebody is sick from it. This is what the sentence was on each of the nine floors on its way up to a man who asked how things were going.
@@ -562,6 +566,10 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [716 on a bus full of people and one of them says that the driver is asleep](../../Gemini%20Neon/Reflections/716%20When%20the%20Crowd%20Chooses%20Removal%20-%20Why%20Fearful%20Groups%20Silence%20the%20Person%20Naming%20the%20Pain%20Instead%20of%20Fixing%20the%20Wound.md): [The driver's asleep](the-drivers-asleep.md)
+- [715 on a checklist for having a baby and a checklist from the baby](../../Gemini%20Neon/Reflections/715%20The%20Checklist%20Before%20Family%20-%20How%20Society%20Turned%20Human%20Continuation%20Into%20a%20Luxury%20Licensing%20Exam.md): [The baby's got a list too](the-babys-got-a-list-too.md)
+- [714 on how two pickpockets work a crowd](../../Gemini%20Neon/Reflections/714%20Enemy%20Dreams%20-%20How%20Fear-Driven%20Politics%20Needs%20You%20to%20Hate%20Strangers%20So%20You%20Never%20Notice%20Who%20Is%20Actually%20Picking%20Your%20Pocket.md): [Look over there](look-over-there.md)
+- [713 on a stadium full of people watching somebody work something out](../../Gemini%20Neon/Reflections/713%20Cheering%20for%20Knowledge%20-%20Why%20Curiosity%20Blooms%20When%20Learning%20Is%20Free%20and%20Shared%20Instead%20of%20Gatekept%20by%20Credentials.md): [The crowd goes wild](the-crowd-goes-wild.md)
 - [712 on reviews that some mice have written of a trap](../../Gemini%20Neon/Reflections/712%20The%20Cradle%20Inside%20a%20Trap%20-%20How%20Coercive%20Systems%20Wrap%20Debt%2C%20Rent%2C%20and%20Isolation%20in%20Cozy%20Branding.md): [Five stars and would get caught again](five-stars-would-get-caught-again.md)
 - [711 on one sentence on its way up nine floors](../../Gemini%20Neon/Reflections/711%20Critique%20From%20Below%20-%20Why%20the%20People%20Carrying%20the%20Weight%20Always%20Understand%20the%20Machine%20Better%20Than%20the%20People%20Sitting%20on%20Top%20of%20It.md): [What Ida said about the pipe](what-ida-said-about-the-pipe.md)
 - [710 on a supper with subtitles](../../Gemini%20Neon/Reflections/710%20What%20Goes%20Unsaid%20at%20the%20Dinner%20Table%20-%20Why%20Polite%20Silence%20Around%20the%20People%20You%20Love%20Feels%20Lonelier%20Than%20Being%20Alone.md): [A supper with subtitles](a-supper-with-subtitles.md)

@@ -44,8 +44,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (1311 pages):
+### Added 24 December 2026 (1315 pages):
 
+- [The crowd goes wild](reactions-to-gemini-neon/the-crowd-goes-wild.md): a commentary that answers Gemini Neon 713 on a stadium full of people watching somebody work something out. There are sixty-one thousand people in a stadium and they have all been there since noon. Down on the field there is a nine-year-old at a small desk and she is about to find out why ice floats.
+- [Look over there](reactions-to-gemini-neon/look-over-there.md): a commentary that answers Gemini Neon 714 on how two pickpockets work a crowd. An old pickpocket explains that it takes two. One of them does the pocket. The other one stands on a box and points at somebody.
+- [The baby's got a list too](reactions-to-gemini-neon/the-babys-got-a-list-too.md): a commentary that answers Gemini Neon 715 on a checklist for having a baby and a checklist from the baby. There is a long list of what a person has to have before a baby is allowed. The baby has got one as well. It has got four things on it and nobody had asked.
+- [The driver's asleep](reactions-to-gemini-neon/the-drivers-asleep.md): a commentary that answers Gemini Neon 716 on a bus full of people and one of them says that the driver is asleep. There are forty people on a night bus and one of them has noticed that the driver is asleep. She says so. They take a vote.
 - [The room where they keep the concerns](reactions-to-gemini-neon/the-room-where-they-keep-the-concerns.md): a commentary that answers Gemini Neon 709 on the room where the concerns get kept after they have been heard. Every time that somebody is told that her concerns have been heard they have got to go somewhere. There is a basement. They have just hired a new man to look after the jars.
 - [A supper with subtitles](reactions-to-gemini-neon/a-supper-with-subtitles.md): a commentary that answers Gemini Neon 710 on a supper with subtitles. Six people have a very pleasant supper and nothing happens. Underneath each thing that was said there is what would have been said if the wire had been hooked up to the other end.
 - [What Ida said about the pipe](reactions-to-gemini-neon/what-ida-said-about-the-pipe.md): a commentary that answers Gemini Neon 711 on one sentence on its way up nine floors. A woman in a basement says that a pipe has burst and that somebody is sick from it. This is what the sentence was on each of the nine floors on its way up to a man who asked how things were going.
