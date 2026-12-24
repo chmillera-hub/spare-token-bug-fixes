@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 10:08 PM · <a name="between-the-apology-and-the-refund-index-a"></a>[Who Pays for the Month Between the Apology and the Refund?](between-the-apology-and-the-refund.md#between-the-apology-and-the-refund-index-b)
+
+A powerful person can mean an apology with their whole heart and still take months to give people their money back. I want somebody to fund the interval.
+
+### 10:08 PM · <a name="believe-me-enough-to-bring-water-index-a"></a>[Can You Believe Me Enough to Bring Water?](believe-me-enough-to-bring-water.md#believe-me-enough-to-bring-water-index-b)
+
+An institution can reserve judgment and still provide something safe to drink. I’d like to know whose budget carries the cost of uncertainty.
+
 ### 10:06 PM · <a name="could-everybody-sit-down-at-the-same-time-index-a"></a>[Could Everybody Sit Down at the Same Time?](could-everybody-sit-down-at-the-same-time.md#could-everybody-sit-down-at-the-same-time-index-b)
 
 A break can be an opportunity to recover or an opportunity to see somebody. I want a workplace to explain why it gives people the first one so carefully that the second becomes impossible.
