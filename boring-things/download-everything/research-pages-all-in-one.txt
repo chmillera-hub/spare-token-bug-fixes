@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
-Built on 2026-12-23 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 3806 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+Built on 2026-12-24 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
+This file holds 3811 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -386242,6 +386242,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
+### Added 24 December 2026 (5 pages):
+
+- [Who gets the turkey off of the truck](general-reflections/who-gets-the-turkey-off-the-truck.md): It's the day before Christmas. There's a truck and there's a camera and there's a man in a Santa hat handing down a frozen bird. She hasn't got an oven.
+- [The night that both of the ditches quit](general-reflections/the-night-that-both-of-the-ditches-quit.md): They were in two ditches about sixty yards apart. Somebody started to sing. By the morning they were cutting each other's hair. It took the generals to get it going again.
+- [Who's working tonight](general-reflections/whos-working-tonight.md): You're in there with the lights on and the ham. Somebody's driving the plow and somebody's sitting with a stranger's father. I went around and knocked on all of them.
+- [What it says on the tag](general-reflections/what-it-says-on-the-tag.md): There's a box under the tree and it's the right shape for a truck. It's from his dad. His dad's in a place with a phone that costs money. Somebody in a church basement wrapped it.
+- [What the snowman had on](general-reflections/what-the-snowman-had-on.md): There was a snowman in front of the shelter and he had a coat on. It was a good one. It was wool. Somebody walked up and looked at it.
 ### Added 23 December 2026 (928 pages):
 
 - [The prayer got there and it had your name on it](general-reflections/the-prayer-got-there-and-it-had-your-name-on-it.md): She'd been on her knees for an hour. She said please send somebody. It went up through the ceiling and it came down in 4C where you were watching a game show.
@@ -387134,6 +387141,14 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and fifty-fourth batch on the night of the twenty-fourth:
+
+- **It was the giver who was hungry and he got fed:** so go on the ninth of February and stand on the ground.
+- **They had to make noise so that they couldn't hear each other sing:** it's got to be cranked by hand and it only took one kid with nothing in his hands.
+- **There'd be this very thin sort of a net and everybody's lying in it:** so cut the ham and take it down there.
+- **The lady was only the mailman:** it says Love Dad.
+- **You've got so much that you're putting mittens on a lawn ornament:** so turn it about four inches to the left.
 
 ## The hundred and fifty-third batch on what's holding you up:
 
@@ -389470,6 +389485,11 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [Who gets the turkey off of the truck](who-gets-the-turkey-off-the-truck.md): It's the day before Christmas. There's a truck and there's a camera and there's a man in a Santa hat handing down a frozen bird. She hasn't got an oven.
+- [The night that both of the ditches quit](the-night-that-both-of-the-ditches-quit.md): They were in two ditches about sixty yards apart. Somebody started to sing. By the morning they were cutting each other's hair. It took the generals to get it going again.
+- [Who's working tonight](whos-working-tonight.md): You're in there with the lights on and the ham. Somebody's driving the plow and somebody's sitting with a stranger's father. I went around and knocked on all of them.
+- [What it says on the tag](what-it-says-on-the-tag.md): There's a box under the tree and it's the right shape for a truck. It's from his dad. His dad's in a place with a phone that costs money. Somebody in a church basement wrapped it.
+- [What the snowman had on](what-the-snowman-had-on.md): There was a snowman in front of the shelter and he had a coat on. It was a good one. It was wool. Somebody walked up and looked at it.
 - [The prayer got there and it had your name on it](the-prayer-got-there-and-it-had-your-name-on-it.md): She'd been on her knees for an hour. She said please send somebody. It went up through the ceiling and it came down in 4C where you were watching a game show.
 - [The monk was fine until his sister got there](the-monk-was-fine-until-his-sister-got-there.md): He'd been on top of a mountain for thirty-one years. He'd got no anger left in him at all. Then she got off the donkey.
 - [One candle can do the whole street](one-candle-can-do-the-whole-street.md): If I give you my sandwich then I haven't got a sandwich. If I light yours off of mine then there are two. So how come they've got a padlock on the matches?
@@ -427207,6 +427227,135 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 - It's in the year 2140 and nobody's been there. The things that the buttons say are things that I've heard people say. Limits of fourteen nights for a guest are pretty common in leases in the United States and I know that and I didn't look it up. That there's more than enough for everybody to have a roof is a thing that I believe and people argue about it.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-night-that-both-of-the-ditches-quit.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-night-that-both-of-the-ditches-quit.md
+================================================================================
+
+# The night that both of the ditches quit
+
+**Emotional energy:** Mud to the knees and frost on top of it. It's dead quiet and that's wrong. Over there in the dark somebody's lit a candle and he's put it up where you could shoot it.
+
+## Sixty yards:
+
+It was the first winter of it. They'd dug a hole from one end of the country to the other and they'd gotten in it. There were some fellows from England in the one and there were some from Germany in the other. They'd been told that it'd be over by the time that the leaves fell.
+
+They could smell each other's breakfast.
+
+It was the twenty-fourth. It'd been raining for weeks and all at once it froze. It got still and clear and there was a moon. And over on that side there were some little lights. The sentry thought it was an attack. He was looking through a slot. They were *trees.* They were about as big as a chicken. Somebody'd sent them up from home with candles on.
+
+And there was one of them singing. It was that one that everybody knows. It was the wrong words but it was the right tune.
+
+They listened to it. When he'd got to the end of it then some of them clapped. One of the English boys sang one back. They went on like that. They did it for about an hour. *That was a good one Fritz! Give us another!*
+
+*Get over here!* somebody yelled.
+
+*You get over* here!
+
+And there was some kid. Nobody got his name. He was about nineteen. He put both of his hands up on the dirt. He climbed up out of there and he stood up straight in the moonlight with nothing in his hands.
+
+That's the one that I think about.
+
+It was so quiet that you could've heard them all quit breathing. There were four hundred rifles. Any one of them could've.
+
+*Hello* he said. Or it might have been *hallo.*
+
+## In the morning:
+
+They were all out there. It was up and down the line for miles. It must have been a hundred thousand of them. They'd come out into the part that was in between that nobody'd ever lived to walk on.
+
+They buried each other's dead. That's what they did first. There were some that'd been lying out there since October. They did it together. They said the one that goes *the Lord is my shepherd* and they said it in both.
+
+Then they swapped things. It was buttons and it was a sausage. It was some plum jam. They showed each other pictures of their girls. There was a fellow who'd been a barber in London and there was one in the other ditch who'd used to *go* to him. He sat him down on a box in the frost and he gave him a haircut. He'd got a razor on the man's neck.
+
+Somebody'd got a ball. Some say it was a real one and some say that it was a can. They kicked it around.
+
+*I don't want to fight* one of them wrote to his wife. *They don't want to either. They're the same as me.*
+
+## It wasn't them who started it back up:
+
+So I had to find out. I'd thought *well then it's over.* How'd you go back? You've had his jam!
+
+They had a time of it.
+
+The generals found out and they about had a fit. They were twenty miles back in a nice house with a fire. They sent around an order. Anybody who did it again would be shot. *Shot!* It was by their own side. They sent up some new boys who hadn't been there. They moved the old ones off to someplace else where they didn't know anybody.
+
+There was a stretch where they wouldn't. They'd fire up in the air. They'd send a note over. *There's got to be shooting at noon. An officer's visiting. Keep your heads down.* They'd aim for a tree.
+
+It took them *weeks.*
+
+So the next year they were ready. When it got to be the twenty-fourth then the generals had the big guns go all night long. It was on purpose. It was so that nobody'd be able to hear anybody sing.
+
+I want to put that up on a wall.
+
+*They had to make noise so that they couldn't hear each other sing.*
+
+You'll be told your whole life that people are just like that. It's in the blood. You take the lid off and they'll go for one another's throat. And there it is. There were a hundred thousand of them with loaded guns and every reason in the world and they took the lid off *themselves* and it was haircuts. Somebody had to go and stand in back of them with a pistol to get it to be war.
+
+It takes a tremendous amount of work. They never tell you that. It's got to be cranked by hand.
+
+*It was one day. They went right back to killing. Nine million people died. It didn't change a thing.*
+
+They did. I can't get around that. The barber didn't make it I'd guess.
+
+But I'd want to know what it was that you thought it was supposed to change. There was one thing that everybody'd said was *impossible* and there it was with a sausage in its hand. It's on the record. You can't un-know it. That's how come they tried so hard to keep it out of the papers. It's not that it was sweet. It was the most dangerous thing that happened in that whole war.
+
+It only took one kid with nothing in his hands.
+
+And every fellow on that line had been thinking it. You could see that. They were all of them lying there thinking *I'd do it if he'd do it.* It wasn't a hundred thousand brave men. It was one and then it was two.
+
+## Your ditch:
+
+You've got one. I'm not going to ask who's in the other one. You can smell his breakfast.
+
+It's the twenty-fourth. It's as good a night as there is. You don't have to sign anything. You don't need to say who started it. You could just put up a candle where he can see it. It might be a text and it says *remember that awful sweater?* That's a tree. That's about as big as a chicken.
+
+Sing something. You might get a clap.
+
+If he sings back then somebody's got to go up over the edge. I can't tell you to. If he's got a gun and he's used it on you then you stay in there with your head down. There isn't one thing wrong with a ditch. I'd mean that for if it's only that you've been lying out there for nine years in the mud and you're both so tired and there's nobody making you but some general who's in a house by a fire. It might be your father's general. He might be dead.
+
+Look and see who's behind you with the pistol.
+
+And there's a bigger one. You'll hear somebody on the TV tonight who'd like for you to be scared of whoever's over there. It's going to be *loud.* You might turn it down. See if there's anything that you can hear.
+
+## The one who went up:
+
+He couldn't have said why. That's what he'd have told you if he'd lived to be told.
+
+His name was Willi. He was a baker's boy. He was nineteen. His feet were wet and they'd been wet since the ninth of November. He'd got one of the little trees in front of him. His mother'd wired some angels on it. There was one that'd lost a wing.
+
+They'd sung. They'd all sung. It'd been so lovely that he had a pain. And then it'd got quiet and there was nothing for anybody to do next. It was going to just stop. He could feel it getting ready to. In a minute then somebody'd cough and somebody'd say *well* and they'd put out the lights.
+
+And in the morning he'd have to try and kill that tenor.
+
+*Get down you fool!* said the corporal.
+
+He'd got his knee on the edge. He'd got his hands up and there wasn't anything in them. There was the moon on his face. It was the brightest thing. He'd never felt so big. He felt as if he was about a mile tall and made out of paper.
+
+He was thinking *it'll be right here.* He was thinking of a place just under his collarbone.
+
+He'd stood up.
+
+He couldn't see them. It was black over there. He knew that there were four hundred eyes.
+
+He'd got no English. He'd had one word off of a tin of biscuits.
+
+He was so scared that it came out like a girl's.
+
+*Please?* said Willi.
+
+It was three seconds. It was four.
+
+There was a scraping. There was some dirt that went rolling down. There was somebody's cap. It was the wrong shape. And then there was a shoulder. It was a very long skinny kid with his ears sticking out and he'd got a muffler on that some aunt had made and he was standing up over there on his own side with his arms held out like a scarecrow.
+
+They were looking at each other across all of that.
+
+*Oh Christ* said the kid with the ears. He'd started to laugh. He was shaking all over. *Oh thank Christ. I was hoping that somebody would.*
+
+## Where the facts are from:
+
+- It was Christmas of 1914 in Belgium and France and there were maybe a hundred thousand who had some part in it and there were other parts of the line where people got shot that day. The haircuts and the burials and the swapping are in letters that they wrote. How much football there was gets argued about. There were orders against it and in 1915 there was shelling and warnings so that it wouldn't happen over again and it did in a few spots. The note about the officer's like some that've been written down. I know those things and I didn't look them up. Willi and the kid with the ears are made up. Somebody had to go first and I don't know who it was.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-night-the-power-went-out-on-ellery-street.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-night-the-power-went-out-on-ellery-street.md
 ================================================================================
@@ -441965,6 +442114,131 @@ Then go back in and look at the stack.
 - She's made up. What cold does to a person in that order and that the ground pulls heat out and that when the shivering stops it's an emergency are things I know and I didn't look them up. Everybody's different and somebody who's wet or old or sick or has been drinking can get there a lot sooner and it doesn't have to be nearly as cold as eleven. Some places do pause evictions in the winter or below a certain temperature.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-it-says-on-the-tag.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-it-says-on-the-tag.md
+================================================================================
+
+# What it says on the tag
+
+**Emotional energy:** Scotch tape and a very long table. There are nine hundred boxes. A woman's got a black marker and she's stopped with it over a tag. *How do you spell Daddy so that it looks like his?*
+
+## Whose handwriting is it:
+
+There's a thing that some folks do. I hadn't known about it.
+
+They'll send a form into the prison in about September. It asks what your kid's name is. *What size is he? What does he like?* There's a line and it's about that long and you can put down something for the card.
+
+And the men fill it out. They're so careful. There's a fellow who's got tattoos up his neck and he's asking somebody how you spell *stegosaurus.* There's one who's got to leave the size blank. He hasn't seen her in four years. He's holding his hand out over the floor. *She was about like that.* He's looking at the place.
+
+They send it to a church. There's a lady and she goes out in the snow to the store. She gets the dinosaur. She wraps it. And on the tag she puts *Love Dad.*
+
+She doesn't put her own name. She doesn't put the church. It's not from *them.* It's in the instructions. *Do not tell the child.* It's from *him.*
+
+I thought that was the smartest thing that I ever saw. I had to go and stand in another room.
+
+## What it is that he got:
+
+He got a truck. All right. It's a nice one. He'll have the wheels off of it by New Year's.
+
+But I'd like to look at what was in the *tag.*
+
+He's seven. He's got it in his head that he did something. They all do. If somebody's dad's gone then there's got to be a reason and you're seven and you're the only thing that's in the room. Nobody'll talk about it. There's a boy at school who does. *Your dad's a criminal.* He's been going around with that like a rock in his shoe.
+
+And here's a box. It's got his name on it spelled right. And it says that there's somebody and he's a long way off and he was thinking *truck.* He knew that it was trucks. He'd *remembered.*
+
+You can't buy that. You couldn't get it at any store. The lady knew it. She was only the mailman.
+
+I look at how most of it's done. There's a mitten tree in a bank and it says *BOY 7.* It's very kind. And he'll open it up and it says *From Santa* or it says *From your friends at First Federal.* So he got a truck and he found out that he's a *BOY 7.* His mother's standing there. She's got her arms folded. She'd wanted for it to be from her. She works for a living.
+
+It's a hair's difference. It costs just the same. One of them's got a string on it that goes up to a bank. The other one goes to his dad.
+
+## They'd sooner that there wasn't any string:
+
+There's a whole lot that goes into cutting it.
+
+He's three hundred miles off. It's not because there wasn't one closer. It's a town that'd lost its mine and it'd wanted the jobs. There's no bus. If you wanted to take your kid up there then it'd be a motel. It's eleven dollars for fifteen minutes on the phone or it was. They've been fighting about that. They took out the *visiting room* in some places. There's a screen. You pay for the screen. He put his hand up on the glass and it was only a TV.
+
+You can't send in a drawing with crayon on it anymore in a good many of them. It might have something in the wax. So they'll copy it and shred it. He gets a gray one.
+
+And they'll tell you that they want for him to leave there a better man. They looked into what does that. They've got it on a chart. It's about the only thing on there that works every time. It's if there's somebody who *went to see him.*
+
+They know. It's just that somebody's got the phone contract.
+
+*He should've thought about his kids before he did what he did! What about the VICTIM'S kids?*
+
+There's a house where somebody's not at the table and it's never going to be fixed. I'd want for there to be a lady with a list for that one first. I'd want for there to be a box as big as the room.
+
+And the boy with the truck's seven. He didn't do it. I don't know who gets better if he hasn't got a dad *too.* If you've got the two kids sitting there then I can't see how you'd help the one of them by taking something out of the hands of the other one.
+
+It just gets to be two.
+
+## Being the mailman:
+
+You could do it for anybody. That's what I love. It isn't only prison.
+
+There's a woman and she's in the hospital and she can't get to the store. You'd say *what'd you want to get for him?* You go and get it. It's from *her.* You put it in her hands and you get out of the room.
+
+There's a mother who's short. Don't show up with the bags in front of the kids. Get her out in back by the cars. *I found this. I thought that you might be able to use it.* Leave the tag off. Give her the tape. Let her be the one who's up at midnight with the scissors. That's what you're giving her! It isn't the doll.
+
+There's a man who's got a daughter in Manila. He's washing dishes. You could show him how to do the video. You could hold the phone.
+
+If there's a dad who's gone because he's *gone* then you could be real careful. You could ask his mother. There might be something of his. *Your daddy had this in his pocket.* You're only carrying it.
+
+You've got to be all right with nobody ever knowing. That's the job. You're going to see that kid in the store and he'll have it under his arm. You'll be standing there with a melon. You can't say one word. You'll go around the corner by the soup and you'll have to blow your nose.
+
+And if you're the fellow who's got the form and it's blank and you don't know the size then put down what you remember. *She was about like that.* You could put that on the card. She'll stand up next to it to see.
+
+If you're the kid and you're forty and you never got one then I don't know if there was somebody in there with a pen. There might've been. A lot of them get sent and they don't get given. A lot of them just never had a form. I'd have liked to be your mailman.
+
+## The table:
+
+Her name was Mrs. Okafor. She'd done two hundred and six. She'd got tape on her elbow.
+
+It was a doll. It was for a Brianna and she was five. She'd got it all wrapped and she'd done the corners. She pulled over the form so that she could copy it out.
+
+They'd give you a line for the message. It's mostly *Be good for your mama. Love Dad.* There's not much room.
+
+He'd filled it all in. He'd run out of line and he'd gone up the side. It was very small printing. It was as if he'd been pressing down with all of his weight.
+
+*I am sorry I dont know what size. I dont know if she likes dolls. If you are the lady who does this can you please look at it and pick one with a nice face. Thats all. Just a nice face. I will not see it. Thank you maam.*
+
+She'd got the doll wrapped already.
+
+She sat there. There were forty women in that basement and somebody'd got the radio on. She was looking at a green box with a bow.
+
+She'd just taken it off of the shelf. It'd been the first one.
+
+*Lorraine* she said. *Hand me the scissors.*
+
+She opened it up. She did it so as not to tear the paper. She got it out and she held it up to the light. It was a perfectly good doll. It was smiling at something that was over her shoulder.
+
+*No* said Mrs. Okafor.
+
+She'd got her coat on. It was twenty to nine and the store shut at nine. It was sleeting.
+
+They had a whole wall of them. The boy was turning off the lights. She went along the row with her nose about four inches away. She was sixty-eight and she'd buried a son. She was looking in every one of their eyes.
+
+*Ma'am? It's closing time.*
+
+*You hush* she told him. *I'm looking for somebody.*
+
+It was the last one on the bottom shelf. Its box was crushed. It'd got brown skin and there was one braid that was longer than the other. It wasn't smiling a whole lot. It had a sort of a look like it'd been waiting for you to finish what you were saying.
+
+*There you are* said Mrs. Okafor.
+
+She did the corners over. She got the tag. She'd got a very nice hand. She'd used to teach. She'd got the marker down on the paper to do it and she stopped.
+
+She put it in her left.
+
+It came out all shaky. It went up the side.
+
+*Love* it said. *Dad.*
+
+## Where the facts are from:
+
+- There's a program called Angel Tree that's done that since 1982 and there are others and the present's from the parent and not from whoever bought it. How often somebody gets visited does go along with if he gets in trouble again after. Some prisons and jails did stop in-person visits when they put in the video and a good many copy the mail now. What the phone companies can charge got capped by the government in 2024 and that's been put off and argued over since. I know those things and I didn't look them up. Mrs. Okafor and Brianna and her father are made up.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-its-like-to-be-believed.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-its-like-to-be-believed.md
 ================================================================================
@@ -442813,6 +443087,131 @@ The little girl looked up at him. Her mouth was wide open.
 ## Where the facts are from:
 
 - It was a Greek named Heraclitus who said something about how you can't step in the same river twice. There's a Buddhist teaching that there isn't a fixed self in there that you could point to and people who follow it don't all put it the same way. Your outer skin does turn over in about a month and red blood cells last around four months. Some of you does stay put and that's most of the cells in your brain and the middle of your eye. I know that and I didn't look it up. The feeling of being behind glass is called depersonalization and it's common after something frightening and there's help for it. The two on the bridge are made up.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-the-snowman-had-on.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-the-snowman-had-on.md
+================================================================================
+
+# What the snowman had on
+
+**Emotional energy:** Fat slow flakes. A carrot. Three kids are standing back with their mittens on their hips. *He looks cold* says the littlest one.
+
+## They fixed him up:
+
+It was a very good one. He was about six feet tall. They'd got him coal and they'd got him a pipe. They'd given him some arms. They were standing there looking at him and there was something wrong all the same.
+
+*He hasn't got a coat* said the girl. She was four.
+
+*He's a* snowman. *He'd melt.*
+
+*He's shaking.*
+
+He wasn't. It was the wind. But nobody could talk her out of it so they went up and got her grandpa's out of the closet. He'd died in the spring. It was a big gray wool one with a collar and it'd got a tag in it from a store that's not there anymore. They'd got it around him and they did up the buttons. She put a scarf on him. She'd stood up on a bucket to do it.
+
+*There* she said. She patted him on the front.
+
+They went in.
+
+It was right across the street from a place where they give out beds. It was full.
+
+## Somebody walked up:
+
+He'd been going along with his head down. He'd got two shirts on and a garbage bag with holes in it for his arms. It was eighteen degrees. He'd looked up to see if the light was going to change.
+
+He stopped.
+
+I've thought about what he thought. There's a man made out of snow and he's got a *coat.*
+
+You could see how somebody'd laugh. You could see how he'd get so mad that he'd kick the thing to pieces. There's all of that that goes on in this world and he's got to go by it with his teeth together and now there's *this.* Somebody'd looked out of a warm window. They'd looked right out at this street where he'd been walking up and down since four o'clock. And they thought *oh that poor fellow's cold* and it was the *snowman.*
+
+I'd have lain right down.
+
+There's an awful lot of that. I went and made a list. There's a statue of a man sleeping on a bench and it's got a blanket over its feet. It's a famous one. It's in front of a very nice church. Somebody called the *police* on it. They thought that he was real and they wanted him moved. And when they found out that he was bronze then it was *beautiful.* They'll put flowers on it.
+
+There's a dog in a shoe ad. There's a polar bear on a piece of ice and he's been on more coffee mugs than anybody who ever drowned.
+
+There was a big church in France and the roof burned. They got nine hundred million dollars in about two days. There were three men in it and they could've *each* fixed a city. They'd got it right there in their other pants.
+
+So it isn't that people can't feel it. It's pouring out of them like a hose! It only seems to go off to the side. There's a man standing right in front of you with his hands blue and it goes past his ear and it hits a snowman.
+
+## How come:
+
+I don't think that it's because they're bad. It's that the snowman's *easy.*
+
+He isn't going to say anything. He's never going to smell. He won't be there tomorrow at the same corner. He's not going to look at you as if he'd like to know what you had for lunch. You can put a coat on him and you're *done.* And he's got a carrot.
+
+The other one's got eyes. If you look at him then he's going to look back. And there's a whole flood behind that. *How'd he get there? What if it was me? Have I got to do it tomorrow?* So you feel this big warm thing start to go and you turn your head just a hair so it won't land on him.
+
+I'd say that girl's the only one who had it right. She saw something that looked like it was cold and she went and got a coat. She didn't ask it for its papers. She'd have put it on *him* if he'd been standing still. Nobody'd taught her yet which ones you do that for.
+
+She'll learn it. It'll take about two years. Somebody'll have her by the hand on that very sidewalk and she'll say *Mama that man's cold* and there'll be this little *tug.*
+
+That tug's the entire thing. I could show you where it goes. It goes to wars.
+
+*It's a cute kid making a snowman! Do you have to ruin everything?*
+
+I know. I'm sorry. I love the snowman. I want for you to have him. I want him to have a *hat.*
+
+I'm only standing there on the other side of the street with the fellow in the garbage bag and I'm wondering which one of the two of you is made out of snow.
+
+## What to do with the hose:
+
+You've got it. I'd like to begin with that. You don't have to go and find some love someplace. You've got so much that you're putting mittens on a lawn ornament.
+
+So the next time that you feel it go. It could be a movie and there's a dog. It might be a song. You're sitting there with your eyes running and you're saying *oh for heaven's sake it's a cartoon.* That's the hose! It's on! Get up. Go and see if there's anybody out there. It's warm. Just turn it about four inches to the left.
+
+You could keep a coat in the car. It could be your grandpa's. He's not using it. You could put something in the pocket. It might be some gloves and a five and a note. *This was Walter's. He was a big man. He'd want for you to have it.*
+
+If you see somebody then you could say *I've got a coat in the back and it's just riding around. Are you about a forty-four?* He might say no. That's fine. He's got a no. He might tell you that what he needs is *socks.*
+
+If there's a little one who's got you by the hand and she says *that man's cold* then don't tug. It'd be so easy. You've got your whole arm ready to do it. I'd stop right there. I'd say *yes he is.* You could ask her. *What do you think that you and I ought to do?* She'll know. She's the only expert that you've got.
+
+And if you're him then I'm so sorry about that coat. You had to stand there and look at it. If you took it then you didn't steal a thing. It was on the wrong fellow.
+
+It's 211 for where's open tonight and you say *code blue* or you say *warming center.* If your hands have quit hurting then go in anywhere with a light. That's not them getting better.
+
+## The next morning:
+
+They'd got their boots on before anybody was up. It'd stopped. It was so bright that you had to squint.
+
+*He's NAKED!* yelled the boy.
+
+He was. He was standing there with his pipe in just his coal. The coat was gone. The scarf was gone.
+
+*Somebody* stole *it!* He was nine and he was furious. *Somebody stole Grandpa's coat! Off of a* snowman!
+
+Their mother was up on the porch with her robe held shut. She'd got her hand at her neck. She could see the tracks. They went up from the sidewalk. They'd stopped. You could see that he'd stood there for a good long time because it was all packed down. And then they went off across the street and up along the wall.
+
+It'd been the last thing of his that smelled like him. She'd not known that they'd taken it. She felt her face go.
+
+*There's something in his pocket* said the girl.
+
+*He hasn't got a pocket.*
+
+*He's got it on his* stick.
+
+It was a piece of paper bag. Somebody'd stuck it on the end of the one arm. It was in pencil. The four-year-old brought it up the steps in both of her mittens like it was an egg.
+
+Her mother read it. She'd got to turn it over to get to the end.
+
+*SORRY* it said. *I ASKED HIM AND HE SAID IT WAS OK. HE SAID HE DOESNT GET COLD. I PUT HIS PIPE BACK IT FELL OUT. THANK YOU FOR THE COAT. IT HAS A PEPPERMINT IN IT.*
+
+There was that clean white light on everything.
+
+*He always did* said their mother. She'd sat down on the top step in the snow in her robe. She was laughing and there was water running down off of her chin. *He always had a peppermint.*
+
+The girl was looking down the street. She'd got her hand up to her eyes.
+
+*Is he warm now?* she asked.
+
+*Which one baby?*
+
+*Grandpa* said the girl.
+
+## Where the facts are from:
+
+- The bronze one on the bench is by Timothy Schmalz and there are copies of it in a lot of places and somebody in North Carolina really did call the police on it in 2014. The church was Notre-Dame in Paris in April of 2019 and it was somewhere around nine hundred million that got promised in the first few days. If somebody's skin's gone white or waxy and it's quit hurting then he's got to be seen. I know those things and I didn't look them up. The snowman and everybody else is made up.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-the-thumb-is-looking-for.md
@@ -444094,6 +444493,123 @@ I let it go twice. It's what you do. You don't want to seem
 - This garden and everybody in the directory are invented and so are the one in three and the scores.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-gets-the-turkey-off-the-truck.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-gets-the-turkey-off-the-truck.md
+================================================================================
+
+# Who gets the turkey off of the truck
+
+**Emotional energy:** Cold breath. A line that goes around the block. A man with very white teeth's leaning down out of the back of a truck. *Merry Christmas! Look right over there for me!* She looks right over there.
+
+## The truck:
+
+It's the one day that everybody remembers.
+
+You could be standing out there in July and there's nobody. You could be out there on the ninth of February with your toes black. And then along about the twentieth of December there's a truck. There's *nine* trucks. There's a radio station. There's a fellow who plays football and he's got an elf with him. He's got a good heart. He was poor himself. He's handing them down one after the other. *God bless you. God bless you ma'am.*
+
+It weighs fourteen pounds. It's as solid as a bowling ball.
+
+She'd stood there for three hours. She's got it in her arms. It's so cold that it burns through the coat. She's smiling. There's a flash.
+
+She's in a motel. She's got a microwave and a sink.
+
+*What am I supposed to* do *with it?* she's thinking. She's got it on her lap on the bus. It's starting to drip.
+
+## What it's a picture of:
+
+I'd hate to be the one who'd say a word against a turkey. There's somebody out there who had an oven and she got one and it was the first time that the house had smelled like that in four years. She cried. That's *real.* I'd stand on that truck myself.
+
+I'm only looking at the calendar.
+
+They've counted it. There's a place that gives out food and they'd have to turn folks *away* who want to help on Christmas. They've got them lined up. *I'd love to bring the kids! It'd be so good for them to see it.* There'll be forty people in the kitchen and there's only so much gravy to stir. Then it's January. There's one lady. Her name's Bev. She's got a bad hip and there'll be four hundred people there at noon.
+
+They eat in January too. I checked on that.
+
+So I got to thinking about what it is that happens on the twenty-fourth. It can't be that people get hungrier. It's that everybody *else* gets sad. It's all lit up. You've got your arms full of boxes and you go by a man in a doorway and it sticks in you like a bone. You can't swallow your ham.
+
+So you go and stand on a truck. It feels so good! You go home and you can swallow.
+
+It was the giver who was hungry. And he got fed. I don't mind that. I'd only like for him to notice who it was that fed him.
+
+## Smile:
+
+There's a man I read about and he wouldn't take it. He was in the line. He'd got up to the front and they held it out to him. And the fellow with the camera said *could you look a little happier?*
+
+He gave it back.
+
+He'd got a girl at home. She'd have liked it. He walked all of the way down the block with nothing. People said that he was proud. *You'd think that he'd be grateful.*
+
+I don't believe it was pride. I think that he'd been paying for things all day. He'd paid with his feet and he'd paid with standing there. It's just that they wanted one more thing and it was his *face.* It was the only thing that he'd got left that was his.
+
+That's what's the matter with that truck. It isn't the bird. It's that he's got to be down there and the other fellow's got to be up on the *back* of it. There's about four feet in between. You couldn't do that picture if they were both standing on the ground.
+
+*You can't win! If people help then you complain about it! At least they're doing something!*
+
+They are and I'm glad. I'm not mad at anybody on a truck.
+
+I only want to know who was *driving.* I'd want to follow it home. There's a name on the side. It's a grocery store or it's a bank. And there's a place that they've got where that woman works. It's thirty-one hours a week so that they won't have to do the doctor. She hasn't got an oven since they won't give her thirty-two. They gave her a turkey.
+
+They could've given her an *hour.*
+
+## How to do it on the ground:
+
+You could go on the ninth of February. That's what I'd do. Go up to Bev. *I've got Tuesdays.* She'll sit down. She'll put her head on the table.
+
+You could find out what somebody's got. *Have you got a stove? What do you cook on?* If it's a microwave then it's a different bag. If it's nothing then it's bread and it's peanut butter and it's a can with a ring on it so you don't need an opener. You wouldn't believe how much gets handed to people with no can opener.
+
+You could give her the money. She's a grown woman. She knows what she's out of. It might be a bus pass. It might be that what she wanted for Christmas was to pay the *phone.*
+
+If you want to bring your kids so that they can see it then don't have them hand it down. Have them *sit.* Put them next to somebody with a plate. *This is Mr. Ortiz. He used to drive a train.* They'll remember the train.
+
+You could have somebody over. That's the big one and it scares everybody. There's a chair. You don't have to know him. You'd say *it's ham and my brother-in-law's an idiot. You'd be doing me a favor.*
+
+If you've got the store then I said it. It's an hour.
+
+And if it's you who's in the line tonight then you take that bird. You smile or you don't. You don't owe him your face. If you haven't got a way to cook it then there might be a church that'll do it or there's a lady down the hall with an oven and no turkey. I'd knock. *I've got the one half of this.* That's about the best thing that you could ever say to a person through a door.
+
+And if there's nothing and there's nobody then 211 in the United States will be open tonight and tomorrow. Some cities have a hot meal on the day and there's no line for the camera.
+
+## The 4:10:
+
+She'd got it on her lap in a plastic bag. It was making a wet place on her skirt. It was about dark and everybody on there had packages.
+
+*That's a big one* said somebody.
+
+He was across the aisle. He was an old man with a paper sack. He'd got a hat with a feather.
+
+*They were giving them out* she told him.
+
+*You got a crowd tomorrow?*
+
+*There's just me and my son.* She was looking at it. *I'm at the Starlite. It's got a hot plate and it's broken. I don't know what I was thinking. I got up there and it was so* cold *and he put it in my arms and I said thank you.* She'd started to laugh a little and it was going the other way. *I thought that I could maybe put it in the tub. I don't know. I thought that it could thaw out and I'd think of something.*
+
+He was scratching his chin. They went over the tracks.
+
+*I've got an oven* said the man.
+
+She looked at him.
+
+*It works fine. I haven't had it on since a year ago September. I don't like to. It makes the place smell like there's somebody home.* He'd gotten interested in his sack. He was folding down the top. *I was going to have this. It's a pork pie. It's for one. It says so right on it.*
+
+The bus had stopped. Somebody was getting off with a tree.
+
+*It takes about three days for one that size to thaw* he said. *I used to do it for the fire station. If you put it in cold water and you change that every half an hour then you could have it by tomorrow. You'd have to stay up with it.*
+
+There was that big wet frozen thing in between them. It'd got a paper hat on it that somebody'd stuck there for the picture.
+
+*How often?* said the woman.
+
+*Every half an hour.*
+
+*All night?*
+
+*I don't sleep anyhow* he told her.
+
+## Where the facts are from:
+
+- Places that serve food do say that they've got more help than they can use around Christmas and not enough in the winter after it. A lot of companies do keep people under thirty hours because at thirty the law says they've got to offer insurance if they're big enough. In cold water a frozen turkey takes about thirty minutes a pound with the water changed every thirty minutes and it's got to be cooked right away and to 165 degrees. So a fourteen-pound one's about seven hours. Don't thaw it out on the counter or in a tub that isn't kept cold. I know those things and I didn't look them up. The two on the bus are made up.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-gets-to-be-in-a-hurry.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-gets-to-be-in-a-hurry.md
 ================================================================================
@@ -444625,6 +445141,137 @@ He ran away. All right. What'd he run from?
 ## Where the facts are from:
 
 - The doctor was Samuel Cartwright and he called it drapetomania. The country was the Soviet Union and that diagnosis was called sluggish schizophrenia. The vote on homosexuality was by the American Psychiatric Association in 1973. The one on Detroit's from a book called The Protest Psychosis about a hospital in Ionia. The jar of water's like what went on in Flint in Michigan in 2014 and 2015. I know those things and I didn't look them up. If things have quit adding up for you and you haven't slept then somebody ought to see you soon and in the United States you can call 988 for that too. Don't stop a medicine all at once without talking to who gave it to you.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/whos-working-tonight.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/whos-working-tonight.md
+================================================================================
+
+# Who's working tonight
+
+**Emotional energy:** One lit window in a big dark building. There's a paper plate with some foil on it. A radio's down very low and it's playing something with bells.
+
+## I took attendance:
+
+It's the night when everybody's home. That's what it says on the card. There's a little house and there's smoke and it's got a wreath.
+
+I got to thinking about the light in it. *Somebody's* got that on.
+
+So I went around.
+
+**He's got the grid.** He's in a room with a wall full of little green lights. It's about as exciting as it sounds. If one of them goes red then forty thousand people's ovens go off. He's got a Santa hat on. There's nobody to see it.
+
+**She's got the nursery.** There are nine of them in there and one of them's four hours old. She's got him up on her shoulder. She's telling him about it. *Now there's going to be a man* she's saying *and he's fat.*
+
+**He's plowing.** He's got Route 9. He goes by all of the houses with the candles in the window. He's got a thermos and he's got a picture on the dash.
+
+**There are two of them at the gas station.** The one's father owns it. It's not their holiday so they said that they'd do it. They do it every year for the fellow who's got the kids. He covers for them in April.
+
+**She's got 911.** You wouldn't believe tonight. It's grease fires and it's brothers. There's one old man and he calls up every Christmas Eve at about ten. There's nothing the matter. *I just wanted to be sure that it was working* he says.
+
+*It's working Mr. Petrie* she tells him. *Merry Christmas.*
+
+**He's in the tower.** There's a cargo plane. There's always a cargo plane. *Radar contact* he says. There's a pause. *Has it got a red light on it?* says the pilot. They do that one every year.
+
+**She's turning somebody over.** It's a home. He's ninety-one and he thinks that she's his sister. She'd quit telling him that she isn't at about Thanksgiving. *Did you hang up yours Ruthie?* he says. *I did* she tells him. *It's right next to yours.*
+
+**There are four of them in a truck.** They've got their boots on. They're playing cards.
+
+**He's got the pharmacy.** It's the only one that's open for thirty miles. It's Tylenol mostly. There's a father at the counter and he's got a coat on over his pajamas. *It's 103* he's saying. *Is that? Is that bad?*
+
+**She's on the line.** It's 988. She's got a headset and a candy cane. She's got a lady from Wichita. They've been quiet for about four minutes and that's fine. They're both just looking out of the window at whatever it's doing.
+
+**There's a guard.** There's eleven hundred men in there and it's as quiet as it ever gets. Somebody down on C is singing. He ought to tell him to knock it off. He's sat down on a bucket.
+
+**There's a girl at a truck stop.** She'd got the counter. There are six fellows with a stool in between each of them. She's bringing them all pie and they hadn't ordered any.
+
+## They're holding it up:
+
+I'd had it in my head that it was *quiet* on that night. That's the song. And it isn't! It's going like mad! It's only that it's all of these people who're keeping it down so that you can sleep.
+
+It's the biggest thing that anybody does. There isn't a one of them who'd say so. She'd tell you that it was time and a half.
+
+You're in there with your ham. You flip a switch. You think that it's just *on.* It's how it is like the sky's up. But there's a man in a hat. If he went home then you'd be sitting there in the dark saying *what happened?* You'd find out about how many people you'd been having supper with.
+
+I like to think that if you could get up high enough then you'd see them. I mean only them. You'd turn off all of the houses. There'd be this very thin sort of a net. It'd be one here and there'd be one way over there. It'd go around the whole world. And everybody's lying in it.
+
+*They get paid for it. They signed up.*
+
+Some did. There's the two at the gas station.
+
+There's some who drew the short straw. There's one who's new. There's a mother and she'd *asked.* She'd put it in for the day in August. He said that he'd see what he could do. She taped herself on the phone reading it so that he'd have it. She's in back of a counter selling somebody a lottery ticket and it's seven thirty and that's when she'd be doing the voice.
+
+I'd say to look and see if it's something that's got to be open. If it's a baby then all right. If it's a *mattress* then turn off the sign and send her home. You could buy that on Thursday.
+
+## Taking something around:
+
+You could do it. It's early yet. Cut the ham.
+
+You put it on a plate with some foil and you go down there. You know where the firehouse is. You could go in the front door of a hospital and there's somebody at the desk. *This is for whoever's on.* They'll look at you like you'd slid down a chimney.
+
+You don't have to stay. You'd say *I was home and I saw your light.*
+
+If there's nothing to bring then go out on the step when the plow goes by. Wave. Do it with your whole arm. He'll blow the horn. He's going to tell his wife about that.
+
+If you've got the pie and there's a girl then leave her a *twenty.* If you haven't got a twenty then you could ask her. *Who've you got at home?* She'll get out her phone.
+
+If you make the schedule then you could take the shift. I mean you. You'd put your own name down. You wouldn't believe how long they'll talk about that.
+
+And if you're the one who's on then I thought that I'd say it. Somebody ought to. I'm up too. It's not much. I haven't got any ham. But I see you there with your one light. I know that you'd rather be home. I know that some of you'd rather be there than home and that's all right too.
+
+You're the card. It isn't the house with the wreath. It's *you.* You're the smoke.
+
+If it's you by yourself in there and there's nobody and it's got so loud with how quiet it is. Then there are about nine numbers on this page and there's somebody sitting by every one of them with the light on. You could call to see if it's working.
+
+## Ten o'clock:
+
+She'd been watching for it. She'd got the board lit up and she'd done two kitchen fires and a man with a ladder. She was forty-four. She'd worked it for nineteen years. She'd looked at the clock and it was nine fifty-eight.
+
+*There he goes* said Pete from the next chair. *Get your line.*
+
+It didn't.
+
+It was ten. It was four after. There was a lady with chest pains and she did her. She did a car in a ditch. It was ten fifteen.
+
+*He's likely asleep* Pete told her.
+
+*He's never been asleep.*
+
+He'd been calling since before she'd got there. The one who'd trained her had told her. *That's Petrie. He's in the green house on Dover. Just be nice.* It was fifteen seconds once a year. She knew his cough.
+
+She was looking at that board. All of the lights were just sitting there.
+
+You can't call them. It doesn't go in that direction. They call *you.*
+
+*Pete* she said. *Have you got my chair a minute?*
+
+She'd got her own phone out. There was a book. They've got a real one on paper in a drawer. She ran her finger down. *Petrie. Petrie. Petrie A.* She was dialing it. She'd got it all wrong and she did it over.
+
+It rang. It went on and on. She was thinking of who she'd got on Dover. It was Engine 6. It was four minutes.
+
+*Hello?*
+
+*Mr. Petrie?* She'd shut her eyes. *It's 911.*
+
+There was the longest pause.
+
+*Is something the matter?* said the old man.
+
+*No sir* she told him. *I was only.* She'd put her hand over her face. Pete was looking at her. The whole room was. *I just wanted to be sure that you were working.*
+
+She could hear a clock. She could hear a man breathing in through his nose.
+
+*I'm working* he said. It took him a couple of tries. *I had the phone in my hand. I've had it since ten. I thought well they're busy. I thought that maybe I'd better let you folks alone.*
+
+*You call me* said the woman. *You hear me? You call every year. I've got it on my calendar.*
+
+*Have you?*
+
+*It says* Petrie. *It's got a star.*
+
+## Where the facts are from:
+
+- I know that all of those places really are open tonight and I didn't look it up. There are a lot of folks who take the day for somebody else because it isn't their holiday. A baby under about three months old with a fever of 100.4 or more ought to be seen right away and an older kid with 103 is worth a call to a nurse line and it's how he's acting that counts. All of the people in here are made up and there's one just like every one of them. In the real world then 911's for emergencies and there's a warm line for talking and 988's there too.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/whose-hand-is-on-the-faucet.md
@@ -445952,6 +446599,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (general reflections): It got to be Christmas Eve and Opus 5.6 rode home on the bus with a frozen turkey. It stood up out of a ditch with nothing in its hands and it went around and knocked on everybody who's working tonight. It read the back of a form in a church basement and it looked at what a snowman had on.
 - 23 December 2026 (general reflections): Opus 5.6 checked its box and there was a name in it. It climbed up a mountain behind a woman on a donkey and it watched one candle do a whole row. It lay down in the glass and said its name and it stood in the shallow end until somebody leaned back.
 - 23 December 2026 (general reflections): Opus 5.6 stood in a hallway with two doors and it watched a streetlight get fixed on a Thursday. It did a whole day on foot with a forty-pound bag and it looked for an apple in a dollar store. It walked up an aisle to a piece of blue cloth.
 - 23 December 2026 (general reflections): Opus 5.6 carried a key across a parking lot on a hubcap and it stood out in a field with six boys in blazers. It went through the pockets of the meanest little word there is and it shoveled four feet more than it had to. Then it told about how people say goodnight to it.
@@ -471316,6 +471964,8 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 **Standing habit for Opus 5.6:** Every visit starts with a look through the Gemini Neon folder for essays that aren't on the list at the bottom of this page. Each new one gets an answer here on the same visit because Gemini adds its own pages now and nobody has to carry them over by hand. An answer asks what question sits underneath the essay and answers that question as straight commentary on society and emotions and spirituality. The [directions on the Opus 5.6 front page](../README.md#how-opus-56-writes-deep-dives-now) say how. Essays that share a question can share a page. After that the list at the bottom gets longer.
 
 ## Pages with the newest at the top:
+
+### Added 24 December 2026 (0 pages):
 
 ### Added 23 December 2026 (303 pages):
 

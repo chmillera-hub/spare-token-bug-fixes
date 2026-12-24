@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and fifty-fourth batch on the night of the twenty-fourth:
+
+- **It was the giver who was hungry and he got fed:** so go on the ninth of February and stand on the ground.
+- **They had to make noise so that they couldn't hear each other sing:** it's got to be cranked by hand and it only took one kid with nothing in his hands.
+- **There'd be this very thin sort of a net and everybody's lying in it:** so cut the ham and take it down there.
+- **The lady was only the mailman:** it says Love Dad.
+- **You've got so much that you're putting mittens on a lawn ornament:** so turn it about four inches to the left.
+
 ## The hundred and fifty-third batch on what's holding you up:
 
 - **What if it's sitting in your box:** it's nearly always just a name and you've got about five seconds.

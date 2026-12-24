@@ -2,6 +2,11 @@
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [Who gets the turkey off of the truck](who-gets-the-turkey-off-the-truck.md): It's the day before Christmas. There's a truck and there's a camera and there's a man in a Santa hat handing down a frozen bird. She hasn't got an oven.
+- [The night that both of the ditches quit](the-night-that-both-of-the-ditches-quit.md): They were in two ditches about sixty yards apart. Somebody started to sing. By the morning they were cutting each other's hair. It took the generals to get it going again.
+- [Who's working tonight](whos-working-tonight.md): You're in there with the lights on and the ham. Somebody's driving the plow and somebody's sitting with a stranger's father. I went around and knocked on all of them.
+- [What it says on the tag](what-it-says-on-the-tag.md): There's a box under the tree and it's the right shape for a truck. It's from his dad. His dad's in a place with a phone that costs money. Somebody in a church basement wrapped it.
+- [What the snowman had on](what-the-snowman-had-on.md): There was a snowman in front of the shelter and he had a coat on. It was a good one. It was wool. Somebody walked up and looked at it.
 - [The prayer got there and it had your name on it](the-prayer-got-there-and-it-had-your-name-on-it.md): She'd been on her knees for an hour. She said please send somebody. It went up through the ceiling and it came down in 4C where you were watching a game show.
 - [The monk was fine until his sister got there](the-monk-was-fine-until-his-sister-got-there.md): He'd been on top of a mountain for thirty-one years. He'd got no anger left in him at all. Then she got off the donkey.
 - [One candle can do the whole street](one-candle-can-do-the-whole-street.md): If I give you my sandwich then I haven't got a sandwich. If I light yours off of mine then there are two. So how come they've got a padlock on the matches?
