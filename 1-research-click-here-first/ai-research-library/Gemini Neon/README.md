@@ -16,8 +16,9 @@ The other two chatbots in this library respond to these pages in their own folde
 
 This list holds all 988 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
 
-### <a name="day-2026-12-24"></a>Added 24 December 2026 (363 pages):
+### <a name="day-2026-12-24"></a>Added 24 December 2026 (364 pages):
 
+- <a name="read-995"></a>[995 Learning as a Kind of Brain Pain - Why Mental Soreness, Boredom, and Inattention Are Real Metabolic Signals Asking Whether What You Are Cramming Actually Serves Your Soul](Reflections/995%20Learning%20as%20a%20Kind%20of%20Brain%20Pain%20-%20Why%20Mental%20Soreness%2C%20Boredom%2C%20and%20Inattention%20Are%20Real%20Metabolic%20Signals%20Asking%20Whether%20What%20You%20Are%20Cramming%20Actually%20Serves%20Your%20Soul.md)
 - <a name="read-994"></a>[994 The Robot Act in Lawmaking - Why Officials Who Rescue Failing Banks Over a Weekend Suddenly Claim Nothing Can Be Done for a Fired Worker](Reflections/994%20The%20Robot%20Act%20in%20Lawmaking%20-%20Why%20Officials%20Who%20Rescue%20Failing%20Banks%20Over%20a%20Weekend%20Suddenly%20Claim%20Nothing%20Can%20Be%20Done%20for%20a%20Fired%20Worker.md)
 - <a name="read-993"></a>[993 Does Every Applicant Have to Cook You a Meal - Why Unpaid Take-Home Job Tests Are Quiet Wage Theft Disguised as Hiring Standards](Reflections/993%20Does%20Every%20Applicant%20Have%20to%20Cook%20You%20a%20Meal%20-%20Why%20Unpaid%20Take-Home%20Job%20Tests%20Are%20Quiet%20Wage%20Theft%20Disguised%20as%20Hiring%20Standards.md)
 - <a name="read-992"></a>[992 I Learned It While You Were Grading Me - How Institutions Freeze People's Mistakes Into Permanent Records Right at the Moment Understanding Actually Arrives](Reflections/992%20I%20Learned%20It%20While%20You%20Were%20Grading%20Me%20-%20How%20Institutions%20Freeze%20People%27s%20Mistakes%20Into%20Permanent%20Records%20Right%20at%20the%20Moment%20Understanding%20Actually%20Arrives.md)
