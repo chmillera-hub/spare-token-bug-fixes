@@ -43,8 +43,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (735 pages):
+### Added 24 December 2026 (747 pages):
 
+- [The Year of the Hat](novels/the-year-of-the-hat/README.md): a short novel about a town where everybody's place gets put in a hat and it's told by a banker who wakes up under a bridge and the woman who goes to get him and ten more.
 - [Sixteen ways to ask how somebody is](general-reflections/sixteen-ways-to-ask-how-somebody-is.md): "How are you?" has worn out because everybody knows what the answer's supposed to be. Here are sixteen questions that still work and why each one does and what to do with your face after you've asked it.
 - [He only wanted to know what time it was](general-reflections/he-only-wanted-to-know-what-time-it-was.md): A stranger spoke to her and before he'd finished the sentence she'd gone through four ways to get away. A long look at how scared everybody is of each other and at who's right to be and at who's been selling it.
 - [If it got drawn again every New Year's](general-reflections/if-it-got-drawn-again-every-new-years.md): Suppose that everybody's place in the world got thrown back into a hat on December thirty-first and you woke up in somebody else's. A long look at what'd be different by the second November.
