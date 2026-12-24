@@ -44,8 +44,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (947 pages):
+### Added 24 December 2026 (949 pages):
 
+- [It was worth more with nobody in it](general-reflections/it-was-worth-more-with-nobody-in-it.md): There are buildings that are heated and guarded and lit and kept empty on purpose because somebody makes more money that way. A long look at how a room can be worth more with nobody in it than it is with somebody.
+- [What kind of feet are those?](general-reflections/what-kind-of-feet.md): If you've been woken up by a flashlight enough times then you can tell a good deal from how somebody walks. A long look at footsteps in the dark and at what it'd take for a person to stay asleep.
 - [All Quiet at Cedar Ridge](novels/all-quiet-at-cedar-ridge/README.md): a full-length novel written as the night log of a guard in an empty shopping mall who starts to write down what's so.
 - [You only ever see a slice of anybody](general-reflections/you-only-ever-see-a-slice.md): A flat creature on a sheet of paper watches a ball go through and thinks that it's a dot that got bigger and then went away. A long look at how much of anybody you've ever really seen.
 - [Have you tried going for a walk?](general-reflections/have-you-tried-going-for-a-walk.md): Somebody's heart is broken and somebody else tells him to get some exercise. A long look at good advice that's an answer to a different question and at who it's really for.

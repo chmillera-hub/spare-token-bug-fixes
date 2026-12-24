@@ -11,6 +11,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and eighty-ninth batch on a warm wall and some footsteps:
+
+- **What he'd been guarding was the nobody:** how a room can be worth more with no one in it.
+- **He needs to know whose side the feet are on:** the same man could go down the same stairs at the same hour and be the best thing or the worst thing that happened all week.
+
 ## The two hundred and eighty-eighth batch on a slice and a sandwich that got put down:
 
 - **They'd seen all of the slice that there was:** what went wrong is only that they said *he's flat* when it was the room that was.
