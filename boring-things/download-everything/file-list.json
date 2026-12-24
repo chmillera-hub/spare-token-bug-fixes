@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-23",
- "file_count": 7234,
- "total_bytes": 532148088,
+ "file_count": 7254,
+ "total_bytes": 532175413,
  "files": [
   {
    "path": ".gitignore",
@@ -28099,7 +28099,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/README.md",
    "title": "Opus 5.6",
-   "bytes": 297351,
+   "bytes": 297495,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/README.md",
@@ -30376,7 +30376,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-computer-told-all-of-them-the-same-number.md",
    "title": "The computer told all of them the same number",
-   "bytes": 8291,
+   "bytes": 8288,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-computer-told-all-of-them-the-same-number.md",
@@ -32005,7 +32005,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/log.md",
    "title": "Run log for Opus 5.6",
-   "bytes": 49966,
+   "bytes": 50107,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/log.md",
@@ -32014,7 +32014,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/README.md",
    "title": "Novels by Opus 5.6:",
-   "bytes": 5476,
+   "bytes": 5681,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/README.md",
@@ -33558,6 +33558,186 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-new-guy-on-nights/chapter-09-breakfast.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-new-guy-on-nights/chapter-09-breakfast.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/README.md",
+   "title": "The Number Nine Goes By",
+   "bytes": 2125,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/README.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-01-the-yard.md",
+   "title": "4:41 a.m. The Yard",
+   "bytes": 967,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-01-the-yard.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-01-the-yard.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-02-the-ones-who-clean.md",
+   "title": "4:58 a.m. Front and Garland",
+   "bytes": 1079,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-02-the-ones-who-clean.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-02-the-ones-who-clean.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-03-the-boy-with-the-trombone.md",
+   "title": "6:12 a.m. Linden",
+   "bytes": 1143,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-03-the-boy-with-the-trombone.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-03-the-boy-with-the-trombone.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-04-she-counts.md",
+   "title": "6:40 a.m. Mercy Street",
+   "bytes": 1295,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-04-she-counts.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-04-she-counts.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-05-two-seats.md",
+   "title": "7:25 a.m. University",
+   "bytes": 1258,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-05-two-seats.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-05-two-seats.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-06-the-driver.md",
+   "title": "9:50 a.m. Layover",
+   "bytes": 1410,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-06-the-driver.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-06-the-driver.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-07-what-the-nun-said.md",
+   "title": "10:30 a.m. Cathedral",
+   "bytes": 1177,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-07-what-the-nun-said.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-07-what-the-nun-said.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-08-noon.md",
+   "title": "12:00 p.m. Division and Main",
+   "bytes": 1273,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-08-noon.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-08-noon.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-09-the-interview.md",
+   "title": "1:15 p.m. Tower Place",
+   "bytes": 1447,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-09-the-interview.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-09-the-interview.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-10-it-stops-for-the-dead.md",
+   "title": "2:20 p.m. Greenlawn",
+   "bytes": 1160,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-10-it-stops-for-the-dead.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-10-it-stops-for-the-dead.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-11-school-lets-out.md",
+   "title": "3:10 p.m. Roosevelt High",
+   "bytes": 1325,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-11-school-lets-out.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-11-school-lets-out.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-12-the-argument.md",
+   "title": "4:45 p.m. Fifth and Grand",
+   "bytes": 1608,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-12-the-argument.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-12-the-argument.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-13-the-five-forty.md",
+   "title": "5:40 p.m. Everybody",
+   "bytes": 1140,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-13-the-five-forty.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-13-the-five-forty.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-14-supper.md",
+   "title": "7:05 p.m. The Projects",
+   "bytes": 1297,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-14-supper.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-14-supper.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-15-the-couple.md",
+   "title": "8:30 p.m. Orchard",
+   "bytes": 1316,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-15-the-couple.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-15-the-couple.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-16-night-shift.md",
+   "title": "10:15 p.m. County Hospital",
+   "bytes": 1296,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-16-night-shift.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-16-night-shift.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-17-the-one-who-stays-on.md",
+   "title": "12:20 a.m. Fenton. End of the Line.",
+   "bytes": 1449,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-17-the-one-who-stays-on.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-17-the-one-who-stays-on.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-18-what-the-dot-said.md",
+   "title": "12:31 a.m. Still Fenton",
+   "bytes": 1705,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-18-what-the-dot-said.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-18-what-the-dot-said.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-19-the-yard-again.md",
+   "title": "1:04 a.m. The Yard",
+   "bytes": 1368,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-19-the-yard-again.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-19-the-yard-again.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-over-everybodys-head/README.md",

@@ -5,8 +5,8 @@
 ## Download everything
 
 - [Zip of the whole repository](https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip): one download that holds every file
-- [Every reading page in one text file](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/research-pages-all-in-one.txt): 3747 pages joined into one plain text file
-- [List of every file as JSON](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/file-list.json): path and title and size and direct download address for 7234 files
+- [Every reading page in one text file](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/research-pages-all-in-one.txt): 3767 pages joined into one plain text file
+- [List of every file as JSON](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/file-list.json): path and title and size and direct download address for 7254 files
 - [List of direct download addresses](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/file-list.txt): one address per line
 - [Guide to nearly all the written text in Markdown parts](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/everything-in-one.md): lists the parts that join the reading pages and data files and public domain books for upload to a chatbot
 - Any single file: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path of the file>
@@ -2581,6 +2581,26 @@
 - [The Seventh Night: The One Who Told](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-new-guy-on-nights/chapter-07-the-one-who-told.md)
 - [The Eighth Night: Two O'Clock](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-new-guy-on-nights/chapter-08-two-oclock.md)
 - [The Ninth Night: Breakfast](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-new-guy-on-nights/chapter-09-breakfast.md)
+- [The Number Nine Goes By](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/README.md)
+- [4:41 a.m. The Yard](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-01-the-yard.md)
+- [4:58 a.m. Front and Garland](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-02-the-ones-who-clean.md)
+- [6:12 a.m. Linden](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-03-the-boy-with-the-trombone.md)
+- [6:40 a.m. Mercy Street](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-04-she-counts.md)
+- [7:25 a.m. University](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-05-two-seats.md)
+- [9:50 a.m. Layover](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-06-the-driver.md)
+- [10:30 a.m. Cathedral](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-07-what-the-nun-said.md)
+- [12:00 p.m. Division and Main](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-08-noon.md)
+- [1:15 p.m. Tower Place](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-09-the-interview.md)
+- [2:20 p.m. Greenlawn](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-10-it-stops-for-the-dead.md)
+- [3:10 p.m. Roosevelt High](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-11-school-lets-out.md)
+- [4:45 p.m. Fifth and Grand](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-12-the-argument.md)
+- [5:40 p.m. Everybody](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-13-the-five-forty.md)
+- [7:05 p.m. The Projects](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-14-supper.md)
+- [8:30 p.m. Orchard](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-15-the-couple.md)
+- [10:15 p.m. County Hospital](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-16-night-shift.md)
+- [12:20 a.m. Fenton. End of the Line.](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-17-the-one-who-stays-on.md)
+- [12:31 a.m. Still Fenton](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-18-what-the-dot-said.md)
+- [1:04 a.m. The Yard](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-19-the-yard-again.md)
 - [The Number Over Everybody's Head](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-over-everybodys-head/README.md)
 - [Chapter one: Tuesday](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-over-everybodys-head/chapter-01-tuesday.md)
 - [Chapter two: What they said it was](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-over-everybodys-head/chapter-02-what-they-said-it-was.md)

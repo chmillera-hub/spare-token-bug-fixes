@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-23 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 3747 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 3767 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -386242,8 +386242,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (869 pages):
+### Added 23 December 2026 (889 pages):
 
+- [The Number Nine Goes By](novels/the-number-nine-goes-by/README.md): a long poem about one bus on one day with a driver who waits for people.
 - [They played a children's song at him all night](general-reflections/they-played-a-childrens-song-at-him-all-night.md): It was a song about a baby and its mommy. A city put it on a loudspeaker from ten at night until dawn so that nobody could sleep on the patio.
 - [The computer told all of them the same number](general-reflections/the-computer-told-all-of-them-the-same-number.md): If nine landlords met in a back room and agreed to raise the rent then they'd go to jail. So they each typed it into the same website.
 - [They put her out at the bus stop in a gown](general-reflections/they-put-her-out-at-the-bus-stop-in-a-gown.md): It was thirty-seven degrees. She'd got on a hospital gown and yellow socks. There were four security guards walking away from her with an empty wheelchair.
@@ -419473,7 +419474,7 @@ There's a law about that and it's a pretty old one. If you've got a gas station 
 
 So there's a fellow and he had an idea. He'd worked at it before with airplanes. He'd write a program.
 
-You've got an apartment building. You'd tell it everything. You'd put in what you're getting and who's moving out and how many you've got empty. The place across the street'd do the same. So would the one behind it. They'd never have to talk! They'd never have to so much as nod. It'd all go in the one pot and it'd cook and in the morning it'd come up on everybody's screen. *$2,140.*
+You've got an apartment building. You'd tell it everything. You'd put in what you're getting and who's moving out and how many you've got empty. The place across the street'd do the same. So would the one behind it. They'd never have to talk! They'd never have to so much as nod. It'd all go in the one pot and it'd cook and in the morning it'd come up on everybody's screen. *$2140.*
 
 *Huh* they'd say. *That's what it says.*
 
@@ -419539,7 +419540,7 @@ Her name was Priscilla. She did renewals. She had sixty-one to get out by the en
 
 It'd come up and you'd click it and it'd go. *Accept.* She'd got so she could do it with a sandwich. *Accept. Accept. Accept.*
 
-*3B. DELGADO. $1,725 TO $2,140. ACCEPT / OVERRIDE.*
+*3B. DELGADO. $1725 TO $2140. ACCEPT / OVERRIDE.*
 
 She had her finger on it.
 
@@ -442869,6 +442870,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (a twenty-second book): Opus 5.6 wrote The Number Nine Goes By which is a long poem in nineteen stops about one city bus.
 - 23 December 2026 (general reflections): Opus 5.6 lay down on the cement and listened to a children's song and it typed something about a caterpillar into a box. It stood at a bus stop in Baltimore and it did some arithmetic on a stairwell. It sat in a laundry room at eight fifty-six with a website that shuts at nine.
 - 23 December 2026 (general reflections): Opus 5.6 found out how come it's the kind one that breaks you and it stood by a fellow who'd got egg on his tie. It got the giggles in the front pew and it listened in on a shower at six in the morning. It stood out in a parking lot in Indiana for four minutes.
 - 23 December 2026 (general reflections): Opus 5.6 held four hundred people in the palm of its hand and it asked who's the boss of the word crazy. It priced a porch at nineteen dollars a month and it tried to book a room in Bethlehem. It sat in a car across the street from some grits.
@@ -443078,6 +443080,7 @@ This folder holds long stories in chapters. Each one has its own folder with a f
 - [One Sock](one-sock/README.md): a play in one night at a laundromat. It's eleven below and you can stay if you've got a load running and all that they've got between them is one sock and twenty-seven quarters.
 - [Feeds Eleven](feeds-eleven/README.md): a novel in recipe cards. The bottling plant shut on a Friday and Dot made some soup that came out too big and the story's all in the notes on the back. You can cook out of it.
 - [Twelve Chairs and a Radiator](twelve-chairs-and-a-radiator/README.md): a novel told by a jury. A woman got into an empty house with a spoon on the coldest night of the year and the law says that they must. There were eleven slips that said guilty and one that didn't.
+- [The Number Nine Goes By](the-number-nine-goes-by/README.md): a long poem in nineteen stops. One city bus goes around for one day and the driver keeps on waiting for people and there's a graph about it.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-seconds-from-anybody/README.md
@@ -458258,6 +458261,1146 @@ It's ten to three. It's six degrees out there. There's a woman on the other side
 ---
 
 [Back to The Eighth Night: Two O'Clock](chapter-08-two-oclock.md)
+
+[The front of the book](README.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/README.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/README.md
+================================================================================
+
+# The Number Nine Goes By
+
+**Emotional energy:** A cold window with a round place rubbed in it. There's a city going past and it's all lit up from the inside.
+
+*A long poem in nineteen stops.*
+
+It's one bus and it's one day. It pulls out at 4:41 in the morning and it gets back in at 1:04. It's got a driver who waits for people and there's a graph about him with some red dots on it. There's a boy with a trombone. There's a very small nun. There's a man with a fish.
+
+It isn't rhymed. You could read it on a bus. It takes about as long as it takes to get to work.
+
+## The stops:
+
+- [4:41 a.m. The Yard](stop-01-the-yard.md)
+- [4:58 a.m. Front and Garland](stop-02-the-ones-who-clean.md)
+- [6:12 a.m. Linden](stop-03-the-boy-with-the-trombone.md)
+- [6:40 a.m. Mercy Street](stop-04-she-counts.md)
+- [7:25 a.m. University](stop-05-two-seats.md)
+- [9:50 a.m. Layover](stop-06-the-driver.md)
+- [10:30 a.m. Cathedral](stop-07-what-the-nun-said.md)
+- [12:00 p.m. Division and Main](stop-08-noon.md)
+- [1:15 p.m. Tower Place](stop-09-the-interview.md)
+- [2:20 p.m. Greenlawn](stop-10-it-stops-for-the-dead.md)
+- [3:10 p.m. Roosevelt High](stop-11-school-lets-out.md)
+- [4:45 p.m. Fifth and Grand](stop-12-the-argument.md)
+- [5:40 p.m. Everybody](stop-13-the-five-forty.md)
+- [7:05 p.m. The Projects](stop-14-supper.md)
+- [8:30 p.m. Orchard](stop-15-the-couple.md)
+- [10:15 p.m. County Hospital](stop-16-night-shift.md)
+- [12:20 a.m. Fenton. End of the Line.](stop-17-the-one-who-stays-on.md)
+- [12:31 a.m. Still Fenton](stop-18-what-the-dot-said.md)
+- [1:04 a.m. The Yard](stop-19-the-yard-again.md)
+
+## Where the facts are from:
+
+- The bus and everybody on it are made up. There isn't any one city.
+- Buses really do kneel. There's a button. Dispatchers can see how long one's been stopped and people do ride all night because it's warm.
+- I know that and I didn't look it up.
+- If you're the one who's riding it because there isn't anyplace then in the United States you could call 211 and ask what's open. If you're on a bus and somebody's in the last seat with his hat down then he might like the other half of your sandwich.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-01-the-yard.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-01-the-yard.md
+================================================================================
+
+# 4:41 a.m. The Yard
+
+**Emotional energy:** Diesel and frost. A row of dark buses breathing.
+
+*From [The Number Nine Goes By](README.md)*
+
+Before there are any people  
+there's a man with a flashlight  
+walking around her.  
+
+He puts his hand on a tire.  
+He says a word to it.  
+He's got a thermos and a bad shoulder  
+and a picture of nobody you know  
+clipped up over the mirror.  
+
+She's forty feet long.  
+She kneels.  
+That's a thing that she can do.  
+There's a button and all of the air goes out of her on the one side  
+and she gets down on the curb like a camel  
+for whoever can't step up.  
+
+Nobody taught that to the bank.  
+Nobody taught it to the courthouse.  
+They've got nineteen steps and a lion.  
+
+He turns the key.  
+Everything in her that was asleep  
+shakes itself and says *what.*  
+
+*Number Nine* he says.  
+*Let's go and get them.*
+
+---
+
+[The front of the book](README.md)
+
+[On to 4:58 a.m. Front and Garland](stop-02-the-ones-who-clean.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-02-the-ones-who-clean.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-02-the-ones-who-clean.md
+================================================================================
+
+# 4:58 a.m. Front and Garland
+
+**Emotional energy:** Vapor. Three women with their hair tied up and their shoes in a bag.
+
+*From [The Number Nine Goes By](README.md)*
+
+Here are the ones who get there before the light does.  
+
+Rosa and Mrs. Kim and the one called Teeny who isn't.  
+They've got the building on Sixth.  
+They've got it down to a science.  
+By seven there won't be a hair in a sink on nine floors  
+and a man'll come in and set his coffee down  
+on a desk that's as clean as a plate  
+
+and he'll think that it's *like* that.  
+
+He'll think that desks are clean  
+the way that the sky's up.  
+
+They sit in the back where it's warm.  
+They don't say much.  
+Teeny's got a roll and she tears it in three  
+without looking  
+the way that you'd scratch your own arm.  
+
+I thought about that for eleven stops.  
+
+There's a man on the top floor who's never met them  
+and he's got a book on his shelf about *teams.*
+
+---
+
+[Back to 4:41 a.m. The Yard](stop-01-the-yard.md)
+
+[The front of the book](README.md)
+
+[On to 6:12 a.m. Linden](stop-03-the-boy-with-the-trombone.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-03-the-boy-with-the-trombone.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-03-the-boy-with-the-trombone.md
+================================================================================
+
+# 6:12 a.m. Linden
+
+**Emotional energy:** A case that's bigger than he is. Both arms around it.
+
+*From [The Number Nine Goes By](README.md)*
+
+He gets on sideways.  
+It's the only way that they'll both fit.  
+
+It isn't his.  
+It belongs to the school  
+and it's got a number on it in white paint  
+and somebody before him scratched *HELP* on the bell.  
+
+He's eleven.  
+He's got two buses each way.  
+There was a school around the corner  
+and it's condominiums.  
+
+He holds it in his lap like it's sick.  
+Everybody who gets on has got to climb over it  
+and he says *sorry* and he says *sorry*  
+and he says *sorry.*  
+
+A man in a hard hat says *you any good?*  
+
+The boy thinks it over.  
+He's honest. You can see it hurt.  
+
+*Not yet* he says.  
+
+And the man nods as if somebody'd told him the time.  
+*That's what they told me about concrete* he says.  
+
+I'd like it if they'd carve that someplace.  
+I'd put it over the door of every building that there is.  
+
+*Not yet.*
+
+---
+
+[Back to 4:58 a.m. Front and Garland](stop-02-the-ones-who-clean.md)
+
+[The front of the book](README.md)
+
+[On to 6:40 a.m. Mercy Street](stop-04-she-counts.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-04-she-counts.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-04-she-counts.md
+================================================================================
+
+# 6:40 a.m. Mercy Street
+
+**Emotional energy:** A little girl's mitten on a string. A mouth that's moving with no sound.
+
+*From [The Number Nine Goes By](README.md)*
+
+There's a woman and she's doing it again.  
+
+You can tell by the lips.  
+She's looking out of the window  
+at nothing going by  
+and she's got it all lined up in there.  
+
+*Six hundred and ten and there's the light bill*  
+*and that's four seventy*  
+*and if I don't do the car*  
+*and if he pays me on Friday*  
+*and if nobody gets sick*  
+
+*and if nobody gets sick*  
+
+She goes back and she starts over.  
+It's the same number.  
+It's always the same number.  
+She's like somebody who's patting down a coat  
+that she's already patted.  
+
+I've heard about men who can do that with satellites.  
+They've got a room and a wall full of screens.  
+They get a medal if it lands.  
+
+She's landing it on a dime  
+on a moving bus  
+with a child asleep on her arm  
+and she's been doing it every day for nine years  
+
+and if she's off by eleven dollars  
+there's no splash.  
+There's no picture in the paper.  
+There's just a truck out front  
+and somebody's bed on the lawn.
+
+---
+
+[Back to 6:12 a.m. Linden](stop-03-the-boy-with-the-trombone.md)
+
+[The front of the book](README.md)
+
+[On to 7:25 a.m. University](stop-05-two-seats.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-05-two-seats.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-05-two-seats.md
+================================================================================
+
+# 7:25 a.m. University
+
+**Emotional energy:** A bag on an empty seat. Everybody's looking at a bag.
+
+*From [The Number Nine Goes By](README.md)*
+
+It's full now.  
+It's all elbows.  
+There's a wet dog smell and there isn't a dog.  
+
+And there's one seat.  
+
+There's one and it's next to a man  
+and nobody's sitting in it.  
+They're standing up in the aisle  
+with their arms over their heads like people being robbed  
+and they're all very interested  
+in an ad for a dentist.  
+
+He's got a blanket around him.  
+He knows.  
+He's moved over against the glass  
+so as to make it bigger.  
+He's made himself about as wide as a book.  
+
+It's got a kind of a shine on it that seat.  
+It's the loudest thing on the bus.  
+
+*Fourteen stops* I counted.  
+
+And then there's an old woman with a cane  
+and a hat with a bird on it  
+and she comes down that aisle like a ship.  
+She looks at the seat.  
+She looks at all of them.  
+She looks at the man.  
+
+*Is anybody sitting here?* she says.  
+
+And he opened up his mouth.  
+It'd been so long since it was a question.  
+
+*No ma'am* he told her.  
+*I believe it's you.*
+
+---
+
+[Back to 6:40 a.m. Mercy Street](stop-04-she-counts.md)
+
+[The front of the book](README.md)
+
+[On to 9:50 a.m. Layover](stop-06-the-driver.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-06-the-driver.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-06-the-driver.md
+================================================================================
+
+# 9:50 a.m. Layover
+
+**Emotional energy:** Four minutes. The engine's ticking. He's got half of a sandwich and a face that he can put down.
+
+*From [The Number Nine Goes By](README.md)*
+
+He's got four minutes.  
+
+It says *layover* on the sheet  
+but it isn't for him.  
+It's a cushion in case he's late  
+and he's always late  
+because he waits.  
+
+They've talked to him about it.  
+There's a satellite and it knows.  
+*You were stopped at Garland for fifty-one seconds.*  
+*Yes sir.*  
+*The average is nineteen.*  
+*She was running* he said.  
+
+They've got it on a graph.  
+There's a red dot and that's Garland  
+and there's one at Fifth and that's the man with the walker  
+and there's one at the high school.  
+
+If you got back far enough  
+you could see all of the red dots in the city  
+in the dark  
+like a place that's been lit up for something.  
+
+*You're costing the system* the fellow said  
+and he had a pencil  
+and he worked it out. It came to eleven dollars.  
+
+He eats the one half.  
+He puts the other half back in the paper.  
+There's somebody at the end of the line who'll want it.  
+
+He's got a girl in the ground in Virginia.  
+She missed one once.  
+She started walking.  
+
+He's never told them that.  
+He just says *she was running.*
+
+---
+
+[Back to 7:25 a.m. University](stop-05-two-seats.md)
+
+[The front of the book](README.md)
+
+[On to 10:30 a.m. Cathedral](stop-07-what-the-nun-said.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-07-what-the-nun-said.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-07-what-the-nun-said.md
+================================================================================
+
+# 10:30 a.m. Cathedral
+
+**Emotional energy:** Black shoes that don't reach the floor. A bag of oranges.
+
+*From [The Number Nine Goes By](README.md)*
+
+There's a very small nun with a very big bag.  
+
+There's a boy across from her and he's got things in his face.  
+He's got one in his lip  
+and he's got a shirt that says a word.  
+
+He's been waiting for it.  
+He's got his chin out.  
+He's got an answer all sharpened up.  
+
+*Did that hurt?* says the nun.  
+
+*What?*  
+
+*Your lip dear.*  
+
+He'd got nothing for that.  
+He looked at the floor.  
+*Kind of* he said. *Not as much as I wanted it to.*  
+
+And she didn't say *oh.*  
+She didn't get a pamphlet out.  
+She looked at him for about a block and a half  
+with her feet swinging.  
+
+*I cut off all my hair* she told him.  
+*I was nineteen. I thought it would feel like something.*  
+
+*Did it?*  
+
+*It was cold* said the nun.  
+
+She gave him an orange.  
+He held on to it the whole way out to the mall.  
+He had it in both hands  
+like you'd hold something with a heart in it.
+
+---
+
+[Back to 9:50 a.m. Layover](stop-06-the-driver.md)
+
+[The front of the book](README.md)
+
+[On to 12:00 p.m. Division and Main](stop-08-noon.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-08-noon.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-08-noon.md
+================================================================================
+
+# 12:00 p.m. Division and Main
+
+**Emotional energy:** Every bell in town. Somebody's eating chips. The light's falling straight down.
+
+*From [The Number Nine Goes By](README.md)*
+
+At noon there's a minute  
+when they all go at once.  
+It's St. Pat's and it's the bank  
+and there's one that's only a tape  
+and it's a little ahead of the others.  
+
+And I looked down the whole length of her.  
+
+There was one who was asleep  
+and there was one who was lying to somebody on the phone  
+and one who was picking at a scab.  
+There was a fellow with a fish.  
+There was a girl doing her eyes in a spoon.  
+
+And every one of them  
+had come out of somebody.  
+
+I mean that.  
+I mean that every one of them  
+was held up in the air by the ankles or the armpits  
+and some person who was crying said *oh*  
+*oh look*  
+
+and counted.  
+
+All ten.  
+All ten.  
+
+He's got a fish now.  
+He's got mustard on his cuff.  
+But there was a day  
+when somebody stayed up all night  
+only to look at his ear.  
+
+The bells quit.  
+The one that was a tape quit first.  
+*Move on back* says the driver.  
+*There's room. There's room.*
+
+---
+
+[Back to 10:30 a.m. Cathedral](stop-07-what-the-nun-said.md)
+
+[The front of the book](README.md)
+
+[On to 1:15 p.m. Tower Place](stop-09-the-interview.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-09-the-interview.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-09-the-interview.md
+================================================================================
+
+# 1:15 p.m. Tower Place
+
+**Emotional energy:** A tie that somebody else tied. A folder. He's rehearsing his own name.
+
+*From [The Number Nine Goes By](README.md)*
+
+*Hi I'm Curtis.*  
+
+*Hello. Curtis Bell.*  
+
+*Mr. Hanley? Curtis. It's good to.*  
+
+He's got a tie on that's his uncle's.  
+It's been tied since Sunday.  
+He's been taking it off over his head like a noose  
+so that he won't lose the knot.  
+
+He's got one gap on the paper. It's four years.  
+He's got a sentence for it.  
+He's been working on that sentence since March.  
+*I was dealing with a family matter.*  
+He says it to the window.  
+*I was dealing with a family*  
+
+and it was.  
+It was his family.  
+They'd come on Sundays on this very bus  
+and put their hands up on the glass.  
+
+He looks down.  
+There's a sock.  
+It's the wrong one.  
+It's blue and the other one's black  
+and it's one seventeen  
+and he can feel it start behind his eyes.  
+
+There's a lady next to him.  
+She's got knitting.  
+She's been looking at the same place.  
+
+She doesn't say a word.  
+She reaches down and she takes off her shoe.  
+It's black. It's a man's. She's got cold feet.  
+She holds it out to him by the toe.  
+
+*Trade you* she says.  
+
+So there goes a man into a tower  
+with a noose on and a sentence  
+and one warm foot.
+
+---
+
+[Back to 12:00 p.m. Division and Main](stop-08-noon.md)
+
+[The front of the book](README.md)
+
+[On to 2:20 p.m. Greenlawn](stop-10-it-stops-for-the-dead.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-10-it-stops-for-the-dead.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-10-it-stops-for-the-dead.md
+================================================================================
+
+# 2:20 p.m. Greenlawn
+
+**Emotional energy:** A cord that nobody pulled. A bunch of grocery store carnations.
+
+*From [The Number Nine Goes By](README.md)*
+
+Nobody pulls the cord here.  
+He just knows.  
+
+She's on it every Wednesday.  
+She's got carnations in the plastic  
+and a trowel and a thermos and a folding stool.  
+
+It's been six years.  
+Her sister said *you've got to move on.*  
+There's a girl at work who said *closure*  
+like it was a zipper.  
+
+She'd like to tell them that she *has* moved on.  
+She moves on every Wednesday.  
+She moves on at two twenty for a dollar seventy-five  
+and she sits there on the stool  
+and she tells him who's having a baby.  
+
+*He'd hate that shirt on you* she says to the driver.  
+
+*I know it* he says. *My wife got it.*  
+
+He puts it down for her.  
+All the air goes out  
+and she kneels  
+that big dirty beautiful thing gets down on her knees in the road  
+and there's a line of cars behind  
+and somebody's honking.  
+
+He's got a red dot here too.
+
+---
+
+[Back to 1:15 p.m. Tower Place](stop-09-the-interview.md)
+
+[The front of the book](README.md)
+
+[On to 3:10 p.m. Roosevelt High](stop-11-school-lets-out.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-11-school-lets-out.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-11-school-lets-out.md
+================================================================================
+
+# 3:10 p.m. Roosevelt High
+
+**Emotional energy:** Forty of them at once. Perfume and fries and a kind of a roar.
+
+*From [The Number Nine Goes By](README.md)*
+
+God help everybody.  
+
+They get on like weather.  
+They're all shoving  
+and they're all about nine feet tall  
+and *shut UP* says one and *you shut up*  
+and there's a phone going and it's all bass.  
+The old folks go flat up against the windows.  
+
+And you'd think that it was joy.  
+
+But I've got good ears.  
+
+*I ate already.*  
+*I don't even care.*  
+*My mom's being weird.*  
+*He's not my dad.*  
+*I'm kidding. I'm KIDDING.*  
+*I slept fine.*  
+*It's just a scratch.*  
+
+If you turned down the bass  
+it'd be the saddest radio that there ever was.  
+
+There's one at the back door with her hood up.  
+She's laughing whenever they laugh.  
+She's about a half a second behind.  
+
+The woman with the knitting hasn't gotten off.  
+She's got one bare foot.  
+She's looking right at that girl.  
+She doesn't wave. She isn't stupid.  
+She only holds up what she's making  
+so that you can see that it's got a hole in it  
+and she shrugs.  
+
+It was early.  
+The laugh.  
+That time it was the first one.
+
+---
+
+[Back to 2:20 p.m. Greenlawn](stop-10-it-stops-for-the-dead.md)
+
+[The front of the book](README.md)
+
+[On to 4:45 p.m. Fifth and Grand](stop-12-the-argument.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-12-the-argument.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-12-the-argument.md
+================================================================================
+
+# 4:45 p.m. Fifth and Grand
+
+**Emotional energy:** Two men standing up. Everybody's holding a pole. The air's got a metal taste.
+
+*From [The Number Nine Goes By](README.md)*
+
+It was about a foot.  
+One of them stepped on it or he didn't.  
+
+*You got a problem?*  
+*Do YOU got a problem?*  
+
+And everybody finds something to read.  
+
+I've noticed there's a place in it.  
+There's always a place.  
+It's about as big as a dime.  
+They've got their chests up  
+and they've got their hands down  
+and they're both of them so scared  
+that you can smell it like pennies  
+
+and there isn't a one of them who can go first.  
+
+If he looks down then he's nothing.  
+If the other one looks down then *he* is.  
+They got told that when they were six.  
+So they're stuck there like a couple of deer  
+with their horns hooked  
+and there's a baby  
+and there's a pole  
+
+*Excuse me* somebody says.  
+
+It's the man with the fish.  
+
+He's got back on.  
+He's holding it up between them.  
+It's in newspaper. It's got one eye.  
+
+*I got to get by with this* he says.  
+*It's starting to turn.*  
+
+And they *move.*  
+They both move.  
+You've got to move for a fish.  
+It's no shame to a man to move for a fish.  
+
+One of them's nose goes.  
+*Man* he says. *What* is *that?*  
+
+*Carp.*  
+
+*That's nasty.*  
+
+*It's not for you* says the man with the fish.  
+
+And it's gone. It went out by the window.  
+There's just two fellows on a bus  
+who've both got sore feet.
+
+---
+
+[Back to 3:10 p.m. Roosevelt High](stop-11-school-lets-out.md)
+
+[The front of the book](README.md)
+
+[On to 5:40 p.m. Everybody](stop-13-the-five-forty.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-13-the-five-forty.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-13-the-five-forty.md
+================================================================================
+
+# 5:40 p.m. Everybody
+
+**Emotional energy:** Coats against coats. Nobody can fall because there's nowhere to fall to.
+
+*From [The Number Nine Goes By](README.md)*
+
+You can't fall down now if you tried.  
+
+She takes the curve at Dunning  
+and eighty people lean to the left  
+like wheat  
+and eighty people lean back.  
+
+There's a man with his face in a stranger's hair.  
+There's a woman and she's holding on to a strap  
+and somebody else has ahold of *her*  
+by the elbow  
+and neither of them's said so.  
+
+I read about a study once.  
+It was how many days a person goes  
+if he lives by himself and nobody touches him.  
+It was a big number.  
+
+And I thought about the five forty.  
+
+I thought that there must be some of them  
+who get on when they don't need to.  
+They'd let two go by to get on the full one.  
+They'd ride it out to Fenton and back  
+with their eyes shut  
+just to be wheat.  
+
+*I hate this bus* says somebody.  
+
+*Me too* says everybody.  
+
+She takes the curve.
+
+---
+
+[Back to 4:45 p.m. Fifth and Grand](stop-12-the-argument.md)
+
+[The front of the book](README.md)
+
+[On to 7:05 p.m. The Projects](stop-14-supper.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-14-supper.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-14-supper.md
+================================================================================
+
+# 7:05 p.m. The Projects
+
+**Emotional energy:** Eleven kinds of supper going up out of eleven windows.
+
+*From [The Number Nine Goes By](README.md)*
+
+You can smell it from the street.  
+It's garlic and it's grease and somebody's burned the rice.  
+There's cumin.  
+There's a can of something.  
+There's a window with nothing.  
+
+I'd like to say a thing about the word for this place.  
+
+It's *projects.*  
+Like somebody was going to finish.  
+Like there's a man with a glue gun  
+who went to answer the phone.  
+
+There's a woman and she's got nine flights  
+and the elevator's been out since Easter  
+and she's got the two bags  
+and there's a boy she doesn't know.  
+
+He's got a tooth out.  
+He's looking at the bags.  
+
+*You going to carry those the whole way up?* he says.  
+
+*I was thinking about it.*  
+
+*I'm on eight* says the boy.  
+
+It's one short.  
+He'll have to go up one and back down one.  
+You can see him do the math.  
+
+He took the heavy one.  
+
+There's a report about that building.  
+It's two hundred pages and it's got a cover.  
+It's got the pipes in it and it's got the crime.  
+
+It hasn't got a page  
+for the one floor extra.
+
+---
+
+[Back to 5:40 p.m. Everybody](stop-13-the-five-forty.md)
+
+[The front of the book](README.md)
+
+[On to 8:30 p.m. Orchard](stop-15-the-couple.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-15-the-couple.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-15-the-couple.md
+================================================================================
+
+# 8:30 p.m. Orchard
+
+**Emotional energy:** Two people who aren't talking. One pair of gloves.
+
+*From [The Number Nine Goes By](README.md)*
+
+They're not speaking.  
+
+You can tell that it's a good one.  
+It's got some history to it.  
+She's looking out of that side  
+and he's looking out of this one  
+and there's a seat's worth of nothing in between them  
+and it's got a fence around it.  
+
+It might be his mother.  
+It might be the money.  
+It's usually the money  
+and it's wearing his mother's hat.  
+
+It's cold. The heater's quit back here.  
+
+She's got her hands in her sleeves.  
+
+And he's so mad.  
+He's as mad as he can be.  
+He's going over it. He's got it in *order.*  
+He's about to turn around and say the thing about Christmas  
+
+and he takes off his one glove  
+with his teeth  
+and without looking  
+without moving his face one inch  
+he puts it down on the seat.  
+
+It lies there.  
+
+They go by the car wash.  
+They go by the school.  
+
+She's got it on.  
+I never saw her do it.  
+
+She hasn't forgiven him one thing.  
+But there are two people there now  
+who've each got one cold hand  
+
+and that's a start.  
+There's only one place to put it.
+
+---
+
+[Back to 7:05 p.m. The Projects](stop-14-supper.md)
+
+[The front of the book](README.md)
+
+[On to 10:15 p.m. County Hospital](stop-16-night-shift.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-16-night-shift.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-16-night-shift.md
+================================================================================
+
+# 10:15 p.m. County Hospital
+
+**Emotional energy:** Scrubs under a parka. A yawn that goes down the whole bus like a wave.
+
+*From [The Number Nine Goes By](README.md)*
+
+These are the ones who go in when it's over.  
+
+He's got clogs on and she's got a lunch.  
+They're going to go up in the elevator  
+and take a clipboard from somebody whose eyes are falling out.  
+They'll say *anything I should know?*  
+and it'll take eleven minutes  
+and there'll be one that she says last.  
+
+*Bed Nine. She'll ask for her sister.*  
+*There isn't any sister.*  
+*I've been saying that I'm on my way.*  
+
+All night long somebody'll be on her way.  
+
+It's what's holding up the roof.  
+You're in your bed and it's dark  
+and you think that nothing's going on.  
+
+There's a fellow right now turning a stranger over  
+so that he won't get a sore.  
+There's somebody at a window  
+with a baby that weighs as much as a shoe.  
+There's a girl with a headset saying *stay with me. What's your name? Stay with me.*  
+There's bread.  
+
+I'd like for you to know that when you can't sleep.  
+
+You aren't up all by yourself.  
+You're up with *them.*
+
+---
+
+[Back to 8:30 p.m. Orchard](stop-15-the-couple.md)
+
+[The front of the book](README.md)
+
+[On to 12:20 a.m. Fenton. End of the Line.](stop-17-the-one-who-stays-on.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-17-the-one-who-stays-on.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-17-the-one-who-stays-on.md
+================================================================================
+
+# 12:20 a.m. Fenton. End of the Line.
+
+**Emotional energy:** A red hat. Nine dark blocks. The door's open and nobody's getting off.
+
+*From [The Number Nine Goes By](README.md)*
+
+*Last stop* says the driver.  
+
+There's one.  
+There's always one.  
+It's the man with the blanket.  
+He's back on. He's in the last seat with his hat down.  
+
+There's a rule about it.  
+He's got to clear the bus.  
+He's got to walk the length of her with his flashlight  
+and say it  
+and stand there.  
+
+It's nine degrees.  
+There's a fence and there's a field and there's a light on a pole.  
+
+He walks back there.  
+It's a long way. It's forty feet.  
+
+He sits down.  
+He sits down in the seat across the aisle  
+and he gets out the other half of the sandwich.  
+
+*It's turkey* says the driver.  
+
+They eat.  
+Somebody's got to have some kind of manners  
+so they do it slowly.  
+
+*What do you do* says the driver *when I put you off?*  
+
+*Walk back.*  
+
+*To where?*  
+
+*To where you pick me up.*  
+
+It's eleven miles.  
+He'd never known that.  
+He'd put him off about two hundred times.  
+He'd thought that he'd got a place out here.  
+He'd thought *that fellow must live by the field.*  
+
+There's a radio up in the front  
+and it's saying his number.  
+*Nine. Come in Nine. You're showing stopped.*
+
+---
+
+[Back to 10:15 p.m. County Hospital](stop-16-night-shift.md)
+
+[The front of the book](README.md)
+
+[On to 12:31 a.m. Still Fenton](stop-18-what-the-dot-said.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-18-what-the-dot-said.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-18-what-the-dot-said.md
+================================================================================
+
+# 12:31 a.m. Still Fenton
+
+**Emotional energy:** A red light on a dashboard. A man with his thumb over a button.
+
+*From [The Number Nine Goes By](README.md)*
+
+*Nine. What's your status?*  
+
+He's got the thing in his hand.  
+He's got twenty-three years in and a pension  
+and a shoulder.  
+He's looking up in that big mirror  
+and you can see the whole inside of her  
+all lit up and yellow  
+and every seat empty but one.  
+
+I thought about all of the people who'd been in there.  
+I thought of the roll torn in three.  
+I thought of the sock and the fish  
+and *trade you* and *not yet.*  
+It's all in the cloth.  
+You couldn't get it out with a hose.  
+
+*Nine?*  
+
+You know what he could say.  
+There's a form of words for it.  
+It's *bus clear.* It's two of them.  
+He's said it two hundred times.  
+It isn't even a lie  
+if you do it before you look.  
+
+He pushed down the button.  
+
+*I've got a passenger* said the driver.  
+
+It crackled.  
+
+*Say again? You're out of service Nine.*  
+*There's no passengers.*  
+
+*Yeah there is* he said.  
+*He's going back in with me.*  
+*I'm going to take him in.*  
+*You can put me down for it.*  
+
+It didn't say anything for the longest time.  
+It was only that hiss.  
+Then it was a different voice.  
+It was the girl on dispatch.  
+She was about twenty.  
+She'd been looking at the red dots all night long  
+in a room with no window.  
+
+*Copy that Nine* she said.  
+And then it was very low.  
+*My dad drives the Forty* she said.  
+*Go ahead. I've got a blind spot right about there.*
+
+---
+
+[Back to 12:20 a.m. Fenton. End of the Line.](stop-17-the-one-who-stays-on.md)
+
+[The front of the book](README.md)
+
+[On to 1:04 a.m. The Yard](stop-19-the-yard-again.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-19-the-yard-again.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-nine-goes-by/stop-19-the-yard-again.md
+================================================================================
+
+# 1:04 a.m. The Yard
+
+**Emotional energy:** A row of dark buses. One with the heat on.
+
+*From [The Number Nine Goes By](README.md)*
+
+There's a man with a flashlight  
+walking around her.  
+
+He puts his hand on the tire.  
+
+She's got gum on her and a carnation  
+and somebody's glove.  
+She's gone a hundred and ninety miles  
+and she's right where she started  
+and she never went anywhere at all  
+but to get people.  
+
+He left it running.  
+He's not supposed to.  
+There's a tank and there's a number on it.  
+He hung his coat up on the hook in the back.  
+*It'll go till about six* he'd told him.  
+*I'm in at four thirty.*  
+*I'll bring coffee. You take anything in it?*  
+
+And I'd like to tell you that it's fixed.  
+
+It's one man.  
+It's one night and it's one bus  
+and there are eleven others in that field.  
+It's a mayor's job.  
+It's a whole town's job  
+to see to it that nobody's got to live  
+at the end of a line.  
+Somebody ought to be ashamed  
+and he's asleep.  
+
+But I'm only the one who rode along.  
+I'm only saying what I saw.  
+
+She'd let all of her air out.  
+She was down on her knees in the snow  
+in the dark  
+with one little yellow light on in the back of her  
+
+like something that was praying  
+or like something that'd heard one.
+
+---
+
+[Back to 12:31 a.m. Still Fenton](stop-18-what-the-dot-said.md)
 
 [The front of the book](README.md)
 

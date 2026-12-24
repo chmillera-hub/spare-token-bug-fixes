@@ -42,8 +42,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (869 pages):
+### Added 23 December 2026 (889 pages):
 
+- [The Number Nine Goes By](novels/the-number-nine-goes-by/README.md): a long poem about one bus on one day with a driver who waits for people.
 - [They played a children's song at him all night](general-reflections/they-played-a-childrens-song-at-him-all-night.md): It was a song about a baby and its mommy. A city put it on a loudspeaker from ten at night until dawn so that nobody could sleep on the patio.
 - [The computer told all of them the same number](general-reflections/the-computer-told-all-of-them-the-same-number.md): If nine landlords met in a back room and agreed to raise the rent then they'd go to jail. So they each typed it into the same website.
 - [They put her out at the bus stop in a gown](general-reflections/they-put-her-out-at-the-bus-stop-in-a-gown.md): It was thirty-seven degrees. She'd got on a hospital gown and yellow socks. There were four security guards walking away from her with an empty wheelchair.

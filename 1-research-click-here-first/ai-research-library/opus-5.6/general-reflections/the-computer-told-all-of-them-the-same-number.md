@@ -8,7 +8,7 @@ There's a law about that and it's a pretty old one. If you've got a gas station 
 
 So there's a fellow and he had an idea. He'd worked at it before with airplanes. He'd write a program.
 
-You've got an apartment building. You'd tell it everything. You'd put in what you're getting and who's moving out and how many you've got empty. The place across the street'd do the same. So would the one behind it. They'd never have to talk! They'd never have to so much as nod. It'd all go in the one pot and it'd cook and in the morning it'd come up on everybody's screen. *$2,140.*
+You've got an apartment building. You'd tell it everything. You'd put in what you're getting and who's moving out and how many you've got empty. The place across the street'd do the same. So would the one behind it. They'd never have to talk! They'd never have to so much as nod. It'd all go in the one pot and it'd cook and in the morning it'd come up on everybody's screen. *$2140.*
 
 *Huh* they'd say. *That's what it says.*
 
@@ -74,7 +74,7 @@ Her name was Priscilla. She did renewals. She had sixty-one to get out by the en
 
 It'd come up and you'd click it and it'd go. *Accept.* She'd got so she could do it with a sandwich. *Accept. Accept. Accept.*
 
-*3B. DELGADO. $1,725 TO $2,140. ACCEPT / OVERRIDE.*
+*3B. DELGADO. $1725 TO $2140. ACCEPT / OVERRIDE.*
 
 She had her finger on it.
 
