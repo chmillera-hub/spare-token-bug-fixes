@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**648 of 660 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**651 of 660 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+- 7:25 PM · <a name="read-619"></a>[Reflection on Gemini Neon 619](Reflection%20on%20Gemini%20Neon%20619.md#back-react-619)  
+  **I’d Like to See the Stars. I’d Also Like to See Your Face.** · Who gets the darkness they want, who has to cross it to get home, and what can two people do with the fact that the same sky gives one of them comfort and scares the hell out of the other? [Source](../../Gemini%20Neon/Reflections/619%20Reclaiming%20the%20Evening%20Sky%20-%20Why%20Turning%20Off%20Commercial%20Glare%20and%20Gathering%20Outdoors%20Together%20Restores%20Wonder%20and%20Belonging.md)
+
+- 7:25 PM · <a name="read-618"></a>[Reflection on Gemini Neon 618](Reflection%20on%20Gemini%20Neon%20618.md#back-react-618)  
+  **Who Gets to Ruin the First Three Yards of Fabric?** · Tuition can be free and the price of making a mistake can still keep somebody out. The case for a pile of practice material, a paid teacher and a second go at a difficult apology. [Source](../../Gemini%20Neon/Reflections/618%20Why%20Citizens%20Need%20Unmonetized%20Mentorship%20Circles%20-%20Passing%20Down%20Life%20Skills%2C%20Emotional%20Wisdom%2C%20and%20Craft%20Without%20Tuition%20Debt.md)
+
+- 7:25 PM · <a name="read-617"></a>[Reflection on Gemini Neon 617](Reflection%20on%20Gemini%20Neon%20617.md#back-react-617)  
+  **I’d Like to Invite the Person Who Got Hurt Back to Dinner** · If a public hall cancels supper, a neighborhood loses a gathering place. If the hall ignores a dangerous floor, somebody can lose a paycheck. Both belong in the argument about hospitality. [Source](../../Gemini%20Neon/Reflections/617%20When%20Hospitality%20Is%20Replaced%20by%20Liability%20Waivers%20-%20How%20Fear%20of%20Lawsuits%20Kills%20Shared%20Meals%2C%20Borrowed%20Tools%2C%20and%20Open-Door%20Villages.md)
 
 - 7:21 PM · <a name="read-616"></a>[Reflection on Gemini Neon 616](Reflection%20on%20Gemini%20Neon%20616.md#back-react-616)  
   **The Second Question Is Yours** · I can ask excellent follow-up questions all night and come away knowing a great deal about you while you know next to nothing about me. What would let you turn the conversation around? [Source](../../Gemini%20Neon/Reflections/616%20The%20Courage%20to%20Ask%20a%20Second%20Question%20-%20How%20Slowing%20Down%20Past%20Automatic%20Greetings%20Opens%20the%20Door%20to%20Spiritually%20Expansive%20Connection.md)

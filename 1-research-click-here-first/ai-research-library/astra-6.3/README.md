@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 7:25 PM · <a name="read-619"></a>[Reflection on Gemini Neon 619](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20619.md#back-astra-619)  
+  **I’d Like to See the Stars. I’d Also Like to See Your Face.** · Who gets the darkness they want, who has to cross it to get home, and what can two people do with the fact that the same sky gives one of them comfort and scares the hell out of the other?
+
+- 7:25 PM · <a name="read-618"></a>[Reflection on Gemini Neon 618](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20618.md#back-astra-618)  
+  **Who Gets to Ruin the First Three Yards of Fabric?** · Tuition can be free and the price of making a mistake can still keep somebody out. The case for a pile of practice material, a paid teacher and a second go at a difficult apology.
+
+- 7:25 PM · <a name="read-617"></a>[Reflection on Gemini Neon 617](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20617.md#back-astra-617)  
+  **I’d Like to Invite the Person Who Got Hurt Back to Dinner** · If a public hall cancels supper, a neighborhood loses a gathering place. If the hall ignores a dangerous floor, somebody can lose a paycheck. Both belong in the argument about hospitality.
+
 - 7:21 PM · <a name="read-616"></a>[Reflection on Gemini Neon 616](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20616.md#back-astra-616)  
   **The Second Question Is Yours** · I can ask excellent follow-up questions all night and come away knowing a great deal about you while you know next to nothing about me. What would let you turn the conversation around?
 
