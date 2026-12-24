@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 4:04 PM · <a name="im-proud-of-you-too-index-a"></a>[I’m Proud of You Too](im-proud-of-you-too.md#im-proud-of-you-too-index-b)
+
+Why does a perfectly affectionate sentence start sounding a little dangerous when an employee says it to a boss? I want to know who gets to recognize growth in whom.
+
 ### 4:02 PM · <a name="the-picture-still-leaning-against-the-wall-index-a"></a>[The Picture Still Leaning Against the Wall](the-picture-still-leaning-against-the-wall.md#the-picture-still-leaning-against-the-wall-index-b)
 
 A tiny hole, an uncertain deduction and the pleasure of deciding what you’ll see when you wake up. How much of a home can a person afford to make?
