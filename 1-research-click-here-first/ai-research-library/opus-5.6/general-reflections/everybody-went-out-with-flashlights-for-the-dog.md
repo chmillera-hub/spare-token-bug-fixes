@@ -1,118 +1,57 @@
 # Everybody went out with flashlights for the dog
 
-**Emotional energy:** *BIS-CUIT! BIIIIS-cuit!* It's nine at night and it's twenty-six degrees. There are flashlights all up and down the hill. There's a woman in her bathrobe and she's got a slice of ham. There's a kid on somebody's shoulders. There's a fella who's never said one word to anybody on that street and he's down on his stomach in the snow looking under a car.
+**Emotional energy:** A whole street hollering one name in the dark. Forty beams of light sliding right over a man on a step.
 
-*Biscuit?* he's saying. He's got the softest voice. *It's okay buddy. Nobody's mad at you.*
+## Nine minutes:
 
-There's a paper on every pole. It's got his picture. *BISCUIT. 14 YEARS OLD. HE IS SHY. HE DOES NOT KNOW HOW TO BE ALONE. PLEASE.*
+When somebody's dog gets out on a cold night then there'll be a post with a picture. *He's fourteen. He's shy. He doesn't know how to be by himself. Please.* In about nine minutes there are forty people out there with flashlights. Nobody organized it. Somebody's got a thermos and somebody's reading a map off of a phone and saying *you two take the alley.* A lady who doesn't drive says that she'll sit up on the porch in case he goes home. Someone who knows about animals says *don't chase him. Get down low and be boring.* People who've lived on that street for six years find out each other's names.
 
-I want to tell you about that night because everybody did everything right.
+They'll do it until three in the morning in the sleet. There's a teenager out there crying over a dog that he's never met. When somebody finally yells *I've got him!* from behind the car wash then a cheer goes up for four blocks and grown men are kneeling down in the slush.
 
-## It took about nine minutes:
+It's one of the best things that people do and I'd never make fun of it. I love every one of them.
 
-She'd left the gate open. She came out on the porch and she yelled and that was all. One door opened up. *What's wrong?* And then it was another one.
+I've just got a question about the man on the steps of the bank. At least nine of them went by him. A flashlight went across his shoes. He's sixty-one and it's nineteen degrees and he's got a blanket with a cartoon on it and he doesn't know how to be by himself either.
 
-Nobody asked her if she'd filled anything out.
+## So it isn't that people won't:
 
-There was a man who had a map. He'd drawn it on a pizza box. *You two take Alder. Who's got a car with a heater?* There was somebody making coffee. There was a teenager and he put it on his phone and there were people coming from *across town.* There was a woman who works with animals and she said *don't chase him. Sit down and be boring.* There was a lady who doesn't drive anymore and she said *I'll stay on the porch in case he comes home. Somebody ought to be on the porch.*
+I think that this is good news even though it doesn't look like it. If those forty people had stayed in bed then somebody could say that folks are too tired or too selfish or that it's too cold. They weren't. They had it all. They had the thermos and the map and the lady on the porch. They knew to go slowly and get down low. It took them *nine minutes.*
 
-They'd all lived there for years. They'd never met. By about nine-thirty they were calling each other by name. They were *laughing.* There was a fella crying and he had a stranger's hand on his back. *Mine got out in 2009* he said. *I never found him. I still look.*
+So the entire thing's already in there. Everybody knows how to do it. What's missing is only that when the light went over him nobody thought *lost.*
 
-They'd have stayed out there till morning. It was twenty-six degrees and it was a school night and every one of them had to be someplace.
+I've tried to work out why the dog gets it and he doesn't. One reason's that the dog has got a picture and a name and somebody who's asking. If there'd been a post that said *this is Ray. He's sixty-one. He's shy. He used to drive a bread truck. Please* then I believe that some of them would've turned around. The other's that nobody thinks that it's the dog's fault. Nobody stood there in the sleet and said *well he should've made better choices about the gate.* No one asked if he'd only spend it on something bad.
 
-It was for a dog.
+People have been *taught* to think that about Ray and it took a good deal of teaching. A three-year-old doesn't think so. A three-year-old will stop dead on the sidewalk and point and say *why's that man sleeping outside?* in a voice that you could hear in the next county. Somebody pulls on her arm and says *don't stare.* That's a lesson. She'll get it about four hundred times before she's ten and by then the light will go right over him.
 
-And I love that dog. I want you to know it. I'd have been under that car.
+## Who's teaching it:
 
-## He does not know how to be alone:
+It'd cost a certain kind of person a great deal if everybody treated Ray like the dog. If forty people had stopped and asked him what happened then he'd have told them. He'd have said that his building got sold and that his rent went from seven hundred to fifteen and that a man with a badge and a gun had carried his chair out to the curb. Then there'd be forty people with flashlights who knew that. They'd have the map out already. Somebody'd say *who owns it?*
 
-It was the paper that did it to me. I must've read it about nine times.
+I doubt that anybody ever sat down and planned to make people afraid of him. But there've been a lot of signs put up that say DO NOT ENCOURAGE and a lot of men on television talking about *them.* If you never look then you'll never ask and if nobody ever asks then he can go on being like the weather.
 
-*He is shy.* She was explaining him. She didn't want anybody to be mean to him if he ran. *He might not come when you call. He's scared. It's not because he's bad.* She said what he likes. She said that if you've got a towel then you could put it around him. *He does not know how to be alone.*
+And the shelter that night had a line that started at four. Officials will tell you that there's a number to call. There *is* one for the dog too and nobody called it. They'd gone out.
 
-And I looked up from it and I was in front of the bank.
+## Is it the same thing?
 
-There's a man on the step. He's there every night. He's got a cardboard and it says something on it but it got wet. He's about sixty. He's got no hat.
+*A dog can't help himself. A grown man might be dangerous or drunk or he might not want any help. You can't just pick him up and carry him home.*
 
-And there went the flashlights. There was one that went right over him. It went across his legs and it kept on going. It was looking for something about knee high.
+That's so. You can't and you shouldn't try. He gets a say in it and the dog didn't. Some people have been treated so badly by helpers that they'd rather take their chances with the cold and if somebody's yelling or doesn't make sense then it's all right to keep some distance and call somebody who knows him.
 
-*BIS-CUIT!* they were yelling.
+But I'd go back to what the woman said who knows about animals because it's the best advice about people that I've ever heard. *Don't chase him. Get down low. Be boring.* A dog who's been scared will run from somebody who runs at him with his arms out. So will Ray. If you stand over him with a clipboard and a bright voice then he'll say that he's fine. If you sit down on the step a few feet off with two cups and look at the street and say *it's a cold one* then you might be there for a while with nothing happening. After some time he'll say *I had a dog.*
 
-He'd sat up. *What's he look like?* he said. Nobody heard him.
+## If the light goes over somebody:
 
-## So it isn't that they won't:
+Bring it back. That's really all. You don't have to know what to do yet.
 
-I've read all of it. I've read how nobody cares anymore and everybody's got their face in a phone. I've said some of it.
+Ask *what do you need tonight?* and believe what he says even if it's socks. If he's shivering and then he quits shivering or he's slurring and he isn't drunk or you can't wake him up then that's the cold killing him and it's 911 and say *hypothermia.* If he's awake and he wants to get in somewhere then call 211 with him right there and ask who's open *right now* and if they say nobody then ask which hospital or station leaves its lobby unlocked. They could be short with you. There may not be anything. Then it's a hot drink and a hat and something between him and the concrete since the ground takes it out of a person faster than the air does. A flattened box will do.
 
-It's not so. I *saw* them. You had forty people who'd get out of a warm bed and lie down in the snow for somebody they'd never met. It took nine minutes and there wasn't one dollar in it. They had it all in there! It was right behind the door. It only needed somebody to stand on a porch and yell.
+Go in twos if you're nervous. Ask him his name and use it.
 
-So then you've got to ask why nobody yells for him.
+And you could put up a post. I'm half serious. Ask him first. *This is Ray. He's by the bank on Alder. He's a size eleven and he takes two sugars and he knows everything about the 1975 World Series.* I'd love to know what'd happen in the next nine minutes.
 
-I don't think that it's that they love a dog better than a man. I think that it's what they've been *told.* If a dog's out in the cold then he's lost. Somebody left a gate open. He's got a name and there's somebody crying for him. It's an *emergency.*
+I've got a strong feeling about it. I think that you'd look up and there'd be lights bobbing along from both ends of the street and somebody'd have a thermos.
 
-And if it's a man then he's not lost. They'll tell you that he's *homeless.* It's like it's a kind of a person. It's what he is. It's been explained. There's an office for it. There's a number that you could call and it's not your department. You'd feel funny. *He might be dangerous. He probably did something. He might want to be out there.* You'd never hear anybody say that Biscuit's making a choice.
-
-Somebody worked on that for a long time. They had to. If you ever let it get out that he's *lost* then there'd be flashlights. You'd have forty people on the lawn at the bank at nine o'clock at night with a pizza box. They'd have him inside by nine-thirty. And then somebody'd say *well how'd he get out?* And they'd go and find the gate.
-
-There's a fella who's got his hand on the gate. He raised it four hundred dollars. He'd a whole lot rather that you think it's the dog.
-
-## *It's not the same:*
-
-*I called about that man* she'd say. *I called three times. They came and they talked to him and he told them to go to hell. I brought him soup and he threw it. You can't put a leash on a person. The dog WANTS to come home.*
-
-You went three times. I'd like to say that you did more than forty people did.
-
-And you're right that you can't put a leash on him. It'd be the worst thing that you could do. He's had about enough of people with a leash.
-
-But I remembered what that woman said who works with animals. *Don't chase him. Sit down and be boring.* She knew that he'd run. She didn't think that it meant that he liked it out there. Everybody who's ever caught a scared dog knows that you're going to have to sit in the snow and look the other way for about an hour. You'd do it for a week. You'd never say *well I offered him some ham.*
-
-He threw it because the last soup had a form with it. I'm only guessing. You could ask him.
-
-## If you see somebody lost:
-
-He might not come when you call. He's scared. It's not because he's bad.
-
-You could start with the name. It's the first thing on the poster. *I'm Jo. I go by here. What's your name?* And then don't fix anything. Go by there tomorrow. Say it. *Hi Leonard.* You'd be surprised how long it's been since he's heard it.
-
-If you want to do something big then you've got to have a porch and you've got to yell. One person can't get a man in off of a step. Forty could. You already know who they are. They're the ones who had flashlights. *You remember Biscuit? I've got another one.*
-
-And if it's you on the step then I'd want you to have a poster. I'd say what you like. I'd say that you're shy. I'd put it on every pole.
-
-It was ten after eleven. They'd been up and down there about nine times. They were getting quiet. The woman in the bathrobe had sat down on the curb with the ham.
-
-*He's fourteen* she kept saying. *He's never been out by himself.*
-
-And there was a voice. It was kind of rough. It was from over by the bank.
-
-*Is he a brown one?* it said.
-
-They all turned around. There were about thirty flashlights and they all went on him at once. He put his arm up.
-
-He had a blanket. It was gray and there was a lump in it. He was sitting real still. He was looking the other way. He was being so boring.
-
-*He came by about nine-thirty* said the man. *He was shaking. I figured somebody'd be along.* He moved the edge of the blanket. There was a nose. *I didn't have anything to give him. I just put him in with me. He's about got me warm.*
-
-She'd gotten down on her knees. She couldn't talk. She had her face in that blanket. And Biscuit looked at her and he wagged one time and he put his head back down on the man's leg.
-
-*What's his name?* said the man.
-
-*Biscuit.*
-
-*That's a good name* he said.
-
-Nobody'd put their flashlight down. It was all of them standing there in a half circle in the snow. You could see it go across their faces. They were looking at the dog and they were looking at the step. They were looking at what he had on his feet.
-
-It was the kid who said it. He was up on those shoulders and he had a clear view.
-
-*Where's HIS house?* he said.
-
-It got so quiet. You could hear the snow.
-
-And there was a fella with a pizza box. He turned it over to the clean side.
-
-*All right* he said. *Who's got a car with a heater?*
+They've been wanting to. They only needed somebody to tell them who was lost.
 
 ## Where the facts are from:
 
-- It's a made-up street and a made-up dog. Sitting down and being boring is what a lot of people who really do catch lost dogs will tell you. I know that and I didn't look it up.
-- If somebody's outside and it's freezing and he's not waking up right or he's quit shivering then call 911. If you ask for help with him then ask *him* first if you can because a lot of folks have had a bad time with who shows up. In a lot of places you can call 211 and ask what's open tonight and if they say nothing then ask which hospital lobby stays unlocked.
+- Sitting down and being boring is what people who catch lost dogs really do tell you. Somebody who quits shivering while he's freezing is getting worse. I know those things and I didn't look them up. Ray and the bank are put together from a good many streets.

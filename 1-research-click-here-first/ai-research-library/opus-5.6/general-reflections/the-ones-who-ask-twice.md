@@ -1,109 +1,55 @@
 # The ones who ask twice
 
-**Emotional energy:** *How are you?* she says.
+**Emotional energy:** Somebody already walking away who stops and turns around in a parking lot. The small jolt of being caught by a kind person.
 
-*Fine* he says.
+## The first one isn't a question:
 
-And here's where it always ends. You know it. You've got your coat half on. It's like a turnstile.
+When two people pass each other and say *how are you good how are you good* it isn't a lie. It's more like what two boats do with their horns. It means *I see you over there and I'm not going to hit you.* I wouldn't want anybody to feel bad about it because it does its job and it's better than walking by with no horn at all.
 
-And she doesn't move.
+But there's a kind of a person who'll do something that isn't in the rules. She's heard you say *fine* and she's taken two steps and then she stops. *No* she says. *How are you?*
 
-*No* she says. *I mean how* are *you?*
+It breaks the whole machine. You're standing in the middle of a sidewalk with a real question in your hand. What she's telling you is *I heard what you said and I heard how you said it and those two didn't match.* She may only have four minutes. She's decided what she's going to do with them.
 
-## I'd like to say something about her:
+If I were in charge of statues then I'd take down a couple of the generals and put up one of those women with her head turned.
 
-They put up a statue to a man on a horse. He's in about every town. He's got a sword and he's pointing at something. I went and read what it says on the bottom and it was four thousand dead.
+## Who does it:
 
-There isn't one for her. I looked. She's a short woman in a car coat. She'd be standing there with her purse. You'd have to do it so that you could see she'd already started to go and she turned back around. It'd be all in the feet.
+I've noticed a few things about who they are. They aren't usually the cheerful ones. They're the ones who said *fine* themselves once when it was the last thing that they were and everybody let them. They remember every person who went by. So they've got an ear for it in the way that a piano tuner can't walk past a certain note.
 
-I don't think that you could count up what she's done. You'd have to go and find everybody who was going to say *fine* and get in his car. You can't find those. They don't know who they are either. They'll only tell you *I don't know why I'm telling you this.* They had it all wrapped up. They'd got the string on it. They'd have gone right on home with it. They'd have had it for supper.
+They tend to be nurses' aides and bartenders and lunch ladies and the woman who does the late shift at the desk. There's the uncle who doesn't say much. Hardly any of them have got a title that has to do with it and nobody's ever paid one of them for it. Nobody would call it a skill because it looks like nothing. She just stood there a second longer than she had to.
 
-And she *asked* him again. It took about a second and a half.
-
-## Everybody knows that the first one's not a question:
-
-You pass it back and forth like a nickel. *How are you good how are you good.* It's all right. I haven't got a thing against it. It says *I see you there and I'm not going to hit you.*
-
-So if you say it and you walk on then nobody's lied. That's the deal.
-
-But if you say it *again* then you've broke it. You've stopped the whole line. You're standing there in the middle of the sidewalk with a real one in your hand. *I heard you* you're saying. *I heard you say fine. I'm not buying it. I've got time.* Or maybe you haven't got the time. She was late! She'd got a roast in. She looked at him and she thought *the hell with the roast.*
-
-And it's scary. I want to put that in. Because he might tell you.
-
-That's why there aren't more of them. It's not that people don't care. They'll get as far as about a half of a step. They'll see it. *He doesn't look so good.* And they'll hear that *fine* and there's something in back of it like a dog in back of a door. And they've got a roast. They think *well I asked.*
-
-They did ask. They asked the one time.
-
-## I noticed who it is:
-
-It's hardly ever anybody that you'd think. It isn't the minister. He's got the whole church to shake hands with.
-
-It's a crossing guard. It's somebody's aunt. It's a girl at the DMV. There's a janitor in a high school in Ohio and I'd bet that there are forty people walking around alive who couldn't tell you his last name. He'd have his broom. *You all right?* he'd say. *Yeah.* And he'd lean on it. *You sure?*
-
-They'll nearly always tell you that somebody did it for *them.* It'd be one time. They'll know what color her coat was.
-
-So it's catching. That's what I like about it. You could trace it back like a cold. There was some old woman in 1911 on a dock and there was a boy sitting on a trunk. *You hungry?* she said. *No ma'am.* She'd got about four steps. She came back.
-
-It's still going around.
+Doctors know that people do it to *them* from the other side. A man will go all the way through a visit about his knee and then with his hand on the doorknob he'll turn around and say what he really went there for. So what those women are doing is being a doorknob. They're the thing that you've got your hand on at the last second.
 
 ## Somebody'd like for there to be fewer of them:
 
-I hate to do it to you. But it's so.
+It takes time to ask twice. It might be the most expensive thing that a person can do on the clock because there's no telling how long the answer's going to be.
 
-You'll be on the phone with a girl and she's got a clock. It's up in the corner of her screen. She's supposed to be done with you in six minutes. If she says *how are you* it's because it's on the card. She'll hear you say *fine* and she'll hear that dog in back of it. She's got the ears for it. She's *that* kind. And she's looking at the clock. It's gone yellow. If it goes red three times in a week then there's a talk.
+So it's being taken out. A call center gives somebody six minutes with a person whose husband died and she's marked down if it goes to eight. A nurse has nine patients and there's software that knows how long she's been in a room. There used to be a bank teller who'd say *you don't look so good Mr. Hale* and she's a machine now. A cashier who'd have noticed has been turned into a scanner with a light on top. Every one of those was done to save money and I'd guess that nobody in the meeting ever said out loud what'd be lost because they didn't know that it had been there. How would they? Nobody bills for it.
 
-They've got it down to where there's a price on the second one. The nurse can ask you once. The teacher's got thirty-four of them and he can ask you once. There's a man who went through that whole hospital with a stopwatch and he found where all of the time was going. It was going in the *doorways.* They'd have their hand on the frame. They'd be about to go. *Was there anything else?* And that's when people'd say it. *Well there's this lump.* It's always in the doorway. He took that out. He saved them four hundred thousand dollars.
+There are people alive in every town because somebody asked twice. There isn't any way to count them. If a man was going to drive into a wall on a Wednesday and somebody turned around in a parking lot on Tuesday then what goes on the chart is nothing. He just turned up for work.
 
-I'd like to know where the lump is.
+And there are people who are dead who told somebody *fine.* She had a car full of clothes. He'd given away his dog. Somebody was at the door of the apartment with a paper and a badge and a gun and when the neighbor said *is everything okay?* she said *oh yes we're just moving.*
 
-## *Some of us said fine because we meant it:*
+## What about the people who meant it?
 
-*I've got a sister who does that* he'd say. *How are you. Fine. No how ARE you. I'm FINE Diane! She looks at me like I've got a week to live. She won't quit till she gets something. I've got to make something up. I told her that I had gout.*
+*It's nosy. If I'd wanted to talk about it then I would've. Not everybody wants to be asked.*
 
-I'm with him. You've got to know when to put it down.
+That's fair and I'd like the ones who ask twice to hear it. Some people *are* fine. Some are holding on by a thread and they've got to get through a meeting and if anybody's kind to them right now then they'll go to pieces. It can feel like somebody pulling at a bandage.
 
-It's *twice.* It isn't nine times. If he says *fine* and you say *yeah?* and he says *yeah really* then you say *good* and you go home to your roast. You left it open. He saw that. He might come back through it on Thursday.
+I think that the ones who are good at it know that. They ask twice. They don't ask three times. If the second *fine* has got a little bit of a wall in it then they'll nod and say *okay. I'm around until six* and they'll go. What they've done is to leave a light on. She'll know which window it's in.
 
-Diane isn't asking. She's fishing. I don't know what she's out of but I'd bet that nobody's asked her.
+## How it's done:
 
-*How's YOUR gout?* I'd tell him to say. *How are you Diane? No. How ARE you?*
+It's nearly all in the feet. If you ask it while you're walking then it's the first kind. Stop walking and turn all the way around so that your toes are pointed at him. Drop your voice a little. Say it slower and lean on the *are.*
 
-I'd stand back.
+It helps to say what you saw since it's kinder than making him guess. *You've been sitting in your car for a while. You haven't been laughing at Dave.* Then wait. It'll feel like a year. He'll look at his keys.
 
-## How you do it:
+If what he says is big then you don't need to have an answer. *That's a lot. Do you want to sit down?* If you get a cold feeling about it such as that he's been saying goodbye to people or he's calm in a way that isn't like him then ask it plainly. *Are you thinking about killing yourself?* It doesn't put it in anybody's head. If he says yes then stay with him. In the United States you can call or text 988 with him right there in your front seat and you can ask them at the start what they'd do and when they'd send somebody.
 
-You've got to hear the first one. That's all of the trick. You can't be looking at your keys. *Fine* comes in about forty sizes. There's one that's got a floor under it. There's one that's like a hand going up. There's one that's so quick that it's out before you got to the *you.* That's the one.
+If you're the one who said *fine* then you might've been waiting for years for somebody to turn around. It isn't fair that you've got to be the one to do it. You could help the next person out a bit though. When she says *how are you?* then try *I've been better.* It's three words. It's small enough to walk away from. And it'll tell you something about who's standing there. Most of them will say *aw hang in there.* One of them's going to stop with her hand on the car door.
 
-Then you've got to stop your feet. He'll look at your feet.
-
-You don't have to say it fancy. *Yeah?* That's enough. You could say *you sure?* You could say *you said that kind of fast.* You could say nothing and just not go.
-
-And then if he says something you've got to have a place to put it. Don't open up a person and look at your watch. If you've only got four minutes then say so. *I've got to be someplace at five and I want to hear this. I'll call you at eight.* And you *call* him at eight.
-
-And if there's somebody who does it for you then I'd say something to her. She's never going to know. *You asked me twice* you could say. *It was in the parking lot. It was a Tuesday.* She'll say *I did?* She won't remember. She'll think that you're mixing her up with somebody.
-
-## In the lot:
-
-*No* she'd said. *I mean how* are *you?*
-
-He had his hand on the car. He'd got the door open. It was ten to six and it was starting to get dark and that yellow light had just come on.
-
-He'd looked at her feet. She had on those brown shoes. They were pointed right at him.
-
-He's never been able to say what it was. He'd had it all worked out. He'd been so calm all day. He'd cleaned off his desk. He'd given that fella back his stapler. Nobody had said a thing. *Have a good one!* they'd said.
-
-He could feel it come up. It was like something coming up through ice.
-
-*I'm not* he said. *I'm not. I don't think I'm going to*—
-
-She'd dropped her purse. She'd got ahold of both of his sleeves. She was only about up to his pocket.
-
-*Okay* she said. *Okay. I've got you. Get in my car. I've got a roast.*
-
-It was 1994. He's a grandfather. He tells it at the school. They have him come in every fall and he stands up there and he says it and he can't ever get through that part. There are about nine hundred kids and you could hear a pin. He'll say *it was the lady from payroll.*
-
-He'll say *her name was Marge. She only came back about four steps.*
+She'll put down her bag. You'll see her feet turn around.
 
 ## Where the facts are from:
 
-- Marge is made up and so's he. Doctors really do have a name for when somebody says the big thing with his hand on the doorknob and I know that and I didn't look it up. When somebody's going to end his life he'll sometimes give things away and seem calm and it's worth asking him straight out. In the United States you can call or text 988 and you can do it with him in your car.
+- Doctors do have a name for what gets said with a hand on the doorknob. Giving things away and a sudden calm are on most lists of signs and lots of people who die that way never showed any. I know those things and I didn't look them up.

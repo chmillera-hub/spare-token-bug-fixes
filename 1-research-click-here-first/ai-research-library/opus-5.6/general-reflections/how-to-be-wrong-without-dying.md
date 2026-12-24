@@ -1,117 +1,55 @@
 # How to be wrong without dying of it
 
-**Emotional energy:** A cold sinking elevator feeling right under the ribs. His mouth's open to say the next part. And it isn't there. There's only a very bright empty place where it always was.
+**Emotional energy:** A small click behind the ribs after a child asks a plain question. The floor going soft under something that's been said for thirty years.
 
 ## The click:
 
-You know that one. You're going along. You're *telling* them. You've got your finger up. You've said it so many times that it's got a groove in it.
+Somebody's been saying a thing for thirty years and he's got it on a hat. Then one day a person who he loves asks him one simple question about it and there's a tiny click inside of him because he hasn't got an answer. Nobody else in the room heard it. He gets louder right away. He says that they don't know what they're talking about and that it's what they teach in schools now. If somebody only looked at his face then they'd think that he was more certain than he'd ever been.
 
-And somebody asks you something. It isn't even mean. It's a kid. *But Grandpa if they're all lazy then who's picking the strawberries?*
+I believe that a good deal of shouting is somebody trying to drown out that click. So when a person gets loud all of a sudden it might mean that he's a lot closer to changing than he was when he was calm.
 
-*Click.*
+## Why it feels like dying:
 
-It was tiny. Nobody else heard it. It was somewhere in the back. It was like when you're up in the attic and you put your foot down and there's a board that gives.
+People talk about changing your mind as if it were like changing a shirt. If it were only about facts then it would be because nobody weeps over having had the wrong idea about how far away the moon is.
 
-He's got about one second.
+The trouble is that a belief that matters is holding up a whole house. His father believed it. His friends at the hall believe it and they're the ones who'd go and get his car out of a ditch. He's said some things to his sister on account of it and he hasn't seen her since 2016. So if he's wrong then he's got to look at the sister. If he's wrong then he might be drinking his coffee by himself from now on because the hall isn't going to like it. There was an experiment where people were put in a machine and had their politics argued with and the parts of the brain that lit up were the ones that have to do with who a person is and with being in danger. His body's not being silly. For nearly all of the time that there've been people a person who got put out of the group was dead in about a week.
 
-Most people jump back. I don't blame them. He'll get loud. *You don't know what you're talking about. That's what they teach you in that school.* He'll go around that board for the rest of his life. He'll put a rug on it. He'll be very careful who he has up there.
+So he's got a cliff in front of him. And at the bottom of the cliff there's a crowd from the *other* side and they've been waiting there for years so that they can yell that they told him so.
 
-## It feels like dying:
-
-It isn't just *I was wrong about strawberries.* You'd think that it would be. That's how it looks from the outside. *Just admit it!* they'll yell. *How much trouble is that?*
-
-They've had people in a machine. They'd tell him something that went against a thing that he'd always believed. It was politics. And what lit up wasn't the part where you think. It was the part that's for a *bear.* It was where you go when you're about to get thrown off of a cliff.
-
-I thought about how come and I think I've got it. It's that he isn't holding up an idea. It's holding up *him.*
-
-Pull on that one. It's got Ed on the end of it. It's got the whole table at the diner. If he's wrong then what does he say to Ed? It's got his dad on it. His dad used to say that. He'd said it in the truck. If it's wrong then his dad was wrong. If his dad was wrong then what about the time that. It's got something that he yelled at a man in a parking lot in 2009. The fellow had a kid with him. He's never thought about that again. He's thinking about it now.
-
-So it's not a strawberry. It's the *beam.* She's up there with her pigtails and she's got her little hand on it and he can hear the entire roof.
-
-I'd be scared too.
-
-And look at who's down there waiting. That's the other thing. There are nine thousand people with their phones up. *HA! TOLD YOU! LOOK WHAT YOU DID!* So he's got a cliff in front and he's got a mob in back. If you wanted for somebody to never change his mind for as long as he lived then I don't know how you'd do it any better.
+If those are the two choices then I'd stay up on the cliff too.
 
 ## Who's selling the rug:
 
-There's a man who's on at four. He knows about that board. He's got a whole warehouse of rugs.
+There are people who make a living out of that cliff.
 
-*Don't listen to her* he says. *She's been brainwashed. They hate you. They think that you're stupid. You and me are the only ones who can see it.* He's got such a warm voice. He's there every day. He's got pillows for sale.
+Somebody on the radio tells him every day that everybody else despises him and thinks he's stupid. *You and I are the only ones who can see it.* He's got a very warm voice. What he's really selling is company and he's got to keep on making sure that nobody else will offer any because then the man would shut off the radio. Politicians do it and so do preachers and people with a channel. They need him to believe that it's a war since a person who thinks that he's in a war will send money and won't ask who raised his rent.
 
-He doesn't care about strawberries one way or the other. He's got a boat. What he needs is for you to be scared of your own attic. If you ever got up there with a light and took a look then you'd find out that it's only a board. You could fix it with a couple of nails. You'd turn off the radio.
+And whenever somebody on the other side calls him garbage then that's an advertisement for the man on the radio and it didn't cost him a cent.
 
-So he keeps on telling you that if you're wrong about one thing then there won't be anything left of you. That's the lie. That's the only one that he's really got. The rest of it's just wrapping.
+So two sets of people who can't stand each other are working together day and night to keep one lonely man exactly where he is.
 
-*Some people really ARE stupid though. Some people are just hateful. Why should I have to be gentle with a bigot?*
+## What gets people down:
 
-You don't have to. If he's after you then you get out of the way. If it's *you* that he's talking about then you've got no business up there holding a flashlight for him. You've got your own roof. I'd never put it on you.
+*Some people really are hateful though. Why should anybody have to be gentle with a bigot? Isn't that letting him off?*
 
-I'm talking to whoever's got the pigtails. She loves him. She's got a chance that nobody else on this earth's got. She didn't want to win. She was *asking.*
+Nobody's got to be. If he's aimed it at you then it isn't your job to hold his hand while he works it out and you can go home. Being hurt by somebody doesn't put you in charge of fixing him.
 
-And I'll say what I've seen. I've read about a good many people who got out of something bad. It was a hate group or it was a cult or it was just that table at the diner. I looked for the one who'd been argued out of it. I can't find him. It's always that somebody was *kind* to him when he'd got no right to it. There was a Black man who'd have those fellows in the sheets over for supper. *How can you hate me when you don't even know me?* He'd just ask. He's got a closet full of robes. They gave them to him.
+I'd only say what I've noticed about how people get out since the ones who've left some truly awful groups have told it over and over and it's practically always the same story. Nobody had argued them out of it. Somebody was decent to them when they hadn't got any right to it. There was a musician who's Black and he used to invite men from the Klan to supper because he wanted to know how they could hate him if they didn't even know him. He listened to them. He didn't agree with one word. A good number of them ended up giving him their robes and he's got a closet full. There was a young man who'd been brought up to be a prince of that whole business and he got found out at his college. One of the Jewish students thought about it and then invited him to Friday night dinner. He went for two years before he put any of it down.
 
-They had to have somewhere to *go.* That's what it is. You can't get out of a house if there's nothing out there but dark.
+So it wasn't that they were let off. It's that somebody put a mattress at the bottom of the cliff and he could finally see that there was something down there besides a mob.
 
-## The way to do it:
+## Being the mattress or being the one who jumps:
 
-So if you hear one. Here's what I'd do.
+If you're next to somebody when he clicks then don't pounce. You'll see it. He'll go quiet or he'll change the subject and that's your chance to say nothing for a second and then say something small. *I used to think that too. Do you want some more coffee?* Give him a way to walk down in place of having to fall. He'll need to be able to say *well I never said that exactly* and you'll want to hold up the hat. Let it go by. He's trying to get down with his pants on.
 
-**First** you don't say anything. You've got your mouth open. Shut it. You could say *huh.* That's a wonderful word. It'll hold the door for you.
+If you'd told him so then it'd be a gift to never once bring that up.
 
-**Then** you go away. You go out and look at the car. You don't have to do it in front of everybody. Nobody ever changed his mind with nine people looking. You do it when you're brushing your teeth. *Who* is *picking them?*
+If it's you then I'd say that you don't have to do it in public. You could try it on by yourself in the car. *I might've been wrong about that.* Say it out loud and look around because you didn't go anywhere. The steering wheel's the same. You could tell one safe person before you tell anybody else. If it turns out that you hurt somebody with it then at some point you'll want to go and say so and there's a way to do that which doesn't have an excuse in it. *I believed something that wasn't so and I said it to you and it was cruel. I don't anymore.* She may not want to hear from you. It'd be true anyhow.
 
-**Then** you put your weight on it. You go up there by yourself with a light. You say it out loud. *I might've been wrong about that.* Look around. You're all there! There's your foot. There's your old coat. You like the same pie.
+And if the hall won't have you then it'll be lonely for a while and I won't tell you different. There are some people out here who've done it before you and they know what it costs. They've got the coffee on.
 
-**Then** you see what it was holding. *I'm scared that Ed won't sit with me.* All right. That's a real thing. *I don't want for my dad to have been.* You could love him and he was wrong. He was a man in a truck. He'd got it from *his* dad. You're allowed to put it down. He might've been glad to.
-
-**Then** you could tell one person. You start off with the one who asked. You don't need to make a speech. It's about six words. *You know I thought about that.*
-
-She'll never forget it. She's going to be sixty years old and she'll be wrong about something and she'll go *huh.*
-
-If somebody's telling *you* then don't you say *I told you so.* You bite your tongue off first. You say *yeah? What'd you think?* You move over. You put a plate down. He's just walked across a mile of nothing in his socks.
-
-And if there's a man in a parking lot. I don't know if you could ever find him. You might write it anyway. I'd say it to the next one.
-
-## Strawberries:
-
-He was at the sink. It was ten at night. They'd all gone up. He was doing the bowls. There was some juice and it was pink.
-
-He was seventy-one. He'd got the hat up on the hook by the door.
-
-*Who's picking them?* he said to the faucet.
-
-He'd picked. That's what was in there under the rug. He hadn't thought about it in sixty years. He was eleven and it was in Salinas and there was his mother and there was Uncle Pete. They'd got a tent. There was a fellow in a truck with a hat on. He'd drive along real slow by the edge of the field with his arm out of the window. *Move it you lazy Okies* he'd say.
-
-*He'd got no idea* thought the old man. *Mama'd been up since three.*
-
-His hands had quit. They were in the water. He was looking at them. They'd got those little white scars all over the tips. They're from the leaves. Everybody who's ever done it's got them.
-
-He'd told her that they were from the war.
-
-It'd given. The whole board had. He was standing there with one leg down through the ceiling and he was waiting for the roof to fall on him. He was gripping the edge of that sink.
-
-It was very quiet. The clock went. There was a moth.
-
-*Huh* he said.
-
-There were some feet on the stairs. They'd got rabbits on them.
-
-*I can't sleep* said the girl. *Are you mad at me?*
-
-*No ma'am.*
-
-*You yelled.*
-
-*I know it.* He'd got his back to her. He was drying off his hands and he was taking an awful long time about it. *I was. You asked me a good question and I didn't have the answer and it scared me. So I yelled. I'm sorry that I did that.*
-
-She'd gotten up on the stool.
-
-*What's the answer?* she said.
-
-He went over. He sat down across from her. He'd got that light on over the table. He put his two old hands down flat in front of her with the palms up.
-
-*Look here* said her grandfather. *You see those?*
+It's worth remembering that everybody has been wrong about nearly everything. Doctors used to not wash. People were sure that babies couldn't feel pain. Whatever I've got wrong in here somebody will find in about ten years and I hope that she'll be nice about it. A person who's never changed his mind hasn't been right the whole time. He's only been lucky that nobody he loves ever asked him a question.
 
 ## Where the facts are from:
 
-- The machine was at USC in 2016 and it was forty people so I wouldn't hang the house on it. The one with the closet full of robes is Daryl Davis and he's a musician. People who've left hate groups have said over and over that it was somebody being decent to them. I know that and I didn't look it up. The grandfather and the girl are made up. If somebody's hurting you then it isn't your job to be the one who's kind to him.
+- The experiment with the machine was at the University of Southern California in 2016 and it was only forty people. The musician is Daryl Davis. The young man is Derek Black and the student was Matthew Stevenson. I know those things and I didn't look them up. If somebody's threatening you then get away from him and let somebody else be the mattress.

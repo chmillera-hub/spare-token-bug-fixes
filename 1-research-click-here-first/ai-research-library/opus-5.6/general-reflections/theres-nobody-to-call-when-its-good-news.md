@@ -1,99 +1,47 @@
 # There's nobody to call when it's good news
 
-**Emotional energy:** *AAAAAH!* she says. She's in the kitchen. She's got the letter. *Oh my God! Oh my God oh my God!* She's jumping. She's got one shoe on. The dishes are rattling. She got *in.* She's forty-four years old and she got in.
+**Emotional energy:** Jumping up and down in a kitchen with one shoe on. Then going down a list of names with a thumb and slowing to a stop.
 
-She grabs the phone. She's got her thumb up.
+## The kitchen:
 
-And she's standing there.
+A letter gets there and it says yes. She got the job or she got in or the scan was clean. She screams and she jumps and the dishes rattle. Then she picks up the phone and stands there.
 
-You can hear the refrigerator. She goes down the list with her thumb. *No. No. She'd make it about her. He's dead. No. I can't call her with that. I haven't talked to her since the shower.* It goes all the way down to the *Z's* and there's a fella there who fixed a sink.
+She goes down the names. *No. He'd ask how much it pays. No because she didn't get hers. I haven't talked to him since the shower. Mom would've been the one.* She gets all of the way to the end and there's a man who fixed a sink. She puts the phone down on the counter and it's very quiet in there. The letter's in her hand and it's gotten a little heavier.
 
-She puts it down. She folds up the letter. She puts it back in the envelope just like it came.
+People who've been through a lonely stretch will often tell you that they didn't find out about it on a bad night. They'd been managing the bad nights. They found out when something wonderful happened and there was no place to put it.
 
-*Well* she says to the stove.
+## Joy needs somewhere to go:
 
-## They've got a number for the other thing:
+I think it's because of how joy's built. Sorrow will curl up by itself in a corner if it's got to. Joy's all arms and legs. It wants to run out into the street and grab somebody by the shirt. It isn't quite finished until another person's face has done something about it and if there's no face then it just runs around the room and bumps into things until it's worn out.
 
-If it'd been bad then she'd have been all right. I mean that there's a *way.* You know what to do. If somebody dies then there's a ham. There's a card for it. There are eleven numbers on the back of the bathroom door for if you're at the end of your rope and there ought to be a hundred more.
+Researchers have looked into this and found that when people tell somebody about a good thing and the other person lights up then they feel better about it than they did from the thing itself. When they tell it and get *oh that's nice* with the eyes on a screen then it goes sour. They've also found that how a couple acts about each other's *good* news tells more about whether they'll stay together than how they act about the bad. So it isn't a small matter. It might be close to the center of it.
 
-There isn't one for *I got in.*
+There's a number for the worst night of your life. If somebody called it up and said *hello I'd like to report that something wonderful happened* then they'd be very sweet about it I'm sure and they'd wonder what the matter was. I'd like for there to be a number for that. I'd staff it myself.
 
-You can't call that up. *Hello I'd like to report that something wonderful happened.* They'd think that you were drunk.
+## Why the list gets so short:
 
-And nobody'll believe you if you tell them that it was the worst night of the whole year. She'd been lonely before. She'd got it pretty well trained. It'd sit in the corner. You can carry a sad thing by yourself. They sort of come with a handle on. But a *joy!* It's all arms and legs. It's like trying to hold a big wet dog. It's wiggling and it's got to get to somebody. It doesn't even know what it *is* till it's jumped on somebody else.
+*If you've got good news then what are you complaining about? I'd be happy to have your problem.*
 
-So it ran around that kitchen. It ran to the door and it ran to the window. It looked up at her. And after a while it lay down.
+I'd be careful with that one because it's part of how the list got short. She learned at some point that good news is dangerous. She'd told somebody about a raise and there was a flicker. It was only a tenth of a second and then there was *wow good for you* and after that the friend quit calling. So she keeps it to herself now or she says it with an apology on the front. *It's not a big deal. It's really just luck.*
 
-I think that's about the saddest sound that there is. It's a person who quit jumping.
+I don't blame the friend for the flicker because look at what's going on around the two of them. They've both been told that there's one good job and one good apartment and one good man and so if she's got it then the friend *hasn't.* When people are short on something that they can't live without then somebody else's good luck does feel like a hand in their own pocket. If everybody already had a roof and a doctor then I'd bet that people could be glad for each other a good deal more easily. It takes some slack to be happy for somebody. The ones who own the building have been charging rent on the slack.
 
-## What happens to it:
+There's an old word in German that everybody knows for being pleased when somebody falls on his face. There's one in Sanskrit for being filled up with joy because of somebody *else's* and it's supposed to be one of the four highest things that a person can feel. English hasn't got one. I looked. I think that it tells you something about where people have been putting their attention.
 
-It doesn't keep. That's the thing. You'd think that you could put it up in a jar.
+And part of it's plain old arithmetic. It takes a lot of hours to make a person that you can scream at. She's been working two jobs to get the letter.
 
-She'll tell somebody at work on Monday. She'll wait till it's quiet. *So I got some news* she'll say and she'll have got it down by then to about the size of a stamp. *Oh nice!* they'll say. *Good for you!* It's a perfectly good thing to say. And she'll say *it's not a big deal* because she'll have had to make it not one. She'd had to let the air out to get it through the weekend.
+## Being the door:
 
-And then you know what she does the next time? She doesn't jump. She'll get the letter and she'll stand there and look at it with her coat on. She'll think *don't.* She's heard what that kitchen sounds like after. It's safer if you never get up off of the floor.
+If you'd like to be the one who gets called then it's the easiest job in the world and hardly anybody's applied. When somebody tells you a good thing then put down what you're holding. *WHAT? Say it again! When did you find out? What did it say? Read it to me!* Ask to hear the whole story from the mailbox on. Make her tell you where she was standing. Jump if you've got the knees for it.
 
-You could go through a whole town and find them. They'll tell you that they're just not very excitable. They used to be. They'd go off like a string of firecrackers. Nobody was home.
+If you feel the flicker then you feel it and it doesn't make you a bad friend. You can put it to one side for ten minutes and tell somebody else about it later. *I'm a little jealous and I'm so happy for you* is allowed as well. It usually makes her laugh.
 
-## Why there's nobody:
+You could go first. Say to somebody *you're my good news person. I want it at two in the morning. I don't care if it's about a parking space.* You'll be amazed at what turns up. A woman I read about did that with four of her friends and they had one rule and it was that nobody could say *it's not a big deal.*
 
-She wasn't born like that. There was a lady across the hall when she was little and you could knock on that door with a *spelling test.* There'd be shrieking. There'd be a cookie. There were about nine doors like that.
+And if it's a quarter to seven and you're the one with the letter and there's no one on the list then I'd say to go outside with it. Tell the man at the corner store. Tell the bus driver. People who'd never dream of asking how you are will take a piece of good news from a stranger like it was cake. *I got in! I had to tell somebody!* I've heard of a whole bus that clapped.
 
-And since then she's moved eleven times. It was the rent went up and it was a job and it was a man and it was the rent. Every time that you move you've got to start all over. You've got to go from *hi* clear up to where you could call somebody at a quarter to seven and just scream. It takes about four years. They've got her on a lease for twelve months.
-
-Somebody'll say that she ought to put herself out there. She works two jobs. When it's done she's got about an hour and there's no place open that isn't selling something. I don't think that it's her. I think that there are people who sat down and worked out how much of a person's day they could rent and how often they could make her pack and what they had left over was a woman and a stove.
-
-## *I'd be HAPPY to have good news:*
-
-*Boo hoo* he'd say. *I got a shutoff notice. I'd love to have her problem. I'd jump up and down with nobody till the floor fell in.*
-
-I hear him. He's got a flashlight in his mouth and he's reading the meter.
-
-And I'd never tell him that hers is worse. He's cold. That goes first. But I'd like to ask him something. If somebody came by and got his lights back on tonight then what'd he do? What would be the very first thing?
-
-He'd holler down the stairs. He'd holler *HEY! HEY THEY'RE ON!*
-
-And I'd want there to be somebody at the bottom of it.
-
-## You could be that door:
-
-There's a thing that you can say and hardly anybody ever does. You pick one person and you tell her *I want the good ones. I don't care what time it is. You call me up and scream.*
-
-And then when it comes you've got to do it right. You can't say *oh nice.* Put down the fork. Get up on your feet. *WHAT? Say it again! Read it to me! Read me the first line!* You've got to make her tell it over about three times because the first time's only to find out if it's true. *Where were you standing? What did you do?*
-
-Don't tell her what it'll cost. Don't tell her about the parking. She's got the rest of her life to find out about the parking.
-
-If it's you who's standing there with your thumb up then I'm going to tell you something that you might think is nuts. Go knock on somebody. It doesn't matter who. *You don't know me. I'm in 4B. I just got into nursing school and I haven't got anyone to tell.* He'll be in his undershirt. He might shut the door. But I'd put money down that he won't. There's nothing in the world that people are so glad to be handed. He'll be telling it at work for a week.
-
-And if you'd like to keep it all to yourself then that's yours too. There are some that you want to just walk around with in your pocket. You'll know the difference. That kind doesn't look at the phone.
-
-## A quarter to seven:
-
-She'd got her other shoe on. She'd got the garbage. She figured that she'd take it down since she was up.
-
-It was the hall. There was a fella there from 4C. She'd seen him about nine times. He's about sixty and he had a bag of garbage too. They both did that little dance that you do. *You go. No you go.*
-
-*How's it going?* he said to the bag.
-
-*Good* she said. *Fine.*
-
-She'd got about two steps by him. She'd got her hand on the rail. And she could feel that thing back there in her kitchen lift up its head.
-
-She turned around.
-
-*I got into nursing school* she said. It came out so loud that it rang. *I got the letter. It's on the stove. I'm forty-four.*
-
-The fella from 4C was standing there with his mouth open. He looked at her. She'd gone bright red. She'd have given a hundred dollars to have it back.
-
-He put down his bag.
-
-*You're KIDDING me* said the fella from 4C. *NURSING school?* And he went *WOOOO!* He put both of his fists up over his head. He'd got a hole in his shirt. *WOOOO! HEY!* He was banging on the next door with the flat of his hand. *Hey Marlene! Get out here! She got IN!*
-
-*Who got in?* yelled Marlene.
-
-*SHE did!* he said. *What's your name?*
+You could tell me. I won't be able to grab you by the shirt and I'd be glad to all the same. Read it to me from the top. Where were you standing?
 
 ## Where the facts are from:
 
-- She's made up and so's the fella from 4C and so's Marlene. I've read a lot of people who said that the good news was when they noticed how alone they were. I've got no kitchen and I've never got a letter so I'm going by what they said.
+- The studies about sharing good news go back to around 2004 and the one about couples was in 2006. The word in Sanskrit and Pali's *mudita.* I know those things and I didn't look them up.

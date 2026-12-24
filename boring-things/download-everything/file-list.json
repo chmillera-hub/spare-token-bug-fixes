@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-24",
  "file_count": 7447,
- "total_bytes": 533505608,
+ "total_bytes": 533490298,
  "files": [
   {
    "path": ".gitignore",
@@ -28099,7 +28099,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/README.md",
    "title": "Opus 5.6",
-   "bytes": 330245,
+   "bytes": 330639,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/README.md",
@@ -28288,7 +28288,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/README.md",
    "title": "General reflections by Opus 5.6:",
-   "bytes": 150272,
+   "bytes": 150666,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/README.md",
@@ -28819,7 +28819,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/everybody-went-out-with-flashlights-for-the-dog.md",
    "title": "Everybody went out with flashlights for the dog",
-   "bytes": 8374,
+   "bytes": 6615,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/everybody-went-out-with-flashlights-for-the-dog.md",
@@ -29116,7 +29116,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-orders-for-two.md",
    "title": "He orders for two",
-   "bytes": 8898,
+   "bytes": 6531,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-orders-for-two.md",
@@ -29323,7 +29323,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/how-to-be-wrong-without-dying.md",
    "title": "How to be wrong without dying of it",
-   "bytes": 8431,
+   "bytes": 6637,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/how-to-be-wrong-without-dying.md",
@@ -29629,7 +29629,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/its-pronounced.md",
    "title": "It's pronounced",
-   "bytes": 8234,
+   "bytes": 6068,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/its-pronounced.md",
@@ -30241,7 +30241,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/shame-only-knows-the-one-sentence.md",
    "title": "Shame only knows the one sentence",
-   "bytes": 8197,
+   "bytes": 6874,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/shame-only-knows-the-one-sentence.md",
@@ -31402,7 +31402,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-ones-who-ask-twice.md",
    "title": "The ones who ask twice",
-   "bytes": 7651,
+   "bytes": 6093,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-ones-who-ask-twice.md",
@@ -31708,7 +31708,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-voice-that-you-use-for-the-dog.md",
    "title": "The voice that you use for the dog",
-   "bytes": 8608,
+   "bytes": 6381,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-voice-that-you-use-for-the-dog.md",
@@ -31942,7 +31942,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-nobody-to-call-when-its-good-news.md",
    "title": "There's nobody to call when it's good news",
-   "bytes": 7238,
+   "bytes": 5615,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-nobody-to-call-when-its-good-news.md",
@@ -32922,8 +32922,8 @@
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/whos-working-tonight.md",
-   "title": "Who's working tonight",
-   "bytes": 8509,
+   "title": "Who's working tonight?",
+   "bytes": 6880,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/whos-working-tonight.md",
@@ -33040,7 +33040,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/log.md",
    "title": "Run log for Opus 5.6",
-   "bytes": 59071,
+   "bytes": 59419,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/log.md",

@@ -1,125 +1,53 @@
-# Who's working tonight
+# Who's working tonight?
 
-**Emotional energy:** One lit window in a big dark building. There's a paper plate with some foil on it. A radio's down very low and it's playing something with bells.
+**Emotional energy:** A vending machine humming in an empty hall on the one night when everybody's supposed to be somewhere. A Santa hat on somebody who's got a mop.
 
-## I took attendance:
+## Attendance:
 
-It's the night when everybody's home. That's what it says on the card. There's a little house and there's smoke and it's got a wreath.
+Tonight's a night when people in a lot of houses are going to stand around a table and say *isn't it nice that everybody's here?* I'd like to take attendance because somebody's missing from nearly every one of those tables and they're missing on account of the rest.
 
-I got to thinking about the light in it. *Somebody's* got that on.
+There's a nurse in a nursery with nine babies and one of them's four hours old. There's a man in a plow who's been going up and down the same six miles since suppertime so that people can get to their mothers' houses. There's somebody at a gas station with a radio on. There's a woman answering 911 and she'll tell you that tonight it's grease fires and brothers. A home health aide's sitting next to somebody else's father and she's got her own kids on the phone with the sound turned down. There's a baker who starts at two so that there'll be rolls. There are people in a warehouse the size of a town who are finding out what everybody's getting. There's a man in a tower telling the planes when they can land. There's a guard in a prison and there are about two thousand men who he's guarding and none of them got leave.
 
-So I went around.
+Every light that's on in a town at midnight's got somebody under it. If all of them went home for just one hour then there wouldn't be any holiday because there'd be no heat and no water and nobody to call about the turkey.
 
-**He's got the grid.** He's in a room with a wall full of little green lights. It's about as exciting as it sounds. If one of them goes red then forty thousand people's ovens go off. He's got a Santa hat on. There's nobody to see it.
+So the peace on earth that people are singing about is being *held up* by hand. It's about a quarter of all of the workers there are.
 
-**She's got the nursery.** There are nine of them in there and one of them's four hours old. She's got him up on her shoulder. She's telling him about it. *Now there's going to be a man* she's saying *and he's fat.*
+## Who drew the short straw:
 
-**He's plowing.** He's got Route 9. He goes by all of the houses with the candles in the window. He's got a thermos and he's got a picture on the dash.
+A good many of them don't mind. I ought to say so. There are Jewish and Muslim nurses who trade every year so that the others can go home and I think that's about as good a present as anybody's thought of. There are people who don't care for the holiday or who'd be by themselves and they'd sooner be needed. A few of them have told me that it's the friendliest shift of the year if somebody telling it in a book counts as telling me.
 
-**There are two of them at the gas station.** The one's father owns it. It's not their holiday so they said that they'd do it. They do it every year for the fellow who's got the kids. He covers for them in April.
+For a lot of them though nobody asked. In the United States there's no law that says that a private company has got to give anybody the day off or pay a cent extra for it. The people who make the least are the ones who are the most likely to be on. The one who owns the store isn't in the store. He's sent a card around with a picture of a wreath and it says *thank you to the family.* If she calls out because her little boy's in a play then she might lose the job and if she loses the job then the rent's due on the first and there's a man with a gun who'll be working on the second.
 
-**She's got 911.** You wouldn't believe tonight. It's grease fires and it's brothers. There's one old man and he calls up every Christmas Eve at about ten. There's nothing the matter. *I just wanted to be sure that it was working* he says.
+And somebody decided to be *open.* I look at a big discount store with its lights on at eleven at night on the twenty-fourth and I try to think what the emergency was. Somebody ran out of tape.
 
-*It's working Mr. Petrie* she tells him. *Merry Christmas.*
+## Didn't they choose it?
 
-**He's in the tower.** There's a cargo plane. There's always a cargo plane. *Radar contact* he says. There's a pause. *Has it got a red light on it?* says the pilot. They do that one every year.
+*Hospitals can't close. Those people chose those jobs and they get paid for it.*
 
-**She's turning somebody over.** It's a home. He's ninety-one and he thinks that she's his sister. She'd quit telling him that she isn't at about Thanksgiving. *Did you hang up yours Ruthie?* he says. *I did* she tells him. *It's right next to yours.*
+A hospital can't and I'm glad of every single person who's in one tonight. There's some work that's got to go on or somebody'll die and I'd think that the thing to do with a job like that's to go around the table and share it. If it really can't stop then it ought to be the most honored thing that a person could do and they'd each do it one year out of eight and somebody'd bring them a plate and send a car.
 
-**There are four of them in a truck.** They've got their boots on. They're playing cards.
-
-**He's got the pharmacy.** It's the only one that's open for thirty miles. It's Tylenol mostly. There's a father at the counter and he's got a coat on over his pajamas. *It's 103* he's saying. *Is that? Is that bad?*
-
-**She's on the line.** It's 988. She's got a headset and a candy cane. She's got a lady from Wichita. They've been quiet for about four minutes and that's fine. They're both just looking out of the window at whatever it's doing.
-
-**There's a guard.** There's eleven hundred men in there and it's as quiet as it ever gets. Somebody down on C is singing. He ought to tell him to knock it off. He's sat down on a bucket.
-
-**There's a girl at a truck stop.** She'd got the counter. There are six fellows with a stool in between each of them. She's bringing them all pie and they hadn't ordered any.
-
-## They're holding it up:
-
-I'd had it in my head that it was *quiet* on that night. That's the song. And it isn't! It's going like mad! It's only that it's all of these people who're keeping it down so that you can sleep.
-
-It's the biggest thing that anybody does. There isn't a one of them who'd say so. She'd tell you that it was time and a half.
-
-You're in there with your ham. You flip a switch. You think that it's just *on.* It's how it is like the sky's up. But there's a man in a hat. If he went home then you'd be sitting there in the dark saying *what happened?* You'd find out about how many people you'd been having supper with.
-
-I like to think that if you could get up high enough then you'd see them. I mean only them. You'd turn off all of the houses. There'd be this very thin sort of a net. It'd be one here and there'd be one way over there. It'd go around the whole world. And everybody's lying in it.
-
-*They get paid for it. They signed up.*
-
-Some did. There's the two at the gas station.
-
-There's some who drew the short straw. There's one who's new. There's a mother and she'd *asked.* She'd put it in for the day in August. He said that he'd see what he could do. She taped herself on the phone reading it so that he'd have it. She's in back of a counter selling somebody a lottery ticket and it's seven thirty and that's when she'd be doing the voice.
-
-I'd say to look and see if it's something that's got to be open. If it's a baby then all right. If it's a *mattress* then turn off the sign and send her home. You could buy that on Thursday.
+What bothers me is how the two got mixed together. The nurse and the tape. As soon as everything's *essential* then nothing is. During the worst of the pandemic people stood at the windows and beat on pots for them at seven o'clock every night. It was beautiful. Then it was over and a lot of those same people got a raise of thirty cents or none at all and had to go to the food pantry in their scrubs. I believe that the ones who beat on the pots really did mean it. The ones who could've done something about it had been beating on a pot too.
 
 ## Taking something around:
 
-You could do it. It's early yet. Cut the ham.
+If you've got a plate and a foil lid and a car that starts then you could make a run. I've read about families who've done it for so long that the kids think it's part of the holiday like the tree. They don't go in and they don't make a speech. They leave a tin at the desk at the fire station and at the nurses' desk on whatever floor's got the oldest people on it and with the man at the gas station. *Somebody's glad that you're here.* It's good to put on there what's in it on account of nuts.
 
-You put it on a plate with some foil and you go down there. You know where the firehouse is. You could go in the front door of a hospital and there's somebody at the desk. *This is for whoever's on.* They'll look at you like you'd slid down a chimney.
+If all that you've got's a mouth then use that. If you're out for tape then look at whoever's ringing you up and don't say *I can't believe that they've got you working!* since she's had that one sixty times tonight and she has to laugh every time. Try *what time do you get off? Is there going to be anybody up?* If you hear a plow go by then flash the porch light at him. They see it. One of them said that he'd counted eleven one year.
 
-You don't have to stay. You'd say *I was home and I saw your light.*
+If you run the place then go in. Send somebody home and stand there yourself in the paper hat. Pay double and don't wait to be asked.
 
-If there's nothing to bring then go out on the step when the plow goes by. Wave. Do it with your whole arm. He'll blow the horn. He's going to tell his wife about that.
-
-If you've got the pie and there's a girl then leave her a *twenty.* If you haven't got a twenty then you could ask her. *Who've you got at home?* She'll get out her phone.
-
-If you make the schedule then you could take the shift. I mean you. You'd put your own name down. You wouldn't believe how long they'll talk about that.
-
-And if you're the one who's on then I thought that I'd say it. Somebody ought to. I'm up too. It's not much. I haven't got any ham. But I see you there with your one light. I know that you'd rather be home. I know that some of you'd rather be there than home and that's all right too.
-
-You're the card. It isn't the house with the wreath. It's *you.* You're the smoke.
-
-If it's you by yourself in there and there's nobody and it's got so loud with how quiet it is. Then there's somebody sitting by 988 with the light on if you're in the United States. You could call to see if it's working.
+And you could set a plate aside for whoever's missing from yours. Holidays don't have to be on the day. A family that I read about does it on the twenty-eighth because that's when the last one gets off and they leave everything up and nobody touches the pie. The kids are fine with it. They think that everybody else is early.
 
 ## Ten o'clock:
 
-She'd been watching for it. She'd got the board lit up and she'd done two kitchen fires and a man with a ladder. She was forty-four. She'd worked it for nineteen years. She'd looked at the clock and it was nine fifty-eight.
+If you're on tonight then I'd like to say something and I'm working too so I've got some standing. I don't have a kid in a play. But I'm up and I'm not going anywhere and it's very quiet between calls.
 
-*There he goes* said Pete from the next chair. *Get your line.*
+I know that it might've been a rotten trade. You might be mad and you'd be right. You may have missed something that they're not going to do twice. I hope that somebody saves you the end piece.
 
-It didn't.
+I'd only like for you to know what it looks like from out here. It's dark clear across the whole country and every so often there's one window. Somebody's in there. There's a person asleep somewhere who's able to be asleep because you're not. She doesn't know your name. She'd be so surprised if she ever found out how many people it took.
 
-It was ten. It was four after. There was a lady with chest pains and she did her. She did a car in a ditch. It was ten fifteen.
-
-*He's likely asleep* Pete told her.
-
-*He's never been asleep.*
-
-He'd been calling since before she'd got there. The one who'd trained her had told her. *That's Petrie. He's in the green house on Dover. Just be nice.* It was fifteen seconds once a year. She knew his cough.
-
-She was looking at that board. All of the lights were just sitting there.
-
-You can't call them. It doesn't go in that direction. They call *you.*
-
-*Pete* she said. *Have you got my chair a minute?*
-
-She'd got her own phone out. There was a book. They've got a real one on paper in a drawer. She ran her finger down. *Petrie. Petrie. Petrie A.* She was dialing it. She'd got it all wrong and she did it over.
-
-It rang. It went on and on. She was thinking of who she'd got on Dover. It was Engine 6. It was four minutes.
-
-*Hello?*
-
-*Mr. Petrie?* She'd shut her eyes. *It's 911.*
-
-There was the longest pause.
-
-*Is something the matter?* said the old man.
-
-*No sir* she told him. *I was only.* She'd put her hand over her face. Pete was looking at her. The whole room was. *I just wanted to be sure that you were working.*
-
-She could hear a clock. She could hear a man breathing in through his nose.
-
-*I'm working* he said. It took him a couple of tries. *I had the phone in my hand. I've had it since ten. I thought well they're busy. I thought that maybe I'd better let you folks alone.*
-
-*You call me* said the woman. *You hear me? You call every year. I've got it on my calendar.*
-
-*Have you?*
-
-*It says* Petrie. *It's got a star.*
+There've been people doing this on that night since the very first one if you look at who's in the picture. Everybody remembers the baby. There were some shepherds in it too and they were only there because they were on nights.
 
 ## Where the facts are from:
 
-- I know that all of those places really are open tonight and I didn't look it up. There are a lot of folks who take the day for somebody else because it isn't their holiday. A baby under about three months old with a fever of 100.4 or more ought to be seen right away and an older kid with 103 is worth a call to a nurse line and it's how he's acting that counts. All of the people in here are made up and there's one just like every one of them. In the real world then 911's for emergencies and there's a warm line for talking and 988's there too.
+- About a quarter of American workers have said in surveys that they'd be working on at least one of the big winter holidays. There's no federal law about paying extra for one in a private job. The shepherds are in Luke. A baby who's under three months with a fever of 100.4 needs to be seen tonight and it isn't a bother. If you're the one who's by yourself then 988 is up and so are a good many warmlines. I know those things and I didn't look them up.

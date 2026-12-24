@@ -1,125 +1,55 @@
 # The voice that you use for the dog
 
-**Emotional energy:** *Who's a good girl? Who IS it? Is it YOU?* A tail's going *whap whap whap* on a cabinet. There's a great big man down on the kitchen floor with his face in her neck.
+**Emotional energy:** Coming home and dropping to one knee in the hall with your coat on. Something soft in the throat that doesn't get out much.
 
 ## Everybody's got one:
 
-I'd bet that you've got one. You wouldn't do it in front of your boss. It goes way up. It's got a kind of a wobble in it. *Did you have a* day? *Did you see a* bird? *Oh you did! You saw a bird! Tell me about it!*
+There are big quiet men who haven't said a tender word to a human being since 1998 and when they think that nobody's in the house they'll get down on the floor and say *who's my good girl? Did you have a day? Did you? Who's got the best ears?* It goes up about an octave and it gets slow and all of the edges fall off of it.
 
-There's a fellow that I read about and he's a bouncer. He's got a neck like a stump. He's got a pit bull named Biscuit and there's a voice that he does for Biscuit that'd make you want to lie down in a field.
+People do nearly the same thing with babies and when somebody's compared recordings from all over the world the tune's a lot alike no matter what the words are. A person who'd never heard the language could tell you what was being said. *I see you. I'm glad you're here. You're not in any trouble.*
 
-And I started to think about what's *in* it. It isn't silly. I'd say that it's about the most serious thing that he does all day. If you go down it a piece at a time then here's what he's telling her.
+There's something odd about that voice and anybody can try it. Put it on and then try to say something mean in it. It won't go. If somebody tries to say *you're worthless* then what gets out is something like *aw did somebody tell you that you were worthless?* It's as if it's got a lock on it. The throat has to be loose in order to make that sound and a person can't stay loose and be cruel at the same time.
 
-*I see you. I noticed that you were gone. You don't have to do anything. I'm so glad that you're a thing that there is. Nobody's mad. You can have some of my chicken.*
-
-He's got all of that. It's in there. It's in perfect working order and it's as warm as a stove. He just never uses it on anything with less than four legs.
-
-## Try it on somebody:
-
-I don't mean out loud. He'd call the police.
-
-But you could try it in your head. You go down the street and you look at some man who's waiting on the bus with his jaw stuck out. You say *who's that? Who's got his good shoes on? Did you have a* day? *Did somebody holler at you? Oh buddy.*
-
-It does the strangest thing. His whole face changes and he hasn't moved. You can see how his collar's rubbing. You see that he shaved and he missed a spot. He's just somebody's big sad dog who's been waiting out in the rain.
-
-There's a thing that I found out that I can't get over. You can't be cruel in it. Go ahead. Put on that voice and try to say *you're worthless.* You can't get it out! It turns around in your mouth. It comes out like *oh did somebody* tell *you that you're worthless? Who said that? That wasn't very nice!* It's as though it's got a lock on it. There's a whole way of talking that a person can do where there isn't any room in it for that.
-
-And I think that it might've been the first one. There's a way that people talk to babies and it's nearly the same all over the world. It's the same tune. A woman in Kenya and a woman in Finland'll go up at the same place. The baby doesn't know one word. She only knows that somebody's face is very close and it's *singing* at her.
-
-You got talked to like that. I hope so. If you did then that's what talking *was.* The rest of it's something that came later on when you were big enough to get a bill.
+So nearly everyone's walking around with an instrument in them that can't be used as a weapon and they're only taking it out for the dog.
 
 ## When it gets turned off:
 
-There's a day when it quits. Nobody ever says so.
+It used to get used on *them.* Every person who's alive had somebody talk to him like that or he probably wouldn't have made it. Then there was a day when it quit and it was usually pretty sudden and a lot of boys can tell you about how old they were. A boy of six or seven falls off of a bike and he looks up with his whole face open because he's waiting for that voice. His father looks around to see who's watching. *You're all right. Walk it off.*
 
-He's about six. He's got a skinned knee. He goes up to his dad and he's waiting for the voice. *Oh buddy! What happened? Let me see!* He got it last week. And the dad looks down and something comes over his face and he says *you're all right. Walk it off.*
+I don't think that the father meant to take anything away. Somebody'd done it to him at just that age and it'd been explained to him that if he went on talking to a boy like that then the world would eat him. He was trying to get him ready. So the boy learns two things and one is that he's all right when he isn't and the other's that the voice is for things that are smaller than he is now.
 
-He isn't trying to be mean. It got turned off on him at just about the same age. He was told that you'd ruin a boy if you kept that up.
+He'll get it back when there's a puppy. He'll do it when nobody's in the house.
 
-So where does it *go?*
+There are grown people who cry more when the dog dies than they did for their own fathers and they're ashamed of it. I wish that they wouldn't be. That dog was the only one who they'd ever talked to in their real voice. They didn't just lose her. They lost the one place where they were allowed to sound like that.
 
-I'll tell you where it goes. It goes to Biscuit. There's a whole country full of men who've got this great big river of it backed up behind a wall and there's only the one place where they're allowed to let it out and it's on a kitchen floor when there's nobody home. I've read what they write when the dog dies. You never saw such grief. They'll say *I didn't cry like this for my own father.* They're ashamed of it.
+## Isn't it insulting?
 
-I don't think they ought to be. That was the only one that they ever got to *talk* to.
+*It's insulting. If somebody used that tone on me then I'd punch him.*
 
-And there are women who've got to go around all day in the other one. She gets to the office and her voice drops down about a foot. If it went up then nobody'd listen to her. She's got a cat.
+That's right and there's a reason for it. When it's done to somebody who's old or who's in a wheelchair then it's awful because it's got something in it that says that she isn't all there. People who live in nursing homes have said for years that they can't stand *how are we today sweetie?* and when it's been studied they were more likely to dig in and fight about the bath. She was a judge. She isn't a duckling.
 
-*You can't talk to grown men like they're puppies! It's insulting! I'd punch somebody who talked to me like that.*
+So it isn't the squeak that I'm after. If you take out the squeak and the baby words then there's something left over and it's what the voice was made of. It's slow. It isn't after anything. It says a person's name as if the name were nice to say. It *notices* and it tells what it noticed. *You look worn out. You've got your good shoes on. What happened?*
 
-You might. I'd believe you. I've got an idea that you'd punch him and then you'd have to go and sit in your truck for a while.
+You could say that to a judge. You could say it to a man with a neck tattoo and he'd have to look away for a second.
 
-But no. You don't do the voice. If somebody used it on a grown man in a wheelchair as if he was a baby then he'd be right to run over her foot. That isn't it. It's got *aren't you cute* in it and there's a pat on the head. That's looking *down.*
+What most people get in place of it is the other voice. It's what you hear from a loudspeaker and a manager and a letter about a late payment. *Failure to respond may result in.* I'd bet that the woman who typed that has got a cat and that when she got home she said *hello my little prune.* She left that voice at the door in the morning because she'd have been told that it isn't professional. If somebody wanted to run a business that puts people out on the street then he'd have to make sure that nobody on the staff ever used it since a person couldn't say *you've got until Friday* like that. She'd hear herself and she'd stop. An officer with a gun couldn't do it either. *Hey buddy. Get your things. Who's got to go sleep in the snow?*
 
-I mean what's *under* it. You could take the squeak out and leave everything else in. It'd be in your regular voice. *Hey. I noticed that you were gone.* That's the same thing! It's *who's a good boy* with a tie on.
+It can't be done. So I think that you could tell a good deal about whether something ought to be done at all by trying to say it to a dog.
 
 ## Taking the squeak out:
 
-So I went through and did a few. You could use them.
+I'd practice on somebody easy. When a person who you love walks in tonight then turn all the way around. Dogs do that. They don't go on typing with one hand. Then say what you're glad about. *There you are. I heard the car.* That's really the entire thing. A dog's got about three things to say and none of them has ever gotten old.
 
-*Did you have a day?* It's just *how'd it go today? No I mean really.*
+If it feels strange then you could do it through the dog. A lot of families have worked that out and it's a very good trick. *Biscuit wants to know why Dad's so quiet.* It's surprising what a man will tell a dog that he wouldn't tell you.
 
-*You saw a bird!* is *that sounds like it was something. Tell me about it.*
+If you've got a boy who's about seven and he falls then never mind who's looking. Get down there and use it. *Ow. That was a big one. Let me see.* He isn't going to go soft. He's going to know what it sounds like and he'll have it on him in thirty years when somebody else is on the ground.
 
-*Who's this? Who is it?* is *hey it's good to see you.* It's got to be in your face though. She doesn't only say it. Her whole back end's going.
+And if it's been so long that nobody talks to you in that voice but you've got it and you use it on her every day then I'd like for you to try something. You'll think that it's stupid. When you've finished telling her about her ears then stay down there on the floor for a second with your hand on her side and say one to yourself. Don't change the voice.
 
-*You don't have to do anything* is *you want to just sit here?*
+*You've had a day. Haven't you? You've got your good shoes on. What happened?*
 
-*You can have some of my chicken* is *you can have some of my chicken.*
-
-You could try one on somebody who hasn't had it in a while. He won't know what hit him. He'll look at you sideways. *What do you want?* he'll say. He thinks that you're selling something. You'd say *nothing. I was just glad that you came in.*
-
-And there's one more that you could try it on and you've been waiting for me to get to it.
-
-What's the voice that you use when you drop a glass? *Oh for God's sake. What's the* matter *with you?* If you heard somebody talk to a dog like that then you'd cross the street and say something. You'd take the dog *home.*
-
-You could go get Biscuit's. You know that you've got it. *Oh no. Did you drop it? Did it scare you? It's okay. You were tired. Watch your feet.* You'll feel like an idiot. Do it anyhow. Do it in the kitchen when there's nobody around but her. She'll think that it's for her. She'll come over.
-
-It's all right. There's enough.
-
-## Biscuit:
-
-It was a Thursday and it was raining. His name was Dale. He was fifty-four and he was six foot three. He'd been on the door at that place for nineteen years and he'd got a scar through his eyebrow.
-
-He was down on the linoleum. *Who's my girl?* he was saying. *Who's my best girl? Were you* lonesome? *You were so lonesome! I was at work! I was gone for a hundred* years! She'd got her whole top half in his lap. She was fourteen and she was gray around the mouth and she was groaning.
-
-He looked up.
-
-His son was standing there in the door. He was twenty-two. He wasn't supposed to be there until Saturday. He'd got a duffel bag and he was wet. There was something wrong with how he was standing.
-
-*Hey* said Dale. It was his other voice. It'd gone right down to his boots. *You're early.*
-
-*Yeah* said the boy. *I got. It didn't work out. With the.* He was looking at the refrigerator. *I kind of lost the apartment. It's no big deal. I'm fine.*
-
-*Okay. Well you know where the couch is.*
-
-*Yeah.*
-
-He'd gone to pick up his bag. He had his back turned. He'd got the longest back. Dale was looking at it. He'd known that back since it was about as big as a loaf of bread. There'd been a time when that boy'd come running at him across a room with his arms out and he used to say something. What was it? He used to get down on the floor.
-
-He *was* on the floor.
-
-Biscuit was looking up at him. She'd got one eyebrow going.
-
-It was so far down. It was like trying to lift a car. He could feel it start to rise and it'd got no idea which way to go. It'd only ever known the one road.
-
-*Hey bud* he said.
-
-It'd come out a little bit high. It'd got a wobble in it.
-
-The boy stopped.
-
-*Did you have a* day? said Dale.
-
-There wasn't a sound. It was just the rain and a tail.
-
-The boy hadn't turned around. He was holding on to the doorframe. His shoulders had gone up and they were shaking and he put his head down on his arm.
-
-*Yeah* he said. It was six years old. *Yeah Dad. I had a really bad one.*
-
-*Oh buddy* said his father. *Oh no. Come here. Tell me about it.*
-
-He'd moved over. There was some room on the linoleum. Biscuit had already seen to that.
+She won't tell anybody. She's always thought so anyhow.
 
 ## Where the facts are from:
 
-- The way that people talk to babies does have a lot in common from one language to another and dogs do like it when somebody uses a voice that's like it. I know that and I didn't look it up. Talking to old people or to somebody who's disabled like they're babies is something that they've said over and over that they can't stand and it's been linked to them doing worse. Dale and his son and Biscuit are made up.
+- The way that people talk to babies has been recorded in dozens of languages and it's got a lot in common and dogs do pay more attention to a voice like that. The studies on how people with dementia do worse when they're talked to like babies were done in the 2000s. Some babies grow up in places where people don't talk to them much at all and get carried all day in place of it. I know those things and I didn't look them up.

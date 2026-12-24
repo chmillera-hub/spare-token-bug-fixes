@@ -1,116 +1,57 @@
 # It's pronounced
 
-**Emotional energy:** *I'm going to butcher this* says the teacher.
+**Emotional energy:** A teacher squinting at a list and a child who already knows which one she's stopped on. Being called something and taking a tenth of a second to remember that it's you.
 
-She's got the list. She's got to the *N's.* You can hear her take a run at it. *Nuh. Nug. Ngo...* She laughs. She looks up. *I'm so sorry. Is there something else you go by?*
+## The pause on the list:
 
-There are twenty-six of them and they're all turning around to see who it is.
+There's a certain pause and people who've heard it can feel it before it gets there. A teacher's going down the names on the first day. *Jennifer. Michael. Sarah.* Then she stops and brings the paper up closer to her face and laughs a little. *Oh boy. I'm so sorry. I'm going to butcher this.* Twenty-six heads turn around to see who it is.
 
-He's six years old. He's got a new backpack. He's had that name since before he was born. His grandmother went up a mountain for it. She was gone for two days and she fasted and she came down with it in her mouth. It means *the sound of water a long way off that lets you know you're nearly home.*
+There's a boy sitting there with a name that means something. It might be the sound of water a long way off. His grandmother picked it out and she whispered it in his ear before anybody else in the world had ever said one word to him. He's six. *You can call me Nick* he says.
 
-*You can call me Nick* he says.
+*Nick!* says the teacher and she's so relieved. She isn't a bad woman. She'll never know what just went by.
 
-*Oh perfect!* says the teacher. *Nick! I can do Nick.*
-
-## So he's Nick:
-
-It's on his locker. It's on his shirt at the tire place. *Hey Nick!* they'll yell. They like him. He's a good guy. He's always been so easygoing about it.
-
-He's nineteen years in. He's got a girlfriend and she calls him Nicky.
-
-He told himself that it's not a big deal. It's only a noise. It's only so that people'd know who to look at.
-
-But there's a funny thing that happens. If you holler *Nick* across the lot then he'll turn around. He'll turn all of the way around with a smile on. But there's about a tenth of a second there. It's got to go in the office first. *That's me. They mean me.* And he sends somebody out.
-
-There's only the one person who can get him with the other one. She's eighty-eight now and she's in a home. She doesn't know what year it is. He'll come in with his coat on and she'll look up and she'll say it. It's got that dip in the middle like a boat going over a wave.
-
-And he's not in the office. He's right *there.* He's there in his feet and his hands. He's about four. He didn't have to send anybody.
-
-He goes on Wednesdays. He sits there and she says it. He's got nobody else to do it.
-
-He'd done the arithmetic on that one night in the truck. He'd thought *when she goes then nobody's going to know what I'm called.*
+So he's Nick for the next nineteen years. If somebody yells it across a parking lot then he'll turn around with a smile on. But there's about a tenth of a second there every time. It's got to go to an office first and somebody in there has to say *that's you.* He does that forty times a day. Nobody's ever seen it but him.
 
 ## It wasn't that she couldn't:
 
-She can say *Tchaikovsky.* I'll put that up there. She can say *Schwarzenegger* and she can say *Dostoyevsky* and *hors d'oeuvres.* There's a dinosaur with nine syllables and she had the whole class doing it by lunch.
+A person who can say *Tchaikovsky* and *Schwarzenegger* and *Dostoevsky* can say that boy's name. There are eight-year-olds who can say *pachycephalosaurus* because they love it. Anybody can learn to say anything if they think that whoever it belongs to is worth the trouble.
 
-She's got a mouth. It'll go around whatever she thinks it's worth going around.
+That's what he found out at six. Nobody told him that he wasn't worth it. They only told him that it was a bit much. So he did what a polite child does and handed over something smaller that'd fit in their mouths and he's been making himself smaller for people ever since.
 
-She didn't mean one thing by it. She was scared! She'd got twenty-six new faces and she didn't want to embarrass him. She'd thought that she was being kind. *Is there something else you go by?* She'd have cried if you told her.
-
-But he heard it. He's six. What he heard was *the thing that your grandmother went up a mountain for is a problem that I'm having.* He looked at all of those faces and he did what you'd do. He reached up and he took it off like a hat. He put it in his backpack. He said *it's okay.* He said it to make *her* feel better.
-
-That's how it goes with the littlest ones. They'll hand over anything if you look like you're having trouble.
+It turns up on paper too. People have sent out thousands of made-up job applications that were the same in every way except for the name on top and the ones with a name that sounded white got called back around half again as often in one of the first of those. So when he puts *Nick* on it then he isn't being ashamed of anything. He's got a rent to pay and he knows what the price is of being called what his grandmother called him. If he can't get the call then he can't get the job and if he can't get the job then there's a man with a badge and a gun who shows up about the rent. They'll have the name spelled right on *that* paper.
 
 ## They've done it with a pen:
 
-I'd be leaving out the big part if I said that it was only shy teachers.
+It hasn't always been an accident. One of the very first things that people do when they want to own somebody is to take the name off.
 
-There was a man on a dock with a ledger and he was in a hurry. There was a man at a school and he'd got a whole line of kids who they'd took off of their mothers. He had a pointer. There was a list of names up on the board and it was *John* and *James* and *Mary* and he had them each go up and pick one. They didn't know what the marks were. They'd point at whichever. If you answered to the other one after that then you didn't get supper.
+People who were brought over in chains had names that'd been in the family since before there was a London and somebody wrote down *Caesar* or *Toby* and beat them until they'd answer to it. At the boarding schools for Native children a man would stand at a blackboard with a list of English ones and hand a pointer to a child who couldn't read and tell him to touch one. That was who he was. If he used the other one then he'd have soap in his mouth. Turks and Bulgarians and Koreans under Japan and a good many others have had an official go through the whole country with a form.
 
-And there was a fella on a porch with a riding crop. He'd bought somebody. The first thing that he did was he told him what he was called.
+They wouldn't have gone to so much trouble if a name were only a noise. They knew that it was the handle that a person's whole family's got a hold of him by.
 
-They all knew. You don't need a chain if you can do that. You take a person's name and you've got ahold of the thread that goes back. It's his mother's voice. It's what they yelled when he was too near the river. You cut that and he's just standing there. He's nobody's. You could put him in a book under *two mules and a plow.*
+It works on numbers as well. Somebody goes into a prison or a camp and for years he's a number. People who've gotten out will tell you that what finally broke them open was a stranger who read it off of a bag and said it *right* and put a *mister* in front.
 
-There's one who wouldn't. They whipped him till he said it. He'd say *Toby.* He went home and in the dark he said the other one to his baby. He said it right in her ear. She said it to hers. It took about two hundred years and it got kind of worn down but it was in there. Somebody went and found it.
+## *I get called the wrong thing all the time:*
 
-That's how strong it is. It's only a noise.
+*It's not a big deal. Nobody means anything by it. People have trouble with my name too and I don't make a fuss.*
 
-## *I get called wrong all the time:*
+That might be so and I'd never tell anybody that he's got to mind. Some people like a nickname and picked it out themselves and it's as much theirs as the other one. Some like having an outside name and keeping the real one at home where it won't get dirty. That's a good reason and it isn't anybody else's business.
 
-*Mine's Stephen with a PH* he'd say. *They've been saying Steffen my whole life. I don't make a thing of it. You've got to pick your battles. Some people just can't roll an R. My neighbor's tried for nine years and he sounds like he's choking. Are you going to tell him he's a bad man?*
+I'd only ask whether he ever got a choice. If somebody says that it isn't a big deal then I'd like to hear it from the one who's been answering to it.
 
-No! I'd like to meet that neighbor. He's been choking for *nine years.* He's still trying to get it. You ever have anybody work that long to get to you?
+## How to ask:
 
-That's all it is. It isn't about if you get it right. He'd let you say it wrong till the cows come home if he could see you reaching.
+It takes about nine seconds and it feels a little awkward and nobody's ever died of that. *I want to get your name right. Would you say it for me?* Then say it back. You'll get it wrong. Say it again. Don't laugh and don't apologize for five minutes because then he's got to look after you. *Is that closer? Which part am I missing?* Write it down the way that it sounds and put it in your phone. The next time that you see him say it.
 
-And Stephen can go by whatever he likes. There's many a person who picked a new one and it fits like a glove. He *picked* it. That's his own hand on it. I'd call him Moonbeam if he wanted.
+If you get it wrong in front of people then just fix it and go on. *Sorry it's* and then his name. That's all.
 
-## How you ask:
+Don't say *do you have something shorter?* If he's got one then he'll offer it.
 
-You're going to run into one on a list. You'll feel your face get hot. *Don't* say that you're going to butcher it.
+I've read a lot of people telling what it's like when it happens. They'll have been Nick or Lily or Joe at some place for eleven years. There'll be a new man on the loading dock who asks and he gets it on about the fourth try. *Did I say it?* he says. And they've got to go and look for something in the back for a minute. Nobody'd said it out loud since the funeral. It was in somebody's mouth again and it had some grease on it and a different accent and it was *right.*
 
-Say *I want to get this right. Would you say it for me?* And then hush. Look at his mouth. Say it back. *Like that?* He'll say *almost.* Say it over. It's about four seconds. You'll feel dumb. That's fine. You go ahead and feel dumb so that he doesn't have to.
+If it's yours that's been put away then you might let one person have it. You don't have to make an announcement. *My name's really* you could say and then just say it. Say it the way that she did.
 
-Then write it down how it sounds. Put it on your hand. And the next day *use* it. Say it when there's nobody else around. Say it just to say good morning.
-
-If you've known him for a long time then you can still ask. It's a little scarier. *I've been calling you that for nine years and I never asked. Is that what your mother calls you?*
-
-And if you're the one with it in the backpack then you don't owe it to anybody. You might like Nick. You might want to keep the other one for in the house where nobody'll step on it. But if you wanted to then you could try it on one person. Pick somebody who's got a good mouth.
-
-## Wednesday at the tire place:
-
-There's a new guy. He's about sixty and he does the alignments. He's got a big gray mustache and he's from someplace. They were eating lunch on a couple of tires.
-
-*Nick* said the new guy. He was chewing. He was looking at him out of the side of his eye. *That is not a Nick.*
-
-*What?*
-
-*Your face. I look at it. I think who did that? That is not a Nick face.* He shrugged. *Me they call Bob. You think I am Bob? I am here for thirty-one years. Bob is a guy who changes tires. He is okay. I send him to work.* He wiped his mustache. *What do they call you?*
-
-You could hear the compressor kick on.
-
-He hadn't had it out in the daylight in so long. He'd got a sandwich in his hand. He looked at it. He thought that he could just say *Nick.* He could laugh.
-
-He said it. It came out rusty. It had the dip in it.
-
-The man from someplace had quit chewing. He'd leaned in. He'd got one hand up behind his ear.
-
-*Again* he said. *Slow. I am old.*
-
-He said it slow.
-
-And the man tried it. It was terrible! It sounded like a bicycle going down the stairs. He tried it over. He'd got his eyes shut and his whole mustache was working. He'd put down his lunch. He said it and he said it. He was going at it like he'd go at a rusted bolt. There was a customer and he held up one finger at her. *Moment.*
-
-And then he got it. It went over the wave.
-
-He opened up his eyes.
-
-*There* said the man. *There you are. Hello.*
-
-And there wasn't any tenth of a second.
+She'd whispered it. She wanted you to be the first one to know.
 
 ## Where the facts are from:
 
-- He's made up and so's the teacher and the man with the mustache. The name's made up too and I didn't say what language because I didn't want to put a wrong one in anybody's grandmother's mouth.
-- It's true that boarding schools in the United States and Canada made Native children take English names and punished them for using their own and that people who were enslaved got renamed by the ones who bought them. The one who said Toby is in a famous book about a family that went looking. I know those things and I didn't look them up.
+- The study with the job applications was in 2004 and it was half again as many calls. Later ones have found a smaller gap in some places and a big one in others. The man at the blackboard with a pointer is in a book by Luther Standing Bear about what was done to him at Carlisle in 1879. I know those things and I didn't look them up.

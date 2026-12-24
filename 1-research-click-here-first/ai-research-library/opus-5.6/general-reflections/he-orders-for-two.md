@@ -1,125 +1,49 @@
 # He orders for two
 
-**Emotional energy:** A red leather booth and a little lamp. There's steam going up off of a plate of veal. Across from it there's a man in a tie and he's nodding as if somebody'd just said something.
+**Emotional energy:** Steam lifting off of a plate that nobody's going to touch. A booth that's got somebody missing on one side of it and isn't sad in the way that people think.
 
-## Every Thursday:
+## The other plate:
 
-They all know him. He's Mr. Abruzzi. He gets there at six.
+In a good many restaurants there's a person who gets a table for two every week and orders for both of them. He has the fish and she has the veal. The plate sits there across from him and gets cold and he'll look up now and then and say something to it. The people at the next table lower their voices. *It's been four years* somebody'll whisper. *It isn't healthy. Somebody ought to talk to him.*
 
-*Two?* they'll say.
+I'd like to say something for him because I think that people have mixed him up with somebody else.
 
-*Two* he says.
+They think that he doesn't know. They picture a man who's lost his mind and believes that his wife's stuck in traffic. He knows exactly where she is. He could tell you the date and what the weather was. What he's doing isn't pretending because pretending's when you act as though something's so and he's acting as though something *was* so. He ate with one person for fifty-one years. He's having supper with that.
 
-He'll sit on the one side. They bring the bread. He'll butter a piece and he'll put it on the other plate. He's always got the fish. *And the lady will have the veal* he tells them. It's been the veal since 1971.
+## *You've got to let go:*
 
-It'll sit there. It gets cold. He's talking. It's not loud. He's telling her about the drain. He'll stop and he'll wait and he laughs. He'll get about halfway through his fish and he'll look over there and he'll say *you're not eating.*
+It's such an odd piece of advice when somebody holds it up to the light. Let go of what? He hasn't got a hold of *her.* She's gone and there wasn't any holding on to her and he tried. What he's got is the shape that she left. If he let go of that then there'd be a man in a booth who'd never been married to anybody.
 
-There was a new busboy one time. He was only trying to be good. He walked up and he said *you want me to get this out of your way sir?* and he put his hand on it.
+For a long time the experts did say that. They thought that grief was a kind of a job where you had to pull all of your love back out of the person who'd died so that you could spend it on somebody else. More lately a good many of the people who study it have started to say what widows had been saying all along. Most people don't cut the string. They let it change into another kind of a string. They talk to him while they're driving. They wear the watch. In a great many homes in Japan there's a small cupboard with a picture in it and people put out a bowl of rice in the morning and tell their grandmother what's going on. Nobody phones a doctor about it. In Mexico there's a night when the whole town brings supper out to the graves and there's music and somebody's put out his favorite brand of cigarettes.
 
-The whole place quit breathing.
+If he lived there then he'd be ordinary. He'd only be a bit odd for doing it in a restaurant.
 
-*She isn't finished* said Mr. Abruzzi.
+## Who set the clock:
 
-## What people say about it:
+There's a clock on him and he didn't wind it. In 2022 the American psychiatrists put a new illness in their book and it's for people who are grieving too much after a year. There are some who really can't get up off of the floor and who want to die and they need somebody and it's a good thing if having a name for it will get them a visit that's paid for. I'm not against that part.
 
-You'll hear them in the other booths. *Oh that's so sad. Somebody ought to talk to him. It isn't healthy. It's been four years!*
+But I notice that it's got a *number* on it. Before that people wore black for a year or for the rest of their lives if they felt like it and everybody who passed them knew to be gentle. It was a kind of a sign that said *go easy with this one.* Then it got shorter. The usual thing in an American job now is three days and in most states there's no law that says that they've got to give anybody one. That's three days for a person who you've slept next to for half a century. On the fourth day he's supposed to be asking people whether they want a receipt.
 
-There's a word for it. They put it in the book not long ago. If you've been at it for longer than a year and it's got you by the throat yet then you've got a *disorder.*
+So I don't think that the clock was set by anybody who was thinking about grief. It was set by somebody who needed the register covered. If a man can't afford to miss a week because of the rent and there's a deputy with a gun who sees to the rent then he'll have to be all right by Thursday. Then a doctor will look at him a year later when it's all stuck in his throat and he'll call it a disorder and he won't write down who did it.
 
-I want to be fair about that. There are some people who fell in and can't get up. It's been three years and she hasn't opened a window. She's in there with the phone off. She'd like to get out and she can't find the door. If there's something that'd help her then I'd want for her to have it. If it's got to have a number so that somebody'll pay for it then give it a number.
+## What it does for him:
 
-But I look at Mr. Abruzzi. He shaved. He's got a clean collar. He tips. He asks the waitress about her kid. He knows *perfectly well.* If you asked him then he'd tell you the date. He isn't confused about where she is.
+It gets him into a clean shirt. That's nothing to sneeze at. He shaves for it. A good many men of his age who lose a wife are dead within the year themselves because they quit eating and nobody saw. He's got somewhere to be at six on Thursday and there's a girl who brings him the bread and she'd notice.
 
-He'd only like to have dinner with his wife.
+And I think that there's something about ordering the veal *out loud.* It's one of the only times in the week when somebody writes down what she wanted. When people have died nobody asks for them any longer. There isn't anybody who says *how does she like it?* He gets to say *a little pink and no mushrooms because she can't stand them.* It's in the present tense. For about forty minutes there's one spot on the earth where she's got a preference.
 
-And I thought about how you'd fix that. *You've got to let go. You've got to accept it.* So he'd stay home. He'd get a little tray. He'd eat over the sink with the news on. And then he'd be *well.*
-
-Who'd be better off? It'd be the other booths.
-
-## A year:
-
-I got curious about where they got that.
-
-There've been places where it was *built in.* You'd wear black for a year or you'd wear it for the rest of your life. You'd go down the street and everybody could see. *Oh. She's got somebody gone.* They'd lower their voice. You'd get the good chair. Nobody'd ask you to a dance. You had a sort of a sign on and it said *BE CAREFUL WITH ME.*
-
-There's a place in Mexico and they'll put out her plate. It's every year. They get the veal. They'll put out her *cigarettes.* They go and sit on the grave with a guitar and the kids are running all over. Nobody says that it's a disorder. It's November.
-
-There's a thing in Japan and it's a little cupboard. You open it up in the morning and you give him some rice. You say *I've got a test today.* You do that until you die. Then somebody does it for you.
-
-So it's about the whole world that's been setting a place for somebody. It's as old as there've been plates.
-
-And then somebody got the idea that you ought to be back at your desk on Thursday. You get three days. If it was your *kid* then you get three days. If it was who you lived with for thirty years and you hadn't got the paper then you get none. *Sorry for your loss.* It's in the handbook. They want you to be all wrapped up.
-
-It isn't since it's good for you. It's since they've got to have you on the phones.
-
-I think that's how it got to be a sickness. It's that there's no place to put it. If the entire town had a chair out then you'd just be a man having dinner.
-
-*He's living in the past! He could meet somebody! He's got a lot of years left!*
-
-He might. I'd be glad for him if he'd like to. You could have both of those at the one table. I've read about a lady who got married again when she was seventy and the two of them go out on the anniversaries and they've got *four* plates.
-
-It's just that nobody asked him. They look at that veal and they think *what a waste.*
-
-She'd been the one that he told about the drain. That's what he misses. It isn't a big romantic thing. It's that something'll happen and there's no place for it to *go.* It's only half happened. He's got to say it to somebody. He's been saying it to her for forty-seven years and it goes across that table like it's on a rail.
-
-You try and quit talking to somebody who knows you.
+I wouldn't take it away from him for all of the healthiness in the world.
 
 ## If there's a booth like that:
 
-Bring the bread. That's what I'd tell you. Bring *two.*
+If you work there then just bring it. Don't make a face. You could ask *does she want the bread?* and he'll look at you as if you'd given him a house. Don't clear it until he says so. When he's ready he'll box it up and very often he gives it to somebody on the way home so you'd be surprised how many people that veal's fed.
 
-You could ask him what she was like. You'd be amazed at how nobody does. They're scared that he'll cry. He *might.* He'll light up like a house. *Oh she was a terror! She sent back the soup in Rome!* You've just let her in. She's been standing out there in the vestibule.
+If you're at the next table then you might stop on your way out. You don't need to say that you're sorry. *What's she like?* is a good one. He'll have to hunt around for where to start. Pull up a chair if you've got a minute because he's got fifty-one years and most of it's funny.
 
-If you know somebody then you could say the name. You could do it in July when there's nothing going on. *I was thinking about Rose. She'd have hated this wallpaper.* That's better than a casserole.
+If he's a friend of yours and you're worried then look at whether he's got other people in his week and whether he's eating and if he's talked about not wanting to be here. If he has then ask him straight out whether he's thinking about dying and don't leave him by himself. Call 988 with him if you're in the United States. If it's only that he talks to a plate then you could ask if he'd like some company on Thursday. He'll say that there isn't any room. Look over at the plate and then sit down on *his* side.
 
-If you've got a restaurant or an office then you could think about what a year is. You could let her have a day when it comes around. She's not going to tell you. She'll have some spots on her blouse. You could write it on a calendar. *March 9. Linda's boy.*
-
-If you do it yourself then I won't tell on you. You've got his coat on the hook. You say goodnight to a picture. You call up her phone so that you can hear it say that she isn't there. You aren't losing your mind. You love somebody and she went where you can't go and you're holding the other end. Of *course* you are.
-
-If you can't eat your own fish. If it's gotten so that you're only waiting to go too. Then tell somebody that straight out. In the United States it's 988 and you could tell them about the veal. There are some rooms with folks in them who've all got a chair at home. A hospice'll know where it is even if you never used them. You could bring her along.
-
-## Four years and nine days:
-
-It was a Thursday and it was pouring. There was hardly anyone in there.
-
-He'd got his tie on. *Two?* she said. It was Angie. She'd been there since she was nineteen. She'd got the menus.
-
-*Two* said Mr. Abruzzi.
-
-He sat. He buttered the bread. He was telling her that they'd finally come about the drain and that it was the *sister* of the first fellow. *You'd have liked her* he said.
-
-The door went. There was a lot of wind. There was a girl and she was soaked right through. She'd got a backpack on. She was about twenty. She'd got a little envelope of money out and she was looking in it and looking at the menu that's up on the wall. She was looking at it like it was the side of a mountain.
-
-*Could I just get some soup?* said the girl. *Could I get it to go?*
-
-*You can sit down hon. There's nobody here.*
-
-*It's all right. I don't.* She'd got her arms wrapped around herself. *I don't like to take up a whole table.*
-
-He'd put down his fork.
-
-The veal had just been put down. It was right there. It was as hot as anything. It'd got that lemon on it. He looked at it. He looked across at the red leather where there's a sort of a dip.
-
-He was listening. He'd got his head over to the one side.
-
-He listened for a good long time. Angie'd stopped by the kitchen door with the pepper mill.
-
-You could see it go across his face. He'd started to shake his head. *No* he was saying. *No. It's* yours. He listened some more. His mouth had gone all out of shape. He'd got his napkin up.
-
-*All right* he said. *All* right *Rose. You don't have to yell.*
-
-He got up. He did up his jacket. He went over there to that wet girl by the door and he made a kind of a little bow. He'd got tears running down into his collar.
-
-*Miss* said Mr. Abruzzi. *My wife would like to know when you last ate.*
-
-She was looking at him. She looked at the booth. There were two plates and there were two waters. There wasn't anybody there.
-
-She'd got a grandmother. She used to set one for *her* grandfather. She'd put out his pipe.
-
-*Is she sure?* said the girl.
-
-*She says that it's getting cold.* He'd pulled out his handkerchief and he was wiping off the seat. *She'll scooch over.*
+And if you're the one who's got a second cup out on the counter tonight then leave it there. You're not doing it wrong and you're not behind. Nobody ever finished loving somebody. It's just that there used to be two people doing it and now you've got to do her half too.
 
 ## Where the facts are from:
 
-- Prolonged grief disorder went into the American psychiatrists' book in 2022 and it's for when it's been more than a year and it's nearly every day and somebody can't get on with living. People argued about it a good deal. A lot of the ones who study grief now think that keeping a kind of a tie to the person's an ordinary and healthy thing. Three days is about what most jobs in the United States give and there's no law there that they've got to give any in most states. The cupboard's called a butsudan. I know those things and I didn't look them up. Mr. Abruzzi and Rose and the girl are made up.
+- The new illness is called prolonged grief disorder and it's for when it's nearly every day and somebody can't get on with living. The idea that most people keep a tie to somebody who's died is called continuing bonds. The cupboard's a *butsudan.* How much more likely a widower is to die in the first year is different from study to study and it's higher for men. I know those things and I didn't look them up.

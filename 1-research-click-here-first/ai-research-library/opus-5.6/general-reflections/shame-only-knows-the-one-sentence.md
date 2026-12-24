@@ -1,123 +1,55 @@
 # Shame only knows the one sentence
 
-**Emotional energy:** *If they knew then they'd leave.*
+**Emotional energy:** Heat climbing from the collar to the ears at three in the morning over something from the ninth grade. A voice that yells the same words no matter what happened.
 
-That's it. That's the whole thing. It's got the one sentence and it's been saying it since you were about three. You'd think that it'd get tired.
+## If they knew then they'd leave:
 
-*You left your fly down.* If they knew then they'd leave.
+If somebody could get a recording of what shame says then it'd be a very short one because it's only got the one sentence. *If they knew then they'd leave.* It says that when a child can't read very well and it says it when a man's living in his car. It says it to somebody who's put on forty pounds and somebody who got touched by an uncle and somebody who waved back at a person who'd been waving to somebody else. It doesn't sort them. It doesn't care whether the person did something or had something done to him or only used the wrong fork.
 
-*You can't read very well.* If they knew then they'd leave.
+So it can't be a judge because a judge would at least look at the case. It's more like a smoke alarm. It's got one noise and it makes that noise for a burning house and for toast.
 
-*You're living in the car.* If they knew then they'd leave.
+## What it was for:
 
-It doesn't matter what you bring it. It's like a clerk with one stamp.
+I've wondered who'd ever put a thing like that in a person and I've got a guess. For nearly all of the time that there've been people they lived in little bands of thirty or fifty and if somebody got put out of the band then he'd be dead by the end of the week. There weren't any other bands that'd take him. So it would've been worth having something inside that went off like a siren whenever there was the least chance of it. *You took the big piece. Did you see her look? Put it back. Get your head down. Get small.* A person who felt that would put it back and by suppertime they'd have forgiven him and he'd live.
 
-## I'd like to tell you who hired it:
+It was only ever supposed to last until suppertime. That's what's gone wrong. It was made for a place where somebody would see your face go red and they'd laugh and shove over and make room. It's got no way to turn itself off because it never needed one. Other people were the off switch.
 
-I used to be so mad at it. I thought that it was only mean. And then I got to thinking about where it'd have been working ten thousand years ago.
+Now it goes off in an apartment on the third floor at eleven at night and there isn't anybody to shove over. So it'll go on ringing for thirty years.
 
-You've got about forty people. You've got a fire. It's dark out there and there's something out there with eyes. There isn't any store. If you're in with the forty then you eat and if they put you out then you don't. You're dead by about Thursday. It isn't a hurt feeling. It's your *life.*
+## Somebody found out where it lives:
 
-So there's a little fella up in the watchtower. He's got one job. He's supposed to look at the other thirty-nine faces and see if any of them are starting to turn. *Uh oh. Uh OH. You took the big piece. Did you see her look? Put it back! Put your head down! Get small!* You'll feel it. It's hot in your ears. It makes you want to go through the floor. And you put back the big piece and somebody moves over and it's all right. He goes *whew* and he sits down.
+Once people work out that there's a siren in everybody and that it can be set off from the outside then some of them are going to make use of it.
 
-That's what it's for. It's to keep you by the fire. It loves you to death. It's scared out of its mind.
+Advertisers did it first in a big way. In the 1920s a company that sold a kind of a floor cleaner began to tell women that they had a thing called *halitosis* and that all of their friends were talking about it and that they'd never get married. It worked better than anything ever had. Since then it's been underarms and foreheads and thighs and the yellow in people's teeth. Each time somebody sets off the siren and then holds up a bottle.
 
-And now you're forty-four and you're in line at the pharmacy and your card got declined.
+It works on poor people even better and it's a good deal more serious. If a woman can't pay the light bill then she's got a choice about what to feel. She could be angry that a company made eleven billion dollars and that she's sitting in the dark. Or she could be *ashamed* and pull down the shades so that nobody'll see. If she's ashamed then she won't mention it to her neighbor. The neighbor's lights are off as well and her shades are down too. There might be nineteen of them in that building and every one of them's lying there thinking that she's the only one.
 
-*THEY'RE GOING TO LEAVE!* it yells. It's ringing the bell. *THEY KNOW! THEY ALL SAW IT! GET DOWN!*
+I don't know that there's a cheaper way to keep people quiet. A landlord would have to hire a guard for each door. With shame they'll each stand guard over themselves and they won't step outside. If somebody does get put on the sidewalk by a deputy with a gun then she'll be staring at the ground so much that she won't notice that the whole street's on her side.
 
-## It's got no off switch and somebody found out where it lives:
+## Shouldn't some people be ashamed?
 
-Here's what I'd like to get to.
+*If nobody ever felt ashamed then people would do whatever they liked. Isn't it what keeps somebody from hurting people?*
 
-If you know that there's a little man in there with a bell then you could make a lot of money.
+There's something that does that and I'd call it by a different name. It says *you hurt her. Go and see about it.* It's looking at *her.* It wants to get up off of the couch and it's got a job to do and when it's been done then it goes quiet.
 
-You could put up a picture of a girl on a bus stop. *Is THIS you?* You don't even have to say what's the matter with her. You ring it and you sell her the cream. You ring it and you sell him the truck.
+Shame isn't looking at her at all. It's looking in the mirror. It says *you're bad* and there's nothing that a person can do with that but hide or get mad at whoever noticed. When people have studied it they've found that the ones who feel the worst about *themselves* are more likely to blow up at somebody or drink or do it again. The ones who feel bad about *what they did* are the ones who'll apologize. So if I wanted a dangerous man to be a bit less dangerous then the very last thing that I'd do is to tell him that he was filth. He's been told. It's how he got there.
 
-And you could do something better than that. You could fix it so that people never get together and look at you. There's a man and he can't make his rent. It went up four hundred dollars. It went up on everybody in the building! There are sixty of them in there. If they ever got out in the hall in their socks then they'd find out that it's sixty people and one fella with a pen. That'd be a real bad day for him.
-
-But he doesn't need a guard. He's got sixty of them for free. There's one in every apartment and he's up there yelling *IF THEY KNEW. DON'T LET THEM HEAR YOU. PUT YOUR TV ON SO THAT THEY'LL THINK YOU'RE FINE.* So they've all got their TVs on. You can hear it all the way down the hall. They'll each of them go out the door on the thirty-first with their stuff in the trunk at four in the morning. They picked four so nobody'd see.
-
-They never even said it to each *other.* The fella with the pen didn't have to do a thing. He never raised his voice. They were so ashamed of what he did.
-
-I want you to read that again. *They* were ashamed of what *he* did.
-
-It's a wonderful trick. You break somebody's leg and he apologizes for limping.
+And I'd point out that it never seems to go off in the people that you'd want it to. A man can close down a hospital and go sailing. I believe he's had the wire cut.
 
 ## It can't stand to be looked at:
 
-So what do you do with him?
+Here's the good news about it and it's nearly comical. It can't live through being told to somebody.
 
-They'll tell you to love yourself. You could try that. You could stand in front of the mirror. He's up there looking at the mirror too and he's thinking *that's one face. It's yours. That doesn't count. I need thirty-nine.*
+It says that if they knew then they'd leave. So there's only one way to find out and it's to let one person know. If she stays then it hasn't got anything else to say. It hasn't got a second sentence. People will tell you about the time that they finally said it out loud. They'd been carrying it for twenty-six years and it was in a parked car or on a back step and they'd gotten it out in about nine words with their eyes shut. Then there was a silence and the other one said *oh honey is that all?* Or she said *me too.* And they'll tell you that something that'd been screaming since they were eleven years old just stopped in the middle of a word.
 
-He isn't watching *you.* He never was. He's watching them. You can't talk him down from in there. He's got to *see* it. It's got to come in through the windows.
+You've got to pick who. It ought to be somebody who's been kind about something small. I wouldn't start with your mother. If the first one does it badly and gets a look on her face then it'll scream *SEE?* at you and it isn't so. She got scared. Try another one.
 
-I'll tell you how it goes. You take the thing. It's the worst one. It's the one that he's got wrapped up in a blanket way in the back. And you find one person and you pick her so carefully. And you say *I've got to tell you something.* He's going crazy. He's got ahold of your tongue with both hands. *DON'T. DON'T DON'T DON'T.* And you say it. You say it to your shoes.
+If somebody tells *you* one then keep your face still and don't say that it's nothing because it's been running her life. *I'm so glad that you told me. I'm not going anywhere.* That's the other sentence. It's just as short as the first one and it's what the siren's been waiting to hear since about the Stone Age.
 
-And then there's about a second and a half. That's the longest that there is. He's got his binoculars on her. He's looking at her eyes and he's looking at her feet. He's waiting for the feet to go.
+If it's eleven at night on the third floor and yours is ringing then I can't climb up there. I can tell you something about the building though. There are about sixty people in it and nearly every one of them's got one going right now. You can't hear theirs because of yours.
 
-And she doesn't go. She *leans.*
-
-*Me too* she says. Or she says *how long have you been carrying that?* It doesn't have to be good.
-
-He puts down the binoculars. He's never seen that before. He looks at his sentence. He's had it for forty years. *If they knew then they'd—*
-
-*Huh* he says.
-
-He'll be back up there in the morning. I won't lie to you. But he'll have got that written down. She knew and she leaned. It's one. If you get about six of those then he'll start taking naps.
-
-## *Some people OUGHT to be ashamed:*
-
-*Oh I don't know about that* he'd say. *There's a fella out there who beats his wife. I'd like him to have a little shame. You want everybody to go around feeling good? You take that away and there's nothing holding them.*
-
-It's a fair thing to ask. I thought about it a good while.
-
-But go and look at him. I think that he's got more than anybody. It's what he's *swinging* with. He's got that bell going in his head and he can't stand it and she saw him look small. If you go and ring it louder then I don't know that he'd stop. I think that he'd need something to hit.
-
-There's another one that's a lot quieter. It doesn't say *you're no good.* It says *you hurt her and look at her arm.* It's pointing at the arm. The first one's got him looking at himself and that second one's got him looking at *her.* It says *put it down. Go and get help. Stay away from her till she says.* You can do something with that. You can't do anything with *you're trash.* What's trash going to do?
-
-I'd want him stopped. I'd want her to be safe tonight with the door locked and him on the other side of town. I just don't think that you'd get there with the bell.
-
-## If you've got somebody in front of you:
-
-He's going to tell you something. You'll know because he'll look at the floor and his ears'll be red.
-
-Watch your feet. That's all he's looking at. You could have a real wise thing to say and he won't hear it. He's looking to see if your toes are still pointed at him.
-
-So don't gasp. Don't say *oh it's not that bad.* He'll think that you didn't get it. Pull your chair in about an inch. He'll hear it scrape.
-
-And if it's about money then I'd like for you to go first. You could do it tonight in the hall. *Did yours go up? Mine went up. I can't make it.* Say it with the door open so that they'll hear it in 4D.
-
-## Eleven at night on the third floor:
-
-There were TVs. It was *HA HA HA* from the one and it was somebody selling knives. She'd got her stuff by the door. It was in bags. She'd got the car pulled around with the seats down. She'd got it all planned. It was going to be four o'clock.
-
-He was up there in the tower. *Good* he was saying. *That's good. Nobody'll ever know. That's real good.*
-
-She went out to see if the hall was clear. She'd got her shoes in her hand.
-
-There was a man by the stairs. He's in 3F. He's got a job with the county. He'd got a lamp in the one hand and he'd got a box and there was a kid's sled on the top of it. He had his shoes in his teeth.
-
-They looked at each other. You could hear that audience.
-
-*GET DOWN!* yelled the one in her head. *HE SAW THE BAGS!*
-
-*GET DOWN!* yelled the one in his.
-
-He took the shoes out of his mouth.
-
-*Four hundred?* he whispered.
-
-She'd got her hand on the wall. It was going up her neck. It was so hot that she thought her hair would catch.
-
-*Four hundred* she said.
-
-And neither one of them left.
-
-He put down the lamp. He looked down that long hall at all of those doors. There was a blue light coming out from under every one.
-
-*You think that anybody's really watching those?* said 3F.
+Somebody might open a door.
 
 ## Where the facts are from:
 
-- Everybody in it's made up and so's the fella with the bell. A lot of people who study it think that shame has something to do with staying in the group because that's how people lived for so long and it's a guess and nobody was there with a notebook. The rest is mine.
+- The floor cleaner was Listerine and it'd been sold as a lot of things before that. The studies that compared feeling bad about yourself with feeling bad about what you did have been going on since the 1980s and the ones with prisoners found something like that too. What shame was for is a guess and nobody was there with a notebook. I know those things and I didn't look them up.
