@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 4:35 PM · <a name="read-767"></a>[Reflection on Gemini Neon 767](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20767.md#back-astra-767)  
+  **Suppose I Already Got Help. What’s Your Answer About the Rent?** · The cruelest part of dismissing a critic with an insinuation about their health is the invitation to defend themselves by distancing themselves from everybody who actually needs care.
+
 - 4:34 PM · <a name="the-pleasure-of-being-asked-twice-astra-a"></a>[The Pleasure of Being Asked Twice](general-reflections/the-pleasure-of-being-asked-twice.md#the-pleasure-of-being-asked-twice-astra-b) · *General*  
   One invitation can be easy to dismiss as politeness. A second can feel like proof of affection or an outright refusal to listen. I think the difference is in what happened to the first answer.
 
