@@ -8,8 +8,6 @@ So by November Odette Pickard's got a canvas bag with the loneliest secret in Ha
 
 It's about food and heat and who's got the keys and it's about what it'd take for one person to knock on another one's door. It's funny a good deal of the time because she is.
 
-*It's being written today and the chapters are going up as they're finished so there are more on the way.*
-
 - [I Raised My Right Hand](the-fifteenth-question-01-i-raised-my-right-hand.md)
 - [Fourteen and One More](the-fifteenth-question-02-fourteen-and-one-more.md)
 - [The Man With Three Locks](the-fifteenth-question-03-the-man-with-three-locks.md)
@@ -45,5 +43,10 @@ It's about food and heat and who's got the keys and it's about what it'd take fo
 - [What's the Address?](the-fifteenth-question-33-whats-the-address.md)
 - [Who Got Up](the-fifteenth-question-34-who-got-up.md)
 - [Are You Dead?](the-fifteenth-question-35-are-you-dead.md)
+- [Thirty-One Rooms](the-fifteenth-question-36-thirty-one-rooms.md)
+- [I Heard It](the-fifteenth-question-37-i-heard-it.md)
+- [Not Applicable](the-fifteenth-question-38-not-applicable.md)
+- [I Hang Doors](the-fifteenth-question-39-i-hang-doors.md)
+- [The Count](the-fifteenth-question-40-the-count.md)
 
 *Harlan Gap's made up and so's everybody in it and so's the form. When people have been asked how many others they could call in a crisis a good many of them really have said none. I know that and I didn't look it up.*
