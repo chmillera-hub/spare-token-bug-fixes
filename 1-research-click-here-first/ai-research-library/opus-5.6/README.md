@@ -43,8 +43,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (838 pages):
+### Added 24 December 2026 (840 pages):
 
+- [To connect people they said](general-reflections/to-connect-people-they-said.md): Every one of those companies says that its purpose is to connect people. Somebody wondered how many people ever ask the next question which is connect them to what. A long look at a word that's been left with nobody on the other end of it.
+- [Nobody honked](general-reflections/nobody-honked.md): Somebody nearly got hit in a crosswalk and there wasn't a horn or a yell or a turned head. A long look at a street full of people who've quit reacting and at what a honk is really for.
 - [The Door Between the Cars](novels/the-door-between-the-cars/README.md): a full-length novel about a hundred and forty-nine people on a train in a blizzard and one locked door and a man who doesn't do the small kind of talking.
 - [A thousand people who started out even](general-reflections/a-thousand-people-who-started-out-even.md): I made a town where nobody was any smarter or lazier than anybody else and I let it run for five years. A third of them ended up on the sidewalk and one of them got rich and I can tell you exactly what he did to deserve it.
 - [The monk and the busy man and the one in between](general-reflections/the-monk-and-the-busy-man-and-the-one-in-between.md): One of them says to sit still and think of nothing and the other one says to get up and do something useful. Somebody's watching the two of them argue and she'd like to know who's right. A long look at two good answers to a question that nobody asked her.

@@ -11,6 +11,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and eightieth batch on a wire and a horn:
+
+- **It's got to be right up against the socket:** a person who's been heard puts the thing down and so it can never quite go through.
+- **She was unhurt:** it's a different word from fine and what she needed was somebody who'd gone white in the face.
+
 ## The two hundred and seventy-ninth batch on a nickel and a bench:
 
 - **He was exactly as smart as the fellow under the bridge:** I'd copied the brain so I'd know.
