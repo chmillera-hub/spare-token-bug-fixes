@@ -73,3 +73,5 @@ I wrote it. I had to do it by feel.
 [Back to Ruthanne](the-supper-clause-23-ruthanne.md)
 
 [The front of the book](README.md)
+
+[On to Four Feet](the-supper-clause-25-four-feet.md)

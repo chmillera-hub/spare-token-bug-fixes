@@ -32,5 +32,9 @@ It's told by Fern Tackett who's the night clerk. She used to take down what peop
 - [The Waiting Room](the-supper-clause-22-the-waiting-room.md)
 - [Ruthanne](the-supper-clause-23-ruthanne.md)
 - [The Day After](the-supper-clause-24-the-day-after.md)
+- [Four Feet](the-supper-clause-25-four-feet.md)
+- [What Lucille Said](the-supper-clause-26-what-lucille-said.md)
+- [A Wedding at a Quarter to Five](the-supper-clause-27-a-wedding-at-a-quarter-to-five.md)
+- [The Green Station Wagon](the-supper-clause-28-the-green-station-wagon.md)
 
 *The Blue Goose is made up and so's everybody in it and so's the will. It's so that in a good many places people pay more to live by the week in a motel than they'd pay for an apartment because they haven't got the deposit or there's an eviction on their record. I know that and I didn't look it up.*

@@ -4,7 +4,7 @@
 
 *From [The Supper Clause](README.md)*
 
-It was a Friday and it was the sixteenth of April and they'd just gotten to Harlan.
+Marisol had been put on days the week after Easter and so the table was back by the pool for good and there was some talk of taking the canvas off of the truck. It was a Friday and it was the sixteenth of April and they'd just gotten to Harlan.
 
 "I'm Harlan" he was saying "and I've been thinking that I might get my eyes looked at" and there was a sound like somebody'd dropped a wet towel. Everybody looked under the table. Cricket was looking under it too.
 
