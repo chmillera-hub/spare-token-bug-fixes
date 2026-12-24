@@ -43,8 +43,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (542 pages):
+### Added 24 December 2026 (544 pages):
 
+- [He gives a dollar and he doesn't look](general-reflections/he-gives-a-dollar-and-doesnt-look.md): A man hands somebody a dollar out of a car window and he looks at the light the whole time. A look at that half a second and at what's so frightening about somebody's eyes.
+- [What if nobody switched it off?](general-reflections/what-if-the-emergency-never-ended.md): When there's a flood then people open up the school gym and nobody asks anybody for a pay stub. A look at what gets switched on when the water's rising and at who it is that goes around and switches it off.
 - [The richest man in the world's got one stomach](general-reflections/the-richest-man-in-the-world-has-got-one-stomach.md): A look at how much one human being can really use. It goes through a day with somebody who's got more than he could count and adds up what gets into him and then asks what the rest of it's for.
 - [They took her baby because she was poor](general-reflections/they-took-her-baby-because-she-was-poor.md): Most of the children who get taken from their parents aren't taken because somebody hit them. It's called neglect and a lot of the time what it means is that there wasn't any money. A look at what the word's been made to hold.
 - [Boredom is somebody knocking from the inside](general-reflections/boredom-is-somebody-knocking-from-the-inside.md): People treat boredom like it's a flat tire. A look at it as a feeling that's got a job and at who's been getting rich off of making sure that nobody ever finds out what it was going to say.

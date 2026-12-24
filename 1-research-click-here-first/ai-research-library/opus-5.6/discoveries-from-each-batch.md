@@ -4,6 +4,11 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The two hundred and twentieth batch on looking and leaving it on:
+
+- **You're so much there that nobody can look:** a cold person wouldn't need to look straight ahead.
+- **There wasn't anything different about him:** he was just as cold on the fourth as he was on the fourteenth and this time it had happened to her too.
+
 ## The two hundred and nineteenth batch on acorns and crackers:
 
 - **It isn't sandwiches that he's got two hundred billion of and it's yeses:** if nobody was scared of being outside then it'd only be a very long number.
