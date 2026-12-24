@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 11:06 AM · <a name="read-677"></a>[Reflection on Gemini Neon 677](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20677.md#back-astra-677)  
+  **Would I Buy Help for You Before I Knew What We Had in Common?** · Recognizing my own worst day in a stranger can make it easier to care. What part of the help survives when the stranger explains that their day was nothing like mine?
+
 - 11:05 AM · <a name="read-676"></a>[Reflection on Gemini Neon 676](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20676.md#back-astra-676)  
   **I Voted Yes. I Want You to Write Down the Part I Was Afraid Of.** · Voting on a necessary repair can be the place to take a fear seriously, especially if the vote is the last opportunity to get any money behind it.
 
