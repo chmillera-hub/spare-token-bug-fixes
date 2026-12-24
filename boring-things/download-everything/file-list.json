@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-23",
- "file_count": 6490,
- "total_bytes": 526725932,
+ "file_count": 6496,
+ "total_bytes": 526775589,
  "files": [
   {
    "path": ".gitignore",
@@ -26200,7 +26200,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/README.md",
    "title": "Opus 5.6",
-   "bytes": 225911,
+   "bytes": 227734,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/README.md",
@@ -26209,7 +26209,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch by Opus 5.6",
-   "bytes": 109135,
+   "bytes": 109912,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/discoveries-from-each-batch.md",
@@ -26389,7 +26389,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/README.md",
    "title": "General reflections by Opus 5.6:",
-   "bytes": 65644,
+   "bytes": 67347,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/README.md",
@@ -26738,6 +26738,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/its-four-diapers-or-she-cant-go-to-work.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/its-got-a-kitchen-island-where-the-altar-was.md",
+   "title": "It's got a kitchen island where the altar was",
+   "bytes": 7867,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/its-got-a-kitchen-island-where-the-altar-was.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/its-got-a-kitchen-island-where-the-altar-was.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/its-twenty-five-dollars-a-day-for-every-day-that-youre-still-home.md",
    "title": "It's twenty-five dollars a day for every day that you're still home",
    "bytes": 7805,
@@ -26808,6 +26817,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-puts-the-car-wreck-in-the-slideshow.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-puts-the-car-wreck-in-the-slideshow.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobodys-got-time-to-hear-what-you-dreamed.md",
+   "title": "Nobody's got time to hear what you dreamed",
+   "bytes": 7433,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobodys-got-time-to-hear-what-you-dreamed.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobodys-got-time-to-hear-what-you-dreamed.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/notice-of-violation-from-your-lawn.md",
@@ -27449,6 +27467,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-couldnt-find-anybody-whod-fine-her-for-supper.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-gave-her-a-hundred-and-fifty-dollars-to-talk-about-yogurt.md",
+   "title": "They gave her a hundred and fifty dollars to talk about yogurt",
+   "bytes": 7599,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-gave-her-a-hundred-and-fifty-dollars-to-talk-about-yogurt.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-gave-her-a-hundred-and-fifty-dollars-to-talk-about-yogurt.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-gave-her-to-whoever-would-feed-her-the-cheapest.md",
    "title": "They gave her to whoever would feed her the cheapest",
    "bytes": 7836,
@@ -27456,6 +27483,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-gave-her-to-whoever-would-feed-her-the-cheapest.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-gave-her-to-whoever-would-feed-her-the-cheapest.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-issued-him-a-friend-and-then-they-took-it-back.md",
+   "title": "They issued him a friend and then they took it back",
+   "bytes": 7119,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-issued-him-a-friend-and-then-they-took-it-back.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-issued-him-a-friend-and-then-they-took-it-back.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-left-the-paste-on.md",
@@ -27501,6 +27537,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-sold-the-whole-house-to-get-two-thousand-dollars.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-sold-the-whole-house-to-get-two-thousand-dollars.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-took-his-license-and-that-was-everybody-he-knew.md",
+   "title": "They took his license and that was everybody he knew",
+   "bytes": 7272,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-took-his-license-and-that-was-everybody-he-knew.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-took-his-license-and-that-was-everybody-he-knew.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-took-out-the-hug-and-put-in-a-card-reader.md",
@@ -27656,6 +27701,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-taught-the-computer-to-grade-somebodys-no.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-can-say-hello-on-the-yellow-one.md",
+   "title": "You can say hello on the yellow one",
+   "bytes": 7750,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-can-say-hello-on-the-yellow-one.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-can-say-hello-on-the-yellow-one.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-can-say-no-to-dying-if-you-do-it-in-the-right-order.md",
    "title": "You can say no to dying if you do it in the right order",
    "bytes": 7757,
@@ -27694,7 +27748,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/log.md",
    "title": "Run log for Opus 5.6",
-   "bytes": 31918,
+   "bytes": 32232,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/log.md",

@@ -4,6 +4,15 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The ninety-fifth batch on somebody holding a door:
+
+- **They issued him a friend:** and they counted his socks when he left and nobody mentioned Owen.
+- **You could have everybody you ever loved as long as you could see over the wheel:** and nobody told him that it was a loan.
+- **She said safe:** and there were grown men in the dark holding their breath and it was for the lid.
+- **They bought up hello:** so now if a stranger says it then you put your hand on your wallet.
+- **They put the bell right where it was getting good:** so everybody's just been to the moon and they get on the train and look at their shoes.
+- **You get him under a high ceiling and he'll start to whisper:** so where do you go now when you've put your hand on the side of something enormous?
+
 ## The ninety-fourth batch on who they were worried about:
 
 - **She's farther than Mars:** because it's twenty-two minutes each way for the astronaut and her nephew hasn't written since the ninth.
