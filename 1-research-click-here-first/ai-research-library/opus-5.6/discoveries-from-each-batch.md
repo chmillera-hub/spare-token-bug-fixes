@@ -455,15 +455,15 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## The three hundred and second batch on three more Gemini essays:
 
-- **She'd been making it for two:** what's on day nineteen after the handbook quits at three.
-- **Those two were written on the same night:** seven years of messages that nobody sent.
-- **There's nothing the matter with the light:** nine people who'd like their feelings taped over.
+- **She hasn't forgotten:** why somebody ought to say his name on the nineteenth day.
+- **SHE'S RIGHT THERE. SHE'S HOLDING IT:** two people nine hundred miles apart who are each watching the other one try.
+- **You can't fix any of those by looking at the bulb:** tape over the little orange light.
 
 ## The three hundred and first batch on three more Gemini essays:
 
-- **He's standing on your hose:** what was going on under a meditation recording at 2:20 in the afternoon.
-- **It's ninety-one feet:** what *it's not that deep* is nailed up to do.
-- **It was nine minutes and eleven seconds and if you took out the haircut then it was eleven seconds:** a week on an index card.
+- **You're only working with your eyes shut:** breathe said the ones who were standing on the hose.
+- **You don't put up a sign by a puddle:** what *it's not that deep* is nailed up in front of.
+- **It ought to be on the shelf with salt:** what turns up if somebody counts every time that he was touched in a week.
 
 ## The three hundredth batch and it's a hundred ways to start:
 
