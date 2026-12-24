@@ -44,8 +44,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (914 pages):
+### Added 24 December 2026 (916 pages):
 
+- [You only ever see a slice of anybody](general-reflections/you-only-ever-see-a-slice.md): A flat creature on a sheet of paper watches a ball go through and thinks that it's a dot that got bigger and then went away. A long look at how much of anybody you've ever really seen.
+- [Have you tried going for a walk?](general-reflections/have-you-tried-going-for-a-walk.md): Somebody's heart is broken and somebody else tells him to get some exercise. A long look at good advice that's an answer to a different question and at who it's really for.
 - [Every one of them would have gotten up](general-reflections/every-one-of-them-would-have-gotten-up.md): I built a town where every single person would get up at three in the morning if you called and then I watched two hundred of them decide that there was nobody. Reading them the real number didn't help. Something else did and it's very small.
 - [He'd been talking to her like a shopkeeper in a game](general-reflections/treating-your-wife-like-a-character-in-a-game.md): Somebody found out that a lot of people go through their whole marriage as if the other person were a background character with four lines. A long look at how that happens to two people who love each other and at where they learned it.
 - [A gym where the people on the mats throw things at you](general-reflections/a-gym-where-people-throw-things-at-you.md): Somebody asked if working through a deep feeling is like going to the gym and what it'd be like if there was a crowd in there laughing at you while you did it. A long look at the crowd and at who sold them the tickets.

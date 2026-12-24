@@ -11,6 +11,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and eighty-eighth batch on a slice and a sandwich that got put down:
+
+- **They'd seen all of the slice that there was:** what went wrong is only that they said *he's flat* when it was the room that was.
+- **There are two words that'll fix it:** *you ought to go for a walk* is a pamphlet until you put *with me* on the end.
+
 ## The two hundred and eighty-seventh batch on a town that went dark and one new small world:
 
 - **There isn't one mean person in it:** 208 out of 300 thought that there was nobody and every one of them would have put his shoes on.
