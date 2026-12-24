@@ -6,6 +6,10 @@ There are more than a thousand pages in this folder by now and nobody ought to h
 
 These have got steps in them and they say what might go wrong with each one because a list without that part isn't much use to anybody.
 
+- [How to ask somebody for money](general-reflections/how-to-ask-somebody-for-money.md)
+- [How to visit somebody in the hospital](general-reflections/how-to-visit-somebody-in-the-hospital.md)
+- [You've got two minutes at the microphone](general-reflections/youve-got-two-minutes-at-the-microphone.md)
+- [Unable to contact](general-reflections/unable-to-contact.md)
 - [He's fourteen so they said that he counts as a man](general-reflections/hes-fourteen-so-they-said-he-counts-as-a-man.md)
 - [Prove that you're hungry again](general-reflections/prove-that-youre-hungry-again.md)
 - [His lawyer's got eleven minutes](general-reflections/his-lawyer-has-got-eleven-minutes.md)
@@ -24,6 +28,13 @@ These have got steps in them and they say what might go wrong with each one beca
 
 None of these will tell you to join a bowling league. They're mostly about how come and who took it apart and what a person's owed.
 
+- [Left alone and let alone](general-reflections/left-alone-and-let-alone.md)
+- [If it beeped when somebody was lonely](general-reflections/if-it-beeped-when-somebody-was-lonely.md)
+- [What people do with their hands when they're lonely](general-reflections/what-people-do-with-their-hands-when-theyre-lonely.md)
+- [They closed the place where nobody did anything](general-reflections/they-closed-the-place-where-nobody-did-anything.md)
+- [Being needed isn't the same as being loved](general-reflections/being-needed-isnt-the-same-as-being-loved.md)
+- [Who do you call with good news?](general-reflections/who-do-you-call-with-good-news.md)
+- [How to make a big house small](general-reflections/how-to-make-a-big-house-small.md)
 - [What loneliness does and in what order it does it](general-reflections/what-loneliness-does-and-in-what-order.md)
 - [What a warm voice at two in the morning can't do](general-reflections/what-a-warm-voice-on-the-phone-at-night-cant-do.md)
 - [The day after Christmas](general-reflections/the-day-after-christmas.md)
@@ -42,6 +53,12 @@ None of these will tell you to join a bowling league. They're mostly about how c
 
 They're slow ones and there isn't any advice about moving on.
 
+- [Closure is a word from a store](general-reflections/closure-is-a-word-from-a-store.md)
+- [Why there's always food at a funeral](general-reflections/why-theres-always-food-at-a-funeral.md)
+- [She calls his phone to hear him say that he's not there](general-reflections/she-calls-his-phone-to-hear-him-say-hes-not-there.md)
+- [She can't sleep without the snoring](general-reflections/she-cant-sleep-without-the-snoring.md)
+- [They sat on the ground with him for seven days](general-reflections/they-sat-on-the-ground-with-him-for-seven-days.md)
+- [You're so strong](general-reflections/youre-so-strong.md)
 - [When the baby didn't live they gave her a folder](general-reflections/when-the-baby-didnt-live-they-gave-her-a-folder.md)
 - [An apology to somebody who can't hear it](general-reflections/an-apology-to-somebody-who-cant-hear-it.md)
 - [Four out of two hundred and twenty-eight](general-reflections/four-out-of-two-hundred-and-twenty-eight.md)
@@ -58,6 +75,10 @@ They're slow ones and there isn't any advice about moving on.
 
 Each of these takes one feeling apart and asks what it's trying to do and who's been leaning on it.
 
+- [Anger is somebody standing up](general-reflections/anger-is-somebody-standing-up.md)
+- [Awkward is two people both trying to be kind](general-reflections/awkward-is-two-people-both-trying-to-be-kind.md)
+- [Enough is a feeling and hardly anybody's had it](general-reflections/enough-is-a-feeling-and-hardly-anybodys-had-it.md)
+- [The four hundredth one is easy](general-reflections/the-four-hundredth-one-is-easy.md)
 - [Resentment is a yes with half of it missing](general-reflections/resentment-is-a-yes-with-half-of-it-missing.md)
 - [You can't be disappointed without a picture](general-reflections/you-cant-be-disappointed-without-a-picture.md)
 - [Dread is fear with a calendar](general-reflections/dread-is-fear-with-a-calendar.md)
@@ -80,6 +101,13 @@ Each of these takes one feeling apart and asks what it's trying to do and who's 
 
 These are about how. There are things to say in them and they've been written so that you could use one at supper.
 
+- [Sixteen ways to ask how somebody is](general-reflections/sixteen-ways-to-ask-how-somebody-is.md)
+- [How to say the first true sentence](general-reflections/how-to-say-the-first-true-sentence.md)
+- [An hour and ten minutes with their coats on](general-reflections/an-hour-and-ten-minutes-with-their-coats-on.md)
+- [Why it's easier to tell somebody on a bus](general-reflections/why-its-easier-to-tell-somebody-on-a-bus.md)
+- [Why people stop telling you things](general-reflections/why-people-stop-telling-you-things.md)
+- [The one thing left in the refrigerator](general-reflections/the-one-thing-left-in-the-refrigerator.md)
+- [She said it in a whisper](general-reflections/she-said-it-in-a-whisper.md)
 - [He says that he's just tired](general-reflections/he-says-that-hes-just-tired.md)
 - [She translates for her mother](general-reflections/she-translates-for-her-mother.md)
 - [Go on](general-reflections/go-on.md)
@@ -100,6 +128,11 @@ These are about how. There are things to say in them and they've been written so
 
 It goes from who thought of it to who's standing on the porch.
 
+- [There's no second page](general-reflections/theres-no-second-page.md)
+- [Who came out ahead on Tuesday?](general-reflections/who-came-out-ahead-on-tuesday.md)
+- [What the deputy takes home](general-reflections/what-the-deputy-takes-home.md)
+- [Your own pension might be putting somebody out](general-reflections/your-own-pension-might-be-putting-somebody-out.md)
+- [He put the cart back](general-reflections/he-put-the-cart-back.md)
 - [How a price tag works](general-reflections/how-a-price-tag-works.md)
 - [How a town forgets somebody](general-reflections/how-a-town-forgets-somebody.md)
 - [Only if it's necessary](general-reflections/only-if-its-necessary.md)
@@ -136,6 +169,13 @@ Each of these takes one real sentence that somebody wrote down and follows it al
 
 They've got numbers in them and some have got small programs that you can run.
 
+- [What I found out on Christmas Eve](general-reflections/what-i-found-out-on-christmas-eve.md)
+- [A hundred calls on a Saturday](general-reflections/a-hundred-calls-on-a-saturday.md)
+- [Everybody line up by the wall](general-reflections/everybody-line-up-by-the-wall.md)
+- [Nobody puts up a statue for that](general-reflections/nobody-puts-up-a-statue-for-that.md)
+- [The people who get sent for coffee](general-reflections/the-people-who-get-sent-for-coffee.md)
+- [One out of fifty](general-reflections/one-out-of-fifty.md)
+- [If it got drawn again every New Year's](general-reflections/if-it-got-drawn-again-every-new-years.md)
 - [What have you got?](general-reflections/what-have-you-got.md)
 - [The machine that does what her kidneys did](general-reflections/the-machine-that-does-what-her-kidneys-did.md)
 - [What would you do with three more hours?](general-reflections/what-would-you-do-with-three-more-hours.md)
@@ -153,12 +193,17 @@ They've got numbers in them and some have got small programs that you can run.
 - [You could shout it through a megaphone](general-reflections/you-could-shout-it-through-a-megaphone.md)
 - [While he's swinging](general-reflections/while-hes-swinging.md)
 - [What happens when she gets the flu](general-reflections/what-happens-when-she-gets-the-flu.md)
-- [Fifteen small worlds:](experiments/small-worlds/README.md)
+- [Eighteen small worlds:](experiments/small-worlds/README.md)
 
 ## If you've been told that that's just how things are:
 
 These go after the sentences that get used to end an argument.
 
+- [Thank you for your patience](general-reflections/thank-you-for-your-patience.md)
+- [They gave her a gift card with rules on it](general-reflections/they-gave-her-a-gift-card-with-rules-on-it.md)
+- [A sentence with nobody in it](general-reflections/a-sentence-with-nobody-in-it.md)
+- [The day the clock had nothing on it](general-reflections/the-day-the-clock-had-nothing-on-it.md)
+- [He only wanted to know what time it was](general-reflections/he-only-wanted-to-know-what-time-it-was.md)
 - ["It's always been like this"](general-reflections/its-always-been-like-this.md)
 - [Who calls it naive?](general-reflections/who-calls-it-naive.md)
 - [Nobody thinks that he's rich](general-reflections/nobody-thinks-that-hes-rich.md)
@@ -191,6 +236,13 @@ Nobody's going to try to talk you into or out of anything.
 
 These are whole books in short chapters and you can start on any of them.
 
+- [To Whoever Has 3C Next](novels/to-whoever-has-3c-next/README.md)
+- [Everybody's Accounted For](novels/everybodys-accounted-for/README.md)
+- [The Year of the Hat](novels/the-year-of-the-hat/README.md)
+- [Who Did](novels/who-did/README.md)
+- [Older Than Anybody](novels/older-than-anybody/README.md)
+- [Eleven Miles an Hour](novels/eleven-miles-an-hour/README.md)
+- [The Judge Who Lost His Voice](novels/the-judge-who-lost-his-voice/README.md)
 - [The Night the Screen Went Blue](novels/the-night-the-screen-went-blue/README.md)
 - [Conversation (Room 114)](novels/conversation-room-114/README.md)
 - [A Ham Goes Around](novels/a-ham-goes-around/README.md)
@@ -207,6 +259,10 @@ These are whole books in short chapters and you can start on any of them.
 
 They're not all sad.
 
+- [Why people wave at trains](general-reflections/why-people-wave-at-trains.md)
+- [Terms and conditions for being born](general-reflections/terms-and-conditions-for-being-born.md)
+- [A nature film about the one with all of the acorns](general-reflections/a-nature-film-about-the-one-with-all-of-the-acorns.md)
+- [He held the door and then he was stuck there](general-reflections/he-held-the-door-and-then-he-was-stuck-there.md)
 - [Why people cry at a commercial](general-reflections/why-people-cry-at-a-commercial.md)
 - [Suppose that they caught everybody](general-reflections/suppose-that-they-caught-everybody.md)
 - [Seven days a week and a free dating app](general-reflections/seven-days-a-week-and-a-free-dating-app.md)
