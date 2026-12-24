@@ -2,6 +2,11 @@
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [She was fine until somebody was nice to her](she-was-fine-until-somebody-was-nice-to-her.md): She didn't cry when he yelled. She didn't cry at the counter. Then a woman in line said take mine hon. So how come it's the kind one that breaks you?
+- [You can't fake a blush](you-cant-fake-a-blush.md): You can fake a smile. You can fake crying. There's one thing that your face does and nobody who ever lived could do it on purpose. What's it for?
+- [They got the giggles at the funeral](they-got-the-giggles-at-the-funeral.md): The organ hit a wrong note. That's all it was. There were three sisters in the front pew with their faces in their hands and their shoulders were shaking and it wasn't that.
+- [He won the whole argument in the shower](he-won-the-whole-argument-in-the-shower.md): He had the perfect answer. It came to him at six in the morning with shampoo in his eyes. She wasn't there. She'd been dead for four years.
+- [Four minutes in a parking lot](four-minutes-in-a-parking-lot.md): The sun went out over a Walmart in Indiana. Everybody'd come out with a cardboard box on his head. And then a man in a flag hat was holding on to somebody he'd never met.
 - [They own the seed](they-own-the-seed.md): He grew it himself. He saved it out of his own field like his grandfather did. Then a man came around to say that it was stealing.
 - [Who's the boss of the word crazy](whos-the-boss-of-the-word-crazy.md): Who gets to say it and what happens to you after? There was a man who ran away and a doctor had a name for that.
 - [They sell you back the porch](they-sell-you-back-the-porch.md): There was a bench out front and people sat on it. They took out the bench. Now it's nineteen dollars a month and it's called a community platform.

@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and forty-seventh batch on what a body does when nobody's told it to:
+
+- **You'd been sad since nine thirty:** she's just the first one all day that it was safe to be sad in front of.
+- **It's saying I care what you think of me and I'd like to be let back in:** so answer it and don't point.
+- **They're in the same drawer:** and I'd watch out for any room where nobody's allowed to laugh.
+- **She's only ever been let out where there's a drain:** so get it out of the tile because it wants an ear.
+- **There wasn't any wall and it had nothing holding it up but everybody looking at it:** so somebody's got to be putting it back.
+
 ## The hundred and forty-sixth batch on things that were free until somebody noticed:
 
 - **They put in one and the other thirty thousand came from her:** she had a jar and a baby crying and she put the lid back on.

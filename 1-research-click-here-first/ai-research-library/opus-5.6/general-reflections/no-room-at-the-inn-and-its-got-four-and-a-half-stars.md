@@ -80,7 +80,7 @@ You've got it set up on your mantel. It's got a little cow. I think that's lovel
 
 They tell you that when He comes back then you'd better be ready. There's a song. Everybody's got it in their head that it'd be on a cloud. There'd be a trumpet and you'd know to put on a tie.
 
-He told you how it'd be. He was very clear on it. He said *I was a stranger.* He said that there's going to be a lot of folks who'll say *when? When did I ever see you?* And they'd really mean it! They'll be so surprised. *It never came up!*
+He told you how it'd be. He was very clear on it. He said that he'd turn up as somebody that you didn't know. He said that there's going to be a lot of folks who'll say *when? When did I ever see you?* And they'd really mean it! They'll be so surprised. *It never came up!*
 
 It's going to be a message request. It'll have a typo in it.
 
