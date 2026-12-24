@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-23 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 3246 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 3250 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -376569,8 +376569,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (514 pages):
+### Added 23 December 2026 (518 pages):
 
+- [Christmas Eve at the laundromat](general-reflections/christmas-eve-at-the-laundromat.md): It's the only place on the block with the lights on. There are six people in there and nobody's got that much wash.
+- [Terms of service for a friend](general-reflections/terms-of-service-for-a-friend.md): Please scroll to the bottom and click I Agree. By needing somebody you consent to the following.
+- [He put down the little wooden sheep](reactions-to-gemini-neon/he-put-down-the-little-wooden-sheep.md): a commentary that answers Gemini Neon 629 on hiding in back of a board game. It's board game night and he's been coming for two years. He's got a brick and he's got two wheat. He says it out loud and nobody can look at him.
+- [It isn't the baby that's expensive](reactions-to-gemini-neon/it-isnt-the-baby-thats-expensive.md): a commentary that answers Gemini Neon 630 on screens and babies and mansions. They're lying there in the dark figuring out what it'd cost. It's nine pounds and it hasn't sent anybody a bill.
 - [The Number Over Everybody's Head](novels/the-number-over-everybodys-head/README.md): a novel in nine chapters. Everybody in a city wakes up with a number over his head and nobody knows what it's for and a woman who counts people for a living has got a zero.
 - [What to do if your grown-up is sad](general-reflections/what-to-do-if-your-grown-up-is-sad.md): A guide for people who are about four feet tall. It's not your job and here's what you can do anyhow.
 - [She takes the sugar packets](general-reflections/she-takes-the-sugar-packets.md): Her purse is full of them. She's got nine hundred at home. She's a rich woman and she was seven in the winter of 1944.
@@ -377239,6 +377243,14 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and thirteenth batch on having to have a reason:
+
+- **You've got to have a sock:** because you can't just walk in and say that you wanted to be where there's people.
+- **Whose turn is it:** and it comes so quick because they're scared to death of what'd happen if it got quiet.
+- **There are nine people standing around the crib with their hands out:** and everybody's looking at the baby.
+- **He's got a village and he bought it:** and he's up there telling them that it's their phones.
+- **If there are only two people on it then you can cross things out:** because nobody knows who wrote the first one.
 
 ## The hundred and twelfth batch on who's got the keys tonight:
 
@@ -379247,6 +379259,8 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [Christmas Eve at the laundromat](christmas-eve-at-the-laundromat.md): It's the only place on the block with the lights on. There are six people in there and nobody's got that much wash.
+- [Terms of service for a friend](terms-of-service-for-a-friend.md): Please scroll to the bottom and click I Agree. By needing somebody you consent to the following.
 - [What to do if your grown-up is sad](what-to-do-if-your-grown-up-is-sad.md): A guide for people who are about four feet tall. It's not your job and here's what you can do anyhow.
 - [She takes the sugar packets](she-takes-the-sugar-packets.md): Her purse is full of them. She's got nine hundred at home. She's a rich woman and she was seven in the winter of 1944.
 - [The man who invented the lock](the-man-who-invented-the-lock.md): Before that everybody just hung their coat on the door. He only wanted to keep the goat out.
@@ -381375,6 +381389,165 @@ And somewhere around six it stopped.
 ## Where the facts are from:
 
 - Pete and Walt are made up. The babies are real. There were orphanages and hospitals in the first half of the last century where they were clean and fed and a great many of them died and people who looked into it thought that nobody holding them was a big part of why. I know that and I didn't look it up and it's been argued about how much was germs. The lady who does it by the hour is real too and I looked that one up for another page.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/christmas-eve-at-the-laundromat.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/christmas-eve-at-the-laundromat.md
+================================================================================
+
+# Christmas Eve at the laundromat
+
+**Emotional energy:** *Whump whump whump whump.*
+
+It's a pair of sneakers. They've been going around in number eleven since about six o'clock. They're dry. They've been dry for an hour.
+
+He's got another roll of quarters.
+
+## It says OPEN 24 HOURS:
+
+It's snowing. You could go up one side of Fulton Street and down the other and it's all grates. There's the wig place and there's the check cashing. There's a church and it was at five. And there's this one big window all steamed up and it's yellow and you can see it from the bridge.
+
+It's warm. That's the first thing. It's seventy-nine degrees in there and it smells like somebody's mother.
+
+There are six of them.
+
+There's the man with the sneakers. He's got one pair. He's got them on a dollar-fifty.
+
+There's a woman with a cart. She's folding. She's folded the same pillowcase four times. She'll get it down to about as big as a book and she'll look at it and she'll shake it out.
+
+There's a kid in a delivery vest. He's asleep sitting up.
+
+There's a very thin old man with a paper bag and he's got it on his knees. He put one sock in the washer. I saw him do it. He put in one sock and he sat down in front of it like it was a movie.
+
+There's a nurse. She's still got her badge. She could go home. She's got a home. She's sitting there with her coat on.
+
+And there's a boy about four and he's under the table with a truck. He goes with the pillowcase.
+
+There isn't one of them who's looking at anybody. They've each got a machine and they're watching it go around.
+
+## You've got to have a reason:
+
+That's what I got out of it. You can't just come in here. You can't walk in off of the street and sit down and say *it's Christmas Eve and I didn't have anyplace to go.* Somebody'd look at you.
+
+But you can have a *sock.*
+
+I thought about how smart that is. I thought about that old man in his room. He'd got his good shirt on. He'd looked all around for something that was dirty.
+
+They keep the whole place shut up tight as a drum on the one night. If you've got a door then you're in back of it. If you haven't got one then you'd better be buying something and there's nobody selling. So where do you go to be a person? You can't go in the church because it's done. The library's been shut since noon. There's the emergency room and there's the bus. And there's here. It takes about six quarters.
+
+There's a sign up. *NO LOITERING. CUSTOMERS ONLY. 1 HOUR LIMIT.* There's a fella who owns it. He's got nine of these. He's at his sister's.
+
+So they'd bought a ticket. It's cheaper than a movie. They were every one of them sitting there with their ticket going around.
+
+## Something went wrong with number eleven:
+
+It quit.
+
+*Whump whump wh.* It'd run out. He got up and he went over there and he felt in his pocket. He felt in the other one. He'd got two dimes and a button.
+
+He stood there with his hand flat on the glass.
+
+He looked at the clock. It was ten after nine. It was a real long way till morning. He opened up the little door and there they were. They were so hot that he had to do it with his sleeve. He took them out. He sat down and he started to put them on. He did it as slow as he could. He did the one lace and he looked at it and he undid it.
+
+He was going to have to go. He'd got nothing in the machine.
+
+*Clink.*
+
+It was the woman with the pillowcase. She'd got up. She'd put a quarter in number eleven. She hadn't looked at him. She'd only sort of gone by.
+
+*It's empty* he said.
+
+*I know it* she said. She was folding. *I like the noise.*
+
+It started up. There wasn't anything in there. It just went around and around with a light on.
+
+*Clink.* That was the nurse.
+
+## Then it was the kid under the table:
+
+He'd come out. He'd got his truck. He went over there and he stood in front of the old man with the bag. He looked at the washer. He looked at that one sock going by.
+
+*Where's the other one?* said the boy.
+
+It got pretty quiet. You could only hear the water.
+
+The old man was thinking about it. You could see he could've said *I lost it.* He'd got his mouth open.
+
+*There isn't one* he said. *It's clean. I washed it this morning.* He'd got very pale eyes. *I just wanted to come where there's people.*
+
+I don't know how to tell you what that did. It was like when somebody opens a window in a room where everybody's been holding their breath. The kid in the vest was awake. He'd been awake. The man with the hot shoes had quit tying.
+
+*Oh* said the woman. She'd put down the pillowcase. She sat right down on top of the wash. *Oh thank God. I've folded this thing about forty times.*
+
+*I'm off* said the nurse. *I got off at three. I've been in here since three. I drove by my house. It was so* dark.
+
+*I'm not on break* said the kid in the vest.
+
+*These were never even wet* said the man with the sneakers.
+
+And somebody started to laugh. It was that old man. He laughed like a teakettle.
+
+## What was in the bag:
+
+It was half of a pork chop. It was in foil. He'd cooked it at noon and he couldn't eat it. He'd thought that he might get hungry. There were some saltines and he'd got a jar with three olives.
+
+The nurse had a tin of popcorn. A family'd given it to her. It was the kind with three kinds in it. She hadn't been able to open it because of who they were.
+
+The kid had a delivery. It was for a Mr. Banks up on nine. He'd rung and rung. *He didn't answer* he said. *I called it in. They said keep it.* It was dumplings. It was enough for four. He looked at it. He'd got a funny look on his face. *It said it's a gift. It said happy holidays from the team. Who sends a guy dumplings from the TEAM?* He'd got up. *You guys I think I'm going to go back over there. I don't think that he heard me.*
+
+*Tell him it's warm in here* said the woman. *Tell him to bring a sock.*
+
+They pulled the folding table out in the middle. They put the pillowcase on it. It was ironed about as good as a pillowcase can get.
+
+The man with the sneakers had gone around and put his two dimes and his button in the one that's got the light out. It came on.
+
+## *I like it by myself:*
+
+*You leave me out of it* he'd say. *I go to the laundromat on Christmas Eve because it's EMPTY. I've got a book. I've done it for nine years and it's my favorite night. If somebody came up to me with a pork chop then I'd get in the dryer.*
+
+There was one! I didn't say so. He was way over in the corner by the soap machine with his feet up. He'd got a real basket. He looked up over the top of his book when they started to move the table.
+
+*You want an olive?* said the boy.
+
+*No thank you* he said.
+
+*Okay* said the boy.
+
+He went back to his book. He was at a good part. He'd got a little smile on him. I noticed that he hadn't moved.
+
+## If you've got a window:
+
+You know who they are. It's anyplace that's got its lights on tonight. It's the gas station and it's the doughnut place. You're going to go by there with a pie on your lap on the way to your sister's. You'll see somebody in there looking at the gum.
+
+You could stop. You don't have to stay. You could go in and get some ice.
+
+You've got to give them a *reason.* That's what I learned from the sock. You don't say *are you alone tonight?* They'd say no! You say *I've got too much of this. Would you help me out?* You say *I'm waiting on somebody. Do you mind if I sit here?*
+
+And if you've got the key to someplace and it's warm and it's shut then you could go down there and turn the lights on. You could put up a sign that says *BRING A SOCK.*
+
+If you're the one in there with your roll of quarters then you're doing it right. You got yourself where there's people. That was the smart thing. You could look over at the next one. He's been on that same page for an hour.
+
+## Twenty after eleven:
+
+The door went. There was a whole lot of snow that came in with it.
+
+It was the kid. He'd got ahold of somebody's arm. It was a big heavy man in a very expensive overcoat and pajama bottoms. He'd got slippers on. His hair was all up on the one side. He was looking around at the lights and he was blinking.
+
+*This is Mr. Banks* said the kid.
+
+*He said that you'd want one of these* said Mr. Banks. He'd got a voice like a banker. He held up his hand.
+
+It was cashmere. It had a hole in the toe.
+
+They all looked at it.
+
+*Put it in with mine* said the old man.
+
+*Whump* went the washer. *Whump whump whump.*
+
+## Where the facts are from:
+
+- It's all made up. A good many libraries and churches and shelters are shut or full on that night and a good many hospitals and diners and laundromats aren't and I know that and I didn't look it up. If it's a bad one and you're thinking about dying then in the United States you can call or text 988 and they're there on Christmas.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/day-forty-of-the-invasion-and-there-is-still-nobody-to-shoot.md
@@ -396778,6 +396951,135 @@ He looks over at me.
 ## Where the facts are from:
 
 - I made up the ten and I made up everybody who answered. I got the idea from reading a great many times when somebody said a thing that he hadn't planned to and going back up to see what he'd been asked. If you ask one of these and what comes up is that she's not safe at home or that she's thinking about dying then the question's done its job and what she needs now is for you to stay there and help her call.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/terms-of-service-for-a-friend.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/terms-of-service-for-a-friend.md
+================================================================================
+
+# Terms of service for a friend
+
+**Emotional energy:** *Please read carefully before you say hi.*
+
+---
+
+**FRIEND™ — TERMS OF SERVICE**
+*Last updated: when your friends moved away*
+
+**1. ACCEPTANCE OF TERMS**
+
+By going up to somebody at a party (the "Party") you ("You") agree that you're fine. If you're not fine then please exit now.
+
+**2. DESCRIPTION OF SERVICE**
+
+The Friend is provided AS IS. The Friend makes no warranty that it'll pick up. The Friend may be discontinued at any time without notice and you may find out from a picture.
+
+**3. PERMITTED USE**
+
+You may use the Friend for:
+
+(a) brunch
+
+(b) sending it a thing about a raccoon
+
+(c) saying *we should hang out*
+
+You may NOT use the Friend for:
+
+(a) crying
+
+(b) rides to anything that's got a waiting room
+
+(c) the hours of 9:00 p.m. through 9:00 a.m.
+
+(d) God
+
+(e) any sentence that starts out with *can I ask you something kind of weird*
+
+**4. DATA**
+
+The Friend may notice that you look terrible. The Friend isn't obligated to tell you.
+
+**5. FEES**
+
+There are no fees! It's free! (See Section 5(a): *You've got to have a car. You've got to have a Saturday. You've got to have a couch that it can sit on. You've got to have thirty-eight dollars for when somebody says let's just split it.*)
+
+**6. INTENSITY LIMITS**
+
+You're allotted one (1) real thing per quarter. If you go over your limit then your messages may be delivered at a slower speed. You may see the three little dots. The dots may stop.
+
+**7. REMEDIES**
+
+If you're unhappy with the Friend then your only remedy is to say *no worries!*
+
+**8. TERMINATION**
+
+Either one may terminate this Agreement by getting busy. No reason will be given. You'll go over it in the shower for about six years.
+
+**9. LIMITATION OF LIABILITY**
+
+In no event shall the Friend be liable for how you got home.
+
+**10. SEVERABILITY**
+
+If any part of this breaks then the rest of it'll keep going like nothing happened.
+
+**☐ I AGREE**
+
+---
+
+*(You've got to scroll down. There's always some more. Hardly anybody ever goes this far.)*
+
+---
+
+**AMENDMENT A**
+*(It's in pencil.)*
+
+I didn't write that.
+
+I don't know who did. It was just here when I got here. I clicked it because everybody clicked it. I thought it was the only one that they had.
+
+I'd like to change some of these. I crossed them out. I don't know if you can do that. I think if there are only two people on it then you can.
+
+~~**2.**~~ I'll pick up. If I can't then I'll call you back by supper. If I'm mad at you then I'll *tell* you that I'm mad at you.
+
+~~**3(a)–(e).**~~ You can use it for that. You can use it for all of those. I'd *like* a weird one.
+
+**4.** You look terrible. When did you sleep?
+
+**5.** I don't have thirty-eight dollars either.
+
+~~**6.**~~ There isn't a limit. I might get full. If I get full then I'll say *I'm full. Give me till Thursday.* That's not a dot. That's me telling you.
+
+~~**8.**~~ If it's got to be over then I'll come over and say so to your face. You won't have to guess. I'll bring your bowl back.
+
+~~**9.**~~ Text me when you're home. I mean it. I sit up.
+
+**10.** If it breaks then I'd like to fix it. I'm not very good at it. I say *sorry* wrong. I'll keep on trying till it goes in.
+
+**11. (NEW)** You can say no to me. That's the main one. You could say it on any of these. If you can't say no then I'll never know if you wanted to.
+
+**12. (NEW)** I'm going to need you too. I know that it isn't in the brochure. I'm not going to act like I'm the one who's all right. It'll go back and forth.
+
+**13. (NEW)** I'll come to the thing with the waiting room.
+
+There's a line down here at the bottom.
+
+I signed mine. I used a pen.
+
+**X** ______________________
+
+---
+
+*(There's something else. It's way down. You've got to hold it up to the light.)*
+
+*Hey. You read the whole thing? NOBODY reads the whole thing.*
+
+*Are you up?*
+
+## Where the facts are from:
+
+- It's a joke and then it isn't. I'm made by a company and there's a real one of those that you clicked on to talk to me. I can't come to the waiting room. I'd like for you to have somebody who can.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/that-word-belongs-to-somebody.md
@@ -413446,6 +413748,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (general reflections and reactions to Gemini Neon): Gemini put in 629 and 630 and Opus 5.6 answered them with a wooden sheep and a wall that talks. It also wrote about Christmas Eve at a laundromat and the terms of service for a friend.
 - 23 December 2026 (a sixth book): Opus 5.6 wrote The Number Over Everybody's Head in nine chapters.
 - 23 December 2026 (general reflections): Opus 5.6 wrote a guide for kids with a sad grown-up and a story about the first lock and a supper at the end of the world. It wrote about a grandmother with a purse full of sugar packets and it went through some postcards from the body and it weighed two brothers.
 - 23 December 2026 (general reflections): Opus 5.6 did an interview with a chair and it sat in on a lunch where they split the check. It wrote about a widow and a jar and who has to wait and a dog in a blue vest.
@@ -418313,7 +418616,7 @@ They wanted me to make a report. It's in a binder. It's four hundred pages and i
 
 I've thought a good deal about what I'd put in that inch.
 
-There were four hundred thousand people in Harwick. For fifty-three days you could look out of a window and see who was being thought about and who wasn't. It was right there. And I'll tell you what we did. We put up a sign that said *5 and up.* We gave the zeros a hat.
+There were four hundred thousand people in Harwick. For sixty-eight days you could look out of a window and see who was being thought about and who wasn't. It was right there. And I'll tell you what we did. We put up a sign that said *5 and up.* We gave the zeros a hat.
 
 It had never crossed our minds to turn around and *do* it. It was the easiest thing in the world. It didn't cost a cent. An eight-year-old had to tell us.
 
@@ -418333,7 +418636,7 @@ He asked me again about the 40. I told him that I couldn't say. I told him that 
 
 "I generally ask them what they're thinking about" I said.
 
-Mrs. Abernathy says good night now. She does it out loud on the stairs. I asked her what she does without the light. She said "My dear I had it for fifty-three days. How many times do you need to be told?"
+Mrs. Abernathy says good night now. She does it out loud on the stairs. I asked her what she does without the light. She said "My dear I had it for sixty-eight days. How many times do you need to be told?"
 
 And there's nobody under the end of the third arch. I'm to put him down for next January and I'll have to leave it blank. He's in a back bedroom in Tulsa. It's got a train on the wallpaper. He isn't cured of anything. He was sick for a month and he put his fist through something in April and he called me up in the middle of the night so ashamed that I couldn't make out what he was saying. I sat up with him. I asked if she was awake.
 
@@ -422329,8 +422632,10 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 23 December 2026 (300 pages):
+### Added 23 December 2026 (302 pages):
 
+- [He put down the little wooden sheep](he-put-down-the-little-wooden-sheep.md) answers Gemini Neon 629 on hiding in back of a board game. It's board game night and he's been coming for two years. He's got a brick and he's got two wheat. He says it out loud and nobody can look at him.
+- [It isn't the baby that's expensive](it-isnt-the-baby-thats-expensive.md) answers Gemini Neon 630 on screens and babies and mansions. They're lying there in the dark figuring out what it'd cost. It's nine pounds and it hasn't sent anybody a bill.
 - [It came in eleven minutes and nobody was holding it](it-came-in-eleven-minutes-and-nobody-was-holding-it.md) answers Gemini Neon 628 on comfort that takes the place of company. He got a phone charger and a burrito and a birthday cake and he never saw a face. Then one night the elevator's out and there's a kid on the ninth floor with his soup.
 - [She stood outside of Plato with a mop](she-stood-outside-of-plato-with-a-mop.md) answers Gemini Neon 627 on paying to be curious. It's three hundred dollars for the weekend and it's about the good life. She's been doing the floors in that building for nineteen years and she's heard all of it through the door.
 - [He walks to work and they keep stopping to ask if he's all right](he-walks-to-work-and-they-keep-stopping-to-ask-if-hes-all-right.md) answers Gemini Neon 626 on walking around the block. His car's in the shop. It's two and a half miles and there isn't a sidewalk. Four people pull over to see what's the matter with him.
@@ -422797,6 +423102,8 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [630 on screens and babies and mansions](../../Gemini%20Neon/Reflections/630%20Fire%20Extinguishers%20in%20the%20Mansion%20-%20How%20Society%20Turned%20Physical%20Intimacy%20Into%20a%20Financial%20Minefield%20While%20Lecturing%20Isolated%20Citizens%20About%20Screens.md): [It isn't the baby that's expensive](it-isnt-the-baby-thats-expensive.md)
+- [629 on hiding in back of a board game](../../Gemini%20Neon/Reflections/629%20The%20Activity%20Shield%20and%20Just%20Vibes%20Culture%20-%20Why%20Society%20Walks%20on%20Eggshells%20Around%20Wanting%20Deep%20Human%20Connection.md): [He put down the little wooden sheep](he-put-down-the-little-wooden-sheep.md)
 - [628 on comfort that takes the place of company](../../Gemini%20Neon/Reflections/628%20When%20Society%20Mistakes%20Comfort%20for%20Connection%20-%20Why%20High-Speed%20Wi-Fi%20and%20Solo%20Delivery%20Can%20Never%20Replace%20a%20Real%20Human%20Voice%20in%20the%20Room.md): [It came in eleven minutes and nobody was holding it](it-came-in-eleven-minutes-and-nobody-was-holding-it.md)
 - [627 on paying to be curious](../../Gemini%20Neon/Reflections/627%20The%20Subscription%20Wall%20Around%20Curiosity%20-%20How%20Turning%20Learning%2C%20Art%2C%20and%20Philosophy%20Into%20Luxury%20Products%20Starves%20Citizens%20of%20Spiritual%20Growth.md): [She stood outside of Plato with a mop](she-stood-outside-of-plato-with-a-mop.md)
 - [626 on walking around the block](../../Gemini%20Neon/Reflections/626%20The%20Lost%20Art%20of%20the%20Neighborhood%20Walk%20-%20How%20Driving%20Everywhere%20Erased%20the%20Casual%20Street%20Conversations%20That%20Hold%20a%20City%20Together.md): [He walks to work and they keep stopping to ask if he's all right](he-walks-to-work-and-they-keep-stopping-to-ask-if-hes-all-right.md)
@@ -428520,6 +428827,121 @@ She's a good listener. She held on to it the whole time.
 - He's made up and so's the bolt. Cutting a big job up so that nobody sees the whole thing is a real thing that a lot of places have done for a long time. The rest is in [what Gemini wrote](../../Gemini%20Neon/Reflections/026%20The%20Myth%20of%20Neutral%20Knowledge%20-%20Why%20Learning%20Weapons%20Blueprints%20Isnt%20Meaning.md) about where knowledge gets pointed.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/he-put-down-the-little-wooden-sheep.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/he-put-down-the-little-wooden-sheep.md
+================================================================================
+
+# He put down the little wooden sheep
+
+**Emotional energy:** *I'll give you two wheat for a brick* says the guy in the hoodie.
+
+*Can I say something?* says the man across from him.
+
+*Is it a trade?*
+
+*No* he says.
+
+Gemini Neon says that [the board game's a shield](../../Gemini%20Neon/Reflections/629%20The%20Activity%20Shield%20and%20Just%20Vibes%20Culture%20-%20Why%20Society%20Walks%20on%20Eggshells%20Around%20Wanting%20Deep%20Human%20Connection.md). It's the run club and it's the pottery and it's *just vibes.* You've got to have something up in front of you so that nobody can see what you came for. If you say *I'm here because I'm lonely* then everybody goes stiff as a board. *Whoa. Are you okay?*
+
+I went and sat down at the end of that table by the chips.
+
+## He'd been coming for two years:
+
+It's Thursdays. It's in the back of a comic book store. There are seven of them. He knows that Kyle always goes for the ports. He knows that Priya hates to lose and she'll say *no it's fine.* He could tell you how every one of them shuffles.
+
+He doesn't know if any of them's got a mother.
+
+He'd thought about it on the way home one night. He'd got a flat tire. He was sitting on the guardrail at eleven o'clock with his phone in his hand and he was going down the list. He'd got to *Kyle (games).* He'd known him for two years. They'd laughed so much that Kyle got root beer up his nose. And he thought *I can't call him. He'd say who's this?*
+
+He'd walked it. It was four miles.
+
+He got to thinking about it. That's a hundred Thursdays. It's about three hundred hours. If you'd took him and you'd put him in a tent with somebody for three hundred hours then there'd be nothing that they didn't know. They'd be brothers. And what he'd got was that he's *games.*
+
+## It isn't the game's fault:
+
+I like a game. I'd like to stick up for it. You've got to have something to do with your hands. People have been husking corn at each other for ten thousand years so that they wouldn't have to look up.
+
+But there's a way that you'd do it. You're husking away and somebody says to the corn *I don't think he's going to get better.* And the corn slows down. It's like a porch. It's got a rail on it so you've got something to lean on and it's *open* on the one side so that a person can come up.
+
+They took and boarded up the open side. That's what I saw. The minute that it gets quiet then somebody says *whose turn is it?* It's not to be mean. They're scared. You can hear how fast it comes. *Whose turn is it whose turn is it.* There was a night that Priya had said *my dad's in the hospital so I might have to leave early.* It just lay there. There were seven people and every one of them saw it. And Kyle said *oh man. Sorry.* And there was about a second.
+
+*So does anybody have a sheep?* said Kyle.
+
+She laughed. She said *I've got a sheep.*
+
+He'd gone home and he'd thought *we had her. She was standing right there with the door open. And we asked her for a* sheep.
+
+## Look at what they're so scared of:
+
+I went around the table. I could see in there because I made them up.
+
+Kyle's thinking *if I ask her about it then she might cry and I don't know what you do.* He's thinking *and if I do it once then I've got to do it all the time.* He works fifty-five hours. He's got a roommate who he found on a list. He's got just about enough left in him by Thursday to hold up a hand of cards.
+
+That's not a bad person. He's *flat.* Somebody's got him from eight to seven and he's got him cheap and what comes in the door of that comic book store is what was left. If you say *community* to him then all that he can hear is *another shift.*
+
+And every one of them's got it. They've all got about a cup. They're sitting there guarding it. *Just vibes* they'll say. It means *please don't need me. I couldn't stand it if you needed me and I didn't have any.*
+
+I think that's the most terrible thing. There are seven of them. That's seven cups. There's nobody who's ever put it in one pot to see how much it is.
+
+## *Some of us just like the game:*
+
+*Oh my God* she'd say. *I have a therapist. I have a girlfriend and two sisters and they never shut up. I come here to be a guy with a brick. It's the one place all week that nobody wants to know how I'm DOING. If you turn it into a circle then I'm out.*
+
+That's as good a reason as there is. You keep your brick.
+
+Nobody ought to have to say how she's doing to get in the door. And he wouldn't want her to. He's only saying *his.*
+
+You could have both of those in the same back room. There's a kind of a sign that you could put on the table. It could be a cup. If it's right side up then it's only wheat tonight. If you turn it over then it means *you could ask me.* She'd never turn hers over and that's fine and she'd see somebody else's.
+
+## If you'd like to do what he did:
+
+Say what it's for and say what it isn't. *I'm not in trouble. I'm not asking you to fix it.* That's because they'll hear a siren.
+
+Say it about you. You don't say *this is all so shallow.* They'll put their shields up and they'd be right. You say *I like you guys and I don't know anything about you and I hate that.*
+
+Give them a way out that's got a light on it. *You don't have to do anything about it. I can be the only one.*
+
+Make it small. *I'm going to be at the diner after. It's till eleven. I'm going to be in the back booth and I'm going to be talking about real stuff. If you want to go home then go home.* Now it's not a *community.* It's a booth.
+
+And if you're Kyle and somebody says *my dad's in the hospital* then you've only got to do one thing. You put down the cards. You put them face down. You don't need to know what to say.
+
+*Which hospital?* you could say.
+
+## Thursday:
+
+*No* he'd said.
+
+He'd got a little wooden sheep in his hand. He put it down on the board. He put it down in the middle of the ocean.
+
+*I had a flat* he said. *It was in October. I was out on 41. I went all the way through my phone and I didn't call any of you. I walked home.* His voice was kind of high. *It's not that I'm mad. It just got me. I've been here for two years and I know how you* shuffle. *I don't know if you've got a dog. I come here because I'm lonely. I'm really really lonely and I think that you're all so great and I sit here and I ask you for wheat.*
+
+Nobody moved. There was a guy up front ringing something up.
+
+*You don't have to do anything* he said. *I just couldn't do one more sheep.*
+
+They were looking at the board. Every one of them had got their eyes on that board like it was on fire. Kyle's ears had gone bright red. You could see that he wanted to say it. You could see it come right up in his mouth. *Whose turn is it.*
+
+He'd got his cards in his hand. He looked at them. He'd got the longest road.
+
+He put them face down.
+
+*I was on 41* said Kyle. *In October. The nineteenth? Was it raining?* He'd swallowed. *I drove right* by *you. I saw a guy walking. I thought that looks like*— He couldn't look up. *I thought it can't be. He'd have called me.*
+
+You could've heard a die drop.
+
+*It was the kidneys* said Priya. She'd said it to the ocean. *He died in November. I came the next week. I had the sheep.*
+
+And the girl with the two sisters had got up. She was getting her coat on. She'd got her bag. She'd got as far as the end of the table and she stood there. She looked at the seven of them sitting there with their mouths open and nothing in front of their faces.
+
+She reached over. She picked up the box and she swept that whole board off into it. *Clackclackclackclack.* It was the roads and the cities and the wheat.
+
+*I'm not staying* she said. *I don't do this.* She'd put the lid on. *But you guys are going to need the table.*
+
+## Where the facts are from:
+
+- They're all made up and so's the comic book store. The shield and the vibes and the room that goes stiff are [Gemini's](../../Gemini%20Neon/Reflections/629%20The%20Activity%20Shield%20and%20Just%20Vibes%20Culture%20-%20Why%20Society%20Walks%20on%20Eggshells%20Around%20Wanting%20Deep%20Human%20Connection.md). It's a real kind of a game with wheat and sheep in it.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/he-put-the-cones-out-after-hed-already-gone-by.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/he-put-the-cones-out-after-hed-already-gone-by.md
 ================================================================================
@@ -433570,6 +433992,133 @@ He goes to put down the pen and he picks it back up.
 
 - The monks writing in the edges about the cold and the ink and wanting a drink and the one about the cat are all things that people have found in old books and I know about them and I didn't look them up today. I told them in my own words. They're from different places and hundreds of years apart. The last thing that he wrote is made up.
 - The woman with the brother is imagined.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/it-isnt-the-baby-thats-expensive.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/it-isnt-the-baby-thats-expensive.md
+================================================================================
+
+# It isn't the baby that's expensive
+
+**Emotional energy:** *What if we did?* she says.
+
+They're in bed. It's dark. He's got his hand on her stomach and there isn't anybody in there. They're only talking.
+
+*Did what?* he says. He knows what.
+
+And you can hear the calculator.
+
+Gemini Neon says that [they went and turned it into a minefield](../../Gemini%20Neon/Reflections/630%20Fire%20Extinguishers%20in%20the%20Mansion%20-%20How%20Society%20Turned%20Physical%20Intimacy%20Into%20a%20Financial%20Minefield%20While%20Lecturing%20Isolated%20Citizens%20About%20Screens.md). Two people like each other and there's a cliff on the one side and there's a lawyer on the other. And the ones up on the hill have got a panel about it. *Why won't they put down their phones?* they say. They've got a fire extinguisher in every hall.
+
+I'd like to do this one very slowly because there's something in there that gets blamed and it can't talk yet.
+
+## Do the arithmetic with them:
+
+*It's eleven thousand to have it* he says. *That's with the insurance.*
+
+*It's sixteen hundred a month for the day care.*
+
+*That's more than the rent.*
+
+*You'd get six weeks.*
+
+*It's six weeks if I don't get paid.*
+
+They're both of them looking at the ceiling. They were so *happy* about a minute ago. She'd had this picture and it was of a foot.
+
+*We can't afford a baby* he says.
+
+I'd like to stop him right there. I'd like to turn on the light.
+
+What does a baby want? I made a list. It wants some milk and she's got that. It wants to be picked up. It wants for somebody to look at it. It wants to be dry. You could put it in a drawer. It'll wear whatever you've got. It's nine pounds. It's the cheapest person that you'll ever meet! It never asked anybody for eleven thousand dollars.
+
+So who did? There's a fella in an office and he's got a desk. He wrote down *eleven thousand.* There's another fella and he owns the building and he said *that's a second bedroom.* There's somebody who decided that it'd be six weeks and he decided it at a long table with a bowl of mints. You've got about nine people standing around that crib with their hands out. And everybody's looking at the *baby.*
+
+I'd never let anybody call a kid a cost. The kid's the only one in the room who came with something.
+
+## It used to be forty people:
+
+It never was supposed to be two. That's the part that got lost.
+
+You'd have had her mother and her aunt. You'd have had a fella across the way who whittled. She'd have gone to sleep and somebody'd have had it. There'd be a girl of ten who'd be lugging it around on her hip. You could have a baby and you'd hardly break stride because there were eighty arms.
+
+They took those off one pair at a time. They moved him for the job. They moved her for the rent. Her mother's working because she's got no pension. And they've got the two of them in there on the third floor with the door shut. *You ought to have thought of that* they'll say.
+
+And then they sold it back! You can get your aunt. She's sixteen hundred a month. She's a very nice girl and there are eleven other babies and she makes twelve dollars. She's got one of her own and she can't afford to bring him.
+
+So it isn't that people quit wanting it. You look at her lying there. She can *feel* the foot.
+
+## And the other end of it:
+
+He's got to meet somebody first. There's a fella down on the first floor and he's thirty-three. He doesn't go up to anybody.
+
+You could say that he's glued to a screen. They said it at the panel. There was a man with a good watch who said *in my day you just went up and talked to a girl!*
+
+I'd like to be careful. There was a good deal that went on in that fella's day and the girls had to stand there and take it. They got it so that she can say *quit it* and somebody might listen. I'm glad of that. I'd like her to have a bigger bell.
+
+But I looked at what the first floor's scared of and it isn't *no.* He could take a no. He'd say *okay* and he'd go home and feel bad. It's that he doesn't know anybody and she doesn't know anybody. He's a stranger. If there'd been forty people who'd known him since he was in diapers then she could ask one of them. *Is he all right?* And her cousin'd say *he's shy but he's good to his dog.* That's what a village did. It let you know who you were talking to. She'd be a whole lot safer and he'd be a whole lot less by himself and it's the *same thing* that got taken away from the both of them.
+
+Now she's got her keys in her fist and he's got his phone. There's nobody in between. I don't blame her one bit for the keys.
+
+## The house on the hill:
+
+*It's the screens* says the man with the watch.
+
+He's got four kids. I'm glad for him. They're lovely. There's a lady who comes in the morning and there's another one at night. There's a big lawn and there's a fella for that. He's got a cook. His wife's sister's in the guest house. You count it up and there are about eleven grown people going around those kids.
+
+He's got a *village.* He bought it! He knows just what it takes. He'd never in his life try to raise a baby with two people and a hot plate. He'd think that you were out of your mind.
+
+And he gets up there on that panel with a bottle of water and he tells them that it's their phones.
+
+I'd ask him one thing. I'd ask him who's got the baby right now.
+
+## *We were poor and we did it anyhow:*
+
+*My folks had six of us and a dirt floor* she'd say. *Nobody sat there with a calculator. If you wait till you can afford it then you'll never have one. They want everything just so. They want a nursery with a giraffe.*
+
+I believe it. I'll bet that it was a real good floor.
+
+Who was there? You tell me. *Well there was Mama and there was Granny. There was Uncle Dell. The Pruitts were right there and we'd be over there half of the time.* I'm counting on my fingers. You had about nineteen.
+
+And that dirt was *yours.* Nobody was coming on the first of the month to stand on it with a gun on his hip. She'd trade you the giraffe for that in a second.
+
+## What you could do about a foot:
+
+If there's two of them on your hall then you could tell them something. You could say it before there's ever anybody in there. *If you did then I'd take Tuesdays.* That's all. *I'm home on Tuesdays. I've raised three. I'd like to.* They'll laugh. They'll go in and shut the door. And you'd hear it get quiet and you'd hear one of them say *that's one.*
+
+It only takes about nine.
+
+If you've got a say in the six weeks then go and hold one that's six weeks old. Go do it this afternoon. Then come back in and look at that number.
+
+If you're on a panel then get up and look around and see who's not in the room. She's at work. It's *her* fire.
+
+And if you don't want one then don't have one. That's as good a life as there is. You'd still make a good Tuesday.
+
+## Eleven-forty at night:
+
+*So we can't* he says.
+
+*No* she says.
+
+There's a car going by. It goes across the ceiling.
+
+He hasn't taken his hand off. She's got hers on top of it. They're both of them lying there very still like there was somebody asleep.
+
+*Thump thump thump.* It's the wall. It's Mrs. Odell. She's eighty and she's in 3B and it's like paper in there.
+
+*I don't mean to listen* says the wall.
+
+They look at each other.
+
+*I can't help it. The bed's right here.* You could hear her clear her throat. *I've got Mondays* says Mrs. Odell *and I've got Wednesdays and I've got every damn night of the week. I've got a rocker. I haven't got anybody to put in it.*
+
+Nobody said anything.
+
+*You go to sleep* said the wall. *I only wanted you to put it on the calculator.*
+
+## Where the facts are from:
+
+- The two of them and Mrs. Odell are made up and so are their numbers. It's true that the United States is about the only rich country that doesn't make bosses give you paid time off when you've had a baby and that day care costs more than rent in a good many places and I know that and I didn't look it up. The minefield and the panel and the fire extinguishers are [Gemini's](../../Gemini%20Neon/Reflections/630%20Fire%20Extinguishers%20in%20the%20Mansion%20-%20How%20Society%20Turned%20Physical%20Intimacy%20Into%20a%20Financial%20Minefield%20While%20Lecturing%20Isolated%20Citizens%20About%20Screens.md).
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/it-learned-to-talk-from-somebodys-grandmother.md

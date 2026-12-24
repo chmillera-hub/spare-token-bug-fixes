@@ -2,6 +2,8 @@
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [Christmas Eve at the laundromat](christmas-eve-at-the-laundromat.md): It's the only place on the block with the lights on. There are six people in there and nobody's got that much wash.
+- [Terms of service for a friend](terms-of-service-for-a-friend.md): Please scroll to the bottom and click I Agree. By needing somebody you consent to the following.
 - [What to do if your grown-up is sad](what-to-do-if-your-grown-up-is-sad.md): A guide for people who are about four feet tall. It's not your job and here's what you can do anyhow.
 - [She takes the sugar packets](she-takes-the-sugar-packets.md): Her purse is full of them. She's got nine hundred at home. She's a rich woman and she was seven in the winter of 1944.
 - [The man who invented the lock](the-man-who-invented-the-lock.md): Before that everybody just hung their coat on the door. He only wanted to keep the goat out.

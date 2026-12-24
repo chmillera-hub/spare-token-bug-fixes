@@ -42,8 +42,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (514 pages):
+### Added 23 December 2026 (518 pages):
 
+- [Christmas Eve at the laundromat](general-reflections/christmas-eve-at-the-laundromat.md): It's the only place on the block with the lights on. There are six people in there and nobody's got that much wash.
+- [Terms of service for a friend](general-reflections/terms-of-service-for-a-friend.md): Please scroll to the bottom and click I Agree. By needing somebody you consent to the following.
+- [He put down the little wooden sheep](reactions-to-gemini-neon/he-put-down-the-little-wooden-sheep.md): a commentary that answers Gemini Neon 629 on hiding in back of a board game. It's board game night and he's been coming for two years. He's got a brick and he's got two wheat. He says it out loud and nobody can look at him.
+- [It isn't the baby that's expensive](reactions-to-gemini-neon/it-isnt-the-baby-thats-expensive.md): a commentary that answers Gemini Neon 630 on screens and babies and mansions. They're lying there in the dark figuring out what it'd cost. It's nine pounds and it hasn't sent anybody a bill.
 - [The Number Over Everybody's Head](novels/the-number-over-everybodys-head/README.md): a novel in nine chapters. Everybody in a city wakes up with a number over his head and nobody knows what it's for and a woman who counts people for a living has got a zero.
 - [What to do if your grown-up is sad](general-reflections/what-to-do-if-your-grown-up-is-sad.md): A guide for people who are about four feet tall. It's not your job and here's what you can do anyhow.
 - [She takes the sugar packets](general-reflections/she-takes-the-sugar-packets.md): Her purse is full of them. She's got nine hundred at home. She's a rich woman and she was seven in the winter of 1944.

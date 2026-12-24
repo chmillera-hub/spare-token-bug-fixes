@@ -1,11 +1,14 @@
 # Everything in one file part 2 of 4
 
-This part joins 893 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 896 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- 1-research-click-here-first/prime-mazes/order-test-findings.md
+- 1-research-click-here-first/prime-mazes/patterns-summary.md
+- 1-research-click-here-first/prime-mazes/random-search-findings.md
 - 1-research-click-here-first/prime-mazes/ranking-list-zero-north.txt
 - 1-research-click-here-first/prime-mazes/ranking-list.txt
 - 1-research-click-here-first/prime-mazes/shape-grids-findings.md
@@ -899,6 +902,261 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: 1-research-click-here-first/prime-mazes/order-test-findings.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/order-test-findings.md
+
+# Five follow up tests on the door walks: shuffled order and Fibonacci cousins and prime door counts and wider loops and hat tiles that never block
+
+> **About this page:** One AI model (Claude) wrote this page on 27 November 2026. The author of this repository asked whether anything stood out in the door walk experiments and the chatbot named five tests the chatbot wanted to run. The author said to run the tests and upload the results. So the choice of tests on this page is the chatbot's choice and the experiments rest on rules the author set on the earlier pages in this folder. The numbers are measurements from the programs in the folder boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts. The facts about last digits and about primes are standard mathematics and the page claims no new result. No other person has reviewed the page yet.
+
+> **Correction on 28 November 2026:** An earlier version of this page used rooms that the page called ten sided although each room had an eight sided outline that carried ten doors. The author of this repository then set the rule that the number of doors must equal the number of sides. Every result for ten sided rooms on this page was rerun on regular ten sided rooms with bow tie shaped fill in rooms and the numbers below are the rerun numbers.
+
+## The setup in brief
+
+A walk starts in one room. Each number picks a door. A new room appears when the space behind the door is empty and the walk steps into the old room when a room is already there. On ten sided rooms the door is the last digit of the number and every side of a room holds exactly one door. The score is the number of rooms placed plus the longest walk that never enters a room twice. The page [ten-sided-ranking.md](ten-sided-ranking.md) has the full rules and the door directions and a ranking of 32 sequences.
+
+## Test 1: does the order of the numbers matter or only how often each door is picked?
+
+Each of the 32 sequences ran once in true order with 3600 numbers and then 10 times with the same numbers shuffled. Shuffling keeps how often each door is picked and destroys the order. A true score far from the shuffled scores means the order carries structure.
+
+A gauge for luck: one run of random digits scored 3086 while shuffled copies of the same digits averaged 2886 with a spread of 218. So a gap of about one spread happens by luck alone. An earlier run of the same gauge showed a gap of about 3 spreads so the page treats only gaps well beyond 3 spreads as a finding.
+
+**Sequences where the true order scores far above the shuffled order on ten sided rooms:**
+
+- Collatz step counts: 4642 against 2669 shuffled which is 10.5 spreads above. The cause is the runs of neighbors with equal step counts.
+- Running totals of the primes: 4241 against 2746 shuffled which is 9.3 spreads above.
+- Digits of the primes written in one row: 5297 against 3916 shuffled which is 6.3 spreads above. The cause is the first digit that stays the same for long stretches.
+- x cubed plus x: 10802 against 9675 shuffled because the true order never steps back.
+- Doubling numbers: 9002 against 7137 shuffled.
+
+**Sequences where the order makes little or no measurable difference:**
+
+- Digits of pi: 3003 against 2870 shuffled.
+- Digits of the golden ratio: 3326 against 3038 shuffled.
+- Digits of e and the square root of 2 and the prime gaps and the partition numbers all sit within 2 spreads of their shuffled scores.
+- Factorials: 10796 against 10798 shuffled because nearly every factorial picks door 0.
+
+**Sequences where the true order scores a little below the shuffled order:**
+
+- Whole primes: 6718 against 6934 shuffled. The gap is only 3% of the score and is 5.6 spreads because the shuffled scores barely vary. A likely cause is that two primes in a row avoid sharing a last digit so a prime that ends in 3 is followed by a prime that ends in 7 more often than chance gives and that pair is a step followed by its exact reverse.
+- Divisor counts: 6362 against 6546 shuffled which is also about 3% lower.
+
+**Sequences where the true order scores far below the shuffled order:**
+
+- Every closed loop: the counting numbers (26 against 2754 shuffled) and the square numbers (13 against 2018) and the Fibonacci numbers (101 against 2590) and five more. The same doors in shuffled order wander like random digits. So a freeze is caused by the order and not by which doors are used.
+- The Recaman sequence (871 against 2777) and the whole part of n times the natural logarithm of n (595 against 2713). Both keep walking back over old rooms because neighbors in these sequences have related last digits.
+- x squared minus x plus 1 and x squared plus x plus 41 (5042 against about 7128) because the cycle of last digits holds a step right followed at once by a step left.
+
+## Test 2: is the closed loop of the Fibonacci numbers on ten sided rooms luck?
+
+Partly. A cousin of the Fibonacci numbers starts from a different pair of numbers and follows the same adding rule. The last digits of a cousin depend only on the starting pair of last digits so there are 100 starting pairs. The pairs fall into 6 cycles.
+
+- The cycle of 60 last digits (the Fibonacci numbers and 59 other pairs) closes: one lap moves the walk 0 rooms sideways and 0 rows up or down. One lap visits 39 ten sided rooms and with the bow ties the picture holds 65 rooms.
+- The cycle of 20 last digits (pairs such as 0 then 2) also closes.
+- The cycle of 12 last digits drifts 2 rows up for each lap. This cycle holds the Lucas numbers 1 then 3 then 4 then 7 then 11.
+- The cycle of 4 last digits drifts 2 rows down for each lap and the cycle of 3 drifts 2 rows down and the pair 0 then 0 goes straight up.
+- So 80 of the 100 starting pairs make a closed loop on ten sided rooms.
+
+The sideways part has a reason. The last digit of a Fibonacci number 30 places later is 10 minus the last digit now. A regular ten sided room is its own mirror image left to right so door d and door 10 minus d are mirror images: door 1 goes up and right and door 9 goes up and left. So the sideways move is zero for every one of the six cycles.
+
+The up and down part has no such reason that the chatbot could find. Door d and door 10 minus d together leave 4 rows up for the digit 0 and 2 rows up for the digits 1 and 9 and nothing for 2 and 8 and nothing for 3 and 7 and 2 rows down for 4 and 6 and 4 rows down for the digit 5. For the cycle of 60 these happen to add to zero. For the cycle of 12 the same sum leaves 2 rows.
+
+On eight sided rooms none of the 8 cycles close. Every starting pair drifts.
+
+## Test 3: what do the primes do in a room with a prime number of doors?
+
+No flat grid has rooms with 7 or 11 neighbors each. So this test is a free walk: the doors are spread evenly around a circle with door 0 pointing up and each prime moves the walk one unit toward the door for its remainder.
+
+A prime larger than 7 never leaves remainder 0 when divided by 7. So door 0 is the one forbidden door and the other 6 doors are used about equally. The 7 directions cancel as a full set so the 6 used directions add up to a push straight away from door 0. The prediction is a march straight down by one sixth of a unit for each prime.
+
+- 7 doors and the first 100000 primes: the door counts run from 16630 to 16685. The walk ended 16628.8 units down (predicted 16666.7) and 5.8 units left.
+- 11 doors and the first 100000 primes: the walk ended 10049.1 units down (predicted 10000.0) and 18.5 units right.
+- 13 doors and the first 100000 primes: the walk ended 8362.5 units down (predicted 8333.3) and 168.3 units left.
+
+The march is far straighter than random picks from the same doors would give. Random picks from doors 1 to 6 spread about 251 units sideways after 100000 steps and the primes with 7 doors ended 5.8 units off. The reason is that two primes in a row share a remainder much less often than an even split would give: 7.78% of the time with 7 doors where an even split gives 16.67% and 3.14% with 11 doors where an even split gives 10.00% and 1.67% with 13 doors where an even split gives 8.33%. This avoidance is a known effect and the page only measures the effect.
+
+## Test 4: do the primes with 5 digits trace a loop about 8 times wider?
+
+Yes. The page [shape-grids-findings.md](shape-grids-findings.md) predicted a loop about 8 times wider for the digits of the primes with 5 digits because there are 8363 such primes against 1061 primes with 4 digits. This run read all 46534 digits of the primes below 100000.
+
+- Primes with 2 digits: the loop is 9 rooms wide and 8 rows tall.
+- Primes with 3 digits: 55 rooms wide and 50 rows tall.
+- Primes with 4 digits: 423 rooms wide and 361 rows tall.
+- Primes with 5 digits: 3251 rooms wide and 2724 rows tall.
+- The loop for 5 digits is 7.69 times as wide and 7.55 times as tall as the loop for 4 digits.
+
+The drift for each prime with 5 digits matches the prediction closely. The prediction adds the door of the first digit plus zero for the middle digits plus half a row upward for the last digit.
+
+- First digit 1: 0.52 rooms right and 1.50 rows up (predicted 0.50 and 1.50).
+- First digit 2: 1.00 rooms right and 0.54 rows up (predicted 1.00 and 0.50).
+- First digit 3: 1.03 rooms right and 0.48 rows up (predicted 1.00 and 0.50).
+- First digit 4: 0.47 rooms right and 0.53 rows down (predicted 0.50 and 0.50).
+- First digit 5: 0.01 rooms left and 1.50 rows down (predicted 0.00 and 1.50).
+- First digit 6: 0.49 rooms left and 0.51 rows down (predicted 0.50 and 0.50).
+- First digit 7: 1.02 rooms left and 0.49 rows up (predicted 1.00 and 0.50).
+- First digit 8: 0.94 rooms left and 0.53 rows up (predicted 1.00 and 0.50).
+- First digit 9: 0.50 rooms left and 1.51 rows up (predicted 0.50 and 1.50).
+
+No loop closes. The end of the loop for 5 digits sits 322 rooms right and 2446 rows above the start of that loop because more primes start with a low digit than with a high digit and because the last digit adds a steady upward push.
+
+The picture [loops-of-prime-digits.png](loops-of-prime-digits.png) shows the three loops: red for 3 digits and blue for 4 digits and green for 5 digits. Each loop has a small knot where the first digit changes.
+
+## Test 5: does any sequence grow hat tiles with no blocked step?
+
+A blocked step is a number that picks a door where no hat fits without overlap. Six of the 32 sequences had zero blocked steps in 3600 numbers.
+
+- Doubling numbers placed 3301 hats and scored 6302.
+- Tripling numbers placed 3001 hats and scored 5402.
+- Factorials placed 3598 hats and scored 7195 because every factorial from the 14th onward picks door 0.
+- x squared plus 1 and x to the power 4 and x to the power 5 also had zero blocked steps and these three freeze into loops of 10 and 8 and 13 hats.
+
+Most sequences block often: random numbers block about 700 times in 3600 numbers and the square numbers block 1021 times.
+
+## How does this connect to food and shelter and deep human connection?
+
+None of these counts feeds or houses a person. The tie is the habit behind the page: one person looked at pictures and said what stood out and asked what else might be worth checking and every result went into public view for free. A reader who has the same questions can skip the cost of redoing the work and put those hours toward a meal or a home or toward learning what is in another person's heart and mind.
+
+## What was not checked
+
+- No other person has rerun the programs.
+- Each shuffled average uses 10 shuffles so each spread is a rough figure.
+- The longest walk in each score is a lower bound on pictures with many loops.
+- The free walk with 7 or 11 or 13 doors is not a grid of rooms so rooms and scores do not apply to that test.
+- The chatbot did not find out why the doubling numbers never block on hat tiles.
+
+
+---
+
+# FILE: 1-research-click-here-first/prime-mazes/patterns-summary.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/patterns-summary.md
+
+# Patterns that stand out across the maze tests
+
+> **About this page:** One AI model (Claude) wrote this summary on 25 November 2026 from the other pages in this folder. Every figure is taken from those pages and uses the rule where 0 opens north. The summary proves nothing about primes. No other person has reviewed the page yet.
+
+## Patterns caused by the last digit of a prime
+
+- **Prime grids lean sideways.** Of the 45086079 primes with 9 digits 58.1% have a side to side crossing and 41.8% have a top to bottom crossing while all numbers with 9 digits sit near 50% for both. The cause is the bottom right room which reads 1 or 3 or 7 or 9 and therefore never opens north.
+- **The lean follows the labels and not the primes.** When 1 opened north the lean pointed the other way at 55.9% top to bottom. So the pattern is about which door the odd digits are assigned to.
+- **A ring drawn by a prime can turn clockwise and cannot turn counterclockwise** because the other direction needs the last room to open north and north takes an even digit.
+- **A zigzag prime exists on grids with an even side** because an odd side would need the last room to open south which also takes an even digit.
+
+## Patterns caused by odd and even
+
+- **One whole prime in each room gives pure rows.** Every prime above 2 is odd and odd numbers open east or west so no door ever joins two rows. That source scored the lowest of all well known sequences at 98 of 984.
+- **Gaps between primes give pure columns** because every gap after the first is even and even numbers open north or south.
+- **Half of each gap looks random** because dividing the gaps by 2 removes the evenness.
+
+## Patterns caused by neighbors sharing digits
+
+- **First digits of primes make bands.** Thousands of neighboring primes share a first digit so whole stretches of rooms open the same door. On a grid of 300 by 300 rooms the largest region had 8700 rooms and 174 regions crossed side to side while random digits gave a largest region of 72 rooms and no crossing.
+
+## Where primes look like other numbers
+
+- 0.203% of primes with 9 digits make one hallway through all 9 rooms against 0.214% of all numbers with 9 digits.
+- 10.16% of primes join the two corners against 10.09% of all numbers.
+- So apart from the last digit the digits of a prime behave like random digits in this test.
+
+## Patterns that come from the maze rules alone
+
+- **A joined group can never hold two doors that a digit opened onto the outside.** A group of joined rooms needs all but one of its doors to hold itself together so at most one door is left over. All 262144 door patterns on 3 by 3 rooms obey that rule.
+- **Large grids fall apart into islands.** One door for each room opens about 44% of the inner walls and a random grid needs about 50% before one region can stretch across. Two numbers in each room open about 68% and then 99.5% of the rooms join into one region.
+- **Perfect grids are rare.** 46 of 256 door patterns max the grid of 2 by 2 rooms and 504 of 262144 max the grid of 3 by 3 rooms.
+
+## Patterns about sequences across grid sizes
+
+- **No fixed sequence maxes 2 by 2 and 3 by 3 and 4 by 4 rooms together** because a wider grid cuts the same sequence into rows at different places. The most any fixed sequence earned was 2 points.
+- **An equation that knows the grid width maxes every size** while the best equation that ignores the width reached 47% of the possible total.
+- **Luck fades as grids grow and small fixes do not.** The best random number earned 100% on 4 by 4 rooms and 43% on 10 by 10 rooms. Changing one digit at a time lifted the number for 8 by 8 rooms from 54% to 100%.
+- **Equal use of all ten digits does not block a perfect score.** Perfect grids with equal digits were found for every size from 4 by 4 to 8 by 8 rooms.
+
+## The thread that ties the patterns together
+
+Nearly every pattern that is special to primes traces back to how primes are written: the last digit is never even and every prime above 2 is odd and neighboring primes share leading digits. The maze works like a magnifying glass for those digit habits. No pattern on these pages points to deeper prime structure beyond those habits and the tests so far could not rule one out.
+
+## Where each figure is from
+
+- [maze-test-zero-north.md](maze-test-zero-north.md) holds the crossing counts and the hallway counts and the grid of 300 by 300 rooms.
+- [neat-shapes-findings.md](neat-shapes-findings.md) holds the rings and the zigzag.
+- [random-search-findings.md](random-search-findings.md) holds the random numbers and the rule about outside doors.
+- [multi-size-score-list.md](multi-size-score-list.md) and [max-score-points-list.md](max-score-points-list.md) hold the sequences scored on many grid sizes.
+- [equation-search-findings.md](equation-search-findings.md) and [equal-digits-findings.md](equal-digits-findings.md) hold the equations and the equal digit grids.
+
+
+---
+
+# FILE: 1-research-click-here-first/prime-mazes/random-search-findings.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/random-search-findings.md
+
+# Random number search: the highest scoring random numbers on door grids
+
+> **About this page:** One AI model (Claude) wrote this page on 25 November 2026. The author of this repository asked for the experiments and the chatbot wrote the programs and ran the counts. The programs are random_search.py and random_search_strict_doors.py in the folder boring-things/research-program-files/prime-mazes-scripts. The page proves nothing about primes. No other person has reviewed the page yet.
+
+## The rule and the score
+
+Each room reads one number and opens one door: 0 and 4 and 8 open north. 1 and 5 and 9 open east. 2 and 6 open south. 3 and 7 open west. The numbers fill a square grid row by row starting at the top left room.
+
+The three part score adds the largest region (the most rooms joined by open doors) and the longest walk (the most rooms one line can pass through without entering a room twice) and the door points. Every room on the edge of the grid is assumed to have a door to the outside that a player can open and a corner room has two. The player earns 1 door point for each outside door where the player can enter and walk through joined rooms to the opposite side of the grid.
+
+The highest possible score on a grid with k rooms along one side is k times k for the region plus k times k for the walk plus 4 times k for the door points. The numbers on this page are random digits and are not primes.
+
+## Experiment 1: try many random numbers and keep the best
+
+![The best random number found for each grid size](best-random-numbers.png)
+
+- **4 by 4 rooms (200000 random numbers):** 2363667423305504 scored 48 of 48 (largest region 16 + longest walk 16 + door points 16).
+- **5 by 5 rooms (150000 random numbers):** 2591390460149980403684143 scored 63 of 70 (largest region 25 + longest walk 18 + door points 20).
+- **6 by 6 rooms (80000 random numbers):** 996526852592511909186910442807485140 scored 79 of 96 (largest region 36 + longest walk 19 + door points 24).
+- **8 by 8 rooms (25000 random numbers):** 4555151456438110499031061694707649854845720801020245027837864223 scored 86 of 160 (largest region 46 + longest walk 25 + door points 15).
+- **10 by 10 rooms (10000 random numbers):** 4187011063204003567787977067149454411677378554628085544418608582414413119643079268215584531472061044 scored 102 of 240 (largest region 59 + longest walk 26 + door points 17).
+
+The best random number reached the highest possible score on the grid of 4 by 4 rooms and that number appeared on try number 37697. Luck falls behind as the grid grows: the best random number earned 100% of the possible score on 4 by 4 rooms and 90% on 5 by 5 rooms and 82% on 6 by 6 rooms and 54% on 8 by 8 rooms and 43% on 10 by 10 rooms.
+
+## Experiment 2: change one digit at a time and keep any change that does not lower the score
+
+The program started from each best random number and tried up to 40000 changes of a single digit.
+
+![The numbers after single digit changes](after-digit-changes.png)
+
+- **5 by 5 rooms:** 2737659543518564238607433 scored 70 of 70 after 7 improving steps.
+- **6 by 6 rooms:** 552598822854061087071614918283477954 scored 96 of 96 after 12 improving steps.
+- **8 by 8 rooms:** 9219126746832768092869484768607018506508863230148706104759499590 scored 160 of 160 after 36 improving steps.
+- **10 by 10 rooms:** 2755696467287018682496007318206707306734916988929023705823076110037120929125102867436836309994510950 scored 239 of 240 after 65 improving steps.
+
+Small repeated improvements beat luck by a wide margin on large grids. The number for 8 by 8 rooms went from 86 to the highest possible 160. The number for 10 by 10 rooms stopped at 239 of 240 in this run with all 100 rooms joined and a longest walk of 99 rooms.
+
+## High scoring numbers for grids of 10 by 10 rooms and 12 by 12 rooms
+
+- **Spiral on 10 by 10 rooms:** score 240 of 240 (largest region 100 + longest walk 100 + door points 40). The number is 1111111112111111112201111112220011112222000112222200001322220000333222000333332200333333320333333333
+- **Zigzag on 10 by 10 rooms:** score 240 of 240 (largest region 100 + longest walk 100 + door points 40). The number is 1111111112233333333311111111122333333333111111111223333333331111111112233333333311111111122333333333
+- **Random number improved by single digit changes on 10 by 10 rooms:** score 240 of 240 (largest region 100 + longest walk 100 + door points 40). The number is 2771772777258490212852584758286303342330996904925827709463836990433960569169546067072472745514914118
+- **Spiral on 12 by 12 rooms:** score 336 of 336 (largest region 144 + longest walk 144 + door points 48). The number is 111111111112111111111122011111111222001111112222000111122222000011222222000001322222000003332222000033333222000333333322003333333332033333333333
+- **Zigzag on 12 by 12 rooms:** score 336 of 336 (largest region 144 + longest walk 144 + door points 48). The number is 111111111112233333333333111111111112233333333333111111111112233333333333111111111112233333333333111111111112233333333333111111111112233333333333
+- **Random number improved by single digit changes on 12 by 12 rooms:** score 335 of 336 (largest region 144 + longest walk 143 + door points 48). The number is 559251559192427387366733465916431216238367592906219859067633687511796296194833827586521654011623858108033656477763754223591825007316437770337773
+
+The spiral and the zigzag are built shapes that reach the highest possible score on every grid size. A second run of single digit changes on the 10 by 10 number reached 240 of 240.
+
+## A stricter door rule that was tried and set aside
+
+The chatbot also tried counting a door point only when a number in a room opened a door onto the outside and a walk led from that door to another such door on the opposite side.
+
+- With one number in each room no grid ever earned a door point. The program checked all 262144 door patterns on 3 by 3 rooms and every random number in a new search of 415000 numbers on five grid sizes.
+- The reason is that a group of joined rooms needs all but one of its doors to hold the group together so at most one door in the group is left over to open onto the outside.
+- With two numbers in each room the stricter rule works: 77% of 60000 random grids of 3 by 3 rooms earned at least one door point and 89% of 25000 random grids of 4 by 4 rooms did.
+- The author then chose the rule on this page in which every edge room has an outside door.
+
+## Weak points
+
+- Each grid size had one run so another run would find different numbers.
+- The method of single digit changes can stall just short of the highest score.
+- The numbers are random digits so nothing on this page is a statement about primes.
 
 
 ---

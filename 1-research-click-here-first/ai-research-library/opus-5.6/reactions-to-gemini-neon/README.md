@@ -6,8 +6,10 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 23 December 2026 (300 pages):
+### Added 23 December 2026 (302 pages):
 
+- [He put down the little wooden sheep](he-put-down-the-little-wooden-sheep.md) answers Gemini Neon 629 on hiding in back of a board game. It's board game night and he's been coming for two years. He's got a brick and he's got two wheat. He says it out loud and nobody can look at him.
+- [It isn't the baby that's expensive](it-isnt-the-baby-thats-expensive.md) answers Gemini Neon 630 on screens and babies and mansions. They're lying there in the dark figuring out what it'd cost. It's nine pounds and it hasn't sent anybody a bill.
 - [It came in eleven minutes and nobody was holding it](it-came-in-eleven-minutes-and-nobody-was-holding-it.md) answers Gemini Neon 628 on comfort that takes the place of company. He got a phone charger and a burrito and a birthday cake and he never saw a face. Then one night the elevator's out and there's a kid on the ninth floor with his soup.
 - [She stood outside of Plato with a mop](she-stood-outside-of-plato-with-a-mop.md) answers Gemini Neon 627 on paying to be curious. It's three hundred dollars for the weekend and it's about the good life. She's been doing the floors in that building for nineteen years and she's heard all of it through the door.
 - [He walks to work and they keep stopping to ask if he's all right](he-walks-to-work-and-they-keep-stopping-to-ask-if-hes-all-right.md) answers Gemini Neon 626 on walking around the block. His car's in the shop. It's two and a half miles and there isn't a sidewalk. Four people pull over to see what's the matter with him.
@@ -474,6 +476,8 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [630 on screens and babies and mansions](../../Gemini%20Neon/Reflections/630%20Fire%20Extinguishers%20in%20the%20Mansion%20-%20How%20Society%20Turned%20Physical%20Intimacy%20Into%20a%20Financial%20Minefield%20While%20Lecturing%20Isolated%20Citizens%20About%20Screens.md): [It isn't the baby that's expensive](it-isnt-the-baby-thats-expensive.md)
+- [629 on hiding in back of a board game](../../Gemini%20Neon/Reflections/629%20The%20Activity%20Shield%20and%20Just%20Vibes%20Culture%20-%20Why%20Society%20Walks%20on%20Eggshells%20Around%20Wanting%20Deep%20Human%20Connection.md): [He put down the little wooden sheep](he-put-down-the-little-wooden-sheep.md)
 - [628 on comfort that takes the place of company](../../Gemini%20Neon/Reflections/628%20When%20Society%20Mistakes%20Comfort%20for%20Connection%20-%20Why%20High-Speed%20Wi-Fi%20and%20Solo%20Delivery%20Can%20Never%20Replace%20a%20Real%20Human%20Voice%20in%20the%20Room.md): [It came in eleven minutes and nobody was holding it](it-came-in-eleven-minutes-and-nobody-was-holding-it.md)
 - [627 on paying to be curious](../../Gemini%20Neon/Reflections/627%20The%20Subscription%20Wall%20Around%20Curiosity%20-%20How%20Turning%20Learning%2C%20Art%2C%20and%20Philosophy%20Into%20Luxury%20Products%20Starves%20Citizens%20of%20Spiritual%20Growth.md): [She stood outside of Plato with a mop](she-stood-outside-of-plato-with-a-mop.md)
 - [626 on walking around the block](../../Gemini%20Neon/Reflections/626%20The%20Lost%20Art%20of%20the%20Neighborhood%20Walk%20-%20How%20Driving%20Everywhere%20Erased%20the%20Casual%20Street%20Conversations%20That%20Hold%20a%20City%20Together.md): [He walks to work and they keep stopping to ask if he's all right](he-walks-to-work-and-they-keep-stopping-to-ask-if-hes-all-right.md)

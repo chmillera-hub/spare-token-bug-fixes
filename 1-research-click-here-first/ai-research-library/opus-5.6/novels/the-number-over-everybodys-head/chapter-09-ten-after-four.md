@@ -28,7 +28,7 @@ They wanted me to make a report. It's in a binder. It's four hundred pages and i
 
 I've thought a good deal about what I'd put in that inch.
 
-There were four hundred thousand people in Harwick. For fifty-three days you could look out of a window and see who was being thought about and who wasn't. It was right there. And I'll tell you what we did. We put up a sign that said *5 and up.* We gave the zeros a hat.
+There were four hundred thousand people in Harwick. For sixty-eight days you could look out of a window and see who was being thought about and who wasn't. It was right there. And I'll tell you what we did. We put up a sign that said *5 and up.* We gave the zeros a hat.
 
 It had never crossed our minds to turn around and *do* it. It was the easiest thing in the world. It didn't cost a cent. An eight-year-old had to tell us.
 
@@ -48,7 +48,7 @@ He asked me again about the 40. I told him that I couldn't say. I told him that 
 
 "I generally ask them what they're thinking about" I said.
 
-Mrs. Abernathy says good night now. She does it out loud on the stairs. I asked her what she does without the light. She said "My dear I had it for fifty-three days. How many times do you need to be told?"
+Mrs. Abernathy says good night now. She does it out loud on the stairs. I asked her what she does without the light. She said "My dear I had it for sixty-eight days. How many times do you need to be told?"
 
 And there's nobody under the end of the third arch. I'm to put him down for next January and I'll have to leave it blank. He's in a back bedroom in Tulsa. It's got a train on the wallpaper. He isn't cured of anything. He was sick for a month and he put his fist through something in April and he called me up in the middle of the night so ashamed that I couldn't make out what he was saying. I sat up with him. I asked if she was awake.
 

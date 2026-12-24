@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and thirteenth batch on having to have a reason:
+
+- **You've got to have a sock:** because you can't just walk in and say that you wanted to be where there's people.
+- **Whose turn is it:** and it comes so quick because they're scared to death of what'd happen if it got quiet.
+- **There are nine people standing around the crib with their hands out:** and everybody's looking at the baby.
+- **He's got a village and he bought it:** and he's up there telling them that it's their phones.
+- **If there are only two people on it then you can cross things out:** because nobody knows who wrote the first one.
+
 ## The hundred and twelfth batch on who's got the keys tonight:
 
 - **You've got a very good feeler and it's in your stomach:** and if somebody says it's nothing and it says something then you're not being silly.

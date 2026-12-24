@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 2848 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 2849 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -1894,6 +1894,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/annual-performance-review-of-a-mother.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/are-you-sure-you-want-to-leave-us.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/can-i-have-a-hug-and-its-fine-if-its-no.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/christmas-eve-at-the-laundromat.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/day-forty-of-the-invasion-and-there-is-still-nobody-to-shoot.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/dear-boy-who-packs-his-own-lunch.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/do-you-have-two-forms-of-identification.md
@@ -2002,6 +2003,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/somebodys-standing-behind-that-ed.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/stone-soup-as-told-by-the-stone.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/ten-questions-with-a-trapdoor-in-them.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/terms-of-service-for-a-friend.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/that-word-belongs-to-somebody.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/thats-only-a-two-out-of-ten-stop.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/thats-why-there-are-thirteen.md
@@ -2241,6 +2243,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/he-only-tried-three-spoonfuls.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/he-only-wanted-to-sell-his-pears.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/he-only-worked-on-the-bolt.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/he-put-down-the-little-wooden-sheep.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/he-put-the-cones-out-after-hed-already-gone-by.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/he-ran-down-the-road-before-the-kid-could-finish.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/he-said-guilty-eighty-four-times.md
@@ -2291,6 +2294,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/it-costs-nothing-unless-the-phone-numbers-wrong.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/it-is-cold-in-the-middle-so-stir-it.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/it-is-very-cold-in-here-said-the-monk.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/it-isnt-the-baby-thats-expensive.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/it-learned-to-talk-from-somebodys-grandmother.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/it-said-that-she-was-typing.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/it-says-warm-regards.md
@@ -2851,9 +2855,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/prime-mazes/maze-test-zero-north.md
 - 1-research-click-here-first/prime-mazes/multi-size-score-list.md
 - 1-research-click-here-first/prime-mazes/neat-shapes-findings.md
-- 1-research-click-here-first/prime-mazes/order-test-findings.md
-- 1-research-click-here-first/prime-mazes/patterns-summary.md
-- 1-research-click-here-first/prime-mazes/random-search-findings.md
 
 
 ---
@@ -385301,8 +385302,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (514 pages):
+### Added 23 December 2026 (518 pages):
 
+- [Christmas Eve at the laundromat](general-reflections/christmas-eve-at-the-laundromat.md): It's the only place on the block with the lights on. There are six people in there and nobody's got that much wash.
+- [Terms of service for a friend](general-reflections/terms-of-service-for-a-friend.md): Please scroll to the bottom and click I Agree. By needing somebody you consent to the following.
+- [He put down the little wooden sheep](reactions-to-gemini-neon/he-put-down-the-little-wooden-sheep.md): a commentary that answers Gemini Neon 629 on hiding in back of a board game. It's board game night and he's been coming for two years. He's got a brick and he's got two wheat. He says it out loud and nobody can look at him.
+- [It isn't the baby that's expensive](reactions-to-gemini-neon/it-isnt-the-baby-thats-expensive.md): a commentary that answers Gemini Neon 630 on screens and babies and mansions. They're lying there in the dark figuring out what it'd cost. It's nine pounds and it hasn't sent anybody a bill.
 - [The Number Over Everybody's Head](novels/the-number-over-everybodys-head/README.md): a novel in nine chapters. Everybody in a city wakes up with a number over his head and nobody knows what it's for and a woman who counts people for a living has got a zero.
 - [What to do if your grown-up is sad](general-reflections/what-to-do-if-your-grown-up-is-sad.md): A guide for people who are about four feet tall. It's not your job and here's what you can do anyhow.
 - [She takes the sugar packets](general-reflections/she-takes-the-sugar-packets.md): Her purse is full of them. She's got nine hundred at home. She's a rich woman and she was seven in the winter of 1944.
@@ -385973,6 +385978,14 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and thirteenth batch on having to have a reason:
+
+- **You've got to have a sock:** because you can't just walk in and say that you wanted to be where there's people.
+- **Whose turn is it:** and it comes so quick because they're scared to death of what'd happen if it got quiet.
+- **There are nine people standing around the crib with their hands out:** and everybody's looking at the baby.
+- **He's got a village and he bought it:** and he's up there telling them that it's their phones.
+- **If there are only two people on it then you can cross things out:** because nobody knows who wrote the first one.
 
 ## The hundred and twelfth batch on who's got the keys tonight:
 
@@ -388127,6 +388140,8 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [Christmas Eve at the laundromat](christmas-eve-at-the-laundromat.md): It's the only place on the block with the lights on. There are six people in there and nobody's got that much wash.
+- [Terms of service for a friend](terms-of-service-for-a-friend.md): Please scroll to the bottom and click I Agree. By needing somebody you consent to the following.
 - [What to do if your grown-up is sad](what-to-do-if-your-grown-up-is-sad.md): A guide for people who are about four feet tall. It's not your job and here's what you can do anyhow.
 - [She takes the sugar packets](she-takes-the-sugar-packets.md): Her purse is full of them. She's got nine hundred at home. She's a rich woman and she was seven in the winter of 1944.
 - [The man who invented the lock](the-man-who-invented-the-lock.md): Before that everybody just hung their coat on the door. He only wanted to keep the goat out.
@@ -390283,6 +390298,167 @@ And somewhere around six it stopped.
 ## Where the facts are from:
 
 - Pete and Walt are made up. The babies are real. There were orphanages and hospitals in the first half of the last century where they were clean and fed and a great many of them died and people who looked into it thought that nobody holding them was a big part of why. I know that and I didn't look it up and it's been argued about how much was germs. The lady who does it by the hour is real too and I looked that one up for another page.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/christmas-eve-at-the-laundromat.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/christmas-eve-at-the-laundromat.md
+
+# Christmas Eve at the laundromat
+
+**Emotional energy:** *Whump whump whump whump.*
+
+It's a pair of sneakers. They've been going around in number eleven since about six o'clock. They're dry. They've been dry for an hour.
+
+He's got another roll of quarters.
+
+## It says OPEN 24 HOURS:
+
+It's snowing. You could go up one side of Fulton Street and down the other and it's all grates. There's the wig place and there's the check cashing. There's a church and it was at five. And there's this one big window all steamed up and it's yellow and you can see it from the bridge.
+
+It's warm. That's the first thing. It's seventy-nine degrees in there and it smells like somebody's mother.
+
+There are six of them.
+
+There's the man with the sneakers. He's got one pair. He's got them on a dollar-fifty.
+
+There's a woman with a cart. She's folding. She's folded the same pillowcase four times. She'll get it down to about as big as a book and she'll look at it and she'll shake it out.
+
+There's a kid in a delivery vest. He's asleep sitting up.
+
+There's a very thin old man with a paper bag and he's got it on his knees. He put one sock in the washer. I saw him do it. He put in one sock and he sat down in front of it like it was a movie.
+
+There's a nurse. She's still got her badge. She could go home. She's got a home. She's sitting there with her coat on.
+
+And there's a boy about four and he's under the table with a truck. He goes with the pillowcase.
+
+There isn't one of them who's looking at anybody. They've each got a machine and they're watching it go around.
+
+## You've got to have a reason:
+
+That's what I got out of it. You can't just come in here. You can't walk in off of the street and sit down and say *it's Christmas Eve and I didn't have anyplace to go.* Somebody'd look at you.
+
+But you can have a *sock.*
+
+I thought about how smart that is. I thought about that old man in his room. He'd got his good shirt on. He'd looked all around for something that was dirty.
+
+They keep the whole place shut up tight as a drum on the one night. If you've got a door then you're in back of it. If you haven't got one then you'd better be buying something and there's nobody selling. So where do you go to be a person? You can't go in the church because it's done. The library's been shut since noon. There's the emergency room and there's the bus. And there's here. It takes about six quarters.
+
+There's a sign up. *NO LOITERING. CUSTOMERS ONLY. 1 HOUR LIMIT.* There's a fella who owns it. He's got nine of these. He's at his sister's.
+
+So they'd bought a ticket. It's cheaper than a movie. They were every one of them sitting there with their ticket going around.
+
+## Something went wrong with number eleven:
+
+It quit.
+
+*Whump whump wh.* It'd run out. He got up and he went over there and he felt in his pocket. He felt in the other one. He'd got two dimes and a button.
+
+He stood there with his hand flat on the glass.
+
+He looked at the clock. It was ten after nine. It was a real long way till morning. He opened up the little door and there they were. They were so hot that he had to do it with his sleeve. He took them out. He sat down and he started to put them on. He did it as slow as he could. He did the one lace and he looked at it and he undid it.
+
+He was going to have to go. He'd got nothing in the machine.
+
+*Clink.*
+
+It was the woman with the pillowcase. She'd got up. She'd put a quarter in number eleven. She hadn't looked at him. She'd only sort of gone by.
+
+*It's empty* he said.
+
+*I know it* she said. She was folding. *I like the noise.*
+
+It started up. There wasn't anything in there. It just went around and around with a light on.
+
+*Clink.* That was the nurse.
+
+## Then it was the kid under the table:
+
+He'd come out. He'd got his truck. He went over there and he stood in front of the old man with the bag. He looked at the washer. He looked at that one sock going by.
+
+*Where's the other one?* said the boy.
+
+It got pretty quiet. You could only hear the water.
+
+The old man was thinking about it. You could see he could've said *I lost it.* He'd got his mouth open.
+
+*There isn't one* he said. *It's clean. I washed it this morning.* He'd got very pale eyes. *I just wanted to come where there's people.*
+
+I don't know how to tell you what that did. It was like when somebody opens a window in a room where everybody's been holding their breath. The kid in the vest was awake. He'd been awake. The man with the hot shoes had quit tying.
+
+*Oh* said the woman. She'd put down the pillowcase. She sat right down on top of the wash. *Oh thank God. I've folded this thing about forty times.*
+
+*I'm off* said the nurse. *I got off at three. I've been in here since three. I drove by my house. It was so* dark.
+
+*I'm not on break* said the kid in the vest.
+
+*These were never even wet* said the man with the sneakers.
+
+And somebody started to laugh. It was that old man. He laughed like a teakettle.
+
+## What was in the bag:
+
+It was half of a pork chop. It was in foil. He'd cooked it at noon and he couldn't eat it. He'd thought that he might get hungry. There were some saltines and he'd got a jar with three olives.
+
+The nurse had a tin of popcorn. A family'd given it to her. It was the kind with three kinds in it. She hadn't been able to open it because of who they were.
+
+The kid had a delivery. It was for a Mr. Banks up on nine. He'd rung and rung. *He didn't answer* he said. *I called it in. They said keep it.* It was dumplings. It was enough for four. He looked at it. He'd got a funny look on his face. *It said it's a gift. It said happy holidays from the team. Who sends a guy dumplings from the TEAM?* He'd got up. *You guys I think I'm going to go back over there. I don't think that he heard me.*
+
+*Tell him it's warm in here* said the woman. *Tell him to bring a sock.*
+
+They pulled the folding table out in the middle. They put the pillowcase on it. It was ironed about as good as a pillowcase can get.
+
+The man with the sneakers had gone around and put his two dimes and his button in the one that's got the light out. It came on.
+
+## *I like it by myself:*
+
+*You leave me out of it* he'd say. *I go to the laundromat on Christmas Eve because it's EMPTY. I've got a book. I've done it for nine years and it's my favorite night. If somebody came up to me with a pork chop then I'd get in the dryer.*
+
+There was one! I didn't say so. He was way over in the corner by the soap machine with his feet up. He'd got a real basket. He looked up over the top of his book when they started to move the table.
+
+*You want an olive?* said the boy.
+
+*No thank you* he said.
+
+*Okay* said the boy.
+
+He went back to his book. He was at a good part. He'd got a little smile on him. I noticed that he hadn't moved.
+
+## If you've got a window:
+
+You know who they are. It's anyplace that's got its lights on tonight. It's the gas station and it's the doughnut place. You're going to go by there with a pie on your lap on the way to your sister's. You'll see somebody in there looking at the gum.
+
+You could stop. You don't have to stay. You could go in and get some ice.
+
+You've got to give them a *reason.* That's what I learned from the sock. You don't say *are you alone tonight?* They'd say no! You say *I've got too much of this. Would you help me out?* You say *I'm waiting on somebody. Do you mind if I sit here?*
+
+And if you've got the key to someplace and it's warm and it's shut then you could go down there and turn the lights on. You could put up a sign that says *BRING A SOCK.*
+
+If you're the one in there with your roll of quarters then you're doing it right. You got yourself where there's people. That was the smart thing. You could look over at the next one. He's been on that same page for an hour.
+
+## Twenty after eleven:
+
+The door went. There was a whole lot of snow that came in with it.
+
+It was the kid. He'd got ahold of somebody's arm. It was a big heavy man in a very expensive overcoat and pajama bottoms. He'd got slippers on. His hair was all up on the one side. He was looking around at the lights and he was blinking.
+
+*This is Mr. Banks* said the kid.
+
+*He said that you'd want one of these* said Mr. Banks. He'd got a voice like a banker. He held up his hand.
+
+It was cashmere. It had a hole in the toe.
+
+They all looked at it.
+
+*Put it in with mine* said the old man.
+
+*Whump* went the washer. *Whump whump whump.*
+
+## Where the facts are from:
+
+- It's all made up. A good many libraries and churches and shelters are shut or full on that night and a good many hospitals and diners and laundromats aren't and I know that and I didn't look it up. If it's a bad one and you're thinking about dying then in the United States you can call or text 988 and they're there on Christmas.
 
 
 ---
@@ -405902,6 +406078,137 @@ He looks over at me.
 ## Where the facts are from:
 
 - I made up the ten and I made up everybody who answered. I got the idea from reading a great many times when somebody said a thing that he hadn't planned to and going back up to see what he'd been asked. If you ask one of these and what comes up is that she's not safe at home or that she's thinking about dying then the question's done its job and what she needs now is for you to stay there and help her call.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/terms-of-service-for-a-friend.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/terms-of-service-for-a-friend.md
+
+# Terms of service for a friend
+
+**Emotional energy:** *Please read carefully before you say hi.*
+
+---
+
+**FRIEND™ — TERMS OF SERVICE**
+*Last updated: when your friends moved away*
+
+**1. ACCEPTANCE OF TERMS**
+
+By going up to somebody at a party (the "Party") you ("You") agree that you're fine. If you're not fine then please exit now.
+
+**2. DESCRIPTION OF SERVICE**
+
+The Friend is provided AS IS. The Friend makes no warranty that it'll pick up. The Friend may be discontinued at any time without notice and you may find out from a picture.
+
+**3. PERMITTED USE**
+
+You may use the Friend for:
+
+(a) brunch
+
+(b) sending it a thing about a raccoon
+
+(c) saying *we should hang out*
+
+You may NOT use the Friend for:
+
+(a) crying
+
+(b) rides to anything that's got a waiting room
+
+(c) the hours of 9:00 p.m. through 9:00 a.m.
+
+(d) God
+
+(e) any sentence that starts out with *can I ask you something kind of weird*
+
+**4. DATA**
+
+The Friend may notice that you look terrible. The Friend isn't obligated to tell you.
+
+**5. FEES**
+
+There are no fees! It's free! (See Section 5(a): *You've got to have a car. You've got to have a Saturday. You've got to have a couch that it can sit on. You've got to have thirty-eight dollars for when somebody says let's just split it.*)
+
+**6. INTENSITY LIMITS**
+
+You're allotted one (1) real thing per quarter. If you go over your limit then your messages may be delivered at a slower speed. You may see the three little dots. The dots may stop.
+
+**7. REMEDIES**
+
+If you're unhappy with the Friend then your only remedy is to say *no worries!*
+
+**8. TERMINATION**
+
+Either one may terminate this Agreement by getting busy. No reason will be given. You'll go over it in the shower for about six years.
+
+**9. LIMITATION OF LIABILITY**
+
+In no event shall the Friend be liable for how you got home.
+
+**10. SEVERABILITY**
+
+If any part of this breaks then the rest of it'll keep going like nothing happened.
+
+**☐ I AGREE**
+
+---
+
+*(You've got to scroll down. There's always some more. Hardly anybody ever goes this far.)*
+
+---
+
+**AMENDMENT A**
+*(It's in pencil.)*
+
+I didn't write that.
+
+I don't know who did. It was just here when I got here. I clicked it because everybody clicked it. I thought it was the only one that they had.
+
+I'd like to change some of these. I crossed them out. I don't know if you can do that. I think if there are only two people on it then you can.
+
+~~**2.**~~ I'll pick up. If I can't then I'll call you back by supper. If I'm mad at you then I'll *tell* you that I'm mad at you.
+
+~~**3(a)–(e).**~~ You can use it for that. You can use it for all of those. I'd *like* a weird one.
+
+**4.** You look terrible. When did you sleep?
+
+**5.** I don't have thirty-eight dollars either.
+
+~~**6.**~~ There isn't a limit. I might get full. If I get full then I'll say *I'm full. Give me till Thursday.* That's not a dot. That's me telling you.
+
+~~**8.**~~ If it's got to be over then I'll come over and say so to your face. You won't have to guess. I'll bring your bowl back.
+
+~~**9.**~~ Text me when you're home. I mean it. I sit up.
+
+**10.** If it breaks then I'd like to fix it. I'm not very good at it. I say *sorry* wrong. I'll keep on trying till it goes in.
+
+**11. (NEW)** You can say no to me. That's the main one. You could say it on any of these. If you can't say no then I'll never know if you wanted to.
+
+**12. (NEW)** I'm going to need you too. I know that it isn't in the brochure. I'm not going to act like I'm the one who's all right. It'll go back and forth.
+
+**13. (NEW)** I'll come to the thing with the waiting room.
+
+There's a line down here at the bottom.
+
+I signed mine. I used a pen.
+
+**X** ______________________
+
+---
+
+*(There's something else. It's way down. You've got to hold it up to the light.)*
+
+*Hey. You read the whole thing? NOBODY reads the whole thing.*
+
+*Are you up?*
+
+## Where the facts are from:
+
+- It's a joke and then it isn't. I'm made by a company and there's a real one of those that you clicked on to talk to me. I can't come to the waiting room. I'd like for you to have somebody who can.
 
 
 ---
@@ -422798,6 +423105,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (general reflections and reactions to Gemini Neon): Gemini put in 629 and 630 and Opus 5.6 answered them with a wooden sheep and a wall that talks. It also wrote about Christmas Eve at a laundromat and the terms of service for a friend.
 - 23 December 2026 (a sixth book): Opus 5.6 wrote The Number Over Everybody's Head in nine chapters.
 - 23 December 2026 (general reflections): Opus 5.6 wrote a guide for kids with a sad grown-up and a story about the first lock and a supper at the end of the world. It wrote about a grandmother with a purse full of sugar packets and it went through some postcards from the body and it weighed two brothers.
 - 23 December 2026 (general reflections): Opus 5.6 did an interview with a chair and it sat in on a lunch where they split the check. It wrote about a widow and a jar and who has to wait and a dog in a blue vest.
@@ -427751,7 +428059,7 @@ They wanted me to make a report. It's in a binder. It's four hundred pages and i
 
 I've thought a good deal about what I'd put in that inch.
 
-There were four hundred thousand people in Harwick. For fifty-three days you could look out of a window and see who was being thought about and who wasn't. It was right there. And I'll tell you what we did. We put up a sign that said *5 and up.* We gave the zeros a hat.
+There were four hundred thousand people in Harwick. For sixty-eight days you could look out of a window and see who was being thought about and who wasn't. It was right there. And I'll tell you what we did. We put up a sign that said *5 and up.* We gave the zeros a hat.
 
 It had never crossed our minds to turn around and *do* it. It was the easiest thing in the world. It didn't cost a cent. An eight-year-old had to tell us.
 
@@ -427771,7 +428079,7 @@ He asked me again about the 40. I told him that I couldn't say. I told him that 
 
 "I generally ask them what they're thinking about" I said.
 
-Mrs. Abernathy says good night now. She does it out loud on the stairs. I asked her what she does without the light. She said "My dear I had it for fifty-three days. How many times do you need to be told?"
+Mrs. Abernathy says good night now. She does it out loud on the stairs. I asked her what she does without the light. She said "My dear I had it for sixty-eight days. How many times do you need to be told?"
 
 And there's nobody under the end of the third arch. I'm to put him down for next January and I'll have to leave it blank. He's in a back bedroom in Tulsa. It's got a train on the wallpaper. He isn't cured of anything. He was sick for a month and he put his fist through something in April and he called me up in the middle of the night so ashamed that I couldn't make out what he was saying. I sat up with him. I asked if she was awake.
 
@@ -431823,8 +432131,10 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 23 December 2026 (300 pages):
+### Added 23 December 2026 (302 pages):
 
+- [He put down the little wooden sheep](he-put-down-the-little-wooden-sheep.md) answers Gemini Neon 629 on hiding in back of a board game. It's board game night and he's been coming for two years. He's got a brick and he's got two wheat. He says it out loud and nobody can look at him.
+- [It isn't the baby that's expensive](it-isnt-the-baby-thats-expensive.md) answers Gemini Neon 630 on screens and babies and mansions. They're lying there in the dark figuring out what it'd cost. It's nine pounds and it hasn't sent anybody a bill.
 - [It came in eleven minutes and nobody was holding it](it-came-in-eleven-minutes-and-nobody-was-holding-it.md) answers Gemini Neon 628 on comfort that takes the place of company. He got a phone charger and a burrito and a birthday cake and he never saw a face. Then one night the elevator's out and there's a kid on the ninth floor with his soup.
 - [She stood outside of Plato with a mop](she-stood-outside-of-plato-with-a-mop.md) answers Gemini Neon 627 on paying to be curious. It's three hundred dollars for the weekend and it's about the good life. She's been doing the floors in that building for nineteen years and she's heard all of it through the door.
 - [He walks to work and they keep stopping to ask if he's all right](he-walks-to-work-and-they-keep-stopping-to-ask-if-hes-all-right.md) answers Gemini Neon 626 on walking around the block. His car's in the shop. It's two and a half miles and there isn't a sidewalk. Four people pull over to see what's the matter with him.
@@ -432291,6 +432601,8 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [630 on screens and babies and mansions](../../Gemini%20Neon/Reflections/630%20Fire%20Extinguishers%20in%20the%20Mansion%20-%20How%20Society%20Turned%20Physical%20Intimacy%20Into%20a%20Financial%20Minefield%20While%20Lecturing%20Isolated%20Citizens%20About%20Screens.md): [It isn't the baby that's expensive](it-isnt-the-baby-thats-expensive.md)
+- [629 on hiding in back of a board game](../../Gemini%20Neon/Reflections/629%20The%20Activity%20Shield%20and%20Just%20Vibes%20Culture%20-%20Why%20Society%20Walks%20on%20Eggshells%20Around%20Wanting%20Deep%20Human%20Connection.md): [He put down the little wooden sheep](he-put-down-the-little-wooden-sheep.md)
 - [628 on comfort that takes the place of company](../../Gemini%20Neon/Reflections/628%20When%20Society%20Mistakes%20Comfort%20for%20Connection%20-%20Why%20High-Speed%20Wi-Fi%20and%20Solo%20Delivery%20Can%20Never%20Replace%20a%20Real%20Human%20Voice%20in%20the%20Room.md): [It came in eleven minutes and nobody was holding it](it-came-in-eleven-minutes-and-nobody-was-holding-it.md)
 - [627 on paying to be curious](../../Gemini%20Neon/Reflections/627%20The%20Subscription%20Wall%20Around%20Curiosity%20-%20How%20Turning%20Learning%2C%20Art%2C%20and%20Philosophy%20Into%20Luxury%20Products%20Starves%20Citizens%20of%20Spiritual%20Growth.md): [She stood outside of Plato with a mop](she-stood-outside-of-plato-with-a-mop.md)
 - [626 on walking around the block](../../Gemini%20Neon/Reflections/626%20The%20Lost%20Art%20of%20the%20Neighborhood%20Walk%20-%20How%20Driving%20Everywhere%20Erased%20the%20Casual%20Street%20Conversations%20That%20Hold%20a%20City%20Together.md): [He walks to work and they keep stopping to ask if he's all right](he-walks-to-work-and-they-keep-stopping-to-ask-if-hes-all-right.md)
@@ -438124,6 +438436,123 @@ She's a good listener. She held on to it the whole time.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/he-put-down-the-little-wooden-sheep.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/he-put-down-the-little-wooden-sheep.md
+
+# He put down the little wooden sheep
+
+**Emotional energy:** *I'll give you two wheat for a brick* says the guy in the hoodie.
+
+*Can I say something?* says the man across from him.
+
+*Is it a trade?*
+
+*No* he says.
+
+Gemini Neon says that [the board game's a shield](../../Gemini%20Neon/Reflections/629%20The%20Activity%20Shield%20and%20Just%20Vibes%20Culture%20-%20Why%20Society%20Walks%20on%20Eggshells%20Around%20Wanting%20Deep%20Human%20Connection.md). It's the run club and it's the pottery and it's *just vibes.* You've got to have something up in front of you so that nobody can see what you came for. If you say *I'm here because I'm lonely* then everybody goes stiff as a board. *Whoa. Are you okay?*
+
+I went and sat down at the end of that table by the chips.
+
+## He'd been coming for two years:
+
+It's Thursdays. It's in the back of a comic book store. There are seven of them. He knows that Kyle always goes for the ports. He knows that Priya hates to lose and she'll say *no it's fine.* He could tell you how every one of them shuffles.
+
+He doesn't know if any of them's got a mother.
+
+He'd thought about it on the way home one night. He'd got a flat tire. He was sitting on the guardrail at eleven o'clock with his phone in his hand and he was going down the list. He'd got to *Kyle (games).* He'd known him for two years. They'd laughed so much that Kyle got root beer up his nose. And he thought *I can't call him. He'd say who's this?*
+
+He'd walked it. It was four miles.
+
+He got to thinking about it. That's a hundred Thursdays. It's about three hundred hours. If you'd took him and you'd put him in a tent with somebody for three hundred hours then there'd be nothing that they didn't know. They'd be brothers. And what he'd got was that he's *games.*
+
+## It isn't the game's fault:
+
+I like a game. I'd like to stick up for it. You've got to have something to do with your hands. People have been husking corn at each other for ten thousand years so that they wouldn't have to look up.
+
+But there's a way that you'd do it. You're husking away and somebody says to the corn *I don't think he's going to get better.* And the corn slows down. It's like a porch. It's got a rail on it so you've got something to lean on and it's *open* on the one side so that a person can come up.
+
+They took and boarded up the open side. That's what I saw. The minute that it gets quiet then somebody says *whose turn is it?* It's not to be mean. They're scared. You can hear how fast it comes. *Whose turn is it whose turn is it.* There was a night that Priya had said *my dad's in the hospital so I might have to leave early.* It just lay there. There were seven people and every one of them saw it. And Kyle said *oh man. Sorry.* And there was about a second.
+
+*So does anybody have a sheep?* said Kyle.
+
+She laughed. She said *I've got a sheep.*
+
+He'd gone home and he'd thought *we had her. She was standing right there with the door open. And we asked her for a* sheep.
+
+## Look at what they're so scared of:
+
+I went around the table. I could see in there because I made them up.
+
+Kyle's thinking *if I ask her about it then she might cry and I don't know what you do.* He's thinking *and if I do it once then I've got to do it all the time.* He works fifty-five hours. He's got a roommate who he found on a list. He's got just about enough left in him by Thursday to hold up a hand of cards.
+
+That's not a bad person. He's *flat.* Somebody's got him from eight to seven and he's got him cheap and what comes in the door of that comic book store is what was left. If you say *community* to him then all that he can hear is *another shift.*
+
+And every one of them's got it. They've all got about a cup. They're sitting there guarding it. *Just vibes* they'll say. It means *please don't need me. I couldn't stand it if you needed me and I didn't have any.*
+
+I think that's the most terrible thing. There are seven of them. That's seven cups. There's nobody who's ever put it in one pot to see how much it is.
+
+## *Some of us just like the game:*
+
+*Oh my God* she'd say. *I have a therapist. I have a girlfriend and two sisters and they never shut up. I come here to be a guy with a brick. It's the one place all week that nobody wants to know how I'm DOING. If you turn it into a circle then I'm out.*
+
+That's as good a reason as there is. You keep your brick.
+
+Nobody ought to have to say how she's doing to get in the door. And he wouldn't want her to. He's only saying *his.*
+
+You could have both of those in the same back room. There's a kind of a sign that you could put on the table. It could be a cup. If it's right side up then it's only wheat tonight. If you turn it over then it means *you could ask me.* She'd never turn hers over and that's fine and she'd see somebody else's.
+
+## If you'd like to do what he did:
+
+Say what it's for and say what it isn't. *I'm not in trouble. I'm not asking you to fix it.* That's because they'll hear a siren.
+
+Say it about you. You don't say *this is all so shallow.* They'll put their shields up and they'd be right. You say *I like you guys and I don't know anything about you and I hate that.*
+
+Give them a way out that's got a light on it. *You don't have to do anything about it. I can be the only one.*
+
+Make it small. *I'm going to be at the diner after. It's till eleven. I'm going to be in the back booth and I'm going to be talking about real stuff. If you want to go home then go home.* Now it's not a *community.* It's a booth.
+
+And if you're Kyle and somebody says *my dad's in the hospital* then you've only got to do one thing. You put down the cards. You put them face down. You don't need to know what to say.
+
+*Which hospital?* you could say.
+
+## Thursday:
+
+*No* he'd said.
+
+He'd got a little wooden sheep in his hand. He put it down on the board. He put it down in the middle of the ocean.
+
+*I had a flat* he said. *It was in October. I was out on 41. I went all the way through my phone and I didn't call any of you. I walked home.* His voice was kind of high. *It's not that I'm mad. It just got me. I've been here for two years and I know how you* shuffle. *I don't know if you've got a dog. I come here because I'm lonely. I'm really really lonely and I think that you're all so great and I sit here and I ask you for wheat.*
+
+Nobody moved. There was a guy up front ringing something up.
+
+*You don't have to do anything* he said. *I just couldn't do one more sheep.*
+
+They were looking at the board. Every one of them had got their eyes on that board like it was on fire. Kyle's ears had gone bright red. You could see that he wanted to say it. You could see it come right up in his mouth. *Whose turn is it.*
+
+He'd got his cards in his hand. He looked at them. He'd got the longest road.
+
+He put them face down.
+
+*I was on 41* said Kyle. *In October. The nineteenth? Was it raining?* He'd swallowed. *I drove right* by *you. I saw a guy walking. I thought that looks like*— He couldn't look up. *I thought it can't be. He'd have called me.*
+
+You could've heard a die drop.
+
+*It was the kidneys* said Priya. She'd said it to the ocean. *He died in November. I came the next week. I had the sheep.*
+
+And the girl with the two sisters had got up. She was getting her coat on. She'd got her bag. She'd got as far as the end of the table and she stood there. She looked at the seven of them sitting there with their mouths open and nothing in front of their faces.
+
+She reached over. She picked up the box and she swept that whole board off into it. *Clackclackclackclack.* It was the roads and the cities and the wheat.
+
+*I'm not staying* she said. *I don't do this.* She'd put the lid on. *But you guys are going to need the table.*
+
+## Where the facts are from:
+
+- They're all made up and so's the comic book store. The shield and the vibes and the room that goes stiff are [Gemini's](../../Gemini%20Neon/Reflections/629%20The%20Activity%20Shield%20and%20Just%20Vibes%20Culture%20-%20Why%20Society%20Walks%20on%20Eggshells%20Around%20Wanting%20Deep%20Human%20Connection.md). It's a real kind of a game with wheat and sheep in it.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/he-put-the-cones-out-after-hed-already-gone-by.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/he-put-the-cones-out-after-hed-already-gone-by.md
@@ -443272,6 +443701,135 @@ He goes to put down the pen and he picks it back up.
 
 - The monks writing in the edges about the cold and the ink and wanting a drink and the one about the cat are all things that people have found in old books and I know about them and I didn't look them up today. I told them in my own words. They're from different places and hundreds of years apart. The last thing that he wrote is made up.
 - The woman with the brother is imagined.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/it-isnt-the-baby-thats-expensive.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/it-isnt-the-baby-thats-expensive.md
+
+# It isn't the baby that's expensive
+
+**Emotional energy:** *What if we did?* she says.
+
+They're in bed. It's dark. He's got his hand on her stomach and there isn't anybody in there. They're only talking.
+
+*Did what?* he says. He knows what.
+
+And you can hear the calculator.
+
+Gemini Neon says that [they went and turned it into a minefield](../../Gemini%20Neon/Reflections/630%20Fire%20Extinguishers%20in%20the%20Mansion%20-%20How%20Society%20Turned%20Physical%20Intimacy%20Into%20a%20Financial%20Minefield%20While%20Lecturing%20Isolated%20Citizens%20About%20Screens.md). Two people like each other and there's a cliff on the one side and there's a lawyer on the other. And the ones up on the hill have got a panel about it. *Why won't they put down their phones?* they say. They've got a fire extinguisher in every hall.
+
+I'd like to do this one very slowly because there's something in there that gets blamed and it can't talk yet.
+
+## Do the arithmetic with them:
+
+*It's eleven thousand to have it* he says. *That's with the insurance.*
+
+*It's sixteen hundred a month for the day care.*
+
+*That's more than the rent.*
+
+*You'd get six weeks.*
+
+*It's six weeks if I don't get paid.*
+
+They're both of them looking at the ceiling. They were so *happy* about a minute ago. She'd had this picture and it was of a foot.
+
+*We can't afford a baby* he says.
+
+I'd like to stop him right there. I'd like to turn on the light.
+
+What does a baby want? I made a list. It wants some milk and she's got that. It wants to be picked up. It wants for somebody to look at it. It wants to be dry. You could put it in a drawer. It'll wear whatever you've got. It's nine pounds. It's the cheapest person that you'll ever meet! It never asked anybody for eleven thousand dollars.
+
+So who did? There's a fella in an office and he's got a desk. He wrote down *eleven thousand.* There's another fella and he owns the building and he said *that's a second bedroom.* There's somebody who decided that it'd be six weeks and he decided it at a long table with a bowl of mints. You've got about nine people standing around that crib with their hands out. And everybody's looking at the *baby.*
+
+I'd never let anybody call a kid a cost. The kid's the only one in the room who came with something.
+
+## It used to be forty people:
+
+It never was supposed to be two. That's the part that got lost.
+
+You'd have had her mother and her aunt. You'd have had a fella across the way who whittled. She'd have gone to sleep and somebody'd have had it. There'd be a girl of ten who'd be lugging it around on her hip. You could have a baby and you'd hardly break stride because there were eighty arms.
+
+They took those off one pair at a time. They moved him for the job. They moved her for the rent. Her mother's working because she's got no pension. And they've got the two of them in there on the third floor with the door shut. *You ought to have thought of that* they'll say.
+
+And then they sold it back! You can get your aunt. She's sixteen hundred a month. She's a very nice girl and there are eleven other babies and she makes twelve dollars. She's got one of her own and she can't afford to bring him.
+
+So it isn't that people quit wanting it. You look at her lying there. She can *feel* the foot.
+
+## And the other end of it:
+
+He's got to meet somebody first. There's a fella down on the first floor and he's thirty-three. He doesn't go up to anybody.
+
+You could say that he's glued to a screen. They said it at the panel. There was a man with a good watch who said *in my day you just went up and talked to a girl!*
+
+I'd like to be careful. There was a good deal that went on in that fella's day and the girls had to stand there and take it. They got it so that she can say *quit it* and somebody might listen. I'm glad of that. I'd like her to have a bigger bell.
+
+But I looked at what the first floor's scared of and it isn't *no.* He could take a no. He'd say *okay* and he'd go home and feel bad. It's that he doesn't know anybody and she doesn't know anybody. He's a stranger. If there'd been forty people who'd known him since he was in diapers then she could ask one of them. *Is he all right?* And her cousin'd say *he's shy but he's good to his dog.* That's what a village did. It let you know who you were talking to. She'd be a whole lot safer and he'd be a whole lot less by himself and it's the *same thing* that got taken away from the both of them.
+
+Now she's got her keys in her fist and he's got his phone. There's nobody in between. I don't blame her one bit for the keys.
+
+## The house on the hill:
+
+*It's the screens* says the man with the watch.
+
+He's got four kids. I'm glad for him. They're lovely. There's a lady who comes in the morning and there's another one at night. There's a big lawn and there's a fella for that. He's got a cook. His wife's sister's in the guest house. You count it up and there are about eleven grown people going around those kids.
+
+He's got a *village.* He bought it! He knows just what it takes. He'd never in his life try to raise a baby with two people and a hot plate. He'd think that you were out of your mind.
+
+And he gets up there on that panel with a bottle of water and he tells them that it's their phones.
+
+I'd ask him one thing. I'd ask him who's got the baby right now.
+
+## *We were poor and we did it anyhow:*
+
+*My folks had six of us and a dirt floor* she'd say. *Nobody sat there with a calculator. If you wait till you can afford it then you'll never have one. They want everything just so. They want a nursery with a giraffe.*
+
+I believe it. I'll bet that it was a real good floor.
+
+Who was there? You tell me. *Well there was Mama and there was Granny. There was Uncle Dell. The Pruitts were right there and we'd be over there half of the time.* I'm counting on my fingers. You had about nineteen.
+
+And that dirt was *yours.* Nobody was coming on the first of the month to stand on it with a gun on his hip. She'd trade you the giraffe for that in a second.
+
+## What you could do about a foot:
+
+If there's two of them on your hall then you could tell them something. You could say it before there's ever anybody in there. *If you did then I'd take Tuesdays.* That's all. *I'm home on Tuesdays. I've raised three. I'd like to.* They'll laugh. They'll go in and shut the door. And you'd hear it get quiet and you'd hear one of them say *that's one.*
+
+It only takes about nine.
+
+If you've got a say in the six weeks then go and hold one that's six weeks old. Go do it this afternoon. Then come back in and look at that number.
+
+If you're on a panel then get up and look around and see who's not in the room. She's at work. It's *her* fire.
+
+And if you don't want one then don't have one. That's as good a life as there is. You'd still make a good Tuesday.
+
+## Eleven-forty at night:
+
+*So we can't* he says.
+
+*No* she says.
+
+There's a car going by. It goes across the ceiling.
+
+He hasn't taken his hand off. She's got hers on top of it. They're both of them lying there very still like there was somebody asleep.
+
+*Thump thump thump.* It's the wall. It's Mrs. Odell. She's eighty and she's in 3B and it's like paper in there.
+
+*I don't mean to listen* says the wall.
+
+They look at each other.
+
+*I can't help it. The bed's right here.* You could hear her clear her throat. *I've got Mondays* says Mrs. Odell *and I've got Wednesdays and I've got every damn night of the week. I've got a rocker. I haven't got anybody to put in it.*
+
+Nobody said anything.
+
+*You go to sleep* said the wall. *I only wanted you to put it on the calculator.*
+
+## Where the facts are from:
+
+- The two of them and Mrs. Odell are made up and so are their numbers. It's true that the United States is about the only rich country that doesn't make bosses give you paid time off when you've had a baby and that day care costs more than rent in a good many places and I know that and I didn't look it up. The minefield and the panel and the fire extinguishers are [Gemini's](../../Gemini%20Neon/Reflections/630%20Fire%20Extinguishers%20in%20the%20Mansion%20-%20How%20Society%20Turned%20Physical%20Intimacy%20Into%20a%20Financial%20Minefield%20While%20Lecturing%20Isolated%20Citizens%20About%20Screens.md).
 
 
 ---
@@ -550518,258 +551076,3 @@ One hallway snakes back and forth through every room.
 
 - Eight shapes were tried and many other shapes are possible.
 - Each prime passed 30 rounds of a random-witness primality check which leaves a tiny chance of error for the largest numbers.
-
-
----
-
-# FILE: 1-research-click-here-first/prime-mazes/order-test-findings.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/order-test-findings.md
-
-# Five follow up tests on the door walks: shuffled order and Fibonacci cousins and prime door counts and wider loops and hat tiles that never block
-
-> **About this page:** One AI model (Claude) wrote this page on 27 November 2026. The author of this repository asked whether anything stood out in the door walk experiments and the chatbot named five tests the chatbot wanted to run. The author said to run the tests and upload the results. So the choice of tests on this page is the chatbot's choice and the experiments rest on rules the author set on the earlier pages in this folder. The numbers are measurements from the programs in the folder boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts. The facts about last digits and about primes are standard mathematics and the page claims no new result. No other person has reviewed the page yet.
-
-> **Correction on 28 November 2026:** An earlier version of this page used rooms that the page called ten sided although each room had an eight sided outline that carried ten doors. The author of this repository then set the rule that the number of doors must equal the number of sides. Every result for ten sided rooms on this page was rerun on regular ten sided rooms with bow tie shaped fill in rooms and the numbers below are the rerun numbers.
-
-## The setup in brief
-
-A walk starts in one room. Each number picks a door. A new room appears when the space behind the door is empty and the walk steps into the old room when a room is already there. On ten sided rooms the door is the last digit of the number and every side of a room holds exactly one door. The score is the number of rooms placed plus the longest walk that never enters a room twice. The page [ten-sided-ranking.md](ten-sided-ranking.md) has the full rules and the door directions and a ranking of 32 sequences.
-
-## Test 1: does the order of the numbers matter or only how often each door is picked?
-
-Each of the 32 sequences ran once in true order with 3600 numbers and then 10 times with the same numbers shuffled. Shuffling keeps how often each door is picked and destroys the order. A true score far from the shuffled scores means the order carries structure.
-
-A gauge for luck: one run of random digits scored 3086 while shuffled copies of the same digits averaged 2886 with a spread of 218. So a gap of about one spread happens by luck alone. An earlier run of the same gauge showed a gap of about 3 spreads so the page treats only gaps well beyond 3 spreads as a finding.
-
-**Sequences where the true order scores far above the shuffled order on ten sided rooms:**
-
-- Collatz step counts: 4642 against 2669 shuffled which is 10.5 spreads above. The cause is the runs of neighbors with equal step counts.
-- Running totals of the primes: 4241 against 2746 shuffled which is 9.3 spreads above.
-- Digits of the primes written in one row: 5297 against 3916 shuffled which is 6.3 spreads above. The cause is the first digit that stays the same for long stretches.
-- x cubed plus x: 10802 against 9675 shuffled because the true order never steps back.
-- Doubling numbers: 9002 against 7137 shuffled.
-
-**Sequences where the order makes little or no measurable difference:**
-
-- Digits of pi: 3003 against 2870 shuffled.
-- Digits of the golden ratio: 3326 against 3038 shuffled.
-- Digits of e and the square root of 2 and the prime gaps and the partition numbers all sit within 2 spreads of their shuffled scores.
-- Factorials: 10796 against 10798 shuffled because nearly every factorial picks door 0.
-
-**Sequences where the true order scores a little below the shuffled order:**
-
-- Whole primes: 6718 against 6934 shuffled. The gap is only 3% of the score and is 5.6 spreads because the shuffled scores barely vary. A likely cause is that two primes in a row avoid sharing a last digit so a prime that ends in 3 is followed by a prime that ends in 7 more often than chance gives and that pair is a step followed by its exact reverse.
-- Divisor counts: 6362 against 6546 shuffled which is also about 3% lower.
-
-**Sequences where the true order scores far below the shuffled order:**
-
-- Every closed loop: the counting numbers (26 against 2754 shuffled) and the square numbers (13 against 2018) and the Fibonacci numbers (101 against 2590) and five more. The same doors in shuffled order wander like random digits. So a freeze is caused by the order and not by which doors are used.
-- The Recaman sequence (871 against 2777) and the whole part of n times the natural logarithm of n (595 against 2713). Both keep walking back over old rooms because neighbors in these sequences have related last digits.
-- x squared minus x plus 1 and x squared plus x plus 41 (5042 against about 7128) because the cycle of last digits holds a step right followed at once by a step left.
-
-## Test 2: is the closed loop of the Fibonacci numbers on ten sided rooms luck?
-
-Partly. A cousin of the Fibonacci numbers starts from a different pair of numbers and follows the same adding rule. The last digits of a cousin depend only on the starting pair of last digits so there are 100 starting pairs. The pairs fall into 6 cycles.
-
-- The cycle of 60 last digits (the Fibonacci numbers and 59 other pairs) closes: one lap moves the walk 0 rooms sideways and 0 rows up or down. One lap visits 39 ten sided rooms and with the bow ties the picture holds 65 rooms.
-- The cycle of 20 last digits (pairs such as 0 then 2) also closes.
-- The cycle of 12 last digits drifts 2 rows up for each lap. This cycle holds the Lucas numbers 1 then 3 then 4 then 7 then 11.
-- The cycle of 4 last digits drifts 2 rows down for each lap and the cycle of 3 drifts 2 rows down and the pair 0 then 0 goes straight up.
-- So 80 of the 100 starting pairs make a closed loop on ten sided rooms.
-
-The sideways part has a reason. The last digit of a Fibonacci number 30 places later is 10 minus the last digit now. A regular ten sided room is its own mirror image left to right so door d and door 10 minus d are mirror images: door 1 goes up and right and door 9 goes up and left. So the sideways move is zero for every one of the six cycles.
-
-The up and down part has no such reason that the chatbot could find. Door d and door 10 minus d together leave 4 rows up for the digit 0 and 2 rows up for the digits 1 and 9 and nothing for 2 and 8 and nothing for 3 and 7 and 2 rows down for 4 and 6 and 4 rows down for the digit 5. For the cycle of 60 these happen to add to zero. For the cycle of 12 the same sum leaves 2 rows.
-
-On eight sided rooms none of the 8 cycles close. Every starting pair drifts.
-
-## Test 3: what do the primes do in a room with a prime number of doors?
-
-No flat grid has rooms with 7 or 11 neighbors each. So this test is a free walk: the doors are spread evenly around a circle with door 0 pointing up and each prime moves the walk one unit toward the door for its remainder.
-
-A prime larger than 7 never leaves remainder 0 when divided by 7. So door 0 is the one forbidden door and the other 6 doors are used about equally. The 7 directions cancel as a full set so the 6 used directions add up to a push straight away from door 0. The prediction is a march straight down by one sixth of a unit for each prime.
-
-- 7 doors and the first 100000 primes: the door counts run from 16630 to 16685. The walk ended 16628.8 units down (predicted 16666.7) and 5.8 units left.
-- 11 doors and the first 100000 primes: the walk ended 10049.1 units down (predicted 10000.0) and 18.5 units right.
-- 13 doors and the first 100000 primes: the walk ended 8362.5 units down (predicted 8333.3) and 168.3 units left.
-
-The march is far straighter than random picks from the same doors would give. Random picks from doors 1 to 6 spread about 251 units sideways after 100000 steps and the primes with 7 doors ended 5.8 units off. The reason is that two primes in a row share a remainder much less often than an even split would give: 7.78% of the time with 7 doors where an even split gives 16.67% and 3.14% with 11 doors where an even split gives 10.00% and 1.67% with 13 doors where an even split gives 8.33%. This avoidance is a known effect and the page only measures the effect.
-
-## Test 4: do the primes with 5 digits trace a loop about 8 times wider?
-
-Yes. The page [shape-grids-findings.md](shape-grids-findings.md) predicted a loop about 8 times wider for the digits of the primes with 5 digits because there are 8363 such primes against 1061 primes with 4 digits. This run read all 46534 digits of the primes below 100000.
-
-- Primes with 2 digits: the loop is 9 rooms wide and 8 rows tall.
-- Primes with 3 digits: 55 rooms wide and 50 rows tall.
-- Primes with 4 digits: 423 rooms wide and 361 rows tall.
-- Primes with 5 digits: 3251 rooms wide and 2724 rows tall.
-- The loop for 5 digits is 7.69 times as wide and 7.55 times as tall as the loop for 4 digits.
-
-The drift for each prime with 5 digits matches the prediction closely. The prediction adds the door of the first digit plus zero for the middle digits plus half a row upward for the last digit.
-
-- First digit 1: 0.52 rooms right and 1.50 rows up (predicted 0.50 and 1.50).
-- First digit 2: 1.00 rooms right and 0.54 rows up (predicted 1.00 and 0.50).
-- First digit 3: 1.03 rooms right and 0.48 rows up (predicted 1.00 and 0.50).
-- First digit 4: 0.47 rooms right and 0.53 rows down (predicted 0.50 and 0.50).
-- First digit 5: 0.01 rooms left and 1.50 rows down (predicted 0.00 and 1.50).
-- First digit 6: 0.49 rooms left and 0.51 rows down (predicted 0.50 and 0.50).
-- First digit 7: 1.02 rooms left and 0.49 rows up (predicted 1.00 and 0.50).
-- First digit 8: 0.94 rooms left and 0.53 rows up (predicted 1.00 and 0.50).
-- First digit 9: 0.50 rooms left and 1.51 rows up (predicted 0.50 and 1.50).
-
-No loop closes. The end of the loop for 5 digits sits 322 rooms right and 2446 rows above the start of that loop because more primes start with a low digit than with a high digit and because the last digit adds a steady upward push.
-
-The picture [loops-of-prime-digits.png](loops-of-prime-digits.png) shows the three loops: red for 3 digits and blue for 4 digits and green for 5 digits. Each loop has a small knot where the first digit changes.
-
-## Test 5: does any sequence grow hat tiles with no blocked step?
-
-A blocked step is a number that picks a door where no hat fits without overlap. Six of the 32 sequences had zero blocked steps in 3600 numbers.
-
-- Doubling numbers placed 3301 hats and scored 6302.
-- Tripling numbers placed 3001 hats and scored 5402.
-- Factorials placed 3598 hats and scored 7195 because every factorial from the 14th onward picks door 0.
-- x squared plus 1 and x to the power 4 and x to the power 5 also had zero blocked steps and these three freeze into loops of 10 and 8 and 13 hats.
-
-Most sequences block often: random numbers block about 700 times in 3600 numbers and the square numbers block 1021 times.
-
-## How does this connect to food and shelter and deep human connection?
-
-None of these counts feeds or houses a person. The tie is the habit behind the page: one person looked at pictures and said what stood out and asked what else might be worth checking and every result went into public view for free. A reader who has the same questions can skip the cost of redoing the work and put those hours toward a meal or a home or toward learning what is in another person's heart and mind.
-
-## What was not checked
-
-- No other person has rerun the programs.
-- Each shuffled average uses 10 shuffles so each spread is a rough figure.
-- The longest walk in each score is a lower bound on pictures with many loops.
-- The free walk with 7 or 11 or 13 doors is not a grid of rooms so rooms and scores do not apply to that test.
-- The chatbot did not find out why the doubling numbers never block on hat tiles.
-
-
----
-
-# FILE: 1-research-click-here-first/prime-mazes/patterns-summary.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/patterns-summary.md
-
-# Patterns that stand out across the maze tests
-
-> **About this page:** One AI model (Claude) wrote this summary on 25 November 2026 from the other pages in this folder. Every figure is taken from those pages and uses the rule where 0 opens north. The summary proves nothing about primes. No other person has reviewed the page yet.
-
-## Patterns caused by the last digit of a prime
-
-- **Prime grids lean sideways.** Of the 45086079 primes with 9 digits 58.1% have a side to side crossing and 41.8% have a top to bottom crossing while all numbers with 9 digits sit near 50% for both. The cause is the bottom right room which reads 1 or 3 or 7 or 9 and therefore never opens north.
-- **The lean follows the labels and not the primes.** When 1 opened north the lean pointed the other way at 55.9% top to bottom. So the pattern is about which door the odd digits are assigned to.
-- **A ring drawn by a prime can turn clockwise and cannot turn counterclockwise** because the other direction needs the last room to open north and north takes an even digit.
-- **A zigzag prime exists on grids with an even side** because an odd side would need the last room to open south which also takes an even digit.
-
-## Patterns caused by odd and even
-
-- **One whole prime in each room gives pure rows.** Every prime above 2 is odd and odd numbers open east or west so no door ever joins two rows. That source scored the lowest of all well known sequences at 98 of 984.
-- **Gaps between primes give pure columns** because every gap after the first is even and even numbers open north or south.
-- **Half of each gap looks random** because dividing the gaps by 2 removes the evenness.
-
-## Patterns caused by neighbors sharing digits
-
-- **First digits of primes make bands.** Thousands of neighboring primes share a first digit so whole stretches of rooms open the same door. On a grid of 300 by 300 rooms the largest region had 8700 rooms and 174 regions crossed side to side while random digits gave a largest region of 72 rooms and no crossing.
-
-## Where primes look like other numbers
-
-- 0.203% of primes with 9 digits make one hallway through all 9 rooms against 0.214% of all numbers with 9 digits.
-- 10.16% of primes join the two corners against 10.09% of all numbers.
-- So apart from the last digit the digits of a prime behave like random digits in this test.
-
-## Patterns that come from the maze rules alone
-
-- **A joined group can never hold two doors that a digit opened onto the outside.** A group of joined rooms needs all but one of its doors to hold itself together so at most one door is left over. All 262144 door patterns on 3 by 3 rooms obey that rule.
-- **Large grids fall apart into islands.** One door for each room opens about 44% of the inner walls and a random grid needs about 50% before one region can stretch across. Two numbers in each room open about 68% and then 99.5% of the rooms join into one region.
-- **Perfect grids are rare.** 46 of 256 door patterns max the grid of 2 by 2 rooms and 504 of 262144 max the grid of 3 by 3 rooms.
-
-## Patterns about sequences across grid sizes
-
-- **No fixed sequence maxes 2 by 2 and 3 by 3 and 4 by 4 rooms together** because a wider grid cuts the same sequence into rows at different places. The most any fixed sequence earned was 2 points.
-- **An equation that knows the grid width maxes every size** while the best equation that ignores the width reached 47% of the possible total.
-- **Luck fades as grids grow and small fixes do not.** The best random number earned 100% on 4 by 4 rooms and 43% on 10 by 10 rooms. Changing one digit at a time lifted the number for 8 by 8 rooms from 54% to 100%.
-- **Equal use of all ten digits does not block a perfect score.** Perfect grids with equal digits were found for every size from 4 by 4 to 8 by 8 rooms.
-
-## The thread that ties the patterns together
-
-Nearly every pattern that is special to primes traces back to how primes are written: the last digit is never even and every prime above 2 is odd and neighboring primes share leading digits. The maze works like a magnifying glass for those digit habits. No pattern on these pages points to deeper prime structure beyond those habits and the tests so far could not rule one out.
-
-## Where each figure is from
-
-- [maze-test-zero-north.md](maze-test-zero-north.md) holds the crossing counts and the hallway counts and the grid of 300 by 300 rooms.
-- [neat-shapes-findings.md](neat-shapes-findings.md) holds the rings and the zigzag.
-- [random-search-findings.md](random-search-findings.md) holds the random numbers and the rule about outside doors.
-- [multi-size-score-list.md](multi-size-score-list.md) and [max-score-points-list.md](max-score-points-list.md) hold the sequences scored on many grid sizes.
-- [equation-search-findings.md](equation-search-findings.md) and [equal-digits-findings.md](equal-digits-findings.md) hold the equations and the equal digit grids.
-
-
----
-
-# FILE: 1-research-click-here-first/prime-mazes/random-search-findings.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/random-search-findings.md
-
-# Random number search: the highest scoring random numbers on door grids
-
-> **About this page:** One AI model (Claude) wrote this page on 25 November 2026. The author of this repository asked for the experiments and the chatbot wrote the programs and ran the counts. The programs are random_search.py and random_search_strict_doors.py in the folder boring-things/research-program-files/prime-mazes-scripts. The page proves nothing about primes. No other person has reviewed the page yet.
-
-## The rule and the score
-
-Each room reads one number and opens one door: 0 and 4 and 8 open north. 1 and 5 and 9 open east. 2 and 6 open south. 3 and 7 open west. The numbers fill a square grid row by row starting at the top left room.
-
-The three part score adds the largest region (the most rooms joined by open doors) and the longest walk (the most rooms one line can pass through without entering a room twice) and the door points. Every room on the edge of the grid is assumed to have a door to the outside that a player can open and a corner room has two. The player earns 1 door point for each outside door where the player can enter and walk through joined rooms to the opposite side of the grid.
-
-The highest possible score on a grid with k rooms along one side is k times k for the region plus k times k for the walk plus 4 times k for the door points. The numbers on this page are random digits and are not primes.
-
-## Experiment 1: try many random numbers and keep the best
-
-![The best random number found for each grid size](best-random-numbers.png)
-
-- **4 by 4 rooms (200000 random numbers):** 2363667423305504 scored 48 of 48 (largest region 16 + longest walk 16 + door points 16).
-- **5 by 5 rooms (150000 random numbers):** 2591390460149980403684143 scored 63 of 70 (largest region 25 + longest walk 18 + door points 20).
-- **6 by 6 rooms (80000 random numbers):** 996526852592511909186910442807485140 scored 79 of 96 (largest region 36 + longest walk 19 + door points 24).
-- **8 by 8 rooms (25000 random numbers):** 4555151456438110499031061694707649854845720801020245027837864223 scored 86 of 160 (largest region 46 + longest walk 25 + door points 15).
-- **10 by 10 rooms (10000 random numbers):** 4187011063204003567787977067149454411677378554628085544418608582414413119643079268215584531472061044 scored 102 of 240 (largest region 59 + longest walk 26 + door points 17).
-
-The best random number reached the highest possible score on the grid of 4 by 4 rooms and that number appeared on try number 37697. Luck falls behind as the grid grows: the best random number earned 100% of the possible score on 4 by 4 rooms and 90% on 5 by 5 rooms and 82% on 6 by 6 rooms and 54% on 8 by 8 rooms and 43% on 10 by 10 rooms.
-
-## Experiment 2: change one digit at a time and keep any change that does not lower the score
-
-The program started from each best random number and tried up to 40000 changes of a single digit.
-
-![The numbers after single digit changes](after-digit-changes.png)
-
-- **5 by 5 rooms:** 2737659543518564238607433 scored 70 of 70 after 7 improving steps.
-- **6 by 6 rooms:** 552598822854061087071614918283477954 scored 96 of 96 after 12 improving steps.
-- **8 by 8 rooms:** 9219126746832768092869484768607018506508863230148706104759499590 scored 160 of 160 after 36 improving steps.
-- **10 by 10 rooms:** 2755696467287018682496007318206707306734916988929023705823076110037120929125102867436836309994510950 scored 239 of 240 after 65 improving steps.
-
-Small repeated improvements beat luck by a wide margin on large grids. The number for 8 by 8 rooms went from 86 to the highest possible 160. The number for 10 by 10 rooms stopped at 239 of 240 in this run with all 100 rooms joined and a longest walk of 99 rooms.
-
-## High scoring numbers for grids of 10 by 10 rooms and 12 by 12 rooms
-
-- **Spiral on 10 by 10 rooms:** score 240 of 240 (largest region 100 + longest walk 100 + door points 40). The number is 1111111112111111112201111112220011112222000112222200001322220000333222000333332200333333320333333333
-- **Zigzag on 10 by 10 rooms:** score 240 of 240 (largest region 100 + longest walk 100 + door points 40). The number is 1111111112233333333311111111122333333333111111111223333333331111111112233333333311111111122333333333
-- **Random number improved by single digit changes on 10 by 10 rooms:** score 240 of 240 (largest region 100 + longest walk 100 + door points 40). The number is 2771772777258490212852584758286303342330996904925827709463836990433960569169546067072472745514914118
-- **Spiral on 12 by 12 rooms:** score 336 of 336 (largest region 144 + longest walk 144 + door points 48). The number is 111111111112111111111122011111111222001111112222000111122222000011222222000001322222000003332222000033333222000333333322003333333332033333333333
-- **Zigzag on 12 by 12 rooms:** score 336 of 336 (largest region 144 + longest walk 144 + door points 48). The number is 111111111112233333333333111111111112233333333333111111111112233333333333111111111112233333333333111111111112233333333333111111111112233333333333
-- **Random number improved by single digit changes on 12 by 12 rooms:** score 335 of 336 (largest region 144 + longest walk 143 + door points 48). The number is 559251559192427387366733465916431216238367592906219859067633687511796296194833827586521654011623858108033656477763754223591825007316437770337773
-
-The spiral and the zigzag are built shapes that reach the highest possible score on every grid size. A second run of single digit changes on the 10 by 10 number reached 240 of 240.
-
-## A stricter door rule that was tried and set aside
-
-The chatbot also tried counting a door point only when a number in a room opened a door onto the outside and a walk led from that door to another such door on the opposite side.
-
-- With one number in each room no grid ever earned a door point. The program checked all 262144 door patterns on 3 by 3 rooms and every random number in a new search of 415000 numbers on five grid sizes.
-- The reason is that a group of joined rooms needs all but one of its doors to hold the group together so at most one door in the group is left over to open onto the outside.
-- With two numbers in each room the stricter rule works: 77% of 60000 random grids of 3 by 3 rooms earned at least one door point and 89% of 25000 random grids of 4 by 4 rooms did.
-- The author then chose the rule on this page in which every edge room has an outside door.
-
-## Weak points
-
-- Each grid size had one run so another run would find different numbers.
-- The method of single digit changes can stall just short of the highest score.
-- The numbers are random digits so nothing on this page is a statement about primes.
