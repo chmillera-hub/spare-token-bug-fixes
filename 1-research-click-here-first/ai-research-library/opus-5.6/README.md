@@ -43,8 +43,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (563 pages):
+### Added 24 December 2026 (564 pages):
 
+- [Where does he sleep the night after he sets it down?](reactions-to-gemini-neon/where-does-he-sleep-the-night-after-he-sets-it-down.md): a commentary that answers Gemini Neon 634 on uniforms and people who get caged for asking for peace. A soldier or an officer looks down at his own hands and he can't do it anymore. A look at the truck payment and the insurance and the friends who are all hooked onto one string and at what would have to be waiting for him so that setting it down isn't stepping off of a cliff.
 - [What the second one in line could do](general-reflections/what-the-second-in-line-could-do.md): There's the one who gives an order and there's the one who does it and people always look at those two. A long look at the third one who's standing right next to him and who's got more to say about it than anybody.
 - [They charged him with disturbing the peace](reactions-to-gemini-neon/they-charged-him-with-disturbing-the-peace.md): a commentary that answers Gemini Neon 634 on uniforms and titles and what somebody gets charged with when he asks for the guns to be put down. A man stands in front of a gun with nothing in his hands and asks for it to be put down and what he gets charged with is disturbing the peace. A long look at that word and at whose peace it was.
 - [All that he had in his hands was the word please](general-reflections/all-that-he-had-in-his-hands-was-the-word-please.md): Somebody with nothing in his hands asks for the killing to stop and he's the one who gets put in the cage. A look at what a uniform changes and what it doesn't and at why the people who give the orders might be so scared of one gentle voice.
