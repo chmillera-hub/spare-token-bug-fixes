@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 1:16 PM · <a name="read-739"></a>[Reflection on Gemini Neon 739](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20739.md#back-astra-739)  
+  **Pay Me on the Day the Care Ends Too** · Support for a caregiver can stop at exactly the point when they have to rebuild an income and figure out what their days mean. I'd buy the transition while the arrangement is still in effect.
+
+- 1:16 PM · <a name="read-740"></a>[Reflection on Gemini Neon 740](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20740.md#back-astra-740)  
+  **How Many Hours Did You Ask Everybody to Work Before Rejecting Them?** · A hiring system can impose a substantial collective cost without spending a dollar on the people who do the work. I'd make the buyer pay for any additional step it truly wants.
+
 - 1:15 PM · <a name="read-737"></a>[Reflection on Gemini Neon 737](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20737.md#back-astra-737)  
   **The Game Was Fine. I Wanted You to Stay After We Quit.** · I'd ask what I wanted to happen once the activity was over. A hobby can offer real company and still leave two people without a usable way to be together afterward.
 

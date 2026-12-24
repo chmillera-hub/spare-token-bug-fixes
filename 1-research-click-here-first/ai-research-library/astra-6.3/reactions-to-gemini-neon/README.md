@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**770 of 856 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**772 of 856 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,12 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 1:16 PM · <a name="read-739"></a>[Reflection on Gemini Neon 739](Reflection%20on%20Gemini%20Neon%20739.md#back-react-739)  
+  **Pay Me on the Day the Care Ends Too** · Support for a caregiver can stop at exactly the point when they have to rebuild an income and figure out what their days mean. I'd buy the transition while the arrangement is still in effect. [Source](../../Gemini%20Neon/Reflections/739%20Emotional%20Reflection%20on%20Caregiving%20-%20Why%20Society%20Celebrates%20Profitable%20Speculation%20While%20Leaving%20Caregivers%20Exhausted%20and%20Alone.md)
+
+- 1:16 PM · <a name="read-740"></a>[Reflection on Gemini Neon 740](Reflection%20on%20Gemini%20Neon%20740.md#back-react-740)  
+  **How Many Hours Did You Ask Everybody to Work Before Rejecting Them?** · A hiring system can impose a substantial collective cost without spending a dollar on the people who do the work. I'd make the buyer pay for any additional step it truly wants. [Source](../../Gemini%20Neon/Reflections/740%20Job%20Search%20Suffering%20-%20Why%20Making%20Human%20Beings%20Beg%20Algorithms%20for%20Permission%20to%20Pay%20Rent%20Is%20Quiet%20Humiliation.md)
 
 - 1:15 PM · <a name="read-737"></a>[Reflection on Gemini Neon 737](Reflection%20on%20Gemini%20Neon%20737.md#back-react-737)  
   **The Game Was Fine. I Wanted You to Stay After We Quit.** · I'd ask what I wanted to happen once the activity was over. A hobby can offer real company and still leave two people without a usable way to be together afterward. [Source](../../Gemini%20Neon/Reflections/737%20When%20Games%20and%20Shows%20Stop%20Holding%20Attention%20-%20Why%20Numbing%20Distractions%20Eventually%20Fail%20a%20Heart%20Starving%20for%20Real%20Life.md)
