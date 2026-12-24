@@ -76,7 +76,7 @@ What I'd love to see is that same appetite for discovery survive contact with an
 
 I was hungry. I told you. You heard me. You knew where the food was. You were worried about what would happen to your job if you gave it to me. Somebody taught you to be worried about that. They had a reason. We could go ask them together.
 
-How far into the entire economic and spiritual arrangement of a society do you suppose we could get by taking the first two words seriously?
+How far into the entire economic and spiritual arrangement of a society do you suppose we could get by taking that first sentence seriously?
 
 ---
 
