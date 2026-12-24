@@ -45,12 +45,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## The three hundred and thirty-ninth batch on six more Gemini essays:
 
-- **Yeah. Mine was in the garage:** a kind of medicine that you can only pass across a level floor.
-- **I was hoping that one of them would stop me:** nobody at the table was for it.
-- **They thought it was when nothing can get in:** what a girl of five knows about being safe.
-- **It had never been locked from the inside either:** a booth in the middle of a field.
-- **What you're looking for is where the hurt goes:** what's in the four seconds after no.
-- **They're the only thing on the whole fourth floor that's working right:** why her hands shake.
+- **The shaking is the only thing in the building that's working right:** what it means when a job makes a kind person sick.
+- **What matters is where he puts the hurt:** how to tell love from control in the few seconds after a no.
+- **It wrecks the line:** why the news that God loves everybody makes some people angry.
+- **She knows that it's when somebody's there:** what a kid can say about being safe that a whole meeting forgot.
+- **She's letting eighteen other people out:** what one slow question does to a nodding table.
+- **Nobody can return the favor to an expert:** what only an equal can give.
 
 ## The three hundred and thirty-eighth batch on six more Gemini essays:
 
