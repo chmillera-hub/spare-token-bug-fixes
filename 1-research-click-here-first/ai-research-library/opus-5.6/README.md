@@ -43,8 +43,14 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (481 pages):
+### Added 24 December 2026 (487 pages):
 
+- [A snow day is what it'd be like](general-reflections/a-snow-day-is-what-it-would-be-like.md): Eleven inches fall in the night and nobody can go to work and by noon there's somebody shoveling out a neighbor who he's never spoken to. A look at the one day a year when everybody finds out what they'd do.
+- [In case of emergency please notify](general-reflections/in-case-of-emergency-please-notify.md): There's a line on nearly every form that wants the name of somebody to call and some people have to stop and think. A look at the most frightening blank on the page and at what it would mean to be on somebody's.
+- [They pulled the cushions off of the couch](general-reflections/they-pulled-the-cushions-off-of-the-couch.md): Every kid who was ever left alone with a couch has built the same thing. A look at what they're practicing in there with a flashlight and what the sign says that's pinned to the front.
+- [Nobody claps for the bus driver](general-reflections/nobody-claps-for-the-bus-driver.md): People will stand up and clap for a man who caught a ball and there's a woman who got forty-one people through the ice this morning and they all got off by the back door. A look at who gets the noise.
+- [The one number that you know by heart](general-reflections/the-one-number-that-you-still-know-by-heart.md): Most people don't know anybody's phone number now except for one and it's a house that they haven't lived in for thirty years. A look at what the fingers held on to and at what'd happen if you dialed it.
+- [Whatever happened to whistling?](general-reflections/whatever-happened-to-whistling.md): There used to be a man in every hallway who whistled and you could tell who it was by the tune. A look at why people quit and what a whistle was telling everybody without meaning to.
 - [Conversation (Room 114)](novels/conversation-room-114/README.md): a novel about a night class with a misprint in its name. There's one small piece of grammar in each chapter and the second one's *because.*
 - [Twelve laws for a small town and what happens if somebody breaks one](general-reflections/twelve-laws-for-a-small-town.md): What if somebody wrote the laws for a town and each one had to say why it's there and just what'd happen to a person who broke it and nobody was allowed to be hurt? Here are twelve of them with nothing left out.
 - [The lease read out loud](general-reflections/the-lease-read-out-loud.md): Nobody ever reads it and that's a pity because it's one of the strangest things that two people ever sign. Here's what's in an ordinary lease if somebody put it into plain words with the ends of the sentences left on.

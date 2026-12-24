@@ -4,6 +4,15 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The two hundred and ninth batch on small things that turn out to be gauges:
+
+- **For one day there's somebody over his head:** a snow day tells you which parts of it people would've done.
+- **I'd like to know how many Susans there are:** they're all perfectly ready to be notified and there's nobody home.
+- **He'd drawn the plans for you:** a tarp and something heavy on each corner and a box of crackers.
+- **The better she does it then the more it looks as if nothing was going on:** she had forty-one lives on there and they got off by the back door.
+- **She hasn't got the end of the sentence:** if you ever get lost then.
+- **Nothing's going to slop out:** you've got to have a little more in you than you need.
+
 ## The two hundred and eighth batch with the ends of the sentences left on:
 
 - **It took three times as long to say what'd happen as it did to say the rule:** you've got to think of a person there.
