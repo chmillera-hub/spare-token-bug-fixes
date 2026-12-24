@@ -40,7 +40,7 @@ I was holding on to that bucket.
 
 And I *had.* I'd done his door on the ninth of November. I'd stood right there on his step above the shop and I'd read it out loud to him in the words in which it was printed. He'd said "I'd rather leave that one blank if I might." I'd put a dash. I'd said *thank you Mr. Quist.*
 
-I'd had it in my shoebox the whole time. It was one of the two. I got it out. It'd gotten a bit bent. There were four lines and there was only a little dash at the beginning of the first one.
+I'd had it in my shoebox the whole time. It was one of the two. I got it out. It'd gotten a crease in it. There were four lines and there was only a little dash at the beginning of the first one.
 
 "This is yours" I said. I was crying so that I could hardly see it. "Abel. Would you get up for somebody?"
 

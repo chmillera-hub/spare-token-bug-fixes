@@ -28,7 +28,7 @@ And there was an old woman sitting on the end of the sofa. She was in a flannel 
 
 "I've had it done."
 
-She went on. She'd got her head bent and she was going at it so carefully with those big knuckles and it was one toe and then the next one. The fire was cracking. I was in the door and I don't think that either one had seen me.
+She went on. She'd got her head down and she was going at it so carefully with those big knuckles and it was one toe and then the next one. The fire was cracking. I was in the door and I don't think that either one had seen me.
 
 "You let me have the extra roll" said Mrs. Marchand.
 

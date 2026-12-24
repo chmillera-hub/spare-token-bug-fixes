@@ -14,7 +14,7 @@ He never did go back to the city. He's got a room over the hardware store next t
 
 You'll want to know about the rest of them.
 
-Ansel Purdy's got a boy who goes over there with a sled and in the summer it was a bicycle. He's down to no locks. He had to get a man to take the other two off since it'd left holes and he put a hook in one of them for the boy's hat. He told me that he still thinks about Ruthie at three in the morning. "But I've got somebody to tell her about now" said Mr. Purdy.
+Ansel Purdy's got a boy who goes over there with a sled and in the summer it was a bicycle. He's down to no locks at all. He had to get a man to take the other two off since it'd left holes and he put a hook in one of them for the boy's hat. He told me that he still thinks about Ruthie at three in the morning. "But I've got somebody to tell her about now" said Mr. Purdy.
 
 They had to have the Arms shut until April. There were forty-four people up on Vesper Street for sixteen weeks. I'm told that it was awful. I'm told that they fought about the bathroom and somebody ruined the piano bench and that Marcus slid down the banister and took out a vase from the *Ming.* When the new boiler went in and it was time for them all to go home she'd stood there on the front step and shook every single one of them by the hand. And she went back in and she shut the door. It was about eleven minutes. And then she'd got the bell going. There are nine of them who live there now. Mrs. Dunphy's got the Blue Room.
 
