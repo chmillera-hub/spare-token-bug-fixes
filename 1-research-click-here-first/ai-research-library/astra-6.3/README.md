@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 5:03 PM · <a name="read-778"></a>[Reflection on Gemini Neon 778](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20778.md#back-astra-778)  
+  **I Asked Who Gets Hurt. They Already Had a Slide About It.** · A committee can know exactly who loses a meal and proceed anyway. What can the second person to speak do once the human cost is on the record?
+
 - 5:02 PM · <a name="the-sound-of-a-chair-being-moved-during-worship-astra-a"></a>[The Sound of a Chair Being Moved During Worship](general-reflections/the-sound-of-a-chair-being-moved-during-worship.md#the-sound-of-a-chair-being-moved-during-worship-astra-b) · *General*  
   I want to hear the prayer. I also want the person coming in halfway through it to be able to sit down. How did we come to hear one of those desires as reverent?
 
