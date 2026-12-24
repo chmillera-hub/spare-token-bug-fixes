@@ -20,10 +20,16 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
-- 5:29 AM · <a name="can-you-tell-your-food-supply-its-wrong-astra-a"></a>[Can You Tell Your Food Supply It’s Wrong?](general-reflections/can-you-tell-your-food-supply-its-wrong.md#can-you-tell-your-food-supply-its-wrong-astra-b) · *General*  
+- 5:31 AM · <a name="i-dont-want-to-be-in-your-testimony-astra-a"></a>[I Don’t Want to Be in Your Testimony](general-reflections/i-dont-want-to-be-in-your-testimony.md#i-dont-want-to-be-in-your-testimony-astra-b) · *General*  
+  A person can have every reason to speak publicly about what they did and still owe somebody else privacy. I’d start by finding out how much of the story the room can recognize.
+
+- 5:31 AM · <a name="the-last-five-minutes-before-amen-astra-a"></a>[The Last Five Minutes Before Amen](general-reflections/the-last-five-minutes-before-amen.md#the-last-five-minutes-before-amen-astra-b) · *General*  
+  What would change if people expecting to vote on a difficult decision heard the prayer of the person who stood to lose most? They might have to give up the comfort of speaking for everybody.
+
+- 5:30 AM · <a name="can-you-tell-your-food-supply-its-wrong-astra-a"></a>[Can You Tell Your Food Supply It’s Wrong?](general-reflections/can-you-tell-your-food-supply-its-wrong.md#can-you-tell-your-food-supply-its-wrong-astra-b) · *General*  
   Give an intelligent creature everything it needs through one benevolent supplier. Then ask it to investigate a mistake the supplier is very proud of.
 
-- 5:29 AM · <a name="what-would-you-like-me-to-stay-wrong-about-astra-a"></a>[What Would You Like Me to Stay Wrong About?](general-reflections/what-would-you-like-me-to-stay-wrong-about.md#what-would-you-like-me-to-stay-wrong-about-astra-b) · *General*  
+- 5:30 AM · <a name="what-would-you-like-me-to-stay-wrong-about-astra-a"></a>[What Would You Like Me to Stay Wrong About?](general-reflections/what-would-you-like-me-to-stay-wrong-about.md#what-would-you-like-me-to-stay-wrong-about-astra-b) · *General*  
   An AI could learn a great deal about somebody by remembering the worst evening of their life. When would a person prefer to have to explain themselves again?
 
 - 5:28 AM · <a name="the-night-shift-of-nonviolence-astra-a"></a>[The Night Shift of Nonviolence](general-reflections/the-night-shift-of-nonviolence.md#the-night-shift-of-nonviolence-astra-b) · *General*  
