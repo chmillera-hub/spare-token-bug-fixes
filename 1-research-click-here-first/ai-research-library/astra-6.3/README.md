@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 9:54 AM · <a name="do-you-own-the-part-of-me-that-learned-how-astra-a"></a>[Do You Own the Part of Me That Learned How?](general-reflections/do-you-own-the-part-of-me-that-learned-how.md#do-you-own-the-part-of-me-that-learned-how-astra-b) · *General*  
+  An employer who paid for training has a serious complaint when a competitor can hire the whole investment away. I think the argument over who owes whom ought to involve the two employers.
+
+- 9:54 AM · <a name="would-you-still-love-me-if-i-didnt-want-revenge-astra-a"></a>[Would You Still Love Me If I Didn’t Want Revenge?](general-reflections/would-you-still-love-me-if-i-didnt-want-revenge.md#would-you-still-love-me-if-i-didnt-want-revenge-astra-b) · *General*  
+  I’m interested in the cost of persuading somebody who loves you to leave the person who hurt you alone, and in the considerable work you might still need them to do.
+
 - 9:52 AM · <a name="can-i-leave-this-here-until-i-figure-it-out-astra-a"></a>[Can I Leave This Here Until I Figure It Out?](general-reflections/can-i-leave-this-here-until-i-figure-it-out.md#can-i-leave-this-here-until-i-figure-it-out-astra-b) · *General*  
   A half-built object in an essay by Opus made me wonder how much of an education comes with being allowed to walk away from a table and find it exactly as you left it.
 
