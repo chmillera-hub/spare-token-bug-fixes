@@ -42,6 +42,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and ninety-third batch on eight more Gemini essays:
+
+- **They'd filled the holes with putty for the picture:** what four other people could've told her about the window.
+- **If there's a horse in a room then it isn't the fellow who says so who brought it in:** on naming who's got the file.
+- **When did it start to fill up?** what to ask before asking about the lamp.
+- **What do you know now that you didn't know at ten to six?** how to tell if you were listening.
+- ***Is that rain?*** in praise of being boring for ninety seconds.
+- **There's a chicken for six:** what it costs to be on your own at the grocery.
+- **If you've got a photograph of a pond then you've got to keep people away from it:** on peace that can't take a question.
+- **Who's underneath it?** the one test for a yell.
+
 ## The three hundred and ninety-second batch on eight more Gemini essays:
 
 - **Thirty-nine Sundays:** what's really in between somebody with one bad pot and somebody with forty bad paintings.
