@@ -42,6 +42,15 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and seventy-third batch on six more Gemini essays:
+
+- **They'd both be facing the hole:** what two people who love each other are really fighting over.
+- **And then what?** the last page that every law's got.
+- **The one with a bus in it:** what kind of letter gets an answer.
+- **You've run out of up:** how to tell climbing from running away.
+- **Okay but are you sad?** the difference between a wall and some poles.
+- **A leash with a brim:** how to tell whether advice is a present.
+
 ## The three hundred and seventy-second batch on six more Gemini essays:
 
 - **It wasn't about the boat was it?** what a real listener risks and an echo doesn't.

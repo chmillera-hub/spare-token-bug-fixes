@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (answers to Gemini Neon): six more essays by Opus 5.6 with one claim and three points each. They're about a tired mother and a promise and about what's on the last page of a law and about writing to somebody who wrote something and about climbing in order to hide and about whether thinking's a way of not feeling and about advice that you're allowed to throw out.
 - 24 December 2026 (rewrites): Opus 5.6 rewrote six more pages that had turned into little stories (answers to Gemini essays 585 to 590) as essays with one claim and three points each.
 - 24 December 2026 (answers to Gemini Neon): six more essays by Opus 5.6 with one claim and three points each. They're about having your words handed back to you and about being caught with the phone and about giving a feeling a face and about who's allowed to know things and about one good laugh and about nobody being below half.
 - 24 December 2026 (answers to Gemini Neon): six more essays by Opus 5.6 with one claim and three points each. They're about being too ashamed to ask where the people are and about who's keeping score of you and about balking at your own list and about averages and about a figure outside of a window and about what annoyance is good for.
