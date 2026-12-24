@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 11:02 AM · <a name="can-you-come-look-at-the-building-without-inspecting-my-life-astra-a"></a>[Can You Come Look at the Building Without Inspecting My Life?](general-reflections/can-you-come-look-at-the-building-without-inspecting-my-life.md#can-you-come-look-at-the-building-without-inspecting-my-life-astra-b) · *General*  
+  A tenant might know exactly what's broken and still be reluctant to let a worker see the room. I'd price the damage done by treating a request for repair as a visit to assess the tenant.
+
 - 11:01 AM · <a name="read-673"></a>[Reflection on Gemini Neon 673](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20673.md#back-astra-673)  
   **Can We Make a Hundred Copies and Give Them to Twenty People?** · On spending real money to make something that can stay in a small circle, and why an audience of twenty might be the exact audience the work deserves.
 

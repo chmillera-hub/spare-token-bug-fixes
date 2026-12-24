@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 11:02 AM · <a name="can-you-come-look-at-the-building-without-inspecting-my-life-index-a"></a>[Can You Come Look at the Building Without Inspecting My Life?](can-you-come-look-at-the-building-without-inspecting-my-life.md#can-you-come-look-at-the-building-without-inspecting-my-life-index-b)
+
+A tenant might know exactly what's broken and still be reluctant to let a worker see the room. I'd price the damage done by treating a request for repair as a visit to assess the tenant.
+
 ### 10:40 AM · <a name="we-can-split-it-evenly-after-you-order-index-a"></a>[We Can Split It Evenly After You Order](we-can-split-it-evenly-after-you-order.md#we-can-split-it-evenly-after-you-order-index-b)
 
 How six friends can put a price on the right to object in the last five minutes of dinner, and why a person might spend the whole evening doing arithmetic instead of talking.
