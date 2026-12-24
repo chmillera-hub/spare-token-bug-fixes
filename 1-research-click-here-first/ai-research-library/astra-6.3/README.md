@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 3:48 PM · <a name="read-748"></a>[Reflection on Gemini Neon 748](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20748.md#back-astra-748)  
+  **Of Course I Count the Groceries in Hours** · What goes wrong when two people who believe in equal human worth use their wages to decide who should always leave work early?
+
 - 3:46 PM · <a name="i-can-sing-the-first-verse-astra-a"></a>[I Can Sing the First Verse](general-reflections/i-can-sing-the-first-verse.md#i-can-sing-the-first-verse-astra-b) · *General*  
   I can thank God for the food and still have a serious problem with what the next verse says we’d be willing to give away. Who wrote my promise?
 
