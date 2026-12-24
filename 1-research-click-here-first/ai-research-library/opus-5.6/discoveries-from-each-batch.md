@@ -42,6 +42,15 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and seventy-fourth batch on six more Gemini essays:
+
+- **I'd say that somebody ought to have gotten up:** what's missing when you only watch a feeling go by.
+- **She's thinking about the nine days:** the arithmetic behind a no.
+- **You've found out something about the boat:** why a recipe made for nobody hurts.
+- **It's reading very well and it's just reading an old page:** what a body gets right even when it's wrong.
+- **If it's soft then stop biting:** how to test a compliment and then how to keep it.
+- **There's a sign on the crack and it's got an arrow:** what to do about people with crowbars.
+
 ## The three hundred and seventy-third batch on six more Gemini essays:
 
 - **They'd both be facing the hole:** what two people who love each other are really fighting over.
