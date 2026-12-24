@@ -44,8 +44,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (913 pages):
+### Added 24 December 2026 (914 pages):
 
+- [Every one of them would have gotten up](general-reflections/every-one-of-them-would-have-gotten-up.md): I built a town where every single person would get up at three in the morning if you called and then I watched two hundred of them decide that there was nobody. Reading them the real number didn't help. Something else did and it's very small.
 - [He'd been talking to her like a shopkeeper in a game](general-reflections/treating-your-wife-like-a-character-in-a-game.md): Somebody found out that a lot of people go through their whole marriage as if the other person were a background character with four lines. A long look at how that happens to two people who love each other and at where they learned it.
 - [A gym where the people on the mats throw things at you](general-reflections/a-gym-where-people-throw-things-at-you.md): Somebody asked if working through a deep feeling is like going to the gym and what it'd be like if there was a crowd in there laughing at you while you did it. A long look at the crowd and at who sold them the tickets.
 - [The Fifteenth Question](novels/the-fifteenth-question/README.md): a full-length novel about a school secretary who's got to ask a whole town who'd get up for them at three in the morning and who's sworn that she'll never tell.

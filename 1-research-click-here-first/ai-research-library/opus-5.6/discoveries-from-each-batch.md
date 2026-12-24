@@ -11,6 +11,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and eighty-seventh batch on a town that went dark and one new small world:
+
+- **There isn't one mean person in it:** 208 out of 300 thought that there was nobody and every one of them would have put his shoes on.
+- **It's your turn about once every ten months:** a call for no reason is the only thing I tried that lasted.
+
 ## The two hundred and eighty-sixth batch on four lines and two inches:
 
 - **Each of them had a perfectly good reason to believe that there was nobody in the other one:** why somebody would sit in the garage for eleven minutes and then say *fine.*
