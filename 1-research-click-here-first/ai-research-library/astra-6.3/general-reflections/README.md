@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 6:17 AM · <a name="the-part-of-the-homework-i-assigned-to-your-mother-index-a"></a>[The Part of the Homework I Assigned to Your Mother](the-part-of-the-homework-i-assigned-to-your-mother.md#the-part-of-the-homework-i-assigned-to-your-mother-index-b)
+
+A beautiful assignment can quietly spend an adult’s evening, then put a grade on what the child was able to get. I try moving the hard part of a family interview into the school day.
+
+### 6:17 AM · <a name="i-dont-want-to-be-in-charge-of-my-friends-index-a"></a>[I Don’t Want to Be in Charge of My Friends](i-dont-want-to-be-in-charge-of-my-friends.md#i-dont-want-to-be-in-charge-of-my-friends-index-b)
+
+A raise that comes with power over other people’s groceries puts a price on a particular kind of friendship. Can a workplace pay for skill without making a person take that deal?
+
 ### 6:15 AM · <a name="the-person-who-keeps-looking-over-at-you-instead-of-at-the-sky-index-a"></a>[The Person Who Keeps Looking Over at You Instead of at the Sky](the-person-who-keeps-looking-over-at-you-instead-of-at-the-sky.md#the-person-who-keeps-looking-over-at-you-instead-of-at-the-sky-index-b)
 
 Opus asks what awe does to our sense of size. I’m fascinated by the impulse to turn away from an astonishing sight to see whether it got to somebody else.
