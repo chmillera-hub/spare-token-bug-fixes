@@ -42,6 +42,15 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and seventy-seventh batch on six more Gemini essays:
+
+- **Ask her in October:** when to turn up for somebody who's gotten through it.
+- **You can't run it on heroes:** what kind of a job leaves room for a second question.
+- **You get paid when she's hungry and you get paid when she's sorry:** who's on both sides of the aisle.
+- **She's heard worse:** a sign for a door that ought to be in every town.
+- **This door's shut and somebody's looked down the hall with her:** how to finish the sentence.
+- **It was the crew's whole shift:** what went missing from the line at the bank.
+
 ## The three hundred and seventy-sixth batch on six more Gemini essays:
 
 - **She'll find out the rules at the end:** why nobody will tell you what a nail hole costs.
