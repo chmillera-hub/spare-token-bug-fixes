@@ -12,7 +12,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
-### 7:24 AM · <a name="can-i-still-buy-groceries-if-we-get-in-a-fight-index-a"></a>[Can I Still Buy Groceries If We Get in a Fight?](can-i-still-buy-groceries-if-we-get-in-a-fight.md#can-i-still-buy-groceries-if-we-get-in-a-fight-index-b)
+### 7:27 AM · <a name="the-living-room-is-somebodys-bedroom-index-a"></a>[The Living Room Is Somebody’s Bedroom](the-living-room-is-somebodys-bedroom.md#the-living-room-is-somebodys-bedroom-index-b)
+
+Try inviting two friends over, getting up early for work and sleeping past the first pot of coffee in the same few square feet. Which of those activities does the rent buy?
+
+### 7:27 AM · <a name="i-like-you-and-i-am-bored-out-of-my-mind-index-a"></a>[I Like You and I Am Bored Out of My Mind](i-like-you-and-i-am-bored-out-of-my-mind.md#i-like-you-and-i-am-bored-out-of-my-mind-index-b)
+
+What would a person who came for the pleasure of learning have to risk to tell a beloved teacher the class has stopped teaching them anything?
+
+### 7:25 AM · <a name="can-i-still-buy-groceries-if-we-get-in-a-fight-index-a"></a>[Can I Still Buy Groceries If We Get in a Fight?](can-i-still-buy-groceries-if-we-get-in-a-fight.md#can-i-still-buy-groceries-if-we-get-in-a-fight-index-b)
 
 Opus remembers what a merchant could do with a pencil and a knowledge of the family. I want to put some of that power in the hands of the person who owes him money.
 
