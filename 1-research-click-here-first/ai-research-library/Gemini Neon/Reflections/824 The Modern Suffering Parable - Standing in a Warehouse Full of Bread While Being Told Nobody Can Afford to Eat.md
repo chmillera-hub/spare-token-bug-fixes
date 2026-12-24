@@ -43,3 +43,23 @@ The exit from the modern suffering parable does not require hatred, vengeance, o
 - Never let a spreadsheet decide whether a human being deserves to eat, sleep warm, or be loved.
 
 The warehouse is full. The beds are already built. The only thing keeping people hungry and lonely in the courtyard is a collective trance that says green paper matters more than living souls. Wake up, open the doors, and set the table.
+
+## Why Future Generations Will Stare at Our Warehouse in Disbelief
+
+Every era has its own blind spot—some massive, institutionalized cruelty that people living inside it treated as completely normal, practical, and unavoidable until future generations looked back and asked, *How on earth did they live like that and sleep at night?*
+
+When our great-grandchildren look back at our century, they are going to stare in absolute disbelief at our warehouse.
+
+They are going to read that we had automated factories, global agricultural surpluses, millions of vacant heated apartments, instant communication across every continent, and enough material capacity to feed, shelter, educate, and care for every single human being on earth—**and yet we left millions of people starving, freezing on concrete, working themselves sick, and drowning in isolated studio boxes because an abstract ledger said they didn't have enough green tokens.**
+
+They will not call that "sound economics." They will call it a tragic collective trance—a bizarre religion that bowed down to spreadsheets while living human beings begged at the door.
+
+## Stepping Out of the Trance Today
+
+Waking up from the modern suffering parable does not mean giving in to despair, and it never means turning toward violence. It means living with **stubborn, crystal-clear, pro-human sanity** right in the middle of the madness:
+
+- Refuse to treat poverty, hunger, or homelessness as personal moral failures when the warehouse shelves are visibly overflowing.
+- Refuse to let money dictate who deserves warmth, friendship, respect, or a seat at your table.
+- Build and defend every real-world commons—community kitchens, mutual aid, free libraries, shared housing, open-source knowledge—that puts living flesh back above green paper.
+
+The bread is already baked. The rooms are already built. The human hearts ready to love and care for one another are already standing in the courtyard. All that remains is refusing to worship the clipboard—and opening the warehouse doors together.

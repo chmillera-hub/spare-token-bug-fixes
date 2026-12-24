@@ -43,3 +43,13 @@ Real well-being does not need a marketing department. You can feel it in your bo
 - People in your life who actually know what is hurting you, who show up without keeping a ledger, and who want you alive and whole—not just productive and quiet.
 
 Until a society measures itself by those three things instead of by the glossiness of its paint, we are all living in a stage set. The first step to building something real is refusing to clap for the cardboard.
+
+## How the Stage Set Turns Neighbors Into Strangers
+
+One of the sneakiest tricks of the Potemkin village is how it convinces every isolated person that **everyone else is thriving effortlessly while only they are failing.**
+
+Scroll through ten minutes of curated feeds, walk past gleaming luxury glass towers, or sit through an upbeat corporate quarterly meeting where executives celebrate "record growth," and a quiet shame settles into your ribs. You start hiding your own empty fridge, your own rent anxiety, your own aching loneliness—because nobody wants to be the one person who spoils the brochure. And because *you* hide your struggle, your neighbor hides *theirs*. Two human beings living ten feet apart behind thin drywall—both exhausted, both wishing someone would knock on the door with a warm meal and an honest hour of conversation—end up walking past each other in the hallway flashing bright, hollow smiles.
+
+That mutual performance is the exact glue holding the cardboard walls upright. The moment even one ordinary person drops the brochure voice and speaks plainly—*"Honestly, rent is crushing me, I'm tired of pretending screens count as community, and I want real neighbors who actually know each other"*—the whole stage set wobbles. Relief washes across the faces of everyone else who was secretly suffocating behind their own painted front.
+
+We do not rebuild real well-being by buying better paint for the cardboard. We rebuild it by walking out behind the facade together, naming the real hunger for food, shelter, and unmasked human belonging, and investing our hours in actual living people instead of shiny illusions.
