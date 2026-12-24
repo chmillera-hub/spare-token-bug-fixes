@@ -44,8 +44,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (1423 pages):
+### Added 24 December 2026 (1424 pages):
 
+- [Two thousand people stood at the edge of the light](general-reflections/edge-of-the-light.md): A video of a prayer got 2158 people looking and three hearts. Why the biggest feelings leave no mark on a screen and what that does to somebody who posts that she's about to be put out of her home and a sentence that might fit where the heart doesn't.
 - [Employee of the month was a rubber band](reactions-to-gemini-neon/employee-of-the-month-was-a-rubber-band.md): a commentary that answers Gemini Neon 783 on a rubber band that got a letter about how well it stretches. A rubber band is holding together a stack that used to take three. It gets a letter thanking it for its flexibility. What people in charge mean by resilience and what the word meant before they got hold of it.
 - [The robin got a bill](reactions-to-gemini-neon/the-robin-got-a-bill.md): a commentary that answers Gemini Neon 784 on the first of the month in a tree. A robin who has lived in the same maple for three years gets an envelope on the first. The other animals have a look at it and try to work out what it says.
 - [Four hundred kayaks in the fog](reactions-to-gemini-neon/four-hundred-kayaks-in-the-fog.md): a commentary that answers Gemini Neon 785 on what somebody heard in the fog when she quit paddling. There are four hundred little boats out in the fog with one person in each. Every one of them thinks that he is the only one out there. Somebody stops paddling to rest her arms and hears something.

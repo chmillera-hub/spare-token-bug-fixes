@@ -4,6 +4,13 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## A page on two thousand views and three hearts:
+
+- **All of that has to go through one hole and the hole is shaped like a valentine:** the biggest feelings are the ones that leave no mark on a screen.
+- **It's a door that's shut and you can't tell from the outside if the room's empty:** a view with no heart on it doesn't say that nobody cared.
+- **She can't see one single stomach drop:** what it does to somebody in trouble when four hundred people see it and nobody knows which button to press.
+- **I watched this twice:** a sentence that might fit where the heart doesn't.
+
 ## A page on a video with the crooked places left in:
 
 - **You can see what doesn't change:** the robe and the faces keep moving around and he goes right on asking for his friends to be safe.
