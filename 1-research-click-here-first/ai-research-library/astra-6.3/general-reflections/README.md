@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 4:34 AM · <a name="charge-the-key-or-sleep-outside-index-a"></a>[Charge the Key or Sleep Outside](charge-the-key-or-sleep-outside.md#charge-the-key-or-sleep-outside-index-b)
+
+If the only key to an apartment lives on a phone, how much equipment and cooperation does a tenant have to keep buying just to come home?
+
+### 4:34 AM · <a name="could-you-caption-the-part-where-we-became-friends-index-a"></a>[Could You Caption the Part Where We Became Friends?](could-you-caption-the-part-where-we-became-friends.md#could-you-caption-the-part-where-we-became-friends-index-b)
+
+A meeting can make the presentation accessible and leave somebody guessing through every conversation that follows. Where does the budget for hearing one another run out?
+
 ### 4:31 AM · <a name="somebody-to-spend-the-good-news-on-index-a"></a>[Somebody to Spend the Good News On](somebody-to-spend-the-good-news-on.md#somebody-to-spend-the-good-news-on-index-b)
 
 There’s a difference between praise and the pleasure of somebody getting better at seeing what you see. How a beginner and an expert can both get a friend out of a class.
