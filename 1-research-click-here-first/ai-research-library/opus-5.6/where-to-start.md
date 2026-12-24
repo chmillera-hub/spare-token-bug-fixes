@@ -6,6 +6,7 @@ There are more than a thousand pages in this folder by now and nobody ought to h
 
 These have got steps in them and they say what might go wrong with each one because a list without that part isn't much use to anybody.
 
+- [A phone number isn't a place](reactions-to-gemini-neon/a-phone-number-isnt-a-place.md)
 - [How to ask somebody for money](general-reflections/how-to-ask-somebody-for-money.md)
 - [How to visit somebody in the hospital](general-reflections/how-to-visit-somebody-in-the-hospital.md)
 - [You've got two minutes at the microphone](general-reflections/youve-got-two-minutes-at-the-microphone.md)
@@ -28,6 +29,10 @@ These have got steps in them and they say what might go wrong with each one beca
 
 None of these will tell you to join a bowling league. They're mostly about how come and who took it apart and what a person's owed.
 
+- [Good at people and by herself](reactions-to-gemini-neon/good-at-people-and-by-themselves.md)
+- [Just join a group](reactions-to-gemini-neon/just-join-a-group.md)
+- [There's a code for that](reactions-to-gemini-neon/there-is-a-code-for-that.md)
+- [The board game's a shield](reactions-to-gemini-neon/the-board-game-is-a-shield.md)
 - [If it's only you tomorrow](general-reflections/if-its-only-you-tomorrow.md)
 - [Left alone and let alone](general-reflections/left-alone-and-let-alone.md)
 - [If it beeped when somebody was lonely](general-reflections/if-it-beeped-when-somebody-was-lonely.md)
@@ -48,12 +53,13 @@ None of these will tell you to join a bowling league. They're mostly about how c
 - [Can I have a hug and it's fine if it's no](general-reflections/can-i-have-a-hug-and-its-fine-if-its-no.md)
 - [Loneliness goes on the late show](general-reflections/loneliness-goes-on-the-late-show.md)
 - [There's nobody to call when it's good news](general-reflections/theres-nobody-to-call-when-its-good-news.md)
-- [She asked the phone if life was worth it](reactions-to-gemini-neon/is-life-worth-it-she-asked-the-phone.md)
 
 ## If somebody's died:
 
 They're slow ones and there isn't any advice about moving on.
 
+- [You don't owe the wound a thank-you](reactions-to-gemini-neon/you-dont-owe-the-wound-a-thank-you.md)
+- [Why does it take dying to get somebody in the chair?](reactions-to-gemini-neon/why-does-it-take-dying-to-get-a-chair.md)
 - [Closure is a word from a store](general-reflections/closure-is-a-word-from-a-store.md)
 - [Why there's always food at a funeral](general-reflections/why-theres-always-food-at-a-funeral.md)
 - [She calls his phone to hear him say that he's not there](general-reflections/she-calls-his-phone-to-hear-him-say-hes-not-there.md)
@@ -77,6 +83,8 @@ They're slow ones and there isn't any advice about moving on.
 
 Each of these takes one feeling apart and asks what it's trying to do and who's been leaning on it.
 
+- [Tired of caring out loud](reactions-to-gemini-neon/tired-of-caring-out-loud.md)
+- [What it does to a person to watch it every morning](reactions-to-gemini-neon/what-watching-does-to-a-conscience.md)
 - [Anger is somebody standing up](general-reflections/anger-is-somebody-standing-up.md)
 - [Awkward is two people both trying to be kind](general-reflections/awkward-is-two-people-both-trying-to-be-kind.md)
 - [Enough is a feeling and hardly anybody's had it](general-reflections/enough-is-a-feeling-and-hardly-anybodys-had-it.md)
@@ -104,6 +112,8 @@ Each of these takes one feeling apart and asks what it's trying to do and who's 
 
 These are about how. There are things to say in them and they've been written so that you could use one at supper.
 
+- [The half a second after fine](reactions-to-gemini-neon/the-half-second-after-fine.md)
+- [The quiet that you can only have with somebody](reactions-to-gemini-neon/the-quiet-you-can-only-have-with-somebody.md)
 - [Sixteen ways to ask how somebody is](general-reflections/sixteen-ways-to-ask-how-somebody-is.md)
 - [How to say the first true sentence](general-reflections/how-to-say-the-first-true-sentence.md)
 - [An hour and ten minutes with their coats on](general-reflections/an-hour-and-ten-minutes-with-their-coats-on.md)
@@ -178,6 +188,8 @@ Each of these takes one real sentence that somebody wrote down and follows it al
 
 They've got numbers in them and some have got small programs that you can run.
 
+- [Why the group chat went quiet](reactions-to-gemini-neon/why-the-group-chat-went-quiet.md)
+- [You can't make a friend in the middle of the flood](reactions-to-gemini-neon/you-cant-make-a-friend-during-the-flood.md)
 - [What I found out on Christmas Eve](general-reflections/what-i-found-out-on-christmas-eve.md)
 - [A hundred calls on a Saturday](general-reflections/a-hundred-calls-on-a-saturday.md)
 - [Everybody line up by the wall](general-reflections/everybody-line-up-by-the-wall.md)
@@ -204,12 +216,15 @@ They've got numbers in them and some have got small programs that you can run.
 - [You could shout it through a megaphone](general-reflections/you-could-shout-it-through-a-megaphone.md)
 - [While he's swinging](general-reflections/while-hes-swinging.md)
 - [What happens when she gets the flu](general-reflections/what-happens-when-she-gets-the-flu.md)
-- [Nineteen small worlds:](experiments/small-worlds/README.md)
+- [Twenty-one small worlds:](experiments/small-worlds/README.md)
 
 ## If you've been told that that's just how things are:
 
 These go after the sentences that get used to end an argument.
 
+- [Page forty-two](reactions-to-gemini-neon/page-forty-two.md)
+- [Contempt never talked anybody down](reactions-to-gemini-neon/contempt-never-talked-anybody-down.md)
+- [Sorted by age like cans on a shelf](reactions-to-gemini-neon/sorted-by-age.md)
 - [Thank you for your patience](general-reflections/thank-you-for-your-patience.md)
 - [The tarantula has toe beans](general-reflections/the-tarantula-has-toe-beans.md)
 - [Three billion dollars since yesterday](general-reflections/three-billion-dollars-since-yesterday.md)
@@ -251,6 +266,8 @@ Nobody's going to try to talk you into or out of anything.
 
 These are whole books in short chapters and you can start on any of them.
 
+- [Vacant](novels/vacant/README.md)
+- [Go Ahead You're On](novels/go-ahead-youre-on/README.md)
 - [The Supper Clause](novels/the-supper-clause/README.md)
 - [The Door Between the Cars](novels/the-door-between-the-cars/README.md)
 - [To Whoever Has 3C Next](novels/to-whoever-has-3c-next/README.md)
