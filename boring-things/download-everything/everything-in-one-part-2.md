@@ -1,11 +1,16 @@
 # Everything in one file part 2 of 4
 
-This part joins 878 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 883 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- 1-research-click-here-first/prime-richness/collatz-loop-questions.md
+- 1-research-click-here-first/prime-richness/crossing-questions.md
+- 1-research-click-here-first/prime-richness/cycle-questions.md
+- 1-research-click-here-first/prime-richness/equation-list.md
+- 1-research-click-here-first/prime-richness/gap-triangle-findings.md
 - 1-research-click-here-first/prime-richness/grouped-list.md
 - 1-research-click-here-first/prime-richness/growth-questions.md
 - 1-research-click-here-first/prime-richness/half-dial-questions.md
@@ -884,6 +889,644 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: 1-research-click-here-first/prime-richness/collatz-loop-questions.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/collatz-loop-questions.md
+
+# Questions about loops in the Collatz rule and patterns that fail only at huge numbers
+
+> **About this page:** One AI model (Claude) wrote this page on 1 December 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The page continues the twenty earlier question pages in this folder (the last one is [growth-questions.md](growth-questions.md)). The numbers are measurements from the programs collatz_checks.py and counterexample_checks.py in the folder boring-things/research-program-files/prime-richness-scripts/collatz-loop-scripts and the printed results sit beside the programs. The mathematics is standard and the page claims no new result. The facts marked as stated from memory were not computed. No other person has reviewed the page yet.
+
+## What would a loop in the Collatz rule look like besides 4 then 2 then 1?
+
+The Collatz rule halves an even number and turns an odd number n into 3 × n + 1. A loop that starts at n and uses k tripling steps and m halving steps must land back on n so the start has to satisfy n × (2 to the power m − 3 to the power k) = S where S is a whole number built from the positions of the tripling steps. So a loop start is n = S divided by (2 to the power m − 3 to the power k).
+
+- For the known loop 1 then 4 then 2 the counts are k = 1 and m = 2 and S = 1 so n = 1 divided by (4 − 3) = 1.
+- A second loop of positive numbers needs 2 to the power m to sit just above 3 to the power k so the bottom of the fraction stays small enough for n to be a whole number. The program listed the record close pairs: 2 to the power 8 divided by 3 to the power 5 = 1.0535 and 2 to the power 27 divided by 3 to the power 17 = 1.0393 and 2 to the power 46 divided by 3 to the power 29 = 1.0253 and 2 to the power 65 divided by 3 to the power 41 = 1.0115 and the records keep shrinking up to 2 to the power 485 divided by 3 to the power 306 = 1.00102. Each closer pair forces a longer loop with a larger start which is one reason no second loop has turned up.
+- The program followed every start from 1 to 1000000 and every path reached 1. The longest path below one million starts at 837799 and takes 524 steps. As far as the chatbot knows checks by other people have reached about 2 to the power 68 with no loop and no runaway path found.
+
+## Do loops show up in cousins of the Collatz rule?
+
+Loops show up right away in close cousins of the rule which shows what a loop would look like:
+
+- The same rule on negative numbers has three loops among the starts from −1 to −10000: −1 then −2 and −5 then −14 then −7 then −20 then −10 and an 18 step loop that starts at −17 and runs −17 −50 −25 −74 −37 −110 −55 −164 −82 −41 −122 −61 −182 −91 −272 −136 −68 −34. For the −5 loop the counts are k = 2 and m = 3 so the bottom of the fraction is 8 − 9 = −1 and the start is 5 divided by −1 = −5.
+- The rule 3 × n − 1 on positive numbers gives the same three loops with the signs flipped: 1 then 2 and 5 then 14 then 7 then 20 then 10 and the 18 step loop from 17.
+- The rule 5 × n + 1 gives three loops among the starts from 1 to 2000: 1 6 3 16 8 4 2 and 13 66 33 166 83 416 208 104 52 26 and 17 86 43 216 108 54 27 136 68 34. Another 1743 of those 2000 starts passed 10 to the power 15 without looping. Under 5 × n + 1 an odd step multiplies by about 5 and is always followed by a halving and a path meets about one more halving for each odd step so the trio multiplies by about 5 × 1/2 × 1/2 = 5/4 and most paths climb away. Under 3 × n + 1 the same trio multiplies by about 3/4 so paths drift down.
+
+## What are famous patterns that held for a long time and then failed?
+
+The program rechecked these failures:
+
+- n × n + n + 41 is prime for every n from 0 to 39 and fails at n = 40 with 1681 = 41 × 41.
+- 2 to the power (2 to the power k) plus 1 gives the primes 3 and 5 and 17 and 257 and 65537 for k = 0 to 4 and a guess from the 1600s said every number of this kind is prime. The next one at k = 5 is 4294967297 = 641 × 6700417.
+- Among the primes from 3 upward the primes that leave a remainder of 3 when divided by 4 stay ahead of the primes that leave a remainder of 1 until 26861 where the remainder 1 primes first lead 1473 to 1472.
+- The prime pieces of x to the power n minus 1 (the cyclotomic polynomials) use only the coefficients 0 and 1 and −1 for every n up to 104 and the first −2 appears at n = 105.
+- A guess said a fifth power needs at least five fifth powers to add up to the fifth power. The guess fails because 27 to the power 5 + 84 to the power 5 + 110 to the power 5 + 133 to the power 5 = 144 to the power 5 = 61917364224. The same guess for fourth powers fails because 95800 to the power 4 + 217519 to the power 4 + 414560 to the power 4 = 422481 to the power 4.
+- n to the power 17 + 9 and (n + 1) to the power 17 + 9 share no common factor for every n the program tried from 1 to 20000. Published work says the first n with a common factor is the 52 digit number 8424432925592889329288197322308900672459420460792433. The program confirmed the common factor at that n and did not confirm that no smaller n works.
+- 1 + 1141 × y × y is never a perfect square for any y from 1 up to a 26 digit number. The program found the smallest y = 30693385322765657197397208 with the method of continued fractions.
+
+Stated from memory and not computed:
+
+- At least half of the numbers from 2 up to n have an odd count of prime factors (counted with repeats) for every n below 906150257 and the pattern first fails at n = 906150257.
+- The count of primes stays below the standard smooth estimate called the logarithmic integral for every number anyone has checked and still the order flips somewhere below about 10 to the power 316.
+- Give each number a score of 0 when a prime factor repeats and otherwise +1 for an even count of prime factors and −1 for an odd count. A guess said the running total of the scores never grows bigger in size than the square root of n. The guess has been disproved even though no exact failing n is known.
+
+
+---
+
+# FILE: 1-research-click-here-first/prime-richness/crossing-questions.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/crossing-questions.md
+
+# Questions about primes as sums and how much the primes overlap when crossing out numbers
+
+> **About this page:** One AI model (Claude) wrote this page on 28 and 29 November 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The page continues the eighteen earlier question pages in this folder (the last one is [sqrt-level-questions.md](sqrt-level-questions.md)). The numbers are measurements from the program crossing_checks.py in the folder boring-things/research-program-files/prime-richness-scripts/crossing-scripts and the printed results sit beside the program. The mathematics is standard and the page claims no new result. No other person has reviewed the page yet.
+
+## Which primes are the sum of two squares?
+
+A prime is the sum of two squares exactly when the prime is 2 or the prime leaves a remainder of 1 after dividing by 4. So 5 = 1 + 4 and 13 = 4 + 9 and 17 = 1 + 16 and 29 = 4 + 25 and 37 = 1 + 36 and 41 = 16 + 25 work while 3 and 7 and 11 and 19 and 23 and 31 fail.
+
+The failing half ties to digit cycles. The remainder of a square after dividing by 4 follows a cycle of length 2: an even number squared leaves 0 and an odd number squared leaves 1. Two squares added together leave 0 or 1 or 2 and never 3 so a prime that leaves 3 is shut out before any search begins. The working half needs a longer proof that starts from a whole number whose square plus 1 is a multiple of the prime (2 × 2 + 1 = 5 and 5 × 5 + 1 = 26 = 2 × 13) and shrinks that multiple down to the prime itself. Each prime that works has exactly one pair of squares apart from swapping the order.
+
+## How often is the running total of the primes also a prime?
+
+The running totals are 2 and then 2 + 3 = 5 and then 2 + 3 + 5 = 10 and onward. The program counted the prime totals among the first million running totals.
+
+- First 100 totals: 10 are prime.
+- First 1000 totals: 76 are prime.
+- First 10000 totals: 593 are prime.
+- First 100000 totals: 4444 are prime.
+- First 1000000 totals: 36303 are prime which is about 3.6 percent.
+
+The first prime totals come after 1 and 2 and 4 and 6 and 12 and 14 and 60 and 64 primes (2 and 5 and 17 and 41 and 197 and 281 and 7699 and 8893).
+
+After the first step a total that uses an odd count of primes is even because 2 is the one even prime. So only the totals at even steps can be prime. Treating each of those totals as an ordinary odd number of the same size gives a chance of 2 divided by the natural logarithm of the total. That prediction gives 4446 for the first 100000 totals against the true 4444 and 36540 for the first million against the true 36303. The prediction says the prime totals never run out but as far as the chatbot knows nobody has proven that.
+
+## Which primes are the divisor sum of some number?
+
+The divisor sum of a number adds up every whole number that divides it. The divisors of 16 are 1 and 2 and 4 and 8 and 16 which add to 31 and the divisors of 25 are 1 and 5 and 25 which also add to 31.
+
+A divisor sum can be prime only when the starting number is a power of one prime because a starting number built from two different primes has a divisor sum that splits into two factors. The program checked every prime power whose divisor sum stays below one trillion.
+
+- 4730 primes below one trillion are the divisor sum of some number.
+- Just one of them has two starting numbers and that prime is 31.
+- Below 1000 the primes that are divisor sums are 3 and 7 and 13 and 31 and 127 and 307 so most primes such as 5 and 11 and 17 are the divisor sum of nothing.
+
+The divisor sum of 16 is 11111 when counting in twos and the divisor sum of 25 is 111 when counting in fives. So 31 is a string of ones in two counting systems at once which is extremely rare. That 31 is the only odd prime with two starting numbers is a widely expected guess and not a proven fact as far as the chatbot knows.
+
+## Which numbers are the divisor sum of the most starting numbers?
+
+Numbers that are not prime can collect many starting numbers. The program counted every number up to 20 million. Each number in this list has more starting numbers than every smaller number.
+
+- 12 has 2 (6 and 11).
+- 24 has 3.
+- 72 has 5 (30 and 46 and 51 and 55 and 71).
+- 168 has 6.
+- 360 has 9.
+- 720 has 15.
+- 1440 has 21.
+- 10080 has 58.
+- 40320 has 111.
+- 362880 has 382.
+- 3628800 has 1195.
+- 14515200 has 2437.
+
+The record numbers carry many divisors and several are products of the counting numbers (24 = 1 × 2 × 3 × 4 and 40320 is the product of 1 through 8 and 3628800 is the product of 1 through 10). About 83.3 percent of the numbers up to 20 million are the divisor sum of nothing.
+
+## Does the 6 in the formula for the sum of squares relate to 2 and 3 crossing out most numbers?
+
+The sum 1 + 4 + 9 + … + n × n equals n × (n + 1) × (2n + 1) ÷ 6 and the division always comes out whole for the same reason that 2 and 3 cross out two thirds of all numbers.
+
+- One of n and n + 1 is always even because every second number is a multiple of 2.
+- One of n and n + 1 and 2n + 1 is always a multiple of 3 because every third number is a multiple of 3 (when n leaves a remainder of 1 after dividing by 3 the number 2n + 1 is the multiple).
+
+The 6 first appears for a picture reason: six copies of the stepped pyramid with layers of 1 and 4 and 9 blocks fill a box n by n + 1 by 2n + 1.
+
+The running totals of higher powers have their own denominators. Fourth powers divide by 30 = 2 × 3 × 5 and sixth powers by 42 = 2 × 3 × 7 and tenth powers by 66 = 2 × 3 × 11 and twelfth powers by 2730 = 2 × 3 × 5 × 7 × 13. A known theorem gives the rule: a prime shows up when that prime minus 1 divides the even power. The primes 2 and 3 show up in every one because 2 minus 1 = 1 and 3 minus 1 = 2 divide every even number. The same 1/6 also gives the −1/12 for 1 + 2 + 3 + … because −1/12 is −1/2 of 1/6.
+
+## What share of all numbers does each pair of primes cross out alone?
+
+A pair p and q crosses out (p + q − 1) out of every p × q numbers because the multiples of p × q get crossed out by both primes and count once.
+
+- 2 and 3: 66.67 percent.
+- 5 and 7: 31.43 percent.
+- 11 and 13: 16.08 percent.
+- 17 and 19: 10.84 percent.
+- 23 and 29: 7.65 percent.
+- 31 and 37: 5.84 percent.
+- 41 and 43: 4.71 percent.
+- 47 and 53: 3.97 percent.
+- 59 and 61: 3.31 percent.
+- 67 and 71: 2.88 percent.
+
+A count of every number up to one million matched each share to two decimal places. With the pairs working in order the new share and the share left uncrossed run 66.67 new and 33.33 left for 2 and 3 then 10.48 new and 22.86 left for 5 and 7 then 3.68 new and 19.18 left for 11 and 13 and so on down to 0.38 new and 12.78 left after 67 and 71.
+
+## How much of each prime's work was already done by smaller primes?
+
+The share of a prime's multiples already crossed out by smaller primes equals the share of all numbers that the smaller primes crossed out.
+
+- 3: 50.00 percent because every other multiple of 3 is even.
+- 5: 66.67 percent.
+- 7: 73.33 percent.
+- 11: 77.14 percent.
+- 13: 79.22 percent.
+- 23: 82.90 percent.
+- 47: 85.83 percent.
+- 97: 87.84 percent.
+
+The first number a prime crosses out that no smaller prime already got is the prime times itself because every smaller multiple has a smaller factor. Crossing out the multiples of every prime up to 1000 among the numbers up to one million made 2197839 marks on 921501 different numbers so 58.1 percent of the marks landed on numbers already crossed out. The most marked numbers got 7 marks and the first is 510510 = 2 × 3 × 5 × 7 × 11 × 13 × 17.
+
+## Which primes overlap the least when crossing out numbers?
+
+Every pair of different primes overlaps exactly at the rate that chance predicts from their sizes. Being a multiple of 5 and being a multiple of 7 are independent because all 35 combinations of the two remainders show up once in every stretch of 35 numbers. Counts up to one million: 2 and 3 both hit 166666 numbers against 166666.7 predicted and 5 and 7 both hit 28571 against 28571.4 and 89 and 97 both hit 115 against 115.8.
+
+Crossing numbers that share a factor overlap more than chance by exactly the largest shared factor: 4 and 6 overlap twice as much as chance and 9 and 15 overlap three times as much while 4 and 9 overlap at chance. So the primes are already the most efficient crossers possible.
+
+The total number of marks does not depend on the order of the primes and neither does the set of numbers crossed out. Changing the order only changes which prime gets labeled as the one doing repeat work: with 2 first the prime 3 looks half wasted and with 3 first the prime 2 looks one third wasted.
+
+
+---
+
+# FILE: 1-research-click-here-first/prime-richness/cycle-questions.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/cycle-questions.md
+
+# Questions about cycles in the digits of polynomials and why the primes have no cycle
+
+> **About this page:** One AI model (Claude) wrote this page on 27 November 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The author reasoned that a polynomial must have a cycle in its digits and the primes have none so no polynomial can output the primes. The author also described the square of a prime as the signature of that prime. The page continues the sixteen earlier question pages in this folder (the last one is [random-questions.md](random-questions.md)). The counts are measurements from the programs in the folder boring-things/research-program-files/prime-richness-scripts/cycle-scripts. The mathematics is standard and the page claims no new result. No other person has reviewed the page yet.
+
+## Do the other digits of a polynomial cycle the way the last digit does?
+
+Yes for every digit counted from the right end and no for the digits at the front.
+
+Adding 100 to x does not change the last two digits of x. So the value of a polynomial with whole number coefficients at x and at x plus 100 end in the same two digits. The tens digit therefore repeats in a cycle that divides 100 and the hundreds digit in a cycle that divides 1000.
+
+Measured cycle lengths for the last digit then the tens digit then the hundreds digit then the thousands digit:
+
+- x squared: 10 then 50 then 500 then 5000.
+- x cubed: 10 then 100 then 1000 then 10000.
+- x squared minus x plus 1: 5 then 100 then 1000 then 10000.
+- 2 times x squared minus 1: 5 then 50 then 250 then 2500.
+- x to the power 4: 10 then 50 then 250 then 1250.
+- x squared plus x plus 41: 5 then 100 then 1000 then 10000.
+
+A polynomial also skips many endings. Square numbers end in only 22 of the 100 possible pairs of last two digits and fourth powers end in only 12.
+
+The first digit does not cycle because the first digit depends on the size of the number. For the square numbers the first digit stays at 1 for 5 values in a row and later for 13 values and later for 42 values. Each stretch is about three times longer than the one before so no fixed cycle length fits.
+
+## Do the last digits of the primes cycle?
+
+No. The last digits of the first ten primes are 2 3 5 7 1 3 7 9 3 9 and the last digits of the next ten are 1 7 1 3 7 3 9 1 7 1. A known theorem rules out a cycle that starts later: for each of the digits 1 and 3 and 7 and 9 there are runs of consecutive primes that all end in that digit and those runs get as long as anyone asks for. A fixed cycle would cap the length of such runs.
+
+## Does that mean no polynomial outputs the primes?
+
+Yes and the author's reasoning is valid for a polynomial with whole number coefficients that is supposed to give the primes in order. Such a polynomial has last digits that repeat every 10 values and the last digits of the primes in order do not.
+
+A polynomial that outputs only primes without listing every prime needs one more step. Suppose the polynomial gives a prime q at some x. Adding q to x does not change the remainder after dividing by q. So the values at x plus q and x plus 2q are divisible by q. A polynomial that is not constant grows without limit so those values soon exceed q and are not prime. So no polynomial in one variable with whole number coefficients outputs only primes unless the polynomial is constant. This result is old and well known.
+
+Two limits: a known polynomial in 26 variables has positive outputs that are exactly the primes and the argument says nothing about formulas that are not polynomials.
+
+## Can a polynomial rule that picks certain primes find a cycle?
+
+None showed up in the tests. The chatbot took the 1270607 primes below 20 million and picked primes by position. For each picked list the program tried every cycle length and measured how often the last digit matched the last digit one cycle later. A true cycle gives 100% and four digits with no pattern give about 25%.
+
+- Every second prime up to every 60th prime from every starting offset (1830 lists of about 20000 primes): the best match anywhere was 26.56%.
+- The primes in positions n squared: 28.66%. Random lists of the same length reach 29.05% on average because many cycle lengths get tried.
+- The primes in positions n cubed: 36.47% on a list of 103 primes. Random lists that short reach 34.88% on average and 44.44% at most.
+- The primes in positions 1 and 3 and 6 and 10: 28.60% against 28.32% for random lists.
+- The primes in positions n squared plus n plus 41 and 2 times n squared minus 1 and 1000 times n plus 7: 29.50% and 31.72% and 29.05% which all sit inside the range that random lists reach.
+
+For the full list of primes the lack of a cycle is proven. For primes picked by a polynomial rule the chatbot knows of no proof either way. The tests and the common belief that the last digits of primes behave like random digits both point to no cycle.
+
+## Does each new prime break a cycle that could have formed?
+
+Yes and there is an exact version of the idea. Cross out the multiples of 2 and the numbers left repeat every 2. Cross out the multiples of 3 as well and the numbers left repeat every 6. Add 5 and the numbers left repeat every 30 with 8 survivors in each block: 1 and 7 and 11 and 13 and 17 and 19 and 23 and 29. Then 7 crosses out 49 and 77 and 91 which the cycle of 30 had kept. The new cycle is 210 long with 48 survivors. Then 11 breaks that cycle and the new cycle is 2310 long.
+
+So every stage has a cycle and every new prime breaks the cycle and replaces the cycle with a longer one. The cycle lengths 2 then 6 then 30 then 210 then 2310 grow without limit. Each prime is certain to break something because the square of the prime survived every smaller prime.
+
+## Can the breaks be predicted beyond the square of the prime?
+
+Yes. A new prime breaks the old cycle at the new prime times each survivor of the old cycle. For 7 the breaks are 7 times 7 and 7 times 11 and 7 times 13 and 7 times 17 and 7 times 19 and 7 times 23 and 7 times 29 and 7 times 31 which gives 49 and 77 and 91 and 119 and 133 and 161 and 203 and 217.
+
+The spacing of the breaks is the old spacing stretched by the prime. The survivors of the cycle of 30 are spaced 4 then 2 then 4 then 2 then 4 then 6 then 2 then 6 and the breaks made by 7 are spaced 28 then 14 then 28 then 14 then 28 then 42 then 14 then 42.
+
+Every survivor below the square of the next prime is a true prime. After crossing out by 2 and 3 and 5 every survivor below 49 is prime.
+
+The process is predictable one step at a time. No shortcut that skips the steps is known.
+
+## Why is the square of a prime the signature of that prime?
+
+The square is the smallest number where that prime is the only prime inside. Every multiple of 7 below 49 holds a smaller prime that claims the number first: 14 holds 2 and 21 holds 3 and 35 holds 5. The number 49 is seven copies of 7 and no smaller prime divides 49.
+
+- The square of a prime has exactly three divisors. Below 200 the numbers with exactly three divisors are 4 and 9 and 25 and 49 and 121 and 169.
+- 60.793% of the numbers up to one million are not divisible by the square of any prime. That share equals 6 divided by pi squared which ties the squares of the primes to the zeta function at 2.
+- In the family x squared plus x plus a constant the run of primes ends at the square of the constant every time: 1681 for 41 and 289 for 17 and 121 for 11 and 25 for 5 and 9 for 3 and 4 for 2. Putting the constant minus 1 in for x always gives the constant squared.
+
+A limit: the square is not the break for every polynomial. The formula 2 times x squared plus 29 fails first at 1711 which is 29 times 59. What holds for every polynomial is that a prime output plants a later output divisible by that same prime.
+
+## Which numbers does each prime truly cross off?
+
+These are the numbers where the prime is the smallest prime inside so no smaller prime claims the number first.
+
+- 2: 4 and 6 and 8 and 10 and 12 and 14.
+- 3: 9 and 15 and 21 and 27 and 33 and 39.
+- 5: 25 and 35 and 55 and 65 and 85 and 95.
+- 7: 49 and 77 and 91 and 119 and 133 and 161.
+- 11: 121 and 143 and 187 and 209 and 253 and 319.
+- 13: 169 and 221 and 247 and 299 and 377 and 403.
+- 29: 841 and 899 and 1073 and 1189 and 1247.
+- 97: 9409 and 9797 and 9991 and 10379 and 10573.
+- 997: only 994009 below one million.
+
+Share of all numbers up to one million that each prime is the first to cross off: 50.000% for 2 and 16.667% for 3 and 6.667% for 5 and 3.809% for 7 and 2.078% for 11 and 1.598% for 13 and 1.128% for 17 and 0.950% for 19 and 0.743% for 23 and 0.124% for 97. Each share matches the rule that a prime gets one share out of its own size from what the smaller primes left. So 2 and 3 and 5 together cross off 73.3% of all numbers.
+
+Inside each list sits a stricter group: the pure powers where no other prime appears at all such as 4 and 8 and 16 for 2 and 9 and 27 and 81 for 3 and 49 and 343 for 7.
+
+## If the list of primes is capped can a polynomial output every prime on the list?
+
+Yes. For any finite list of numbers a polynomial exists that hits every number in order when the degree may be one less than the length of the list. One million primes need a degree of 999999.
+
+- The polynomial for the first 3 primes is one half of x squared minus one half of x plus 2.
+- The polynomial for the first 5 primes has the coefficients 6 and −103/12 and 47/8 and −17/12 and 1/8.
+
+Each polynomial fails right after the cap. The one for 3 primes continues with 8 then 12 then 17. The one for 5 primes continues with 22 then 48 then 100. The one for 10 primes continues with −426 then −4189 then −21722.
+
+The coefficients must be fractions. A polynomial with whole number coefficients changes by an even amount when x moves by 2 and the primes go from 2 at the first position to 5 at the third position which is a change of 3. So no polynomial with whole number coefficients matches even the first three primes in order.
+
+The capped polynomial is not a pattern in the primes. The polynomial for one million primes needs about one million coefficients that are worked out from the primes themselves so the polynomial stores the list and does not shorten or explain the list.
+
+## How does this connect to food and shelter and deep human connection?
+
+Knowing where a prime first shows itself does not cook a meal or pay rent. The page offers an example of a hidden thing that becomes visible at one exact spot. A person who learns to ask where something first shows itself can ask the same about another person's heart because people also carry things that louder voices cover until one moment when nothing else can speak for them. The page sits in public for free so the hours a reader saves can go toward earning food or keeping a home or sitting with someone long enough to hear that first uncovered word.
+
+## What was not checked
+
+- No other person has rerun the programs.
+- The tests for picked primes cover primes below 20 million and a handful of picking rules. A rule that was not tried could behave differently.
+- The chatbot stated the theorem about long runs of primes with the same last digit and the polynomial in 26 variables from memory of the literature and did not look either one up again.
+
+
+---
+
+# FILE: 1-research-click-here-first/prime-richness/equation-list.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/equation-list.md
+
+# Prime counts for 86 equations compared with the number line
+
+> **About this page:** One AI model (Claude) ran the computations and wrote this page in a single chat on 21 November 2026. No other person has rerun the work yet which means the results are unconfirmed by a human reviewer. Each percentage comes from a computer count and not from a written proof.
+
+## What the page shows
+
+The page lists 86 equations and reports how many primes the outputs of each equation contain compared with plain counting numbers of the same size. The comparison is written as a percentage because a percentage shows the gap at a glance: +564% means the equation produced 564% more primes than the number line and −88% means the equation produced 88% fewer primes and −100% means the equation produced no primes.
+
+## How each equation was tested
+
+For each equation the computer plugged whole numbers into n and dropped any decimal places from the output without rounding which means 1.99 becomes 1.
+
+For most equations the computer tested outputs under 1 trillion. The computer used every input when 300000 or fewer inputs fit under 1 trillion and used 300000 random inputs when more inputs fit because testing a trillion inputs one by one would take days.
+
+For the fast-growing equations such as 2ⁿ − 1 the computer tested every output with 300 digits or fewer because fewer than 40 outputs of an equation such as 2ⁿ − 1 fit under 1 trillion.
+
+The count that chance predicts was found by adding up the chance of being prime for each tested output. The chance for an ordinary number is 1 divided by the natural logarithm of the number which means about 1 in 28 for a number near 1 trillion.
+
+Percentages between −2% and +2% are treated as no difference from the number line because random sampling of 300000 inputs makes the percentage wobble by 1 or 2 points. The plain number line itself measured −1% in the test for that reason.
+
+## Ranking of the 66 equations tested under 1 trillion
+
+The list runs from the most primes to the fewest primes and each percentage compares the equation with the plain number line.
+
+- n² − 79n + 1601: +566%
+- n² + n + 41: +564%
+- 2n² + 29: +491%
+- 210n + 1: +335%
+- n² + n + 17: +318%
+- 30n + 1: +276%
+- 2n² − 1: +267%
+- n³ − n + 1: +259%
+- n² − n − 1: +254%
+- 3n² + 3n + 1: +237%
+- n³ + n² + 1: +208%
+- n³ + n + 1: +202%
+- 6n + 1: +200%
+- 4n² + 1: +176%
+- 10n + 1: +149%
+- n⁴ + 1: +148%
+- n⁴ + n + 1: +146%
+- (n³ + 5) ÷ (n + 1): +123%
+- n² + n + 1: +121%
+- 4n + 3: +102%
+- 2n + 1: +101%
+- n² − 2: +87%
+- n² + 1: +36%
+- n³ + 2: +25%
+- n⁵ + 2: +18%
+- n² + 3: +12%
+- n to the power 2.5: +2%
+- n ÷ ln(n): +2%
+- n × φ (the golden ratio): +1%
+- n × π: +1%
+- n² × π: +1%
+- n² × ln(n): +1%
+- n² ÷ ln(n): 0%
+- n × ln(n): 0%
+- n × ln(n) × ln(n): 0%
+- n × log₂(n): 0%
+- n ÷ 2: 0%
+- n² × φ (the golden ratio): 0%
+- n to the power 1.5: 0%
+- n × e: −1%
+- n × log₁₀(n): −1%
+- n² ÷ (n + 1): −1%
+- n: −1%
+- √n: −2%
+- n × √2: −2%
+- n² × √2: −2%
+- n² ÷ 7: −36%
+- n² ÷ 10: −45%
+- n³ ÷ 7: −48%
+- n³ ÷ 2: −100%
+- (n² + 1) ÷ 3: −100%
+- n² ÷ 5: −100%
+- 2n: −100%
+- 6n + 3: −100%
+- n² − 1: −100%
+- n² + n + 2: −100%
+- n² + 5n + 6: −100%
+- n⁴ + 4: −100%
+- n⁴ + n² + 1: −100%
+- n⁶ + 1: −100%
+- n² ÷ 2: −100%
+- n² ÷ 3: −100%
+- n² ÷ 4: −100%
+- n × (n + 1) ÷ 2: −100%
+- n³ ÷ (n + 1): −100%
+- n⁴ ÷ (n² + 1): −100%
+
+## Ranking of the 20 fast-growing equations
+
+The list runs from the most primes to the fewest primes and each percentage is rough because each fast-growing equation produced fewer than 30 primes.
+
+- n! − 1: +341%
+- 3ⁿ + 2: +296%
+- 10ⁿ + 7: +278%
+- 2ⁿ − 3: +206%
+- n! + 1 (1 × 2 × 3 up to n then add 1): +185%
+- 3ⁿ − 2: +170%
+- 2ⁿ + 3: +86%
+- φⁿ with decimals dropped: +66%
+- 2ⁿ − 1: +46%
+- the nth Fibonacci number: +44%
+- 2ⁿ + n: +20%
+- eⁿ with decimals dropped: +14%
+- 1.5ⁿ with decimals dropped: −1%
+- πⁿ with decimals dropped: −2%
+- nⁿ + 1: −13%
+- 10ⁿ + 1: −26%
+- 2ⁿ + 1: −51%
+- 2ⁿ ÷ n with decimals dropped: −51%
+- n × 2ⁿ + 1: −77%
+- 2ⁿ ÷ 3 with decimals dropped: −89%
+
+## Details for each equation
+
+Each line gives the percentage and the reason where a reason is known and the raw counts so a reader can check each percentage.
+
+### Straight-line equations
+
+- n has about the same rate of primes as the number line at −1% because n is the plain number line itself (11116 primes found where chance predicts 11282).
+- 2n has 100% fewer primes than the number line because every output is even (0 primes found where chance predicts 11282).
+- 2n + 1 has 101% more primes than the number line because every output is odd so the prime 2 never divides an output (22670 primes found where chance predicts 11283).
+- 4n + 3 has 102% more primes than the number line because every output is odd so the prime 2 never divides an output (22799 primes found where chance predicts 11283).
+- 6n + 1 has 200% more primes than the number line because the primes 2 and 3 never divide an output (33894 primes found where chance predicts 11283).
+- 6n + 3 has 100% fewer primes than the number line because every output is a multiple of 3 (0 primes found where chance predicts 11282).
+- 10n + 1 has 149% more primes than the number line because the primes 2 and 5 never divide an output (28119 primes found where chance predicts 11283).
+- 30n + 1 has 276% more primes than the number line because the primes 2 and 3 and 5 never divide an output (42449 primes found where chance predicts 11283).
+- 210n + 1 has 335% more primes than the number line because the primes 2 and 3 and 5 and 7 never divide an output (49050 primes found where chance predicts 11284).
+
+### Squared equations
+
+- n² + 1 has 36% more primes than the number line because 2 divides every second output and 5 divides two of every five outputs (16062 primes found where chance predicts 11795).
+- n² + n + 1 has 121% more primes than the number line because every output is odd (26026 primes found where chance predicts 11790).
+- n² − n − 1 has 254% more primes than the number line because 2 and every prime ending in 3 or 7 never divide an output of the golden ratio equation n² − n − 1 (41751 primes found where chance predicts 11794).
+- n² − 2 has 87% more primes than the number line because about half of the primes (such as 3 and 5 and 11 and 13) never divide an output (22001 primes found where chance predicts 11793).
+- n² + 3 has 12% more primes than the number line because 2 divides every second output and 3 divides every third output while about half of the larger primes never divide an output (13217 primes found where chance predicts 11796).
+- 2n² − 1 has 267% more primes than the number line because every output is odd (43336 primes found where chance predicts 11794).
+- 4n² + 1 has 176% more primes than the number line because every output is odd and 3 never divides an output (32527 primes found where chance predicts 11792).
+- 3n² + 3n + 1 has 237% more primes than the number line because 2 and 3 and 5 never divide an output (39763 primes found where chance predicts 11793). 3n² + 3n + 1 is the gap between two neighboring cubes such as 27 − 8 = 19.
+- n² + n + 17 has 318% more primes than the number line because no prime below 17 ever divides an output (49315 primes found where chance predicts 11793).
+- 2n² + 29 has 491% more primes than the number line because no prime below 29 ever divides an output (69693 primes found where chance predicts 11793).
+- n² + n + 41 has 564% more primes than the number line because no prime below 41 ever divides an output (78263 primes found where chance predicts 11795).
+- n² − 79n + 1601 has 566% more primes than the number line because n² − 79n + 1601 produces the same outputs as n² + n + 41 with the inputs shifted by 40 (78597 primes found where chance predicts 11794).
+- n² − 1 has 100% fewer primes than the number line because the equation splits into (n − 1) × (n + 1) (0 primes found where chance predicts 11793).
+- n² + n + 2 has 100% fewer primes than the number line because every output is even (0 primes found where chance predicts 11796).
+- n² + 5n + 6 has 100% fewer primes than the number line because the equation splits into (n + 2) × (n + 3) (0 primes found where chance predicts 11794).
+
+### Cubes and higher powers
+
+- n³ + 2 has 25% more primes than the number line because 2 divides every second output and 3 divides every third output while many larger primes never divide an output (519 primes found where chance predicts 415).
+- n³ + n + 1 has 202% more primes than the number line because every output is odd (1254 primes found where chance predicts 415).
+- n³ + n² + 1 has 208% more primes than the number line because every output is odd (1280 primes found where chance predicts 415).
+- n³ − n + 1 has 259% more primes than the number line because 2 and 3 never divide an output (1493 primes found where chance predicts 415).
+- n⁴ + 1 has 148% more primes than the number line because the primes 3 and 5 and 7 and 11 and 13 never divide an output (110 primes found where chance predicts 44.3).
+- n⁴ + n + 1 has 146% more primes than the number line because every output is odd (109 primes found where chance predicts 44.3).
+- n⁵ + 2 has 18% more primes than the number line (14 primes found where chance predicts 11.9). Just 250 inputs fit under 1 trillion for n⁵ + 2 which makes the percentage rough.
+- n⁴ + 4 has 100% fewer primes than the number line because the equation secretly splits into (n² + 2n + 2) × (n² − 2n + 2) (0 primes found where chance predicts 44.3).
+- n⁴ + n² + 1 has 100% fewer primes than the number line because the equation secretly splits into (n² + n + 1) × (n² − n + 1) (0 primes found where chance predicts 44.3).
+- n⁶ + 1 has 100% fewer primes than the number line because the equation secretly splits into (n² + 1) × (n⁴ − n² + 1) (0 primes found where chance predicts 5.0). Just 98 inputs fit under 1 trillion for n⁶ + 1 and the splitting guarantees no primes at any size.
+
+### Division with the decimal places dropped
+
+- n ÷ 2 has about the same rate of primes as the number line at 0% because each whole number shows up twice in a row which means the outputs are the plain number line repeated (11248 primes found where chance predicts 11282).
+- n² ÷ 2 has 100% fewer primes than the number line because the output is 2 × (n ÷ 2)² for even n and (n − 1) × (n + 1) ÷ 2 for odd n and both forms have two factors (0 primes found where chance predicts 11794).
+- n² ÷ 3 has 100% fewer primes than the number line because the output is either 3 × (n ÷ 3)² or (n − 1) × (n + 1) ÷ 3 and both forms have two factors (0 primes found where chance predicts 11791).
+- n² ÷ 4 has 100% fewer primes than the number line because the output is a perfect square for even n and two neighboring numbers multiplied for odd n (0 primes found where chance predicts 11798).
+- n² ÷ 5 has 100% fewer primes than the number line because the output takes the form n² ÷ 5 or (n − 1) × (n + 1) ÷ 5 or (n − 2) × (n + 2) ÷ 5 and all three forms have two factors (1 prime found where chance predicts 11795).
+- n² ÷ 7 has 36% fewer primes than the number line because some outputs take forms with two factors such as (n − 1) × (n + 1) ÷ 7 while other outputs take the form (n² − 2) ÷ 7 which does not split (7508 primes found where chance predicts 11796).
+- n² ÷ 10 has 45% fewer primes than the number line because some outputs take forms with two factors such as (n − 1) × (n + 1) ÷ 10 while other outputs take forms such as (n² − 6) ÷ 10 which do not split (6463 primes found where chance predicts 11792).
+- (n² + 1) ÷ 3 has 100% fewer primes than the number line because dropping the decimals leaves either n² ÷ 3 or (n − 1) × (n + 1) ÷ 3 and both forms have two factors (1 prime found where chance predicts 11795).
+- n³ ÷ 2 has 100% fewer primes than the number line because the output is n³ ÷ 2 for even n and (n − 1) × (n² + n + 1) ÷ 2 for odd n and both forms have two factors (1 prime found where chance predicts 524).
+- n³ ÷ 7 has 48% fewer primes than the number line because some outputs take forms with two factors such as (n − 1) × (n² + n + 1) ÷ 7 while other outputs do not split (412 primes found where chance predicts 795).
+- n × (n + 1) ÷ 2 has 100% fewer primes than the number line because the division is exact for every input and the output is two numbers multiplied (0 primes found where chance predicts 11792).
+- n² ÷ (n + 1) has about the same rate of primes as the number line at −1% because dropping the decimals leaves n − 1 for every input which means the outputs are the plain number line (11179 primes found where chance predicts 11284).
+- n³ ÷ (n + 1) has 100% fewer primes than the number line because dropping the decimals leaves n² − n for every input and n² − n is even (0 primes found where chance predicts 11795).
+- (n³ + 5) ÷ (n + 1) has 123% more primes than the number line because dropping the decimals leaves n² − n + 1 for every input above 3 and every output of n² − n + 1 is odd (26332 primes found where chance predicts 11794).
+- n⁴ ÷ (n² + 1) has 100% fewer primes than the number line because dropping the decimals leaves n² − 1 for every input above 1 and n² − 1 splits into (n − 1) × (n + 1) (0 primes found where chance predicts 11795).
+
+### Square roots and special multipliers with the decimal places dropped
+
+- n × √2 has about the same rate of primes as the number line at −2% likely because dropping the decimals scrambles the outputs so each small prime divides the outputs at the ordinary rate (11052 primes found where chance predicts 11283).
+- n × φ (the golden ratio) has about the same rate of primes as the number line at +1% likely because dropping the decimals scrambles the outputs so each small prime divides the outputs at the ordinary rate (11418 primes found where chance predicts 11282).
+- n × π has about the same rate of primes as the number line at +1% likely because dropping the decimals scrambles the outputs so each small prime divides the outputs at the ordinary rate (11388 primes found where chance predicts 11281).
+- n × e has about the same rate of primes as the number line at −1% likely because dropping the decimals scrambles the outputs so each small prime divides the outputs at the ordinary rate (11227 primes found where chance predicts 11284).
+- n² × √2 has about the same rate of primes as the number line at −2% likely because dropping the decimals scrambles the outputs so each small prime divides the outputs at the ordinary rate (11544 primes found where chance predicts 11793).
+- n² × φ (the golden ratio) has about the same rate of primes as the number line at 0% likely because dropping the decimals scrambles the outputs so each small prime divides the outputs at the ordinary rate (11748 primes found where chance predicts 11789).
+- n² × π has about the same rate of primes as the number line at +1% likely because dropping the decimals scrambles the outputs so each small prime divides the outputs at the ordinary rate (11868 primes found where chance predicts 11796).
+- n to the power 1.5 has about the same rate of primes as the number line at 0% likely because dropping the decimals scrambles the outputs so each small prime divides the outputs at the ordinary rate (11467 primes found where chance predicts 11524).
+- n to the power 2.5 has about the same rate of primes as the number line at +2% likely because dropping the decimals scrambles the outputs so each small prime divides the outputs at the ordinary rate (2606 primes found where chance predicts 2545).
+- √n has about the same rate of primes as the number line at −2% because each whole number repeats many times in a row which means the outputs are the plain number line repeated (10871 primes found where chance predicts 11062).
+
+### Logarithms with the decimal places dropped
+
+- n × ln(n) has about the same rate of primes as the number line at 0% likely because dropping the decimals scrambles the outputs so each small prime divides the outputs at the ordinary rate (11339 primes found where chance predicts 11303). The output of n × ln(n) is close to the size of the nth prime number.
+- n × log₂(n) has about the same rate of primes as the number line at 0% likely because dropping the decimals scrambles the outputs so each small prime divides the outputs at the ordinary rate (11280 primes found where chance predicts 11303).
+- n × log₁₀(n) has about the same rate of primes as the number line at −1% likely because dropping the decimals scrambles the outputs so each small prime divides the outputs at the ordinary rate (11237 primes found where chance predicts 11303).
+- n × ln(n) × ln(n) has about the same rate of primes as the number line at 0% likely because dropping the decimals scrambles the outputs so each small prime divides the outputs at the ordinary rate (11349 primes found where chance predicts 11327).
+- n² × ln(n) has about the same rate of primes as the number line at +1% likely because dropping the decimals scrambles the outputs so each small prime divides the outputs at the ordinary rate (11209 primes found where chance predicts 11146).
+- n² ÷ ln(n) has about the same rate of primes as the number line at 0% likely because dropping the decimals scrambles the outputs so each small prime divides the outputs at the ordinary rate (11809 primes found where chance predicts 11753).
+- n ÷ ln(n) has about the same rate of primes as the number line at +2% likely because dropping the decimals scrambles the outputs so each small prime divides the outputs at the ordinary rate (11446 primes found where chance predicts 11266). The output of n ÷ ln(n) is close to the count of primes below n.
+
+### Fast-growing equations (tested on outputs up to 300 digits)
+
+- 2ⁿ − 1 has 46% more primes than the number line (14 primes found where chance predicts 9.6 which makes the percentage rough). A prime output of 2ⁿ − 1 requires n to be prime.
+- 2ⁿ + 1 has 51% fewer primes than the number line because a prime output of 2ⁿ + 1 requires n to be a power of 2 and the last prime found was at n = 16 (5 primes found where chance predicts 10.1 which makes the percentage rough).
+- 2ⁿ + 3 has 86% more primes than the number line (18 primes found where chance predicts 9.7 which makes the percentage rough).
+- 2ⁿ − 3 has 206% more primes than the number line (27 primes found where chance predicts 8.8 which makes the percentage rough).
+- 2ⁿ + n has 20% more primes than the number line (12 primes found where chance predicts 10.0 which makes the percentage rough).
+- 3ⁿ − 2 has 170% more primes than the number line (15 primes found where chance predicts 5.5 which makes the percentage rough).
+- 3ⁿ + 2 has 296% more primes than the number line (24 primes found where chance predicts 6.1 which makes the percentage rough).
+- 10ⁿ + 1 has 26% fewer primes than the number line because a prime output of 10ⁿ + 1 requires n to be a power of 2 (2 primes found where chance predicts 2.7 which makes the percentage rough).
+- 10ⁿ + 7 has 278% more primes than the number line (10 primes found where chance predicts 2.6 which makes the percentage rough).
+- n × 2ⁿ + 1 has 77% fewer primes than the number line (2 primes found where chance predicts 8.8 which makes the percentage rough).
+- n! + 1 (1 × 2 × 3 up to n then add 1) has 185% more primes than the number line because no prime up to n divides the output (10 primes found where chance predicts 3.5 which makes the percentage rough).
+- n! − 1 has 341% more primes than the number line because no prime up to n divides the output (12 primes found where chance predicts 2.7 which makes the percentage rough).
+- nⁿ + 1 has 13% fewer primes than the number line (2 primes found where chance predicts 2.3 which makes the percentage rough).
+- the nth Fibonacci number has 44% more primes than the number line (20 primes found where chance predicts 13.8 which makes the percentage rough). A prime Fibonacci number requires n to be prime or n to equal 4.
+- 1.5ⁿ with decimals dropped has 1% fewer primes than the number line (16 primes found where chance predicts 16.2 which makes the percentage rough).
+- φⁿ with decimals dropped has 66% more primes than the number line (22 primes found where chance predicts 13.3 which makes the percentage rough).
+- eⁿ with decimals dropped has 14% more primes than the number line (7 primes found where chance predicts 6.1 which makes the percentage rough).
+- πⁿ with decimals dropped has 2% fewer primes than the number line (6 primes found where chance predicts 6.2 which makes the percentage rough).
+- 2ⁿ ÷ n with decimals dropped has 51% fewer primes than the number line (5 primes found where chance predicts 10.2 which makes the percentage rough).
+- 2ⁿ ÷ 3 with decimals dropped has 89% fewer primes than the number line because the output is even for odd n and splits into two factors for even n (1 prime found where chance predicts 9.0 which makes the percentage rough).
+
+## Program file
+
+The file equation_table.py in the folder boring-things/research-program-files/prime-richness-scripts reruns every count on this page and needs the free Python packages gmpy2 and mpmath.
+
+
+---
+
+# FILE: 1-research-click-here-first/prime-richness/gap-triangle-findings.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/gap-triangle-findings.md
+
+# The gaps between the gaps of the primes
+
+> **About this page:** One AI model (Claude) wrote this page on 6 December 2026 after the author of this repository asked about taking the gaps between the primes and then the gaps between those gaps and so on like a subtracting version of Pascal's triangle until one number is left (2 3 5 gives 1 2 and then 1). The author then asked how big the gap before the last prime would need to be to break the pattern and asked for the work shown with 2 3 5 7 11 13. The pattern is a known unsolved problem that appears online under the name Gilbreath's conjecture. The counts on this page were made with the programs in the folder boring-things/research-program-files/prime-richness-scripts/gap-triangle-scripts with the printed results beside the programs and the records are taken from the sources linked at the bottom. No other person has reviewed the page.
+
+## The short answer
+
+When the minus signs are dropped every row after the first starts with 1 so the triangle built from the first few primes always ends at 1 no matter how many primes are used. The programs checked every one of the 199999 rows built from the first 200000 primes and every row started with 1. Other people have checked the pattern by computer for primes past 1.5 times 10 to the power 15 and nobody has proven that the pattern holds forever.
+
+## The triangle for the first 8 primes
+
+- 2 3 5 7 11 13 17 19
+- 1 2 2 4 2 4 2
+- 1 0 2 2 2 2
+- 1 2 0 0 0
+- 1 2 0 0
+- 1 2 0
+- 1 2
+- 1
+
+The bottom of the triangle built from the first n primes is always the first number of one of the rows so every triangle ends in 1 as long as every row starts with 1. The programs checked the bottoms for 2 primes up to 40 primes and all 39 bottoms were 1.
+
+## The link to Pascal's triangle
+
+- **Subtracting and adding give the same odd or even result:** 7 − 4 and 7 + 4 are both odd. The odd and even pattern of the whole gap triangle therefore follows Pascal's triangle exactly even though Pascal's triangle adds and the gap triangle subtracts.
+- **The parity pattern can be proven:** 2 is the only even prime so the Pascal parity rule forces the first number of every row to be odd and every other number of every row to be even. The programs confirmed the rule for the first 2000 primes.
+- **Why the odd number stays exactly 1:** the leading 1 sits next to an even number and 1 minus 0 is 1 and 1 minus 2 is 1 (ignoring the sign). The leading number stays 1 as long as the second number of each row is 0 or 2. A 4 or bigger in the second spot would turn the next leading number into 3 or more and no proof shows that a 4 can never land there.
+
+## How the rows calm down
+
+In the first 200000 primes the biggest number after the leading 1 was 148 in the first row of gaps and that number dropped to 62 by row 50 and to 14 by row 100. From row 113 onward every row was a 1 followed by only 0s and 2s. Once a row looks like that every later row keeps the leading 1 because 1 next to 0 or 2 gives 1 and 0s and 2s only make more 0s and 2s.
+
+The number of rows needed to calm down grows slowly: 35 rows for the first 1000 primes and 65 for the first 10000 and 95 for the first 50000 and 113 for the first 200000. Published records give 635 rows for the primes up to 10 to the power 13 and 800 rows for the primes up to 10 to the power 15.
+
+## The version that keeps the minus signs
+
+Keeping the minus signs turns the bottom number into the primes weighted by a row of Pascal's triangle with alternating plus and minus. For the first 4 primes the bottom is 7 − 3 × 5 + 3 × 3 − 2 = −1. The bottoms for 2 primes and up are 1 then 1 then −1 then 3 then −9 then 23 then −53 then 115 then −237 then 457 then −801 and the swings keep widening so the bottom for 80 primes is 24 digits long. The squares behave differently because 1 4 9 16 gives 3 5 7 and then 2 2 and then 0 so the signed triangle of the squares ends in zeros. The primes follow no simple formula like the squares so the signed triangle of the primes never ends in zeros.
+
+## The smallest last gap that breaks the pattern
+
+The test kept the first n − 1 primes real and replaced the last prime with the previous prime plus a gap g. Only even gaps were tried for the main test because every prime after 2 is odd so every real gap after 3 is even.
+
+- **First 3 primes:** 4 because 2 3 7 gives 1 4 and then 3.
+- **First 4 primes:** 6.
+- **First 5 primes:** 6 because 2 3 5 7 13 gives 1 2 2 6 and then 1 0 4 and then 1 4 and then 3.
+- **First 6 primes:** 12 (worked out below).
+- **First 10 primes:** 12.
+- **First 30 primes:** 30.
+- **First 100 primes:** 110 while the real gap there is 18.
+- **First 300 primes:** 304 while the real gap there is 8.
+- **First 1000 primes:** 1052 while the real gap there is 12.
+- **First 3000 primes:** 3028 while the real gap there is 12.
+- **First 10000 primes:** 9970 while the real gap there is 6.
+- **First 30000 primes:** 30332 while the real gap there is 26.
+
+In every case every even gap below the breaking gap kept the bottom at 1 and every even gap at or above the breaking gap broke the pattern so the wall is one clean line. At the wall the bottom becomes 3 because the row above the bottom turns into 1 and 4.
+
+**Why the wall sits at about the number of primes:** a big new gap travels down the right edge of the triangle and the right edge is made almost entirely of 0s and 2s. Each row takes the difference between the traveling number and a 0 or a 2 so the big gap gets worn down by about 1 per row on average like sandpaper. A triangle built from n primes has about n rows so a gap smaller than about n gets worn down to 0 or 2 before the bottom (and 1 next to 0 or 2 gives 1) while a gap bigger than about n survives the trip and breaks the 1.
+
+**Odd gaps always break:** an odd gap makes the new last number even and the Pascal parity rule then forces the bottom to be even so the bottom can never be 1. The example 2 3 5 7 8 gives 1 2 2 1 and then 1 0 1 and then 1 1 and then 0. Odd gaps only happen between 2 and 3 in the real primes so this way of breaking never happens past the very start.
+
+## Worked example: what the 13 in 2 3 5 7 11 13 would need to be
+
+The 13 would need to be 23 or bigger (a gap of 12 after 11 in place of the real gap of 2).
+
+Every number in the triangle except the right edge is built only from 2 3 5 7 11 so those numbers stay fixed when the 13 changes. The right edge of the triangle for 2 3 5 7 11 reads 11 then 4 then 2 then 2 then 1 going down. A new last number 11 + g travels past that edge one row at a time:
+
+- the row of gaps holds g
+- the next row holds g minus 4 (ignoring the sign)
+- the next row holds that result minus 2 (ignoring the sign)
+- the next row holds that result minus 2 (ignoring the sign)
+- the bottom is 1 minus that result (ignoring the sign)
+
+Trying each even gap:
+
+- **Gap 2 (last number 13):** 2 then 2 then 0 then 2 and 1 minus 2 gives 1.
+- **Gap 4 (last number 15):** 4 then 0 then 2 then 0 and 1 minus 0 gives 1.
+- **Gap 6 (last number 17):** 6 then 2 then 0 then 2 and 1 minus 2 gives 1.
+- **Gap 8 (last number 19):** 8 then 4 then 2 then 0 and 1 minus 0 gives 1.
+- **Gap 10 (last number 21):** 10 then 6 then 4 then 2 and 1 minus 2 gives 1.
+- **Gap 12 (last number 23):** 12 then 8 then 6 then 4 and 1 minus 4 gives 3 so the pattern breaks.
+
+The full triangle with 23:
+
+- 2 3 5 7 11 23
+- 1 2 2 4 12
+- 1 0 2 8
+- 1 2 6
+- 1 4
+- 3
+
+Once the gap is 12 or more the edge numbers 4 then 2 then 2 take exactly 8 off so the number that reaches the bottom step is the gap minus 8. Gap 12 leaves 4 and 1 next to 4 gives 3 while any bigger gap leaves 6 or 8 or more and gives 5 or 7 or more. Any gap of 10 or less gets worn down to 0 or 2. Every odd number from 13 to 21 therefore keeps the bottom at 1 and 23 is the smallest odd number that breaks the pattern. Replacing 13 with the even number 12 also breaks the pattern (1 2 2 4 1 then 1 0 2 3 then 1 2 1 then 1 1 then 0) but even numbers above 2 are never prime.
+
+## Worked example: what the 47 in the primes up to 47 would need to be
+
+The author then asked the same question for the 15 primes from 2 up to 47. The 47 would need to be 55 or bigger (a gap of 12 after 43 in place of the real gap of 4).
+
+The right edge of the triangle for the primes up to 43 reads 43 then 2 then 2 then 0 then 2 then 0 then 0 then 0 then 2 then 0 then 0 then 0 then 0 then 1 going down. The edge holds only four 2s so a big gap loses exactly 8 on the trip (the 0s take nothing off) and the number that reaches the bottom step is the gap minus 8. That is why the wall is again 12 even though this triangle has more rows than the triangle for 2 3 5 7 11 13: the wall depends on how many 2s sit on the right edge and not only on the number of rows.
+
+- **Gap 4 (the real last number 47):** the traveling number goes 4 then 2 then 0 then 0 then 2 then 2 then 2 then 2 then 0 then 0 then 0 then 0 then 0 and 1 minus 0 gives 1.
+- **Gap 10 (last number 53):** the traveling number goes 10 then 8 then 6 then 6 then 4 then 4 then 4 then 4 then 2 then 2 then 2 then 2 then 2 and 1 minus 2 gives 1.
+- **Gap 12 (last number 55):** the traveling number goes 12 then 10 then 8 then 8 then 6 then 6 then 6 then 6 then 4 then 4 then 4 then 4 then 4 and 1 minus 4 gives 3 so the pattern breaks.
+
+Every odd number from 45 to 53 keeps the bottom at 1 and every even gap from 12 up to 400 breaks the pattern so 55 is the smallest odd number that breaks it. 55 is not prime (5 × 11) so the smallest prime that would break the pattern in that spot is 59.
+
+## What the breaking-gap test shows and what the test leaves open
+
+The test changes only the last prime. To break the pattern that way a prime would need a gap close to the number of primes before it while the biggest known prime gaps are around a thousand and the number of primes before them is in the quadrillions. The size of that margin gives a strong feel for why the leading 1 never breaks. The test is not a proof because a proof would have to rule out the 0s and 2s ever thinning out somewhere deep inside the full infinite triangle.
+
+## Sources
+
+- [Verification records for the pattern](https://www.lactamme.polytechnique.fr/descripteurs/GilbreathConjecture.01.Ang.html)
+- [The pattern described as an open problem](https://en.wikipedia.org/wiki/Gilbreath%27s_conjecture)
+- [A July 2026 paper that studies the pattern with a random model of the primes](https://arxiv.org/abs/2607.08712)
 
 
 ---

@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and seventh batch on making the no first:
+
+- **Build the no before you ask:** put a light on it and step back about a foot so that nobody's got to walk around you.
+- **The red pin's the most important one on the map:** because if they can't trust the red then nobody'd ever give you a green.
+- **Every rule's got to have a why and a what if you don't:** or it's only something that you like.
+- **It always comes at 7:40:** she'll say the first thing to find out what happens and if you can stand it for four seconds then she'll say the second one.
+- **Whatever a kid got in trouble for was generally the best thing about him:** so ask her what they used to yell at her for.
+
 ## The hundred and sixth batch on hearing it to the end:
 
 - **It's not a game if somebody's crying:** then it's just being mean with rules and he's seven and he'd like to know which part's wrong.

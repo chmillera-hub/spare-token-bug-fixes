@@ -2,6 +2,11 @@
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [How to run a supper where somebody says the real thing](how-to-run-a-supper-where-somebody-says-the-real-thing.md): You need a pot and six chairs and one question. Here's what goes wrong at 7:40 and what to do about it.
+- [The City Department of Knocking](the-city-department-of-knocking.md): It's in the basement next to Parking. There are nine of them and they've got one truck. Here's their log for the week of the cold snap.
+- [The rules of a house with eleven people in it](the-rules-of-a-house-with-eleven-people-in-it.md): Every rule's got what it's for and what happens if you don't. If it's got no reason then they took it down.
+- [Ten questions with a trapdoor in them](ten-questions-with-a-trapdoor-in-them.md): They look like small talk. You step on them and you fall in somebody's kitchen in 1974.
+- [Can I have a hug and it's fine if it's no](can-i-have-a-hug-and-its-fine-if-its-no.md): He hasn't been touched since the barber. He practiced it in the car. He'd like to know how you ask so that nobody owes you anything.
 - [My report on money by Marcus age seven](my-report-on-money-by-marcus-age-seven.md): He got a check plus. He also got a note home. He'd like to know who said that the paper wins.
 - [Reviews of the bench on Ninth Street](reviews-of-the-bench-on-ninth-street.md): 4.1 stars out of 212 reviews. Somebody took a star off for pigeons. Somebody else says that it saved his life.
 - [Annual performance review of a mother](annual-performance-review-of-a-mother.md): Employee has not taken a lunch since 2017. Employee was asked to describe her five-year plan and fell asleep.
