@@ -12,7 +12,7 @@ She'd been a cook in a school. It was thirty-four years in the same kitchen with
 
 I'd typed that one. I'd told her so in March and she said "well I hope that you spelled it right."
 
-By the end of April she couldn't sit up in the chair. They'd brought the table around to 20 and they ran the end of it in through the door like they'd done for Warren and she'd have it across her lap. She liked that. She'd have on her cap. She'd have about three spoonfuls and she'd tell Bobby what he'd done to it. "That's thyme" she'd say. "You've got a heavy hand with the thyme." And he'd write it down.
+By the end of April she couldn't sit up in the chair. They'd brought the table around to 20 and they ran the one end of it in through the door like they'd done for Warren and she'd have it across her lap. The other end went down along the walk as far as 17 so he'd got his too. She liked that. She'd have on her cap. She'd have about three spoonfuls and she'd tell Bobby what he'd done to it. "That's thyme" she'd say. "You've got a heavy hand with the thyme." And he'd write it down.
 
 She'd begun giving things away. She did it a little bit each night after the names. She'd have Ike get it out of a box and she'd hold it for a while. She gave Sherri a rolling pin. She gave Marisol a cast iron skillet that'd been her grandmother's and she told her that if she ever put soap on it then she'd be back. Teo got a paring knife. "You've got to curl your fingers under" she told him and he said "I know." Tyree got a clock. It didn't run. "It's never run" said Ruthanne. "I just like the look on its face."
 

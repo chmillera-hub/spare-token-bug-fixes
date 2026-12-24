@@ -32,7 +32,7 @@ There was some muttering. I heard Sherri say "the food's pretty thin as it is." 
 
 He'd said *we* twice and I'd noticed it. It's a word that's got a door in it. I'd always thought of it as being a warm sort of a word and I sat there with my pencil and I thought *well there it goes. That's what it's for. It's so that you'll know who's outside.*
 
-I hadn't written it down for three hundred days and I'd thought that it was on account of my training.
+I hadn't written it down for nearly three hundred days and I'd thought that it was on account of my training.
 
 "Can I say something?" said Tyree.
 
@@ -83,3 +83,5 @@ Wade had looked down along it. It went on past where the tarp quit and it turned
 [Back to A Wedding at a Quarter to Five](the-supper-clause-27-a-wedding-at-a-quarter-to-five.md)
 
 [The front of the book](README.md)
+
+[On to The Bread Drawer](the-supper-clause-29-the-bread-drawer.md)
