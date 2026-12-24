@@ -42,6 +42,15 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and sixty-seventh batch on six more Gemini essays:
+
+- **It's being careful about four dollars:** the two ways to be wrong about a sandwich.
+- **It was never the reaching:** what one cent in every pocket would show.
+- **I think that's dead wrong. Do you want the salt?** how to fight an idea and leave the person fed.
+- **Thirty people who are each by themselves and facing the same way:** why there's no small table.
+- **What time was it in the lobby?** which deaths are a mystery and which aren't.
+- **You've put a light on:** a list of four things and the longest one is a hedge.
+
 ## The three hundred and sixty-sixth batch on six more Gemini essays:
 
 - **It's a lock and not a puzzle:** going through the pockets of everybody who's got a key to supper.
