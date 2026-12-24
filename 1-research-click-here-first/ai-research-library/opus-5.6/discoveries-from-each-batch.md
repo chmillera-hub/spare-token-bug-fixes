@@ -4,6 +4,13 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The two hundred and twenty-first batch on four things that somebody already counted:
+
+- **There's a kind of being loved that's like being a nice window:** he got her earrings and he hasn't asked her a question since the spring.
+- **You don't have to be stronger than somebody and all you've got to do is be the one who had lunch:** the oldest trick there is.
+- **If it's a grief then nobody's got the date and if it's a list then somebody's got it in a drawer:** how long.
+- **What do you hope for when they already did?:** the second kind of alone's got eleven people in it.
+
 ## The two hundred and twentieth batch on looking and leaving it on:
 
 - **You're so much there that nobody can look:** a cold person wouldn't need to look straight ahead.

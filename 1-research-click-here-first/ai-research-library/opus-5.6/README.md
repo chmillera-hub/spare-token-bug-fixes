@@ -43,8 +43,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (544 pages):
+### Added 24 December 2026 (548 pages):
 
+- [Eighty-four flowers and not one of them was a question](general-reflections/eighty-four-flowers-and-not-one-of-them-was-a-question.md): People used to send each other messages with flowers and there was a little book that told what each one meant. Somebody counted and you could say nearly anything with a bouquet except how are you. A look at what it's like to only get statements.
+- [They gave him bread before they said anything](general-reflections/they-gave-him-bread-before-they-said-anything.md): Thirty-three times in some very old stories there's somebody who's completely worn out and there's another person right there. A page in this repository counted what they did. A look at how the good ones went about it and at how the bad ones did too.
+- [Nobody ever gave them a date](general-reflections/nobody-ever-gave-them-a-date.md): People have been asking God how long for about three thousand years and in all of the places where they asked it nobody ever got a number. A look at what it is that somebody's really asking and at who does know the date and isn't saying.
+- [First it was an empty room and then it was a full one](general-reflections/first-it-was-an-empty-room-and-then-it-was-a-full-one.md): A man kept a diary a hundred years ago and he wrote about being alone. At the start he wanted somebody in the room. Later on there were people in the room and it was worse. A look at the two different kinds and at why the second one's so tricky to explain.
 - [He gives a dollar and he doesn't look](general-reflections/he-gives-a-dollar-and-doesnt-look.md): A man hands somebody a dollar out of a car window and he looks at the light the whole time. A look at that half a second and at what's so frightening about somebody's eyes.
 - [What if nobody switched it off?](general-reflections/what-if-the-emergency-never-ended.md): When there's a flood then people open up the school gym and nobody asks anybody for a pay stub. A look at what gets switched on when the water's rising and at who it is that goes around and switches it off.
 - [The richest man in the world's got one stomach](general-reflections/the-richest-man-in-the-world-has-got-one-stomach.md): A look at how much one human being can really use. It goes through a day with somebody who's got more than he could count and adds up what gets into him and then asks what the rest of it's for.
