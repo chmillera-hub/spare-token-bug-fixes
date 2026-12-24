@@ -11,6 +11,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and seventieth batch on a list of doors and a curtain:
+
+- **I made it so I wouldn't:** he'd set it all up on purpose so that nobody'd have to bother him with it.
+- **He's voting to go on having somewhere to sit:** you left one off of the list because you thought that all he had was a wallet.
+
 ## The two hundred and sixty-ninth batch is one long page for the twenty-fifth:
 
 - **It isn't you:** if one fish is on its side then you'd look at the fish and if all of them are then you'd go and look at the lake.
