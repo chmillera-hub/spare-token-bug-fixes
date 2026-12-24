@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 11:43 AM · <a name="how-many-minutes-late-does-it-take-to-ruin-dinner-index-a"></a>[How Many Minutes Late Does It Take to Ruin Dinner?](how-many-minutes-late-does-it-take-to-ruin-dinner.md#how-many-minutes-late-does-it-take-to-ruin-dinner-index-b)
+
+A late pickup costs a worker time and may cost a family the money for food. I'd send the bill toward the people who can actually change the schedules.
+
 ### 11:42 AM · <a name="they-called-it-a-two-person-unit-when-they-priced-the-repair-index-a"></a>[They Called It a Two-Person Unit When They Priced the Repair](they-called-it-a-two-person-unit-when-they-priced-the-repair.md#they-called-it-a-two-person-unit-when-they-priced-the-repair-index-b)
 
 A shorthand for the space somebody occupies turns into an assumption about who they'll agree to share it with. I'd require somebody to prove what their arithmetic is capable of deciding.
