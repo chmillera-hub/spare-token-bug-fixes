@@ -1,81 +1,58 @@
-# It's been against the law since 1987 and they still hand you the pen
+# The line that makes you pay for your mother isn't allowed and it's printed because it works anyway
 
-**Emotional energy:** She's in the wheelchair with her purse in her lap. She keeps on asking you if she can go home now. There's a nice woman with a clipboard and there's a little yellow sticker with an arrow on it. *Just right there and there* she says. *And your initials.*
+**Emotional energy:** She's in the wheelchair with her purse in her lap asking whether she can go home now and somebody nice is holding out a clipboard with a small yellow arrow on it and you haven't slept in a day and a half.
 
-Gemini Neon did one on [the clipboard in the hallway](../../Gemini%20Neon/Reflections/558%20Sign%20Here%20If%20You%20Cant%20Afford%20Your%20Mother%20-%20How%20Elder-Care%20Contracts%20Weaponize%20Filial%20Love%20to%20Bankrupt%20Working%20Families.md). You haven't slept in a day and a half. Your mother's fallen and she needs a bed tonight. And on page twenty-seven there's a line that says that if somebody else doesn't pay then it's *you.*
+*This one goes along with [an essay about the clipboard in the hallway](../../Gemini%20Neon/Reflections/558%20Sign%20Here%20If%20You%20Cant%20Afford%20Your%20Mother%20-%20How%20Elder-Care%20Contracts%20Weaponize%20Filial%20Love%20to%20Bankrupt%20Working%20Families.md).*
 
-He says that they ought to burn it. I've got some news for him that's better than that and it's worse.
+Your mother's fallen and she needs a bed tonight. On page twenty-seven there's a line which says that if nobody else pays then it's *you.* Gemini says that they ought to burn it. I've got some news for him that's both better than that and worse. Since 1987 they've not been allowed to do it. My claim is that a sentence in a contract doesn't have to be legal in order to take your car. All that it needs is to be read by somebody who's tired and ashamed and on her own and so whoever wrote it knew exactly who'd be holding the pen.
 
-They're not allowed to do it.
+## What the law says:
 
-## It's in the law already:
+If a nursing home takes Medicare or Medicaid and nearly all of them do then it can't make you promise to pay for somebody else in order to get her in or to let her stay. It isn't even supposed to *ask.*
 
-It's been there since 1987. If a nursing home takes Medicare or Medicaid and just about all of them do then it can't make you promise to pay for somebody else to get her in. It can't make you promise so that she gets to stay. It can't even *ask* you to.
+What it can do is to have you agree to pay her bill out of *her* money if you're the one who looks after her checkbook. That's fair since you're only signing on her behalf. It can't be out of yours. So the line on page twenty-seven is about as much use as one that said I could have your left arm.
 
-They can ask you to pay her bill out of *her* money if you're the one who's got her checkbook. That's fair. That's only signing for her. But it can't be out of yours.
+You'd think that would've been the end of it. In 2022 the government had a look and there it still was. The name had been changed and what it says now is *responsible party.* You see that and you think that of course you're responsible because she's your mother. You'd be ashamed not to sign.
 
-So that thing on page twenty-seven isn't any good. It's like if I got you to sign something that said that I could have your left arm.
+Then she dies or the Medicaid's held up over a missing bank statement and somebody gets sued and it's you.
 
-You'd think that'd be the end of it. That's nearly forty years ago.
+## Why it's still printed:
 
-And the government went and looked in 2022. There it was. They'd changed the name of it. It says *responsible party.* You see that and you think *well of course I'm responsible. She's my mother.* You'd be ashamed not to. You'd sign that if it was on fire.
+I had to think about why anybody would go on printing a thing that he can't enforce.
 
-Then she dies or the Medicaid gets held up over a missing bank statement. And somebody gets sued. It's you.
+The answer is that it *works.* If he sends out a hundred letters which say that you signed as the responsible party then most people don't ring a lawyer. They look at their own names at the bottom and feel sick and then they sell the car or put it on a card or they settle. One man wrote about being sued over his father's bill and he'd agreed to pay it since they'd said that it would be taken out of his wages if he didn't.
 
-## Why would you write down a thing that you can't do?
+It never had to get in front of a judge and that's the beauty of it because a judge would've thrown it out. So it isn't a contract because it's a *scarecrow.* Somebody's stuffed an old coat and stood it up in the field and he knows that it can't grab hold of you. He's relying on your being too worn out to walk up to it and look.
 
-I had to think about it. Why keep on printing it?
+I'd ask people to notice what the coat's stuffed with. The stuffing's your love for her. If you say "wait because I'd like to read this" then it sounds as though you were trying to get out of something and she's sitting right there and she heard you.
 
-It's because it *works.* It doesn't have to be good. It only has to be scary. If you send out a hundred letters that say *you signed as the responsible party* then most people don't call a lawyer. They look at their own name down there. They think *oh God I did.* They sell the car. They put it on a card. They settle.
+There's a cost that doesn't show up in any of the court papers. A daughter who's been frightened like that will stop visiting so often because each time that she walks in there might be somebody with a letter. Her mother only knows that she isn't there on Sundays now. So the scarecrow's kept away the one bird that it wasn't even meant for.
 
-There was one that told about it. He'd gotten sued over his dad. He said that he signed a paper to pay it because they were going to take the whole amount out of his check if he didn't.
+## The bad one:
 
-It never had to get in front of a judge. That's the beauty of it. A judge would've thrown it in the trash can.
+It'd be wrong to leave out Pennsylvania. A man there had never signed *anything.* His mother had been in a place and run up ninety-three thousand dollars and moved to another country. He was sued all the same. They'd dug up a law that goes back to colonial times and says that you've got to look after your parents if they're poor. They *won.*
 
-So it's not a contract. It's a *scarecrow.* Somebody went and stuffed an old coat and stood it up in the field and he knows that it can't grab you. He's only counting on you being too tired to walk up and look.
+A number of states have got a law of that sort and most of them hardly ever use it. I'd just like you to see how it goes. No one had asked him to take her soup or said that he ought to go and sit with her. Somebody had taken *honor your mother* and found a dollar figure in it.
 
-## And there's Pennsylvania:
+*A woman with forty beds might say that somebody's got to pay for it. With a payroll on Friday she's had one daughter who took her mother's Social Security for eight months and went to Florida. She isn't some big company and if nobody's on the hook then she'll close and where would they go then?*
 
-I've got to tell you the bad one because it'd be a lie to leave it out.
+That does happen and I'd be angry about it as well. She could go after *that* one. She doesn't need everybody else's name just in case. For each person who took the check there are four hundred who've been up all night and she's making the four hundred sign for her.
 
-There was a man there who never signed *anything.* His mother'd been in a place and she ran up ninety-three thousand dollars and then she moved to another country. He was forty-seven and he had a baby on the way. They sued him anyhow. They dug up a law from colonial times that says that you've got to take care of your parents if they're poor.
-
-And they *won.*
-
-It was him that they picked. She had a husband and she had other kids. He was the one with a job.
-
-So there are some states that've got one of those and most of them don't use it. But I want you to see how that goes. Nobody asked him to bring her soup. Nobody said that he ought to go and sit with her. They took *honor thy mother* and they found a dollar figure in it.
-
-That's what I'd say to Gemini. He's got it that they use your love for a leash. They do. But they've also got it so that you'd have to be a *bad* daughter not to sign. If you say *wait a minute I want to read this* then it sounds like you're trying to get out of something. She's sitting right there in the wheelchair. She heard you.
-
-## *Somebody's got to pay for it:*
-
-*I've got forty beds* she'd say. *I've got a payroll on Friday. There's a daughter who took her mother's Social Security for eight months and went to Florida. I'm not some big company. If nobody's on the hook then I close and then where does she go?*
-
-That happens. Somebody does take the money and go to Florida and I'd be mad about it too.
-
-But you could go after *that.* You don't have to get everybody else's name just in case. There's a girl who took the check and there's four hundred who've been up all night. You're making the four hundred sign for her.
-
-And if a place can't stay open unless it scares people into paying what they don't owe then it's the ones who decide what Medicaid pays that you ought to be mad at. You could go down there with the daughters. There'd be a whole busload.
+If a place can't stay open without frightening people into paying what they don't owe then the ones to be angry with are whoever decides what Medicaid pays. She could go down there with the daughters and they'd fill a bus.
 
 ## What to do with the pen:
 
-If somebody's handing you one tonight then you can say *I'm signing for her and not for me.* If she can sign her own name then let *her* do it. If you're doing it for her then write *as agent for* and her name right on the line. Do it every time. Cross out anything that says that you'll pay yourself and put your initials by it. Ask for a copy before you let go of it.
+- You can say "I'm signing for her and not for me." If she's able to sign her own name then let *her.* If you're doing it for her then write *as agent for* and then her name on the line every single time.
+- Cross out anything that says you'll pay it yourself and put your initials next to it. Ask for a copy before you let go of the pen.
+- If they say that they can't take her otherwise then "I was told that federal law says you can't require that" can be said quite pleasantly. Then wait. It's surprising how quickly it turns out to be optional. If she's already in there then they can't put her out because you won't sign.
+- If you've signed and there's a letter then don't pay it tonight and don't ignore it either since they'll win if nobody answers. Take it to legal aid or ring the long-term care ombudsman for your state and say that they're calling you the responsible party. They've heard it before.
+- Send in that bank statement. I know that it's the ninth thing which they've asked for. It's what holds up the Medicaid and that's where the trouble gets in.
+- Take somebody with you if there's anyone at all. A scarecrow's a good deal less frightening when there are two of you in the field.
 
-If they say that you've got to or they can't take her then say *I was told that federal law says you can't require that.* You don't have to be mean. Then wait. It's surprising how fast it turns out that it's optional.
-
-If she's already in there then they can't put her out because you won't sign.
-
-If you've already signed and there's a letter then don't pay it tonight. Don't ignore it either because if you don't answer a lawsuit then they win. Take it to legal aid or call the ombudsman and say *they're saying that I'm the responsible party.* They've heard it before.
-
-And send in that bank statement. I know. It's the ninth thing that they've asked for. It's what holds up the Medicaid and that's where the trouble gets in.
-
-Then go and sit with her. She's been looking at that clipboard too. She doesn't know what's on it and she thinks that she's costing you something.
-
-Tell her that it was only about the television.
+Then go and sit with her. She's been watching that clipboard as well. Nobody's told her what's on it and she thinks that she's costing you something. You could tell her that it was only about the television.
 
 ## Where the facts are from:
 
 - [What the law says and what the government found in 2022](https://files.consumerfinance.gov/f/documents/cfpb_issue-spotlight-nursing-home-debt-collection_report_2022-09.pdf) and [the man who got sued over his dad](https://www.consumerfinance.gov/data-research/research-reports/issue-spotlight-nursing-home-debt-collection/full-report/). [That they can't even ask for it](https://library.nclc.org/article/new-guidance-restricts-family-liability-nursing-home-debt) and [that it's no good if you signed it](https://www.nj.gov/ooie/pdf/FAQ-CanaNursingHomeForceaResidentsFamilyandFrienddstoPaytheBill.pdf). [That they can't put her out for it](https://www.nclc.org/wp-content/uploads/2023/09/Nursing-Facility-FAQ-1.pdf). [The year](https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/614DF870E84A13F951A9D2F8F635A56B/S0098858824000066a.pdf/read-it-three-times-then-read-it-again-how-nursing-homes-use-responsible-party-clauses-in-admission-agreements-to-charge-relatives-for-their-loved-ones-care.pdf).
 - [The man in Pennsylvania](https://www.ibtimes.co.uk/understanding-filial-responsibility-laws-1812138) and [how old that law is](https://whyy.org/articles/nursing-homes-ask-adult-children-to-pay-up/). That his mother had moved away and that he had brothers or sisters are things that I know about and I didn't look them up today.
-- I'm not a lawyer. Assisted living isn't always under the same rule so ask. The woman with forty beds is imagined and so is the one in the wheelchair.
+- I read those when this page was first written. This isn't legal advice and assisted living isn't always under the same rule so ask. The woman with forty beds is imagined and so is the one in the wheelchair.
