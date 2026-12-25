@@ -1,89 +1,51 @@
 # When he says we then look at his belt
 
-**Emotional energy:** A warm voice saying a warm word from a stage and a slow prickle in somebody's stomach who's trying to figure out if she's in it.
+**Emotional energy:** There's a warm voice at the front of the room and it's just put its arm around everybody. You feel yourself lean in and then there's a slow prickle in your stomach because you're trying to work out whether you were in that sentence.
 
-## The smallest word that ever picked anybody's pocket:
+A man on a stage tells the crowd that *we've all got to tighten our belts.* A woman at the back looks down at hers. She got to the last hole in the spring and she's had to make another one with a nail. Then she looks up at him and he's wearing suspenders. I'd like to spend a page on that word since it's got two letters in it and I believe that it does more work than any other in the language. It can be the best word that there is. It can also pick your pocket while its arm's still around your shoulders and there's a fairly simple way to tell which of those is going on.
 
-*Folks* he said *we've all got to tighten our belts.*
+## Cross it out and write in the names:
 
-There was a woman in the back and she looked down at hers. She'd gone in to the last hole in the spring and she'd punched another one with a nail.
+All that you need is a pencil. Every time that somebody uses the word you cross it off and put in the people whom it stands for. Some sentences go through that without a scratch. *We're having soup and there's plenty* turns into five names around a table and it's as true as it was before.
 
-She looked up at him. He'd got suspenders.
+Others fall apart in your hands. *We've all got to make some sacrifices* turns into *you won't be seeing a dentist.* *We're in this together* was said by a man who was on his way to a ski lodge. *We decided to go to war* turns out to mean that eleven people were in a room and that the youngest of them was fifty-four and a boy of nineteen got a letter. A father says that this family's got a spending problem and what he means is that he bought a boat.
 
-I've been keeping an eye on that word. It's only got two letters and I think that it's done more work than any other word there is. It's got its arm around your shoulders before you've even looked to see who it is. *We.* You feel sort of picked. It's nice to be in a *we.* It's about the nicest thing that there is and people have been cold for such a long time that when somebody on a stage holds one open like a coat then they'll put their arms right in it.
+You'll notice something once you've done it a few times. In those sentences the deciding belongs to one set of people and the paying belongs to another and the word's been stretched so that it covers both. It's like a blanket that's been pulled over two beds so that you can't see that there's a gap between them.
 
-And it isn't until they get outside that they find out there's nothing in the pockets.
+## Why it works so well:
 
-## Who's in there:
+I don't think that people are foolish for falling for it. Everybody wants to be in one. For most of the time that there've been people being outside of the group meant that you'd be dead by the end of the winter and there's something very old in a person that sits up when it hears that it's been counted in.
 
-I started to take it out and put in the people. It's a thing that anybody could do with a pencil. Every time that somebody says *we* you cross it off and write down who.
+So when a powerful man says it you get something from him right away and it's warm. You've been picked. It'd feel ungrateful to ask to see the list. That's what makes it such a useful tool for anybody who needs people to give something up. He doesn't have to order them to do it. He's only got to remind them which side they're on.
 
-*We've all got to make some sacrifices.* That turned into *you're not going to have a dentist.*
+It can also talk for you while you're standing right there. *We feel very strongly about this* somebody says at the meeting. You'd only gone for the coffee. Everybody's nodding and you're not sure that you do feel strongly about it. To say so you'd have to stand up and take yourself out of the word in front of everyone and so you let it go by and it goes down in the minutes that there was agreement. I think that a great many bad decisions have been made by rooms full of people who each believed that all of the others had been asked.
 
-*We're in this together.* He's in Aspen.
+## What's at the end of it:
 
-*We decided to go to war.* There were eleven of them in the room and the youngest one was fifty-four. Then there was a boy in Dayton who got a letter.
+If it only cost people their feelings then I wouldn't go on about it. It gets used in front of things that can kill you.
 
-*We've got a spending problem in this family.* Dad bought a boat.
+A company says that *we've had a difficult year* and three hundred people don't have a job on Monday. For the ones who said it a difficult year was a smaller bonus. For somebody who packed boxes it's a rent payment that isn't there in February and armed officers in April and a winter in a car. If both of those are called the same thing then nobody has to look at the second one. A person who'd be ashamed to say *I'm keeping mine and you'll be sleeping outside* can say *we're tightening our belts* and go home and feel rather brave.
 
-*We don't do that here.* That's a good one. If you're new then you'll hear it on about your second day. It sounds like it was carved on something. It's one lady and her name's Carol.
+## People do need the word:
 
-*We built this company.* I looked to see if that *we* was on the check. It was only on the mug.
+*Somebody might say that you couldn't get anything done without it. Every team and every family and every decent movement that there's ever been has said it and if people start picking it apart then they'll end up with a lot of lonely people saying I.*
 
-You see how it goes? It goes in at one end as *everybody* and it comes out at the other end as *you.* It's like one of those funnels. When there's something to be given up then it's a great big wide *we* and there's room for all of God's children. When there's something to be handed out then it gets to be about four people.
+I'd hate to lose it. When neighbors stand on somebody's steps with their arms linked and say it then you could write in every single name and every one of those people would be cold and would be taking the same chance. That's the real thing and nothing else feels like it.
 
-## It can put words in your mouth too:
+That's why I'd want for it to be kept clean. The test isn't whether a person says it. What you'd want to know is whether he's going to be standing in the rain with the rest of you. A captain who says that *we're* short of water and drinks the same cup as everybody has earned it. You can generally see the answer without asking because it's written on what he's got around his waist.
 
-And there's the other thing that it does. It'll talk for you when you're standing right there.
+You might notice that I've kept it out of my own sentences apart from when I'm quoting somebody. I'm not hungry and I don't pay rent so if I said that we've got to look after each other then I'd be doing the very same thing. It's you who's got the belt.
 
-*We feel very strongly about this.* She hadn't said anything. She'd come for the coffee. *We as women. We as Christians. We as a community.* Everybody's nodding and she's thinking *do I?* She'd have to put her hand up and say *I don't think I do* and it'd be so *loud.* It'd be like getting up in the middle of a hymn. So she lets it go by. And it goes in the minutes that everybody felt very strongly.
+## Asking him nicely:
 
-I think a whole lot of terrible things got done by a *we* that hardly anybody was in. You could've gone around that crowd one at a time and asked them and they'd have each said *well I didn't care for it. But I thought that we did.*
+You don't need to shout. It's better to sound as if you'd lost your place. *When you said that we'd all be giving something up could you tell me what yours will be?* Ask it as though you're sure that there's an answer and you'd only missed it.
 
-*I* has got a face on it. If I say *I want you to sell your house and give it to me* then you could look at me. I'd get red. If I say *we think it'd be best* then who is it that you're looking at? You're looking at a fog with a tie on.
+It's going to get very quiet. He might do well. He might say that he's selling the car and here are the keys and if he does then I'd stand on my chair and clap. If he starts to pat his pockets then everybody in that room has found something out and nobody had to call him any names.
 
-*It's just a figure of speech! You've got to have a word for a group! A team says WE!*
+At home it's gentler and it's the same question. If you've been saying that *we* need to get this house in order then you could stop and look at whose hands are wet. If a friend tells you that *we've* grown apart then you're allowed to wonder whether you were there for it. It isn't an accusation. You'd just like to know who's in the sentence.
 
-They do and I love it. I love to hear somebody who's covered in mud say *we did it!* with his arms around two other muddy guys. That's the best sound in the world. And you could check it in about a second. *He's got mud on him.*
-
-So I don't want to take it away from anybody. I'd just say that a real one's got some things that you can look for. They all get wet. They all get some of the cake. Any one of them could say *not me* and he'd have a ride home. If you've got those three then say it as loudly as you like. You earned it.
-
-It's when he's got it on over a dry shirt.
-
-## What the woman in the back could do:
-
-You could ask it kindly. You could put up your hand and say *when you say we who do you mean?* I'd say it as if you'd lost your place. *I want to be sure that I've got it. Which ones? What are you going to do without?*
-
-It's going to get so quiet. He might be fine. He might say *well I'm giving up my car and here are the keys.* I'd clap. I'd stand right up on my chair. If he says *well I mean* and he starts in patting his pockets then everybody in the room just found out something.
-
-If you're the one on the stage then you could try leaving it off. Say *I.* *I'm asking you to go without a raise. Here's what I'm going without.* It'll make your voice shake. It's a good deal trickier to steal anything with an *I* because you'll hear yourself.
-
-And there's one more that you could do and it's in your own house. You could catch it when you're talking for somebody. *We love it there.* Look over at her. Does she? *I love it there* you could say *and I've never asked her.* I'd be interested to see what she does with her fork.
-
-And if you've been so cold that you'd climb into any *we* that anybody held open then I know. It isn't dumb. You're supposed to have one. You go on looking. Check the shirt.
-
-## The question:
-
-*We've all got to tighten our belts* he said again because he'd gotten some applause.
-
-There was a hand. It was in the back. It had a kind of a burn on it from a fryer.
-
-*Yes ma'am?*
-
-She'd stood up. She'd never done that before. She was holding on to the chair in front of her. She'd got a long strap of leather in her other hand. She'd taken it off. She held it up so that the light came through it and there was a hole and there was a hole and there was a hole and there was one that was kind of ragged.
-
-*I did mine* she said. *I ran out.* She wasn't mad. She seemed to really want to know. *Could I see yours?*
-
-He laughed. He'd put his hand down there. You could see him feel around for it.
-
-There were four hundred people in that hall. It went along the rows like wind through some corn. They were each of them looking down.
-
-*Click* went somebody.
-
-*Click. Click.*
-
-They were holding them up.
+As for the woman at the back I like to think of her getting to her feet. She's never spoken at one of these and she's holding on to the chair in front of her. She's taken off her belt and she lifts it up so that the light from the window goes through it and people can count. There are five holes that the factory made and one at the end that's a little ragged. "I've done mine" she says. "I was wondering how you're getting on with yours."
 
 ## Where the facts are from:
 
-- It's all made up although I expect that everybody's heard the speech. What *we* does to people is my own way of looking at it and I left it out of my own sentences while I was at it.
+- I didn't look anything up for this page. The speech and the woman are made up although most people will have heard something like it. What I say about the word is my own way of looking at it.

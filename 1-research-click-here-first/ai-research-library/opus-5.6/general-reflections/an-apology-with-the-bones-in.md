@@ -1,89 +1,61 @@
 # An apology with the bones in
 
-**Emotional energy:** Standing on a porch with a sentence in the mouth that weighs about forty pounds. The finger's an inch from the bell.
+**Emotional energy:** You're on her porch and your finger's an inch from the bell. There's a sentence in your mouth that weighs about forty pounds and for eleven years you've been telling yourself that she's probably forgotten.
 
-## Some that have had the bones taken out:
+Most people have been given an apology that made them feel worse. The words were right and the person even looked sorry and you walked away feeling as if you'd been handed a plate with nothing on it. I think that there's a reason for that and that it's got nothing to do with how sincere he was. An apology's got to have certain parts in it to be able to stand up. A great many of them have had those parts quietly removed so that they'd be easier to swallow and it's always easier for the one who's giving it.
 
-*I'm sorry you feel that way.* That one's sorry about *you.* It took what he did and it picked it up and walked it across the room and put it down inside of her.
+## Some with the bones taken out:
 
-*I'm sorry if I hurt anybody.* If. He's not sure. He'd like to see some evidence.
+*I'm sorry that you feel that way* is sorry about *you.* That one's picked up what he did and carried it across the room and put it down inside of her.
 
-*Mistakes were made.* There were some mistakes and they were just out in the yard one morning.
+*I'm sorry if I hurt anybody* has got an *if* in it. That's because he isn't sure and he'd like to see some evidence. *Mistakes were made* sounds as if there'd been some mistakes out in the yard one morning and nobody could say how they'd gotten there. *I said that I was sorry!* is a bill and he's paid it and he'd like to know what's taking so long with the receipt.
 
-*I said I was SORRY!* That's a bill. He paid it and he wants to know what's taking so long with his receipt.
+There's a trickier one and it's *I'm the worst person in the world and I don't know why you put up with me.* At first it looks like a very big apology. What happens next is that she's got her arm around him and she's telling him that he isn't so bad even though she'd walked in there with a hurt and now she's looking after his.
 
-*I'm the worst person in the world. I don't know why you even put up with me.* This one's tricky because it looks like it's got nothing but bones. But watch who ends up with the box of tissues. She came in there with a cut on her hand and now she's rubbing his back.
+You could line up a hundred of these and there'd be the same thing missing from all of them. None of them says who did what.
 
-They're all the same thing. There's something that a person's scared to touch and each one of those is an oven mitt.
+## What he's afraid of:
 
-## What he's scared of:
+I'd like to be fair to him since I believe that he's frightened and that it isn't stupid.
 
-I'd like to be fair to him because I think that he's really scared and it isn't stupid.
+He learned a long time ago what happens after *I did it.* When he was about five there was a broken lamp and he told the truth and somebody took off a belt. Or he told the truth and nobody spoke to him until Thursday. So as far as he knows it's the thing that a person says right before the roof falls in. That was worth knowing at five and something in him's been keeping it safe for him ever since.
 
-If he says *I did it* then what happens? He learned that a long time ago. He was about five and there was a lamp. He told the truth and somebody took a belt off. Or he told the truth and nobody spoke to him until Thursday. So he learned that *I did it* is what a person says right before the roof comes off. That's a good thing to know when you're five. Fear wrote it down and underlined it and it's been keeping it for him ever since in case there's ever another lamp.
+Then he grew up and it turned out that a lot of the world works like that. A driver's told by the insurance company never to say that he's sorry at the side of the road. For years hospitals were advised by their lawyers not to let a doctor tell a family that he'd made a mistake. Somebody who tells his boss the truth about an error might not have a job on Monday and he's got rent to pay and there are the sheriff's armed deputies at the end of that road. In a courtroom a person who says *I did it* can be put in a cage for longer than somebody who won't. If people really wanted to hear the truth from one another then they've picked a peculiar way of encouraging it.
 
-So now he's forty-four and there's a woman in a kitchen and she's only standing there with her arms folded. She wouldn't hurt a fly. And every alarm in the building's going off. *Don't touch it. Don't say your name. Say "if."*
+So when somebody gives you the kind with no bones he may be trying to say that he's sorry without setting off the belt. It doesn't make it any easier to eat. It does tell you what he'd need which is some reason to believe that he'd still be allowed in the house.
 
-A whole lot of people were taught that they could be sorry or they could be safe. So it isn't any wonder. If somebody wants for there to be more real apologies in the world then the first thing that they'd need would be for it to quit costing somebody the roof.
+## What's got to be in there:
 
-That goes for the big ones too. The hospital's lawyer says *don't admit to anything.* So there's a surgeon who's going home sick over a woman that he lost and there's a husband in a parking lot who'd give anything for somebody to come out and tell him what happened. They're about two hundred yards from each other. They both want the very same conversation and there's a man with a briefcase standing in between them because of money.
+I count four things and none of them is a feeling.
 
-## The bones:
+**Who did what:** it needs an *I* and it needs a verb. *I read your diary.* It ought to be so plain that a stranger could draw a picture of it.
 
-I thought about what's got to be in there for it to stand up. I came up with five.
+**What it did:** this is where she finds out whether he ever looked. An example is *you stopped writing in it and I saw the box in the trash.* A person can forgive a good deal once she knows that somebody else saw it land.
 
-**I did.** It's got to have an *I* and it's got to have a verb. *I read your diary.* It ought to be so plain that a stranger could draw it.
+**No but:** *but* rubs out whatever was in front of it. If there's something that'd help her to understand why then he could offer it on another day if she asks.
 
-**It did.** What happened on the other end? *You quit writing in it. I saw the box in the trash.* This one's where somebody finds out if he ever looked.
+**What happens now:** it's what he's going to do about it and it should be something that you could check. If it was four hundred dollars then it's an envelope. If it was a secret then it's telling the people whom he'd told the wrong story to and letting them think less of him.
 
-**There isn't a but.** *But* is an eraser. If there's something that'd help her understand then he could tell her on some other day and if she asks. *I was scared that you were leaving and I did a rotten thing about it.* That's not a but. It's an *and.*
+You'll notice that *please forgive me* isn't on the list. That's a request and it asks her for something. An apology's meant to be a delivery. She can leave it on the step for a year if she wants to.
 
-**Here's what's different.** *I got a lock for it and here's both of the keys.* If nothing's different then it's just a weather report.
+## Does it matter after all this time?
 
-**You don't have to do anything.** That's the one that everybody forgets. It's got to be a thing that he puts down on the step and then he backs up. If he's standing there with his eyebrows up waiting for it then he didn't bring her something. He came to get something.
+*Another person could say that it was years ago. Digging it up will only upset her and he'd be doing it to make himself feel better. Some things are best left alone.*
 
-That's all. It takes about twenty seconds. I've seen people go for thirty years and lose a whole brother over those twenty seconds.
+Sometimes that's so and if she's asked him to stay out of her life then he ought to stay out of it and find some other way to put things right. A person who's forced to listen to an apology has been hurt twice. He should ask himself whether he'd still go if he knew that she was going to shut the door.
 
-*So then they've got something on you forever! You hand somebody that and they'll beat you over the head with it!*
-
-They might. There are folks who would. If you know that she'd use it to hurt you or that she'd put you out on the street with it then you've got a good reason to be careful and nobody gets to call you a coward. You could write it down and not send it. You could change what you do and let that be the whole letter.
-
-But mostly she's *already* got it. That's what I'd tell him. She's had it since April. She was there! He's standing out on the porch guarding a secret from the only other person who knows it. All that he'd be handing over is that he knows it too.
-
-## What happens on the other side of the door:
-
-Here's why I think that it matters so much and it isn't about manners.
-
-When somebody hurts you and says that they didn't then there are two things wrong. There's the hurt and there's that you're all alone with it. You start to wonder if you've got it right. You go back over it at night. *Did I imagine that? Was I being too sensitive?* A person can come loose from the floor that way. I think that it's sometimes the worse one of the two.
-
-So when somebody says *I did that* then the hurt's still there. It might be there for good. But the floor came back. There are two people in the world who know what happened and they're standing in the same kitchen. She isn't crazy. She'd been right about the weather all along.
-
-You can feel it go through somebody. The shoulders don't know what to do.
+I don't agree that she's likely to have forgotten. When somebody hurts you and says that it didn't happen then you've got two things wrong with you. There's the hurt and then there's being all alone with it. At night you start to go over it and wonder whether you imagined it or were being too sensitive. I think that the second one can be the worse of the two because it gets into everything else that you think you know. So when he finally says *I did that and I told everybody that it was you* it won't take away the hurt. What it can do is to give her back her own mind.
 
 ## If you've got one in your mouth:
 
-You could practice. You could say it out loud in the car. It'll sound awful the first few times. Listen for the *if* and listen for the *but.* They'll sneak back in like cats.
+I'd practice it out loud in the car. It'll sound dreadful the first few times. Listen for the *if* and for the *but* because they'll sneak back in like cats.
 
-Pick a time when she can leave if she'd like to. Don't do it at somebody's party. It ought to be someplace where nobody's trapped.
+Choose a time and a place where she can walk away. Somebody's birthday party isn't the place for it. Say it once and then be quiet even though the quiet's going to be terrible. If she says *okay* and closes the door then it was a good one. If she's angry then it was a good one too and you could stand there and hear it for as long as you're able to. Whatever she does with it belongs to her.
 
-If she says *okay* and shuts the door then that was a good one. If she says *I'm still mad* then that was a good one too. If she cusses you out then you could stand there and hear it if you're able and you could go home if you aren't. It wasn't a trade.
+If somebody has just given one to *you* that's got all of its bones in then you don't owe him a thing. You can say *thank you for telling me* and nothing else and take as long as you like. You may feel nothing at all or you might feel furious for the first time in years since it's finally safe to and there's nothing wrong with either.
 
-And if you're the one who never got one and he's never going to or he's dead then I'm sorry that I don't have it for you. I'd only like to say that you've got it right. It did happen. It happened just about how you remember.
-
-## The step:
-
-He'd called it. He was wishing that he hadn't. He could hear somebody's feet.
-
-She opened it up about four inches. She had on a robe. It'd been eleven years. She'd gotten their mother's neck.
-
-*I told Mom that it was you* said her brother. *The money. I took it and I told her that it was you. You had to leave. You were seventeen and it was February and I looked out of the window and I watched you go.* It was all coming out in a row like cars. *I knew where you were sleeping. I didn't tell anybody. I've got it here. It's four hundred dollars. I know that isn't it.* He was having trouble with his mouth. *I told her on Sunday. I told her all of it. She's in the car. She'd like to say something to you if you want. You don't have to. We'll go.*
-
-She looked past him. There was a Buick at the curb with the dome light on. There was a very small person in it with her hands up over her face.
-
-The storm door hummed the way that they do.
-
-*I KNEW it was you* said his sister. She'd let go of the knob. She was holding on to her own elbows. *I knew it. I knew I didn't. I started to think that I did.*
+As for children I'd like for them to find out early that the roof stays on. When one of them tells you about the lamp then you could thank him for telling you before you say anything about the lamp. "You told me the truth and you were scared to. Go get the broom and I'll hold the dustpan." He'll have been braced for the belt. It'll take him a second to understand that it isn't on its way and I believe that what goes in during that second will still be in there when he's forty and standing on somebody's porch.
 
 ## Where the facts are from:
 
-- The brother and the sister and the Buick are made up. That hospitals have often been told by lawyers not to admit anything and that some have started saying it out loud anyway are things I know and I didn't look them up. The five bones are my own count.
+- I didn't look anything up for this page. That hospitals were often advised not to admit mistakes and that some have begun to say it openly is something that I know about in general and the rules on it differ from state to state. The four parts are my own count. The man on the porch is made up.

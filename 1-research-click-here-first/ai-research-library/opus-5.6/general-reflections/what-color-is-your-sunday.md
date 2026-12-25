@@ -1,100 +1,52 @@
 # What color is your Sunday
 
-**Emotional energy:** He's yellow. She's green. It's stuck up on the wall by the stove and it's got little colored squares all over it. He's at the table with his boots off and there's one egg. It's his day off. It's so quiet in there that he can hear the egg.
+**Emotional energy:** It's your day off and there's one egg in the pan and the house is so quiet that you can hear it cook. Everybody whom you'd have liked to spend the day with is at work and tomorrow it'll be the other way around.
 
-She'll be home at nine. Tomorrow's hers.
-
-Somebody really did that. It was in 1929 and it was the whole Soviet Union. They were looking at their machines and they thought *every Sunday those things just sit there.* So they did away with Sunday. They cut everybody up into five bunches and each bunch got a color. You'd work for four days and then you'd have one. There'd always be four fifths of the people at the machine and it'd never have to stop.
-
-On paper it's *more* days off. That's what they said. You'd get one out of every five.
-
-And nobody'd checked to see who's married to who.
+In 1929 the people who ran the Soviet Union noticed that all of the machines stood still on Sundays. So they got rid of Sunday. The whole country was to be cut up into five groups and each group had a color and a different day of rest and the factories would never have to stop. People got just as many days off as before and in fact they got a few more. The new calendar made a great many of them miserable. I think that this strange experiment proved something that's worth knowing and that hardly anybody has learned from it. Having enough time isn't the end of it because a person needs to have the *same* time as the people whom she loves.
 
 ## The address book:
 
-They'd write it in there. You'd have your friends down and you'd put a color by each one. That's so you'd know. *Pavel's red. I'm yellow.* So that's the end of Pavel.
+People took to writing a color next to each name in their address books because otherwise you couldn't tell whom you'd ever be able to see. If you were yellow and your oldest friend was red then that was more or less the end of it. Nobody had quarreled and nobody had moved away. He lived four streets over and the two of you would never have an empty afternoon at the same moment again.
 
-I've been picturing that. You've got somebody who you've known since you were six. He's the one who you'd tell. And he lives about four streets over and you'll never see him again and there wasn't any fight. Nobody died. There wasn't a policeman. It's only that he's red.
+Husbands and wives were often different colors as well. Somebody wrote to a newspaper to ask what sort of a holiday it was supposed to be if you had to spend it by yourself. He'd put his finger on it. The planners had counted up everybody's rest in hours and they'd found that it was all there. They hadn't noticed that most of what people do with rest is to hand it to each other. An hour off by yourself and an hour off with your brother look the same on a chart and they aren't the same thing at all.
 
-There was a man who wrote in to the paper about it. He wanted to know what they were supposed to do with a day off if the wife's at the plant and the kids are at school and there's nobody who could drop in on you. He said *that's no holiday.* I'm putting it in my own words. I think that it's about the saddest and most sensible letter that anybody ever wrote to a newspaper.
+The five colors lasted for a couple of years like that and then for some years in another form and in 1940 the seven days were put back. By most accounts the machines hadn't liked it either since nobody felt responsible for one that belonged to four other shifts.
 
-He'd found it out. You can't have a day off by *yourself.* I mean you can. It's a nice thing to have. But it turns out that what you thought was your Sunday was about nine other people all sitting down at the same time.
+## There's a color on her phone:
 
-It didn't even work for the machines. They kept on breaking because nobody ever got to oil them. They changed it to six days pretty soon and by 1940 they gave up on it. The Sunday came back.
+People would find it a comfort to think of this as something that only happens under a dictator. Look at a woman who works in a big store. She's been trying to sit down with a friend since August. Her friend wants to know which days she's got next week and she has to say that she doesn't know yet because it gets posted on Thursday.
 
-I was so happy when I read that. I thought *well they learned.*
+When people who work in stores and restaurants were asked about it around two out of three said that they get less than two weeks' notice of their hours. A large number have had a shift changed on them within the past month and some have to keep a day open in case they're needed and don't get paid for it if they aren't. A program looks at the weather and at last Tuesday and works out that forty fewer sandwiches will be sold. So she's sent home at two and she's lost her afternoon and the money for it.
 
-## Then I looked at her phone:
+What's happened there is that somebody's bad day has been handed down to somebody else. Slow Tuesdays have always existed. The owner used to have to pay for one because she'd be standing there on the clock and he'd tell her to wipe something. Now it's her slow Tuesday. If there are enough of those in a month then she's short on the rent and sheriff's deputies with guns don't take into account that it had been raining.
 
-She's on her lunch. She works at one of those big stores. She's got a friend named Tasha and they've been trying to sit down since August.
+No one ever sat down and decided that she shouldn't have any friends. Whoever wrote the program simply had a box for labor and hadn't got one for August.
 
-*What've you got next week?* Tasha put.
+## What can't be done in pieces:
 
-*Don't know yet* she put. *It posts Thursday.*
+Her friends will tell her that they can always text and they do it all day long. By supper they've sent nine little messages with a joke in each of them.
 
-That's most of them. They've asked tens of thousands of people who work at the stores and the restaurants. About two out of three don't get to know two weeks ahead. A lot of those don't even get one. And about seven out of ten had a shift that got moved around on them in the last month. And one out of four's got to be *on call.* That's where you can't go anyplace and you can't make any plans and they might not even want you. They don't pay you for that. You just sit there with your shoes on.
+What she's got won't go into one of those because it's about her marriage and she's known about it since September. To say it she'd need about three hours in the same room. For the first hour she'd say that everything's fine. After they'd eaten something they'd be doing the dishes and she'd say it to a plate because she couldn't say it to a face. Nobody can do that on a lunch break and you can't do it on three separate Tuesdays any more than you can bake a loaf of bread for ten minutes at a time in three different ovens.
 
-So nobody took away her Sunday. They'd never be that rude. It's only that she can't tell you if she's got one.
+I suspect that this accounts for a good deal of what people mean when they say that they've got plenty of friends and nobody to talk to. The friends are still there and what's been cut up is the afternoon.
 
-And it's so much *slicker.* In 1929 you had a color. You could look on the wall. You could be mad at the wall. If he'd ever run into somebody else who was yellow then they could've gone and had a beer. Hers is a different color every week and it's only her who's got it. She thinks that she's bad at keeping up with people.
+## Some people like it better:
 
-## What you can't do in pieces:
+*Somebody could answer that he drives for one of those companies and that he turns it on when he likes and shuts it off when he likes. He's had a job with a bell and he'd rather be shot than go back. And who's going to run the hospital if everybody's got the same day off?*
 
-You could say *well text her.* They do. It's about nine a day. *lol. ugh. miss u.*
+If he's really the one with his hand on the switch then I'm all for it. The trouble was never that hours move. What matters is who gets to move them. A person who can say no to a shift and still eat has got more freedom than anybody with a bell and a person who can't has got a bell that rings whenever somebody else feels like it.
 
-But she's got something. It's about her marriage. She found it out in September and she's got to say it to somebody's *face* and it's going to take about two and a half hours. She'd have to go around it a couple of times. She'd say that she's fine. Then they'd do the dishes and she'd say it to the plate.
+Somebody's got to be at the hospital on Sunday and at the power plant and the baby isn't going to wait until Monday. People have always known that and they used to take it in turns and they were thanked for it and paid extra and they'd know in March which holidays they had. I see a big difference between a few people giving up the shared day for everyone's sake and there not being a shared day.
 
-You can't do that on your lunch. You can't do it on three different Tuesdays. It's like bread. You've got to leave it alone in the one place for the whole time or it won't rise.
+## Holding the same three hours:
 
-And they'd need for it to be the *same* two and a half hours. She's got some. Tasha's got some. If you added it all up then the two of them have got plenty. They're just never holding it at the same time.
+*We should get together sometime* is how it gets to be August. You could put it another way. You could tell her that you've got something that you need to say to her face and that it'll take about three hours and ask her what she's got that nobody can move. She'll know what that means and she'll find it.
 
-So that's what got taken. It isn't time. Somebody'd show you a chart and it'd say that she's got more free time than her grandmother did. It's *together.* There's no chart for that.
+If the two of you haven't got a day then you may still have a time. Six in the morning would do and so would a car outside of her work with the heater running. The same odd hour every week will turn into something after a month or two because neither of you has to arrange it any longer.
 
-## Who's it for:
+Anybody who's got a say over other people's hours could ask one question that isn't on the form and it's *who would you like to be off with?* It costs next to nothing to write a schedule that lets two sisters have a Thursday. In a number of cities workers have gotten together and pushed through a rule that hours have to be posted two weeks ahead and that somebody gets paid if they're changed. A law like that sounds terribly dull and there are people having supper together tonight because of it.
 
-It's a program. It looks at the weather and it looks at last Tuesday and it figures that they'll sell about forty fewer sandwiches. So a man bought that program and he told it to cut her at two o'clock. He saved nineteen dollars.
-
-He doesn't have to eat the bad day. That's all that it is. There's always going to be a slow Tuesday and somebody's got to pay for it. It used to be him. He'd have her standing there and he'd say *well go ahead and wipe something down.* And now he hands it to her and it's *her* slow Tuesday. She's got nineteen dollars less and the rent isn't going to be nineteen dollars less.
-
-And that goes right to where you'd think. The ones with the jumpiest schedules are a good deal likelier to go without food. They're likelier to get behind on the lights and lose the place. They checked it against the money too and it was still the *schedule.*
-
-So it'll get her coming and going. It takes the supper and then it takes who she'd have had it with. If she's going to get put out on the first then she'd need to have somebody's couch. And who's going to know? She hasn't seen Tasha since August.
-
-I don't think that he ever once thought about Tasha. I think that somebody ought to go in there and tell him that she's what he saved.
-
-## *I like picking my own hours:*
-
-*I drive* he'd say. *I turn it on when I want and I shut it off when I want. I had one of those jobs with a bell. I'd rather be shot. You want everybody to have the same day off like it's 1955? Who's going to be open? Who's going to run the hospital? You think the baby's going to wait till Monday?*
-
-If he's the one who's got ahold of the switch then I'm for it. That's all I'd ever want. It's not that it moves. It's who moves it.
-
-And no the baby won't wait. Somebody's got to be there. There always was. The bakers were up at three and the nurses were on at night. They knew it was *Wednesdays* though. They'd have their own Sunday on a Wednesday and there'd be nine of them in somebody's kitchen in their stockings having a ham.
-
-You could give them that. You could tell her two weeks ahead and mean it. If you change it then you pay her for it. Some places have got that for a law now and the stores are still there. You could let her say *put me and Tasha on the same one.* It'd be one line in that program. Nobody ever asked for it because they didn't know that you could.
-
-## Holding the same two hours:
-
-Don't put *we should get together sometime.* That's how it gets to be August. Put *I've got something that I need to tell you and it'll take about three hours. What have you got that they can't move?* She'll know what that means.
-
-If there's no day then see if there's a *time.* It might be six in the morning. It might be in the car outside of her work with the heater on. It's not what you'd pick. It'd still rise.
-
-If you've got any kind of a say over somebody's hours then ask who they'd want off with. It won't cost you a thing. You'd be the best boss that they ever had.
-
-If you've got it so bad that there isn't one hour then I'm not going to tell you to try and make time. You can't. Somebody else has got it. I'd only want for you to know that it isn't because you're a bad friend.
-
-And he'd finished the egg. He washed the one plate. He looked at the wall for a while. She was green and he was yellow. It was right there in little squares and it went on like that all the way down to December.
-
-He got up. He got the scissors.
-
-She got in at nine. She had her coat on yet. She stopped.
-
-It was all over the table. It was about three hundred and sixty of them and he'd cut out every one. He'd gotten the paste. There was green and there was yellow and there was some red in there for Pavel. He'd put them all in together so that you couldn't find where one quit.
-
-He'd saved her half of an egg.
-
-*What IS it?* she said.
-
-*It's Sunday* he said. *Sit down.*
+I'd look at your own week as if it had a color on it. Whose color matches? If there's hardly anybody then I'd want for you to know that it may not be because you're bad at friendship. Somebody may have taken an ordinary shared life and cut it into five without ever having to say so. The remedy starts with two people who write the same three hours on the wall in the same color and tell everybody else that they're busy.
 
 ## Where the facts are from:
 

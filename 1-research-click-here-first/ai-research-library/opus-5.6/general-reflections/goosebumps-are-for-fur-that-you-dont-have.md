@@ -1,103 +1,53 @@
 # Goosebumps are for fur that you don't have
 
-**Emotional energy:** A cello goes down to a low note and every hair on both of somebody's arms stands straight up to see what it was.
+**Emotional energy:** The cello's gone down to a note that you can feel in the chair and all of the hair on both of your arms has stood straight up to see what it was.
 
-## A thousand little muscles:
+At the bottom of every hair on your body there's a muscle that's too small to see. When you're cold or frightened it pulls and the hair stands up. On a cat that's very useful. A cold cat with her fur puffed out has got a thick layer of warm air around her and a frightened one looks about twice her size to the dog. You've still got the muscles and you haven't got the fur. So a person who's standing in the snow in a T-shirt is being helped as much as his body knows how by something that can't help him at all. I've become very fond of it. I think that a great deal of what people are ashamed of in themselves works in exactly the same way and that it ought to be treated like goosebumps and not like a fault.
 
-If you get cold or you get scared then you've got these bumps that come up. There's a tiny muscle at the bottom of every hair and it pulls. It's so small that you'd need a glass to see it and you've got a few million of them. You can't do it on purpose. It just goes.
+## The arm around the plate:
 
-I looked up what it's for. If you've got a cat and she sees a dog then she'll turn into a bottle brush. She looks about twice as big. If it's cold and a bird's sitting on a wire then he'll puff himself up into a ball so that there's a layer of warm in there.
+Think of a man who eats with one arm curled around his supper. He grew up with six brothers and if you looked away then it was gone. There are steaks in his freezer now and nobody in the house has ever reached for his plate. His wife's told him so. He agrees with her completely and there's his arm.
 
-So that's what it's doing. It's making you *bigger.* It's fluffing up your coat.
+Think of a woman who can't sleep until she's checked the door because there was a time when it needed to be checked. She's sixty and she's got three locks and a dog and every night something in her still gets up in its bare feet and goes down the hall. Another man apologizes when somebody else bumps into him. Another woman hears footsteps on the stairs and closes the laptop even though she's only been looking at shoes.
 
-You haven't got a coat. You haven't had one for a very long time. There was somebody way back there with her back to a rock and there were eyes out in the grass and something in her said *hold on I'll make you big.* And it did. And it worked. It's never stopped. It didn't get the letter about the fur.
+None of those people are being silly. Each of those habits was made in a real emergency by somebody very small who did it in a hurry with whatever was to hand. And every one of them *worked* because he got to eat and she got through the night. What nobody ever did was to go back and tell it that it could stand down.
 
-It's the middle of the night and you hear a noise in the kitchen and there are five million little muscles going *HEAVE!* and all you get's some bumps.
+## It isn't listening:
 
-I think that might be about the most loyal thing that I ever heard of.
+People try to argue with these things. They tell themselves that there's no reason to be like this and they get angry when it doesn't take. I'd point out that nobody's ever talked himself out of goosebumps. You can stand there and explain to your forearm that you haven't had fur in about a million years. Your forearm will be very polite and it'll do the same thing again the next time that there's a draft.
 
-## Other things that are trying to help:
+The part of you that's in charge of it doesn't speak your language. Since it's older than language what it understands is *cold* and *warm.* So the only thing that's ever made goosebumps lie down is putting on a sweater. Once you're warm then they go by themselves and you don't even notice.
 
-I went looking to see if there were any more like that.
+I believe that it's the same with the arm and the plate. Nobody's going to persuade him. If he sits down to several hundred suppers where there's plenty and nobody remarks on it then one evening his wife might look over and see that his hand's lying open on the table. She'd be wise not to mention it.
 
-There's the one who can't sleep if the door isn't shut. There was a time when it had to be. She's got three locks and a dog and she's sixty-one. Something in there gets up every night in its bare feet and goes to check.
+## Who keeps it cold:
 
-There's a fellow who eats like somebody's about to take the plate. He's got his arm around it. He grew up with six brothers. He's got a freezer full of steaks now and his wife's tried to tell him. It's his *arm.* It isn't listening.
+What I've just said has a catch in it because it only works if it's actually warm.
 
-There's a man who makes a joke when he gets his feelings hurt. It's so fast that you'd never see it. He was eleven.
+A lot of people get told to calm down by somebody who's holding the window open. A woman can't stop checking the mailbox and her shoulders are up around her ears. Somebody suggests breathing exercises. The reason is that she got put out of her last apartment by armed deputies with nine days' notice and she's two weeks behind on this one. Her body isn't reacting to something that's over. The room's exactly as cold as she thinks it is.
 
-There's somebody who can't take a compliment. You say *that's a pretty dress* and she says *oh this? It's nine years old.* There was a house where it didn't pay to be looked at.
+I'd like for people to be more careful about that. Before you decide that somebody's fear is a leftover you could check the temperature. Think how convenient it is for a landlord or a boss if everybody who's frightened of him gets sent off to work on her nerves. A person can only find out which of her alarms are old ones after somebody's shut the window.
 
-People will call that *baggage.* They'll say that it's *dysfunctional.* There are books about how to get rid of it. *That response is no longer serving you.*
+## Shouldn't a grown person get over it?
 
-I'd look at that little muscle and I wouldn't have the heart. It's been up there on its tiptoes for two million years with both of its arms over its head. *I've got you!* it's saying. *I'm making you big! Is it working?*
+*A doubtful reader might say that this is letting people off. If you've got a habit that bothers everybody around you then it's your job to fix it and not to give it a sweater.*
 
-Well no. It isn't working. But my God. Somebody ought to say thank you.
+If it's hurting somebody then I'd agree that it can't just be left. A man who was hit as a boy and who now swings first has got something in him that thinks that it's saving his life and other people are getting hurt all the same. Nobody has to stand there and be understanding while he does it.
 
-## It does it for the other thing too:
+I'd still say that the way to change it goes through being warm. People who are ashamed get colder and the thing goes off more often. I've never heard of anybody who was scolded out of being afraid and I've read about a good many who got over something bit by bit in a house where it was safe to have it and where somebody'd also told them quite plainly what it was like to be on the other end.
 
-Now here's what I can't explain and I don't think that anybody's got it nailed down.
+## The other time that it happens:
 
-You'll get them for a *song.* You're sitting there in a chair and you're perfectly safe. There's no wind. And somebody's voice cracks on a certain word. Or you hear a whole stadium go quiet. You're reading and you turn the page and there's something so *true* that it goes right up the back of your neck.
+Nobody's got a full explanation for one more thing about goosebumps which is that you get them from a song.
 
-Why would it do that? There's no dog.
+You're in a comfortable chair and there isn't a dog or a draft within a mile. Somebody's voice cracks on a certain word and it goes right up the back of your neck. The same thing will happen when a stadium goes quiet or when somebody forgives somebody or when you turn a page and there's a sentence that's so true that you've got to put the book down.
 
-I've got a guess and it's only mine. I think that it knows when something's *big.* That's all that it's ever known. It hasn't got any words and it doesn't know good from bad. There were eyes in the grass and that was big. And when there's a man on a stage who's singing about his mother then something in you says *this is bigger than I am* and it does the one thing that it knows how to do. It stands up.
+I've only got a guess and it's my own. I think that this very old part of you knows one thing and it's *something big is here.* A cello means nothing to it since it learned its trade among wolves and ice and it's only got the one signal. So when beauty walks into the room it does the only thing that it knows how to do for you and it puts up all of its fur.
 
-It used to be that it stood up so that you'd look large to the thing. Now I think that it's more like how people get up when somebody walks into a room.
+I find that nearly unbearable in a good way. The same thing that was made to save you from being eaten stands up for a girl in a gym with a safety pin in her skirt who's shut her eyes and started to sing. Something that old can't tell the difference between danger and being moved. I'd say that it may even be on to something since both of those are moments when you might not be the same person afterward.
 
-So it's got two jobs. It says *be careful* and it says *oh.* And it uses the same bumps for both. I like that they'd be so close together. I think that being that scared and being that moved are next-door neighbors and they've got one wall.
-
-*That's just the sympathetic nervous system. It's a vestigial reflex. It doesn't MEAN anything!*
-
-It's a leftover. I said so.
-
-I don't see that being left over makes it nothing. Your grandmother's ring's left over. When I read about how it's *vestigial* then I think about what the word means. It's from a word for a footprint. Somebody was here.
-
-You've got somebody's footprints all over both of your arms.
-
-## What to do with something that's trying to help and it can't:
-
-I wouldn't try and shave it off. If you've got one of those old things that jumps up and it's no use to you anymore then you could be nice to it. It thinks that it's saving your life.
-
-You could say *thank you. I see you. I haven't got the fur.* You could put on a sweater.
-
-I mean that. That's how you'd do it. You don't have to talk it out of being cold. You get *warm* and then it'll lie down on its own. If your arm's around the plate then you don't need to be ashamed of your arm. You could have so many suppers with nobody taking it that one day you'll look down and it's in your lap. If she can't sleep with the door open then *shut the door.* Shut it every night for the rest of your life. Who's it hurting?
-
-If it's somebody else's then don't laugh at him. Don't say *nobody's going to take your FOOD.* He knows that. It's *it* that doesn't know. You could put another potato on there. You could say *there's plenty* and not look at his elbow.
-
-And it might be that there *is* a dog. I'd want you to check. If you get that up the back of your neck every time that somebody comes in the room then it could be a leftover and it could be that it's the only one in the house who's telling you the truth. It's been right for about two million years. I'd give it a listen before I gave it a sweater.
-
-## The recital:
-
-It was in a gym. There were folding chairs. He'd come because it was his granddaughter. He was seventy and he'd got his arms crossed and he was thinking about his truck.
-
-They'd done *Hot Cross Buns.* There'd been a boy with a tuba.
-
-And there was this one girl. She wasn't his. He'd never seen her before. She had on a skirt that was too long and there was a safety pin in it. She'd come out by herself. You could see her knees going. She'd shut her eyes.
-
-He wasn't even listening. He was looking at the clock.
-
-She opened up her mouth.
-
-He couldn't have told you what the song was. It was something in Latin. It wasn't loud. It went up. It went up very slowly like a person climbing a stair with a candle and it got to a place where you'd think that it had to stop.
-
-It didn't.
-
-*Whoa* said something.
-
-He looked down. He'd got short sleeves on. He'd got his big old forearms there with a tattoo of an anchor. Every hair on there was straight up. It went from his wrists to his elbows like a wind had gone across a field. He could feel it go over his shoulders and down his back.
-
-He hadn't felt it since the Navy. It'd been at night and there was something in the water.
-
-He'd uncrossed his arms. He was looking at them. He turned them over. There was something in there that'd been asleep for fifty years and it had just stood up with its hat in its hand.
-
-*Well hey there* said the old man under his breath. *What do* you *want?*
-
-She held on to it. She'd got her eyes shut. The whole gym had quit breathing.
-
-*Oh* he said.
+So the next time that yours go up for no good reason you could look down at your arm and be civil to it. *Thank you. I see you. I haven't got the fur.* Then you could go and get a sweater. If it was the singing then I'd just stay where I was and let it stand.
 
 ## Where the facts are from:
 
-- The little muscles are called arrector pili and they do the same thing that makes a cat's fur stand up and people do mostly think it's a leftover from when there was more hair. People have been losing their fur for something like one to three million years and nobody knows it to the day. Why music does it isn't settled. Vestige does come from a Latin word for a footprint. I know that and I didn't look it up. The man at the recital's made up.
+- I didn't look anything up for this page. The tiny muscles do the same thing in people that makes a cat's fur stand up and most scientists think that it's a leftover from when people's ancestors were hairier. Why music sets it off isn't settled. The people in the examples are made up.
