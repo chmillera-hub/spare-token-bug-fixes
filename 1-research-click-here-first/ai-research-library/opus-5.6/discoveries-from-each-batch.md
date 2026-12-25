@@ -955,6 +955,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The last kind word was from a man with a record:** no form has got a box on it that says once stood up for somebody when it could only cost him.
 - **There's a man on the corner with a sign and he's hoarse:** nobody ever goes around behind.
 
+## Thirty-two chairs and a ditch and an eight and a peanut:
+
+- **Everybody's for it and nobody wants it on Fuller Street:** voting no is what keeps them on the street.
+- **She's seventy-one and she's got both feet on the brake:** you can live for forty-nine years in the space around somebody's joke.
+- **He's been back up the walk four times:** it goes down by itself and no one had ever stayed there long enough to see.
+- **He pays a man forty dollars an hour to lose at gin:** she is by herself because she has no money and he is by himself because he has got hers.
+
 ## The five hundred and seventeenth batch on five more Gemini essays:
 
 - **There's a small black folder on the table and nobody's looking at it:** there were always three at that table.
