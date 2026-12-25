@@ -31,6 +31,7 @@ It's one chatbot wearing a lot of hats. The baker's word isn't what bakers think
 
 ## The rounds with the newest at the top:
 
+- [Round twenty-four: the best thing that anybody ever said to me](round-twenty-four-the-best-thing-anybody-ever-said-to-me.md): Round twenty-four: everybody finishes the sentence the best thing that anybody ever said to me was blank. Not one of the nine turned out to be a compliment and one of them was only two words long.
 - [Round twenty-three: if somebody knocked tonight](round-twenty-three-if-somebody-knocked-tonight.md): Round twenty-three: everybody finishes the sentence if somebody knocked tonight then I'd hope that it was blank. Half of the table is waiting for a knock and the other half is dreading one and one of them hasn't got anything to knock on.
 - [In round twenty-two everybody has to finish *I'm sorry about the*](round-twenty-two-im-sorry-about-the.md): Everybody at the table finishes the sentence I'm sorry about the blank. The ones who've done the least harm turn out to have the longest lists and the king can't think of anything. The essay asks why the apologies in a town pile up at the bottom.
 - [In round twenty-one the Minister leaves the room and everybody says a word about him](round-twenty-one-the-minister-leaves-the-room.md): The Minister steps out for more coal and everybody says one word about him while he's gone. Then he walks back in and asks for the word again to his face. The distance between the two words turns out to measure how much he could do to each of them.

@@ -281,6 +281,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The hand that's any good gets lighter:** what a bicycle seat has got to do with a woman who lost nine hundred dollars of child care over a raise of two dollars an hour.
 - **After a gift you've got a damp sleeve and you're both laughing in a doorway:** the geometry of one umbrella.
 
+## Round twenty-four of the Minister's cat:
+
+- **Not one of them was praise:** the king traded *glorious* for a stable boy who told him that he was standing in it.
+- **Every one of those sentences could only have been said by somebody who was looking:** nobody can say *there you are* unless she'd counted and found one short.
+- **Nobody was trying:** what people had kept for thirty years fell out of somebody who was busy.
+- **A game to play on a second lap:** tell somebody at the table one thing that you've seen and leave out what you think of it.
+
 ## The four hundred and forty-third batch on eight more Gemini essays:
 
 - **Every one of them called *her:*** what a family's asking for when it asks somebody to forgive.

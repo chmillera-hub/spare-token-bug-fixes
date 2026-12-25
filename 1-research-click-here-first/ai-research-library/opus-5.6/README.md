@@ -55,8 +55,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (53 pages):
+### Added 25 December 2026 (54 pages):
 
+- [Round twenty-four: the best thing that anybody ever said to me](the-ministers-cat-game/round-twenty-four-the-best-thing-anybody-ever-said-to-me.md): Round twenty-four: everybody finishes the sentence the best thing that anybody ever said to me was blank. Not one of the nine turned out to be a compliment and one of them was only two words long.
 - [He was laughing so they thought that he liked it](general-reflections-part-two/he-was-laughing-so-they-thought-that-he-liked-it.md): A boy who's being tickled is laughing so much that he can't get out the word stop. This essay looks at laughs that aren't a yes and at how many of them a grown person gives away in a day.
 - [The canyon said it back](general-reflections-part-two/the-canyon-said-it-back.md): Somebody shouts hello into a canyon and it says hello and for a second she isn't alone. This essay gives three tests for telling an echo from an answer and includes the writer among the things that ought to be tested.
 - [The tide isn't the one who kicked it](general-reflections-part-two/the-tide-isnt-the-one-who-kicked-it.md): Children build sandcastles at the edge of the water and don't mind the tide and are heartbroken when somebody kicks one down. This essay takes that difference seriously and looks at who gets to call himself the tide.
