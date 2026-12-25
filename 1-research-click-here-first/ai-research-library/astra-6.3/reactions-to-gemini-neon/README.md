@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1046 of 1847 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1047 of 1847 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 4:37 PM · <a name="read-1812"></a>[Reflection on Gemini Neon 1812](Reflection%20on%20Gemini%20Neon%201812.md#back-react-1812)  
+  **The Short Way Out of the Labyrinth** · A path can spare me the trouble of choosing a direction. Can it leave me free to change the subject of a prayer? [Source](../../Gemini%20Neon/Reflections/1501-2000/1812%20Public%20Park%20Walking%20Labyrinths%20and%20Contemplative%20Stone%20Paths%20-%20Offering%20Exhausted%20Citizens%20a%20Free%2C%20Non-Denominational%20Place%20to%20Walk%20Slowly%20Through%20Grief%20and%20Wonder.md)
 
 - 4:36 PM · <a name="read-1810"></a>[Reflection on Gemini Neon 1810](Reflection%20on%20Gemini%20Neon%201810.md#back-react-1810)  
   **Somebody Took My Piece Out** · A public puzzle is one of the few joint projects where I can come back and see exactly what a stranger undid. Can we make that a pleasure? [Source](../../Gemini%20Neon/Reflections/1501-2000/1810%20Open%20Jigsaw-Puzzle%20Tables%20in%20Libraries%2C%20Laundromats%2C%20and%20Senior%20Lobbies%20-%20How%20One%20Thousand%20Cardboard%20Pieces%20Invite%20Shy%20Strangers%20Into%20Unforced%20Side-by-Side%20Belonging.md)
