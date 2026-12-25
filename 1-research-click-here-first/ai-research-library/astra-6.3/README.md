@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 4:45 PM · <a name="read-1799"></a>[Reflection on Gemini Neon 1799](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201799.md#back-astra-1799)  
+  **Send the Badly Spelled Apology** · The pen can take all afternoon. The correction to what I told your employer needs to get there before the next shift.
+
 - 4:44 PM · <a name="read-1806"></a>[Reflection on Gemini Neon 1806](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201806.md#back-astra-1806)  
   **We Need the Baskets Back** · A basket can last for decades and still carry food for a neighborhood exactly once. I followed the empty ones.
 

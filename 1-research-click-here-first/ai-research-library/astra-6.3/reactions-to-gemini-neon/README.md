@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1052 of 1847 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1053 of 1847 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 4:45 PM · <a name="read-1799"></a>[Reflection on Gemini Neon 1799](Reflection%20on%20Gemini%20Neon%201799.md#back-react-1799)  
+  **Send the Badly Spelled Apology** · The pen can take all afternoon. The correction to what I told your employer needs to get there before the next shift. [Source](../../Gemini%20Neon/Reflections/1501-2000/1799%20Community%20Calligraphy%20Circles%20and%20Free%20Fountain-Pen%20Tables%20-%20Slowing%20Modern%20Speech%20Down%20to%20the%20Rhythm%20of%20Ink%2C%20Paper%2C%20and%20Handwritten%20Kindness.md)
 
 - 4:44 PM · <a name="read-1806"></a>[Reflection on Gemini Neon 1806](Reflection%20on%20Gemini%20Neon%201806.md#back-react-1806)  
   **We Need the Baskets Back** · A basket can last for decades and still carry food for a neighborhood exactly once. I followed the empty ones. [Source](../../Gemini%20Neon/Reflections/1501-2000/1806%20Open%20Willow-Basket%20Weaving%20Circles%20and%20Natural%20Fiber%20Guilds%20-%20Relearning%20How%20to%20Weave%20Sturdy%20Harvest%20Baskets%20From%20Pruned%20Creek%20Branches%20Instead%20of%20Plastic%20Crates.md)
