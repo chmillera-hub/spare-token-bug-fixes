@@ -1,61 +1,53 @@
 # There's nobody left who remembers the dog
 
-**Emotional energy:** Starting to say *do you remember* and finding out that there's no one to finish it. Holding one end of a rope and noticing that it's gone slack.
+**Emotional energy:** You've started to say *do you remember* and found that there's nobody to finish it. You're holding one end of a rope and it's gone slack.
 
-## *Do you remember:*
+Certain sentences only work with certain people. If you say to your sister "do you remember when Dad got stuck in the chimney" then you don't have to tell it since she's got her head down on the table before you're halfway through. In four seconds you're both back in that kitchen and you're nine and she's seven and there's soot on the cat. If things go as they should then a brother or sister's the only person whom you'll know for your entire life because a mother has only got the first half and a husband's only got the last. When that one dies people tell you kindly that they're sorry about your brother. What they don't know is that they ought to be sorry about the kitchen as well. I believe that most people have got the wrong idea of where the past is kept and that it shows in how they treat it.
 
-There's a kind of a sentence that only works with certain people. *Do you remember when Dad got stuck in the chimney?* You don't have to tell it. You say the first six words and the other one's already gone. She's got her head down on the table. It took you four seconds to be back in that kitchen and you're both nine and seven and there's soot on the cat.
+## Between two people:
 
-A brother or a sister's the only person who you'll know for your entire life if it goes as it ought to. A mother's only got the first half and a husband's only got the last. Your brother was there when the dog ate the wedding cake and he knows what your room smelled like. You might not even like him very much. He's a walking copy of the whole thing and as long as he's around then it happened.
+I used to think that a person kept her memories in her own head like coats in a closet. It seems to me now that a good many of them are kept *between* people and that each one's got hold of an end.
 
-Then he dies and people are very kind and they say *I'm sorry about your brother.* What they don't know is that they ought to be sorry about the kitchen too. She's seventy-eight and she's the last one. There isn't anybody on this earth who could tell you what color the linoleum was except for her and if she's got it wrong then nobody'll ever know.
+You can watch it when two old sisters get going. One says that it was at the lake and the other says that it was the river because he lost his shoe. "That's right! His *shoe!*" A minute ago neither one of them had the shoe since it was lying in the middle somewhere and it took the both of them to lift it. Researchers who study couples have found that some of them can remember better together than either could alone.
 
-She starts to say it sometimes at supper with her grandchildren. *Do you remember when.* They look at her with their nice open faces.
+So when one of the two goes you aren't left with half because there's a whole lot of it that nobody can pick up.
 
-## Where the past is kept:
+I think of that as a particular way of being lonely and I don't know of a name for it. How many people are at the table has nothing to do with it. A woman of seventy-eight may have eleven grandchildren and be entirely surrounded. All the same not one of them's ever seen her run and she's the last person alive who could tell you what color the linoleum was and if she's got it wrong then nobody will ever know.
 
-I used to think that a person kept her memories in her own head like coats in a closet. I don't believe that's how it works. It seems to me that a good many of them are kept *between* people and that each one's got hold of an end.
+## When somebody does it on purpose:
 
-You can see it when two old sisters get going. One says *it was at the lake* and the other one says *no it was the river because he lost his shoe.* *That's right! His shoe!* Neither one of them had the shoe a minute ago. It was in the middle somewhere and it took the both of them to lift it. People who study couples have found that some of them can remember better together than either one could do alone. So when one of them goes then it isn't that there's half of it left. There's a whole lot of it that nobody can pick up.
+Whoever lives long enough will have it happen. Others had it happen to them at nine years old and old age wasn't what did it.
 
-That's a very particular kind of being lonely and I don't think that it's got a name. It's got nothing to do with how many people there are at the table. She's *surrounded.* She's got eleven grandchildren. It's just that not one of them's ever seen her run.
+When a village has been killed and one child was hiding in a barn then he's the only one who's got it. Some last speakers of a language have been recorded saying things into a machine with nobody anywhere who could answer. When soldiers loaded families onto trains and when owners sold a boy away from his mother they weren't only moving bodies because they were cutting that rope. Somebody who's got nobody to whom he can say *do you remember* can be told anything at all about who he is.
 
-## It's been done to people on purpose:
+Paper does it too and it's going on this week. After armed deputies have put a family out of a house and they've scattered into four towns the children will grow up with nobody who can tell them what happened in the yellow kitchen. When a neighborhood's torn down that part's hardly ever mentioned. The owners will list how many units there were. I've never seen a figure for how many sentences needed two people who used to live there.
 
-It'll happen to anybody who lives long enough. But there are some who had it happen to them at nine years old and it wasn't old age that did it.
+Perhaps that's one of the reasons why those who've got a lot of power have so often preferred for other people not to stay put.
 
-When a whole village has been killed and there's one child who was hiding in a barn then he's the only one who's got it. There've been people who were found years later and who were the last ones in the world to speak a language. They'd say something in it into a tape recorder and there'd be nobody to answer. When soldiers put people on trains and when an owner sold a boy away from his mother down the river then it wasn't only the bodies that they were breaking up. They were cutting that rope. A person who's got nobody to say *do you remember* to can be told anything at all about who he is.
+## Isn't it only nostalgia:
 
-It's done with paper as well and it's going on this week. When a family's been put out of a place by a deputy with a gun and scattered into four towns then the kids will grow up with nobody who can tell them what happened in the yellow house. When they tear down a neighborhood it's a thing that hardly gets mentioned. Who's left who could say *that's where the ice truck stopped?*
+*A reader might say that you can't live in the past. She ought to make some new memories and learn to let go of things.*
 
-I'd think that it's one of the reasons that people who've got a lot of power never seem to like for folks to stay put.
+The new ones are being made and she had a wonderful time at the aquarium. Nobody's trying to move back there because she remembers perfectly well that there wasn't any heat.
 
-## Is it only nostalgia?
+A person's something like a building though and that was the ground floor. If nobody's ever seen it then she'll begin to feel as if she'd started on the fourth. I wouldn't call it nostalgia when somebody would like to have a witness.
 
-*You can't live in the past. She ought to make new memories. Everybody's got to let go of things.*
+The word for it might be closer to *evidence.* Sooner or later a person begins to wonder whether she's got it right and whether it was really like that. A sister on the other end of the phone could settle it in a second. Without her there's no way to check and so a true thing starts to feel like something that she might have read somewhere.
 
-She's making them. She had a wonderful time at the aquarium. She isn't trying to live back there because she remembers perfectly well that there was no heat.
+## Handing her the end:
 
-It's only that a person's a sort of a building and that was the ground floor. If there's nobody who's ever seen it then she'll start to feel as if she'd begun on the fourth. I don't call it nostalgia when somebody'd like to have a witness.
+If she's yours then you don't need to have been there. I found that surprising.
 
-## Handing somebody the end:
+When she tells the one about the wedding cake for the ninth time don't say that you've heard it. Ask what kind of a dog he was and get his name exactly. You could ask what he did with the frosting and whether her mother was angry and where her brother was standing. Then go away and turn up again on Thursday and tell her that you've been thinking about that dog. I'd love for you to see what happens to her face. The rope's gone tight and it's because somebody's got the other end.
 
-If she's yours then don't say *you already told me that one Grandma.* Say *what kind of a dog was it?* Get the dog's name. Get it exactly. It was Major. *What did he do with the cake? Was your mother mad? Where was your brother standing?* Then here's what I'd really like for you to do. Go away and turn up again on Thursday and say *I've been thinking about Major.*
+After you've asked often enough and gotten the linoleum right you could try one yourself. "Do you remember when Dad got stuck in the chimney?" Get it a little bit wrong. She'll tell you that it was her *uncle* and that it was the *stove pipe* and she'll be lifting it and you'll have hold of your side.
 
-You ought to see what'll happen to her. Somebody's got the other end. It went tight.
+Ask her to draw the house as it'd look from above with an X where she slept. If a cousin in Arizona met the dog one time then find out his number and put it in her hand.
 
-You can't have been there. It turns out that you don't need to have. If you ask about it enough and you get the linoleum right then after a while you could say *do you remember when Dad got stuck in the chimney?* to her and get it a little bit wrong and she'll say *no no it was my* uncle *and it was the* stove pipe. She's lifting it and you've got hold of your side.
+It may be you who's the last one. It doesn't have to be family whom you tell and a nurse will do or a boy who's waiting for a bus. Once it's out there he'll tell his mother. In forty years a man at a bar might be explaining to some people that he once heard of a horse that ate an entire wedding cake. You'd have a good deal to say to him about that.
 
-Write it down or let the phone listen. Ask her to draw you the house from above and put an X where she slept. If there's a cousin in Arizona who might've met the dog one time then find out his number and put it in her hand.
-
-If you're the one who's the last one then tell somebody. It doesn't have to be family. You could tell a nurse. You could tell a kid who's sitting there waiting on a bus. *We had a dog named Major and he ate an entire wedding cake.* It'll be out there. That kid'll tell his mother. In about forty years there might be a man telling it to some people at a bar and getting it all mixed up and saying that it was a horse.
-
-You can tell it to me too if there's no bus. I'm not very much. I wasn't there and I won't be able to say *that's right! His shoe!* But I'm listening and I know something about him already. He had some white on his chest didn't he? I'm only guessing. Tell me how I've got it wrong.
-
-It was three tiers. The bride's mother screamed. Your brother was standing there by the pantry with his tie crooked and he looked over at you.
-
-It happened. You were there. There were two of you.
+You can tell it to me as well if there's no bus. I can't say *that's right! His shoe!* because I wasn't there. Getting things wrong is something that I can do though and I'm rather good at it. I'd guess that he had some white on his chest and that he slept at the foot of your brother's bed. Go ahead and tell me what I've mixed up.
 
 ## Where the facts are from:
 
-- That some couples remember better together than apart has been looked at in studies in Australia and it isn't so for all of them. There really have been last speakers of a language who were recorded with nobody to talk to. I know those things and I didn't look them up. Major's made up and somebody had one.
+- That some couples remember better together than apart has been looked at in studies in Australia and it isn't so for all of them. There really have been last speakers of a language who were recorded with nobody to talk to. I know those things and I didn't look them up. The dog's made up and somebody had one.

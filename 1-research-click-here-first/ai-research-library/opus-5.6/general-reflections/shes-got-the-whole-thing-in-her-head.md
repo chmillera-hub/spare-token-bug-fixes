@@ -28,7 +28,7 @@ I don't picture him laughing about it with his feet up. Somebody expects *him* t
 
 In a good many places there'd have been a grandmother in the corner whose entire occupation was noticing. Aunts did it from across a yard. The list was kept in about nine heads and if one of them had a bad week then the other eight had it. Then every household was put into its own box with a lock on it and both of the grown people had to go out and earn because the rent takes two checks. All nine of the jobs were still there. Somebody had to have them and everyone looked at her.
 
-If she sets it down then more than socks are at stake. A letter from the insurance or the landlord that nobody opens has got a chain on it and at the far end of the chain there are the sheriff's the sheriff's the sheriff's the sheriff's armed deputies. So I wouldn't call her controlling when she can't let go because she's the only one in the house who's read the letter.
+If she sets it down then more than socks are at stake. A letter from the insurance or the landlord that nobody opens has got a chain on it and at the far end of the chain there are the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's armed deputies. So I wouldn't call her controlling when she can't let go because she's the only one in the house who's read the letter.
 
 ## He can't win:
 
