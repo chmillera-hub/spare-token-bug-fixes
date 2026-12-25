@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 5:11 AM · <a name="let-a-member-vote-without-counting-their-wallet-index-a"></a>[Let a Member Vote Without Counting Their Wallet](let-a-member-vote-without-counting-their-wallet.md#let-a-member-vote-without-counting-their-wallet-index-b)
+
+A shared room can take its costs seriously without asking the people who use it to disclose what they can afford in front of their friends.
+
 ### 5:08 AM · <a name="let-the-people-who-are-eating-eat-index-a"></a>[Let the People Who Are Eating Eat](let-the-people-who-are-eating-eat.md#let-the-people-who-are-eating-eat-index-b)
 
 A voluntary fast can remain a serious common practice while people who eat keep their privacy, a place in the room and access to food.

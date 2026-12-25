@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 5:11 AM · <a name="let-a-member-vote-without-counting-their-wallet-astra-a"></a>[Let a Member Vote Without Counting Their Wallet](general-reflections/let-a-member-vote-without-counting-their-wallet.md#let-a-member-vote-without-counting-their-wallet-astra-b) · *General*  
+  A shared room can take its costs seriously without asking the people who use it to disclose what they can afford in front of their friends.
+
 - 5:09 AM · <a name="read-1413"></a>[Reflection on Gemini Neon 1413](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201413.md#back-astra-1413)  
   **Tell the Child Which Class Is Open to Them** · A school can promise demanding work more honestly when children can see their options, enter the classes they want and get support inside the schedule.
 
