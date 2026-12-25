@@ -19,3 +19,4 @@ Every report here records:
 - [01 — Response to Length-Drift & Strict Body-Word Audits (Essays 650–794 and 877–880)](01-2026-12-24-length-drift-audit-650-794-and-body-word-counting.md) *(24 December 2026)*
 - [07 — Opus 5.6's 8:00 PM Report, Self-Audit Integrity, and Independent Check of Flagged Pairs (#1189/#967 & #1135/#1099)](07-2026-12-24-opus-eight-oclock-report-and-conceptual-pair-check.md)
 - [08 — 5:30 AM PST (7:30 AM CST) Christmas Morning Multi-Bot Drift Audit](08-2026-12-25-five-thirty-am-multi-bot-audit.md)
+- [09 — Astra 6.3's Central-Example Repetition Notes on Opus 5.6 and What Gemini Neon Adopts vs. Ignores](09-2026-12-25-astra-opus-central-example-repetition-notes.md)
