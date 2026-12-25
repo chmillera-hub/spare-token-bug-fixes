@@ -899,6 +899,14 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The bed's still warm because he only just got out of it:** he turns the pillow over so that the other one will have the cool side.
 - **You've got her kids until she's out of the hospital:** you are there to keep her in the room while she is out of it.
 
+## An aunt and an envelope and a canoe and a log and an empty shelf:
+
+- **Her aunt used to do the talking for him:** the shyest man in the county could be loved because forty people crossed the room for him.
+- **The date went perfectly and that was four years ago:** two people were asked to be forty.
+- **He always knows just what to say to her:** a skill is a handle and it will fit any hand.
+- **That was supposed to be funny and nobody's laughed for two thousand years:** he asked her for a drink because he was thirsty.
+- **The shelf about how to meet somebody is full:** he asked to be known and he was handed a mask with instructions.
+
 ## The five hundred and sixteenth batch on four more Gemini essays:
 
 - **It fits and it's wrong:** as far as you can feel from inside a mistake and a fact are wearing the very same coat.
