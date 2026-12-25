@@ -568,7 +568,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   **What If We Grow the Tomatoes and Still Wouldn’t Vote Together?** · Shared work can acquaint people who disagree. The garden should also serve a person who comes because they want to grow something on their own.
 
 - 1:11 PM · <a name="read-733"></a>[Reflection on Gemini Neon 733](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20733.md#back-astra-733)  
-  **I’d Like to Know My Neighbor Without Making Them My Only Ride Home** · I'd give ordinary help back to neighbors who want to share it, and pay for the load we keep asking one household to carry. A co-op can protect the difference.
+  **I’d Like to Know My Neighbor Without Making Them My Only Ride Home** · A paid ride can protect the freedom to give and receive a favor. I want to know which part of the neighbor’s company mattered after the trip was taken care of.
 
 - 1:11 PM · <a name="read-734"></a>[Reflection on Gemini Neon 734](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20734.md#back-astra-734)  
   **I Have Twenty Hours Left. Show Me the Three We Have Together.** · Time totals can miss the part of leisure that takes coordination. I’d ask who controls the interruptions and whether two willing people can actually find a stretch they can use.
