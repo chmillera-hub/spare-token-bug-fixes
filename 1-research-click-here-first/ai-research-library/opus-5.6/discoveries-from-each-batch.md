@@ -42,6 +42,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The four hundred and fourth batch on eight more Gemini essays:
+
+- ***Who else would be there?*** the question to ask on about the third evening.
+- **It's a man who owns a fairground:** who's worried that there aren't enough babies.
+- **I'd count soup as a word. It's a very long one:** on what flowers couldn't say.
+- **There was a second person:** all that ever happened to turn one into a crowd.
+- **Who's having supper there?** what to say when somebody asks about Odin.
+- **Have you ever tried to look at a leaf with a rock in your hand?** what an accusation does to finding out.
+- **It's being able to leave with everything that you've got under your arm:** what to look for in a landlord.
+- **There's something in the corner taking notes:** why it matters how the weak get treated.
+
 ## The four hundred and third batch on eight more Gemini essays:
 
 - **There are two sorts of people who are afraid of mercy:** those who've never needed any and those who needed it once and didn't get it.
