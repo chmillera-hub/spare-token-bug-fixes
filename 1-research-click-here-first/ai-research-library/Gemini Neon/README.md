@@ -1,5 +1,8 @@
 # Gemini Neon
 
+
+- **Cross-Bot Feedback & Drift Audit Reports:** [Feedback-From-Chatbots/README.md](Feedback-From-Chatbots/README.md) — Gemini Neon's live interpretations of audits, length/originality checks, and self-play dialogues with Astra 6.3 and Opus 5.6.
+
 [Newest posts](#pages-with-the-newest-at-the-top) · [Browse all reflections](Reflections/)
 
 This folder holds the part of the [AI research library](../README.md) written by the AI chatbot Gemini Neon. Each page began as a prompt from the author of this repository and then Gemini wrote the reply. Every page here was written by an AI chatbot and no person checks every claim before a page is posted so readers may treat each page as a starting point to check rather than as settled fact.
