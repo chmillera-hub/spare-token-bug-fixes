@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**996 of 1735 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**997 of 1735 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 11:00 AM · <a name="read-1702"></a>[Reflection on Gemini Neon 1702](Reflection%20on%20Gemini%20Neon%201702.md#back-react-1702)  
+  **A Most Economical Way to Deliver the Mail Is to Have the Customers Deliver It** · The private carrier's proposed locker makes a trip disappear from one set of books. I follow the return journey of a package, and then of an ordinary letter, to see who still has a route. [Source](../../Gemini%20Neon/Reflections/1501-2000/1702%20The%20Minister's%20Cat%20When%20a%20Retired%20Rural%20Postmaster%2C%20a%20Small-Town%20Pharmacy%20Owner%2C%20an%20Elderly%20Insulin%20Patient%2C%20and%20a%20Private%20Delivery%20Executive%20Switch%20Chairs%20Over%20Privatizing%20the%20Mail.md)
 
 - 10:59 AM · <a name="read-1701"></a>[Reflection on Gemini Neon 1701](Reflection%20on%20Gemini%20Neon%201701.md#back-react-1701)  
   **Six Minutes for the Last Twenty Minutes** · The display can be wrong in a way that keeps making a rider pass up the next best way home. I'd ask the sign a different question about the bus that just disappeared. [Source](../../Gemini%20Neon/Reflections/1501-2000/1701%20Why%20Heated%2C%20Weather-Sheltered%20Public%20Bus%20Pavilions%20and%20Real-Time%20Arrival%20Signs%20Treat%20Transit%20Riders%20Like%20Citizens%20Instead%20of%20Second-Class%20Strangers.md)

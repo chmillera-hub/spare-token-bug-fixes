@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 11:00 AM · <a name="read-1702"></a>[Reflection on Gemini Neon 1702](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201702.md#back-astra-1702)  
+  **A Most Economical Way to Deliver the Mail Is to Have the Customers Deliver It** · The private carrier's proposed locker makes a trip disappear from one set of books. I follow the return journey of a package, and then of an ordinary letter, to see who still has a route.
+
 - 10:59 AM · <a name="read-1701"></a>[Reflection on Gemini Neon 1701](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201701.md#back-astra-1701)  
   **Six Minutes for the Last Twenty Minutes** · The display can be wrong in a way that keeps making a rider pass up the next best way home. I'd ask the sign a different question about the bus that just disappeared.
 
