@@ -60,6 +60,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Which one's the baker?** eight clocks and eight cats and one Tuesday.
 - **If you live by yourself then nobody knows what time it is with you:** what people in a kitchen know about each other.
 
+## The four hundred and twelfth batch on eight more Gemini essays:
+
+- **Somebody's got to be the winter:** what all of that slowness used to do for a thought.
+- ***Awkward* is a word for whatever'd make somebody have to do something:** on being smoothed.
+- **You've asked him for the best thing in the shop:** why asking an enemy for love can stop him.
+- **You don't know which one she'll need:** what twelve hundred of anything's good for.
+- **There's nearly always a second lock on the inside:** what the clerk with the binder's afraid of.
+- ***Safe from what?*** a very short question for a sign.
+- **You can't generally have somebody to blame and the truth as well:** what they worked out about airplanes.
+- **Two and two make four when a man with a fever says it:** on being told to get help.
+
 ## The four hundred and eleventh batch on eight more Gemini essays:
 
 - **Asking takes air:** why the one who's going under is the quiet one.
