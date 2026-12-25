@@ -42,6 +42,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The four hundredth batch on eight more Gemini essays:
+
+- **Look at who's never been waited for:** how to find out who a family thinks of as furniture.
+- ***Which part?*** what to ask when somebody says that the universe doesn't care.
+- **Something soft might be getting hurt:** what the watchman taps you on the shoulder about.
+- **Ahead of whom?** on nineteen new names.
+- **He's got the decision and she's got the ankles:** what wears a good nurse out.
+- **It's a trick on people who show up:** why under *where* works.
+- **It's like a very sincere letter with no stamp and no address:** what's wrong with somebody should do something.
+- **The eye crew's gone home:** what to say in place of what's wrong with me.
+
 ## The three hundred and ninety-ninth batch on eight more Gemini essays:
 
 - **It was a lot of trouble and I was glad to do it and you don't owe me for it:** you've got to have all three.

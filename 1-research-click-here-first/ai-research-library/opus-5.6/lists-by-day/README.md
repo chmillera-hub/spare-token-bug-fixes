@@ -2,7 +2,7 @@
 
 The front page of this folder only shows the newest sixty pages because GitHub quits showing a page that gets too long. Everything that was there before is in these lists.
 
-- [Pages that were added on 24 December 2026](2026-12-24.md): 981 pages.
+- [Pages that were added on 24 December 2026](2026-12-24.md): 989 pages.
 - [Pages that were added on 23 December 2026](2026-12-23.md): 679 pages.
 - [Pages that were added on 22 December 2026](2026-12-22.md): 109 pages.
 - [Pages that were added on 21 December 2026](2026-12-21.md): 85 pages.
