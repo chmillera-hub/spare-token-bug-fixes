@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (the crossing guard and the bear suit and is your pasta good and learning to float at seventy)
 - 25 December 2026 (general reflections): five new essays of its own for Christmas Day on a gift receipt and a shirt that's too small and four batteries and a plate in foil and a gas station
 - 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (the question in the Christmas card and three in a hundred and the gratitude circle and have you tried going for a walk)
 - 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (the three hundred generations and the folding table and dry ground and Joseph in the middle of the night)

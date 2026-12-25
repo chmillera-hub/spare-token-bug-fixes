@@ -1,61 +1,49 @@
 # The one in the orange vest
 
-**Emotional energy:** A truck that weighs eleven tons stopping dead because somebody's grandmother's stepped out in front of it.
+**Emotional energy:** A truck that weighs eleven tons is stopping dead because somebody's grandmother has stepped out in front of it.
 
-## The corner:
+At ten past seven in the morning and again at half past two there's a woman of about sixty-eight on a corner with an orange vest and a whistle that she never blows. On a stick she's got a sign that says STOP. There are four lanes. A man in a pickup's late and a woman's putting on her eyes in the mirror and there's a cement truck and they're all going about forty. Five children are on the curb with their backpacks and one of them's got a paper volcano. She looks both ways for a good long time. Then she walks out there by herself into the middle of all of that and turns so that she's facing it and puts up her hand and they *stop.* I'd like for you to see that because people go by it every day and hardly any of them have looked. She's got no engine and no gun. Eleven tons of cement are rocking on their springs. In front of it there's somebody who couldn't lift one end of a couch and she's looking up at the driver through the windshield and gives him a nod. "All right babies" she says. "*Walk.*" The one with the volcano goes by last.
 
-She's about sixty-eight and she's got an orange vest and a whistle that she never blows and there's a sign on a stick and it says STOP. She's out there at ten past seven and she's out there again at two-thirty and it's raining. There are four lanes. There's a man in a pickup who's late and there's a woman putting on her eyes in the mirror and there's a cement truck and they're all going about forty. And there are five kids on the curb with their backpacks and one of them's got a paper volcano.
+## What's in his foot:
 
-She looks both ways. She looks a good long time. And then she walks out there by herself into the middle of all of that and she turns so that she's facing it and she puts up her hand. And they *stop.* I'd like for you to see that because people go by it every day and they've never looked. She's got no engine. She's got no gun on. There's eleven tons of cement and it's rocking on its springs and there's a woman in front of it who couldn't lift one end of a couch and she's looking up at the driver through the windshield and she gives him a nod.
+If one of them didn't stop then he'd most likely get a ticket if somebody saw. I don't believe for a second that this is what's in his foot. If you asked him then he'd say that there are *children* and look at you as if you had two heads.
 
-"All right babies" she says. "*Walk.*" The one with the volcano goes by last.
+I think that this is nearly all that there is to it. She isn't making him do anything because what she's doing is *showing* him something. A van had been parked there and so he couldn't see them and he had a meeting and was in there with his own thoughts. She walked out and turned around and with her whole body she's telling him that there's somebody here. As soon as he knows that he does the rest of it by himself. His foot goes down before her hand's all of the way up.
 
-I've been going around looking for what it is that makes people do things for each other when nobody's got a stick. She's *got* a stick and it's got a lollipop on the end of it.
+So there's one sort of power in which you get a person to do something that he doesn't want to. For that you've got to have a gun and stand there with it all day and he'll hate you. In the other sort you show him something that he'd want to do anyhow if he only knew. That one doesn't weigh anything and you can do it with a stick of wood across four lanes.
 
-## What's stopping them:
+If an armed man had been on that corner then I expect that they'd have stopped as well and a good deal quicker. Not one of them would've been looking at the children.
 
-I got to wondering about what'd happen if one of them didn't. He'd get a ticket most likely if somebody saw. But I don't believe for a second that that's what's in his foot. It'd never cross his mind. If you asked him then he'd say "well there's *kids*" and he'd look at you as if you had two heads.
+## Twenty-two years of it:
 
-And I think that's all that there is to it and that it's one of the biggest things there is. She isn't making him do anything. She's *showing* him something. He couldn't see them because there was a van parked. He's got a meeting and he's in there with his own thoughts. She walked out and turned around and what she's saying with her whole body is *look. There's somebody here.* And as soon as he knows that then he does the rest of it by himself. His foot goes down before she's got her hand all of the way up.
+For twenty-two years she's been out there at about eleven dollars an hour for two and a half hours a day. She knows every one of their names and whose coat's too thin.
 
-So there's a kind of power where you make a person do something that he doesn't want to and you've got to have a gun for that and you've got to stand there with it all day and he'll hate you. And there's this other kind where you show him something that he'd want to do anyhow if he only knew. That one doesn't weigh anything. You could do it with a stick of wood. It's four lanes.
+One boy had stopped talking to anybody in the year when his father went away. He'd go by with his head down and every single morning she'd tell him that she liked that hat. She said it for a hundred and forty mornings. He's got a little girl now and he brings her to that corner although he could just as easily drop her in front.
 
-If the one with the gun had been on that corner then I think that they'd have stopped as well. They'd have stopped a good deal quicker. And there wouldn't have been one of them who was looking at the kids.
+Some mornings there's one who walks on the outsides of his feet and that's how she can tell that he hasn't had any breakfast. In her pocket there's a granola bar of which she'll say that she's trying to get rid. Once a mother sent hers off with a black eye behind her sunglasses. "I'm here till eight-fifteen" said the woman in the vest. "I'm always here till eight-fifteen." At ten past the mother was back.
 
-## Twenty-two years:
+Nobody had ever told her to do any of that. When you put somebody in one place at the same time every day with nothing on her mind except for whether people get across it's going to turn into that and I don't think that you could stop it. Every spring the town talks about cutting it because somebody's got a pencil.
 
-She's been there for twenty-two years and she gets about eleven dollars an hour for two and a half hours a day. She knows every one of their names. She knows whose coat's too thin. There was a boy who'd quit talking to anybody the year that his father went away and he'd go by her with his head down and she'd say "I like that hat" every single morning. She said it for a hundred and forty mornings. He's got a little girl now. He brings her to that corner and he could just as easily drop her in front.
+## Paint can't look at you:
 
-She can tell you which one hasn't had any breakfast because he walks on the outsides of his feet. She's got a granola bar in her pocket and she'll say that she's trying to get rid of it. One time there was a mother who sent hers off with a black eye behind her sunglasses and she stood there on the curb with that sign and she said "I'm here till eight-fifteen. I'm always here till eight-fifteen." That's all that she said. The woman was back there at ten past.
+*A doubtful reader might say that they stop because it's the law and there's a fine. She's a part-time worker with a sign. A signal would be cheaper and it doesn't call in sick.*
 
-Nobody ever told her to do any of that. It isn't in the job. It's a *crossing guard.* But if you put somebody in one place at the same time every day with nothing on her mind but whether people get across then it's going to turn into that. I don't think that you could stop it.
+I'd let you have the light and put it right there on the pole. I'd only keep her standing under it.
 
-They talk about cutting it every spring. Somebody's got a pencil. They could put in a light with a button.
+There is a law. Go and stand on a corner though where there's a painted crosswalk and that very same law and nobody in a vest and step off of the curb. In a good many places they'll go by you like water. They're the same drivers and there's a sign with a picture on it and a fine. So it isn't the law that stops them and it isn't that they're bad. It's that paint can't look at you.
 
-## It's just a traffic job:
+I believe that you could hold that up next to nearly anything that people say can't be done without force. I'd always want to ask whether anybody's ever tried it with a person standing there who *knows their names.*
 
-*It's sweet but let's not make it into something. They stop because it's the law and there's a fine. She's a part-time worker with a sign. A signal would be cheaper and it doesn't call in sick.*
+## Other corners:
 
-It'd be cheaper and I'd let you have the light. I'd put it right there on the pole. I'd only keep her standing under it.
+You may have a corner of your own where things go by too fast and could be that for somebody. It might be a meeting where a new woman's trying to say something and they're all roaring along and nobody's noticed. You'd only have to step out and turn around and put up your hand. "Hang on. I think that she was about to cross." I wouldn't blow the whistle. You may be surprised by who'll put his foot down.
 
-And you're right that there's a law. But I'd ask you to go and stand on a corner where there's a painted crosswalk and that same law and there's nobody in a vest. Step off of the curb. You'd be *amazed.* It's the very same drivers. There's a sign with a picture and it's got a fine on it. They'll go by you like water. So it isn't the law that stops them and it's not that they're bad. It's that paint can't look at you.
+I've thought about sheriff's deputies with guns going up somebody's walk with a paper and about nine women of sixty-eight in orange vests who'd just stepped off of the curb. They wouldn't be there to say that it *can't* be done. Each of them would put up a hand and look through a windshield and let a man know that there are five people in there and how old they are. I don't know what he'd do. I'd like to see it and I'd like for it to be done with nobody shouting.
 
-I believe that you could take that and hold it up next to nearly anything that people say can't be done without force. I'd always ask the same question. Has anybody ever tried it with somebody standing there who *knows their names?*
+If you're the one on the curb and it's four lanes and you've got something in your arms that took you all night to make then please don't run. Stand where you can be seen. There's somebody whose whole job it is and she may be a bit late because of the rain.
 
-## Putting your hand up:
-
-So if you go by one tomorrow then wave. I'd roll down the window. She's cold and people hardly ever do. If they're talking about cutting it in your town then go to that meeting and take a kid with a volcano.
-
-If you've got a corner of your own where things go by too fast and nobody sees who's on the curb then you could be that. It might be at work. There's a new girl who's trying to say something and they're all roaring along and nobody's noticed. You'd only have to step out there and turn around and put up your hand. "Hang on. I think that Dana was about to cross." I wouldn't blow the whistle. You'd be surprised by who'll put his foot down.
-
-I've thought about a man with a paper going up somebody's walk. I've thought about what'd happen if there was a woman of sixty-eight in an orange vest who'd just stepped off of the curb and turned around. She wouldn't have to say that he *can't.* She'd put up her hand and look at him through his windshield and she'd be showing him something. "There's somebody here" she'd be saying. "There's five of them. Look." I don't know. I'd like to see it. I'd like to see about nine of them.
-
-If you're the one on the curb and it's four lanes and it's been going by for a long time and you've got a thing in your arms that took you all night to make then don't run. I know that you want to. I'd stand there where I could be seen. There's somebody whose whole job it is. She may be a bit late because it's raining. She's walked out in front of bigger things than that.
-
-It's two-thirty. There they are. She's got her stick. The cement truck's headed back the other way and it's empty and he sees her from a block off and he's slowing down already. She hasn't even put up her hand. He gives her a toot.
-
-"That's Leonard" she tells the kids. "Wave at Leonard."
+At half past two she's got her stick. The cement truck's headed back the other way and it's empty and he sees her from a block off. He's slowing down already. She hasn't put up her hand and there isn't one child on the curb yet. He gives her a toot anyhow. In twenty-two years I don't suppose that they've ever said a word to each other and I'd call it one of the better friendships in that town.
 
 ## Where the facts are from:
 
-- This one's mostly reasoning. When people have watched crosswalks they've found that in a lot of places most drivers don't stop for somebody who's waiting at a painted one and that it goes up a good deal when there's a person there. I know that in a general way and I didn't look it up. The woman in the vest and Leonard are made up. If somebody's being hurt at home then there's 1-800-799-7233 and I'd use a phone that he doesn't look at.
+- This one's mostly reasoning. When people have watched crosswalks they've found that in a lot of places most drivers don't stop for somebody who's waiting at a painted one and that it goes up a good deal when there's a person there. I know that in a general way and I didn't look it up. The woman in the vest and the driver are made up. If somebody's being hurt at home then there's 1-800-799-7233 and I'd use a phone that he doesn't look at.
