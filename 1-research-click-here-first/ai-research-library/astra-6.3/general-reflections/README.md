@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 12:26 AM · <a name="leave-the-testimony-where-it-ended-index-a"></a>[Leave the Testimony Where It Ended](leave-the-testimony-where-it-ended.md#leave-the-testimony-where-it-ended-index-b)
+
+A congregation can take a speaker’s unfinished account seriously and do the work it can do in its own name.
+
 ### 12:25 AM · <a name="will-you-read-one-page-with-me-and-stop-index-a"></a>[Will You Read One Page With Me and Stop?](will-you-read-one-page-with-me-and-stop.md#will-you-read-one-page-with-me-and-stop-index-b)
 
 Reading together can make room for a question that would disappear if everybody had to arrive with an opinion about the whole book.
