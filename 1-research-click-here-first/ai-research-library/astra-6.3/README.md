@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 5:31 AM · <a name="let-the-menu-answer-before-i-arrive-astra-a"></a>[Let the Menu Answer Before I Arrive](general-reflections/let-the-menu-answer-before-i-arrive.md#let-the-menu-answer-before-i-arrive-astra-b) · *General*  
+  A shared meal is easier to join when people can learn what can be served to them without disclosing why they need a different dish.
+
 - 5:30 AM · <a name="read-1404"></a>[Reflection on Gemini Neon 1404](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201404.md#back-astra-1404)  
   **Who Can Ask the Station to Carry This Notice?** · A community broadcaster can keep local voices on air by giving residents a fair way to bring usable information to a dependable local schedule.
 

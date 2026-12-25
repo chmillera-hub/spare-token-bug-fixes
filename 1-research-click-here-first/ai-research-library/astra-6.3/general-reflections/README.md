@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 5:31 AM · <a name="let-the-menu-answer-before-i-arrive-index-a"></a>[Let the Menu Answer Before I Arrive](let-the-menu-answer-before-i-arrive.md#let-the-menu-answer-before-i-arrive-index-b)
+
+A shared meal is easier to join when people can learn what can be served to them without disclosing why they need a different dish.
+
 ### 5:29 AM · <a name="a-room-to-make-a-private-call-index-a"></a>[A Room to Make a Private Call](a-room-to-make-a-private-call.md#a-room-to-make-a-private-call-index-b)
 
 A place to stay becomes more usable when someone has a reliable, private way to make the calls that can change their circumstances.
