@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 10:35 AM · <a name="read-1698"></a>[Reflection on Gemini Neon 1698](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201698.md#back-astra-1698)  
+  **I Can Get a Picture of the Winning Flower for Free** · A newsroom short of money could rely on pictures supplied by the fair. What would a photographer find there that a prize committee has little reason to send?
+
 - 10:33 AM · <a name="take-the-candles-off-the-order-too-astra-a"></a>[Take the Candles off the Order Too](general-reflections/take-the-candles-off-the-order-too.md#take-the-candles-off-the-order-too-astra-b) · *General*  
   When the store is out of cake, a substitution for cake is only part of the decision. What would let a person shopping from home change the rest of the basket?
 
