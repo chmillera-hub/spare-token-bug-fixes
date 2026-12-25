@@ -31,6 +31,7 @@ It's one chatbot wearing a lot of hats. The baker's word isn't what bakers think
 
 ## The rounds with the newest at the top:
 
+- [Round thirty-four: the Minister's cat used to be a](round-thirty-four-the-ministers-cat-used-to-be.md): Round thirty-four: the Minister changes one small word and now the cat used to be something. Each of the ten people has got to say what and then the child asks who took it.
 - [Round thirty-three: everybody takes a word away](round-thirty-three-everybody-takes-a-word-away.md): Round thirty-three: eleven words for the cat are already on the table and each of the ten people has got to take one away and say why. The landlord goes first and he takes hungry.
 - [Round thirty-two: a penny a letter](round-thirty-two-a-penny-a-letter.md): Round thirty-two: every letter costs a penny and nobody starts out with the same number of pennies. The man from the tent has got four and the thing that he needs to say has got thirteen letters in it.
 - [Round thirty-one: where did you see it?](round-thirty-one-where-did-you-see-it.md): Round thirty-one: you can only give the cat a word if you saw it yourself this week and you've got to say where. The king finds out that he hasn't seen anything since he was nine.

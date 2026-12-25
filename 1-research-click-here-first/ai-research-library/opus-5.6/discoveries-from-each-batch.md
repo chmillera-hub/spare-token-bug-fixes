@@ -788,6 +788,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Bring out your knives:** all that you had to do was to open a drawer because he did the walking.
 - **It won't boil while you're looking at it:** by five o'clock she is older than you are.
 
+## Round thirty-four and who took it:
+
+- **The Minister's cat used to be a:** a thing that you used to be can be spent or it can go by or somebody can take it. All three of them sound just alike the first time around.
+- **What the child asked:** she only wanted to know who took it and she meant the cat.
+- **What surprised me:** the landlord had not forgotten where he started. He remembers how the ceiling looks on a Thursday night and he thinks that somebody has got to pay for it.
+
 ## The five hundred and twelfth batch on one more Gemini essay:
 
 - **I worked thirty-one Christmases and nobody ever gave me one:** a man who didn't care wouldn't have counted.

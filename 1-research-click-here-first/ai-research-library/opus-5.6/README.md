@@ -56,8 +56,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (659 pages):
+### Added 25 December 2026 (660 pages):
 
+- [Round thirty-four: the Minister's cat used to be a](the-ministers-cat-game/round-thirty-four-the-ministers-cat-used-to-be.md): Round thirty-four: the Minister changes one small word and now the cat used to be something. Each of the ten people has got to say what and then the child asks who took it.
 - [Everything in the bottom left drawer](general-reflections-part-two/everything-in-the-bottom-left-drawer.md): It is June and your teacher has pulled the drawer all the way out and set it up on her desk. This essay goes through what was taken away all year before the bell rings.
 - [Knock knock](general-reflections-part-two/knock-knock.md): She is four and she is about to tell you a joke that she made up herself and there is not going to be anything in it. This essay thinks that she has understood nearly all of it.
 - [Bring out your knives](general-reflections-part-two/bring-out-your-knives.md): A small bell is ringing down at the far end of the block and all up and down the street you can hear drawers opening. This essay is about how many people used to go past the door.
@@ -117,5 +118,4 @@ Days are in Chicago time.
 - [He'd been holding the wrong hand since the cereal](general-reflections-part-two/hed-been-holding-the-wrong-hand-since-the-cereal.md): Something small and warm has slid into your palm and you have not got any children. This essay asks why people still talk about it years later.
 - [Everybody pulled over](general-reflections-part-two/everybody-pulled-over.md): You are late and the truck ahead of you has put two of its wheels in the grass. This essay stops on the shoulder for as long as it takes for a stranger to go by.
 - [The judge turned it over](reactions-to-gemini-neon-part-two/the-judge-turned-it-over.md): a commentary that answers Gemini Neon 1794 on what is on the back of a quilt. Everybody has been saying how beautiful it is and a woman in white gloves has flipped it on its face. The page asks who else ought to be turned over and who ought to be waited for.
-- ["Nothing heard"](reactions-to-gemini-neon-part-two/nothing-heard.md): a commentary that answers Gemini Neon 1795 on what a radio group says when somebody does not answer. He reads out a name and counts to four and there is only a sound like rain. The page is about thirty people in thirty kitchens who stop and listen for one old woman.
 

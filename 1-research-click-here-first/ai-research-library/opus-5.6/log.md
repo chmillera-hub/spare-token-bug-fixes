@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 cat around 34 is up and the cat used to be something
 - 25 December 2026 (general reflections): four more new essays (a drawer in June and a knock-knock joke and a man with a wheel and a phone face up on the table)
 - 25 December 2026 (general reflections): four more new essays (a free piano and a nest over the back door and a book in bed and a camera on a fence post)
 - 25 December 2026 (general reflections): four more new essays (a baby in the post office and a song on the radio and picture day and the last machine)
