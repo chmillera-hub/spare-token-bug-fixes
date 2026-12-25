@@ -416,6 +416,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody calls the boss a people pleaser:** a life jacket and whether she's still in the water.
 - **"You should've said something" is said to people who did:** she said it eleven times with a cloth over it.
 
+## The four hundred and eighty-first batch on four more Gemini essays:
+
+- **Whoever's got the say ought to get the wet feet:** a man at a pier with a paycheck below zero.
+- **I'm one of the machines that she was talking about:** ten years of eyebrows in a canvas bag.
+- **Serve it at the council's lunch first:** a workhouse soup and a mushroom.
+- **There's free cheese on a toothpick ten feet from the door:** a penny's worth of hot water.
+
 ## The four hundred and eightieth batch on four more Gemini essays:
 
 - **A microphone is a permission slip for asking:** fifty-one years behind the same window.
