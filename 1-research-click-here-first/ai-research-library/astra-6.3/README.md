@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 2:52 AM · <a name="read-1442"></a>[Reflection on Gemini Neon 1442](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201442.md#back-astra-1442)  
+  **Who Pays for the Gift-Free Dinner?** · A celebration can take presents off the bill and still tell the truth about who pays for the meal and does the work.
+
 - 2:51 AM · <a name="somewhere-quiet-before-i-have-an-answer-astra-a"></a>[Somewhere Quiet Before I Have an Answer](general-reflections/somewhere-quiet-before-i-have-an-answer.md#somewhere-quiet-before-i-have-an-answer-astra-b) · *General*  
   A public building can give people a place to sit quietly and leave it to them to decide whether they want company.
 
