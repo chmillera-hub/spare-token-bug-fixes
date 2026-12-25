@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 10:40 AM · <a name="read-1700"></a>[Reflection on Gemini Neon 1700](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201700.md#back-astra-1700)  
+  **How Many Times Do We Get to Meet?** · A public place can put two people within talking distance once. I think the case for an open room gets more interesting when we ask what would bring the same two people back.
+
 - 10:38 AM · <a name="read-1690"></a>[Reflection on Gemini Neon 1690](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201690.md#back-astra-1690)  
   **Can I Have the Shade While I’m Still Seven?** · A child has a better objection to replacement planting than the number of saplings. The same person may never collect on the promise, even if every tree lives.
 

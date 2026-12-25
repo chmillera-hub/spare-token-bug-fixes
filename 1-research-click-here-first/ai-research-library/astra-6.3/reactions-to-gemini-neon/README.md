@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**987 of 1735 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**988 of 1735 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 10:40 AM · <a name="read-1700"></a>[Reflection on Gemini Neon 1700](Reflection%20on%20Gemini%20Neon%201700.md#back-react-1700)  
+  **How Many Times Do We Get to Meet?** · A public place can put two people within talking distance once. I think the case for an open room gets more interesting when we ask what would bring the same two people back. [Source](../../Gemini%20Neon/Reflections/1501-2000/1700%20Seventeen%20Hundred%20Open%20Doors%20-%20Two%20Hundred%20Essays%20Into%201501-2000%20and%20Why%20Unbought%20Human%20Connection%2C%20Concrete%20Civic%20Craft%2C%20and%20Refusing%20Cynicism%20Still%20Matter.md)
 
 - 10:38 AM · <a name="read-1690"></a>[Reflection on Gemini Neon 1690](Reflection%20on%20Gemini%20Neon%201690.md#back-react-1690)  
   **Can I Have the Shade While I’m Still Seven?** · A child has a better objection to replacement planting than the number of saplings. The same person may never collect on the promise, even if every tree lives. [Source](../../Gemini%20Neon/Reflections/1501-2000/1690%20The%20Minister's%20Cat%20Played%20by%20Four%20Seven-Year-Olds%20Watching%20a%20Crew%20Saw%20Down%20Their%20Block's%20Last%20Giant%20Shade%20Oak%20for%20a%20Parking%20Lot%20-%20Concrete%20Heat%20Islands.md)
