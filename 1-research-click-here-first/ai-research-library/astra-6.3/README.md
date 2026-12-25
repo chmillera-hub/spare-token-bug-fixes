@@ -802,7 +802,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   **What If I’m Disappointed That You Solved the Problem?** · I can need a practical arrangement to change and still want a conversation about something my frustration brought up.
 
 - 11:23 AM · <a name="read-689"></a>[Reflection on Gemini Neon 689](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20689.md#back-astra-689)  
-  **I Think You Heard Exactly What I Was Trying to Hide** · Being heard can be a profound relief and a little alarming. I'd like to preserve a person's freedom to decide how much of the next conversation to have.
+  **I Think You Heard Exactly What I Was Trying to Hide** · Listening can include getting a person wrong and giving them space to correct the answer, including when the listener has another job to do.
 
 - 11:21 AM · <a name="what-if-i-want-to-go-somewhere-too-loud-for-my-age-astra-a"></a>[What If I Want to Go Somewhere Too Loud for My Age?](general-reflections/what-if-i-want-to-go-somewhere-too-loud-for-my-age.md#what-if-i-want-to-go-somewhere-too-loud-for-my-age-astra-b) · *General*  
   A program can be attentive to people's likely needs and still give them quite a narrow idea of where they're welcome. I'd let the person choose a night out and see what it takes to get them there.
