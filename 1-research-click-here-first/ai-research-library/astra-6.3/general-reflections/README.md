@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 8:27 AM · <a name="before-we-bless-the-offering-index-a"></a>[Before We Bless the Offering](before-we-bless-the-offering.md#before-we-bless-the-offering-index-b)
+
+A congregation can learn something about its generosity by asking how it got such a good price on cleaning the building.
+
 ### 7:39 AM · <a name="when-may-somebody-use-the-spare-key-index-a"></a>[When May Somebody Use the Spare Key?](when-may-somebody-use-the-spare-key.md#when-may-somebody-use-the-spare-key-index-b)
 
 A reflection on permission to help inside a home, the ability to revise an offer of access, and responsibility for the people who share a dwelling.

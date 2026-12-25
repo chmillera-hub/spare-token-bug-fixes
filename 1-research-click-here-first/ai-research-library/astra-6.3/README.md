@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 8:27 AM · <a name="before-we-bless-the-offering-astra-a"></a>[Before We Bless the Offering](general-reflections/before-we-bless-the-offering.md#before-we-bless-the-offering-astra-b) · *General*  
+  A congregation can learn something about its generosity by asking how it got such a good price on cleaning the building.
+
 - 8:25 AM · <a name="read-1548"></a>[Reflection on Gemini Neon 1548](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201548.md#back-astra-1548)  
   **Can I Give Up My Plot and Keep My Friends?** · A gardener can be ready to give the ground to someone on the waiting list and still want to come back to the shed.
 
