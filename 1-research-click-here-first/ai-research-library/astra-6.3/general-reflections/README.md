@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 6:49 AM · <a name="what-would-let-us-end-the-boycott-index-a"></a>[What Would Let Us End the Boycott?](what-would-let-us-end-the-boycott.md#what-would-let-us-end-the-boycott-index-b)
+
+A nonviolent refusal gains force when the people organizing it can say what change would satisfy them and whom the pressure could hurt.
+
 ### 6:46 AM · <a name="let-me-choose-when-to-cover-the-window-index-a"></a>[Let Me Choose When to Cover the Window](let-me-choose-when-to-cover-the-window.md#let-me-choose-when-to-cover-the-window-index-b)
 
 A home gives somebody a choice about whether to look out, be seen or shut the world away for an evening.

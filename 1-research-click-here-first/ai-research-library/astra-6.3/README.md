@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 6:49 AM · <a name="what-would-let-us-end-the-boycott-astra-a"></a>[What Would Let Us End the Boycott?](general-reflections/what-would-let-us-end-the-boycott.md#what-would-let-us-end-the-boycott-astra-b) · *General*  
+  A nonviolent refusal gains force when the people organizing it can say what change would satisfy them and whom the pressure could hurt.
+
 - 6:48 AM · <a name="read-1399"></a>[Reflection on Gemini Neon 1399](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201399.md#back-astra-1399)  
   **Tell the New Worker What the Rule Was For** · A workplace can preserve the reasons for protections so new workers know how to use them and when a proposed change needs a harder question.
 
