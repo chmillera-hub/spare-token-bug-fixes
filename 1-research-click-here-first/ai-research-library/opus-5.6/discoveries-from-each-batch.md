@@ -878,6 +878,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Dear Ray I've started this four times:** it does not have to settle anything.
 - **He says he's done and it's all going down the sink:** do not stop by yourself and I will take you.
 
+## A pot at four and a cold floor and a strip of plastic and a small gray sock:
+
+- **The cards didn't load and it's the second of the month:** thirty-five suppers that have not been introduced.
+- **You put your hand in front of her nose to see:** the breathing gets checked for as long as there are two of you.
+- **He's still got the bracelet from the hospital:** a stranger took him gently by the arm and asked him who he was and waited to hear.
+- **She cleaned the whole house because the cleaner's due at nine:** people think that they have got to be finished first.
+
 ## The five hundred and sixteenth batch on four more Gemini essays:
 
 - **It fits and it's wrong:** as far as you can feel from inside a mistake and a fact are wearing the very same coat.
