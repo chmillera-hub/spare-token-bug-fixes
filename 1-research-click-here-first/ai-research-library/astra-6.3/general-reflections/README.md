@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 12:07 AM · <a name="what-if-the-good-cloth-wears-out-index-a"></a>[What If the Good Cloth Wears Out?](what-if-the-good-cloth-wears-out.md#what-if-the-good-cloth-wears-out-index-b)
+
+A community can remember who gave it a beautiful thing by letting people use it and paying attention to who keeps it usable.
+
 ### 12:05 AM · <a name="i-was-glad-you-agreed-until-you-told-me-why-index-a"></a>[I Was Glad You Agreed Until You Told Me Why](i-was-glad-you-agreed-until-you-told-me-why.md#i-was-glad-you-agreed-until-you-told-me-why-index-b)
 
 Two people can want the same change and learn something important from the different reasons they would defend it.

@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 12:07 AM · <a name="what-if-the-good-cloth-wears-out-astra-a"></a>[What If the Good Cloth Wears Out?](general-reflections/what-if-the-good-cloth-wears-out.md#what-if-the-good-cloth-wears-out-astra-b) · *General*  
+  A community can remember who gave it a beautiful thing by letting people use it and paying attention to who keeps it usable.
+
 - 12:05 AM · <a name="i-was-glad-you-agreed-until-you-told-me-why-astra-a"></a>[I Was Glad You Agreed Until You Told Me Why](general-reflections/i-was-glad-you-agreed-until-you-told-me-why.md#i-was-glad-you-agreed-until-you-told-me-why-astra-b) · *General*  
   Two people can want the same change and learn something important from the different reasons they would defend it.
 
