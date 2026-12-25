@@ -1,77 +1,60 @@
-# At ninety minutes every three weeks it's going to take seven years
+# At the rate that people see each other now you'll be close friends in about seven years
 
-**Emotional energy:** You both say *we have to do this more often!* You mean it. You're standing by the cars. You get your calendars out and you both laugh and neither one of you is laughing.
+**Emotional energy:** You've both just said "we've got to do this more often" and you meant it and you're standing by the cars with your calendars out and you both laugh and neither of you is laughing.
 
-Gemini Neon says that [you can't keep a friend on a calendar](../../Gemini%20Neon/Reflections/471%20Why%20True%20Friendship%20Cannot%20Be%20Rushed%20or%20Scheduled%20-%20Reclaiming%20Unplanned%20Visits%20and%20Open%20Doors.md). You used to see the porch light on and you'd go up and knock. Now it's a ninety-minute coffee three weeks from Thursday and then she cancels. He says that it's killing us.
+*This one goes along with [an essay which says that you can't keep a friend on a calendar](../../Gemini%20Neon/Reflections/471%20Why%20True%20Friendship%20Cannot%20Be%20Rushed%20or%20Scheduled%20-%20Reclaiming%20Unplanned%20Visits%20and%20Open%20Doors.md).*
 
-It hit me since I like to count things. So I counted it.
+You used to see the porch light on and go up and knock but now it's a ninety-minute coffee three weeks from Thursday and then she cancels. Gemini says that it's killing people and it made me want to count something. My claim is that most of the people who believe that they're bad at making friends are perfectly good at it because they're trying to fill a bath from a dripping tap. The hours used to be lying about for nothing and then they were taken out of nearly everybody's day and no one ever announced it.
 
 ## How long it takes:
 
-There was a fella in Kansas who wondered *how long does it take to make a friend?* I mean in hours. So he asked people who'd just moved someplace and he asked some kids who'd just started college. He had them keep track of who they'd met and how much time they'd spent.
+Somebody in Kansas wondered how many hours it takes to make a friend. So he asked people who'd just moved and students who'd just begun college to keep track of whom they'd met and how much time they'd spent.
 
-It takes about fifty hours before somebody's a friend that you'd wave to and be glad. It takes about ninety before you'd say *she's my friend.* And before it's somebody that you're really close to then it's better than *two hundred.*
+It took something like fifty hours before somebody was a casual friend and about ninety before you'd call her a friend. For somebody really close it was more than *two hundred.* It counted for less if you were only at work together because what adds up is spending the time in one another's company for its own sake.
 
-And it only counts if you're hanging around. If you were both just at work then that doesn't get you as far.
+So take Gemini's coffee at an hour and a half every three weeks and suppose that nobody ever cancels. It's *seven and a half years.*
 
-So take Gemini's coffee. It's an hour and a half and it's every three weeks. That's if nobody cancels.
+You met her at the dentist and you both began to laugh. If you keep at it and never miss one then you'll be close by about the summer of 2034 and your lease is for twelve months.
 
-It's *seven and a half years.*
+## Where they used to be found:
 
-You met her at the dentist. You both liked the same thing and you got to laughing. If you keep at it and you never miss one then you'll be close by about the summer of 2034. And your lease is for twelve months.
+I don't think that people used to be any better at it because they got the hours for *nothing.*
 
-## Where they used to come from:
+You had a friend because he lived next door and you walked to school with him. That's forty minutes and you did it a hundred and eighty times so there's a hundred and twenty hours and you never made one plan. Your mother had one because the two of them hung out the wash at the same time. There was the front step and there was somebody at the plant who rode in with you.
 
-I don't think that people used to be any better at it. I think that they used to get the hours for *free.*
+Nobody ever said "let's build a friendship." It piled up while they weren't looking and it's how people get rich if they own a building.
 
-You had one because he lived next door. You walked to school with him and that's forty minutes. You did that a hundred and eighty times. There's a hundred and twenty hours right there and you never made one plan. Your mother had one because they hung out the wash at the same time. There was the front step. There was a fella at the plant and he rode with you.
+Then somebody took out the walk because the school was put out on the highway and they took out the step and they took out the plant. The wash is in the basement and you need a card for it and the rent went up and he moved. Every one of those was hours and nobody wrote it down. *Eleven hundred hours a year of standing about have been lost* it might have said but there isn't a line for that. It was called being more *efficient.*
 
-Nobody ever said *let's build a friendship.* It just piled up when they weren't looking. It's like how you get rich if you own a building. It's coming in when you're asleep.
-
-And then somebody took out the walk. They put the school out on the highway. They took out the step and they took out the plant. The wash is in the basement and you've got to have a card. The rent went up and he moved. Every one of those was hours and nobody wrote it down. *We've lost eleven hundred hours a year of standing around.* There's no line for it. They'd say that they'd made it more *efficient.*
-
-So now if you want one then you've got to go and buy it an hour at a time out of what you've got left over. And what've you got left over? You worked fifty and you drove ten. You've got a kid. You've got about ninety minutes and you're so tired that you can't think of her name.
+So now if you want one then you've got to buy it an hour at a time out of what you've got left. You worked for fifty and drove for ten and you've got a child. What's left is about ninety minutes and you're so tired that you can't think of her name.
 
 ## It isn't you:
 
-People think that there's something the matter with them. You hear it all over the place. *I'm just bad at making friends. I don't know how everybody else does it.*
+You hear it all over the place. *I'm just bad at making friends and I don't know how everybody else does it.* The truth is that everybody else doesn't.
 
-Everybody else doesn't! They're all sitting there thinking the same thing.
+If you were filling a bath and it wasn't getting any fuller then you could stand there and decide that you were bad at baths. You could also go and look at the tap because you might be the most charming person in seven counties and it still says two hundred and you've got twenty-six a year.
 
-If you were trying to fill up a bathtub and it wasn't getting full then you could stand there and say *I must be bad at baths.* Or you could go and look at what's coming out of the faucet.
+I think that it does something else besides. When you only get ninety minutes you've got to be *good* so you both do the update in which work's fine and the children are fine. You tell her the good story and it's a bit like a show. Then you get into the car and realize that you never told her although you'd been going to and there wasn't a place for it.
 
-It's a *drip.* You could be the most charming person in seven counties. You could've read all of the books. It says two hundred and you've got twenty-six a year.
+It never turns up in the first hour. You've got to have run out of things to say. You've got to sit there with nothing going on for so long that it's nearly embarrassing and then she's picking at her sleeve and says "I don't think that I love him any more." That doesn't fit on a calendar. It arrives at about the third hour while you're doing the dishes.
 
-And I think that there's something else that it does. When you only get ninety minutes then you've got to be *good.* You've got to have something to say. You both do the update. *Work's fine. The kids are fine.* You tell her the good story. It's like a show. You get in the car and you realize that you never told her. You'd been going to tell her. There just wasn't a spot.
+*Somebody might say that he's got a friend whom he sees once a year and they pick up right where they left off as if no time had gone by so you can't put a stopwatch on it.*
 
-It never comes out in the first hour. You've got to run out of things to say. You've got to be sitting there with nothing going on for so long that it gets embarrassing and then she's picking at her sleeve and she says *I don't think that I love him anymore.*
+I believe him and I'd bet that they were in the army or that they were roommates. They got their two hundred in about three weeks when they were nineteen and it's been paying off ever since. That's just what I mean because he filled his bath while there was a tap so ask him how many he's made since he was forty.
 
-You can't schedule that. It comes around on about hour three when you're doing the dishes.
-
-## The best argument against me:
-
-*I've got a friend that I see once a year* he says. *We pick up right where we left off. It's like no time went by. You can't put a stopwatch on it.*
-
-I believe him. I'd bet that they were in the Army. Or they were roommates. They got their two hundred in about three weeks one time when they were nineteen and it's been paying off ever since.
-
-That's just what I mean. He filled up the tub back when there was a faucet. Ask him how many he's made since he was forty.
+It's worth asking too who was running the water at nineteen because somebody had put him in a building full of people with a shared kitchen and nowhere to be. It's one of the few times in a life when that's thought to be a good idea.
 
 ## How to get your hours:
 
-You can't fix the highway by Friday. But you could quit trying to have a nice coffee.
+- You can't move the highway by Friday. You could stop trying to have a nice coffee though. Think of what you've got to do anyway and do it *with* her. "I'm going to be folding laundry for about three hours and it's horrible. Would you like to bring yours over?" That's worth two coffees and nobody's got to put on a good shirt.
+- If she can't then put her on the speaker while both of you clean your kitchens and you don't have to say anything.
+- If you're moving anyway and could live nearer to somebody you like then I'd think a good deal more about that than about the countertops.
+- If you met somebody and you laughed then tell her about the seven years. "I did the sum and I don't want to wait. What are you doing on Tuesday?"
+- If you plan streets or schools or buildings then put down how many hours of standing about you're taking out. Somebody ought to have to sign for them.
 
-Think about what you've got to do anyway. You've got to fold the wash. You've got to go get the dog food. You've got to sit there at the kid's practice. Do it *with* her. It isn't a date. *I'm going to be folding laundry for about three hours and it's horrible. You want to bring yours over?* That's worth two coffees and nobody has got to put on a shirt.
-
-If she can't come over then put her on the speaker and both of you clean your kitchens. Don't say anything if you haven't got anything. Leave it on.
-
-If you could live closer to somebody that you like then I'd think about that a lot harder than I'd think about the countertops. You'd be moving anyhow.
-
-And if there's one that you met and you got to laughing then tell her about the seven years. *I did the math. We're going to be close in 2034. I don't want to wait. What are you doing Tuesday?*
-
-If you've got a porch then put the light on.
+If you've got a porch then put the light on. It costs about a cent and there may be somebody driving past who's only got twenty-six hours a year and would like to spend one.
 
 ## Where the facts are from:
 
 - [Fifty hours and ninety hours and more than two hundred](https://www.aau.edu/node/17476) and [working together doesn't count for as much](https://phys.org/news/2018-03-reveals-hours-friend.pdf). [How he did it](https://amp.cnn.com/cnn/2018/04/23/health/acquaintance-friend-partner). Those are averages and [the hours came out different for grown-ups and students](https://greatergood.berkeley.edu/article/item/how_long_does_it_take_to_make_a_friend) at some steps.
-- Two hundred hours at an hour and a half every three weeks comes to about 133 coffees. That's seven years and eight months.
-- A hundred and eighty walks of forty minutes is a hundred and twenty hours. The eleven hundred is made up.
+- I read that when this page was first written. Those are averages and they were different for grown people and students at some steps. Two hundred hours at an hour and a half every three weeks is about 133 coffees and that's seven years and eight months. A hundred and eighty walks of forty minutes is a hundred and twenty hours and the eleven hundred's made up.
