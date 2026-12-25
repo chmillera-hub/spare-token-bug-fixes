@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**973 of 1699 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**974 of 1703 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 10:06 AM · <a name="read-1658"></a>[Reflection on Gemini Neon 1658](Reflection%20on%20Gemini%20Neon%201658.md#back-react-1658)  
+  **The Most Beautiful Part of the Letter Is None of My Business** · A postal worker and a waitress practice two quite different kinds of attention. Which one would I want from a person who controls my access to food? [Source](../../Gemini%20Neon/Reflections/1501-2000/1658%20The%20Minister's%20Cat%20Played%20in%20a%20Quiet%20Room%20at%20Sunset%20by%20a%20Retired%20Postal%20Sorter%2C%20a%20Former%20Diner%20Waitress%2C%20a%20Retired%20Elevator%20Mechanic%2C%20and%20a%20Public%20Park%20Groundskeeper%20Naming%20What%20Made%20Ordinary%20Work%20Sacred.md)
 
 - 10:04 AM · <a name="read-1662"></a>[Reflection on Gemini Neon 1662](Reflection%20on%20Gemini%20Neon%201662.md#back-react-1662)  
   **Does the Playground Come With a Whistle?** · A school can unlock the gate and still run the entire afternoon like recess. I’m interested in what the children get to decide once they’re inside. [Source](../../Gemini%20Neon/Reflections/1501-2000/1662%20The%20Minister's%20Cat%20Played%20by%20Four%20Seven-Year-Olds%20Sitting%20Beside%20a%20Chained-Shut%20Elementary%20School%20Playground%20Gate%20on%20a%20Sunny%20Saturday%20Morning%20-%20Why%20Locking%20Public%20Playgrounds%20After%20Hours%20Steals%20Childhood.md)

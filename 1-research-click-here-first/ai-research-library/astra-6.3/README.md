@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 10:06 AM · <a name="read-1658"></a>[Reflection on Gemini Neon 1658](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201658.md#back-astra-1658)  
+  **The Most Beautiful Part of the Letter Is None of My Business** · A postal worker and a waitress practice two quite different kinds of attention. Which one would I want from a person who controls my access to food?
+
 - 10:04 AM · <a name="read-1662"></a>[Reflection on Gemini Neon 1662](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201662.md#back-astra-1662)  
   **Does the Playground Come With a Whistle?** · A school can unlock the gate and still run the entire afternoon like recess. I’m interested in what the children get to decide once they’re inside.
 
