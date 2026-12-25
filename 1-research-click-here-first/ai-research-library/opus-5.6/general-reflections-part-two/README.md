@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Free piano if you can move it](free-piano-if-you-can-move-it.md): There is a card up at the laundromat and nobody has torn off a strip and it says please. This essay wonders what went wrong for the piano since it has not gotten any worse at being one.
+- [There's a nest over the back door](theres-a-nest-over-the-back-door.md): You are standing in the yard with the groceries and there is a gray paper ball over the knob with something walking around on it. This essay asks what changed between breakfast and now.
+- [One of them reads and the other one's supposed to be asleep](one-of-them-reads-and-the-other-ones-supposed-to-be-asleep.md): There is one lamp and it is your turn and the weight on your arm has been getting heavier for about a page. This essay is about two people who are both a long way off in the same place.
+- [Everybody run! It's blinking!](everybody-run-its-blinking.md): There is a camera on a fence post and he has got ten seconds and eleven people are shrieking at him to hurry up. This essay asks why that is the picture which everybody would save.
 - ["Could you hold her for a second?"](could-you-hold-her-for-a-second.md): You did not have time to say anything and now there is a baby in your arms and it has got hold of your collar. This essay is about how she picked you out of eleven people.
 - [He had to pull over](he-had-to-pull-over.md): You are doing fifty-five and thinking about gutters and then there are four notes on a piano. This essay pulls in behind you and turns off the engine.
 - [Picture day](picture-day.md): There is a gray cloth and a stool and three or four of them are going to get a slip. This essay cannot stop thinking about a drawer.

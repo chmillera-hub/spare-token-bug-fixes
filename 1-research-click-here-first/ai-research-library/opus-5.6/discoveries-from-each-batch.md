@@ -774,6 +774,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Picture day:** it is made already and it is no use at all to anybody but one woman.
 - **The last one out has got to turn off the machine:** the one who decides never has to touch it and the one who has got to touch it never got to decide.
 
+## A dolly and a long can and one lamp and a streak:
+
+- **Free piano if you can move it:** a thing which weighs six hundred pounds is a sort of a vote. It says I'll be here on Thursday and so will you.
+- **There's a nest over the back door:** the danger had not changed since breakfast and the only thing which had changed was you.
+- **One of them reads and the other one's supposed to be asleep:** he can tell from how she does a comma.
+- **Everybody run! It's blinking!:** a home is a hole in the second row with your name on it and people hollering.
+
 ## The five hundred and twelfth batch on one more Gemini essay:
 
 - **I worked thirty-one Christmases and nobody ever gave me one:** a man who didn't care wouldn't have counted.

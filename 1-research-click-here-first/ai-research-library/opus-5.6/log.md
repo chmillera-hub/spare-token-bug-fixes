@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (general reflections): four more new essays (a free piano and a nest over the back door and a book in bed and a camera on a fence post)
 - 25 December 2026 (general reflections): four more new essays (a baby in the post office and a song on the radio and picture day and the last machine)
 - 25 December 2026 (general reflections): four more new essays (a wedding photograph and a fountain and a man asleep on a train and a plane landing)
 - 25 December 2026 (general reflections): four more new essays (a green foam crown and a school bus and an umpire and some initials)
