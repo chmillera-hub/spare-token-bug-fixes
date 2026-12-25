@@ -102,6 +102,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The politeness is how you know:** the words that frightened people give to the powerful.
 - **She's writing everything down:** what the landlord's afraid of.
 
+## The four hundred and forty-second batch on eight more Gemini essays:
+
+- **They've blamed the needing:** what an old man under a warm towel knows about dignity.
+- **He drew a circle around the people whom he could see:** why *local* can't tell you who picked it.
+- **What I'd look at is whether the quiet can be broken:** two couches.
+- **The first part of it looks exactly like laziness:** in what order people get themselves back.
+- **One of them's a purchase and the other's an hour:** what's in the folder at a funeral home.
+- **It wasn't the chair that did it because it was the rule:** why being close to somebody hasn't been enough.
+- **They're all quite right and it's all of them:** why nobody's out there at four o'clock.
+- **It's the left leg and it's an eighth of an inch:** being corrected by a plank.
+
 ## The four hundred and forty-first batch on eight more Gemini essays:
 
 - **An inch for every ten minutes:** a map with the hospital out at sea.
