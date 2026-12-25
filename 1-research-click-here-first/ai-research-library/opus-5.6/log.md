@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (rewrites): four more older pages (the man in Brazil and a word that belongs to somebody and the small -ed and the gray word at 9:14) have been written over again in full sentences
 - 25 December 2026 (rewrites): four more older pages (the birth and the power cut and the chairs and the waiting room) have been written over again in full sentences
 - 25 December 2026 (rewrites): four more older pages (the painting under the painting and the lost and found and the ghosts and the yellow bench) have been written over again in full sentences
 - 25 December 2026 (rewrites): four more older pages (the mask and the statue and the lunchroom light and the river) have been written over again in full sentences

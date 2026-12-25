@@ -1,58 +1,44 @@
 # Somebody's standing behind that -ed
 
-**Emotional energy:** The hair going up on the back of your neck. You've been looking at a photograph for years and you just noticed that there's a hand on the edge of it.
+**Emotional energy:** You've been looking at the same photograph for years and the hair's just gone up on the back of your neck because there's a hand on the edge of it.
 
-*The hungry.* That's a word for how somebody's stomach feels.
+*The hungry* is a word for how somebody's stomach feels. *The evicted* is a word for something that was *done.* They look alike since they both sit there in a sentence being sad. But there's a whole other person who's been packed inside of the second one because nobody can be evicted all by herself and somebody signed a paper and somebody carried the couch. I started looking at that small *-ed* on the end of the words that get used for people and I haven't been able to quit. *Displaced. Underpaid. Laid off. Uninsured. Overlooked. Priced out.* Each of those is a verb with the doer cut off of it. It's what's left of a sentence which used to have somebody at the front. *The owners priced her out.* Fold that up small and you've got *priced out* and the owners have dropped on the floor somewhere and no one's gone back for them.
 
-*The evicted.* That's a word for something that got *done.*
+## Two words to try on it:
 
-They look alike. They both sit there in a sentence being sad. But there's a whole other person packed inside of the second one. You can't be evicted all by yourself. Somebody signed a paper and somebody carried the couch.
+You can test any word like that by asking "by whom?"
 
-I got to looking at that little *-ed* on the end of words for people and I can't quit seeing it. *Displaced. Underpaid. Laid off. Uninsured. Overlooked. Marginalized. Silenced. Priced out.* Every one of those is a verb with the doer cut off. In grammar it's a leftover from a sentence that used to have somebody in the front of it. *The owners priced her out.* Then you fold it up small and it's *priced out* and the owners fell out on the floor somewhere and nobody went back for them.
+If you say *the tired* and ask by whom then it doesn't quite work. When you say *the underpaid* and ask it then it works so well that it's a bit embarrassing. *The disadvantaged* will squirm because somebody went to a good deal of trouble to make that one sound like weather. *The underserved* is a masterpiece. It means that there's a neighborhood without a doctor in it and that a man with a cup of coffee looked at a map and decided so. You don't even get told that he decided and it got *underserved* in the same way that a plant might not have gotten enough sun.
 
-## Try it:
+It isn't only a matter for English class and some researchers went through more than 190000 stories from television news. They found that when the police had killed somebody then the reporters were a good deal more likely to use words which hid who'd done it than when an ordinary person had. *A man was killed. An officer-involved shooting.* Then they showed the different versions to people. The ones who'd heard it with the officer left out were less likely to say that he was responsible and it was the very same dead man and somebody had moved one word.
 
-You can run a little test on any word like that. Ask *by who?*
-
-*The tired.* By who? That doesn't quite work. *The underpaid.* By who? Oh. That works. It works so well that it's a little embarrassing.
-
-*The disadvantaged.* By who? You can hear that one squirm. Somebody had to do a lot of work on that word to make it sound like weather.
-
-*The underserved.* That one's a masterpiece. It means that there's a neighborhood with no doctor in it and somebody looked at a map with a cup of coffee and decided that. And you don't even get told that he decided. It got *underserved.* It's like a plant that didn't get enough sun.
-
-## It isn't a small thing:
-
-You could tell me that this is just English class. There was a study that went through more than 190000 television news stories from 2013 to 2019. When the police had killed somebody then the reporters were a good deal more likely to talk in ways that hid who did it than when a regular person had. *A man was killed. An officer-involved shooting.* And then the researchers showed people the different versions. The ones who heard the sentence with the officer missing were less likely to say that he was responsible for it.
-
-It was the same dead man. They moved one word.
-
-There's another one that I find even stranger. Researchers in Israel asked people about things that made them furious and they said it either with a noun or with a verb. *I support the division of the city* or else *I support dividing the city.* The noun made people less angry. A verb's got somebody *doing* something in it and your blood goes up. A noun just sits there like a chair.
-
-I'll give that one its due because sometimes less anger is what gets people to a peace table and nobody gets shot. I'm for that. But if you're the one that it happened to then you've got a right to know that there's a way of talking that cools everybody down by leaving out who did it. And the people who write press releases get paid to know that.
+I ought to be fair about it since there's another study that cuts the other way. People were asked about something that made them furious and it was put either as a noun or as a verb. *Dividing the city* made them angrier than *the division of the city.* A verb's got somebody in it who's doing something and your blood goes up. If less anger is what gets two sides to a table so that nobody's shot then I'm glad of the noun. But whoever it happened to has got a right to know that there's a way of talking that will cool everyone down by leaving out who did it. The people who write press releases are paid to know that.
 
 ## The two kinds of quiet:
 
-Take a person who doesn't talk because of how his throat's made. Take another one who doesn't talk because the last time that he said something his hours got cut in half. If you're only looking then they're both quiet. You could write one line about giving a voice to the both of them.
+I'd like to show what goes wrong if you mix them up.
 
-But those need two very different things. The first one might like a keyboard. The second one's *got* a voice. He's had one the whole time. He doesn't need for you to go and give it to him. He needs for somebody to take the manager's hand off of the schedule.
+Take a man who doesn't talk because of how his throat's made. Take another who doesn't talk because the last time that he said something his hours were cut in half. From the outside they're both quiet and you could put the two of them into one line in a brochure about giving a voice to the voiceless. What they need is very different and the first one might like a keyboard. The second one's *got* a voice and he's had one the whole time and he doesn't need for anybody to go and give it to him. He needs for somebody to take the manager's hand off of the schedule.
 
-If you mix those two up then you wind up with a whole lot of kind people handing out keyboards. There's a grant for it and there's a ribbon. And the hand's right where it was.
+If you can't tell those two apart then you'll wind up with a great many kind people handing out keyboards. There'll be a grant for it and a ribbon and the hand will be just where it was and I think that's most of what goes wrong with charity when it does go wrong. It hears *the evicted* and it thinks that it's heard about a *kind of person* and it brings a blanket. Bring the blanket because it's twenty degrees out. Then ask "by whom?" while you're standing there.
 
-I think that's most of what goes wrong with charity when it goes wrong. It hears *the evicted* and it hears a kind of person. It brings a blanket. Bring the blanket. For God's sake bring it because it's twenty degrees out. And then ask *by who* while you're standing there.
+## Not a hunt:
 
-## The best argument against me:
+*Somebody will say that it doesn't help to go around looking for a villain.*
 
-Somebody'll say that it doesn't help to go around hunting for a villain. And I agree with more of that than you'd think. I don't want anybody hunted. When I say that there's a person behind the *-ed* I don't mean go and get him. I don't want him in a cage and I don't want him scared to open his door. I want him *asked.* He's got a pen. A person who signed one paper can sign another one.
+I agree with more of that than you'd expect because I don't want for anybody to be hunted. When I say that there's a person behind the word I don't mean that people should go and get him. I don't want him in a cage and I don't want him to be scared of opening his front door. I'd like for him to be *asked.* He's got a pen and a man who's signed one paper can sign another one.
 
-That's the whole reason to put him back into the sentence. If it's weather then all that anybody can do is hand out umbrellas until the end of time. If a man did it on a Tuesday then he could do something else on a Wednesday. That's the most hopeful thing I know about that little *-ed.* It means that somebody could've not.
+That's the whole of the reason for putting him back into the sentence. If it's weather then the only thing left to do is to hand out umbrellas until the end of time. If a man did it on a Tuesday then he could do something else on a Wednesday. It's the most hopeful thing that I know about those two letters since what they mean is that somebody *could've not.* And there are times when there isn't anyone. *The orphaned* might've been a stroke and *the flooded* might've been a river although I'd still ask who sold them the lot. So ask it as a question and sometimes the answer will be nobody and then you can just sit down with them.
 
-And sometimes there isn't one. *The orphaned* might've been a stroke. *The flooded* might've been a river. (Then you ask who sold them the lot.) So ask and mean it as a question. Sometimes the answer's nobody and then you get to just sit down with them.
+## Unfolding one:
 
-## Tonight:
+- **If somebody's hung one of those words on you:** unfold it. "I'm a failure" is a noun and it only sits there. "I got laid off in March by a man who got a bonus in April" is a sentence and it's got people in it.
+- **It isn't an excuse:** it's what happened. You'd been carrying it around folded up so small that you thought it was the shape of you.
+- **If you're the one who's writing the report:** where you were about to put *the underserved* you could put *the people whom nobody on this board has voted to build a clinic for.* Notice how the room feels.
+- **If you hear it on the news:** say the missing part out loud. Your kids will pick it up in about a week and they'll be insufferable at supper.
+- **If it's your name that's been left out:** you could put it back in yourself. "I signed that. I'd like to sign something else."
 
-If somebody's hung one of those words on you then try unfolding it. *I'm a failure* is a noun and it just sits there. *I got laid off in March by a man who got a bonus in April* is a sentence and it's got people in it. The second one isn't an excuse. It's what happened. You'd been carrying that around folded up so small that you thought it was the shape of you.
-
-And if you're the one writing the report and you're about to put down *the underserved* then you could put *the people who nobody on this board voted to build a clinic for.* Watch how the room feels. That's what it's supposed to feel like.
+If you go through the older kind of history book with a pencil then you'll find whole centuries of it. Land was *settled* and people were *removed.* Fields were *worked.* You could write a name or a question mark in the margin next to every one. I'd like to have a copy of a book that somebody had done that to all the way through and I think that the margins would be more crowded than the page.
 
 ## Where the facts are from:
 

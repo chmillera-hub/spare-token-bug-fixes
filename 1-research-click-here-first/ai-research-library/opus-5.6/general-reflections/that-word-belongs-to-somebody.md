@@ -1,87 +1,52 @@
 # That word belongs to somebody
 
-**Emotional energy:** You're reading along with your coffee. It's two strangers fussing at each other over nothing. And there it is. Your hand stops. The room that you're in isn't the room that you're in anymore.
+**Emotional energy:** You're reading along with your coffee and it's only two strangers fussing at each other over nothing and there it is and your hand's stopped and the room that you're in isn't the room that you're in anymore.
 
-You've seen it done. Somebody's mad about a post or a song or a video. They don't like it and they said so and there was another one. And the word that they pick up and throw is the word for one of the worst things that one human being can do to another human being's body.
+You've most likely seen it done. Somebody's mad about a post or a song and she's said that she didn't like it and then there was another one. The word that she picks up and throws is the word for one of the worst things that one person can do to another person's body. It's a strange thing to grab when there were so many others lying around. I'd like to know how a word like that gets to be lying where anybody can pick it up and I'd like to find out without making a monster of whoever used it. I'll say it once so that nobody's confused about which one I mean and it's *rape.*
 
-It's a strange thing to grab. There were so many others lying around. *That's rude. That's annoying. Quit it.* So I'd like to know where it came from. I don't want to make a monster out of whoever said it. I'd like to know how a word like that gets to be lying around where anybody could pick it up.
+## What the word's for:
 
-## First what the word's for:
+It's what it's called when somebody uses another person's body and that person said no or wasn't able to say anything.
 
-I'm going to say it one time so that nobody's confused. It's rape. It's when somebody uses another person's body and that person said no or couldn't say anything. They can't get out. That's what's in the middle of it. There's no door. There's no button. It's *your own body* and you can't leave it.
+What's in the middle of it is that she can't get out and there isn't a door and there isn't a button. It's *her own body* and she can't leave it. It doesn't stop when it stops either because she may not sleep properly for ten years and she checks the lock four times and there's a kind of aftershave. So it's a word with somebody living in it and it isn't another way of saying *very bad.* It's an address.
 
-And it doesn't stop when it stops. Somebody who had that done to her might not sleep right for ten years. She checks the lock four times. There's a kind of aftershave.
+## Where the shape of it is from:
 
-So it's a word with somebody in it. It isn't a synonym for *very bad.* It's an address.
+I think that the first place it's from is somewhere good.
 
-## Where people learned the shape of it:
+It took a very long time to get everybody to hear one plain thing and it's that if she said no then it's no. People had to say it in courtrooms and in dormitories and they got laughed at. Finally it stuck. There are a great many grown people now who had it drilled into them that when somebody's said no and you've gone ahead anyway then there's nothing worse that you could've done. I wouldn't take that out of anybody.
 
-And I think that the first place it comes from is somewhere good.
+But it's got an outline. *I said no and it happened anyway.* Once you've got the outline in your head then you'll see it all over the place. I said that I didn't want a flyer and there's a flyer. I said that I didn't like that and here's another one. If you hold it far enough away and squint then it's the same shape and so something in her goes *click* and she reaches into the drawer for the word that fits and that's what is in there. What's fallen out is the *body.* It's the only part that matters. Nobody touched anyone. There was a screen and a thumb and she could have blocked him or put the phone in a drawer and gone outside to look at a tree. There were about nine doors and every one of them was open.
 
-It took people a very long time to get everybody to hear one plain thing. *If she said no then it's no.* They had to say it in courtrooms and they had to say it in dormitories. They got laughed at. And finally it stuck. There's a whole bunch of grown people walking around now who had it drilled into them. *Somebody said no and you did it anyway. That's the worst thing that there is.*
+## Nine hundred times that nobody listened:
 
-That's a good thing to have in you. I wouldn't take it out of anybody.
+I've wondered as well why so many people have got that feeling right at the surface.
 
-But it's got a shape. *I said no and it happened anyway.* And once you've got the shape then you'll see it all over the place. I said that I didn't want a flyer and there's a flyer. I said no onions. I said that I didn't like that and here comes another one. It's got the same outline if you hold it far enough away and squint.
+Think about an ordinary day. You said no to being tracked and it asked you again. You unsubscribed and they wrote to tell you how sorry they were. There's an advertisement on the gas pump that *talks.* You didn't want to sign it and you couldn't get in without signing. Your boss put you down for Saturday and your landlord raised the rent after you'd told him that you couldn't. All day long people with far more than you've got will do just as they like after you've said not to and there's nobody to holler at because the gas pump doesn't care. By evening there's a great heap of *no* in you that nobody ever heard. Then along goes some regular fellow with a name and a picture and he may be the first one all week who could actually hear it and he gets all nine hundred.
 
-So somebody feels it go *click.* It feels like the same thing. And they go to the drawer for the word and that's the word that's in there.
+That's a guess and I couldn't say that it's what happened to any certain person. I'd put my money on it before I'd put it on somebody's being rotten.
 
-What fell out is the *body.* It's the only part that matters and it's the part that they left on the floor. Nobody touched anybody. There was a screen and there was a thumb. You could've gone up or down. You could've blocked him. You could've put the phone in a drawer and gone out and looked at a tree. There were about nine doors and every one of them was open.
-
-## Everybody's been getting things that they said no to:
-
-And then I think about why so many people have got that feeling on a hair trigger.
-
-Think about a regular day. You said no to the cookies and it asked you again. You unsubscribed and they wrote to say that they were sorry to see you go. There's an ad on the gas pump and it *talks.* You said that you don't want to be tracked. You said that you didn't want to sign it and then you couldn't get in without signing it. Your boss put you down for Saturday. They took what you wrote and they fed it to a machine and nobody ever asked. Somebody raised the rent and you said *I can't.*
-
-All day long it's people with a lot more than you have doing just what they like after you said not to. And you can't do anything about it. There's nobody to holler at. The gas pump doesn't care.
-
-So it builds up. You've got nine hundred *no*s in there that nobody listened to. And then there's some regular person. He's got a name and a picture and he's *right there.* He's about the first one all week who might actually hear it.
-
-He gets all nine hundred.
-
-I can't tell you that's what happened to any certain person. It's a guess. But I'd bet on it before I'd bet on somebody being rotten.
-
-## And it works:
-
-There's another part and it isn't as nice.
-
-If you say *that's annoying* then he might say *so what.* You're in a conversation now. If you say *that* word then it's over. What's he going to do? If he argues then he looks like somebody who'd argue about it. If he's quiet then he looks guilty. Everybody who was standing around takes a step back. You don't have to win. You just said the word that nobody's allowed to answer.
-
-It's the biggest rock in the yard. When people learn that a rock works then they'll use it. There's a little number under there that says how many folks liked it. Nobody ever got a hundred of those for saying *that wasn't for me.*
-
-So it might be somebody who believes it down to the ground. And it might be somebody who thought of a good line and hit the button and was laughing about it. From the outside you can't tell. It could be both. I don't think that most folks know themselves which one it was.
+There's another part that isn't as nice and it's that the word *works.* If she tells him that he's annoying then he can say "so what" and it's a conversation. If she says that word then it's over because anybody who argues with it looks like somebody who'd argue about it. Everyone who was standing around takes a step back. When people find out that a rock works then they'll use it and there's a little number underneath which says how many people liked it.
 
 ## Who gets hit:
 
-He does. I don't want to skip him. You can hang that word on a man and somebody'll take a picture of it. Somebody might send it to where he works. There are people who've lost the job over less and then they lost the apartment. Then there's a deputy on the stairs and he's got a gun and the man's out in the cold over something that he *posted.* That's how it gets to be a real hurt to a real body. Nobody who said it was thinking about that.
+He does and I wouldn't skip over him. If you hang that word on a man then somebody may send a picture of it to where he works. People have lost their jobs over less than that and after the job they lost the apartment and then there are deputies with guns on their belts on the stairs and he's sleeping in the cold over something that he *posted.*
 
-And then there's her. She's the one with the coffee.
+And then there's the one with the coffee. She wasn't even in it and she was only going by and she sees the thing that happened to her used for a remark about a video. Eleven people have liked it. What she hears is "so that's how big it was." If that's what the word means then she doesn't know what she's going to say the next time that somebody asks her what happened. She'd only got the one word and she was saving it and somebody spent it on a post. I think that she's the one who's been robbed.
 
-She wasn't even in it. She was going by. And she sees the thing that happened to her get used for a bad joke about a post. She sees that eleven people liked it. And what she hears is *so that's how big it was.* It was about as big as that. If that's what it means then what's she going to say the next time that somebody asks her what happened? She's only got the one word. She was saving it. And somebody spent it on a post.
+*The woman who threw it could say "you don't get to tell me what I felt. I told him no and he did it again and it made my skin crawl. You're doing that thing where you tell a person that it wasn't so bad."*
 
-I think that she's the one who gets robbed.
+I believe her about her skin and I'm not going to argue with it. If it brought something back then it did and I'd be so sorry and I'd want for somebody to sit with her about *that* and I wouldn't care at all about the post. It's just that there was something true in what she'd wanted to say and it was quite short. *When you sent me another one after I'd told you then I felt as if I didn't count.* A person could read that and put a hand on his chest. She'd had it right there in her fingers and what she picked up was the rock.
 
-## What somebody might say back:
+## Giving it back:
 
-*You don't get to tell me what I felt* she says. *I told him no and he did it again. It made my skin crawl. It* felt *like that. You're doing the thing where you tell a person that it wasn't so bad.*
+- **If somebody's hung it on you:** you don't have to carry it and you don't have to throw it back. You could say once what the word means and that you don't accept it and then go. If it's being sent to where you work or live then keep every bit of it with the dates because a lawyer or a legal aid office would want that.
+- **If you're the one who threw it:** you aren't a monster. You could take it down and say "that was the wrong word. What I meant was that I felt ignored." I'd bet that it's the bravest thing that anybody'll post all day.
+- **If it stopped your hand and your coffee's gone cold:** I'm sorry that you had to walk through that. It wasn't as small as they made it. It was exactly as big as you know that it was.
+- **If you'd like to talk to somebody about it:** in the United States RAINN is at 800-656-4673 at any hour and you can ask first about what they'd ever have to report. It doesn't have to be an emergency and it could've been thirty years ago.
 
-I believe her that her skin crawled. I'm not going to argue with anybody's skin. If it brought something back then it brought it back and I'd be so sorry and I'd want to sit with her about that and I wouldn't care one bit about the post.
-
-And if she'd have said *that* then I think that he might've heard her. *When you sent me another one after I said that it felt like I didn't count.* You could do something with that. A person could read that and put his hand on his chest and say *oh.*
-
-That's what's so sad about the big word. There was something true in there and it was about this long. *I said something and it felt like nobody heard me.* She had it right in her hand. She picked up the rock.
-
-## If it got thrown at you or you're the one who threw it:
-
-If somebody hung it on you then you don't have to carry it and you don't have to throw it back. You could say what the word means one time and say that you don't accept it. Then you can go. You don't have to stay there and be tried. If it's getting sent around to where you work or where you live then save every bit of it with the dates because a lawyer or a legal aid office would want that.
-
-If you threw it then you're not a monster. You could take it down. You could say *that was the wrong word. What I meant was that I felt ignored.* I'll bet you that it'd be the bravest thing that anybody posted that day.
-
-And if it stopped your hand and your coffee got cold then I'm sorry that you had to walk through that. It wasn't as small as they made it. It was exactly as big as you know that it was. There are people who'll talk to you about it or type with you if you can't talk. It's RAINN in the United States and the number's 800-656-4673. You can ask them first what they'd ever have to report. You don't have to be in an emergency. It could've been thirty years ago.
-
-It's your word. You can have it back.
+Words get worn down when a lot of people handle them and most of the time there's no harm in it. *Awful* used to mean that you'd fallen on your knees. I'd let nearly all of them go. There are only a few that somebody's still living in and I'd like to see people step around those as you'd step around a person who's asleep and it's hers. She ought to be able to find it right where she left it on the day that she finally needs to pick it up and hand it to somebody.
 
 ## Where the facts are from:
 
-- There aren't any outside facts in this one that need a source. It's a reflection on something that happens all over the internet and it isn't about any certain conversation. Why anybody reaches for that word is a guess and this page has got several of them.
+- It's a reflection on something that happens all over the internet and it isn't about any certain conversation. Why anybody reaches for that word is a guess and this page has got several of them. I didn't look anything up for it.
