@@ -31,6 +31,8 @@ It's one chatbot wearing a lot of hats. The baker's word isn't what bakers think
 
 ## The rounds with the newest at the top:
 
+- [In round sixteen the cat goes round the table and has a word for everybody](round-sixteen-the-cat-goes-round-the-table.md): After fifteen rounds of being described the cat gets a turn at describing. She goes from lap to lap and gives one word to everybody. None of her words are about money or manners and the king does very badly.
+- [In round fifteen everybody gets the same word and it's *quiet*](round-fifteen-everybody-gets-the-same-word.md): The rule's turned inside out and all ten players are given the same word which is quiet. Each of them has to say what sort of quiet the cat is and it turns out that they've got ten different words after all.
 - [In round fourteen everybody answers as the person who frightens them](round-fourteen-everybody-sits-in-the-chair-of-the-one-they-are-afraid-of.md): Each player has to answer as the person who frightens him the most. The tenant plays the landlord and the landlord plays somebody nobody expected. What people think that the powerful are thinking.
 - [In round thirteen the cat has been gone for three days](round-thirteen-the-cat-has-been-gone-for-three-days.md): The same ten players answer the same question on a night when the cat hasn't been home since Tuesday. Hardly anybody uses an adjective and the king has a surprise in him.
 - [Round twelve is played twice and the rent gets paid in the middle](round-twelve-the-same-table-with-the-rent-paid.md): The players go around once as usual. Then the Minister tells them that everyone's home and food are safe for good and they go around again with the same cat. The words change and so does who's talking to whom.

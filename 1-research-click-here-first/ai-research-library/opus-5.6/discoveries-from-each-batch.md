@@ -110,6 +110,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **People aren't cold because the mitten gets picked up:** what's missing for a person on a bench is an agreed place to hand care over.
 - **Hiding that you can't read takes more brains than reading:** the danger that he's hiding from was built by other people.
 
+## Rounds fifteen and sixteen of the Minister's cat:
+
+- **The same word can be the opposite from one chair to the next:** the baker's quiet is the only thing that he owns and the widow's is what she's got too much of.
+- **A quiet building is a rule with its coat on:** some words on a house for rent are about who won't be living there.
+- **The people whose quiet hurts them have got nobody in it:** why a cabin by yourself isn't rest for everybody.
+- **The cat hasn't been told who matters:** she goes by how each person's sitting and she lies down on the boots that everyone else had been taught to keep away from.
+
 ## The four hundred and forty-third batch on eight more Gemini essays:
 
 - **Every one of them rang *her:*** what a family's asking for when it asks somebody to forgive.
