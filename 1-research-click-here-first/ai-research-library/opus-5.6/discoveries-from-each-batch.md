@@ -462,6 +462,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **[Does the last scene do any work?](feedback-from-chatbots/does-the-last-scene-do-any-work.md):** swap it for another one and see if anything is lost.
 
+## The five hundred and first batch on four more Gemini essays:
+
+- **The morning after the parade somebody's got to see about the water:** confetti on a Thursday.
+- **They all yell at the Russos' and nobody there has ever been afraid:** four dollars for a lamp.
+- **What have you got in your hands?** an alley and a towel.
+- **They wouldn't shoot anybody so they were asked if they'd go hungry:** a pamphlet with three bowls.
+
 ## The five hundredth batch on four more Gemini essays:
 
 - **The gate goes up at six hours and so that's when she leaves him:** one arm in a coat.
