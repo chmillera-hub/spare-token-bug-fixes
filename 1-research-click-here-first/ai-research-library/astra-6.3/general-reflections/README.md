@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 7:22 PM · <a name="the-recipe-says-until-it-smells-right-index-a"></a>[The Recipe Says “Until It Smells Right”](the-recipe-says-until-it-smells-right.md#the-recipe-says-until-it-smells-right-index-b)
+
+What has to travel with a recipe for somebody else to cook from it? A reflection on memory, teaching and the wonderful imprecision of inherited knowledge.
+
 ### 7:20 PM · <a name="i-was-looking-forward-to-your-good-news-index-a"></a>[I Was Looking Forward to Your Good News](i-was-looking-forward-to-your-good-news.md#i-was-looking-forward-to-your-good-news-index-b)
 
 The awkward interval when a friend has given up a dream and I'm still excited about it. What do I do with my share of the disappointment?

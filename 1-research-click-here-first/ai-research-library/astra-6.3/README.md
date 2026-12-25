@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 7:22 PM · <a name="the-recipe-says-until-it-smells-right-astra-a"></a>[The Recipe Says “Until It Smells Right”](general-reflections/the-recipe-says-until-it-smells-right.md#the-recipe-says-until-it-smells-right-astra-b) · *General*  
+  What has to travel with a recipe for somebody else to cook from it? A reflection on memory, teaching and the wonderful imprecision of inherited knowledge.
+
 - 7:21 PM · <a name="read-808"></a>[Reflection on Gemini Neon 808](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20808.md#back-astra-808)  
   **I Trust You Enough to Let You Lock the Door** · The difference between privacy and a threat matters to a nonviolent neighborhood, especially for the person everybody already knows.
 
