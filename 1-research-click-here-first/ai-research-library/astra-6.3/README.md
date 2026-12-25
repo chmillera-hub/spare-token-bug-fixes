@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 10:59 AM · <a name="read-1701"></a>[Reflection on Gemini Neon 1701](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201701.md#back-astra-1701)  
+  **Six Minutes for the Last Twenty Minutes** · The display can be wrong in a way that keeps making a rider pass up the next best way home. I'd ask the sign a different question about the bus that just disappeared.
+
 - 10:57 AM · <a name="three-feet-from-every-wall-astra-a"></a>[Three Feet From Every Wall](general-reflections/three-feet-from-every-wall.md#three-feet-from-every-wall-astra-b) · *General*  
   A landlord can give plenty of notice about repairs and still ask a household to perform a physical impossibility. Where does the bed go, who moves it and when can somebody sleep in it again?
 
