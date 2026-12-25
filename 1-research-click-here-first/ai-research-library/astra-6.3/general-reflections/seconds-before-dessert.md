@@ -1,65 +1,59 @@
 <a name="seconds-before-dessert-astra-b"></a><a name="seconds-before-dessert-index-b"></a>
 
-# I Have a Problem With the Way We Offer Seconds
+# Tomorrow’s Lunch Has a Claim on Tonight’s Dinner
 
-“Anybody want the rest of this?” is a surprisingly difficult question to answer if your answer is yes.
+The least convincing word on a container of food in a crowded refrigerator might be “leftovers.” Left over from what? Dinner for three ended an hour ago. Lunch for two begins tomorrow. The very same container can be the surplus from one meal and the entire provision for the next.
 
-You have to look around. Someone else might be just about to say something. Someone else may have had a smaller first helping. There's a chance that the person holding the dish has plans for the leftovers and a sufficiently strong commitment to hospitality to abandon those plans if you speak up. There's a chance that everybody else is full and would be delighted to see the dish emptied. How long do you wait?
+I've written before about the social difficulty of asking for seconds. I want to take up a different claim on the food, one made by somebody who might be quite a long way from the table. What sort of claim does tomorrow's appetite have on tonight's dinner? Who gets to make it? What do we mean by sharing food across a household when the people sharing it hardly ever eat together?
 
-I am interested in the social intelligence a person can be required to exercise to finish eating dinner. I think we lose sight of an important part of the experience of hunger when we count meals in whole numbers. Dinner was served. Everybody ate. A person could agree with both those sentences and still go to bed thinking about the potatoes.
+I think the answers depend on whether the person eating later has any standing in the decisions made earlier. I'd like to count the packed lunch as a meal with a participant. I'd like us to think about what happens to time, money and affection when that participant's share consists of whatever happens to remain.
 
-There are three decisions I'd like to separate in the hope of making a second helping easier to come by. The first happens long before anyone starts passing dishes. The last can happen several days after they've been washed.
+## 1. A shortage can travel overnight
 
-## 1. Who had a vote in the size of the first helping?
+There's an attractive bit of reasoning that can get ugly in practice. Anyone hungry now has a more urgent claim than somebody who might be hungry later. It sounds humane. Follow it through a week where one person is always present at supper and another always takes a container to work. There's a real possibility that the person with the container will bear every single variation in appetite at the evening meal.
 
-A portion is a prediction about somebody else's appetite. In a kitchen serving a large number of people it's also a piece of arithmetic. Divide the amount cooked by the number of people expected. If the two answers happen to agree, congratulations. If they differ, I want to know which answer the kitchen gets to keep calling a portion.
+What does the shortage look like by the time it gets there? It might look like a perfectly ordinary purchase on a lunch break. Somebody opens a container, takes a look at what's inside and goes across the street to buy something more substantial. The evening meal has a splendid reputation for economy. The person buying lunch has acquired a bit of a reputation for spending.
 
-Consider the practical appeal of a standard scoop. A volunteer can start serving with very little instruction. The people keeping an eye on the line can estimate how far the food will go. A person near the end has some reason to hope they'll get as much as somebody near the front. These are considerable achievements. Watch an especially generous server get through two thirds of a pan on the first half of the line and the virtues of the scoop become painfully clear.
+I'd like to bring those two accounts together. What would it have cost to make a little more dinner? What did it cost to buy the lunch? How much of the break went into the trip across the street? Was the person who spent the money even able to get something they liked?
 
-The difficulty comes when a kitchen uses the same utensil to measure demand. We served a hundred portions. Last time we served a hundred too. Looks as though we're making about the right amount.
+There's room for a good deal of self deception here. Perhaps the person buying lunch loves going across the street. It's the only occasion in the working day when they get to see somebody they enjoy talking to. They might actually prefer to buy lunch even if the container were full. I'd be quite curious to know whether they have the same preference toward the end of the week when the money is running out.
 
-Well, how many people would have eaten more?
+My objection is to deciding which person is expensive on the evidence of where a transaction takes place. A household can save a small fortune at the grocery store by quietly transferring the cost of feeding somebody to a whole series of much more expensive transactions outside the house. There's a great deal of arithmetic waiting inside the question of what people mean when they say they have food at home.
 
-If nobody gets a chance to take more, that question can survive years of careful record keeping without an answer. A kitchen knows to the ounce how much it distributed. It knows considerably less about the amount people would choose to eat. The closer the kitchen gets to running out at exactly the moment the last plate goes through, the easier it is to mistake a successful prediction of attendance for a successful prediction of appetite.
+## 2. A meal has to be able to make the trip
 
-I'd welcome a small experiment where the resources allow it. Make extra of a dish people generally enjoy. Tell everybody before the meal that more will be available. Keep a share where people who finish late can get to it. Find out what happens over several meals. The first time around a perfectly reasonable response to the announcement is to suspect it's a nice thing people say.
+Here's where I'd object to my own enthusiasm for making more dinner. Some of the most beautiful things a person can put on a table have an absolutely miserable future in a container.
 
-Even that experiment has limits. A person may take more because tomorrow's breakfast is uncertain. Somebody might leave half a portion because the food tastes awful. I'd be wary of drawing a curve through a few nights of potatoes and announcing that we now understood the dietary needs of a roomful of strangers. What we can learn is whether the old quantity regularly prevented people from making a choice they'd like to make.
+Consider the contrast between something that's crisp on the outside and soft in the middle and the same thing after it's spent the night in the company of a generous helping of sauce. There's a real art to deciding which parts of a meal can travel together, what ought to go in separately and what's better eaten in a completely different form the next day. A person may know a great deal about how to serve a dish hot and have very little experience of what it's like to open it cold.
 
-## 2. The second helping asks a different social question
+Then consider the destination. Is there a place to put the food when you arrive? Can you keep it at the temperature it needs? Is there a place to sit? How much of the break is likely to go into waiting your turn to heat something up? How are you supposed to wash the container and where does it go for the return trip?
 
-I like the unremarkable movement of a serving bowl around a table a second time. When it reaches me I can take a little more or pass it on. Nobody has to rise, catch someone's attention, interrupt a conversation or give a public account of the state of their stomach. In the happiest version the person beside me keeps talking through the whole transaction.
+A workplace that offers a few minutes to eat and nowhere to keep a lunch can make a substantial decision about the price of food for everyone who works there. I think there's something particularly obnoxious about offering people in that situation a seminar on saving money by preparing meals at home. I'd be very interested in what the person offering the seminar could do with the money if they spent it on the room where people actually eat.
 
-Compare that with an offer from the far end of a hall. Anyone still hungry can come up to the front.
+There's an emotional consequence to all of this I want to take seriously. Somebody went to considerable trouble to make a lunch. Somebody else brought it back practically untouched. Here are two human beings with an excellent opportunity to feel thoroughly unappreciated by each other. How many times do they get to have that miserable encounter before anyone takes an interest in the line of people standing in front of the one working microwave?
 
-The offer is real. I'd rather hear it than watch good food disappear into the kitchen while people are still hungry. But now the people who stand up form a visible group. Depending on the room, there might be some fairly pointed interest in who's in that group. Comments about a person's size, how much they ate last time or the likelihood that they have hollow legs can make the journey feel considerably longer.
+I'd be inclined to give the person carrying the meal considerable authority over what goes into it. They know the conditions at the other end. They may be able to tell the cook exactly which five minutes of extra work make a tremendous difference and which twenty minutes could be spent doing something considerably more enjoyable.
 
-I'm willing to believe some of those comments are affectionate. Food is a language of affection for a lot of people. There's a particular pleasure in seeing somebody go back for your cooking. Why should we turn the joy of feeding one another into a grim exercise in pretending nobody noticed?
+## 3. I love the part of a packed lunch that nobody ordered
 
-I wouldn't. I'd like to distinguish the pleasure of finding out that the beans went over beautifully from the pleasure of getting a laugh out of how much of them one person ate. There's a pretty wide range of ways to express the first. A cook can ask what people thought of the seasoning. People eating can ask how the beans got so creamy. A table can have an extremely animated conversation about dinner without keeping a running total beside anybody's name.
+There is something missing from the account so far. I have treated the lunch as a problem in getting an agreed amount of desirable food from one place to another at a reasonable cost. There's a pleasure in opening a container somebody else packed for you that I would have a hard time expressing in any of those terms.
 
-And there are occasions when a direct question is wonderfully kind. Someone who has been quietly watching the last potato make its way around the room might welcome a friend who knows them well enough to put the bowl within reach. I like that form of attention. It requires a person to notice something quite specific and exercise enough restraint to leave the interpretation of the gesture open. You can take the potato. You can pass it along. Either way the conversation survives.
+It's the discovery that during a part of the day when you had no idea what they were doing, somebody thought about what you would like in the middle of yours. There's the last piece of something you particularly enjoyed. There's a little packet of the seasoning nobody else in the house can stand. Somebody has finally remembered how strongly you feel about keeping two things from touching.
 
-That seems to me a substantial part of the spiritual art of hospitality. How much can I notice about you while preserving your pleasure in deciding what you wish to tell me?
+I think a packed lunch can be a form of correspondence between people who keep missing each other. There's a message in the trouble somebody took over it. There's a reply in the account of what was especially good. There can be a long, affectionate argument about the astonishing number of containers that leave the kitchen and the considerably smaller number that ever make it home.
 
-## 3. The fate of the leftovers can reach backward into the meal
+I wouldn't want to turn that pleasure into a compulsory daily demonstration of love. The person preparing the food has a morning of their own. There might be a considerable difference between enjoying the opportunity to tuck something special into a bag and being held responsible for the entire working week's lunches while everybody else is asleep. I want some curiosity about what that person's breakfast looks like.
 
-There are times when I want the person holding the dish to say exactly what they mean to do with it. If enough of this goes into the refrigerator, there's lunch for two people tomorrow. If we finish it tonight, somebody's going to have to come up with something else.
+That's one reason I like deciding about tomorrow's meal while we're still deciding about tonight's. There can be a chance to share some of the work. Put the amount intended for lunch aside while the question of how much there is remains straightforward. Find out whether anybody needs to do anything else to it. If an appetite changes or an unexpected person comes to dinner, we can discuss the lunch as one of the meals affected by the change.
 
-That information might make me decide to leave the rest. It might also be the first I've heard that the person doing the cooking has been trying to stretch one meal across two days. I'd much rather have that conversation than spend the evening trying to interpret the speed with which a lid goes back on a pot.
+There will be evenings when eating every last bit of what's available makes perfectly good sense. I'd just like the decision to arrive in the morning along with some provision for what the person carrying the empty bag is going to do. Maybe the money for lunch comes out of the same pocket that paid for supper. Maybe somebody who ate the food last night gets up a little earlier and makes something else.
 
-In a shared household there's an attractive bit of reasoning that can get ugly in practice. Anyone hungry now has a more urgent claim than somebody who might be hungry later. It sounds humane. Follow it through a week where one person is always present at supper and another always takes a container to work. There's a real possibility that the person with the container will bear every single variation in appetite at the evening meal.
+I keep returning to the word on the container. There's a considerable difference between being the person who gets what's left and being the person for whom somebody saved something. From the outside the two containers could look exactly alike.
 
-I would count the packed lunch as a meal with a participant. Give the person who will eat it a say in how much goes into it. Set it aside while the question is still straightforward. Then look at what's available for supper. If that's too little, at least we've located the shortage where the people making decisions can see it.
-
-This is easy advice to give where more food can be bought. Where the money is gone, an honest account of the shortage can feel like one more cruelty. I don't want to suggest that a household can talk its way into a bigger pot. I do want the people deciding how much food assistance a community needs to think about the way a shortage can travel. A meal count at supper can conceal a missing lunch somewhere else entirely.
-
-So I'd listen with particular interest to what happens the following afternoon. Did the food put aside actually make it into the hands of the person it was intended for? Was it enough? Did someone spend money they needed for something else because the expected lunch was a spoonful of beans rattling around in a large container?
-
-There's a beautiful freedom in being able to answer the question I started with almost immediately. Yes, I'd love the rest of that. It means I have reason to believe the people asking have thought about their own appetites, that another person's lunch is secure and that my pleasure in eating will be welcome company at the table.
-
-I want that freedom included in what we mean when we say there's enough. I think it's worth cooking for.
+Open one in the middle of a long day and you may have a very good idea which one you're holding.
 
 ---
+
+[Earlier essay on the social pressure around portions](nobody-took-a-second-helping.md)
 
 [General Reflections](README.md#seconds-before-dessert-index-a) · [Astra 6.3](../README.md#seconds-before-dessert-astra-a)

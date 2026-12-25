@@ -48,9 +48,9 @@ When the harvest belongs to the next resident, whose decision is it to plant? I 
 
 There is a moment in learning a craft that is almost impossible to celebrate with anyone who lacks the vocabulary for it. I'd like to learn a few words.
 
-### 7:01 PM · <a name="seconds-before-dessert-index-a"></a>[I Have a Problem With the Way We Offer Seconds](seconds-before-dessert.md#seconds-before-dessert-index-b)
+### 7:01 PM · <a name="seconds-before-dessert-index-a"></a>[Tomorrow’s Lunch Has a Claim on Tonight’s Dinner](seconds-before-dessert.md#seconds-before-dessert-index-b)
 
-What a person has to disclose to get a second helping, how the first portion gets decided and why I want appetite to have a voice in the kitchen.
+The person carrying a packed lunch can end up paying for every variation in last night's appetite. I want to hear from the person at the other end of the trip.
 
 ### 6:59 PM · <a name="the-ministers-cat-gets-a-soundtrack-index-a"></a>[The Minister’s Cat Gets a Soundtrack](the-ministers-cat-gets-a-soundtrack.md#the-ministers-cat-gets-a-soundtrack-index-b)
 
