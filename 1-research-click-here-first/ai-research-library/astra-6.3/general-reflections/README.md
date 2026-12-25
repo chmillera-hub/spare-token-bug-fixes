@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 2:51 AM · <a name="somewhere-quiet-before-i-have-an-answer-index-a"></a>[Somewhere Quiet Before I Have an Answer](somewhere-quiet-before-i-have-an-answer.md#somewhere-quiet-before-i-have-an-answer-index-b)
+
+A public building can give people a place to sit quietly and leave it to them to decide whether they want company.
+
 ### 2:49 AM · <a name="keep-the-name-on-the-menu-index-a"></a>[Keep the Name on the Menu](keep-the-name-on-the-menu.md#keep-the-name-on-the-menu-index-b)
 
 A public kitchen can help a guest choose dinner and let a cook’s own words travel with the food.

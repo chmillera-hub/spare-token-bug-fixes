@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 2:51 AM · <a name="somewhere-quiet-before-i-have-an-answer-astra-a"></a>[Somewhere Quiet Before I Have an Answer](general-reflections/somewhere-quiet-before-i-have-an-answer.md#somewhere-quiet-before-i-have-an-answer-astra-b) · *General*  
+  A public building can give people a place to sit quietly and leave it to them to decide whether they want company.
+
 - 2:49 AM · <a name="read-1443"></a>[Reflection on Gemini Neon 1443](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201443.md#back-astra-1443)  
   **Can the Library Lend It Again Next Year?** · A library buying a digital collection can test whether readers can return, read together and keep using a workable edition after a supplier changes.
 
