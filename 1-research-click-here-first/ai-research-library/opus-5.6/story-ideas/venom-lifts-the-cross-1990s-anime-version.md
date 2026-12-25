@@ -10,19 +10,25 @@
 - **Rain drawn as lines.** Long white scratches go across the frame at a slant. They stop dead for one frame whenever something important happens.
 - **Light from behind.** The lightning is a real glow that burns through the drawing and turns everybody into a black shape with a bright edge.
 
+## Music and sound effects from the first second to the last:
+
+- **Music:** A big 1990s anime film score plays through the whole scene with low choir and strings and drums and a pipe organ when Venom stands up. It goes from dark and lonely to frightening to warm. The quiet places are quiet *music.*
+- **Sound effects:** Pouring rain and thunder and bare feet pulling out of the mud and the cross dragging and wet wood creaking under claws and saliva hitting a puddle and armor rattling and spears shaking and Venom's slow heavy breathing.
+- **Voices:** The whisper sits on top of everything so the music dips under it and swells again as soon as he's finished.
+
 ## The scene shot by shot:
 
-**1. Feet (5 seconds).** There's no music. A bare foot goes down into brown water and the water closes over the toes. The end of the cross drags a groove through the mud behind him and the rain fills the groove in.
+**1. Feet (5 seconds).** A low choir and one deep drum are already going under the rain. A bare foot goes down into brown water and the water closes over the toes. The end of the cross drags a groove through the mud behind him and the rain fills the groove in.
 
 **2. The walk (7 seconds).** The shot is wide and low. Jesus is small in the middle under the wood. The soldiers on both sides are drawn as tall gray shapes with no faces because he hasn't looked at them yet. Only the rain and their capes move.
 
 **3. His eyes (8 seconds).** The frame is so close that it holds nothing except his eyes and the wet hair across them. The eyes go left. The picture cuts to a woman at the side of the road and she looks at her sandals. The eyes go right. It cuts to a man with his arms folded and he finds something to look at up on the hill. The eyes go back to the middle and the lower lids rise a little. He isn't begging. It's the look of somebody who has just counted the whole crowd and gotten zero. *Really? Everyone?*
 
-**4. The fall (4 seconds).** His heel slides. There's one frame of pure white with the cross in black ink across it. Then the mud goes up in a crown and hangs there. The sound is gone for that whole second and then it lands all at once.
+**4. The fall (4 seconds).** His heel slides. There's one frame of pure white with the cross in black ink across it. Then the mud goes up in a crown and hangs there. The music holds one long high string note for that whole second and then the mud and the wood and the drum all land at once.
 
-**5. Under the wood (6 seconds).** One drawing is held. His cheek is in the puddle and the beam is across his back. Bubbles go up next to his mouth. His fingers open and press down and slip. Above him there are three pairs of soldiers' sandals and not one of them moves.
+**5. Under the wood (6 seconds).** One drawing is held. His cheek is in the puddle and the beam is across his back. Bubbles go up next to his mouth. His fingers open and press down and slip. Above him there are three pairs of soldiers' sandals and not one of them moves. The choir has gone down to one low voice and it's humming along with his breath in the water.
 
-**6. The hand (6 seconds).** The rain stops in the air. Something black slides in from the top of the frame and closes around the beam one finger at a time and each finger makes the wet wood creak. The rain starts again. The cross goes *up.* The camera stays down with Jesus so that the only thing in the frame is the shadow lifting off of his back and his ribs filling with air. Off to the side there's a heavy soft thud where it's been set down. It was set down carefully.
+**6. The hand (6 seconds).** The rain stops in the air and a cello slides down to the lowest note that it's got. Something black slides in from the top of the frame and closes around the beam one finger at a time and each finger makes the wet wood creak. The rain starts again. The cross goes *up.* The camera stays down with Jesus so that the only thing in the frame is the shadow lifting off of his back and his ribs filling with air. Off to the side there's a heavy soft thud where it's been set down. It was set down carefully.
 
 **7. The mud (5 seconds).** He gets up on one elbow and wipes his eyes with the back of his wrist. The audience sees it the way that he does. Everything's a brown smear and then there's a stripe wiped clean and in the stripe there are teeth.
 
@@ -32,19 +38,19 @@
 
 - **Jesus (whispering):** Please don't hurt them.
 
-**10. No answer (5 seconds).** Venom doesn't nod. The eyes don't change. The corners of the grin go back and back and there are more fangs behind those. The music that everybody's been waiting for doesn't start.
+**10. No answer (5 seconds).** Venom doesn't nod. The eyes don't change. The corners of the grin go back and back and there are more fangs behind those. The strings climb and climb under it and they stop right on the edge without telling anybody which way this is going to go.
 
-**11. Standing up (8 seconds).** Venom turns around. The camera's at the soldier's chest and it tilts up and keeps on tilting. A flash of lightning from behind makes him into one enormous black shape with a white edge and he's 7 feet 6 inches tall. His hands hang open at his sides. He doesn't take one step.
+**11. Standing up (8 seconds).** Venom turns around. The camera's at the soldier's chest and it tilts up and keeps on tilting. A flash of lightning from behind makes him into one enormous black shape with a white edge and he's 7 feet 6 inches tall. The thunder and the full orchestra and a pipe organ hit together. His hands hang open at his sides. He doesn't take one step.
 
 **12. The soldiers (7 seconds).** Four helmets are in a row. All of their eyes go up together. Then without moving their heads they look sideways at each other. One foot slides back through the mud and then they all do.
 
 - **Soldier (out of the side of his mouth):** What the actual heck is going on?
 
-**13. The hand on the shoulder (9 seconds).** Behind that huge black shape somebody small and brown with mud is getting to his feet. He almost slips and catches himself. He walks up and he's got to reach. His hand goes flat on Venom's shoulder and for the first time in the scene Venom's breathing slows down. One piano note starts very quietly. Jesus is looking up at him the way that a person looks at a sunrise.
+**13. The hand on the shoulder (9 seconds).** Behind that huge black shape somebody small and brown with mud is getting to his feet. He almost slips and catches himself. He walks up and he's got to reach. His hand goes flat on Venom's shoulder and for the first time in the scene Venom's breathing slows down. The orchestra melts down into one warm piano and a soft choir that's gone from a minor key to a major one. Jesus is looking up at him the way that a person looks at a sunrise.
 
 - **Jesus:** Father I see that the works of God are displayed in him.
 
-**14. Pulling away (12 seconds).** The camera goes up and back in one long slow move over a painted background. There are two of them in a pool of mud. The cross is lying off to the side with nobody under it. The soldiers are a ring that keeps getting wider. The rain gets thinner. The last painting is held until the note has died away.
+**14. Pulling away (12 seconds).** The camera goes up and back in one long slow move over a painted background. There are two of them in a pool of mud. The cross is lying off to the side with nobody under it. The soldiers are a ring that keeps getting wider. The rain gets thinner. The choir opens all the way up and the last painting is held until the final chord has rung out over the rain.
 
 ## How to keep it scary and gentle at the same time:
 

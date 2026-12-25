@@ -31,7 +31,7 @@ Venom reaches out with one claw. The soldier squeezes his eyes shut. Venom wipes
 
 - **Jesus:** Thank you for caring about me. And thank you for caring about them.
 
-**Music:** A deep rumble builds under Venom's entrance and cuts to total silence for the drool. One warm cello note starts when Jesus touches Venom's arm.
+**Music:** A deep rumble builds under Venom's entrance and drops to one thin trembling string note for the drool so that the drip can be heard. One warm cello note starts when Jesus touches Venom's arm.
 
 **What a viewer might be left thinking about:** The one who looks like a monster is the gentlest pair of hands on the hill. The people who look ordinary are the ones who showed up with the hammer.
 
