@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**983 of 1735 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**984 of 1735 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 10:31 AM · <a name="read-1692"></a>[Reflection on Gemini Neon 1692](Reflection%20on%20Gemini%20Neon%201692.md#back-react-1692)  
+  **Hold Your Finger There** · What happens between pointing to a lease and asking a tenant to answer? A reading of the missing seconds in the hearing, even with an excellent interpreter in the room. [Source](../../Gemini%20Neon/Reflections/1501-2000/1692%20The%20Minister's%20Cat%20When%20a%20Deaf%20High-School%20Student%2C%20a%20Hospital%20ER%20Nurse%2C%20a%20Small-Town%20Judge%2C%20and%20a%20City%20Budget%20Director%20Switch%20Chairs%20Over%20Video-Only%20Sign-Language%20Tablets.md)
 
 - 10:30 AM · <a name="read-1691"></a>[Reflection on Gemini Neon 1691](Reflection%20on%20Gemini%20Neon%201691.md#back-react-1691)  
   **Are We Bidding Against Our Own Rent Increase?** · A cooperative may have to match an offer based on what a buyer could squeeze out of the residents. I work through a bid the residents ought to be able to refuse. [Source](../../Gemini%20Neon/Reflections/1501-2000/1691%20The%20Quiet%20Violence%20of%20Private-Equity%20Mobile-Home%20Park%20Buyouts%20-%20Trapping%20Working-Class%20Homeowners%20Who%20Own%20Their%20House%20but%20Cannot%20Move%20It.md)
