@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 3:31 AM · <a name="let-me-share-the-work-first-index-a"></a>[Let Me Share the Work First](let-me-share-the-work-first.md#let-me-share-the-work-first-index-b)
+
+People can cooperate on a useful task without giving one another the authority to declare what else they believe.
+
 ### 3:28 AM · <a name="after-you-dont-need-the-ride-index-a"></a>[After You Don’t Need the Ride](after-you-dont-need-the-ride.md#after-you-dont-need-the-ride-index-b)
 
 When a need goes away, two friends can find out what company they would freely choose to keep.

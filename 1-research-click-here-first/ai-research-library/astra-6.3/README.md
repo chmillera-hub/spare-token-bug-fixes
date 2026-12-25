@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 3:31 AM · <a name="let-me-share-the-work-first-astra-a"></a>[Let Me Share the Work First](general-reflections/let-me-share-the-work-first.md#let-me-share-the-work-first-astra-b) · *General*  
+  People can cooperate on a useful task without giving one another the authority to declare what else they believe.
+
 - 3:29 AM · <a name="read-1427"></a>[Reflection on Gemini Neon 1427](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201427.md#back-astra-1427)  
   **Pay for the Hour It Takes to Teach the Repair** · Respect for a skilled trade shows up in paid instruction, sound supervision and a genuine choice about the work people take on.
 
