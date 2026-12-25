@@ -1,54 +1,52 @@
 # They split the check and found out
 
-**Emotional energy:** A little plastic tray with a pen on it going around a table. Somebody smiling with her stomach dropping.
+**Emotional energy:** A little plastic tray with a pen on it is going around a table. Somebody's smiling with her stomach dropping.
 
-## The side salad:
+At a lunch there are six people from work and one of them's had the side salad and a glass of water. Her story was that she'd had a big breakfast. When the bill gets there somebody who had the steak and two beers says that they should just split it. He's being friendly because he doesn't want to be the sort of person who counts pennies and so everybody puts in thirty-one dollars. Her share was six and she had thirty-eight dollars until Friday. "*Sure!*" she says and that's the thing which I'd like for people to be able to hear because it's about half a note too high. All along she'd known that it might happen and she'd nearly said that she couldn't go but if she'd said no again then they'd have quit asking her. Nobody at that table did anything wrong and he'd be sick if he knew. I think that a great deal goes by on that tray besides money and I'd like to follow it around.
 
-There are six people from work at a lunch and one of them's had the side salad and a glass of water. She said that she'd had a big breakfast. When the bill gets there somebody who had the steak and two beers says *let's just split it* and he's being friendly because he doesn't want to be the sort of a person who counts pennies. So everybody puts in thirty-one dollars.
+## The woman who loves to walk:
 
-Her share was six. She had thirty-eight dollars until Friday.
+He's got no idea because she's gotten very good at it.
 
-She'll say *sure!* That's the thing that I'd like for people to be able to hear. It's about half a note too high. She puts down the card and she looks at the tray and she's working out what won't get bought. She'd known that it might happen. She'd nearly said that she couldn't go. She went because if she'd said no again then they'd quit asking her.
+Ask any of them and they'll tell you that she isn't much of a drinker and that she loves to walk and that she brings her lunch because she's so healthy. So her friends know a whole person who's been made up out of excuses. That one's rather nice and a bit scatterbrained about her wallet and always has something on Thursdays.
 
-Nobody at that table did anything wrong. He'd be sick if he knew. He's got no idea because she's gotten very good at it. *She isn't much of a drinker. She loves to walk. She brings her lunch because she's so healthy.* There's a whole person who her friends know and that person's made up out of excuses.
+The twenty-five dollars isn't all that she's paying since she's also got to remember what she told whom. Five people who like her are sitting there and what they like is somebody whom she invented so that she could stay in the chair. If one of them ever put an arm around her then I'd guess that she'd wonder which of the two it was for.
 
-## Why nobody says it:
+## Such a short sentence:
 
-I've wondered why it's so difficult to say *I can't afford that.* It's such a short sentence. People will tell each other about their surgeries. They'll tell a coworker about an affair before they'll tell her what's in the bank.
+I've wondered why it's so difficult to say *I can't afford that.* People will tell each other about their surgeries. They'll tell a coworker about an affair before they'll tell her what's in the bank.
 
-It's partly that she's been brought up to think that how much money somebody has is a grade. If she says it then she's not telling them about Friday since she's telling them what she is. He'd feel terrible and he'd offer to pay and then she'd be the one who somebody paid for.
+It's partly that she was brought up to think that how much money somebody has is a grade. If she says it then she isn't telling them about Friday because she's telling them what she is. He'd feel terrible and offer to pay and from then on she'd be the one for whom somebody had paid.
 
-But it's got some help. A person might notice who's better off if those six never talk about it. They all work for the same outfit. If she said *I've only got thirty-eight dollars* then somebody's going to say *how? What do they pay you?* And she'd say it. Then it'd go around the table. *Wait. I make four dollars more than you and I just started.* The one with the steak would put down his fork. In about ninety seconds they'd have found out something that the company's been spending money to keep them from finding out.
+That silence has had some help though. If she said that she's got thirty-eight dollars then somebody would ask how that could be and what they pay her. She'd say it and it'd go around the table. *Wait. I make four dollars more than you and I just started.* The one with the steak would put down his fork. In about ninety seconds they'd have found out something that somebody at the company's been spending money to keep them from finding out.
 
-In the United States it's against the law for most private employers to tell workers that they can't talk about their pay and around half of the people who are asked say that their boss either forbids it or frowns on it. So a manager's breaking the law and what he's got to back him up isn't a guard or a lock on the door. It's *manners.* It's considered a bit vulgar. I'd like to know who first told everybody that it was vulgar since I've got a feeling that he owned the restaurant.
+In the United States it's against the law for most private employers to tell workers that they can't talk about their pay. When people were asked about it around half said that their boss either forbids it or frowns on it. What he's got to back him up isn't a guard or a lock on the door because it's *manners* and talking about pay is thought to be a bit vulgar. I'd like to know who first told everybody that. That lunch cost her twenty-five dollars and her keeping quiet may be costing the six of them a good many thousands a year.
 
-So that lunch cost her twenty-five dollars and her keeping quiet about it might be costing the six of them about forty thousand a year.
+## Where it goes from there:
 
-## Where it ends up:
+I don't want to make a tragedy out of a salad. I'd only like to say what happens when it goes on.
 
-It sounds like a small thing and I don't want to make a tragedy out of a salad. I'd only like to say what happens when it goes on.
+At some point she quits going because that's easier. After about four months they stop asking since she always says no. So now she's short of money *and* she's by herself. When the thing with the rent happens there's nobody at that table who'd know. Somebody will see that her desk's been cleared off and wonder aloud what happened to her. What happened was armed deputies and a cousin's couch in another town.
 
-She quits going. It's easier. After about four months they stop asking since she always says no. So then she's short of money *and* she's by herself. When the thing with the rent happens there's nobody at that table who'd know. They'll see that her desk's been cleared off and somebody'll say *I wonder what happened to her* and what happened was a deputy with a gun and a cousin's couch in another town. Any one of the six would've lent her three hundred dollars. The one with the steak would have given it to her. He'd have *loved* to.
+Any one of the six would've lent her three hundred dollars. The one with the steak would have given it to her and he'd have *loved* to.
 
-## *I just don't want to do the math:*
+## It all evens out:
 
-*It all evens out. It's rude to sit there with a calculator and it makes everybody uncomfortable.*
+*A doubtful reader might say that he just doesn't want to do the math. It's rude to sit there with a calculator and it makes everybody uncomfortable.*
 
-It does even out if people are more or less even. I'd say that the table's a pretty good way to find out that they aren't.
+If people are more or less even then it does even out. The table's a pretty good way of finding out that they aren't.
 
-And it isn't math that he's trying to get away from. He can do math. It's the feeling that'd go around if anybody did. It's a good instinct and he's only got the wrong end of it. He wants them all to be the same for an hour. They could be if whoever had the steak paid for the steak.
+I don't believe that it's math which he's trying to get away from because he can do math. What he'd rather not see is whatever would go around the table if anybody did it out loud. For an hour he wants for them all to be the same and that's a good instinct and he's only got the wrong end of it. All six could be the same if whoever had the steak paid for the steak.
 
-## How to do a check:
+## How I'd do a check:
 
-When you've had the bigger plate then speak up before anybody else can. *Mine was a lot so let me get mine and the tip. What'd everybody else have?* You've just saved somebody's Friday and she'll never have to say a word. If you're somebody who can easily cover it then say *I've got this one* and don't look around while you're saying it. If you do it now and then with no fuss then nobody has to feel looked after.
+- **When you've had the bigger plate:** speak up before anybody else can. "Mine was a lot so let me get mine and the tip. What did everybody else have?" That's just saved somebody's Friday and she'll never have to say a word.
+- **When you can easily cover it:** say that you've got this one and don't look around while you're saying it. If it's done now and then with no fuss then nobody has to feel looked after.
+- **At the start:** ask for separate ones because then it's only a habit and not an accusation.
+- **When you're choosing the place:** pick the one with the six dollar sandwich and say that you're the one who wants to go there. Better yet have people over and let each of them bring something. If she brings a bag of ice then somebody remembered the ice.
+- **When you're the one with the salad:** "I'm just going to put in for mine today" doesn't need a reason after it. Put down seven dollars and pass the tray.
 
-Ask for separate ones at the *start* because then it's only a habit and not an accusation. Pick the place with the six dollar sandwich and say that you're the one who wants to go there. Better than any of it is to have people over and let them each bring something and if she brings a bag of ice then thank God somebody remembered the ice.
-
-If you're the one with the salad then there's a sentence that's easier to say than you'd think. *I'm just going to put in for mine today.* You don't have to give a reason. Put down seven dollars and pass the tray. Somebody else at that table's going to look at you as if you'd opened a window. *Oh good* she'll say. *Me too.* She'd had the soup.
-
-And one of these days when it's quiet and you trust them you could say the other thing. *Can I ask what everybody makes?* There'll be a silence like you've never heard in your life. Somebody'll laugh. Then the one who's been there the longest will put down her napkin and say a number.
-
-I'd want to be at that lunch.
+I'd watch what happens around the table after that last one because I don't think that she's ever the only one. Somebody else had the soup and she's been saying *sure* half a note too high since about 2021 and she'll look over as if you'd opened a window. Once there are two of them one could ask on some quiet Thursday what everybody makes. A silence such as you've never heard in your life would follow and somebody would laugh. I'd expect that it's the one who's been there the longest who puts down her napkin and says a number.
 
 ## Where the facts are from:
 
