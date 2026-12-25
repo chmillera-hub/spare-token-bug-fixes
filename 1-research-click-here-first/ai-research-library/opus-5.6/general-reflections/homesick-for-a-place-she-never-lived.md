@@ -1,56 +1,52 @@
 # Homesick for a place that she never lived
 
-**Emotional energy:** A cheek against a cold train window and one lit kitchen going by in a dark field. An ache with a very clear picture in it and no address.
+**Emotional energy:** Your cheek's against a cold train window and one lit kitchen goes by in a dark field. There's an ache with a very clear picture in it and no address.
 
-## The window:
-
-Somebody's on a train at around six in the evening in the winter. It's nearly dark. There's a field going by and then there's a house with one yellow window and for about a second and a half you can see right in. There's a table. There's somebody's arm putting down a dish. Then it's gone and there's only your own face in the glass.
-
-And something in the chest says *I want to go home.* It's so clear that she looks around as if somebody'd said it out loud. She's *on* her way home. She's got a key in her pocket. That isn't what it meant.
-
-A lot of people have had that and hardly any of them will mention it because it sounds a little crazy. It isn't about any place that they've been. If you asked her where it was then she couldn't tell you and yet she'd know it in a second if she ever got there. She could tell you what's on the stove.
-
-There are words for something like it in Welsh and Portuguese and German and English hasn't got one. English says that you're *homesick* and then somebody asks *for where?*
+Around six on a winter evening somebody's looking out at a field and then there's a house with one yellow window. For about a second and a half she can see right in. A table's there and somebody's arm is putting down a dish. Then it's gone and what's in the glass is her own face. Something in her chest says *I want to go home* so clearly that she looks around as if a person had said it. She *is* on her way home and there's a key in her pocket and she knows that this isn't what was meant. A lot of people have had that happen and hardly any of them will mention it. If you asked where it was then she couldn't tell you and yet she could tell you what's on the stove. I'd like to make a guess about it and then follow it to whoever's been making money from it.
 
 ## What it might be:
 
-I've gone over what it could be. People raise ducks in a pen from an egg and the ducks have never been anywhere. In the fall they get restless all the same. They'll walk up and down along the south side of the fence at night. Nobody ever told them that there was a south.
+Welsh and Portuguese and German have all got words for something of the kind. English hasn't and if you say that you're homesick then somebody will ask for where.
 
-I wonder if it isn't something like that. For close to three hundred thousand years nearly every person who ever lived went to sleep in the firelight with thirty others around. You'd have heard somebody cough and somebody's baby and the old ones telling the one about the bear. If you were out in the dark by yourself and you saw a yellow light then it meant that you were going to live. It's been about four generations since that was how it went for most people. I wouldn't think that a body'd have heard the news yet. So it could be that she isn't making up a place. It might be that she's *remembering* one and it wasn't hers.
+When people raise ducks in a pen from the egg the ducks have never been anywhere. In the fall they get restless all the same and walk up and down at night along the south side of the fence. Nobody ever told them that there was a south.
 
-It's only a guess. It'd explain why it's never a mansion. Nobody on that train ever ached over a big dark house with a gate. It's always a kitchen.
+I wonder whether it isn't something like that. For nearly three hundred thousand years almost everybody who ever lived went to sleep in firelight with a few dozen others around. You'd have heard somebody cough and somebody's baby and an old man telling the one about the bear. If you were out in the dark by yourself and saw a yellow light then it meant that you were going to live. For most families it's only been some generations since then and I wouldn't expect for a body to have heard the news yet.
 
-## Somebody figured out how to sell it:
+So it could be that she isn't making up a place at all. She may be *remembering* one that wasn't hers. That's only a guess and it'd explain why it's never a mansion. Nobody on that train ever ached over a big dark house with a gate because it's always a kitchen.
 
-You can be sure that somebody noticed. There's a field on the edge of town with a sign that says HOMES STARTING IN THE LOW 600s and there's a painting on it of a yellow window at dusk. They'll have named it after whatever they cut down. Realtors tell people to bake bread in an empty house before somebody's due to look at it. In December it's in every ad for coffee and cars and phones and there's always a door opening with light behind it and somebody dropping a bag to run.
+## Homes starting in the low six hundreds:
 
-So a person with that ache will go and sign for thirty years. She'll work sixty hours a week to pay for it and so will he and they'll get home at a quarter to eight and the kitchen's lovely. It's got an island in it. There isn't anybody in there. If you went by on the train then you'd see one yellow window with nobody's arm.
+Somebody noticed of course. On the edge of town there's a field with a sign that's got a painting on it of a yellow window at dusk. Realtors will tell you to bake bread in an empty house before anyone's due to look at it. In December it's in every ad for coffee and cars and phones and there's always a door opening with light behind it and a person who drops her bag and runs.
 
-What they'd sold her was the *window.* It's the only part that you can put a price on.
+So whoever's got that ache will go and sign for thirty years. She'll work sixty hours a week to pay for it and so will he and they'll both get home at a quarter to eight. The kitchen's lovely and it's got an island in it. If you went by on the train then you'd see a yellow window with nobody's arm.
 
-And then there's whoever's under the bridge that the train goes over. He sees it too. He might see it better than anybody. He'd had one with a dish and a table and there was a deputy with a gun who stood in it while he packed. I don't know what somebody does with that ache when it *has* got an address.
+What they'd been sold was the *window* since that's the only part of it that you can put a price on. The people who sell them have learned that if you've got a longing which can't be bought off you can at least be kept paying.
 
-## Isn't that romanticizing it?
+Someone else can see that house as well. He's under the bridge that the train goes over and he may see it better than anybody. He'd had one with a dish and a table and armed officers stood in it while he packed. For him the ache *has* got an address and I can't imagine what a person does with that.
 
-*I grew up in a house like that. You know what was going on in there? He'd be drunk by five. That arm with the dish was my mother trying to get it down before he noticed that it was late.*
+The people who paint those signs aren't lying exactly. There may be a yellow window in every one of the houses. What they don't mention is that whoever used to stand in it with a dish is on the highway at that hour paying for the glass.
 
-I believe it. I'm sorry and I ought to have thought of that. There are people who'd see that same yellow light and want to get as far from it as the train would take them. You can't tell from the tracks.
+## You don't know what's going on in there:
 
-I'd only ask you something if you don't mind. When you were in there and it was bad did *you* ever look out of that window? There'd have been a train going by all lit up with people reading the paper. Did you ever think *I want to go home?*
+*A person might answer that he grew up in a house like that. His father would be drunk by five. The arm with the dish was his mother trying to get it down before anybody noticed that it was late.*
+
+I believe it and I ought to have thought of that. There are people who'd see that same yellow light and want to be as far from it as the train would take them. From the tracks you can't tell.
+
+I'd only ask him something if he didn't mind. On one of those bad evenings did he ever look out of that window? A train would've been going by all lit up with people in it who were reading the paper. Did he think *I want to go home?*
 
 I've got a feeling that a good many of the ones who've got it the worst were already sitting in the kitchen.
 
-## Putting a light on:
+If that's so then it isn't really a longing for a house and never was. A child with a roof over his head and supper on the way can have it as badly as somebody on a train. What he's missing is whoever would've looked up when he walked in and been glad.
 
-You can't get there. I don't think that it's on any line. What a person can do is to be somebody else's window and it doesn't take very much.
+## Being somebody's window:
 
-It's got to have a light and a smell and somebody in it who looks up. You could leave the shade open for an hour at suppertime if you feel safe with that. You might set down one more dish than you need. If you've got nobody then find one other person who gets off at your stop with that look on his face and say *I make too much on Thursdays.* It won't feel like the one from the train. It'll be a bit awkward and the rice'll stick. You're not going to notice when it happens. It'll be some night in about the fourth month when it's sleeting and somebody's telling a story that you've heard before and somebody's laughing with her mouth full. You'll have a dish in your hand.
+I don't think that you can get there because it isn't on any line. What a person can do is to *be* one and it doesn't take very much.
 
-You might look up right about then because you'll hear something. It'd be the 6:10. It'll go by along the edge of the field with all of its little windows lit. There's somebody on there with her cheek up against the glass.
+You'd need a light and a smell and somebody in it who looks up. If you feel safe with it then you could leave the shade open for an hour at suppertime. You might set down one more dish than you need. If there's nobody at your table either then look for one other person who gets off at your stop with that look on his face and tell him that you always make too much on Thursdays.
 
-You could wave. She won't be able to see your face at that speed. She's only going to see that there was a table and an arm.
+It won't feel like the one from the train and I wouldn't want you to be disappointed by that. The first few will be awkward and the rice will stick. You aren't likely to notice when it happens. On some night in about the fourth month it'll be sleeting and somebody will be telling a story that you've heard before and somebody else will be laughing with her mouth full.
 
-It's going to go through her like a knife. *Oh* she'll think. *There it is.*
+You'll have a dish in your hand. If you hear something about then it'll be the 6:10 going by along the edge of the field with all of its small windows lit. I wouldn't bother to wave because she can't see your face at that speed. She'll have had time for a table and an arm.
 
 ## Where the facts are from:
 
