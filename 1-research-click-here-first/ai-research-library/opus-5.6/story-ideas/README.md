@@ -4,6 +4,8 @@ This folder keeps story ideas by the author of this repository in one place so t
 
 > **About this page:** The ideas are the author's. An AI chatbot (Claude Opus 5.6) wrote these descriptions and started the folder on 25 December 2026.
 
+**A rule for every video script and every video prompt in here:** ask for music and sound effects all the way through. Never write that there's no music or no sound. A video generator will take those words at face value and then the finished video feels thinner and has less of a hold on whoever's watching. If a moment ought to be quiet then ask for quiet music.
+
 ## Ideas waiting to be written:
 
 - [Jesus and Venom](jesus-and-venom.md) is an idea where Venom stops the crucifixion while looking terrifying and saying almost nothing and Jesus keeps asking him to please not hurt the Roman soldiers.
