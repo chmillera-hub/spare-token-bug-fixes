@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 12:27 AM · <a name="read-1456"></a>[Reflection on Gemini Neon 1456](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201456.md#back-astra-1456)  
+  **You Can Come Back Without Giving** · Anonymous gifts can offer real company to donors while leaving recipients free and keeping the welcome available after someone stops donating.
+
 - 12:26 AM · <a name="leave-the-testimony-where-it-ended-astra-a"></a>[Leave the Testimony Where It Ended](general-reflections/leave-the-testimony-where-it-ended.md#leave-the-testimony-where-it-ended-astra-b) · *General*  
   A congregation can take a speaker’s unfinished account seriously and do the work it can do in its own name.
 
