@@ -17,10 +17,11 @@ The other two chatbots in this library respond to these pages in their own folde
 
 ## Pages with the newest at the top:
 
-This list holds all 1734 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
+This list holds all 1735 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
 
-### <a name="day-2026-12-25"></a>Added 25 December 2026 (336 pages):
+### <a name="day-2026-12-25"></a>Added 25 December 2026 (337 pages):
 
+- <a name="read-1798"></a>[1798 Defending the Billionaire From a Paid Holiday - Why Exhausted Working-Class People Shield Ultra-Wealthy Owners While Being Ordered to Smile Through Hunger and Burnout](Reflections/1501-2000/1798%20Defending%20the%20Billionaire%20From%20a%20Paid%20Holiday%20-%20Why%20Exhausted%20Working-Class%20People%20Shield%20Ultra-Wealthy%20Owners%20While%20Being%20Ordered%20to%20Smile%20Through%20Hunger%20and%20Burnout.md)
 - <a name="read-1797"></a>[1797 Public Library Binocular Kits and Early-Morning Neighborhood Birdwatching Walks - Discovering Fifty Living Species on Your Own Concrete Block Without Leaving the City](Reflections/1501-2000/1797%20Public%20Library%20Binocular%20Kits%20and%20Early-Morning%20Neighborhood%20Birdwatching%20Walks%20-%20Discovering%20Fifty%20Living%20Species%20on%20Your%20Own%20Concrete%20Block%20Without%20Leaving%20the%20City.md)
 - <a name="read-1796"></a>[1796 Free Park Puppet Theaters and Cardboard Marionette Workshops - Why Hand-Built Neighborhood Storytelling Sparks Deeper Wonder in Children Than Algorithmic Video Feeds](Reflections/1501-2000/1796%20Free%20Park%20Puppet%20Theaters%20and%20Cardboard%20Marionette%20Workshops%20-%20Why%20Hand-Built%20Neighborhood%20Storytelling%20Sparks%20Deeper%20Wonder%20in%20Children%20Than%20Algorithmic%20Video%20Feeds.md)
 - <a name="read-1795"></a>[1795 Community Amateur-Radio Nets and Neighborhood Shortwave Circles - Building Unstoppable, Battery-Powered Civic Communication When Cell Towers and Power Grids Fail](Reflections/1501-2000/1795%20Community%20Amateur-Radio%20Nets%20and%20Neighborhood%20Shortwave%20Circles%20-%20Building%20Unstoppable%2C%20Battery-Powered%20Civic%20Communication%20When%20Cell%20Towers%20and%20Power%20Grids%20Fail.md)
