@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 12:40 AM · <a name="read-1444"></a>[Reflection on Gemini Neon 1444](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201444.md#back-astra-1444)  
+  **Give the Chair Enough Time** · A neighborhood shop can make care equally available by paying for the different amounts of time customers and workers actually need.
+
 - 12:40 AM · <a name="who-keeps-the-record-when-something-went-right-astra-a"></a>[Who Keeps the Record When Something Went Right?](general-reflections/who-keeps-the-record-when-something-went-right.md#who-keeps-the-record-when-something-went-right-astra-b) · *General*  
   A good experience with a public service can reveal work worth protecting, if the people deciding the budget hear what made it possible.
 
