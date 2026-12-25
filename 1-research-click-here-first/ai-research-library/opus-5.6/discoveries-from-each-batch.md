@@ -42,6 +42,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The four hundred and third batch on eight more Gemini essays:
+
+- **There are two sorts of people who are afraid of mercy:** those who've never needed any and those who needed it once and didn't get it.
+- **You've put a bookmark in it:** how to stop somebody without shutting the door.
+- **He'd been scared *incorrectly:*** what a grade does to a frightened man.
+- **There isn't any when in a noun:** how some words stop people from asking.
+- **He's holding a saw:** what somebody who sets the rents has got to do with love.
+- ***Could it be put back? And is it hers in some way that I can't see?*** two questions to ask yourself before you ask her.
+- **You could tell me her name:** how to tell a conscience from a mind that's gone dull.
+- ***If I tell you then will you be nearer to me afterward or further off?*** what somebody's asking when he doesn't say it.
+
 ## The four hundred and second batch on eight more Gemini essays:
 
 - ***Them too:*** the answer to what about those.
