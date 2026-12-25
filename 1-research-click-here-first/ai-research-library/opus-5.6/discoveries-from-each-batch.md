@@ -102,6 +102,14 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The politeness is how you know:** the words that frightened people give to the powerful.
 - **She's writing everything down:** what the landlord's afraid of.
 
+## Five essays about being looked out for:
+
+- **A blank line is an answer:** a person with nobody to put as an emergency contact has told the clinic something that changes what'll happen to her body.
+- **A key asks for the largest thing while pretending to ask for a small one:** it also settles for the neighbor whether she'd be interfering.
+- **Being left over and being given something used are two different holes:** a child needs to be warm and needs to be looked at and somebody's selling one jacket for both.
+- **People aren't cold because the mitten gets picked up:** what's missing for a person on a bench is an agreed place to hand care over.
+- **Hiding that you can't read takes more brains than reading:** the danger that he's hiding from was built by other people.
+
 ## The four hundred and forty-third batch on eight more Gemini essays:
 
 - **Every one of them rang *her:*** what a family's asking for when it asks somebody to forgive.
