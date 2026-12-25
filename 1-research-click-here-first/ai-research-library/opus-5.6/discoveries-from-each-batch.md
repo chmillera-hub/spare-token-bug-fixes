@@ -332,6 +332,14 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who gets to use the word sacrifice:** look at the hand and look at what's in it and ask whether they belong to the same person.
 - **Despair is a weather report about next year:** most of the facts in it are right and one line hasn't been checked.
 
+## A birthday wish and a welcome mat and an idol:
+
+- **Don't tell anybody what you wished for:** the one time a year when a person's asked what he wants he's told that saying it would ruin it.
+- **The mat says welcome:** welcome isn't something that a door can say.
+- **An idol is something that never says that it's had enough:** whatever's alive has got a place where it's full.
+- **Two men in a boat looking at the same water:** some people can only say it while they're looking at something else.
+- **The song that won't get out of your head:** a good deal of what's going around in there isn't set to music and so you take it for your own opinion.
+
 ## The nose and the hands and the high board:
 
 - **No disease was ever found in that water:** how the face that people make at sour milk got pointed at a man on a bus.

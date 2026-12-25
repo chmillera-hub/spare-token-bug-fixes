@@ -2,6 +2,11 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Don't tell anybody what you wished for](dont-tell-anybody-what-you-wished-for.md): There's one time a year when somebody's asked to want something and the rule is that he can't say what it was. This essay asks who came up with that and what it teaches a person of six.
+- [The mat says welcome](the-mat-says-welcome.md): The word welcome turns up on doormats and on signs over the metal detector. This essay asks what a door has got to do before anybody ought to believe it.
+- [An idol is something that never says that it's had enough](an-idol-is-something-that-never-says-thank-you.md): The old prophets made fun of people who'd bow down to a thing with ears that couldn't hear. This essay asks what's getting fed today that's never once said that it's had enough.
+- [Two men in a boat looking at the same water](two-men-in-a-boat-looking-at-the-same-water.md): Some people can only say it while they're looking at something else. This essay takes the side of the fishing trip and asks what happened to all of the places where nobody had to look at anybody.
+- [The song that won't get out of your head](the-song-that-wont-get-out-of-your-head.md): A tune's been going around in your head since breakfast and nobody else can hear it. This essay asks who put it there and what else is going around in there that you didn't pick.
 - [Everybody's got a cure for the hiccups](everybodys-got-a-cure-for-the-hiccups.md): Hiccups may be the only thing that can be the matter with you for which perfect strangers start helping at once. This essay asks what hiccups have got that hunger hasn't.
 - [A splinter weighs almost nothing](the-splinter-and-the-size-of-things.md): A splinter weighs nothing and a person can't think about anything else until it's out. This essay asks who gets to say how big a hurt is and what it takes to get one out.
 - [Somebody said to send them away to buy something](they-said-send-them-away-to-buy-something.md): Everybody remembers that five thousand people got fed. This essay is about the sentence just before it when somebody practical suggested that they all go and buy their own.
