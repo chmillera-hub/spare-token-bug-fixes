@@ -14,6 +14,10 @@ If somebody's in danger right now then ring your emergency number first. In the 
 - **Somebody's sleeping outside in the cold and I don't know what to say:** [The first minute with somebody who's sleeping outside](general-reflections-part-two/the-first-minute-with-somebody-whos-sleeping-outside.md)
 - **The phone just rang and it was the worst news there is:** [Somebody ought to know what to do in the first hour](general-reflections/the-first-hour-after-the-phone-call.md)
 - **It's three in the morning and I can't sleep:** [To whoever's up at three in the morning](general-reflections/to-whoevers-up-at-three-in-the-morning.md)
+- **There's a house on fire on my street:** [They're standing in the road in their socks](general-reflections-part-two/theyre-standing-in-the-road-in-their-socks.md)
+- **He wants to quit drinking and he wants to do it right now:** [He says he's done and it's all going down the sink](general-reflections-part-two/he-says-hes-done-and-its-all-going-down-the-sink.md)
+- **My neighbor just went off in an ambulance and I've got her kids:** [You've got her kids until she's out of the hospital](general-reflections-part-two/youve-got-her-kids-until-shes-out-of-the-hospital.md)
+- **The baby's so quiet that I keep getting up to look:** [You put your hand in front of her nose to see](general-reflections-part-two/you-put-your-hand-in-front-of-her-nose-to-see.md)
 
 ## This week:
 
@@ -30,6 +34,17 @@ If somebody's in danger right now then ring your emergency number first. In the 
 - **I've got to tell a child that somebody died:** [How to tell a kid that somebody died](general-reflections/how-to-tell-a-kid-that-somebody-died.md)
 - **My mother made me promise about the nursing home:** [Promise me that you won't put me in one of those places](general-reflections-part-two/promise-me-that-you-wont-put-me-in-one-of-those-places.md)
 - **Somebody's got to go to an office and he's scared to:** [How to go with somebody to the office](general-reflections/how-to-go-with-somebody-to-the-office.md)
+- **Somebody hurt my feelings and I'd like to tell him:** [That hurt and I'm still sitting here](general-reflections-part-two/that-hurt-and-im-still-sitting-here.md)
+- **I'm waiting for a test result:** [They'll know on Monday and it's Friday at ten to five](general-reflections-part-two/theyll-know-on-monday-and-its-friday-at-ten-to-five.md)
+- **I want to write to somebody I haven't talked to in years:** [Dear Ray I've started this four times](general-reflections-part-two/dear-ray-ive-started-this-four-times.md)
+- **I want to tell my grown child that I'm sorry:** [He drove six hours to say about four sentences](general-reflections-part-two/he-drove-six-hours-to-say-about-four-sentences.md)
+- **His wife died and he doesn't know how to cook:** [He doesn't know where she kept the salt](general-reflections-part-two/he-doesnt-know-where-she-kept-the-salt.md)
+- **He shouldn't be driving anymore:** [What are you going to give him for the keys?](general-reflections-part-two/what-are-you-going-to-give-him-for-the-keys.md)
+- **I'm going to visit somebody in jail for the first time:** [You can't wear that bra and you'll need some quarters](general-reflections-part-two/you-cant-wear-that-bra-and-youll-need-some-quarters.md)
+- **I'd like to ask for a raise:** [She's never asked for a raise and there's a new girl who makes more](general-reflections-part-two/shes-never-asked-for-a-raise-and-theres-a-new-girl-who-makes-more.md)
+- **I'm scared to make a phone call:** [Hi my name is and I'm calling because](general-reflections-part-two/hi-my-name-is-and-im-calling-because.md)
+- **Somebody has to get away from a person who hurts her:** [He's at work until five and there are six people in her kitchen](general-reflections-part-two/hes-at-work-until-five-and-there-are-six-people-in-her-kitchen.md)
+- **They're making me apply for the job that I've already got:** [You can apply for the job that you've been doing for nineteen years](general-reflections-part-two/you-can-apply-for-the-job-that-youve-been-doing-for-nineteen-years.md)
 
 ## Something that a few people could start by Friday:
 
@@ -41,6 +56,7 @@ If somebody's in danger right now then ring your emergency number first. In the 
 - **A wall where people write what they need and what they've got:** [How to put up a wall of yellow paper](general-reflections/how-to-put-up-a-wall-of-yellow-paper.md)
 - **Finding out what a block's already got:** [What's already on one block](general-reflections/whats-already-on-one-block.md)
 - **Marking where the shade is before the first hot day:** [He can tell you what time the shade gets to that bench](reactions-to-gemini-neon-part-two/he-can-tell-you-what-time-the-shade-gets-to-that-bench.md)
+- **Feeding a street for a week when the cards don't load:** [The cards didn't load and it's the second of the month](general-reflections-part-two/the-cards-didnt-load-and-its-the-second-of-the-month.md)
 
 ## If yours isn't here:
 
