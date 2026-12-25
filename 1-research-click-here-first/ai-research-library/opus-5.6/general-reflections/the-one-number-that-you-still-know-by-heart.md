@@ -1,46 +1,48 @@
 # The one number that you know by heart
 
-**Emotional energy:** Your thumb going to the right places before you've thought of anything.
+**Emotional energy:** Your thumb's going to all of the right places before you've thought of anything.
 
-## Go ahead and say it:
-
-You've got about four hundred people in your phone and I'd be willing to bet that you couldn't tell me the number of a single one. You don't know your own wife's. If you were in a jail and they gave you one call then you'd have to stand there. But there's one that you *do* know. You could be woken up at three in the morning and you'd say it. It's got seven digits and it's got a tune. It's the house where you were nine.
-
-It hasn't been yours since 1988. Somebody else has got it now or nobody does. Your folks may be dead. There's no earthly reason for a head that can't remember why it went into the kitchen to be hanging on to that and it's got it as clear as a bell and it'll have it when you can't remember what year it is. They say that about people in nursing homes. She won't know who her own son is and you'll ask her for her phone number and out it comes with the letters in front.
-
-I love that. Nobody decided to keep it. You'd think that if there was only going to be room for one then the brain would pick something useful. I think that it did.
+You've probably got a few hundred people in your phone and I'd bet that you couldn't recite the number of a single one. If you were allowed one call from a jail then you'd have to stand there. One of them you *do* know though and if somebody woke you at three in the morning then out it'd roll with a tune to it. Usually it's the house where you were nine. Somebody else has had that number for decades by now or nobody has. A head that can't remember why it went into the kitchen has got no earthly reason to be hanging on to those seven digits. People who work with memory loss say that something learned that early will often still be there when a person's lost the names of her own children. I don't think that it was kept by mistake and I'd like to say what I believe was stored along with it.
 
 ## How it got in there:
 
-They made you learn it. You were about four and somebody got down on her knees in front of you and took hold of both of your hands. "If you're ever lost" she said "then you find a lady with children or a policeman and you tell her *this.*" And she'd sing it to you. She'd ask you for it in the car. It was the first thing that you ever memorized and it was in case you got *lost.* So it isn't only a number. It's a string. She tied one end of it onto you and the other one was on the wall in the kitchen with a long curly cord and as long as you'd got it then you could go as far as you liked and somebody'd pick up.
+You were made to learn it. At about four years old somebody got down on her knees in front of you and took hold of both of your hands and told you that if you were ever lost then you should find a lady with children and tell her *this.* Then she'd sing it. She'd ask you for it again in the car.
 
-And somebody always did. That's what I think went in with it. It's not the seven digits. It's that there was a place on this earth where if you called it at any hour of the day or night then there was a person who'd say hello and you'd say "it's me" and you never had to say who *me* was.
+Very likely it was the first thing that you ever memorized and the reason for it was that you might get *lost.* So I'd say that it's more like a string than like a number. One end had been tied onto you and the other was on the kitchen wall with a long curly cord. As long as you had it you could go as far as you liked and somebody would pick up.
 
-I don't know that people have got one of those now. You've got a number for each person. It follows them around and it's in their pocket and they'll see that it's you and let it ring. It's very handy. But there's no number for the *house.* You can't call up a kitchen anymore. You used to be able to call and not know who you'd get and it'd be your brother and he'd say "Mom's in the tub. What's wrong?" and you'd tell him. You'd never have called *him.*
+Somebody always did. I think that this is what got stored. The digits were only the label on it. What went in along with the tune was that on this earth there was a place where you could call at any hour and say "it's me" and nobody would have to ask who *me* was. If there was only going to be room for one then I'd say that the brain chose very sensibly.
 
-## The kid who hasn't got one:
+## You can't call up a kitchen anymore:
 
-If a house is a place where somebody'll pick up then you'd want every kid to have one and there's a boy who's nine right now and he's been in four since Labor Day. There was the apartment. Then there was a man in the door with a gun and there was a paper and since then it's been his aunt's and it's been the motel and it was the car for a while. His mother gave him *her* number and it's a good one except that it gets shut off around the twentieth. So she's got down on her knees and she's got hold of both of his hands and she's trying to think of what to tell him. "If you ever get lost" she says. She hasn't got the end of the sentence.
+These days there's a number for each person and none for the house. Hers follows her around and she can see that it's you and let it ring.
 
-He'll learn something by heart. They all do. I'd just like to know what it's going to be. When he's eighty and he can't remember one thing and somebody leans over and asks him then what'll be in there?
+It's handy and something fell out of it on the way. When you called a house you didn't know whom you'd get. Your brother might pick up and say that Mom was in the tub and then ask what was wrong. You'd tell him and you'd never in your life have called *him.* If somebody stood crying in the hall at eleven at night with the cord stretched as far as it'd go then the whole house *knew.* Now she's under a blanket with a small light and not one of the nine people in that family could tell you.
 
-## People have cell phones now:
+## The boy who hasn't got one:
 
-*You can reach anybody anywhere in two seconds. That's better than a phone on the wall. It's just nostalgia. Nobody needs to memorize anything.*
+If a house is a place where somebody picks up then you'd want for every child to have one.
 
-It *is* better if you've broken down on the highway and I wouldn't go back. I'm not after the cord. What I miss about it is what it did without anyone meaning for it to. When there was one phone and it rang then everybody looked up. You'd hear half of your sister's whole life through a door. If somebody was crying at eleven at night in the hall with the cord stretched as far as it'd go then the house *knew.* Now she's under a blanket with a little light and there are nine people in that family and not one of them could tell you.
+A boy who's nine right now has been in four places since Labor Day. First there was the apartment and then armed deputies were at the door with a paper. After that it was his aunt's and then a motel and for a while it was the car. His mother's given him *her* number and it's a good one except that it gets shut off around the twentieth of the month. So she's down on her knees with hold of both of his hands and she's trying to think of what to tell him. "If you're ever lost" she says and she hasn't got the end of the sentence.
 
-And I'd have a kid learn one all the same. The battery's going to die. It'll be the one day when it matters.
+He'll learn something by heart because they all do. When he's eighty and has forgotten nearly everything and somebody leans over and asks him I'd like to know what'll be in there.
+
+The people who put his mother out weren't thinking about that and I don't believe that it would've struck them as belonging on the bill. I'd put it on there. A family was charged for two months of rent and what was taken in payment was the place where the string was tied.
+
+## Nobody needs to memorize anything:
+
+*Someone who disagrees could say that you can now reach anybody anywhere in two seconds. This is just nostalgia for a phone on a wall.*
+
+If you've broken down on the highway then it's a great deal better and I wouldn't go back. The cord isn't what I'm after.
+
+I'd still have every child learn one. Batteries die and they'll do it on the one day when it matters. There's also a difference between having something in your pocket and having it in *you.* A pocket can be picked. Nobody's ever been able to repossess a tune. I'd also say that something happens in the teaching which can't be done by a phone. For a whole week a grown person's got to ask a small one the same question in the car and look pleased every time that she gets it right. What the child's learning by heart is partly the number and partly that face.
 
 ## Dialing it:
 
-I'm going to suggest something and it's up to you. You could call it. I think that a lot of people have thought about it. You'd have to put the area code on it now. Your thumb will know the rest. It'll ring and you'll be standing in the garage with your heart going like a hammer. You could get a recording that says that it's not in service and I'd have a chair ready because I'm told that it takes the legs out from under people. Or somebody's going to pick up. It'll be a stranger with a television on. I don't know what you'd say. You could say "I'm sorry. I used to live at this number." He might hang up. But I've got an idea that there's one person out of ten who'd turn down the set. "Huh" he'd say. "Were you the ones with the *dog?* I used to get calls about a dog."
+Here's something that a lot of people have thought about and you could just do it. Call the old one. You'll need the area code now and your thumb will know the rest. You'll be standing in the garage and your heart will be going like a hammer. A recording may tell you that it isn't in service and I'd have a chair ready for that. If a stranger picks up with a television going then you could say that you're sorry and that you used to live at this number. He might hang up. My guess is that about one in ten would turn down the set and ask whether you were the ones with the dog.
 
-If you've got somebody small then get down on your knees tonight. Teach her one. Make it yours if you're going to be there. Put a tune on it and ask her for it in the bathtub. Tell her what it's for. "This one always gets picked up." Then you've got to be the kind of a person who picks up and it's a promise and it lasts for about seventy years.
+A small child at your house could be taught one tonight because all that it takes is getting down on your knees. Make it yours if you're going to be there. Put a tune on it and ask for it in the bathtub and tell her that this one always gets picked up. After that you've got to be a person who picks up and you'll have made a promise that runs for about seventy years.
 
-And there might be somebody who could use one and isn't four. She's twenty-six and nobody ever tied a string to her. You could give her yours on a piece of paper. Don't put it in her phone for her. Say "I'd like for you to know this one *by heart.*" She'll laugh. Make her say it back to you.
-
-I haven't got a number. If I did then I'd think that I'd want it to be one of the old kind that rings in a kitchen. You wouldn't have to say who it was.
+Somebody who isn't four could use one as well. She may be twenty-six and it could be that nobody ever tied a string to her. Write yours on a piece of paper and don't put it into her phone. "I'd like for you to know this one *by heart.*" She'll laugh about it and you should make her say it back to you anyhow. Then ask her for it again on some other day when she's not expecting it such as in the car.
 
 ## Where the facts are from:
 

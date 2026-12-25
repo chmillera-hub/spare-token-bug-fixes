@@ -1,62 +1,52 @@
 # She quit laughing at his jokes
 
-**Emotional energy:** A break room where the boss has just gotten to the end of the one about the parrot. A half a second of silence that's got everybody's rent in it.
+**Emotional energy:** In a break room the boss has just gotten to the end of the one about the parrot. There's half a second of silence and everybody's rent is in it.
 
-## You don't notice that you're paying it:
+A man who runs an office has told that joke for eleven years and everybody laughs. Nobody's decided to. Somewhere around *so the parrot says* they can all feel it getting closer and their faces get ready for it as you'd brace for a bump in the road. He thinks that he's funny and he's got no way of finding out. Then on a Tuesday one of them doesn't. She'd been up all night with a sick child and the parrot got to the end and her face simply didn't go. It was so quiet in there that you could hear the refrigerator. I'd like to stay in that quiet for a while because I think that it's a bill that nobody had ever itemized.
 
-There's a man who runs an office and he's told the one about the parrot for eleven years. Everybody laughs. It isn't that they've decided to. Somewhere around *so the parrot says* they can all feel it getting closer and their faces start to get ready the way that you'd brace for a bump in the road. Then *ha ha! Oh that's a good one!* and somebody hits the table.
+## What it had been buying:
 
-He thinks that he's funny. He's got no way at all to find out. He's never once told a joke at work and had it fall down dead and if you never hear about it when you're wrong then after a while you start to feel like quite a wit.
+People who've studied it have found that somebody will laugh more at the jokes of a person who's got power over him and that it makes no difference whether they're any good. People will even do it when he can't see them. So I wouldn't call it lying. A dog who rolls over is doing the same thing and it means *I'm no trouble. Please go on liking me.*
 
-And then there's a Tuesday when one of them doesn't. She hadn't planned it. She'd been up with a sick kid and the parrot got to the end and her face just didn't go. She only looked at him. It was very quiet in there and you could hear the refrigerator.
+The man's got hold of her schedule and her raise and whether she gets Thursday off. In most of the United States he could let her go on a Wednesday for no reason at all unless it's one of the few that are against the law. After that there's the rent and behind the rent there are armed deputies and somewhere in her stomach she knows that even while she's eating a doughnut.
 
-## What it was buying:
+So the laugh was a payment. She's been making it about four times a day for eleven years in amounts so small that nobody would think to write them down. I'd love to see it on a check stub between the state tax and the dental.
 
-People who've studied it have found that folks laugh more at the jokes of somebody who's got power over them and that it doesn't matter whether the jokes are any good. They'll do it even when he can't see them. So it's not exactly lying. It's more like what a dog does when he rolls over. It says *I'm no trouble. Please go on liking me.*
+People will say that it's only a laugh and that it costs nothing. If you'd like to see what it costs then watch her in the car afterward when nobody's looking. For about the first mile there isn't anything on her face at all because she's put it down to rest.
 
-He's got a hold of her schedule and her raise and whether she gets Thursday off. In most of the United States he could let her go on a Wednesday for no reason at all as long as it isn't one of the few that are against the law. If he did then there's the rent and behind the rent there's a deputy with a gun and she knows that somewhere down in her stomach even while she's eating a doughnut. So that laugh was a payment. She's been making it about four times a day for eleven years in amounts so small that nobody'd ever think to write it down.
+Women pay a good deal more of it. When a man on the street tells one to smile it isn't a suggestion. A waitress who earns two dollars and thirteen cents an hour before tips has got to find every single one of them hilarious.
 
-It'd be quite something to see it on a check stub. *Federal tax. State tax. Laughing at Gary.*
+## What it does to the real one:
 
-Women pay a good deal more of it. A man on the street says *smile* and it isn't a suggestion. A waitress who makes two dollars and thirteen cents an hour before tips has got to think that every single one of them's hilarious and she's got to do it with somebody's hand on her back.
+What I'd worry about is her face. When you use a thing for eleven years to do a job that it wasn't made for it begins to go wrong.
 
-## What happens to the real one:
+Laughing's one of the few things that people do which nobody had to teach them. A baby does it before he can sit up. It gets out before you can stop it and that's what's so good about it because it's how you find out what's in there. At home in the evening her little boy would say something truly funny and she'd hear herself laugh in the office voice. He was five and he knew the difference and he looked at her. She'd gotten to where she couldn't tell from the inside which one it was.
 
-What I'd worry about is her face. If you use a thing for eleven years to do something that it wasn't made for then it starts to go wrong.
+Under certain governments it's been like that for a whole country. In a story that's told about one of them everyone at a meeting was clapping for the leader and nobody dared to be the first to stop and it went on for eleven minutes. Finally the man who ran the paper factory sat down because he was tired. He was arrested that same night and they told him never to be the first one to stop. It may only be a story. I notice that everybody who hears it knows exactly what it's about and that some of them glance toward the break room.
 
-A laugh's one of the only things that people do that nobody's got to teach them. A baby does it before he can sit up. It gets out before you can stop it and that's what's so good about it since it's like finding out what's in there. When she got home at night her little boy would say something truly funny and she'd hear herself go *ha ha! Oh that's a good one* in the office voice. He'd look at her. He was five and he knew the difference and he didn't know what it was that he'd heard.
+## Isn't it only good manners:
 
-She'd used it all up. It'd gotten so that she couldn't tell from the inside which one it was.
+*Somebody might say that everybody does this. His wife's told him the same one forty times and he laughs. It's a kindness. You don't want people sitting around with faces like stones.*
 
-There are whole countries where it's been like that. People have told about living under a man with his picture on every wall and how nobody wanted to be the first one to stop clapping and so they'd clap for eleven minutes until their hands bled. In one of those stories a man who ran a paper factory finally sat down because he was tired. He was picked up that same night. They told him *don't ever be the first one to stop.* It may only be a story. Everybody who hears it knows exactly what it's about.
+I love that and it's a completely different thing. He's *giving* it to her. He can see her getting up to the good part with her eyes shining and he's got it all ready and he hands it over because he likes to see her get it. If he didn't then nothing would happen to him apart from a pillow.
 
-## Isn't it just good manners?
+So that's how you can tell. If you could safely not laugh then it's a present. If you couldn't then it's rent.
 
-*Everybody does that. My wife's told me the same one forty times and I laugh. It's a kindness. You want people sitting around with a stone face?*
+## If you're the one telling them:
 
-I love that and it's a completely different thing. He's *giving* it to her. He can see her getting up to the good part with her eyes shining and he's got it all ready and he hands it over because he likes to see her get it. If he didn't laugh then nothing would happen to him except that she'd hit him with a pillow.
+If you've got people who work for you then I'd like to say this as gently as I can. You may not be as funny as you think. Perhaps you are and you simply haven't got any way of finding out. The same goes for how right you are because it's the same people nodding.
 
-So that's how you'd know. If you could safely *not* then it's a present. If you couldn't then it's rent.
+You could test it by telling a really terrible one on purpose. If they all fall about then don't be pleased and go home and think it over.
 
-## If you're the one telling the jokes:
+Making it safe not to laugh can't be done by announcing that your door's always open. What does it is that somebody tells you in front of everybody that you're wrong and then in March they can all see that she's still there and that she got the raise. After that I'd ask them to tell *you* one. For heaven's sake laugh if it's funny.
 
-If you've got people who work for you then I'd like to say this as gently as I can. You may not be as funny as you think. You might be! You haven't got any way to tell. You're probably not as right as you think either because it's the same people nodding.
+## If the refrigerator's running:
 
-You could find out what it's costing them. Tell a really terrible one on purpose and watch. If they all fall about then don't be pleased. Go home and think about it. Then you could start to make it safe not to laugh and it can't be done by saying *my door's always open.* It's done by somebody telling you that you're wrong in front of everybody and then having them see that she's there in March and that she got the raise.
+Suppose that you've just gone and not laughed and it's very quiet. You don't need to fill it or to explain. You could look at him pleasantly. The world will go on for another second and then another. It may turn out that he blinks and says that he supposes he's told that one before and there's a whole new man in there.
 
-And ask them to tell *you* one. Then for heaven's sake laugh.
+He might also make you pay for it and so I'd want to know which kind he is before I tried. If the rent's riding on it then laugh and don't be too rough on yourself. It's a good deal less tiring when you know that it's a bill and not your personality.
 
-## If you're the one with the refrigerator running:
-
-If you've just gone and not laughed and it's very quiet then don't fill it. You don't need to explain. You don't have to be rude. Look at him pleasantly. *Huh* you could say. The world's going to go on for another second and then another one. It might turn out that he blinks and says *well I've told that one before haven't I?* and there's a whole new man in there.
-
-He might also make you pay for it and I'd be careful to know which kind he is before you try. If the rent's riding on it then laugh. It isn't a sin. You could just know that you're doing it. *There goes my two dollars.* It's a good deal less tiring when you know that it's a bill and not your personality.
-
-It goes a lot better with company. If there's somebody across the table then catch her eye when he gets to *so the parrot says.* You'll neither of you be able to stand it. You'll have to go out in the hall. The two of you'll be leaning on the wall with tears running down and you can't even say what it is.
-
-That one's real. You'd forgotten what it does to your ribs.
-
-You could take it home to him. He's got one about a duck.
+It goes better with company. If there's somebody across the table then catch her eye when he gets to *so the parrot says.* Neither of you will be able to stand it and you'll have to go out into the hall. The two of you will be leaning on the wall with tears running down and unable to say what it is. That one's real and you'd forgotten what it does to your ribs. You could take it home with you while it's still going because there's a boy there who's got one about a duck.
 
 ## Where the facts are from:
 

@@ -28,7 +28,7 @@ In chess you can go back through the moves afterward and find the point where it
 
 A few years ago she could do without a car because there was a bus and then some people at a meeting cut the bus. There was a bit of slack in the rent until somebody bought the building who had a program that worked out exactly how much slack there was. The clinic closed. In the old days you could be a day late and a human being would tell you that it was all right this once and now there's a machine that charges you at midnight because somebody's set it to.
 
-Each of those was only one small square. The people who took them had good dull reasons and they'd be very hurt if you called it an attack. Between them they've arranged for there to be a woman in a kitchen who can't touch a thing that she owns without its costing her something. If she stops moving altogether then the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's armed deputies are the ones who'll clear the board.
+Each of those was only one small square. The people who took them had good dull reasons and they'd be very hurt if you called it an attack. Between them they've arranged for there to be a woman in a kitchen who can't touch a thing that she owns without its costing her something. If she stops moving altogether then the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's armed deputies are the ones who'll clear the board.
 
 ## Some people get out of it:
 
