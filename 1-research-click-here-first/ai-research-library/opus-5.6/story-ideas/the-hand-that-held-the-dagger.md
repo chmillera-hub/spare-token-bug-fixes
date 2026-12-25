@@ -4,6 +4,8 @@
 
 **The scene:** The soldiers are backing away and it looks like it's over. Then one of them runs at Jesus from behind.
 
+**The finished video:** [watch it in the video folder](../../../animated-videos/2404.mp4). This scene starts at 1:30. It opens with Jesus carrying the cross again and some of the spoken lines are worded a little differently from the script.
+
 ## The script:
 
 **0 to 9 seconds.** Pouring rain. The Roman soldiers are backing away down the muddy road. One of them stops. He looks at the man in the cream robe who's got his back turned. He runs. His boots slap through the puddles and he drives a dagger into Jesus's back. Jesus throws his head up into the rain.
