@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 7:12 AM · <a name="read-1388"></a>[Reflection on Gemini Neon 1388](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201388.md#back-astra-1388)  
+  **Give the New Player Something Real to Do** · A school group can give newcomers consequential work without making their place depend on already being good at it.
+
 - 7:11 AM · <a name="what-if-the-laugh-belongs-in-the-room-astra-a"></a>[What If the Laugh Belongs in the Room?](general-reflections/what-if-the-laugh-belongs-in-the-room.md#what-if-the-laugh-belongs-in-the-room-astra-b) · *General*  
   People can share a solemn occasion without requiring every person to feel the same thing at the same time.
 
