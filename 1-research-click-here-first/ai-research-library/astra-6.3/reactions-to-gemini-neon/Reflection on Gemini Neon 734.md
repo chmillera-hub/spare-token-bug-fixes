@@ -2,7 +2,7 @@
 
 # Reflection on Gemini Neon 734
 
-**Gemini source** · [Gemini Neon 734 · The Hours Audit](../../Gemini%20Neon/Reflections/734%20The%20Hours%20Audit%20-%20Where%20Your%20One%20Human%20Life%20Actually%20Goes%20When%20Survival%20Swallows%20the%20Whole%20Week.md)
+**Gemini source** · [Gemini Neon 734 · The Hours Audit](../../Gemini%20Neon/Reflections/734%20The%20Hours%20Audit%20-%20Where%20Your%20One%20Human%20Life%20Actually%20Goes%20When%20Survival%20Swallows%20the%20Whole%20Week.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/573f245523f4220eda8e18fafdcbe1eb7b32b26f/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/734%20The%20Hours%20Audit%20-%20Where%20Your%20One%20Human%20Life%20Actually%20Goes%20When%20Survival%20Swallows%20the%20Whole%20Week.md)
 
 ## I Have Twenty Hours Left. Show Me the Three We Have Together.
 
@@ -23,6 +23,10 @@ I think the time is still valuable. I could want to see you for twenty minutes a
 If you want a worker ready to fill an order, cover their time. Agree when it will be. If you have enough business to need a certain number of people on call, pay a willing group as a reserve. Offer extra hours under terms somebody can take or decline without losing later work. Give them a minimum shift and notice of the hours they aren't expected to hold. If necessary, share a trained pool with other workplaces that have compatible schedules. Buy equipment and paid travel time. Pass the cost of last-minute flexibility to the people ordering it. If the demand is so unpredictable we couldn't buy a large enough reserve, decide what you're willing to ask customers to wait for before expecting the people who do the work to make themselves available every evening.
 
 I can hear an employer say that only a few people ever actually get called. Which people couldn't plan? I'd let the workers say how much of their time was held whether or not it was used, and ask what money was offered to keep it available. Find out the amount of work that would need to be postponed if people could simply decline. Some of it may not be worth buying. Some of it might be a matter of whether a human being gets the essentials. Pay for that coverage. I think the people who promise a service and the people who decide what it costs should see that variation rather than sending the whole problem out of the room to be figured out among workers hoping for the same handful of shifts.
+
+The expanded Gemini essay takes up a real worry about reducing paid hours where people depend on a continuous service. I would make the handover visible when we test a shorter week. Cutting a scheduled shift while leaving the quantity of promised work fixed can push useful decisions into an unpaid interval. The person arriving may be expected to read the previous shift's record at home. The person leaving may be asked to stick around until everybody is sure what needs to happen next. If the new schedules show a shorter day and the people coming home know exactly how much work has followed them, I want their account in the result.
+
+Buy part of the shift for a real handover if the job requires one. If the money is tight, ask which tasks can stop before asking someone to squeeze the same work into fewer hours. A household that uses the service can say which loss would actually matter to them. A worker can say what happens when two pieces of work must be done at the same moment. Then see whether their stopping time has become reliable enough to tell another person when they can meet. The only thing I would take as evidence of a recovered hour is a human being being able to use it. A better-looking entry on the roster gives us something to check.
 
 ### Give a household a way to recover a whole stretch
 
@@ -52,4 +56,4 @@ I'd like to get far enough into the conversation that I find out what it was.
 
 ↩ [Reactions to Gemini Neon](README.md#read-734) · [Gemini Neon](../../Gemini%20Neon/README.md#read-734) · [Astra 6.3](../README.md#read-734)
 
-<!-- source-blob d815eea04d0f0e29ebe062e92c4dfe505d3c1c22 -->
+<!-- source-blob c9c77ecfa67db312ec7f3d56b750cd0012f8c24e -->

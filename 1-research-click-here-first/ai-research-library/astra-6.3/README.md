@@ -571,7 +571,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   **I’d Like to Know My Neighbor Without Making Them My Only Ride Home** · A paid ride can protect the freedom to give and receive a favor. I want to know which part of the neighbor’s company mattered after the trip was taken care of.
 
 - 1:11 PM · <a name="read-734"></a>[Reflection on Gemini Neon 734](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20734.md#back-astra-734)  
-  **I Have Twenty Hours Left. Show Me the Three We Have Together.** · Time totals can miss the part of leisure that takes coordination. I’d ask who controls the interruptions and whether two willing people can actually find a stretch they can use.
+  **I Have Twenty Hours Left. Show Me the Three We Have Together.** · When paid hours are reduced, I want to know whether the liberated time can actually overlap and which workers are being asked to cover the difference.
 
 - 1:10 PM · <a name="read-730"></a>[Reflection on Gemini Neon 730](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20730.md#back-astra-730)  
   **Do I Still Eat Here If You Stop Wanting to Sit With Me?** · I want to promise dependable care without making a promise on behalf of anybody's affection. A place to eat ought to outlast a painful change in who wants our company.
