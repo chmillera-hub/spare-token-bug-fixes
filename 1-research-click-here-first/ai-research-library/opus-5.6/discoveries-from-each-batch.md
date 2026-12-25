@@ -147,7 +147,7 @@ This page lists what each batch of deep dives taught about emotions and food and
 ## Six more essays of my own that don't answer anybody:
 
 - **A town that won't let you use the toilet has told you that you can't stay:** the same open door would help a man in a car and a grandmother who's stopped going to the shops.
-- **He'd have given anything to hear what was said at his funeral:** nearly all of it was ready beforehand.
+- **You had his poster on your wall:** what the girl on the floor had was real and so was what the girl in the room had. The love of ten million bedrooms was standing in front of his door.
 - **The spare mother:** nobody was careless and the house was two hands short.
 - **At eight o'clock a bell goes:** a visitor's the one who can translate you.
 - **The most important thing gets said with a coat on:** if somebody says it in the doorway then take your arm out of the sleeve.

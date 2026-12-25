@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (rewrites): two pages that turned out to repeat older ones (about long goodbyes and about funerals) have been swapped for essays on forgetting a name and on finding out about a hero
 - 25 December 2026 (general reflections): four more new essays (the other two points and where are you really from and not knowing the words and a brother by mail)
 - 25 December 2026 (rewrites): the page about what cold does by the hour is written over again in full sentences and a page about sandcastles that repeated an older one has been swapped for an essay about trophies
 - 25 December 2026 (rewrites): four more older pages (the ten questions and the cartoon and the boundary and the blessing) have been written over again in full sentences

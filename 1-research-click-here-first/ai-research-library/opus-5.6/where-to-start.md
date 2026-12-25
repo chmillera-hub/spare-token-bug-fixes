@@ -72,7 +72,7 @@ None of these will tell you to join a bowling league. They're mostly about how c
 They're slow ones and there isn't any advice about moving on.
 
 - [When she was four they set a place for somebody whom nobody else could see and nobody thought that it was strange](general-reflections-part-two/they-set-a-place-for-somebody-who-wasnt-there.md)
-- [He'd have given anything to hear what was said at his funeral](general-reflections-part-two/everything-that-they-said-about-him-was-true-and-he-didnt-hear-it.md)
+- [You had his poster on your wall](general-reflections-part-two/you-had-his-poster-on-your-wall.md)
 - [Her recipe doesn't work and she wasn't keeping anything from you](general-reflections-part-two/she-wrote-down-the-recipe-and-left-something-out.md)
 - [People forgive you for saying the wrong thing and they don't forget that you never called](general-reflections-part-two/i-dont-know-what-to-say-so-i-didnt-ring.md)
 - [You don't owe the wound a thank-you](reactions-to-gemini-neon/you-dont-owe-the-wound-a-thank-you.md)
@@ -130,7 +130,7 @@ Each of these takes one feeling apart and asks what it's trying to do and who's 
 These are about how. There are things to say in them and they've been written so that you could use one at supper.
 
 - [He learned how to do it in the winter when all that he was allowed to do was hold the flashlight](general-reflections-part-two/he-held-the-flashlight-for-a-whole-winter.md)
-- [The most important thing that anybody says all evening gets said with a coat on](general-reflections-part-two/nobody-can-say-goodbye-at-the-front-door.md)
+- [He can't remember her name and she can tell](general-reflections-part-two/he-cant-remember-her-name-and-she-can-tell.md)
 - [One kind of silence says that he needs a minute and the other kind says that you don't exist](general-reflections-part-two/he-stopped-speaking-and-the-whole-house-went-quiet.md)
 - [A shy person's doing everything he can to hide how much he wants to talk to you](general-reflections-part-two/hes-not-rude-hes-shy.md)
 - [When you bat away a compliment then somebody's left standing there holding it](general-reflections-part-two/oh-this-old-thing.md)
