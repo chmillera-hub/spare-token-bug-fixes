@@ -1,56 +1,48 @@
 # It was the last time and nobody rang a bell
 
-**Emotional energy:** The weight of a sleeping child going up a flight of stairs. Looking back for the exact step and not being able to find it.
+**Emotional energy:** There's the weight of a sleeping child going up a flight of stairs. Later on you look back for the exact step and you can't find it.
 
-## Some Tuesday:
+One day your mother put you down and she never picked you up again and when people tell each other that it always makes somebody go quiet. Nothing was special about the day. You'd gotten a bit long and your feet were knocking against her shins and she said *oof* and set you on the floor. If she'd known then she might be standing there yet. A great many last times have gone by like that without a sound such as the evening when somebody hollered *see you tomorrow* across the street and it wasn't so. I used to think that a bell ought to be rung. I've changed my mind and I'd like to explain why and then I'd like to talk about the people who've been taking the ordinary ones.
 
-There was a day when your mother put you down and she never picked you up again. People say that to each other and it always makes somebody go quiet. It wasn't a special day. You'd gotten a bit long and your feet were knocking against her shins and she said *oof* and set you on the floor and that was it. She didn't know. If she'd known then she might be standing there yet.
+## What a bell would've done:
 
-There are a great many of them and they've all gone by without a sound. There was a last time that you ran out with a bunch of kids after supper and stayed until the streetlights went on and somebody hollered *see you tomorrow!* and one time it wasn't so. There was a last bedtime story. There was a last time that you heard a certain person laugh from another room. Somebody had a favorite sweater and one day he took it off.
+Suppose that a person had run in and yelled that this was the last one. My guess is that she'd have grabbed that boy so tightly that he said *ow* and stared at him as if he were a painting and he'd have been frightened and begun to cry.
 
-Nobody rings a bell. I used to think that somebody ought to.
+So it would've been ruined. What you'd like to have back about it is that it was *ordinary.* A dish towel was over her shoulder and she was thinking about the car while his chin was on her neck and he wasn't thinking about anything. The thing was good because neither of them had noticed it.
 
-## What a bell would do:
+I've begun to see the silence as a kind of mercy. The last time gets to be just like all of the others and so it gets to be a real one. When you go back to look for it you can't find it because it's in there with four thousand of them and looks no different. In a way you haven't lost the last one because you've got all of them and one of those was it.
 
-If somebody'd run in and yelled *hold it! That's the last one!* then I've tried to picture what she'd have done. She'd have grabbed that boy so tightly that he'd have said *ow.* She'd have been staring at him as if he were a painting. He'd have been frightened and he'd have started to cry.
+## Skimming:
 
-So it would've been ruined. The very thing that you'd want to have back is that it was *ordinary.* She had a dish towel over her shoulder and she was thinking about the car. He had his chin on her neck and he wasn't thinking about anything. It was good because neither one of them noticed.
+That's how I feel when it goes by at its own speed. I feel differently when somebody's got a thumb on the clock.
 
-I think that it's a kind of a mercy then. The last time gets to be just like all of the others. It gets to be a real one. When you look back for it you can't find it because it's in there with four thousand of them and it doesn't look any different. So in a way you didn't lose the last one. You've got all of them and one of those was it.
+Take two fathers and suppose that one gets home at seven and his little girl's in bed by eight. The other works two jobs and what he's got is a sleeping face and a night light. If it's about eleven years before she's done with being tucked in then for the first man it's four thousand evenings. For the second it's Sundays and that adds up to something like five hundred. Both of them will say someday that it went by so fast. For the second one it really did because thirty-five hundred of them were *taken.*
 
-## Somebody's got a hand on the clock:
+Nobody puts that on a pay stub. What's written there is that he worked sixty hours. You won't find it mentioned that he sold somebody his daughter's bedtimes for fourteen dollars apiece and that whoever bought them has already forgotten about it. He'd never have agreed to that if it had been put to him in those words. What he'd agreed to was the rent. Armed deputies will see to it that the rent's paid and nobody at all's been sent to see about the bedtimes.
 
-That's how I feel about it when it goes by at its own speed. I feel different when somebody's been skimming.
+For some families it was done all at once because a man walked into a school with a rifle or because a father was pulled over for a taillight and didn't get home. Everybody to whom that's happened has gone back to that breakfast and stood in it. *I was looking for my keys and I didn't even turn around.* If they could stand to hear it then I'd tell them the same thing which is that it was a real one. Looking for your keys is what love sounds like when it thinks that it'll be back by supper.
 
-If a man gets home at seven and his little girl's in bed by eight then he's got about an hour. If he works two jobs then he's got a sleeping face and a night light. Suppose that it takes eleven years or so before she's done with being tucked in. For one father that's four thousand times. For the other one it's Sundays and it adds up to around five hundred. They'll both of them say someday that it went by so fast. For the second one it really did. He had the other thirty-five hundred *taken.*
+## Shouldn't you treasure every moment:
 
-Nobody ever puts that on a pay stub. They'll put that he worked sixty hours. They don't put down that he sold somebody his daughter's bedtimes for fourteen dollars apiece and that whoever bought them has already forgotten about it. He'd never have agreed to that if it had been put to him that way. What he agreed to was the rent. There's a deputy with a gun who'll see about the rent and there isn't one who'll see about the bedtimes.
+*A reader might say that this is exactly why you've got to be present. Put your phone down since you never get it back.*
 
-And there are people who had it done all at once. There are kids who were at a school and there was a man with a rifle. There are fathers who got pulled over with a taillight out. They'd said *see you tonight.* Everybody who's had that happen has gone back to that breakfast and stood in it. *I was looking for my keys. I didn't even turn around.*
+I'm all for putting the phone down. I've seen what that sentence does to people though. A mother who's been up since four with a screaming baby is told by a stranger at the store to enjoy it because it goes so fast. Now she's exhausted *and* she's wasting it.
 
-I'd tell them the same thing if they could stand to hear it. It was a real one. You were looking for your keys. That's what love sounds like when it thinks that it'll be back by supper.
+Nobody can treasure every moment since some of them are awful and some are just a Wednesday. If you spent the whole time holding each one up to the light then you'd never get anybody's shoes on. I'd also point out that the advice is always given to the one with the baby. Hardly anybody walks up to a man who owns a warehouse and tells him to let his people go home by six since it goes so fast.
 
-## Should somebody treasure every moment?
-
-*That's why you've got to be present. Put your phone down. You never get it back.*
-
-I'm all for putting the phone down. But I've seen what that sentence does to people. A mother who's been up since four with a screaming baby gets told by a stranger at the store to enjoy it because it goes so fast. Now she's exhausted *and* she's wasting it. Nobody can treasure every moment. Some of them are awful. Some are just a Wednesday. If you spent the whole time holding each one up to the light then you'd never get anybody's shoes on.
-
-I'd put it another way. If you'd like for there to be a good last time then all that you can do is to have a lot of *them.* It's the only thing that anybody's got a hand in.
+I'd put it another way. If you'd like for there to have been a good last time then all that you can do is to have a lot of *them.* A person can't do anything about which one it'll be. How many there are going to be is something that people decide and some of them have got a great deal more say over it than others.
 
 ## One more:
 
-There's a thing that's nice to know which is that a good many last times aren't. You can go and get one. People have picked up their grown children. There've been old women of about five feet who got a hold of a man with a beard and got him two inches off of the kitchen floor with everybody screaming. He'll be embarrassed. Put him on a scale first.
+Something that's nice to know is that a good many last times aren't. You can go and get another one. Old women of about five feet have gotten hold of a man with a beard and had him two inches off of the kitchen floor with everybody screaming. I'd put him on a scale first because nobody ought to hurt her back over it.
 
-You could call up somebody from that street and say *do you want to go out and play?* It might be the best phone call that he's had all year. You could read a chapter to a person who's fourteen and thinks that she's too old. Do the voices.
+You could call up somebody from that street and ask whether he'd like to go out and play. It may be the best phone call that he's had all year. You could read a chapter to a person of fourteen who thinks that she's too old for it and do the voices.
 
-If you've got a little one and he's getting long and he puts his arms up tonight then I'd pick him up. I don't mean on account of its being the last one. You don't know that and he's only tired. I'd pick him up because you've got about three hundred more of those or it might be nine and either way that's one.
+When a little boy who's getting rather long puts his arms up to you tonight I'd pick him up. I don't mean on account of its being the last one because you don't know that and he's only tired. You've got about three hundred more of those or it may be nine and either way that's one.
 
-If yours are all grown or there wasn't ever anybody then I'd like to say that there's a floor around here somewhere with a kid on it. They're not very particular about whose arms it is.
+If yours are grown or there never was anybody then there's a floor around here somewhere with a child on it who isn't very particular about whose arms they are.
 
-And there's one with you in it. Somewhere back there somebody carried you up some stairs. You were asleep. You felt your head bump on a shoulder and you didn't open up your eyes because you wanted it to keep going. She knew that you were awake.
-
-She carried you the whole way anyhow.
+Somewhere back there you were carried up some stairs yourself. You'd been asleep in the car and your head bumped against a shoulder and you woke up and didn't open your eyes because you wanted it to keep going. I'd bet that whoever had you could tell since the breathing changes. She went on up to the top with you anyway and she was careful with your feet around the corner.
 
 ## Where the facts are from:
 

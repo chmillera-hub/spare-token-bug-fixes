@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (the last time she picked you up and a grudge over a fence and words with two meanings and one egg in the refrigerator)
 - 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (how long and the job before the job and flashlights for a dog and a broken elevator)
 - 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (the battle buddy and a compliment at a register and the one-way bus ticket and the emergency contact line)
 - 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (dry eyes at a funeral and the kitchen phone and whispered words and a fight over a parking space)
