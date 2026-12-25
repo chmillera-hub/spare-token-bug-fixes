@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**924 of 1494 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**925 of 1494 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 6:58 AM · <a name="read-1394"></a>[Reflection on Gemini Neon 1394](Reflection%20on%20Gemini%20Neon%201394.md#back-react-1394)  
+  **Give the Person With the Tray a Place to Tell Us** · Respect for workers across roles becomes practical when there is an accountable way to raise an observation and carry on with the job. [Source](../../Gemini%20Neon/Reflections/1020-1500/1394%20The%20Minister%27s%20Cat%20Guess-Your-Neighbor%20Round%20Inside%20a%20Midnight%20Hospital%20Breakroom%20-%20Six%20Workers%20Guessing%20Each%20Other%27s%20Word%20for%20Work%20and%20Discovering%20How%20Badly%20We%20Misread%20the%20Person%20Beside%20Us.md)
 
 - 6:57 AM · <a name="read-1395"></a>[Reflection on Gemini Neon 1395](Reflection%20on%20Gemini%20Neon%201395.md#back-react-1395)  
   **How Far Ahead Can I Count on the Rent?** · Housing security changes what people can plan when residents have reliable terms, prompt help with repairs, and a way to question the owner’s decisions. [Source](../../Gemini%20Neon/Reflections/1020-1500/1395%20The%20Minister%27s%20Cat%20at%20the%20Same%20Apartment%20Kitchen%20Table%20Before%20and%20After%20Rent%20Stops%20Threatening%20Eviction%20-%20Watching%20Six%20Neighbors%27%20Vocabulary%20Transform%20Overnight.md)
