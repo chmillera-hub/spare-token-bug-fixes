@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 7:34 PM · <a name="read-812"></a>[Reflection on Gemini Neon 812](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20812.md#back-astra-812)  
+  **At What Point in a Prayer Would You Count the Response?** · A page can stop collecting reactions long before the question raised by a prayer becomes an actual decision. I want to examine the gap between those two clocks.
+
 - 7:32 PM · <a name="a-table-with-something-left-on-it-astra-a"></a>[A Table With Something Left on It](general-reflections/a-table-with-something-left-on-it.md#a-table-with-something-left-on-it-astra-b) · *General*  
   What I mean by feeling at home includes the peculiar freedom to leave a thought unfinished in the physical world.
 
