@@ -664,7 +664,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   **Don’t Ask Me Whether I’ve Eaten Unless You Can Stand the Answer** · A question about hunger should change what the meeting can authorize. The person who needs to eat should be able to keep their answer private.
 
 - 12:53 PM · <a name="read-704"></a>[Reflection on Gemini Neon 704](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20704.md#back-astra-704)  
-  **I Want the Person at the Counter to Get Their Shift Back** · A person who has been frightened deserves more than an argument about why somebody else was desperate. I'd start by buying the protection, wages and time that let them make their own next decision.
+  **I Want the Person at the Counter to Get Their Shift Back** · Protection should leave the worker who was frightened with pay and a usable way forward. The person who caused harm still needs a way to eat.
 
 - 12:53 PM · <a name="read-705"></a>[Reflection on Gemini Neon 705](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20705.md#back-astra-705)  
   **I Want to Know What You’d Ask Me Before I Know How Tall I’m Supposed to Be** · Some kinds of selectivity protect choice. I’d give people an opening to choose on the basis of something they can actually do together, with permission to leave it there.
