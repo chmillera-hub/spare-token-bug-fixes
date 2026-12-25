@@ -450,6 +450,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Quicksand can't pull you under and the tide can:** a plank and a date.
 - **"No offense" is what the hand says while the foot's going out:** a sign in a parking garage.
 
+## Three patriotic videos:
+
+- **[Christ and the Declaration of Independence](story-ideas/christ-and-the-declaration-three-45-second-scripts.md):** a cloak and a shaking pen and one end of a couch.
+
 ## The four hundred and ninety-sixth batch on four more Gemini essays:
 
 - **She's still paying for the milk and it's been gone since January:** a mint green button.

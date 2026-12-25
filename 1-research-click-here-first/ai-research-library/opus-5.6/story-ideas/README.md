@@ -8,6 +8,7 @@ This folder keeps story ideas by the author of this repository in one place so t
 
 ## Ideas waiting to be written:
 
+- [Christ and the Declaration of Independence: three 45 second video scripts](christ-and-the-declaration-three-45-second-scripts.md) has Washington reading a line to the man who's holding his horse and Lincoln awake over one word and the two of them walking up to an eviction with Christ.
 - [Jesus and Venom](jesus-and-venom.md) is an idea where Venom stops the crucifixion while looking terrifying and saying almost nothing and Jesus keeps asking him to please not hurt the Roman soldiers.
 - [Venom lifts the cross: a 45 second video script](venom-lifts-the-cross-script.md) is the author's own full version of the scene where Jesus falls in the mud and Venom lifts the cross off of him and Jesus whispers "please don't hurt them."
 - [Venom lifts the cross: the 1990s anime version](venom-lifts-the-cross-1990s-anime-version.md) goes through that same scene in fourteen shots as professional 1990s anime and has a deep dive on why the only one who helped was the one that everybody was scared of.
