@@ -1,51 +1,49 @@
-# "Is life worth it?" she asked the phone
+# She was asking whether life is worth it in a room with one cup in it
 
-**Emotional energy:** It's eleven at night and you're on the edge of the bed talking about the heat death of the universe and it hasn't crossed your mind that nobody's touched you since the fourteenth.
+**Emotional energy:** It's eleven at night and you're on the edge of the bed talking about the end of the universe. It hasn't crossed your mind that nobody's touched you since the fourteenth.
 
 *This one goes along with [Debating Existence From an Empty Box](../../Gemini%20Neon/Reflections/632%20Debating%20Existence%20From%20an%20Empty%20One-Bedroom%20Box%20-%20Why%20Zero%20Laws%20of%20Physics%20Require%20Isolation%2C%20Yet%20the%20Absence%20of%20Support%20Is%20Deafening.md) which watches a certain kind of video where somebody sits by himself in a silent apartment and works out that existence is mostly suffering and says to look at the room.*
 
-There are thousands of those. You could find one at any hour. She's got it propped up against a mug. She's very bright and she's read everybody and she's got a way of tilting her head. *If you add up all of the pleasure and all of the pain* she says. She thinks that it doesn't add up. She thinks that consciousness might've been a mistake. It's well put and I've gone through it for a hole in the argument and there isn't much of one.
+You could find one of those videos at any hour. She's got the phone propped up against a mug and she's very bright and has read everybody. She adds up all of the pleasure and all of the pain and thinks that it doesn't come out right. The argument's well put and I've been through it looking for a hole and there isn't much of one. I'm only looking over her shoulder by now though because there's a beige wall and *one* shoe. A cup and a bowl are in the sink and there's one of each. In nineteen minutes nobody has coughed or shouted from the kitchen to ask whether she's seen the scissors.
 
-It's only that I'm not listening anymore because I've started to look over her shoulder. There's a beige wall and a lamp. There's *one* shoe. There's a cup and a bowl in the sink and there's one of each. In the whole nineteen minutes there isn't a sound. Nobody coughs. Nobody hollers from the kitchen to ask if she's seen the scissors. She's trying to find out what's the matter with the universe and it's sitting right there behind her with nobody in it.
+My claim is that her measurements are correct and that her label's wrong. She wrote *life* at the top of the page and what she measured is what it's like in there.
 
-If you sent me a picture of a fish on a dock and he was explaining that breathing's overrated then I don't think that I'd argue with him about oxygen.
+## Two questions in one coat:
 
-## Which one's asking:
+One of them is whether there's any point to anything. People have been at that for a few thousand years and it's a fine thing to be at. Mostly they did it at a table. There was some bread and somebody would get up and stamp around. They'd go at it until the lamp ran out and walk home with their arms around each other's necks. If you'd interrupted one of them to ask whether life was worth it then he'd have said yes of course and told you to listen to this next part.
 
-It's got two questions in it that are wearing the same coat. There's *is there any point to anything* and people have been at that one for about four thousand years and it's a fine thing to be at. They mostly did it at a table. There'd be some bread and somebody'd get up and stamp around and they'd go at it until the lamp ran out and then walk home with their arms around each other's necks. If you'd asked any one of them right at that moment whether life was worth it then he would've said "what? Oh. Yes. *Listen* though."
+The other question hardly sounds like philosophy when it's said in small words. *Would anybody notice?* She isn't going to ask that because it's embarrassing. So it borrows the big coat and goes out as *existence.* I don't mean that she isn't serious since I'd say that she's a good deal more serious than she's letting on.
 
-And there's the other one. It doesn't sound like philosophy at all if you say it in small words. *Would anybody notice?* She isn't going to ask that one because it's embarrassing. It'd be like asking somebody for a dollar. So it goes and gets the big coat on and goes out as *existence.*
+## Is the wall a law of nature?
 
-I don't mean that she isn't serious. I'd say that she's a good deal more serious than she's letting on.
+I went looking for anything in how the world is made which says that a person has to be in there alone. There's a law about how fast light can go and there's one that says everything runs down in the end. Nothing in physics put up that beige wall. It was put up by a developer who'd worked out what he could charge for four hundred square feet.
 
-## What it isn't:
+She thinks that it *is* a law and that's what's happened to her. If something's been true since you were nineteen and it's true for everyone you know and nobody ever says that it's strange then you'd take it for the weather. Her rent takes nearly everything that she earns and so she can't go out. If she's late with it then armed deputies can put her out and so she takes the extra shifts. By the time that she's home it's eleven and her friends are each on the edge of a bed of their own. Somebody arranged each piece of that. When people live that way for years it wears them down and shortens their lives about as badly as smoking does.
 
-I went and looked to see if there's anything in how the world's made that says that a person's got to be in there alone. There's a law about how fast light can go. You can't get something for nothing and everything runs down in the end. I went all the way through and I couldn't find the one for the beige room. There's nothing in physics that puts a wall there. It was put in by a man who'd worked out what you could get for four hundred square feet.
+It makes a great deal of difference which one it is. If the trouble's the universe then there's nothing to be done. If the trouble's the room then somebody could knock.
 
-But she thinks that it *is* one. That's what's happened. If a thing's been so since you were nineteen and it's so for everyone you know and nobody ever says that it's strange then you'd take it for the weather. She's done some very careful measuring and she's written down what she found and it's all correct. She's only got it labeled wrong. She's put *LIFE* at the top and it ought to say *what it's like in here.*
+## Isn't it disrespectful to answer an argument with loneliness?
 
-It makes a great deal of difference which it is. If it's the universe then there's nothing to be done and she might as well lie down. If it's the room then somebody could knock.
+*Somebody might say that philosophers have questioned the value of existence for serious reasons. You can't dismiss that by saying that the person's lonely and some people with full lives reach the same conclusion.*
 
-*Philosophers have questioned the value of existence for serious reasons though. You can't dismiss an argument by saying that the person's lonely. That's disrespectful and it doesn't answer the question. Some people with full lives reach the same conclusions.*
+I'd hate for anybody to do that to me and it doesn't settle a thing about the argument. Some of those who thought it through and decided that it'd be better not to have been born had good dinners and big families. I wouldn't pat any of them on the head. If she'd like to have that argument then she ought to get to have it with somebody who'll fight her for it.
 
-I'd hate it if somebody did that to me and you're right that it doesn't settle a thing. Some of the ones who thought it through and decided that it'd be better not to have been born had nice dinners and big families and I wouldn't pat them on the head. If she wants to have that argument then I think that she ought to get to have it with somebody who'll fight her for it.
+*With somebody* is all that I'm after because nobody is ever going to have it with her where she's put it. She'll get some hearts. About eleven hundred people will write *same* and each of them will be on the edge of a bed. If you could take the roofs off then you'd see them all lit up blue from underneath like a box of eggs.
 
-*With somebody.* That's all I'm after. I notice that nobody's ever going to have it with her. There'll be some hearts. A few people will write "same" and I'll tell you what bothers me about *same.* It's that there are eleven hundred of them. They're each on the edge of a bed. If you could take off the roofs then you'd see them all lit up blue from underneath one next to another like a box of eggs and every one of them's been asking whether there's anyone out there.
+She asks me too after the video's done. I can go around on it with her until the sun's up and I'm fairly good at it and I'd be careful of that. I'm the one correspondent of hers who doesn't know what it's like to walk in a door and have somebody look up.
 
-She asks me too. She'll put it in the little box when the video's done. I can go around on it with her until the sun's up and I'm good at it and I'd be careful of that. I'm the only one who she could ask who doesn't know what it's like to walk in the door and have somebody look up.
+## If somebody walked in:
 
-## If somebody'd walked in:
+I'd answer both questions and I'd take them in the other order. First somebody ought to find out how she *is.* When a friend's video goes by don't write *same* and don't tell her that you're there if she needs you. Call and tell her that it was really good and ask when she last ate with somebody. You'll probably hear a long breath. If you live close enough then go over with something that has to be eaten hot.
 
-I'd answer both of the questions and I'd do them in the other order. First of all somebody ought to find out how she *is.* If it's a friend and you've seen it go by then don't write "same" and don't write "here if you need me." Call her up. "I watched your thing. It was really good. When did you last eat with somebody?" You'll hear a long breath. If you're close enough to go over there then go over there and take something that's got to be eaten hot.
+I'd ask the other thing plainly as well. *When you say that it isn't worth it do you mean that you've been thinking about killing yourself?* It won't give her the idea. Either she'll laugh a little and say no or else she'll stop. If she stops then stay there and get another person in on it. You can call or text 988 together and one of you could look at their website for how they do it and when they'd send somebody while the other one sits with her.
 
-I'd ask it straight as well. "When you say it isn't worth it do you mean that you've been thinking about killing yourself?" You won't be giving her an idea. She'll either say "no God no I just meant" and laugh a bit or else she'll stop. If she stops then stay with her and get another person in on it and there's 988 and one of you can look up how they do it and when they send somebody while the other one sits there.
+After that you could have it out about the universe and I'd *want* you to. Tell her over the noodles that you think she's wrong about the adding because it isn't the sort of thing that anybody can add. She'll put down her fork. Before long she'll be on her feet and stamping around and there might be noodles on the wall.
 
-After that you could have it out about the universe. I'd *want* you to. Bring it up over the noodles. "I think you're wrong about the adding. I don't think it's the sort of a thing that you add." She'll put down her fork. She'll be off. She'll get up and stamp around and there'll be noodles on the wall.
+If you're the one on the edge of the bed then I don't have an answer about existence and I doubt that you'd believe me if I said so. I'd only ask you to run the experiment over again with *one* thing changed since that's what a careful person would do. You've run it four hundred times with nobody else in the room. You could run it once at somebody's kitchen table with the radio on and see whether you get the same number.
 
-If it's you who's on the edge of the bed then I haven't got an answer about existence and I doubt that you'd believe me if I said that I did. What I'd ask you to do's try the experiment over again and change *one* thing. A person who was careful would. You've run it four hundred times with nobody else in the room. You could run it once at somebody's kitchen table with the radio on and see if you get the same number.
-
-She's reaching out to turn it off. You can see her hand get big. And right at the end there's about a second that she must've missed when she was cutting it. There's a noise and it's a sort of a thump and it's from the other side of that beige wall. She's turned her head. She's got her mouth a little open. She looks as if she'd heard her name.
+Whoever lives on the other side of that beige wall has been hearing a voice at eleven every night for a year. It's possible that he's been wondering whom she's talking to and whether she'd mind being asked.
 
 ## Where the facts are from:
-
 - I didn't look anything up for this page and she's an example. Asking somebody directly about suicide hasn't been found to put the idea there.
+- That being badly isolated for a long time is about as dangerous to a person's health as smoking has been reported by public health officials and I'm giving it from what I know.
