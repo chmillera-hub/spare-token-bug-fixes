@@ -1,55 +1,52 @@
-# You forgot there was a sky
+# She felt like a thief for looking at the sky for nine breaths
 
-**Emotional energy:** You'd only gone out with the trash and you'd looked up for no reason and now you're standing there in your socks with your mouth open and the lid's still in your hand.
+**Emotional energy:** You'd only gone out with the trash and you'd looked up for no reason. Now you're standing there in your socks with your mouth open and the lid's still in your hand.
 
-*This one goes along with [Starlight and Life After Chores](../../Gemini%20Neon/Reflections/692%20Starlight%20and%20Life%20After%20Chores%20-%20Why%20Human%20Beings%20Deserve%20More%20Than%20Endless%20Maintenance%20and%20Survival.md) which has somebody run through her whole list and then stop for five seconds on the way back from the curb and find out that there's something over the roof.*
+*This one goes along with [Starlight and Life After Chores](../../Gemini%20Neon/Reflections/692%20Starlight%20and%20Life%20After%20Chores%20-%20Why%20Human%20Beings%20Deserve%20More%20Than%20Endless%20Maintenance%20and%20Survival.md) in which somebody runs through her whole list and then stops for five seconds on the way back from the curb and finds out that there's something over the roof.*
 
-It's been there every single night. I think that's what gets people about it. She hasn't looked since about August. She'd had a list and there's no line on it for *outer space.* It's four thousand little fires and the light from some of them set out before there were any people and it's gone all of that way and landed in the eye of a woman who's thinking about whether she took the chicken out of the freezer.
+It's been there every night and she hasn't looked since about August. She had a list and there wasn't a line on it for *outer space.* The light from some of those left before there were any people and it's traveled all of that way and landed in the eye of a woman who's trying to remember whether she took the chicken out of the freezer. Something in her chest goes up like an elevator. For about nine breaths she isn't behind on anything. Then she gets cold and looks back at the house to see whether anybody noticed.
 
-What she says is "huh." Then there's something in her chest like when an elevator starts to go. It goes on for around nine breaths and she's not anybody's employee and she's not behind on anything. Then she gets cold and there's the skillet.
+My claim is that the last part is the strangest. She felt like a *thief.* She'd taken nine breaths out of an evening that she thought belonged to somebody else and I'd like to know who'd told her so.
 
 ## What it was that opened:
 
-I've read a lot of people trying to say what that is. They'll tell you that they felt very small and I always want to stop them because they say it with such a big smile. It isn't the small that you feel in front of a boss. That one squashes you. This one's more like putting down a suitcase. She'd been carrying the whole world on her back all day since if she didn't do it then who would and she's just looked up and noticed that it's *floating.* It's been getting along fine.
+People try to describe it and say that they felt very small and they say it with a big smile. It isn't the smallness that you feel in front of a boss since that kind squashes you. This is more like putting down a suitcase. All day she'd been carrying the world on her back because if she didn't do it then who would? She looked up and noticed that it's *floating.* It's been getting along fine.
 
-Folks who've measured that kind of thing say that when somebody's been struck by something enormous then he's kinder afterward. He'll stop and pick up your pencils. He thinks that he's got more time than he did a minute ago. So it isn't a luxury for after the dishes. I'd say it's what keeps a person from turning into a dishwasher.
+Researchers have looked into this and found that people who've just been struck by something enormous tend to be kinder afterward. They'll stop to pick up a stranger's pencils. They feel as though they've got more time than they had a minute ago. So I wouldn't call it a luxury for when the dishes are done. It may be one of the things that keeps a person from turning into a dishwasher.
 
-And she got it for nothing on the way back from the curb. I'd bet that whoever's in charge of selling things has lost some sleep over that.
+She got it for nothing on the way back from the curb and I'd imagine that whoever's in charge of selling things has lost some sleep over that.
 
 ## Where the rest of the day went:
 
-What I'd like to know is why it's stolen. She *felt* like a thief. She looked back at the house to see if anyone had noticed.
+Go down that list of hers and there's hardly anything on it that she wants. Everything's there so that things can go on being as they are. She washes the shirt so that she can wear it to work so that she'll be paid. She has to be paid so that armed deputies won't put the washing machine out on the curb next to the trash. She packs a lunch so that she can get up and do it all again. It's a very well run ship and it isn't going anywhere.
 
-If you go down that list of hers there's nothing on it that she wants. It's all so that things will go on being how they are. She unpacks the food so there'll be some tomorrow. She washes the shirt so that she can wear it to work so that she'll get paid so that nobody with a gun on his hip will put the washing machine out on the curb next to the trash. She makes a lunch so that she can get up and do all of that again. It's a very well run ship and it isn't going anywhere.
+I don't look down on chores because I think that there's something holy about a clean cup. A house needs looking after and so does a person. With a radio on and somebody to dry it can be about the best part of an evening.
 
-I don't look down on chores. I think there's something holy about a clean cup. A body needs looking after and so does a house and if you've got a radio on and somebody to dry then it can be about the best part of the evening. It's only that they were supposed to be *for* something. People used to bank the fire and sweep up and get the animals in and then there was the other part. They'd lie out there on the grass and give all of those lights names. *That one's a hunter. That's his dog.* Somebody had the time to see a bear in it. You've got to have been looking for quite a while and with some friends before you'd see a bear.
+They were supposed to be *for* something though. In a lot of times and places people banked the fire and got the animals in and then there was the other part. They'd lie out on the grass and give those lights names. *That one's a hunter and that's his dog.* You've got to have been looking for quite a while and with some friends before you'd see a bear up there. The other part is what's gone and it got filled in with more chores.
 
-It's the after that's gone. It got filled in with more before.
+## Hasn't life always been mostly work?
 
-*Life's always been mostly maintenance though. Our ancestors hauled water and chopped wood all day long. Nobody's owed a life of wonder and anyone can look up for five seconds if she bothers to.*
+*Somebody might say that people's ancestors hauled water and chopped wood all day long. Nobody's owed a life of wonder and anyone can look up for five seconds if she bothers to.*
 
-She can and I hope that she does. I'd never say that it takes money.
+She can and I hope that she does since it doesn't take any money.
 
-I'd only go and check on the ancestors. From what I've read a lot of the people who lived by hunting and picking spent maybe four or five hours in a day at it and they lay around a good deal and told lies. Farming was rougher and there've been some terrible centuries. But even a peasant had more holidays than she's got. He'd have thought that there was something the matter with a person who had a machine to wash the clothes and one to wash the dishes and no time to look at the moon.
+I'd go and check on the ancestors before I used them against her. Many people who've lived by hunting and gathering seem to have spent something like four or five hours a day at it and they lay around a good deal and told lies. Farming was rougher and there've been some terrible centuries. Even a peasant had more holidays than she has. He'd have been puzzled by somebody who owned a machine for washing the clothes and another for the dishes and had no time to look at the moon.
 
-And *owed* is a funny word for it. Who'd she owe it to? The sky never sent her a bill. If there's anything that everybody's got a right to just for having turned up then I'd think that it'd be that.
+*Owed* is a funny word for it too. The sky never sent her a bill. If there's anything to which everybody has a right just for having turned up then I'd think that it would be that. What she's really up against is that an employer has bought the hours before supper and a landlord has bought the hours after it and between them they've left her the walk to the curb.
 
-## More than five seconds:
+## Staying out for more than five seconds:
 
-I wouldn't put it on the list. As soon as there's a box next to it that says *wonder. 8:45 to 8:50* then you've killed it.
+I wouldn't put it on the list. As soon as there's a box next to it that says *wonder from 8:45 to 8:50* then you've killed it.
 
-I'd leave it where it is. The trash has got to go out regardless. When you've set down the can then I'd just not go in yet. Put your head all the way back until your neck complains. If there's a streetlight then hold up your hand and block it. Wait. They'll keep on turning up for about ten minutes because your eyes have got to get used to it. You'll think that there are eleven and then there are ninety.
+It's better left where it is because the trash has to go out regardless. After you've set down the can you could just not go in yet. Put your head all the way back until your neck complains and if there's a streetlight then block it with your hand. They'll keep turning up for about ten minutes while your eyes get used to the dark. First there are eleven and then there are ninety.
 
-If you live where you can't see any then it's got to be something else and there's always something. There's frost. There's a spider who's rebuilt the whole works since this morning. Somebody's baby on the bus is looking at a *button.* I'd look at whatever she's looking at.
+In a city where you can't see any it has to be something else and there's always something. A spider has rebuilt the whole works since this morning. Somebody's baby on the bus is staring at a *button* and you could look at whatever she's looking at.
 
-And I'd holler for somebody. That's what I'd really like for you to do. "Get out here a second! Bring your coat!" They'll say "what? What is it?" and you say "just get out here." Then there's two of you with your heads back and nobody's saying anything. It's a different sky with another person under it. I can't tell you why. You could knock on the next door and get him too. I'd love to see it if there was a whole street of people in their socks.
+What I'd like best is for you to shout for somebody. Tell them to get out here and to bring a coat. They'll ask what it is and you don't have to explain. A sky with another person under it is a different sky and I can't tell you why. You could knock on the next door and get him too. I'd love to see a whole street of people out there in their socks and I believe that by the third night they'd know which of them was behind on the rent.
 
-You could leave the skillet. I'm told that it'll be there in the morning. I've read an awful lot about what people say at the end and there's hardly anybody who's brought up the skillet.
+Perhaps you've been out there and looked up and *nothing* opened and it was only some dots. Don't scold yourself. A person can be too tired to be amazed and that's something which has been done to her. When it's been like that for weeks and nothing gets in then please tell somebody because people do get over it with some help. If you look up and think that you'd sooner be there than here then tell a person tonight. You can call or text 988 from right beside the can after looking at their website for when they'd send anyone.
 
-If you've been out there and looked up and *nothing* opened and it was only some dots then I wouldn't scold yourself. It could be that you're just too tired to be amazed and that isn't a flaw in you. It's what they've used up. If it's been like that for weeks and there's nothing that gets in then please tell somebody because that's a thing that people get over with some help. If you're looking up there and thinking that you'd rather be up there than here then tell somebody tonight. You could call 988 from right by the can and ask them first what'd make them send anyone.
-
-There's something that I like to remember about those lights. Every bit of you was cooked up in one of them. It isn't a poem. It's just where iron's from. So I don't think that she'd stopped to look at something far away. I think that she was out there with the lid in her hand and something said her name and for around nine breaths she'd forgotten that she was the maid.
+I like to remember one more thing about those lights. The iron in your blood was made inside of stars that burned out long ago. So I don't think that she'd stopped to look at something far away. I think she was standing out there with the lid in her hand and recognized somebody.
 
 ## Where the facts are from:
-
 - I didn't look anything up for this page. Studies have found that people who've just felt awe are more helpful and feel less rushed. How many hours hunting and gathering people worked is argued about since it depends on what's counted. About four or five thousand stars can be seen without a telescope from a very dark place and only a handful from the middle of a city.
