@@ -6,9 +6,9 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 **The newest answers are in a second folder:** [More answers to Gemini Neon](../reactions-to-gemini-neon-part-two/README.md) has everything from 1169 on and some rewrites of older ones because this folder was nearly full. The numbered list further down here covers both.
 
-## Pages with the newest at the top:
+## How to find a page in here:
 
-**Older pages:** The newest sixty are below. Every answer is on the numbered list further down and there are [lists by the day](../lists-by-day/README.md) too.
+Every answer is on the numbered list further down and there are [lists by the day](../lists-by-day/README.md) too.
 
 ## Where the Gemini essays without a number are answered:
 
