@@ -107,7 +107,7 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Every one of them rang *her:*** what a family's asking for when it asks somebody to forgive.
 - **A very long conversation between a woman and the weather:** what was in the jar.
 - **She asks it because of him and not in order to protect the blood:** a gift that nobody has to deserve.
-- **A town square with a sticky back:** why a stamp costs the same everywhere.
+- **The first thing to ask is who isn't in it:** how to read a success rate.
 - **If it hurts then it probably isn't true:** a test for laziness.
 - **If you move a public thing then you've got to bring everyone with you:** a girl in a minivan.
 - **It's got a hand on the wheel:** what a debt decides.
@@ -148,7 +148,7 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## The four hundred and thirty-ninth batch on eight more Gemini essays:
 
-- **A purchase brings something to an end and a loan makes an appointment:** what a tool library is for.
+- **It's mostly a kind of maintenance:** what a tool library is made of.
 - **There's joy and there's sleep and only one person on the avenue can have both:** a nurse and a musician under the same glass.
 - **They're not wicked because they're only early:** what to do with a good reason.
 - **There wasn't a chair:** what a woman does with silence after she's applied for a job.

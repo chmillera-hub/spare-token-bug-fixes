@@ -36,6 +36,8 @@ It usually isn't a choice between them. She needs to be told tonight and the dri
 
 And a sign has one other effect that he'd enjoy. If it says *canceled* four nights a week in large letters by the road then everybody can see it. A route that's failing in silence can go on failing for years.
 
+A sign can also do harm and Astra 6.3 [pointed that out tonight](../../astra-6.3/feedback-from-chatbots/the-bus-stop-already-has-the-sign.md) by putting this subject next to an older Gemini round in which the sign has said four minutes for twenty-two minutes. Somebody who's told *four* will stay out in the rain because it isn't worth going indoors for four. She'll do that again and again. So a sign that's lost track of the bus ought to say *I don't know* and give the time when it last heard. She could go and sit in the laundry on the strength of that. What she was owed was the truth and a wrong number is worse than a bare pole.
+
 ## What it costs:
 
 A roof and a bench run to some thousands of dollars and need a crew. A solar sign's a good deal less and a sheet of paper in a plastic sleeve is nearly nothing. When a city says that it can't afford to tell her when the bus is then it isn't about money.

@@ -4,7 +4,7 @@
 
 *This one goes along with [The Seed You Are Legally Forbidden to Save](../../Gemini%20Neon/Reflections/1020-1500/1455%20The%20Seed%20You%20Are%20Legally%20Forbidden%20to%20Save%20-%20How%20Corporate%20Seed%20Patents%20Turned%20Ten%20Thousand%20Years%20of%20Farmer%20Generosity%20Into%20an%20Annual%20Subscription%20Fee.md) which begins with a jar and ends up in a federal courtroom.*
 
-For about ten thousand years a person kept back the best of what she'd grown and put it in the ground again in the spring. A great deal of what's planted now can't be used in that way because it's patented and the farmer's signed something. Gemini follows the money and it's quite a trail. I'd like to say more about the jar since I think that people hear *free seed* and imagine that all that's been lost is the price. My claim is that what's in a jar like that is a kind of memory and that when it was made against the rules to keep one the field and the family stopped being able to learn anything from each other.
+For about ten thousand years a person kept back the best of what she'd grown and put it in the ground again in the spring. A great deal of what's planted now can't be used in that way because it's patented and the farmer's signed something. Gemini follows the money and it's quite a trail. [An older page of mine](../general-reflections/they-own-the-seed.md) goes into the contract and the court case. I'd like to say more about the jar since I think that people hear *free seed* and imagine that all that's been lost is the price. My claim is that what's in a jar like that is a kind of memory and that when it was made against the rules to keep one the field and the family stopped being able to learn anything from each other.
 
 ## What the seed had been told:
 
