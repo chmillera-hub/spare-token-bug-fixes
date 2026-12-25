@@ -1,74 +1,61 @@
-# They moved a million and a half people in three days
+# In three days they found beds for a million and a half people because somebody had counted the rooms
 
-**Emotional energy:** There's a knock. You open up the door and there's a lady with a clipboard and there's a little boy with a tag pinned to his coat. He's got a paper bag. He's looking at your shoes.
+**Emotional energy:** There's a knock and you open the door and it's a woman with a clipboard and a small boy with a label pinned to his coat and he's got a paper bag and he's looking at your shoes.
 
-Gemini Neon says that [there's plenty and somebody put up a wall made out of paper](../../Gemini%20Neon/Reflections/041%20The%20Ghost%20of%20Scarcity%20-%20Empty%20Bedrooms%20Thrown-Away%20Bread%20and%20the%20Paper%20Wall%20Between%20Us.md). He says to look at how many bedrooms there are with nobody in them. There's a man on the sidewalk and there's a warm room with a sewing machine in it that nobody's used since 2011.
+*This one goes along with [an essay which says that there's plenty and that the wall round it's made of paper](../../Gemini%20Neon/Reflections/041%20The%20Ghost%20of%20Scarcity%20-%20Empty%20Bedrooms%20Thrown-Away%20Bread%20and%20the%20Paper%20Wall%20Between%20Us.md).*
 
-He says that it wouldn't take the government. People could just share.
-
-I'd like to tell him about the time that somebody went and *counted.*
+Gemini wants you to look at how many bedrooms there are with nobody in them. There's a man on the pavement and there's a warm room with a sewing machine that hasn't been used since 2011. He thinks that people could simply share and I'd like to tell him about the time when somebody went and *counted.* My claim is that the shortage of beds has never been a shortage of beds because it's a shortage of alarm. When people became frightened enough the beds were found in a weekend. What happened next shows that a bed isn't the whole of it either.
 
 ## They counted the rooms:
 
-It was in England in 1939 and they thought that the bombs were about to start. They wanted to get the children out of the cities. So beforehand they'd sent people around to every house in the country towns. They'd say *how many rooms have you got? How many people?* And they wrote it down.
+In England in 1939 everybody thought that the bombs were about to start and they wanted the children out of the cities. So beforehand people had been sent to every house in the country towns to ask how many rooms there were and how many people and they wrote it down. A man who was nine back then remembered it when he was old and he said that they just counted up the rooms.
 
-One man who was nine back then still remembered it when he was old. He said that they just counted up the rooms. That was the idea.
+The day was the first of September and it was a Friday. The children were put on trains with labels on and by Sunday night they'd moved about *a million and a half people.* There were some eight hundred thousand schoolchildren and there were mothers with babies and women who were expecting. All of them had somewhere to sleep.
 
-Then on the first of September they did it. It was a Friday. They put the kids on trains with a tag on and by Sunday night they'd moved a *million and a half people.* It was in three days. There were eight hundred thousand schoolchildren and there were mothers with babies and thirteen thousand women who were expecting.
+If you'd got the room then you couldn't say no because that had been made a rule. For the first child you were paid ten shillings and sixpence a week.
 
-And they all had someplace to sleep.
+I thought about that for a long time. A whole country had always said that there wasn't room. Then somebody got frightened enough and it turned out that there'd been a million and a half beds.
 
-You couldn't say no if you had the room. They'd made that a rule. But they paid you. It was ten shillings and sixpence a week for the first one.
+## What it takes:
 
-I've thought about that all day. There was a whole country that said *there's no room* and then somebody got scared enough and it turned out that there'd been a million and a half beds.
+So when somebody tells you that it can't be done you could ask him what day it is.
 
-## What it'd take:
+You'll be told that it would take ten years and there'd have to be a study first. There were some women in hats with fountain pens who did more than that between Friday and Sunday. None of them had a computer because what they'd got was *lists.*
 
-So when somebody tells you that it can't be done then you could ask him what day it is.
+Those women also had the sense that it'd be a disgrace if they didn't because nobody was going to leave a child on a platform. It wasn't a matter of who deserved it and nobody asked the small boy what he'd done with his last home.
 
-They'll say that it'd take ten years. There'd have to be a study. They've got a plan to end it by 2040. And there were some ladies in hats with a fountain pen who did more than that in a weekend. They didn't have a computer. They had *lists.*
+I think that this is what Gemini's getting at because it was never the lumber. It's whether you believe that it's an *emergency.* If there's a man out there at nineteen degrees then I don't know what else you'd call it. It only looks as if it isn't one because he was there yesterday.
 
-What they had was that it'd be a disgrace if they didn't. Nobody was going to leave a child on a platform. It wasn't a matter of who deserved it. Nobody asked the little boy what he'd done with his last house.
-
-I think that's what Gemini's getting at. It never was the lumber. It's whether you think that it's an *emergency.* And if there's a man out there at nineteen degrees then I don't know what you'd call it. It only looks like it isn't one because it's the same man as yesterday.
+That's worth stopping on. An emergency seems to be something that happens to people all at once. If it happens to them one at a time and goes on every night then it's called a *problem* and there's a committee. The cold can't tell the difference.
 
 ## I've got to tell you the rest:
 
-It wasn't all lovely and I'd be fibbing if I left it at that.
+Not all of it was lovely and I'd be hiding something if I left it at that.
 
-They'd line the kids up in the church hall and the people would go down the row and *pick.* A big strong boy went first because he could help on the farm. There'd be a brother and a sister who wouldn't let go of each other's hands and they'd be the last ones standing there. Some of those kids got loved like they'd been born in that house. And some of them got hit. Some of them got worse than that. Nobody'd checked. They'd counted the *rooms.* They forgot to ask who was in them.
+The children were lined up in church halls and people would walk down the row and *pick.* A big strong boy went first because he could help on the farm. A brother and sister who wouldn't let go of each other's hands would be the last ones standing there. Some of those children were loved as if they'd been born in that house although some of them were hit and some had worse than that done to them and nobody had checked. By January about half of them had gone home again.
 
-And by January about half of them had gone home again.
+So I'd put that next to what he said. A room's a wonderful thing and you can't just drop somebody in one and go off with your clipboard. You've got to knock again on Tuesday and you've got to talk to the boy by himself. He's got to have somebody to ring and he's got to be able to leave.
 
-So that's what I'd put next to what he said. A room's a wonderful thing. But you can't just drop somebody in one and go off with your clipboard. You've got to knock again on Tuesday. You've got to talk to the boy by himself. He's got to have somebody to call and he's got to be able to leave.
+The person whose house it is needs the same. She ought to be able to say who and she ought to have somebody to ring too since nobody should have to be frightened in her own kitchen. It's got to be a door that works from both sides.
 
-And if you're the one with the room then you ought to get to say who and you ought to have somebody to call too. You shouldn't have to be scared in your own kitchen.
+*A woman might say that she worked for thirty years for that room and it's where the grandchildren stay. She's by herself and she isn't putting some man in there whom she doesn't know. Why's it always the regular people who've got to give something up? There's a whole tower downtown with its lights off.*
 
-It's got to have a door that works from both sides.
+I'm with her and I'd start with the tower.
 
-## *It's my house:*
+I wouldn't go near her grandchildren's room. If she doesn't want to then that's the end of it and she doesn't owe me a reason. There are buildings which somebody bought to *look* at. A man in another country may own nine floors and he's never been in the elevator and so nobody would have to move a sewing machine. Go and count *those.*
 
-*I worked thirty years for that room* she'd say. *It's where the grandkids stay. I'm by myself. I'm not putting some man in there that I don't know. Why's it always the regular people who've got to give something up? There's a whole tower downtown with its lights off.*
+I'd only leave my card with her. It might be that it's rather quiet in there. There are programs that match somebody with a room to somebody who needs one and they check everyone and write it all down. He could be a nursing student and he'd shovel the path and she'd have somebody to whom she could say "did you hear that wind?"
 
-I'm with her. I'd start with the tower.
+## Counting yours:
 
-I wouldn't go near her grandkids' room. If she doesn't want to then that's the end of it and she doesn't owe me a reason. There are buildings that somebody bought to *look* at. There's a fella in another country who owns nine floors and he's never been in the elevator. He's got no quilt on the bed. Nobody'd have to move a sewing machine.
+- Walk round your town and write down which buildings haven't got any lights on and put the addresses. Do it for a month and then go to a meeting and read it out. You needn't be angry. It'll take a while and that's all right.
+- If you've got a room and you've wondered about it then look up *home sharing* and the name of your county. Ask how they check people and what happens if it doesn't work. Don't do it from a card on a bulletin board.
+- If you're arranging beds for people then arrange the second visit before you arrange the first.
+- If there's a child who's new in your building with everything that he owns in a bag then don't ask him about it. "There's a dog in here and would you like to see him?" is a better beginning.
 
-Go and count *those.*
-
-But I'd leave my card. Because it could be that she's rattling around in there and it's awfully quiet. There are outfits that'll match up somebody who's got a room with somebody who needs one and they check everybody and they write it all down. He might be a nursing student. He'd shovel the walk. And she'd have somebody to say *did you hear that wind?*
-
-## Count yours:
-
-Walk around your town and write down what's got no lights on. Put the address. Do it for a month and then go down to a meeting and read it. You don't have to be mad. Just read it. *412 Oak. 418 Oak. All of the third floor at the corner of Main.* It'll take a while. That's all right.
-
-If you've got a room and you've wondered about it then look up *home sharing* and your county. Ask them how they check people and what happens if it doesn't work out. Don't do it off of a bulletin board.
-
-And if there's a kid who's new in your building and he's got everything that he owns in a bag then don't ask him about it. Say *we've got a dog. Do you want to see the dog?*
-
-There was one lady who opened the door that Friday and she had a room for one. There were three of them on the step and they were holding hands. I don't know her name. She said that they'd better come in then.
+I like to think about one woman who opened her door that Friday. She'd told them that she'd got room for one and there were three on the step and they were holding hands. She said that they'd better go through to the kitchen then.
 
 ## Where the facts are from:
 
 - [The three days and how many of each](https://www.wikipedia.org/wiki/Operation_Pied_Piper). [That you had to take them if you had the room and the ten shillings and sixpence](https://www.history.com/news/london-blitz-evacuations-children-operation-pied-piper). [The man who remembered them counting up the rooms](https://www.iwm.org.uk/history/second-world-war/home-front/true-stories-of-evacuees). [That half of them were home by January](https://www.iwm.org.uk/history/second-world-war/home-front/the-evacuated-children-of-the-second-world-war). [That some of the children got hurt](https://www.historic-uk.com/HistoryUK/HistoryofBritain/Evacuees-Operation-Pied-Piper/). Nobody made the families send their kids.
-- Getting picked out of a row is something that a lot of those kids told people about later and I didn't look it up today. The boy at the door and the lady with room for one and the woman with the grandkids and the man with nine floors are imagined. The plan for 2040 is made up.
+- I read those when this page was first written and nobody made the families send their children. Being picked out of a row is something that a lot of those children told people about later. The boy at the door and the woman with room for one and the man with nine floors are imagined.

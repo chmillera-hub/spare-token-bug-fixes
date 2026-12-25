@@ -1,79 +1,59 @@
-# She lent the electric company three hundred dollars
+# A woman with forty-one dollars has just made a loan to the power company
 
-**Emotional energy:** It's the first night. There are boxes. You go to flip the switch and nothing happens. You find the flashlight and you sit down on the floor and you call the number on the paper.
+**Emotional energy:** It's the first night and there are boxes everywhere and you go to flip the switch and nothing happens and you find the flashlight and sit down on the floor to ring the number on the paper.
 
-Gemini Neon says that [they'll make you pay a few hundred dollars before they'll turn the lights on](../../Gemini%20Neon/Reflections/490%20The%20Quiet%20Violence%20of%20Utility%20Deposits%20-%20Charging%20Poor%20People%20Hundreds%20Upfront%20Just%20to%20Turn%20On%20Water%20and%20Light.md) and it's only if you're poor. If you've got a nice score then they flip it on for nothing. If you've had a bad year then it's a deposit. It's the same week that you gave your last dollar to the landlord and the truck.
+*This one goes along with [an essay about being asked for hundreds of dollars before the lights are turned on](../../Gemini%20Neon/Reflections/490%20The%20Quiet%20Violence%20of%20Utility%20Deposits%20-%20Charging%20Poor%20People%20Hundreds%20Upfront%20Just%20to%20Turn%20On%20Water%20and%20Light.md).*
 
-He calls it a ransom. I think that's a fair word. But I kept turning it over and I think there's a funnier one. It's a *loan.*
+If you've got a good credit score then the power's switched on for nothing. If you've had a bad year then there's a deposit and it falls in the very week when you gave your last dollar to the landlord and the truck. Gemini calls it a ransom and I think that's a fair word. I kept turning it over though and I believe that there's an odder one which is that it's a *loan.* My claim is that trust in ordinary business only ever travels upward. The person who could least stand to be cheated is always the one who's got to go first.
 
-## Who's lending to who:
+## Who's lending to whom:
 
-Look at it from up above.
+Look at it from up above. There's a company that owns all of the wires and there isn't another one and it's got towers and trucks and a building with a fountain. There's also a woman sitting on a floor with a flashlight between her teeth.
 
-There's a company. It's got all of the wires. There isn't another one. If you want light then you've got to go through them. They've got towers and trucks and a building with a fountain. They make so many hundreds of millions of dollars and they've got a man whose job it is to talk to the people who own the stock.
+What the company's saying is *before there's any business between us you'll need to lend us three hundred dollars.* It'll hold that for about a year and it can use it and she can't although in a good many states it's got to pay her a little interest. When you do that with a bank they call it lending and so she's the *bank.*
 
-And there's a woman sitting on a floor with a flashlight in her teeth.
+They checked *her* credit. I don't know that she was ever invited to check theirs.
 
-And the company says *before we do business we're going to need you to spot us three hundred dollars.*
+Once you've noticed it you'll see it all over town. The landlord gets a month's rent before she's slept there for one night and he doesn't put up anything. Her boss has had two weeks of work and he'll get round to the money on the fifteenth. If she said "I'd like to be paid for Monday on Monday" then he'd think that she was mad. An insurance company's had her money for years on nothing but her good opinion.
 
-That's what it is! They're going to hold her money. They'll keep it for about a year. They can use it. She can't. In a lot of states they've got to pay her a little interest on it. If you do that with a bank then they call it lending. So she's their *bank.* She's got forty-one dollars in the world and she just made a loan to the power company.
-
-They checked *her* credit. I don't know that she ever got to check theirs.
-
-## Trust only goes up:
-
-And once you've got ahold of that then you'll see it all over town.
-
-You trust the landlord with a month's rent before you've slept there one night. He doesn't put up anything. You trust the boss for two weeks. You did the work and he's got the money and he'll get around to it on the fifteenth. If you ever said *I'd like to be paid for Monday on Monday* then he'd think that you'd lost your mind. You trust the insurance company for thirty years.
-
-All day long it's the person with the least who's got to go first. She's got to put it up. She's got to *prove* it. And then they'll see.
-
-You'd think that it'd run the other way. If I've got a hundred and you've got one then I'm the one who can stand to get stiffed. It won't hurt me. I'd say *you go ahead and we'll settle up later.* That's how it'd go between any two people who weren't trying to pull something.
-
-But a company hasn't got a face so you can't see how silly it looks. If a rich man stood on the corner in a fur coat and he said to some lady with a kid *lend me three hundred dollars so I'll know that you're all right* then somebody'd call the police.
+You'd suppose that it would run the other way because if I've got a hundred and you've got one then I'm the one who can afford to be let down. *You go ahead and it can be settled up later* is what I'd say. That's how it would go between any two people who weren't trying to pull something. If a rich man in a fur coat stood on a corner and asked a woman with a child to lend him three hundred dollars so that he'd know she was all right then somebody would fetch the police. A company hasn't got a face and so it's difficult to see how silly it looks.
 
 ## What it says about her:
 
-What gets into you about it isn't only the money.
+It isn't only the money that gets into you.
 
-She got that place! You don't know what it took. She was in her sister's basement for five months. She did every single thing that they told her. She's got a *key.* She's standing there with it in her hand and she's thinking *I did it. I'm okay. It's over.*
+She *got* that place because she was in her sister's basement for five months and did every single thing that she was told. She's standing there with a key in her hand and thinking that it's over and that she's all right.
 
-And the very first voice that she hears in her new house is a recording and it says *because of information that we got about you.*
+The first voice that she hears in her new home is a recording and it says *because of information that has been received about you.* So it isn't over. It followed her in at the door and got there before the couch did.
 
-So it isn't over. It's still on her. It followed her in the door. It got there before the couch did.
+There's milk in one of the bags and she opens the window and puts it out on the ledge because it's cold out there. She's got a very nice refrigerator and it's dark inside.
 
-And she's got milk in a bag. She's thinking about where to put it. She opens the window and sets it out on the ledge because it's cold out there. That's what she does on the first night in her new house. She's got a refrigerator. It's a very nice one. It's dark in there.
-
-## What could go wrong:
+## Where it goes from there:
 
 You can follow it down and it doesn't take long.
 
-She hasn't got it so she tells the kids that it's camping. That's good for about two nights. If it's cold then she runs an extension cord from the neighbor. Or she gets one of those heaters that you burn something in and that's how people die. They go to sleep and they don't get up. Or somebody finds out that there's no power and there are kids in there. In some places that's enough to get a visit. Or it says on page eleven of the lease that the lights have to be on. And then he can put her out of the place that she's been in for a *week.*
+She hasn't got three hundred dollars and so she tells the children that it's camping and that's good for about two nights. If it's cold then she'll run a cord from the neighbor's. Or somebody lends her a heater that burns something and that's how people die in their sleep. In some places a home without power and with children in it is enough to get a visit from an official. It may say on page nine of the lease that the utilities have got to be on.
 
-So she could lose it all over again. It'd be on account of the company wanted to be sure that she's the kind of person who can keep a house.
+So she could lose all of it again and it'd be because a company wanted to be certain that she was the sort of person who can keep a home. I'd ask people to look at that slowly. The test is what makes her fail the test.
 
-## The best argument against me:
+*Somebody from the company might say that they've had people run up nine hundred dollars and disappear. Who does anyone think pays for that? It goes on everybody's bill and that includes your grandmother's and so they've got to have something to hold.*
 
-*We've had people run up nine hundred dollars and disappear* he says. *Then who do you think pays for it? It goes on everybody's bill. It goes on* your *grandmother's bill. We've got to have something to hold.*
+I know that some people skip. I'd guess that most of them did so because it was that or the rent.
 
-I know that some folks skip. I'd bet that most of them skipped since it was that or the rent.
-
-But he said it himself. It goes on everybody's bill. It comes out to a few cents. That's just what I'd do! Put it on everybody's bill! I'd pay four cents a month so that nobody's got to put her milk out on the ledge. I'd pay it and I'd feel good about it. That's what a light company's supposed to be. Everybody's on the same wire.
-
-He's got a perfectly good way to handle it and he's already using it. And then he goes and gets three hundred off of *her* on top.
+He's said it himself though because it goes on everybody's bill and it works out at a few cents. That's just what I'd do! I'd pay four cents a month so that nobody had to keep her milk on a window ledge and I'd feel good about it. That's what an electric company's supposed to be since everybody's on the same wire. So he's got a perfectly good way of handling it and he's using it already. Then he goes and gets three hundred from *her* on top.
 
 ## If you're on the floor with the flashlight:
 
-Tell them that you can't do it and ask what else there is. There nearly always is something and they won't say it first. You could ask *can I pay it in pieces?* Some states make them let you. You could ask *can somebody co-sign?* You could ask for *a letter of credit from my last electric company* if you ever paid one on time and a lot of them will drop it for that. If you've got a medical machine or a baby or you got out from somebody who was hurting you then say so because in some places that gets you out of it.
+- Tell them that you can't do it and ask what else there is. "Can I pay it in pieces?" is worth asking because some states make them agree. So is "could somebody co-sign?" A letter from your last electric company saying that you paid on time will sometimes do instead. If there's a baby or a medical machine in the house then say so.
+- Ring 211 and ask who helps with a *utility deposit.* There's a federal program for heating called LIHEAP and in some states it covers deposits. The Salvation Army and St. Vincent de Paul often help as well.
+- If the company won't budge then every state's got a commission which is in charge of them and it's free to complain.
+- Put it on your calendar for a year from now. *Get the three hundred back with interest.* You're the bank and so you can ring them up.
+- Don't burn anything indoors to keep warm. Go to somebody's or to the library. If you live next door and it's been dark over there since Sunday then you could knock and offer an outlet. You could take her milk in too.
 
-Call 211 and ask who helps with a *utility deposit.* There's a federal program for heat called LIHEAP and it'll do deposits in some states. The Salvation Army does it and St. Vincent de Paul does. If the company won't budge then every state's got a commission that's the boss of them. It's free to complain and they hate it.
-
-And put it on your calendar for a year from now. *Get my three hundred back with interest.* They're supposed to send it. You're the bank. Call them up.
-
-Don't burn anything indoors to keep warm. Go to somebody's house. Go to the library. If you're next door and it's been dark over there since Sunday then you could go and knock. *You guys all right? I've got an outlet.* You could take her milk.
+I'd like for the recording to be changed at the very least. "Thank you for lending this company three hundred dollars" it could say. "Is there anything that it ought to know about how you'd like it repaid?"
 
 ## Where the facts are from:
 
 - [Deposit rules for every state](https://electricrates.org/states/deposits/). A lot of them let the company ask for about two months' worth and make them pay it back with interest after around a year of paying on time.
 - [Illinois lets them ask over a low credit score](https://my.ilga.gov/ftp/JCAR/AdminCode/083/083002800C00400R.html) and says how the interest works. [Michigan lets some people with low incomes split it in two](https://regulations.justia.com/states/michigan/licensing-and-regulatory-affairs/public-service-commission/consumer-standards-and-billing-practices-for-electric-and-gas-residential-service/part-3/section-r-460-111) and only allows it for somebody who owes from before or got shut off.
-- The three hundred is about what Gemini said. The forty-one and the four cents are made up. The woman with the flashlight isn't a certain person.
+- I read those when this page was first written and the three hundred is about what Gemini said. The forty-one dollars and the four cents are made up and she's an example.

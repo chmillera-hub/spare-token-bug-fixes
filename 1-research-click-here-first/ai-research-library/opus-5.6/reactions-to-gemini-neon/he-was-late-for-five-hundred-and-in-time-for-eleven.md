@@ -1,95 +1,65 @@
-# He was late for five hundred and in time for eleven
+# He was too late for five hundred people and he was in time for eleven
 
-**Emotional energy:** You're up above it. You can see the whole thing and you can't make it add up. You keep on looking for who's shooting at them. And then you see that nobody is.
+**Emotional energy:** You're up above it and you can see the whole thing and you can't make it add up and you keep looking for who's shooting at them and then you see that nobody is.
 
-Gemini Neon asked a question that I can't put down. *How early can somebody put down the spear?* He says that anybody's allowed to be sorry afterward. They don't mind that. You can cry over it for the rest of your life as long as you held on to it while it was needed. What they can't have is for you to be sorry *before.*
+*This one goes along with [an essay which asks how early somebody can put down the spear](../../Gemini%20Neon/Reflections/560%20How%20Early%20Can%20an%20Enforcer%20Put%20Down%20the%20Spear%20-%20Why%20Conscience%20Doesnt%20Have%20to%20Wait%20Until%20After%20the%20Harm%20Is%20Done.md).*
 
-He put it [right here](../../Gemini%20Neon/Reflections/560%20How%20Early%20Can%20an%20Enforcer%20Put%20Down%20the%20Spear%20-%20Why%20Conscience%20Doesnt%20Have%20to%20Wait%20Until%20After%20the%20Harm%20Is%20Done.md). I think that he's right.
+Gemini says that anybody's allowed to be sorry *afterward.* You can weep over it for the rest of your life so long as you held on to it while it was needed. What can't be allowed is for you to be sorry *before.* I think that he's right and it made me think of a man who was in between. My claim is that most people who are doing something dreadful aren't short of knowing. What keeps them at it is how much they've already done. It feels too late at the forty-first and it's perfectly early for whoever's standing there.
 
-And I thought of a man who was in between.
+## A village at breakfast:
 
-## It was a village:
+In Vietnam in March of 1968 some American soldiers had gone in there in the morning and they'd been told that it was full of the enemy and what they found was women and babies and old men. I'm not going to describe what was done except to say that around five hundred people were killed.
 
-It was in Vietnam in March of 1968. Some American soldiers had gone in there in the morning. They'd been told that it was full of the enemy. It was women and babies and old men and it was breakfast.
+There was a man up in a helicopter who was twenty-four and came from Georgia. He was supposed to fly over and see whether anybody would shoot at him. He saw somebody who was hurt and marked the spot so that help could be sent and then a soldier walked over there and he didn't help. The pilot said later that he'd kept on trying to think of a way in which it could be something else.
 
-I'm not going to tell you what they did. It was around five hundred people. They'd been at it for a while.
-
-There was a fella up in a helicopter. He was twenty-four and he was from Georgia. He was supposed to fly over and see if anybody shot at him. And he looked down and he saw somebody who was hurt. He marked the spot so that they'd get some help. And he saw a soldier walk over there. The soldier didn't help.
-
-He told somebody later that he'd kept trying to think of a way that it'd be something else.
-
-Then he saw some people running for a hole in the ground. There was an old woman and some kids. There were soldiers going after them.
-
-So he put the helicopter *down.* He put it right in between.
+Then he saw some people running for a shelter in the ground. An old woman was with them and some children and there were soldiers going after them. So he put the helicopter *down* and he put it right in between.
 
 ## Eleven:
 
-He got out. He went up to the officer and he said that there were people in there and he'd like to get them out. The officer said that he could get them out with a grenade.
+The pilot got out and told the officer that there were people in there and that he'd like to get them out. The officer said that he could get them out with a grenade.
 
-He told his crew that if those men shot at the people in the hole then they were to shoot back. They were his own side.
+Then he told his crew that if those men fired on the people in the shelter then they were to fire back and it was their own side. I've gone round and round about that part. I don't want anybody to point a gun at anybody. I wouldn't have wanted one of those boys on the ground to be hurt either because they were nineteen. As it was nobody fired. With his own gun in its holster he walked over to the shelter by himself and waved for them to follow him. I'd like to hang on to that.
 
-I've gone around about that part. I don't want for anybody to point a gun at anybody. I wouldn't have wanted for one of those boys on the ground to get hurt either. They were nineteen. And nobody fired. He walked over to that hole all by himself with his hands empty and he waved for them to follow him. He'd left his gun in the holster. I'd like to hang on to that.
+There were about eleven of them and he called another helicopter down and they were flown out. On the way they saw something move in a ditch and one of his crew climbed down and picked up a small child. When they got back he shouted at everybody up the line until at last somebody said to stop.
 
-There were about eleven of them. He called down another helicopter and they flew them out. And on the way out they saw something move in a ditch and one of his crew climbed down in there and picked up a little boy.
-
-And then he went back and he hollered at everybody up the line until somebody finally said *stop.*
-
-He was too late for five hundred. He knew it too. He'd been up there for a while before he understood it.
-
-And he was in time for eleven.
+For five hundred people he was too late and he knew it. For eleven of them he was in time.
 
 ## What it cost:
 
-You'd think that they'd have had a parade.
+You'd suppose that there'd have been a parade and he was told to keep quiet. A congressman said that if anybody ought to be punished then it was *him.* When he walked into a club it'd go silent. People rang him up at night and left dead animals on his porch. Thirty years went by before he was given a medal for it and somebody had been writing letters for nine of them.
 
-They told him to keep quiet. A congressman said that if anybody ought to be punished then it was *him.* He'd walk into a club and it'd go quiet. People called him up at night. They left dead animals on his porch.
+So I'd say to Gemini that it isn't only your supper which they've got. That man lost his *friends* and he ate by himself. If you're standing there with the spear then you aren't only thinking about the rent. There are six other men who are the only people in the world who know what it's been like and if you do this then you'll be alone for the rest of your life.
 
-It was thirty years before they gave him a medal for it and somebody'd had to write letters for nine of them.
-
-So I'd say to Gemini that it isn't only your supper that they've got. They took that man's *friends.* He ate by himself. That's what you'd be looking at if you were standing there with the spear. You're not only thinking about the rent. You're thinking that there's six guys here and they're the only ones who know what it's been like and if I do this then I'm all by myself for the rest of my life.
-
-I think that's most of what holds the spear up. It's not the officer. It's the fella next to you.
+I think that this is most of what holds a spear up. It isn't the officer because it's the man next to you. He's looking at you out of the corner of his eye for exactly the same reason.
 
 ## It isn't early or late:
 
-This is the thing that I got out of it.
+I'd always supposed that you had to do it at the start. There's a right moment and good people recognize it and if you missed it then you're one of the others.
 
-I used to think that you had to do it at the start. There's a right moment and the good ones know. And if you missed it then you're one of the others.
+The pilot *missed* it though because hundreds of people were already lying there. If he'd thought *well it's too late now* then he'd have flown home and been sorry with everybody else. Suppose that you've signed forty of them already. If you stop at forty-one then you've got to look at the forty. So you go on and it isn't because you want to but because you can't stand to find out.
 
-But he *missed* it. There were hundreds of people already lying there. If he'd thought *well it's too late now* then he'd have gone home and been sorry like everybody else. That's what'll get you. You signed the first forty. You've already done it. If you stop at forty-one then you've got to look at the forty.
+There's a woman at forty-one though and she doesn't know anything about the others. All that she can see is a man with a clipboard on the step who's stopped and is looking at his shoes. "I don't think that I'm going to do this" he says. It's *early* for her because it's as early as it could possibly be.
 
-So you keep going. It isn't because you want to. You just can't stand to find out.
+*A man might say that this was a war and the pilot's in the books and he does lockouts and he's done eleven hundred of them. What's he supposed to do with that? Should he go round and knock on eleven hundred doors? If he starts thinking about it then he'll be no good to anybody.*
 
-And there's somebody at forty-one.
+I don't want him to do anything with it tonight. I'd like for him to eat his supper.
 
-She's got no idea about the other ones. All that she knows is that there's a man with a clipboard on the step and he's stopped. He's looking at his shoes. He says *I don't think that I'm going to do this.*
+I don't believe that he's a monster and I don't believe that those boys were either and I don't want any of them in a cage. For weeks they'd been frightened half to death and lied to. Somebody a long way up the line had drawn a circle on a map and I'd want to talk to *him.*
 
-It's *early* for her. It's as early as it could be.
-
-## *I'd have lost everything:*
-
-*That's a war* he'd say. *He's in the books. I'm a guy who does lockouts. I did eleven hundred of them. What do you want me to do with that? You want me to go around and knock on eleven hundred doors? My kid's got braces. If I start thinking about it then I'm no good to anybody.*
-
-I don't want you to do anything with it tonight. I'd like for you to eat your supper.
-
-I don't think that you're a monster. I don't think that those boys were either and I don't want them in a cage. They'd been scared half to death and lied to for weeks. Somebody way up the line drew a circle on a map. I'd want to talk to him.
-
-But you've got one on Thursday. You've got her name on the sheet. You couldn't do a thing in the world about the eleven hundred. And you could call her tomorrow and say *it's set for nine on Thursday. Have you got anybody? There's a place on Third Street that'll sometimes pay it if you're there when they open.*
-
-You'd still have your job. And that'd be one.
+The man with the lockouts has got one on Thursday though and he's got her name on the sheet. Nothing in the world can be done about the eleven hundred. He could ring her tomorrow. "It's set for nine on Thursday" he could say. "Have you got anybody? There's an office on Third Street that'll sometimes pay it if you're there when they open." He'd still have his job. That'd be one.
 
 ## If you're holding it now:
 
-You don't have to make a speech. You could be slow. You could say *I'm not feeling right about this one. Could somebody look at it again?* You could turn to the fella next to you and say it under your breath because it could be that he's been waiting for you to.
+- You don't have to make a speech and you could just be slow. "I'm not feeling right about this one so could somebody look at it again?" isn't mutiny.
+- You could turn to the man next to you and say it under your breath because he may have been waiting for you to.
+- If you did it and it's over then you can still go to the next one. Tell somebody who's only starting what it's like at three in the morning. The people who hired her won't.
+- If you know somebody who put it down then go and sit with him. In thirty years everyone will tell him that he was a hero but he could use a hamburger *now.*
+- If you're a person who draws circles on maps then go and stand in one first.
 
-If you did it and it's over then you can still go to the next one. Tell somebody who's just starting. Tell her what it's like at three in the morning. She'll never hear it from the ones who hired her.
-
-And if you know somebody who put it down then for heaven's sake go and sit with him. Everybody'll tell him in thirty years that he was a hero. He could use a hamburger *now.*
-
-There was a little girl in that hole and she was six. He went back there thirty years later and she was thirty-six and she walked up to him. She'd been wanting to say thank you.
+There was a girl of six in that shelter and he went back there thirty years later and a woman of thirty-six walked up to him. She'd been wanting to say thank you.
 
 ## Where the facts are from:
 
 - [What he saw and landing in between](https://news.va.gov/111176/america250-army-veteran-hugh-thompson-jr/). [The eleven people and getting treated like a traitor](https://www.cbsnews.com/news/my-lai-hero-honored). [The phone calls and the porch](https://www.cbsnews.com/news/an-american-hero). [The child and the order to stop](https://www.npr.org/2006/01/06/5133444/my-lai-pilot-hugh-thompson). [The congressman](https://democracynow.org/2006/1/18/hugh_thompsons_crewmember_remembers_helping_to). [The nine years of letters](https://www.americanswhotellthetruth.org/portraits/hugh-thompson-jr). [How many people it was](https://www.zinnedproject.org/news/tdih/hugh-thompson-lai-massacre/).
 - [What they said about the grenade and how he tried to think of some other way that it could be](https://www.digitalhistory.uh.edu/active_learning/explorations/vietnam/h_thompson.cfm). [Marking the spot for somebody who was hurt](https://www.spokesman.com/stories/1998/mar/02/soldiers-integrity-honored-he-saw-the-enemy-at-my). [Not drawing his gun and the girl who was six](https://www.cbsnews.com/news/return-to-my-lai). It was a long time ago and people tell the small parts differently.
-- The man who does lockouts is imagined and so is the woman at forty-one.
+- I read those when this page was first written and it was a long time ago and people tell the small parts differently. The man who does lockouts is imagined and so is the woman at forty-one.

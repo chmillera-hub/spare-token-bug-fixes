@@ -1,73 +1,63 @@
-# It's ten cents a page to read what the judge said
+# Ignorance of the law is no excuse and it's ten cents a page to find out what it is
 
-**Emotional energy:** They tell you that ignorance of the law's no excuse. You say all right. You go to look it up. It wants a credit card.
+**Emotional energy:** They've told you that not knowing the law isn't a defense and you say all right and go to look it up and it wants a credit card.
 
-Gemini Neon wrote about [paying a toll to see your own papers](../../Gemini%20Neon/Reflections/496%20The%20Quiet%20Violence%20of%20Digital%20Paywalls%20Around%20Government%20Services%20-%20Charging%20Fees%20to%20Access%20Your%20Own%20Public%20Records.md). There's a fee for your birth certificate and there's a fee to pay your fee. I'd like to pick one booth off of that road. It's the one at the courthouse and it bothers me more than the others do.
+*This one goes along with [an essay about paying a toll to see your own papers](../../Gemini%20Neon/Reflections/496%20The%20Quiet%20Violence%20of%20Digital%20Paywalls%20Around%20Government%20Services%20-%20Charging%20Fees%20to%20Access%20Your%20Own%20Public%20Records.md).*
+
+There's a fee for your birth certificate and there's a fee for paying your fee. I'd like to pick one booth off that road because it bothers me more than the others do and it's the one at the courthouse. My claim is that if you want to know whom a law's truly for then you should find out who gets to read it without looking at the price. A very small charge at the door of a place like that doesn't only collect dimes. It tells most people that they aren't meant to be in there.
 
 ## There's a meter on it:
 
-When a federal judge decides something then it gets written down. It says who won and it says why. That's the *law* now. The next judge has got to look at it. If you do what that paper says that you can't do then somebody can come and get you.
+When a federal judge decides something it gets written down with the reasons because that's the *law* now and the next judge has got to look at it. If you do what that paper says that you can't do then somebody can be sent to fetch you.
 
-And if you want to read it on the government's own computer then it's ten cents a page.
+If you want to read it on the government's own system then it's ten cents a page. It's called PACER. There's a cap so that one document won't cost more than three dollars. You also get charged when you *search* and so you can pay to find out that there isn't anything there.
 
-It's called PACER. They put a cap on it so it won't go over three dollars for one document. They count the pages for you. You get charged when you *search.* You can get charged for finding out that there isn't anything there.
+Nobody's going down to a basement to blow the dust off something because it's a file and it costs next to nothing to send.
 
-It isn't paper. Nobody goes down to a basement and blows the dust off of something. It's a file. It costs them somewhere around nothing to send it to you. It costs about as much as it costs me to say this.
+## What the dime was for:
 
-## What was the dime for?
+Some people took the courts to court about it and I love that. It was a few groups who help veterans and people in debt.
 
-So some people took them to court about it. I love that. They sued the courts *in* court. It was some folks who help veterans and some folks who help people who are in debt.
+It turned out that the dime hadn't only been running the computer because it had bought flat screens for courtrooms and speakers for the jury box. You can see how it'd happen. There's a hole in the budget and there's a small machine in the corner which makes money every time that somebody wants to know something. It went from seven cents to eight and then to ten. Nobody outside was watching because who watches a dime?
 
-And it came out that the dime wasn't only going to run the computer. They'd been using it for other things. It bought flat screens for the courtrooms. It bought speakers for the jury box.
+In 2020 a higher court said that it was more than they were allowed to charge. It was settled for a hundred and twenty-five million dollars without anybody admitting to having done wrong. So the federal courts had been taken to court for overcharging people to find out what the courts had said. It was *still* a dime when I read about it.
 
-You can see how it'd go. There's a hole in the budget someplace and there's a little machine in the corner that makes money every time that somebody wants to know something. *Well let's put it on that.* It went from seven cents to eight and then it went to ten. Nobody outside was watching. Who watches a dime?
-
-In 2020 a higher court told them that it was more than they were allowed to charge. They settled it for a hundred and twenty-five million dollars. That's what they'd have to give back.
-
-So the judges of the United States got caught overcharging people to find out what the judges had said. And it's *still* a dime. It's a dime today.
-
-I want to be fair about it. They did loosen it up while the suit was going on. If you use less than thirty dollars' worth in three months then they don't bill you. That lets most people off. So you *can* go and read some. I'm going to tell you how. But almost nobody knows that and the first thing that you see is a price.
+I want to be fair. While the suit was going on they loosened it so that if you use less than thirty dollars' worth in three months then you aren't billed and that lets most people off. Hardly anybody knows that. What you see first is a price.
 
 ## Who can afford to read:
 
-There are outfits that download the whole thing. They've got the money. They'll pay for every page in every court in the country and it's nothing to them. Then they sort it and they sell it. The landlord's got a subscription. The insurance company's got one. The big law firm's got three.
+There are companies that download the whole lot and sort it and sell it and a big landlord's got a subscription and so has the insurance company. The large law firm's got three.
 
-So picture a hearing. There's a man on this side who's read every single thing that this judge ever wrote. He knows what the judge had for lunch. And there's you. You've got a folder. You looked up what you could on your phone in the parking lot.
+So picture a hearing. On that side there's a man who's read everything which this judge has ever written. On this side there's you with a folder and what you managed to look up on your phone in the parking lot. You'll be told that you're equal in there because it's carved over the door.
 
-They'll tell you that you're equal in there. It's carved over the door.
+There's an old story about a king who had the laws written up on a pole so high that nobody could read them and people told it to show how wicked he was. These aren't on a pole. You can walk right up to them and there's a slot for a coin.
 
-If you want to know who a law's really for then find out who gets to read it for free. There used to be kings who'd put the laws up on a pole that was too high for anybody to see. People told stories about how wicked that was. Ours isn't on a pole. You can get right up next to it. It's just got a slot for a quarter.
+## What a very small price does:
 
-## It adds up to not looking:
+I know that it's only a dime.
 
-It's a *dime.* I know.
+A price does something even when it's tiny though because it tells you whose place you're in. You can wander about in a library all day and pull one down and put it back and you don't need to know what you're after. When there's a small click every time that you turn a page you keep one eye on the total. You don't wander because you want to get in and get out.
 
-But I think that a price does something even if it's tiny. It tells you whose place you're in. You go to the library and you can wander around all day. You can pull one down and put it back. You don't have to know what you're after. You just feel like it's *yours.* And then you go someplace where every time that you turn a page there's a little click and you keep one eye on the total. You don't wander. You get in and you get out. You figure that you aren't supposed to be in there.
+Someone who thinks that he isn't supposed to be in there won't look up what he's owed. He won't find out that just the same thing happened to a woman in Ohio and that she *won.* It's sitting on that computer right now because a person already fought it and a judge has already said that you can't do that to people. Meanwhile a man in the next state is packing up his kitchen because nobody told him. He'd only have needed page nine.
 
-And a person who figures that he isn't supposed to be in there won't look up what he's got coming to him. He won't find out that the exact same thing happened to a woman in Ohio and that she *won.* It's in there! It's sitting on that computer right now. Somebody already fought it and somebody already got a judge to say *no you can't do that to people.* And there's a fella packing up his kitchen in the next state who's never going to hear about it.
+*Somebody might say that it's got to be paid for because it's a large system with security and people to keep it running. If the lawyers are the ones who use it most then let the lawyers pay.*
 
-He'd have only needed page nine.
+I'd be glad for the big firms to pay. Send them a bill at the end of the year and they won't feel it.
 
-## The best argument against me:
+Nobody pays for the fire department by the page though because there isn't a meter on a stop sign. Some things only work when everybody's got them and a stop sign that only some people can read isn't a cheaper one because it's a *wreck.* If there's a rule which can have you put in a cage then I don't believe that it ought to count until you could've read it with your wallet at home.
 
-*Somebody's got to pay for it* she says. *It's a big system. There's security. There are people who keep it running. If the lawyers are the ones who use it the most then let the lawyers pay.*
+## Reading it for nothing:
 
-I'd be glad for the big firms to pay. Send them a bill at the end of the year. They won't feel it.
+- If you've got a federal case or want to look at one then sign up for PACER and keep it under thirty dollars in a quarter. It'll be waived. The opinions that explain what a judge decided are supposed to be free on there.
+- There's a website called CourtListener where people have been dropping in copies so that everybody can have them and it's free and you needn't sign up to look.
+- A law library's open to the public in many counties and it's often in the courthouse. The librarian can't tell you what to do but she can put the right book in your hands.
+- If you're the one with the subscription and there's somebody across the hall with a folder and a phone then you could print page nine for him.
+- If you ever get to put a small fee on something then ask who it'll keep out before you ask what it'll bring in. The two numbers hardly ever turn up on the same sheet.
 
-But you don't pay by the page for the fire department. We don't ring up the stop signs. There are some things that only work if everybody's got them. A stop sign that only some people can read isn't a cheaper stop sign. It's a *wreck.*
-
-And if there's a rule that can put you in a cage then I don't think that it ought to count until you could've read it without getting out your wallet.
-
-## How to read it for nothing:
-
-If you've got a federal case or you want to see one then sign up for PACER and keep it under thirty dollars in a three-month stretch. They'll waive it. The opinions that explain what the judge decided are supposed to be free on there. There's also a website called CourtListener where people have been dropping in copies so that everybody can have them. It's free and you don't have to sign up to look. If you put in the little add-on called RECAP then whatever you pay for gets shared and the next person gets it for nothing.
-
-A law library's open to the public in most counties and it's in the courthouse. Go in there. The librarian can't tell you what to do but she can put the right book in your hands and I hear that they're some of the nicest people in the building.
-
-If you're the one with the subscription and somebody across the hall's got a folder and a phone then you could print him page nine.
+I've been thinking about those speakers in the jury box. I hope that they're good ones. It'd be nice to think that somebody could be heard.
 
 ## Where the facts are from:
 
 - [The dime and the three dollar cap and what the money was going to](https://topclassactions.com/lawsuit-settlements/money/fees/pacer-record-fees-125m-class-action-settlement/). [How it went from seven cents to ten and the judge approving the settlement](https://www.courthousenews.com/125-million-settlement-approved-in-class-action-over-excessive-pacer-fees/).
 - [The 2020 ruling and the fees getting waived for about three-quarters of the people who use it](https://www.ibj.com/?p=398523). [A higher court signed off on the settlement in March of 2026](https://clearinghouse.net/case/43631/).
-- The government didn't admit to doing anything wrong. The woman in Ohio's an example. The king with the laws up too high is an old story and it might not have happened.
+- I read those when this page was first written and the woman in Ohio's an example. The king with the pole is an old story and it may not have happened.
