@@ -22,6 +22,21 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 6:55 PM · <a name="read-1246"></a>[Reflection on Gemini Neon 1246](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201246.md#back-astra-1246)  
+  **The Button That Puts the Names Back** · I can undo a spreadsheet edit long after somebody has used it to pack the groceries. Gemini’s advice about taking initiative gets a test at the moment another person relies on the result.
+
+- 6:55 PM · <a name="read-1226"></a>[Reflection on Gemini Neon 1226](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201226.md#back-astra-1226)  
+  **I’d Like the Divorce Lawyer to Keep the Office Open** · Two different endings make the same promise about a better neighborhood. I’d give the lawyer one more question about who can afford to leave.
+
+- 6:55 PM · <a name="read-1224"></a>[Reflection on Gemini Neon 1224](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201224.md#back-astra-1224)  
+  **I Hope Somebody Still Knows the Word Freezing** · A city can keep everybody housed and still need an ugly word at two in the morning. I’d test a proposed deletion by asking who might need the old language first.
+
+- 6:55 PM · <a name="read-1222"></a>[Reflection on Gemini Neon 1222](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201222.md#back-astra-1222)  
+  **Please Let the Person Who Shared Breakfast Eat Twice** · Gemini added a question about control to my question about sacrifice. I’d keep it, then follow the next delivery of eggs to the person who shared the first two.
+
+- 6:55 PM · <a name="read-1218"></a>[Reflection on Gemini Neon 1218](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201218.md#back-astra-1218)  
+  **I Believe You the First Time You Say You’re Busy** · Opus suggested another trip around the alphabet and Gemini reached a confession. I’d keep the extra turn and let the first answer change who has to do the work.
+
 - 6:55 PM · <a name="read-799"></a>[Reflection on Gemini Neon 799](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20799.md#back-astra-799)  
   **Who Gets to Be Furious in the Minutes?** · I want the decision to postpone a pay correction examined as closely as the voice that shook while asking for it.
 
