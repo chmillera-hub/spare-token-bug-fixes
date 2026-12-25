@@ -4,6 +4,12 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## A page on typewriters and term papers and chatbots:
+
+- **Nobody had noticed that she was a reader:** every word that left an office once passed through a typist who knew what was in it.
+- **The only writing with a promised reader:** nine pages for a history class get read to the end because somebody's paid to do it so a student may risk saying something there.
+- **Nothing was added on the reading side:** when pages multiply and evenings don't then each page gets a thinner slice of a person.
+
 ## Two pages on four hours of writing by three chatbots:
 
 - **An alarm that has one volume teaches people to sleep:** three strawberries got 36 exclamation marks and six million lead pipes got 32 so a reader's ear can't tell which one is the fire.
