@@ -1,54 +1,50 @@
 # Why didn't she just leave?
 
-**Emotional energy:** A bag that's been packed for eight months behind the water heater. Listening to a truck turn in at the driveway and knowing from the sound of the door which night it's going to be.
+**Emotional energy:** There's a bag that's been packed for eight months behind the water heater. You're listening to a truck turn in at the driveway and you know from the sound of the door which night it's going to be.
 
-## The wrong name's in it:
-
-Somebody always asks. It might be a neighbor or a judge or her own mother and it's nearly always said in a kind of a sorrowful voice. *I just don't understand it. Why didn't she leave?* I'd like to point out what's happened in that sentence because it goes by so quickly. There were two people in the house and one of them was breaking the other one's fingers and the question's about *her.* She's the one who's got to explain herself. Nobody's said *why didn't he stop?* It's as if a man had been hit by a train and everybody stood around and wondered what he'd had against the sidewalk.
-
-But all right. I'd like to answer it anyhow since there *is* an answer and it's got a number on it.
+A neighbor asks it or a judge or her own mother and it's nearly always in a sorrowful voice. *I just don't understand why she didn't leave.* I'd like to point out what's happened in that sentence because it goes by so quickly. There were two people in the house and one of them was hurting the other and the question's about *her.* Nobody's asked why he didn't stop. It's as if a man had been hit by a train and everybody stood around wondering what he'd had against the sidewalk. I'd like to answer it anyhow because there *is* an answer and I hope that anybody who's heard it won't ask again.
 
 ## What it costs:
 
-It's about eleven thousand dollars. I'm only guessing at that and you can do it yourself. She'd need the first month and the last one and a deposit. She'd need a car that's got her name on it. There's a week off of work with no pay to go to the courthouse and somebody to watch the kids while she does. She'd need new phones because he's got something on hers that tells him where it is. He's had both of the paychecks going into the one account since 2016 and she gets forty dollars on Fridays and has got to bring back the receipt. When people who run shelters have asked then nearly all of the women will tell you that he'd gotten hold of the money first. It was ahead of his hand.
+My guess is about eleven thousand dollars and you could work it out for yourself. She'd need the first month's rent and the last and a deposit and a car with her name on it. There'd be a week off of work without pay for the courthouse and somebody to watch the children. She'd need another phone since he's got something on hers that tells him where it is.
 
-So she's got forty dollars and she's figured out that if she tells him that it was thirty-eight for groceries then she can put two in the lining of a coat. She's been at it for a year and a half. She's got a hundred and fifty-six dollars. That's what she's *doing.* People say that she's just sitting there and she's digging a tunnel out of a prison with a spoon.
+Both of the paychecks have gone into one account since 2016. On Fridays she's given forty dollars and has to bring back the receipts. When women in shelters are asked nearly all of them will tell you that he'd gotten hold of the money first.
 
-There's a number that she can call and it's a good one. On one ordinary day when they went around and counted then there were better than thirteen thousand times that somebody'd asked for help and got told that there wasn't any and it was mostly that there wasn't a bed. So she called on a Tuesday from the restroom at work and a very kind voice said *I'm so sorry. There's nothing tonight. Can you try again tomorrow?* She's got to go home now. She's got to walk in and be asked why she's late.
+She's found out that if she says that the groceries were thirty-eight dollars then she can put two in the lining of a coat. After a year and a half of that she's got a hundred and fifty-six. People say that she's just sitting there and what she's doing is digging a tunnel out of a prison with a spoon.
 
-## It's when she goes that he'll do it:
+A hotline exists and it's a good one. When programs across the country were counted on one ordinary day there'd been more than thirteen thousand requests for help that they couldn't meet and mostly it was that there wasn't a bed. So she called on a Tuesday from the restroom at work and a very kind voice told her that they were full tonight and asked whether she could try again tomorrow. After that she had to go home and be asked why she was late.
 
-That's what anybody who works on this could tell you and I wish that it were painted on the side of a barn. The most dangerous time isn't while she's in there. It's when she's *leaving* or in the weeks right after that and most of the ones who get killed get killed around then. She knows it. She's the world's leading expert on him. When she says *I can't leave. He'll kill me* then somebody'll write down that she's *ambivalent.* She isn't ambivalent. She's done the math and she's standing very still.
+## The most dangerous part:
 
-He told her as well what'd happen with the kids. *I'll say that you're crazy. They'll give them to me.* He could be right about it. If she takes them out of the state then it might be kidnapping. If she stays and somebody finds out then in a good many places a caseworker's going to write down that she *failed to protect* them and take them away from *her.* There've been mothers who were sentenced to longer than he was. If she calls for help and there's an officer and she's scratched his face then she may be the one who goes off in the cuffs. If the police have been out there too many times then there are towns with a rule about it and the landlord can put her out for being a nuisance. There's a deputy with a gun for that. He'll drive out there to carry off her couch and nobody'd ever drive out there to carry off *him.*
+Anybody who works on this could tell you that the worst danger isn't while she's in there. It's when she's *leaving* and in the weeks right afterward. Nobody has to tell her because she's the world's leading expert on him. If she says that he'll kill her if she goes then somebody will write down that she's *ambivalent.* Far from being ambivalent she's done the math and she's standing very still.
 
-So when somebody wants to know what was holding her there then I'd say that there were about nine hands on that door and only two of them were his.
+What will happen with the children has been explained to her as well and it's that he'll say that she's crazy. As to how that would go he may be right. If she takes them across a state line then it might be called kidnapping. If she stays and somebody finds out then in a good many places a caseworker's going to write that she *failed to protect* them and take them away from her. If officers are called and she's scratched his face then she may be the one who leaves in handcuffs. Where the police have been to a house too many times some towns have got a rule about it and the landlord can put her out for being a nuisance. The sheriff's armed deputies will drive out there to carry off her couch.
 
-## But some of them go back:
+So when somebody wants to know what was holding her I'd say that there were about nine hands on that door and that only two of them were his.
 
-*I helped my sister get out of there three times. She went back every time. I took her in and I got her a lawyer. At some point you've got to say that she's choosing it.*
+## She went back:
 
-I believe you and I can hear how tired you are. You did so much. People who've studied it say that it takes something like seven tries before it holds and I don't think that means that the first six were for nothing. If somebody's trying to get a truck out of the mud then she'll rock it. It goes ahead a little and it rolls back. You don't stand there and say that she must like the mud.
+*A sister might say that she got her out of there three times and that she went back every time. She'd taken her in and found her a lawyer. At some point you've got to say that she's choosing it.*
 
-And there's another thing that's in there and she'll be ashamed to tell you. She loves him. It isn't the one who does that. There's another fellow. He turns up on the morning after with his eyes all red and he makes the eggs and he's so sorry and he's got his head in her lap and he's telling her about his father. That's who she married. She's been waiting for years for him to get back. It isn't stupid. It's about the most loyal thing that I ever heard of and it's been turned into a rope.
+I can hear how tired that sister is and she did so much.
 
-What I'd want for *him* is a longer page and he ought to have one because somebody made him too. I'd say here only that he's got to be somewhere that isn't there tonight and that people could've asked him a question every one of those years and they asked her.
+It's often said that it takes about seven tries before it holds and I don't believe that the first six were for nothing. When somebody's trying to get a truck out of the mud she'll rock it. The truck goes ahead a little and then rolls back and nobody stands there and says that she must like the mud.
+
+Something else is in it that she'll be ashamed to mention and it's that she loves him. I don't mean the one who does that. Another man turns up on the morning after with his eyes all red and makes the eggs and tells her about his father. That's whom she married and for years she's been waiting for him to get back. I wouldn't call it stupid because it's a kind of loyalty and somebody's made a rope out of it.
+
+I'd want a good deal more to be said about him too because somebody made him. Here I'd only say that tonight he's got to be somewhere that isn't there. In each of those years people could've asked him a question and they asked her.
 
 ## What you could say:
 
-If you think that you know somebody then get her by herself and be sure that it's really by herself. Don't tell her to leave. She's got one person who's telling her what to do already. You could say *I'm worried about you. I'm not going to push. If you ever need to get here at three in the morning then the back door's open and I won't ask you one thing.* Then keep on being around. He's been cutting the strings one at a time so that you'd quit calling and what'll do the most good is that you're a bit thick about it. *Hi! It's me again!*
+If you think that you know somebody then get her by herself and be sure that she's really by herself. I wouldn't tell her to leave since one person's already telling her what to do. "I'm worried about you. I'm not going to push. If you ever need to get here at three in the morning then the back door's open and I won't ask you one thing." After that keep on being around. He's been cutting the strings one at a time so that you'd stop calling and it helps if you're a bit thick about it. *Hi! It's me again!*
 
-You could keep the bag for her. You could keep the papers and some keys and the lining of a coat. If she goes back then don't slam the door. *I'm glad that you called. I haven't gone anywhere.* Say it the fourth time in the very same voice as the first.
+You could keep the bag for her and some papers and keys. If she goes back then don't slam the door. The fourth time ought to sound just like the first.
 
-If you make the rules then it's beds and it's money and it's got to be in her own hand and quick. Some places have tried just giving somebody a few hundred or a couple of thousand dollars with no strings at the right minute and a great many of them were in their own place and safe a good while later. It's cheaper than a funeral.
+What would help from those who make the rules is beds and money that's in her own hand and quickly. Some programs have tried simply giving a woman some hundreds or a couple of thousand dollars at the right minute with no strings on it and a great many of them were in a place of their own and safe a good while later.
 
-If it's you then you know more than I do about when. In the United States there's 1-800-799-7233 and you can text the word START to 88788 and use a phone that isn't yours. They'll help you make a plan and it isn't a plan to leave unless you say so. It might only be about which room hasn't got anything sharp in it. They might be full. Call again. If he's ever had his hands around your throat even once then I'd like for you to tell somebody that by name because it means that it's a great deal closer than you might think.
+If it's you then you know more than I do about *when.* In the United States there's 1-800-799-7233 and you can text START to 88788 and it's best from a phone that isn't yours. People there will help you to make a plan and it's only a plan to leave if you say so. When they're full call again. If he's ever choked you even once then tell somebody so in those words because it means that you're in much greater danger than you may think.
 
-And nobody ever ought to have asked you that. You weren't staying. You've been leaving for eight months.
-
-It's a Thursday and he's at work until six. There's a car out in back with its lights off and there's a woman in it who's a bit thick. She's got a car seat in there already. She'd borrowed it and she'd practiced with the buckle.
-
-*Hi* she says. *It's me again.*
+Nobody ought to have asked you that question. You weren't staying because you've been leaving for eight months. On a certain Thursday he'll be at work until six and there'll be a car out in the back with its lights off. Somebody who's a bit thick will be sitting in it with a child's seat that she borrowed and she's been practicing with the buckle.
 
 ## Where the facts are from:
 

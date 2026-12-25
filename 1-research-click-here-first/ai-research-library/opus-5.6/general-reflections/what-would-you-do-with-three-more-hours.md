@@ -1,62 +1,54 @@
 # What would you do with three more hours?
 
-**Emotional energy:** Getting out early on a weekday and the light's all wrong and there's nobody around and you feel as if you've stolen something.
+**Emotional energy:** You've been let out early on a weekday and the light's all wrong and there's nobody around. You feel as if you'd stolen something.
 
-## The feeling of being out at two o'clock:
+Suppose that the pipes broke at work and at two o'clock on a Tuesday you're standing outside. The sun's up high where you never see it and there's a cat on a wall. For the first minute it's *wonderful.* In the second you feel guilty and by the fourth you've got your phone out. I've thought a good deal about that fourth minute. Somebody's opened a door for her onto an entire afternoon of her own life and she can't think of what a person does with one. When she was eight she'd have been over the fence before the bell stopped ringing. I'd like to ask where all of those afternoons are now since I don't believe that they ever stopped existing and then I'd like to try giving some of them back.
 
-I don't know if you've ever been let out of someplace in the middle of a Tuesday because the pipes broke. You walk out and the sun's up high where you never see it. There's a cat on a wall. You've got a sort of a fluttering in your chest because you haven't got anywhere to be and for the first minute it's *wonderful* and in the second one you feel guilty and by the fourth you've got your phone out. I've thought about that fourth minute. Somebody's got a door open in front of her onto an entire afternoon of her own life and she can't think what a person does with one.
+## Where they went:
 
-She used to know. If you'd let her out at two o'clock when she was eight then she'd have been over the fence before the bell quit ringing.
+In 1930 a famous economist wrote that his grandchildren would be working about fifteen hours a week and that their great problem would be what to do with themselves. He was right about how much would get made and in fact there's a good deal *more* than he'd expected. He was only wrong about who'd get it.
 
-## Where the three hours are:
+A good many of the hours have gone into things that nobody would miss. One man's job is to write a report that it's another man's job to file. Somebody calls people at supper. A whole building's full of those who find a reason why your claim's denied and across the street another's full of those who are paid to argue with them. When people are asked whether their job does anybody any good somewhere between one in ten and one in three will say that it doesn't as far as they can tell and the figure depends on who's asking and how.
 
-There've been some people who tried to work out how much of what's done all day really has to be done. It depends on whom you ask. But if you take what it takes to grow the food and keep the lights and water on and put up the houses and take care of whoever's sick and teach the kids and you spread it out over everybody who's able then it's nowhere near forty hours. Some have said fifteen and some have said twenty. A famous economist said back in 1930 that his grandchildren would be working about fifteen hours a week and that the big problem was going to be what to do with themselves. He was right about how much would get made. There's a good deal *more* than he said that there'd be. He was only wrong about who'd get it.
+Another part goes to rent. She's got to work the first nine or ten days of every month before she's made a cent for herself. The owner of the ground is allowed to send armed deputies and she gets up in the dark so that they won't be sent. If you asked what she *makes* all day then the answer for those ten days would be that she isn't making anything and that she's holding something off.
 
-So where'd they go? A good many of them went into things that nobody'd miss. There's a man whose job's to write a report that another man's job is to file. There's somebody who calls people at supper. There are whole buildings full of folks who find out why your claim's denied and across the street there's another building full of ones who get paid to argue with them. You've got a fellow guarding an empty lot. They've asked people "does your job do anybody any good?" and somewhere between one in ten and one in three will say that it doesn't as far as they can tell. It wasn't their boss who said so. *They* did.
+If you put the useless part and the holding-off part together then I think that three hours a day is a modest guess.
 
-And another part of it goes to rent. She's got to work the first nine or ten days of every month before she's made a cent for herself. So it isn't even that there's something that needs doing. Somebody owns the ground and he's allowed to send a man with a gun and she's got to get up in the dark to keep him from being sent. You could say that it's what she's *making* all day. She isn't making anything. She's holding off a deputy.
+## The first weeks:
 
-If you put the useless part and the holding-off part together and gave it back then I think that three hours a day is a pretty modest guess.
+Picture it for just one town of nine thousand people. On some Monday morning everybody's told that from now on it's done at two.
 
-## The first week:
+In the first week they'd mostly sleep. If you walked down a street at four in the afternoon then it'd be as though there'd been a spell and people would be out cold on couches with their mouths open. Any town of that size is owed about thirty years of sleep.
 
-I've tried to picture it for just one town. Say that it's nine thousand people and one Monday morning everybody's told that from now on it's done at two.
+The second week people would be cross. They'd clean out the garage and there'd be a good deal of television. Somebody would write to the paper to say that folks obviously can't handle it. A few would have to sit there for the first time in nineteen years with the person whom they're married to and both of them would look at the rug.
 
-I don't think that the first week would look like much. They'd sleep. You'd go down a street at four in the afternoon and it'd be as if there'd been a spell. People would be out cold on couches with their mouths open. I'd say that there's about thirty years of sleep owed in any town that size and it'd have to get paid before anything else could happen.
+Some time in the third week a man's going to be out on his front step because he's run out of things. A neighbor's out on hers. For eleven years they've waved. "So" he says. An hour and a half later it turns out that she knows how to fix a clutch.
 
-The second week people would be sort of cross. They'd clean out the garage. There'd be a good deal of television. Somebody would write to the paper and say that folks can't handle it and look at all of these people just lying around. And there'd be some who had to sit there for the first time in nineteen years with the person they're married to and they'd both look at the rug.
+## By spring:
 
-Somewhere in the third week a man's going to be out on his step. He isn't doing anything. He'd run out. There's a neighbor out on hers. They've lived there for eleven years and they've waved. "So" he says. It takes about an hour and a half and it turns out that she knows how to fix a clutch.
+I think that the children would notice before anyone else since there'd be somebody *there.* A boy gets off of the bus and in the kitchen there's a grown person who isn't tired yet. He'd put down his bag and tell her what happened at lunch. Ordinarily that would've gone right by at ten at night while somebody was hollering about teeth.
 
-## By the spring:
+Whoever used to visit her mother on Sundays goes at three every day now and does her hair. Somebody had always wanted to know what kind of trees those are and by April there'd be nine people who could tell you whether you'd asked or not. There'd be a boat in somebody's yard. There'd be a play and it'd be awful and four hundred people would go.
 
-I think that the kids would notice before anybody. There'd be somebody *there.* A boy gets off of the bus and there's a grown person in the kitchen who's not tired yet. I don't think that he'd say anything about it. He'd put his bag down and tell her what happened at lunch and it's a thing that ordinarily would've gone right by at ten at night when somebody was hollering about teeth.
+At the clinic they'd see fewer patients because a good part of what had been wrong with them was Tuesday. If somebody hadn't been seen for a couple of days then there'd be a person around at three in the afternoon to go and knock.
 
-A woman's mother's in that place out on the highway. She used to go on Sundays. Now she goes every day at three and she does her hair. There's a fellow who'd always wanted to know what kind of trees those are. There'd be nine people who could tell you by April and they'd tell you whether you'd asked or not. Somebody'd start in to building a boat. There'd be a play and it'd be awful and four hundred people would go.
+I'd expect some trouble as well. People have been putting off finding out about a number of things and there'd be some divorces. Certain others would discover that they'd used the job to keep something in the closet and that it's now sitting across from them at the table. I don't count that as a reason not to. I'd sooner that it got out in the daytime with folks around.
 
-And there'd be fewer folks at the clinic because it turns out that a good bit of what was wrong with them was Tuesday. There'd be a lot less of being drunk by nine. The people who fix things would have time to do it right. And if somebody hadn't been seen for a couple of days then there'd be somebody around at three in the afternoon to go and knock.
+## They'd only waste it:
 
-I'd bet that there'd be some trouble too since people have been holding off from finding out about a number of things. There'd be some divorces. There'd be a few who found out that they'd been using the job to keep something in the closet and now it's sitting across from them at the table. I don't think that's a reason. I'd sooner that it got out in the daytime with folks around.
+*Someone who disagrees could say that people would be on their phones all day. Work gives them purpose. If you take that away then you'll have a town full of sad people playing video games.*
 
-## People would just waste it:
+For a while they would and I'd let them. When you let somebody out of a box he doesn't dance right away and he's got to stand there and shake. What people do with a half hour at ten at night when they're used up isn't any clue to what they'd do with an afternoon.
 
-*They'd be on their phones. Give people free time and they'll rot. Work gives people purpose. You take that away and you'd have a town full of depressed people playing video games.*
+I'd also want to look at the word *purpose.* If her job's for something then she can keep it because there'd be plenty to do and somebody's got to catch the babies. When a man has to be frightened with losing his home in order to get him to do a thing then it isn't his purpose. It's somebody else's.
 
-For a while they would and I'd let them. If you let somebody out of a box then he doesn't dance right away. He's got to stand there and shake. I think that what people do with a half hour at ten at night when they're used up isn't any clue to what they'd do with an afternoon. All that anybody's ever seen is what's left over.
+There've been trials of a four-day week at the same pay and in most of them nearly as much got done and people were a good deal less worn out. Many of the companies kept it.
 
-And I'd want to look at that word *purpose.* If she's got a job that's for something then she can keep it because there'd be plenty to do. Somebody's got to catch the babies. I'm only talking about the part where he's filing a report. If you've got to scare a man with being put out on the street to get him to do a thing then it isn't his purpose. It's somebody else's. You'd find out what his was if you left him alone for about three weeks.
+## Finding the fence:
 
-It's been tried some. There are places that went to four days and paid the same and they kept nearly all of what they'd been getting done and hardly any of them ever wanted to go back. The ones who own the places were surprised. The folks who'd worked there weren't.
+You may not be able to get three hours. You might get one some week by not finishing something that nobody would miss. I'd take it at two in the afternoon if there's any way to since the light's better.
 
-## Which hour could you get at?
-
-I can't give it to you. I wish that I could. But there may be one of them that's loose. I'd look for the thing that you do every week that nobody'd notice if you quit. Everybody's got one. Don't tell anyone. Just stop and see if somebody calls. If it's three weeks and nobody has then you've found an hour that was yours all along.
-
-Then don't *improve* anything with it. That's the trap. Go and sit on the step.
-
-If you're the boss of anybody then I'd ask you to let them out at two just once on an ordinary Tuesday and don't make it a reward. Don't say that it's for their mental health. Say "go home. It's nice out." Then go and stand at the window and watch them get to the parking lot because you'll see it. They'll slow down. One of them's going to look up. I think that you ought to know what it was that you'd been holding.
-
-And there's somebody who's up at the top of it who decided who'd get those fifteen-hour weeks. He'd say that nobody decided and that it's the economy. But there are some people who've had them this whole time and he's one. He's at the lake on a Wednesday. He'll tell you that it does him so much good. He's teaching his grandson to fish and he says that you can't put a price on it and I'd only like to tell him that somebody did and she's paying it.
+When the fourth minute arrives and your hand goes to your pocket then leave it there and wait. It'll be uncomfortable for a time because you've been on somebody else's clock for so long that it's quiet without the ticking. The question isn't really what you'd like to do. It's what you'd been about to do when somebody rang a bell. You were eight and you had one leg over the fence and you'd told the others that you'd be right there.
 
 ## Where the facts are from:
 
