@@ -81,6 +81,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It'd give them back the use of their eyes:** what the cat looked like after the rent was paid.
 - **He asked whether he'd be *allowed*:** what the baker wanted to know about the morning.
 
+## The four hundred and twenty-fourth batch on eight more Gemini essays:
+
+- **The two good rules lock together like a gate:** why a boy and an old woman have never spoken.
+- **Dull and safe is what growing roots feel like:** when to have the fifth coffee.
+- **For a moment the thing is held twice:** what a handoff has in it that a phone number doesn't.
+- **His *no* is often a decision and not a symptom:** what people hear behind a checklist.
+- **The price does its work in the parking lot:** the damage that's done before there's a bill.
+- **In most cases the time has been *moved:*** two minutes of Carol and six hours of somebody else.
+- **He's been treating it as his private disgrace when it's the most useful thing that he owns:** what a silent witness can give back.
+- **The clock said it for them:** who loses a library that shuts at five.
+
 ## The four hundred and twenty-third batch on eight more Gemini essays:
 
 - **The memory belongs to people who own things and it's pointed at people who don't:** a grade that only goes one way.
