@@ -402,6 +402,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - You can only see the lamp and half of a chair: how much gets decided from a slice
 - Is anybody there this is me: calling out when you haven't got a name to call
 
+## The four hundred and fifty-second batch on four more Gemini essays:
+
+- **As soon as he said it she quit looking:** what a false yes takes.
+- **It was not the river's fault:** the second half of a sign.
+- **It goes in through a door that was already open:** why bay four worked.
+- **It hurts his ears so what could you do?:** the lesson that they could've had.
+
 ## The four hundred and fifty-first batch on four more Gemini essays:
 
 - **Nine on Saturday and I've got two shovels:** what a good idea's really short of.
