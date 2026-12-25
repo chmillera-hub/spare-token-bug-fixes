@@ -1,111 +1,50 @@
-# One candle can do the whole street
+# If I give you half of my sandwich then I've got half and if I light your candle then there are two
 
-**Emotional energy:** A black church. One little flame down in the front. Somebody tips it over toward somebody else and it doubles.
+**Emotional energy:** It's pitch dark and there's one little flame at the far end and somebody's tipped it over toward the next person and now you can see two chins.
 
-## Two kinds of things:
+I've noticed that there are two kinds of things in the world and that people hardly ever sort them and there's the sandwich kind. If you've got one and you give me half of it then half's what you've got left and so you've got to be fair about those and you've got to count. A bed's like that and so is a coat. Then there's the candle kind. You tip yours over and touch it to mine and now I've got one and when you look down yours is just as big as it was. You could do the whole street and you'd never run out and it'd only get brighter in there and you'd be able to see everybody's face. There are a great many more things of the second sort than you'd think and I'd like to know why so many of them have got a box over them.
 
-I noticed that there are two kinds of things in the world and hardly anybody ever sorts them.
+## What's a candle:
 
-There's the sandwich kind. If you've got one and you give me half then you've got half. There's only so much of it. That's a coat and it's a bed. You've got to be fair with that sort of thing and you've got to count.
+It's how to fix a carburetor and it's a joke and it's what a certain mushroom looks like.
 
-And then there's the *candle* kind. You tip yours over and touch it to mine. Now I've got one. You look down and yours is just as big as it was. You could do a thousand people. You could do the whole street. There's no place where you'd run out. It'd only get to be brighter in there and you could see everybody's face.
+A song's one. So's the word for *stop* in somebody else's language. If I tell you that I love you then I haven't got any less of it in here and I seem to have more and I couldn't tell you how it does that. How to make a medicine is one as well and people get that wrong all of the time. The pill's a sandwich because somebody's got to buy the powder and press it and put it in a bottle. The *way* to make it is only something that a person knows. You could tell it to a million people on Tuesday and still know it on Wednesday.
 
-There's a lot more of that kind than you'd think. It's a song. It's how you fix a carburetor. It's a joke. It's what a certain mushroom looks like. It's the word for *stop.* It's *I love you.* If I tell you that then I haven't got less of it in there. I've got more! I don't know how it does that.
+I think that it's worth stopping to ask that question about anything which somebody's charging you for. Would he have less of it if he gave it to you?
 
-It's how to make a medicine too. The pill's a sandwich. But *how* you make it's a candle.
+## The box:
 
-## So why's it dark:
+If there's one sandwich then I can see why there'd be a fight over it.
 
-This is what I got so worked up about.
+But suppose that a man's got a candle and he's in a room with four hundred people who are sitting in the dark. He's put a box over it and he's hired a guard and it wouldn't cost him one bit of light. He says that it'll be nine hundred dollars. If you tell him that it isn't going to go out then he'll say "I know that. But if everybody had one then nobody'd need mine."
 
-If you've got a sandwich then I understand it. There's some sense in having a fight. But there's a fellow and he's got a candle and he's in a room full of people sitting in the dark. He's got a *box* over it. He's got a guard. It'd cost him nothing. It wouldn't cost him one bit of light. And he says *that'll be nine hundred dollars.*
+It really does go like that. The people who worked out how to keep somebody with diabetes alive sold it for a dollar apiece in 1923 because they thought that it belonged to the world. Since then others have changed a little something on the end of it and put the box back on. There are people in the United States who've died with an empty vial in the house because they'd been trying to make it last until payday. In 2020 about a hundred countries asked if they could be shown how to make a vaccine since they had kitchens too. Some people in very nice offices held meetings on it for two years. They were guarding a *recipe.* And somewhere there's a boy looking at a page that a professor wrote with money from his own parents' taxes. She'd be so glad if he read it and she never got a cent from it. It says that he can see it for thirty-nine dollars and he shuts the lid.
 
-*But it's not going to go out!* they tell him.
+All of that's dark that somebody made and it took a good deal of trouble. I think about what'd happen if every box were taken off on the same night. I believe that you could see it from the moon.
 
-*If everybody had one* he says *then nobody'd need mine.*
+## Why anybody'd want the only one:
 
-There's a thing that keeps sugar people alive. The three fellows who found out how to make it sold it for a dollar apiece. *It belongs to the world* one of them said. They tipped it over. That was a hundred years ago. And somebody else got ahold of it and changed a little piece on the end and put the box back on. There've been people who died with an empty one in their hand because they were trying to make it last until payday.
+I don't think that it's mostly about the money.
 
-There was a sickness going around and they'd come up with a shot. It was a *recipe.* It was written down. There were a hundred countries and they said *please. Just show it. Everybody here's got a kitchen.* There were some people in some nice offices and they had a meeting about it and it went on for two years.
+A candle doesn't make anyone bigger than anybody else and I believe that's what is the matter with it. If you've got the only one then you're a king because people have got to go and stand near you if they'd like to see. The second that you light somebody else's then there are two. By and by there's just a room full of people who can all find the door. You haven't lost any light. What you've lost is the dark which had been making you look so good.
 
-They were guarding a *candle.*
+You can see that happen in a kitchen where there isn't any money in it at all. He knows how to do the taxes and he won't show her because she wouldn't understand it. There's a woman who'll give you her pie recipe and she'll leave one thing out and say that it must be your oven. I'd guess that somebody once taught each of them that it was a sandwich. He's sitting on that for dear life because he thinks that if he gives it to you then he'll be out in the cold with nothing. Nobody's ever told him to go ahead and look down.
 
-And there's a boy in some country. He's looking at a page and it's by a professor. She'd be glad for him to read it. She never got a dime for it. The people over there paid for it with their taxes. And it says *$39.95.* That's a month. He shuts the lid.
+*Somebody could say "nobody's going to spend nine years in a lab if anyone can copy it the next day. She's got to eat. You take away the box and there won't be any candles."*
 
-Every bit of that's dark that somebody made. It isn't like that on its own.
+She's got to eat and I'd give her nine sandwiches and a house and a dog. You ought to pay a person for the years that she put in because that's a thing which gets used up. I'd only say that you don't have to pay her by keeping it dark. A government or a foundation or a whole lot of people with a dollar each could buy it from her once and then tip it over. And when I read what people have said about the day that they found something out it's hardly ever about who'll be kept from having it. They couldn't stand to keep it in and they ran down the street and pulled on people's sleeves. It's nearly never the one who lit it who asks for the box.
 
-I think about how much there'd be. If you took the boxes off tonight. I mean all of them. Every person who knew how to do a thing would tip it over. I believe that you could see it from the moon.
+## Tipping it over:
 
-*Nobody'd invent anything if they couldn't get paid for it!*
+- **If you know how to do something:** you think that everybody does and they don't. It might be backing up a trailer or getting a hospital to take something off of the bill.
+- **If you've had your heart broken and you lived:** somebody two feet from you is in the pitch dark. "That happened to me and here's what I did." You aren't any smarter than he is because you only got lit first.
+- **If somebody showed you something:** show two people. There isn't any way to pay back a candle.
+- **If you wrote a paper that's behind a wall:** in most cases you're allowed to send it to anybody who writes to you. They'd be so happy that you asked.
+- **If you're the one in the dark:** holler. You're not taking a thing from anybody and you're giving her the chance to see that it doesn't go out.
+- **If yours has gone out:** get next to somebody. There was a wind and it wasn't anything that you did. A wick that's still smoking is the easiest kind to light.
 
-Somebody's got to eat. I know that. If she's been in a lab for nine years then she ought to have a house and a dog. Give her a sandwich! I'd give her *nine.* You pay a person for the time that she put in. That's sandwich stuff. You can work that out.
-
-You just don't pay her by keeping it dark.
-
-And I don't think that's why they do it anyhow. I've read what the ones say who found out the big things. They couldn't *stand* it. They ran down the street with no clothes on. *I've got it! I've got it!* They were pulling on people's sleeves. It's the most natural thing in the world when you've got one lit. You look around for somebody who hasn't.
-
-It's never the one who lit it who wants the box.
-
-## It's what they're scared of:
-
-I'll tell you what I think's under there. A candle doesn't make anybody bigger than anybody else. That's what's wrong with it.
-
-If you've got the only one then you're the king. Everybody's got to come and stand by you. The *second* that you light somebody else's then there are two kings. So then it's a dozen. So then it's just a lot of people in a room who can see.
-
-You lost something. It's not light. You lost the dark that was making you look so good.
-
-It can happen in a kitchen. There's a fellow and he knows how to do the taxes and he won't show her. *You wouldn't understand it.* There's a woman and she's got a pie and she'll give you the recipe and she'll leave one thing out. *It must be your oven* she says.
-
-I'd bet that somebody taught them that it was a sandwich. He's sitting on that thing for dear life. He thinks that if he gives it to you then he'll be out in the cold with nothing. Nobody ever told him to go ahead and look down.
-
-## Tipping it:
-
-So what've you got that's lit? You've got something. You think that everybody knows it. They don't.
-
-You know how to talk to a baby. You can back up a trailer. You know what they'll take off of the bill if you ask for it. You've had your heart broken and you lived. There's somebody sitting two feet from you in the pitch dark. He's been in there for a month. You could just lean over. *That happened to me. Here's what I did.*
-
-You're not smarter than him. You just got lit first.
-
-If somebody showed you something then show two. That's all. They don't have to pay you back. You couldn't pay back a candle if you tried.
-
-If you wrote a paper and it's behind one of those walls then a lot of the time you could send it to anybody who writes to you. They'd be so happy that you asked. Libraries know some ways around it that are perfectly all right.
-
-If it's you who's in the dark then holler. *Has anybody got a light?* It's the easiest thing in the world to give somebody. You're not taking a thing off of anybody. You're giving her the chance to see that it doesn't go out.
-
-And if yours has gone out then get over here by somebody. It isn't anything that you did. There was a wind. It'll be a little black wick with some smoke going up. It's the easiest kind to light. Did you know that? You hold the one just up above it and it'll *jump.*
-
-## The one on the end:
-
-They'd had an ice storm and the power was out. There were about sixty of them who'd shown up anyhow. They'd got their coats on. You couldn't see your hand.
-
-There was somebody up in front with a match. It took him three tries.
-
-You could see his chin. That's all. There was just this one old chin hanging there in the dark.
-
-He tipped it. There was a woman's face. She tipped hers. There was a boy. *Careful* somebody was saying. *Don't drip.* It was going down the row. There'd be a black place and then there'd be somebody in it. There'd be a nose and some glasses. You'd never noticed how good-looking everybody was. It went around the corner by the coats and it started on up the other side.
-
-He was on the end in the back. He was forty-four. He hadn't sat down by anybody. He'd only come in because of the ice. He'd been walking and he'd been walking toward the bridge. He'd got his hands in his pockets.
-
-It was on its way up his row. It was four people off. It was three.
-
-He hadn't got one. There'd been a box by the door and he'd gone right by it.
-
-It was two. It was a girl about eight and she'd got mittens on. She turned around to him with it all lit up under her chin.
-
-She was waiting.
-
-*I haven't got one* said the man.
-
-She looked at his hands. She looked at her own. You could see that nobody'd told her what you do. It was an awful big flame for such a little stub of a thing.
-
-She took ahold of his wrist. She turned his hand over and she put his fingers around it on top of hers. They'd both got it. She'd left hers there so that he wouldn't drop it.
-
-*There* she said. *Now it's got two people.*
-
-He was looking down at it. He could see her and he could see the whole row. He could see all of those faces going back and back and every one of them was gold.
-
-It hadn't gotten one bit smaller.
+There was a church during an ice storm with the power off and about sixty people sitting there in their coats. I've made it up but there've been a lot of nights like that and they'd passed out little candles at the door. In the back there was a man who'd walked by the box without taking one because he was only in there on account of the ice and he'd been on his way to somewhere that he shouldn't have gone. He watched it go down one side and along the back and up his own row. The last one in the row was a girl of about eight and she turned around to him with it all lit up under her chin. He showed her his hands. Nobody'd ever told her what you do about that. So she took hold of his wrist and put his fingers around it on top of her own and left them there. "Now it's got two people" she said.
 
 ## Where the facts are from:
 
-- The three who worked out insulin sold the patent for a dollar each in 1923 and it's Banting who's supposed to have said that about the world. There've been people in the United States who died rationing it. A lot of poorer countries asked for the rules about vaccine patents to be let go of in October of 2020 and what they got in June of 2022 was a small part of it. It was Thomas Jefferson who wrote something about lighting a candle off of another one and he owned people so I'd just as soon take it from the girl. You can relight a candle through the smoke. I know those things and I didn't look them up. The ice storm's made up.
+- The three who worked out insulin sold their patent for a dollar each in 1923 and there've been people in the United States who died from rationing it. Many poorer countries asked in October of 2020 for the rules about vaccine patents to be set aside and what they got in June of 2022 was a small part of that. I'm remembering those and I didn't look them up for this page. The church in the ice storm is made up. If you're on your way to somewhere like that tonight then in the United States you can call or text 988 and their website says how they decide about sending somebody.

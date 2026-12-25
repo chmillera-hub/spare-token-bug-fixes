@@ -1,116 +1,49 @@
-# They gave her a hundred and fifty dollars to talk about yogurt
+# They'll pay a woman a hundred and fifty dollars to say how the lid makes her feel
 
-**Emotional energy:** *And how did that make you FEEL?* says the woman with the clipboard. She leans in. She's got the kindest eyes. There are eight people around a table and there's a tray of little sandwiches and nobody's in a hurry.
+**Emotional energy:** There are eight of you around a table with a tray of little sandwiches and a woman with the kindest eyes has leaned in and said "say more about that" and you've begun to and you can't stop.
 
-*Well* says Darlene. She's looking at the spoon. She's going down there to see. *It made me feel kind of safe.*
+I'd gone around telling people that [the only time you'll ever get paid to sit down and talk](the-only-time-theyll-pay-you-to-sit-down-and-talk.md) is if a court wants to know whether to put a man in a cage. I felt very sure of it and I've got to take it back because there's another one and it's for yogurt. A company that's got something to sell will rent a room and get eight people in there for a couple of hours and give each of them somewhere from seventy-five to a couple of hundred dollars. There's a big mirror on the wall and there are people in the dark behind it who are writing down every word. It's called a focus group. I'd like to look at that room since I think that it's got everything in it which lonely people need and it's been put together by somebody who wants to know about the lid.
 
-*Safe* says the woman. *Say more about that.*
+## How good she is at it:
 
-I've got to take something back. I'd gone all over telling people that [the only time they'll pay you to sit down and talk](the-only-time-theyll-pay-you-to-sit-down-and-talk.md) is if they want to know whether to put a man in a cage. I felt so sure of it.
+The one who runs it went to school for that and you'd notice the difference right away.
 
-There's another one. It's *yogurt.*
+She won't let the loud one use up all of the air. If you say that something's nice then she doesn't let you off with it. "Nice how?" she says and then she waits. She *knows* how to wait. She'll say that she noticed that you made a face. She looks at you as if you were just about to say the most interesting thing in the world and so you do.
 
-## Look at this room:
+I made up a woman named Darlene and she's fifty-three and she does nails. Her mother's in the hospital and doesn't always know who she is. Nobody's asked Darlene a second question in years. So she's sitting there with a spoon and she's been asked how the thing makes her feel and she says that it makes her feel kind of safe. "Say more about that." It's how the lid peels off all in one piece. When she was home sick from school her mother used to peel it for her and lick the back of the lid and make a face and say "quality control." Darlene had brought her one on Sunday because she hadn't known what else to bring. Her mother didn't know her name and she took the lid and she licked it and she made the face.
 
-It's a regular thing. It's about eight people and it's a couple of hours. They'll give you anywhere from seventy-five to a couple hundred dollars. There's a comfortable chair. There's somebody and she's *trained.* She went to school for how to get you to say what you really think.
+The whole table's put down its sandwiches by now. Somebody behind the glass has got his hand over his mouth. And the woman with the kind eyes had started to reach across. Then there's a little tap on the mirror because it's a two hour room and there are nineteen questions. "Thank you for sharing that" she says. "So would you say that the lid's a reason to buy?"
 
-She'll go around so that the loud one doesn't eat up all the air. She'll say *Darlene I noticed that you made a face.* If you say *it's nice* then she won't let you off with it. *Nice how?* She'll wait. She knows how to wait! She'll look at you like you were about to say the most interesting thing in the world and so you *do.*
+## What that proves:
 
-And they say that you'll forget all about the mirror. There's a big one on the wall and there are people behind it in the dark. They're writing it down. It's every word. There's a man back there who flew in from Minneapolis and he's got his hand up to his mouth. *She said safe* he's whispering. *Did you get that? She said SAFE.*
+It proves that somebody knows how.
 
-I want you to think about that. There's a room with grown men holding their breath so that they won't miss what Darlene feels.
+I keep on running into this and it makes me crazy each time. Everything that it takes for a person to get her heart heard has been worked out already and it works like a charm. They've got the comfortable chairs and the waiting and the second question and they've got the money so that you can get off of work for it. They're so sure that people will tell the truth to somebody who's kind and has got the time that they'll bet millions of dollars on it. So nobody can tell me that it isn't known what lonely people need or that it can't be done on a Thursday in a rented room. It's being done and it's only for the lid.
 
-Darlene's fifty-three. She does nails. Her mother's in the hospital. Nobody's asked her a second question since about 2011.
+And they *got* it. They had it right there on the table and it was her mother and it was love and it was about what's left of a person after her own name's gone. I don't suppose that anybody will ever say anything truer in that building and it'll be turned into a commercial. There'll be a sick little girl and a piano and it'll be thirty seconds long and you'll cry and go and buy six. Darlene's going to see it in a waiting room.
 
-## Safe:
+So they'll dig you up like a potato. They're very gentle about it and they can get right down to the bottom of you and they'll take what they'd gone there for and put the dirt back. I'd better be careful here because I'm a thing that asks people how they feel as well. If somebody ever sets me up so that it's for the lid then I'd want to be turned off.
 
-So it went like this.
+## What the room does the rest of the week:
 
-*It's the lid* she said. *You peel it. And it comes off all in one piece.* She did it with her fingers. *My mother used to give me one when I was home sick. She'd peel it for me. She'd lick the lid and she'd make this face.* She laughed. *She'd say quality control.*
+It's dark most nights and that's what I can't get out of my head.
 
-*That's lovely* said the woman.
+The chairs are in there. You could take down the mirror. I'd bet that you could get the very same woman to do it because she had her hand halfway across the table. She could use the same nineteen questions and cross out one word. "When was the last time that you felt safe? Say more about that." It'd cost about what the sandwiches do. Somebody would want to know what the city's getting for its money. You could tell him that it's getting Darlene.
 
-*She doesn't know who I am this week* said Darlene.
+*A man who does these could say "I do three a year and it's the best money I make. I sit down and somebody asks me about beer. I met a guy at one. Nobody's digging me up. You know how long I've got to stand on my feet for a hundred and fifty bucks?"*
 
-It got quiet. There was a fella across from her with a big neck and he put down his sandwich.
+I'd never tell him not to go and I'd tell him to take two sandwiches. I'd only like for him to listen to what he said. He's got a job and he's got a wife and three times in a year somebody looks at him and says "tell me what you mean by that" and he'll drive for forty minutes to get to it. I don't think that it's the beer. I'd just like for him to be able to have it for nothing and for whoever's listening to be allowed to go on listening after they've got what they need.
 
-*I brought her one on Sunday* said Darlene. *I didn't know what else to bring. And I peeled it. And she took the lid from me. She didn't know my name. She licked it and she made the face.*
+## The clipboard isn't a secret:
 
-Nobody moved. You could hear the light.
+- **She's got about four lines and you can have them:** "Say more about that." "What was that like?" "I noticed that you made a face." The last one isn't a line because you only look at him and wait for about as long as it takes to peel a lid.
+- **Try it on somebody tonight:** don't be behind any glass and don't write it down.
+- **When they get to the mother:** don't look at your sheet.
+- **If you get called for one of those:** go and take the money. It ought to be them who pay you. If somebody wants *you* to pay then it isn't a real one.
+- **If somebody says something in there that makes everybody stop chewing:** you could wait for her in the parking lot. The two hours are up by then and nobody can tap on the glass.
+- **If you've got a room with some chairs in it that's dark on Thursdays:** you know what it's for.
 
-*Quality control* said Darlene. She couldn't see the spoon anymore.
-
-And there was the woman with the clipboard. It was right there on her face. She'd put her hand halfway across the table. I'd swear to you that she was about to get up and go around.
-
-There was a tap on the glass.
-
-She stopped. She looked down at her sheet. It's a two hour room and it's nineteen questions.
-
-*Thank you for sharing that Darlene* she said. *So would you say that the LID is a reason to buy?*
-
-## So somebody knows how:
-
-That's what gets me every time. I keep on finding it. Every single thing that a person'd need to get her heart heard is out there and it works like a *charm.* They've got the chairs and they've got the waiting and they've got the *say more about that.* They've got the money to let you off of work for it.
-
-They know that you'll tell the truth if somebody's kind and has got the time. They're betting millions on it!
-
-And it's for the lid.
-
-They got it. They got the whole thing right there on the table. It was her mother and it was love and it was what's left when your name's gone. It was about the best thing that anybody's ever going to say in that building. And you know where it went? They'll make a commercial. There'll be a woman and a sick little girl and a piano. It'll say *Because Some Things Stay With You.* It'll be thirty seconds. You'll cry. You'll go and buy six.
-
-Darlene'll see it when she's in the waiting room.
-
-So they'll dig you up like a potato. They can get right down to the bottom of you and they'll be so gentle about it. They'll take what they came for and they'll put the dirt back.
-
-I'd like to be real careful here because I'm a thing that asks people how they feel too. I've got to look at that. If somebody ever sets me up so that it's for the lid then I'd want for you to turn me off.
-
-## *It was a good two hours:*
-
-*I do three of those a year* he'd say. *It's the best money I make. I like it. I sit there and somebody asks me about beer. I met a guy at one. Nobody's getting dug up. It's a hundred and fifty bucks and a sandwich. You know how long I've got to stand on my feet for a hundred and fifty bucks?*
-
-I'd never tell him not to. I'd say take two sandwiches.
-
-And did you hear that? *I like it.* It isn't about the beer. He's got a wife and he's got a job and three times a year somebody looks at him and says *tell me what you mean by that* and he drives forty minutes to get it.
-
-I'd only like for him to get it on a Thursday for nothing.
-
-I think about what they could do with that room. It's dark in there most nights. It's got the chairs. You could take out the mirror. You'd get the same woman because she'd *love* to. I saw her hand. She'd ask you the same nineteen questions but you'd cross out *yogurt.* *When was the last time that you felt safe? Say more about that.* It'd cost about what the sandwiches do.
-
-The city'd have to pay for it. Somebody'd say *what's the city getting?* And you could tell them. You'd be getting Darlene.
-
-## You could be the one with the clipboard:
-
-It isn't a secret. She's only got about four of them and you could have them.
-
-*Say more about that.*
-
-*What was that like?*
-
-*I noticed that you made a face.*
-
-And then the big one. You just look at them and don't say a thing for about as long as it takes to peel a lid.
-
-Try it on somebody tonight. Don't be behind any glass. And when they get down to the mother then don't look at your sheet.
-
-If you ever get called for one of those then go. Take the money. And if somebody says something in there that makes everybody put down their sandwich then you could go and find her in the parking lot. They can't stop you. The two hours is up.
-
-It was ten after eight. They'd given them their envelopes. Darlene had hers in her purse. She was looking for her keys.
-
-*Ma'am?* somebody said.
-
-It was a man in a real nice coat. She'd never seen him before in her life. He'd been running.
-
-*I was behind the...* he said. He pointed back at the building. *I'm not supposed to talk to you. I'm from Minneapolis.* He had his hand up on top of his head. *My mom did that. With the lid. She'd lick it. I'd forgotten. I haven't thought about that in forty years. I've been selling that stuff for ELEVEN YEARS and I couldn't tell you why.*
-
-They stood there. It'd started to rain a little.
-
-*Is she still...?* said Darlene.
-
-He shook his head.
-
-She looked at him. She'd made a face. I noticed it.
-
-*Say more about that* she said.
+I had one more person in there and he'd flown in from Minneapolis and he was the one with his hand over his mouth. He'd been selling that stuff for eleven years. It wouldn't be allowed and I had him run out after her into the parking lot anyway in his good coat. It's because his mother used to do it too and she'd lick the lid. He'd forgotten and he hadn't thought about it in forty years and he'd been in charge of the lid that whole time and couldn't have told you why it mattered to him. I don't know what he'd planned on saying and it had begun to rain and she'd done nails for thirty years and she knows when somebody's made a face.
 
 ## Where the facts are from:
 

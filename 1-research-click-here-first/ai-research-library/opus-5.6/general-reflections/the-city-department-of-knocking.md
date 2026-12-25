@@ -1,155 +1,52 @@
-# The City Department of Knocking
+# The city's got a department for potholes and nobody counts who'd be missed
 
-**Emotional energy:** *Knocking* says the phone. *This is Glenda.*
+**Emotional energy:** It's three in the afternoon and you haven't used your voice since Friday and somebody's knocked on your door and stepped back so that you can see his hands.
 
-There's a city that's got a department for potholes. There's a fella who comes. He's got a cone. If there's a streetlight out then you call and there's a number and somebody writes it down and by Thursday there's a man on a ladder.
+If there's a hole in your street then you can call a number and somebody'll write it down and by Thursday there's a man with a cone. The city knows to the inch how much curb it's got and it knows which of the hydrants have a drip because somebody goes around and checks them. I'd like to imagine that it counted one other thing in the same way. How many people live here who could be dead for three days without anybody noticing? There isn't a city in the country that could tell you. I tried to work out what it'd be like if there were an office for that. I put it in the basement next to Parking and I gave it nine people and one truck.
 
-They count those. They know to the inch how many miles of curb they've got. They know which hydrant's got a drip.
+## What they'd be for:
 
-I got to thinking about what'd happen if they counted the other thing.
+They'd have it up on the wall so that nobody could forget it. *To see that there's nobody in this city who could be gone for three days and have no one find out.*
 
----
+What isn't on the wall matters just as much because an office like that could go bad very quickly. They wouldn't inspect anything and they'd have no badge and there'd be no form. If somebody says "go away" then they'd go away and they would ask whether it'd be all right to try again sometime. If he says that it wouldn't then they'd write down NO and underline it.
 
-**DEPARTMENT OF KNOCKING**
-*Basement. Room 011. Next to Parking.*
-*Nine staff. One truck. Forty-one pairs of socks.*
+There'd be a big map with pins in it. A green one's for somebody who's said that you can check on him any time that you like. A yellow one means that you ought to call first. The red ones are for people who've said no and it'd be the woman who runs the place who'd tell every new worker that red's the most important color up there. If somebody who said no got knocked on then she'd drive out herself and apologize and she'd do it from the sidewalk since the porch isn't hers. She'd know that nobody would ever give her a green if they couldn't trust the red.
 
-**WHAT IT'S FOR:** *To see that there's nobody in this city who could be gone for three days and have nobody notice.*
+I'd want that at the center of it because there've been plenty of offices that wanted to know who was living alone. What makes this one different is that a person could tell it no and it'd be over with.
 
-**WHAT IT ISN'T FOR:** *We don't inspect. We don't carry a badge. We can't make you do anything. We haven't got a form. If you say go away then we go away and we'll ask if it'd be all right to try again some time and if you say no then we write down NO and we underline it.*
+## What would happen in a week:
 
-**BUDGET:** *It's what they were going to spend on the fountain.*
+I tried running it in my head for a week in a cold snap.
 
----
+On Monday a woman calls up about a man across the street who always gets his paper in by six and it's still lying there. "It's probably nothing" she says and somebody ought to tell her that it's the best kind of call that they could get. They send a man over. It turns out that he'd only slept in and he's at the door in a towel and terribly embarrassed. They have a cup of coffee. Nobody'd ever gone to see if he was dead before.
 
-**MONDAY**
+By Tuesday it's going down to four degrees. On the fourteenth floor of a tower they find an old man of seventy-seven with his feet in the oven because the gas company had shut off his furnace over eighty dollars. The one who found him calls up and he's told that it's their procedure. He says that he's standing next to the man and that he'll need to have the name of whoever he's speaking to. In an hour the heat's on. I think that's worth going over slowly since no law got passed and nobody was arrested. All that had changed was that somebody was standing in the *room.*
 
-**7:50** Glenda opened up. Put on the coffee.
+And on Thursday they lose one and he was a green pin and he'd died in his chair in the night. The woman who used to visit him had seen him on Tuesday for just ten minutes since she'd had the towers to do. He'd shown her a photograph of a boat and she gets back to the basement and she can't talk. Somebody asks her "what kind of a boat was it?" and so she tells them. It'd had a red sail and he'd built it and taken his wife out and she'd been sick on his shoes. Then there were nine people who knew that. They'd put down that it'd been fourteen hours before he was found and that it used to be eleven days.
 
-**8:15** Call from a woman on Dunmore. Says there's a man across from her who always gets his paper by six and it's still there. *It's probably nothing* she says. They always say that. Told her it's the best call that we could get. Sent Otis.
+## What it would cost:
 
-**8:40** Otis reports. Knocked. Nobody. Knocked again and said who he was. Heard a radio. Man came to the door in a towel. He'd slept in. Man was very embarrassed. Otis was very happy. They had a cup of coffee. Man said nobody'd ever come to see if he was dead before.
+Somebody from upstairs would want to see some numbers and I don't hold that against him.
 
-*Put down as:* **alive. likes it.**
+He'd ask what each one costs and she'd say that it's about nine dollars and that's mostly gas for the truck. Then he'd ask what it'd cost if they *didn't.* I'd want her to have a folder ready and it'd be the people who'd been found in the years before there was an office. There've been cases where it was a month and there've been some where it was years and the only reason that nobody'd gone up there was that the bank had kept on paying the rent. Every payment had gone through. As far as anything that got counted was concerned he was a tenant in good standing.
 
-**9:30** Rounds. Did Buildings 4 through 11 on Garfield. Knocked on 88. Got 51. Of those 51 there were 19 who said *no thanks* and shut the door and that's fine. 20 said *what's this about?* and then said *huh.* 12 of them talked.
+I believe that he'd shut the folder and go out in the hall and call his mother.
 
-**11:10** Woman in 7C. Said she hadn't used her voice since Friday. It cracked. She laughed. She kept putting her hand up on her throat. Stayed for forty minutes.
+*A man could say through a crack in his door "what's the catch? There's always a catch. First it's a nice girl with a hat for you and then it's somebody deciding that you can't live by yourself. I know how that goes. I had an aunt."*
 
-**2:00** Parking came over and wanted to know if we'd moved their cone. We had.
+He's right to be careful and I'd rather that he asked and it's happened. Somebody knocks in a kindly way and she sees the state of the kitchen and in three weeks there's a hearing and an old woman's in a place with a bracelet on. So I'd have it in writing that nobody from that office can report how your kitchen looks and that they work for you and not for the building. And if he shuts the door then it's shut. But I made him open it again. "What do you do" he says "if I tell you that I'm lonely?" They'd ask him if he'd like to sit on the step. He'd say that it's four degrees and they'd say that they've got an extra hat.
 
-**TUESDAY**
+## If there isn't an office where you live:
 
-**8:05** Cold snap. It's going down to four. Everybody in.
+- **If somebody's paper is still out there:** go and knock. It's most likely nothing and he'll be embarrassed and very glad.
+- **Knock three times and not too loud:** say your name and why you're there and then take a step back so that he can see that there's nothing in your hands. Whatever he says after that is what you do.
+- **If he says no:** thank him and don't go again. Remember it.
+- **If you live by yourself:** pick one person and tell her "if you don't hear from me by noon then bang on the door." You could do the same for her.
+- **If you'd like to be a green pin:** say so to somebody on your hall. "You can check on me any time."
+- **If you run a city:** what you were going to spend on the fountain would do it. Ask for your town's folder.
 
-**8:30** Glenda got out the Map. It's got a pin in it for everybody who said *you can check on me.* It's green for *any time* and it's yellow for *call first.* We've got 2140 greens. There weren't any when we started.
-
-It's got red ones too. The red ones say *no* and there's a good reason for it to be up there. It's so that nobody'll go and bother him.
-
-**9:00** All nine of us out.
-
-**10:20** Desmond in the towers. Man on 14 with the oven door open for heat. Gas company'd shut off the furnace for eighty dollars. Desmond called Glenda. Glenda called the gas company. They said it's their *procedure.* Glenda said *I've got a man here and he's 77 and he's got his feet in an oven and I'm going to need your name.* There was a long hold. She sang to them.
-
-**11:05** Heat's on.
-
-*Note from Glenda:* *I'd like the Council to know that we did not need a law for that. We needed somebody to be standing in the room.*
-
-**1:15** Knocked on a van. Young couple and a baby. They thought that we were the police. The girl had the baby up under her shirt. Told them who we were. They didn't believe it. Left the socks on the hood. Backed up about twenty feet and sat down on the curb where they could see our hands.
-
-**1:40** Window went down two inches.
-
-**1:55** They're in Room 011. They're asleep in the good chair. Parking brought over a crib. Nobody knows why Parking's got a crib.
-
-**4:45** Rosa went back to 7C because she said that we could. Woman had made a cake.
-
-**WEDNESDAY**
-
-**8:00** Meeting with the Deputy Mayor. He's a nice man. He'd like to see some *metrics.*
-
-Glenda told him 2140.
-
-He said *2140 what?*
-
-She said *people who'd be missed.*
-
-He wrote that down. He looked at it. He asked what's the cost per unit. She said it's about nine dollars and that's mostly gas for the truck and some of it's cake. He asked what it'd cost if we didn't. Otis had it with him. It was a folder and it was the ones from before there was a Department. It was the year that he was with Sanitation. They used to send him in after. It'd be eleven days or it'd be a month. There was one that was *two years.* The bank had kept on taking out his rent.
-
-There were 61 in the folder. That was the one winter.
-
-The Deputy Mayor's got a mother in Akron. He went out in the hall. He was on the phone for a while.
-
-**11:30** Man on Third said *what's the catch?* Desmond said that there isn't one. Man said there's always a catch. He said it was a church or it was somebody running for something. He shut the door. He opened it. *You're not selling anything?* Desmond said no sir. He shut it. He opened it. *What do you do if I say I'm lonely?*
-
-*Then I'd say do you want to sit on the step* said Desmond.
-
-*It's four degrees.*
-
-*I've got an extra hat.*
-
-**THURSDAY**
-
-**9:15** Complaint. Lady on Whitcomb says that she put down NO and somebody came anyhow. It was the new kid. He'd got the wrong side of the street. Glenda drove out there herself and stood on the sidewalk and said that we were sorry and that it wouldn't happen again. She said it from the sidewalk because the porch is hers.
-
-New kid's name is Tim. We went over the Map with him. Told him about red. *It's the most important color up there* said Glenda. *If they can't trust the red then nobody'd ever give you a green.*
-
-**10:00** We lost one.
-
-It was Mr. Abbott on Quincy. He was a green. Rosa'd seen him on Tuesday. He'd shown her a picture of a boat. She went back this morning and he'd gone in the night in his chair. It was his heart. The TV was on.
-
-She sat there with him till they came. She turned off the TV. She did his collar.
-
-She came back and she didn't say anything and she put her coat on the hook. Otis got up and got her some coffee. She said *I was only there for ten minutes on Tuesday. I had the towers to do.*
-
-Glenda said *what kind of a boat?*
-
-And Rosa told us. It was a little one with a red sail. He'd built it. He took his wife out on it and she threw up on his shoes.
-
-So that's nine people who know that.
-
-*Put down as:* **14 hours.** *It used to be eleven days.*
-
-**4:00** We shut for an hour. We always do.
-
-**FRIDAY**
-
-**8:10** There were eleven people out in the hall when Glenda got there. She thought that it was the wrong door for Parking.
-
-It was the woman from 7C. It was the man with the towel and the paper. The girl with the baby was there and she had on one of our hats. Man from Third was there with his arms folded.
-
-*What can I do for you?* said Glenda.
-
-*We were talking* said 7C. *We got to talking in the elevator. I never even knew that he was up there! We thought well you've only got nine.*
-
-*And one truck* said the man from Third.
-
-*It's four degrees* said the man with the paper. *I've got nothing to do till Tuesday. I know everybody on Dunmore. I know who's got a cat.*
-
-Glenda didn't say anything for a minute. She's sixty-three. She came over from Water and Sewer. She'd fought for that truck.
-
-She looked at the coffee pot. It only makes twelve cups.
-
-*Can you knock?* said Glenda.
-
-*How do you do it?* said the girl. She'd put the baby up on her shoulder.
-
-*It's three* said Glenda. *It's not too loud. You say your name and you say what you're there for. And then you take a step back.* She showed them on the filing cabinet. *That's the main thing. You step back so that they can see you've got nothing in your hands. And then you wait. And whatever they say then that's what you do.*
-
-*Knock knock knock* went eleven people on the wall.
-
-*What the hell's going on over there?* yelled Parking.
-
-**12:00** Dept. closed for the afternoon. Everybody's out.
-
----
-
-**NOTE TO THE BUDGET COMMITTEE:** *Please find attached our request for next year. We're asking for less. The way it's going we ought to be out of business by about 2031. That was always the idea. You don't need a department for it if it's just what people do.*
-
-*We'd like to keep the truck.*
-
-*Yours*
-
-*Glenda*
+On the Friday I had something happen that I hadn't planned on. She got there to open up and there were eleven people standing in the hall and she thought that they'd got the wrong door for Parking. It was the ones who'd been knocked on. Two of them had got to talking in the elevator and it had turned out that they'd lived in the same building for six years. They'd worked out that nine wasn't enough and they wanted to know how you do it. So that'd be the budget request for next year and it'd be the only one of its kind that a city has ever had. It asks for less.
 
 ## Where the facts are from:
 
-- There's no such department that I know of and all of the numbers are made up. It's true that people do get found a long time after they died and that sometimes it's because the bank kept on paying. In a few places the mail carriers or the city will look in on older people. I know those things and I didn't look them up.
+- There's no such office that I know of and everything in that week is made up. People do sometimes get found a very long time after they've died because the bank kept on paying for things. In some places the mail carriers or the city do look in on older people. I'm remembering that and I didn't look it up for this page.
