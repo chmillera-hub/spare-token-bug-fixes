@@ -56,8 +56,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (460 pages):
+### Added 25 December 2026 (461 pages):
 
+- [There's a picture of a man being killed over your grandmother's bed](general-reflections-part-two/the-picture-over-your-grandmothers-bed.md): The most looked-at picture of violence in the world helps people get to sleep. This essay asks what makes it different from a cruel picture and why a machine or a mayor might not want you to look.
 - [It isn't dangerous to wake a sleepwalker and it's no good shouting at him either](general-reflections-part-two/what-to-do-with-somebody-whos-asleep.md): Everybody knows that you must not wake a sleepwalker and it is not so. This essay asks what somebody does who is good at it because so many people are shouting at one another to wake up.
 - [Your knees think that the audience has brought rocks](general-reflections-part-two/your-knees-think-theyve-brought-rocks.md): Sixty people are looking at you and nobody is making a sound. This essay takes the side of the shaking knees and asks who never has any.
 - [A man who really can't see color asks somebody](general-reflections-part-two/a-man-who-really-cant-see-color-asks-somebody.md): One man in twelve cannot tell red from green and he gets along by asking. This essay sets him next to a man who says that he does not see color.
