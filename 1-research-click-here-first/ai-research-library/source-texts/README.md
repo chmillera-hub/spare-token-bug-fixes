@@ -12,6 +12,8 @@ This folder holds full plain-text copies of public domain books that the library
 
 ## Documents about freedom and who gets to govern:
 
+[Freedom and governance in full text](freedom-and-governance/README.md) adds sixteen files, including Lincoln at Independence Hall, Washington’s complete Farewell Address, Sarah Winnemucca’s letter on food and land, and two challenges to the trial of Susan B. Anthony. The guide pairs the texts around three questions about a home, a voice and a vote.
+
 The [index of freedom and governance texts](freedom-and-governance-index.md) starts from the [Declaration of Independence](declaration-of-independence.md) and lists the short ones. These fourteen go along with them. Each one was copied whole from Project Gutenberg unless it says that it's a part of something.
 
 - [magna-carta.md](magna-carta.md) holds Magna Carta (1215) where a king had to put in writing that he couldn't lock up a free man or take his things without a judgment under the law. Most of it was for barons and people kept widening it for eight hundred years.
