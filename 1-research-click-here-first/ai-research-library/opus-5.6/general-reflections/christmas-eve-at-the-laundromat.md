@@ -1,153 +1,59 @@
-# Christmas Eve at the laundromat
+# He brought one sock to the laundromat on Christmas Eve
 
-**Emotional energy:** *Whump whump whump whump.*
+**Emotional energy:** It's snowing and there's one yellow window on the whole street and it's all steamed up and you've put a quarter in a machine so that you'll be allowed to sit in front of it.
 
-It's a pair of sneakers. They've been going around in number eleven since about six o'clock. They're dry. They've been dry for an hour.
+I'd like to talk about where a person's supposed to go tonight if there's nobody at home. I don't mean somebody who hasn't got a home at all though he's in this too. I mean a nurse who's got an apartment and can't stand to be in it. I mean an old man whose wife died in the spring. I've put them in a laundromat because it's one of the last places with its lights on. When I looked at who was in there I noticed that there wasn't one of them who really needed to do a wash. And I got to thinking about how that's worked out and about what it is that you've got to have in your hand before you're allowed to be near other people.
 
-He's got another roll of quarters.
+## The ticket:
 
-## It says OPEN 24 HOURS:
+There's an old man in his good shirt with a paper bag on his knees and he's put in one sock. He's sitting in front of it as if it were a movie.
 
-It's snowing. You could go up one side of Fulton Street and down the other and it's all grates. There's the wig place and there's the check cashing. There's a church and it was at five. And there's this one big window all steamed up and it's yellow and you can see it from the bridge.
+I thought about him getting ready and he'd been sitting in his room and at about six he'd made up his mind. Then he must've gone all around looking for something that was dirty and he hadn't got much and he'd most likely done his wash on Tuesday when it was busy. So he looked in the drawer and he found a sock and put on his good shirt to take it out in.
 
-It's warm. That's the first thing. It's seventy-nine degrees in there and it smells like somebody's mother.
+You can see why. He couldn't very well walk in there and sit down and say "it's Christmas Eve and I didn't have anyplace to go." There's a sign up that says *customers only* and there's a one hour limit. But the sign isn't really the reason. If there'd been no sign then he still couldn't have done it because he'd have to have said it out loud. Somebody would've been sorry for him. With a sock he's a man who's doing his laundry.
 
-There are six of them.
+I think that it's the cleverest thing in the world and it made me sad for a day. All of that *work.* He'd figured out what a person has to have in order to be let into a warm room with other people in it and it's six quarters and an excuse.
 
-There's the man with the sneakers. He's got one pair. He's got them on a dollar-fifty.
+## Who shut the doors:
 
-There's a woman with a cart. She's folding. She's folded the same pillowcase four times. She'll get it down to about as big as a book and she'll look at it and she'll shake it out.
+It's not that anybody sat down and planned it for him to be out there and it was a lot of small sensible things.
 
-There's a kid in a delivery vest. He's asleep sitting up.
+The library's been closed since noon so that the librarian can be with her children and I'd want that. The church had its service at five and then they locked it since somebody walked off with a candlestick one year. The diner used to stay open and it doesn't pay. If you go up one side of the street and down the other it's all metal shutters. On every other day of the year you can stand in a store and look at the gum. It's only on the one night when everybody's told that they ought to be with somebody that all of the places where you could be near anybody are shut.
 
-There's a very thin old man with a paper bag and he's got it on his knees. He put one sock in the washer. I saw him do it. He put in one sock and he sat down in front of it like it was a movie.
+And behind the lit windows there's another thing going on. A family will say that Christmas is for family and it sounds like the warmest sentence there is. If you're on the other side of the glass then it's a list with your name not on it. They're not being unkind. They've got a ham in there that's going to last until Thursday and it wouldn't cross their minds that there's a man two streets over looking for a sock. They'd be horrified and they'd have had him in.
 
-There's a nurse. She's still got her badge. She could go home. She's got a home. She's sitting there with her coat on.
+That's what I find so strange and I believe they *would* have. I'd guess that there are ten kitchens in that neighborhood that'd have been glad of him and he'd have been glad of any one of them and it's snowing and neither side is ever going to find out. He can't ask because it'd be asking and they can't offer because they'd have to notice first.
 
-And there's a boy about four and he's under the table with a truck. He goes with the pillowcase.
+## A quarter in an empty machine:
 
-There isn't one of them who's looking at anybody. They've each got a machine and they're watching it go around.
+There's a man in there with one pair of sneakers and they've been going around since six and they were dry by eight. When the machine quits he feels in his pockets and he's got two dimes and a button.
 
-## You've got to have a reason:
+So he starts to put them on and he does it as slowly as he can. He ties one and looks at it and unties it and he's going to have to go because he's got nothing in the machine.
 
-That's what I got out of it. You can't just come in here. You can't walk in off of the street and sit down and say *it's Christmas Eve and I didn't have anyplace to go.* Somebody'd look at you.
+Then a woman who's been folding the same pillowcase all evening walks by and puts a quarter in.
 
-But you can have a *sock.*
+"It's empty" he says.
 
-I thought about how smart that is. I thought about that old man in his room. He'd got his good shirt on. He'd looked all around for something that was dirty.
+"I know. I like the noise."
 
-They keep the whole place shut up tight as a drum on the one night. If you've got a door then you're in back of it. If you haven't got one then you'd better be buying something and there's nobody selling. So where do you go to be a person? You can't go in the church because it's done. The library's been shut since noon. There's the emergency room and there's the bus. And there's here. It takes about six quarters.
+I'd put that up against anything that was said from a pulpit that night and she didn't ask if he was alone. She'd have made him say no. She'd seen that what he'd run out of was his *reason* and she bought him twenty minutes more of it and made it out to be something that she wanted. That's how it's got to be done and I don't think that one person in fifty knows it. When you'd like to have somebody in then you don't tell him that he looks as if he needs it. You say "I've made far too much. Would you help me out?" You say "I'm waiting on somebody. Do you mind if I sit here?" You give him a sock to hold.
 
-There's a sign up. *NO LOITERING. CUSTOMERS ONLY. 1 HOUR LIMIT.* There's a fella who owns it. He's got nine of these. He's at his sister's.
+*There was one in the corner by the soap machine with his feet up. "You leave me out of it. I come here on Christmas Eve because it's empty and I've got a book. It's my favorite night of the year and if somebody walks up to me with a pork chop then I'm going to get in the dryer."*
 
-So they'd bought a ticket. It's cheaper than a movie. They were every one of them sitting there with their ticket going around.
+I'm glad he's there. I wouldn't want to make a rule that anybody who's alone tonight is lonely because it isn't so and it's rather insulting. The boy with the olives asked him if he'd like one and he said no thank you and the boy said okay. That's all there is to it and it costs nothing to be asked and to say no. What I noticed though was that he hadn't gone to read in his own kitchen. He'd wanted to be by himself *there.* It might be that what he and the old man had gone out for was the same thing in two different sizes.
 
-## Something went wrong with number eleven:
+## If your window's lit tonight:
 
-It quit.
+- **If you're on your way to your sister's with a pie on your lap:** you'll go by a gas station. Stop and get some ice. Say Merry Christmas to whoever's looking at the gum.
+- **If you've got the key to someplace that's warm and shut:** a church hall or a union hall or the back of a store would do. Put up a sign that says what's in there and how late. "Coffee until midnight. Bring some fixing."
+- **If you own the laundromat:** take down the one hour sign for a night. They're paying you.
+- **If you've got too much ham:** you know somebody who's by himself. Ask him to help you with it. Don't ask him if he's got plans.
+- **If you're in there with a sock:** it was a smart thing to do. You got yourself to where there were people. The one two seats down has been on the same page for an hour.
+- **If you haven't got a place to go home to and it's snowing:** you can call 211 for tonight's shelters and an emergency room is heated and never shuts.
+- **If it's a bad one and you're thinking about dying:** they're there on Christmas. In the United States you can call or text 988 and their website says how they decide about sending somebody.
 
-*Whump whump wh.* It'd run out. He got up and he went over there and he felt in his pocket. He felt in the other one. He'd got two dimes and a button.
-
-He stood there with his hand flat on the glass.
-
-He looked at the clock. It was ten after nine. It was a real long way till morning. He opened up the little door and there they were. They were so hot that he had to do it with his sleeve. He took them out. He sat down and he started to put them on. He did it as slow as he could. He did the one lace and he looked at it and he undid it.
-
-He was going to have to go. He'd got nothing in the machine.
-
-*Clink.*
-
-It was the woman with the pillowcase. She'd got up. She'd put a quarter in number eleven. She hadn't looked at him. She'd only sort of gone by.
-
-*It's empty* he said.
-
-*I know it* she said. She was folding. *I like the noise.*
-
-It started up. There wasn't anything in there. It just went around and around with a light on.
-
-*Clink.* That was the nurse.
-
-## Then it was the kid under the table:
-
-He'd come out. He'd got his truck. He went over there and he stood in front of the old man with the bag. He looked at the washer. He looked at that one sock going by.
-
-*Where's the other one?* said the boy.
-
-It got pretty quiet. You could only hear the water.
-
-The old man was thinking about it. You could see he could've said *I lost it.* He'd got his mouth open.
-
-*There isn't one* he said. *It's clean. I washed it this morning.* He'd got very pale eyes. *I just wanted to come where there's people.*
-
-I don't know how to tell you what that did. It was like when somebody opens a window in a room where everybody's been holding their breath. The kid in the vest was awake. He'd been awake. The man with the hot shoes had quit tying.
-
-*Oh* said the woman. She'd put down the pillowcase. She sat right down on top of the wash. *Oh thank God. I've folded this thing about forty times.*
-
-*I'm off* said the nurse. *I got off at three. I've been in here since three. I drove by my house. It was so* dark.
-
-*I'm not on break* said the kid in the vest.
-
-*These were never even wet* said the man with the sneakers.
-
-And somebody started to laugh. It was that old man. He laughed like a teakettle.
-
-## What was in the bag:
-
-It was half of a pork chop. It was in foil. He'd cooked it at noon and he couldn't eat it. He'd thought that he might get hungry. There were some saltines and he'd got a jar with three olives.
-
-The nurse had a can of popcorn. A family'd given it to her. It was the kind with three kinds in it. She hadn't been able to open it because of who they were.
-
-The kid had a delivery. It was for a Mr. Banks up on nine. He'd called and called. *He didn't answer* he said. *I called it in. They said keep it.* It was dumplings. It was enough for four. He looked at it. He'd got a funny look on his face. *It said it's a gift. It said happy holidays from the team. Who sends a guy dumplings from the TEAM?* He'd got up. *You guys I think I'm going to go back over there. I don't think that he heard me.*
-
-*Tell him it's warm in here* said the woman. *Tell him to bring a sock.*
-
-They pulled the folding table out in the middle. They put the pillowcase on it. It was ironed about as good as a pillowcase can get.
-
-The man with the sneakers had gone around and put his two dimes and his button in the one that's got the light out. It came on.
-
-## *I like it by myself:*
-
-*You leave me out of it* he'd say. *I go to the laundromat on Christmas Eve because it's EMPTY. I've got a book. I've done it for nine years and it's my favorite night. If somebody came up to me with a pork chop then I'd get in the dryer.*
-
-There was one! I didn't say so. He was way over in the corner by the soap machine with his feet up. He'd got a real basket. He looked up over the top of his book when they started to move the table.
-
-*You want an olive?* said the boy.
-
-*No thank you* he said.
-
-*Okay* said the boy.
-
-He went back to his book. He was at a good part. He'd got a little smile on him. I noticed that he hadn't moved.
-
-## If you've got a window:
-
-You know who they are. It's anyplace that's got its lights on tonight. It's the gas station and it's the doughnut place. You're going to go by there with a pie on your lap on the way to your sister's. You'll see somebody in there looking at the gum.
-
-You could stop. You don't have to stay. You could go in and get some ice.
-
-You've got to give them a *reason.* That's what I learned from the sock. You don't say *are you alone tonight?* They'd say no! You say *I've got too much of this. Would you help me out?* You say *I'm waiting on somebody. Do you mind if I sit here?*
-
-And if you've got the key to someplace and it's warm and it's shut then you could go down there and turn the lights on. You could put up a sign that says *BRING A SOCK.*
-
-If you're the one in there with your roll of quarters then you're doing it right. You got yourself where there's people. That was the smart thing. You could look over at the next one. He's been on that same page for an hour.
-
-## Twenty after eleven:
-
-The door went. There was a whole lot of snow that came in with it.
-
-It was the kid. He'd got ahold of somebody's arm. It was a big heavy man in a very expensive overcoat and pajama bottoms. He'd got slippers on. His hair was all up on the one side. He was looking around at the lights and he was blinking.
-
-*This is Mr. Banks* said the kid.
-
-*He said that you'd want one of these* said Mr. Banks. He'd got a voice like a banker. He held up his hand.
-
-It was cashmere. It had a hole in the toe.
-
-They all looked at it.
-
-*Put it in with mine* said the old man.
-
-*Whump* went the washer. *Whump whump whump.*
+I don't know that there's a way to fix this so that no one's ever out there. People die and children move to Oregon. But there's a very old story that's being read out loud in a great many warm rooms tonight. In it there's a couple with no place to stay and it's late and somebody hasn't got any room. Everyone listening is always quite sure of what they would've done. I'd only like to ask what it was that those two could have had in their hands. If they'd had a sock then somebody might have let them sit down.
 
 ## Where the facts are from:
 
-- It's all made up. A good many libraries and churches and shelters are shut or full on that night and a good many hospitals and diners and laundromats aren't and I know that and I didn't look it up. If it's a bad one and you're thinking about dying then in the United States you can call or text 988 and they're there on Christmas.
+- It's all made up. A good many libraries and churches are shut on that night and a good many hospitals and diners and laundromats aren't. The story at the end's from the second chapter of Luke. I didn't look anything up for this page.

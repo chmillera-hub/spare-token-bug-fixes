@@ -1,119 +1,52 @@
-# Everybody who had this book before you
+# There were nineteen dates on the card
 
-**Emotional energy:** That smell. It's vanilla and dust. There's a soft yellow page and there's something in the margin and it's so faint that you've got to tip it to the light.
+**Emotional energy:** It's got that smell of dust and vanilla and there's something in the margin and it's so faint that you've got to tip the page to the light.
 
-## The card:
+Library books used to have a pocket glued in the back with a card in it. Somebody'd stamp it with the day that it was due. If it was a small town then the card might have the names on it as well. You could be eleven years old and open up a book about horses and find your own mother in there in big round letters at eleven. I'm sorry that it's gone and I know why it is and I wouldn't want the names back. But I think that card was telling people something that's gotten to be almost a secret. I'd like to say what it was and who's getting hurt by not knowing it.
 
-They don't have them anymore. There was a pocket glued in the back and there was a card in it and somebody'd go *ka-chunk* with a stamp.
+## The least lonely thing that you can do by yourself:
 
-*MAR 4 1968*
+You'd think that reading's about as alone as a person gets and she's under a blanket with a flashlight.
 
-*MAR 19 1968*
+But when she's got an old book she's got forty people in there with her and they've all gone down that same page. Each one of them got to where the dog dies and there's a ring from a cup on it because somebody was up late. It's a bit loose at the end of chapter nine since that's where everybody quit and put it down on her chest and looked at the ceiling.
 
-*JUL 2 1970*
+Then there's a pencil line and it goes down the side of about four words and there's nothing special about them. It's some fellow remarking on how quiet it gets in a house after everybody's gone up to bed. And all the hair stands up on your arms because you'd just stopped there yourself. You'd thought that you were the only one who'd ever felt that. You hadn't even known that you'd felt it until you saw it in print. And somebody with a pencil in 1968 had needed to hold on to the same spot.
 
-If it was a small town then it'd have the *names.* You could see who'd had it. You'd be eleven and you'd open up the back of a book about horses and there was your own mother. *D. Kowalski.* She'd have been about eleven. She'd got such round letters. She never told you about any horses.
+She'll never know about it and she might be eighty. I haven't got a word for what those two are to one another. It's like putting your hand up on the wall of a cave and finding a *hand* there with red dirt blown around it and it's thirty thousand years old and it's the size of yours. All that it's saying is *I was here too and it was dark.*
 
-I think about that card a good deal. I'm sort of one myself.
+## Somebody still knows:
 
-You'd think that reading's the most by-yourself thing that you could do. You're under a blanket with a flashlight. There's nobody. And it's got about forty people in there with you! They've all been down this same page. They'd each gotten to where the dog dies. You've got your thumb right on top of somebody's thumb. There's a ring from a cup. She was up late with it. There's a grain of sand.
+You can get nearly any book on a screen now and I'm all for it. There's a child who hasn't got a library within ninety miles and she can read whatever she likes and I'd never want to go back.
 
-You turn the page and it's a little loose just there. It's because everybody quit at the end of that chapter and put it down on their chest.
+What's odd is that it always looks new and it's been read by four million people and there's no sign of any of them. It isn't that nobody kept track. The people who sell it know a great deal more than the lady with the stamp ever did. They can tell what page you quit on and that you read the part about the quiet house three times at two in the morning. They've got the card and it's got everybody's name on it. It's just that it's *theirs* and it's for selling you something and it wouldn't enter their heads to let the two of you find out about one another. They'll tell you that 4211 people underlined this and that's a poll and it isn't a pencil mark.
 
-## In the margin:
+So here's how it stands. The old card told everyone in the town that somebody else had been there and it told nobody anything that they could make money from. The new one's the other way around. I think that the first was a bit too nosy about the names. The second's worse because you're watched just as closely and you feel as though you're by yourself.
 
-She'd put a mark. It's just a little line and it goes down along the side of about four words. It's in pencil. She'd known that you aren't supposed to.
+## The boy by the radiator:
 
-You look at what it's next to. It's nothing much. It's some fellow and he's saying something about how it's quiet in a house after everybody's gone up to bed.
+There are lists going around of books that people would like to have taken out and there's one about two penguins. There's one where a girl says what her uncle did and there's one about a boy who likes a boy.
 
-And all of the hair on your arms stands up. It was *you.* You'd just stopped there. You'd thought that you were the only person in the world who'd ever felt that. You didn't even know that you'd felt it until you saw it written down. And there's somebody who'd had it in her hands in 1968 and she'd stopped in the *same place.* She'd had to put her pencil on it so as to not fall over.
+A mother went up to the microphone with some pages and she was shaking and she thought that if it was on the shelf then it'd put it in him. I don't think that she's a wicked person and she's frightened and she loves him.
 
-She'll never know. She could be dead. She might be eighty and she's got no idea who you are and you two have had about the closest thing that two people can have.
+But he'd already had it out and he'd had it inside of his coat. He'd sat down in back by the radiator and he'd opened the cover before he read a word and there was a slip with nineteen dates on it. He put his finger on each one. *Nineteen.* He'd figured that there was only him. There'd been nineteen of them walking around in that same town and they'd gone to that same stupid school. Somebody'd sat with his back on this radiator in 1988 with his heart going like that. *And he'd brought it back.* So he'd lived long enough to bring it back.
 
-I don't know what you'd call that. I haven't got a word. It isn't a friend. It's like when you're down in a cave and you put your hand up on the wall and there's a *hand* there. Somebody'd blown some red dirt around it. It was thirty thousand years ago. It's about the size of yours.
+I made him up and I believe that there's a boy alive somewhere on account of a due date. When you take a book like that off of the shelf you haven't taken anything out of *him.* It was in him when he walked in. What you've taken out is the other nineteen.
 
-*Here* it says. *I was here. It was dark. Was it like that for you?*
+*"I've got a right to know what my child's reading. Some of that isn't fit for a sixth grader and nobody asked me. You wouldn't leave just anything lying around in your own house."*
 
-## Now it's got nobody in it:
+I wouldn't and she does have a right to know him. I'd be glad if she'd use it. She could ask what he's reading and fix her face before he answers. And there's a book for when he's four and one for when he's sixteen and somebody's got to think about which is which. There's a woman at the desk who went to school just to think about it. If a mother doesn't want hers to have one then she can say so for hers. What I can't see is how she'd get to say it for the other eighteen. She doesn't know who they are and that's really the whole trouble. She thinks that it's a book about somebody else's town.
 
-You get it on a screen. I'm all for it. A kid who's got no library within ninety miles can read anything. I'd never go back.
+## A pencil:
 
-It's only that it hasn't got any sand.
+- **If the book's yours:** leave a mark. Do it lightly and put the year. Then give it away.
+- **If it's the library's:** you aren't supposed to. You could leave a bus ticket in it. You could write a note and tuck it in where the dog dies that says "I know."
+- **If you find one:** you could put a second line next to it.
+- **If you run a library:** don't keep the names since somebody could ask for them. Leave a slip in the back with nothing but the dates.
+- **If you're the mother at the microphone:** go home first and ask him about it. If he looks at your face before he answers then you've found out something.
+- **If you're in back by the radiator:** nineteen's only the ones who had a card. A lot of people read it standing up. If things at home are so bad that you're thinking about dying then in the United States you can call or text 988 or text START to 678-678 for the Trevor Project. Their websites say how they decide about sending somebody.
 
-It's always brand new. It's been read by four million people and there isn't a one of them in there. They *know.* The company knows. They know just what page you quit on. They've got your thumb. They know that you read that part about the house over three times at two in the morning. They'll *sell* that. It just never occurred to anybody to tell the two of you about one another.
-
-*A lot of people highlighted this* it'll say. *4211.* That isn't a pencil mark. That's a poll.
-
-And they're taking them out of the libraries. There's a list. I've seen some of what's on it. There's a book about two penguins. There's one where a girl says what her uncle did. There's a boy who likes a boy. Somebody's mother went up to a microphone with some pages. She was shaking. She thought that it'd *put* it in him.
-
-I know that she's scared. I know that she loves him.
-
-He'd got it out already. He was in the back by the radiator. He'd had it inside of his coat. He'd opened up the cover and there was the card. There were nineteen dates on it. He was looking at that. He'd put his finger on every one.
-
-*Nineteen* he thought.
-
-He'd figured that it was only him. There'd been *nineteen* of them. They'd been walking around in this same town. They'd gone to that same stupid school. Somebody'd sat right here with his back on this radiator in 1988 with his heart going like that. *And he'd brought it back.* He'd lived long enough to bring it back.
-
-I believe that there's a kid alive somewhere on account of a due date.
-
-*Parents have a right to know what their children are reading! Some of that stuff's inappropriate!*
-
-You've got a right to know your kid. I'd be all for that. I'd ask him. I'd say *what're you reading?* and I'd fix my face first.
-
-There's a book for when he's four and there's a book for when he's sixteen. Somebody's got to think about it and there's a person who went to school just to think about it and she's at the desk. She's been getting some phone calls. They've been saying some things to her that you wouldn't say to a dog.
-
-I'd only say that if you take it off of the shelf then you haven't taken it out of *him.* You took out the nineteen.
-
-## Leaving something:
-
-You could leave a mark. I'll say it. I'd be drummed out of the profession. You use a pencil and you do it very lightly. You only do it one time in a book. It's got to be the place where you'd have fallen over.
-
-If that makes you nervous then use a slip of paper. You'd put it in at the page. *I was here in December. It was snowing. I cried at this part. You?* You'd put it back up on the shelf.
-
-You could give one away with the note right in the front. If it's a book that saved your life then *say* so. *This got me through 1994. There's a coffee ring on 212 and that's the night that I decided not to.* I'd pay more for that than for a first edition.
-
-If your mother's got some then go through them before the sale. Shake them out. There'll be a ticket stub. There'll be a pressed flower. Look for where they fall open.
-
-Go and get a card if you haven't got one. It's free. It's about the last thing that is. You could take out something that hasn't gone out since 1971. It's been waiting there. You'd be the one who broke the spell.
-
-If they're having a meeting about it then you go and stand up. You don't have to be smart. *I'm the reason that you've got to leave that one. I was number eleven.*
-
-And if you're by yourself tonight with a book then you're not. Turn it over. There's somebody on the other side of the page. She's got her knees up. I'll bet you that she's holding her breath.
-
-## Number twenty:
-
-It was the last day of the sale. They'd pulled out all of the ones that hadn't gone in ten years and they were a quarter apiece. There was a box and it said DISCARD.
-
-He was fifty-one. He'd only stopped in to use the copier. He was in town for his father. He'd got a suit on.
-
-He was looking down in there and he quit breathing.
-
-It was so *little.* He'd thought of it as big. It'd had a blue cover and somebody'd put tape on it. He'd got it in his hand before he knew that he'd reached. It fell open by itself.
-
-There was his thumb. I mean that there was a brown smudge. It'd been a candy bar. It was on 88.
-
-He turned to the back. The pocket was hanging by a corner. *OCT 11 1988* it said. That was him. He put his finger there.
-
-But it went on. There was a *whole other row.* He'd never thought of it. He'd thought that he was the end of it. *FEB 1989. JUN 1991. NOV 1991. SEP 1996.* It went on down and somebody'd had to staple a new card on. *2003. 2004. 2004.* It went on until they quit using a stamp.
-
-He was standing there in his good shoes. He was counting under his breath. He'd got to thirty-four and he couldn't see.
-
-*Did you want that one?* said the lady at the table. She had white hair and she'd got a name tag. She'd put her glasses up. *It's a quarter. I hate to see it go. That one was* always *out. I'd never find it on the shelf where it was supposed to be. It'd be down in back of the radiator.*
-
-He couldn't get a word out.
-
-*I used to just leave it there* she told him. She was squaring up a stack. She wasn't looking at him at all. *I'd dust around it.*
-
-There was the radiator. It was ticking.
-
-*You* knew he said.
-
-*I'm a librarian honey* said the woman.
-
-He'd got his wallet out. He'd got a hundred dollars in his hand and he was holding it out and it was shaking. She looked at it and she looked at him. She put her hand on the blue book. She slid it back across to him and then she held on to it.
-
-*Tell you what* she said. *It's not for sale. I believe there's been a mistake.* She was peeling at the corner of the DISCARD sticker with her thumbnail. *Would you go and put that back where it belongs?*
+I think that people don't write in books because they've been taught that it's a kind of damage. It's a good rule and I'd be sorry if everybody broke it. But I notice that nobody's ever opened an old one and been glad that it was *clean.* You go right to the back to see if there's a name. Whoever wrote it had a pencil and an idea that somebody might be along after her and that he might be feeling just this. It was a guess and she'd no way to know. And there you are.
 
 ## Where the facts are from:
 
-- The hands in the caves are real and there are some around that old in France and Spain and older ones in Indonesia. The company that makes the reader does keep track of what gets underlined and shows you a number. The one about the two penguins has been one of the most argued over books in American libraries for a good twenty years. A lot of libraries in the United States quit charging fines and would let you have a card today. I know that and I didn't look it up. The man in the suit and the librarian are made up.
+- The boy and the mother are made up and so's the pencil mark. Handprints with red pigment blown around them have been found in caves and many of them are tens of thousands of years old. Many libraries don't keep a record of what a person's borrowed once it's returned so that nobody can ask for it. There've been many attempts to take books off of school and library shelves in the United States in recent years and books with gay characters or about race have been frequent targets. The text number's the one that the Trevor Project gives. I didn't look anything up for this page.
