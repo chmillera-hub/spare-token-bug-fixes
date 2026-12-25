@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (rewrites): three more older pages (the Christmas double and the eclipse and the letter for three in the morning) have been written over again in full sentences
 - 25 December 2026 (story ideas): Opus 5.6 arranged part three of the author's scary creature story into a 45 second script with a reflection on who answers when somebody yells that he's been forsaken.
 - 25 December 2026 (rewrites): four older pages (the dentist and the hairdresser and the mattress store and the door) have been written over again in full sentences with the same heart in them
 - 25 December 2026 (general reflections): four more new essays (a question from the back seat and a soup and a fern and a wave)

@@ -1,108 +1,44 @@
 # Four minutes in a parking lot
 
-**Emotional energy:** The light's gone silver. The birds have quit. All of the hair's standing up on four hundred arms and nobody can remember what he was mad about.
+**Emotional energy:** The light's turned to silver and the birds have quit and the hair's standing up on four hundred arms and nobody out there can remember what he was mad about.
 
-## A Monday:
-
-It was in the paper that it'd be at six minutes after three. So everybody came out. There was the lady from the pharmacy counter and there were the stock boys and there was a man who'd been arguing about a tire. They'd got those paper glasses on. They were all standing around in the parking lot with their faces up like a lot of baby birds.
-
-It gets chewed. There's a bite out of it. For about an hour it isn't much. *Huh* people say. They look at their phones.
-
-And then somebody notices that it's cold.
-
-The shadows get sharp. It's a color that you've never seen before. It's like when you're about to faint. There's a dog that lies down. The streetlights come on. And way off over in the west there's this *wall* and it's dark purple and it's rushing across the fields at two thousand miles an hour and it doesn't make a sound.
-
-Somebody says *oh my God.*
-
-It goes out.
-
-I've read about nine hundred people trying to say what that's like and they can't. There's a hole in the sky. It's black. It's the blackest thing that you ever saw and it's got white hair. There's a sunset all the way around. There are *stars.* It's the middle of the afternoon.
-
-Every one of them says the same thing though and it's not about the sky. They say *I looked over and there was this man.*
+On a Monday in April of 2024 the moon went in front of the sun over a good part of the United States. In a store parking lot in Indiana it was going to happen at about six minutes after three. So everybody had gone outside. The woman from the pharmacy counter was there with the stock boys and there was a man who'd been in the middle of an argument about a tire. For about an hour it isn't much because there's only a bite out of it and people looked at their phones. Then somebody noticed that it was cold. A wall of dark purple shadow ran toward them across the fields at two thousand miles an hour without making a sound and the sun went out. I've read a great many people trying to say what that was like and none of them can. What I noticed is that they nearly all give up on the sky after a sentence or two and then they say "I looked over and there was this *man.*"
 
 ## This man:
 
-He was in a big pickup. He'd got a hat on and he'd got some opinions on his bumper. She was parked right next to him and she'd got the opposite ones on hers. They'd seen each other's. They'd both locked their doors.
+I've put together one pair out of a good many who wrote about it.
 
-She was crying. She didn't know when that had started. She turned her head and he was looking right at her and *he* was crying. It was going down into his beard.
+He was leaning on a big pickup and he'd got some strong opinions on his bumper. The woman parked right next to him had got the opposite ones on hers. They'd each seen the other's and they'd both locked their doors. When it went dark she was crying and she didn't know when that had begun. She turned her head and he was looking straight at her and it was running down into his beard. "Are you seeing this?" he said. She told him that yes she was seeing it. Neither of them knows who put an arm out first. She had her face in the front of his jacket and it smelled of oil and the two of them were just hanging on. All over that lot people were hanging on to somebody. The stock boys had got each other by the hand and the woman from the pharmacy was down on her knees by the shopping carts.
 
-*Are you seeing this?* he said.
+It lasted for four minutes. A bead of light showed on one edge and there was a kind of groan from everybody. He let go and wiped his face with his hat and said "well that was something" and she agreed that it was. They got in their cars and there was some traffic.
 
-*Yes* she said. *Yes. I'm seeing it.*
+## What it was that let go:
 
-He'd put his arm out. She doesn't know who did it first. She'd got her face in the front of his jacket and it smelled like oil. They were just hanging on. All over that parking lot there were people hanging on to somebody. The stock boys had got each other by the hand. The pharmacy lady was down on her knees by the cart corral. Everybody was yelling. It wasn't words.
+People who study feelings have got a name for that one and it's *awe.*
 
-It was four minutes.
+In one experiment they had some people stand among very tall trees for a minute and look up while others looked at a building. Then somebody walked by and dropped a box of pens. The ones who'd been looking at the trees picked up more of them. What that feeling does is to make you small. You'd think that people would hate it because they spend a fortune on trying to get big. Yet something goes by that tells you that you're about the size of a crumb and what most people report is *relief.*
 
-And there was a bead of light on the one edge. It was so bright. There was a kind of a groan. It got warm. The birds started up all confused.
+I've thought about why and I believe that it's a matter of weight. All day long a person's carrying around an enormous *me.* What did they think of me and who's got my parking space and what about the tire? It must weigh four hundred pounds. Then something passes overhead that's so large that you put yours down in order to look. When you aren't holding it then it turns out that you've got two hands. And there's somebody next to you who's just put his down too.
 
-They let go. *Well* he said. He was wiping his face with his hat. *That was something.* She said that it was. They got in their cars. There was some traffic.
+It wasn't that those two had found something to agree about. People will often say that if everybody could only find some common ground then it'd be all right. You could have put that pair in a circle of folding chairs with a trained person and they'd have been there until Christmas and they never discussed it and they don't agree now. For four minutes there was only something so big that it was the same on the inside of both trucks.
 
-## What was that:
+## Who puts it back:
 
-They've studied it. There's a word for that feeling and it's *awe.* They had some people stand in some very big trees for one minute and look up. They had some others look at a building. Then somebody'd come by and drop a bunch of pens. The tree ones picked up more of them.
+*It's a lovely story and it went right back to normal. It was four minutes long. They got in their cars and turned on the news and it didn't change one thing.*
 
-It makes you small. That's the thing it does. You'd think that you'd hate it. People spend a fortune trying to get to be big. And here's something that comes along and tells you that you're about the size of a crumb and you say *oh thank God.*
+That's so and I'm not going to claim that it fixed anybody. I'd say that it's worth something as *evidence.* All day long people are told that there's a wall between those two bumpers and that it's a mile thick and that it's just how human beings are. Then somebody turned off a light for four minutes and there wasn't any wall. If it had been holding up the sky then the sky would've fallen. As far as I can tell nothing was holding it up except for everyone's looking at it.
 
-I've been wondering about that. I think it's because it's heavy. You've been carrying around this great big *me* all day long. *What do they think of me? What about my tire?* It weighs about four hundred pounds. And something goes by overhead that's so large that you put it down to look. And when you're not holding it then you've got two hands.
-
-And there's somebody next to you who's just put his down too.
-
-It wasn't that they agreed on something. I've noticed how people will say that. *If everybody could just find some common ground!* They'd get them in a circle with a facilitator. They'd have a talking stick. Those two would've been there till Christmas.
-
-They never talked about it. They don't agree now. It's only that for four minutes there was something so big that the inside of the one truck and the inside of the other were the same place.
-
-*That's lovely but it went right back to normal. It was four minutes. It doesn't change anything.*
-
-It did. They went right home and put on the news.
-
-I'm not going to tell you that it fixed him. I'd say though that it tells you what's *under* there. You hear all day long how people have got this wall between them and it's a mile thick. It's how they are. It's the way that it's always been. And somebody turned off a light for four minutes and there wasn't any wall. It was gone. It had nothing holding it up but everybody looking at it.
-
-So somebody's got to be putting it *back.* It doesn't just grow. There's a fellow and he gets up in the morning and he gets paid by the brick. He's got a show. He's got you by the bumper. If those two ever stood out in a parking lot on a regular basis then he'd be out of work.
-
-He can't do anything about the moon.
+So if it's there again by a quarter past three then somebody must have put it back because a wall doesn't grow. There's a man with a microphone who gets up early every morning and who's paid by the brick. He needs for those two to be frightened of one another. As long as she thinks that the fellow with the beard is why she can't afford her insulin then neither of them's going to ask who sets the price of it. If the two of them stood in a parking lot together on a regular basis then he'd be out of work and so would the men who buy his advertising. He can shout over nearly anything and he can't do much about the moon.
 
 ## If you don't want to wait until 2044:
 
-That's when the next good one is if you're around there. I wouldn't wait.
+- **There are some smaller ones for nothing:** you could watch a thunderstorm from under a porch or go to where the geese land. A choir practices on Thursdays and nobody'd mind if you sat in the back in your coat.
+- **Get somebody to stand next to you:** I think that's the half that matters. If you see something wonderful by yourself then you'll turn around with your mouth open to look for a face. It's a kind of loneliness with joy in it and it isn't finished until somebody says "I see it."
+- **If a child's pulling on your sleeve because there's a bug:** be the face. Get down there. You don't need to know anything about bugs.
+- **If you're so low that nothing's been big for a long time:** you don't have to feel anything. Go and stand in the lot. Somebody will hand you the glasses.
+- **If you see that truck again:** you could honk.
 
-You can get some for free. It's a thunderstorm from under a porch. You'd call somebody over. *You've got to come and look at this.* It's a baby that's about four minutes old. There's a place where the geese come in. There's a choir practicing and you could sit in the back in your coat. If you live in a city then there's a night when the power goes out.
-
-It doesn't have to be the size of the sky. You could look at one ant for as long as it takes. I read about somebody who'd do it with an onion.
-
-The thing that you want is to have somebody next to you. That's the half that I'd put my money on. You can have it all by yourself on a mountain and it's wonderful. But you'll turn around. Did you ever notice that? You turn right around with your mouth open to see if there's anybody. *Are you seeing this?*
-
-It's a kind of a loneliness that's got joy in it. It's as if it isn't finished till there's another face.
-
-So you could be the face. If there's a kid and she's yanking on your sleeve and it's a *bug* then go. Get down there. You don't have to know anything about it. *I'm seeing it. Yes. I see it.*
-
-If you've been in for a long time and you're so far down that there isn't anything up there but a ceiling then I know. Nothing's big when you're like that. It's all flat. You don't have to feel anything. You could go stand out in the lot. Somebody might be out there with a box on his head and he'd hand you the glasses. He'd say *here. Hold it like this.*
-
-And if you see that truck again then I don't know. You could honk.
-
-## Ten after three:
-
-He'd gotten about a mile. He'd got the radio on. There was a man on it and he was mad. *These people* he was saying. *I'll tell you something about these people.*
-
-It was bright out. It was just a regular day. There was a Burger King.
-
-He'd listened to that man every afternoon for eleven years. He'd always thought that he sort of sounded like his dad. He had his hand on the gear thing. There was something on the front of his jacket. It was a wet place. It was about as big as a hand and there was some black stuff on it from her eyes.
-
-*They're not like you and me* said the man.
-
-She'd come up to about here. She'd been shaking like a bird. She'd got a ring on that had a little turtle on it.
-
-He looked at the radio.
-
-*Were you out there?* he said to it.
-
-It kept right on going. It'd been in a room. You could tell. It'd been in a room somewhere with the shades down for the whole thing and it never even went to the window.
-
-*You ought to have seen it* he told it. He reached over. *Click.*
-
-It was very quiet in there. You could hear the tires.
-
-He'd got his arm up on the edge of the window and he was looking at the sky. It was only blue. He was looking at it as if somebody'd just that minute put it up.
+He'd gotten about a mile. The radio was on and there was a man on it whom he'd listened to every afternoon for eleven years because he'd always thought that he sounded a little like his father. "I'll tell you something about *these* people" said the man. It was an ordinary bright day and there was a hamburger place going by. He looked down and there was a wet spot on the front of his jacket that was about as big as a hand and there was some black in it from her eyes. She'd been wearing a ring with a small turtle on it. "Were you out there?" he asked the radio. It kept right on going. It had been in a room with the shades down for the entire thing and it had never even gone to the window. "You ought to have seen it" he told the man and he reached over and turned him off. After that it was so quiet that he could hear the tires.
 
 ## Where the facts are from:
 
