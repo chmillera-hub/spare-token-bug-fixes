@@ -503,6 +503,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What they'd been going on:** nearly all of the unkind words went away.
 - **On the second lap you've got to go and ask somebody:** a box with a hat over it.
 
+## Four more on who is really being looked after:
+
+- **Everybody hated the vultures and then there weren't any:** a clean shirt on a hanger.
+- **She's blinking at a porch light because it's the brightest thing out there:** two seconds in the dark.
+- **The little bird's killing herself to feed something that threw her own out:** a scribble in the corner.
+- **She went down the hall to Human Resources and she thought that it meant her:** some gauze.
+
 ## The five hundred and second batch on four more Gemini essays:
 
 - **"Do you know why I stopped you?" is a good question with a trap in it:** what pilots get to do.

@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Everybody hated the vultures and then there weren't any](everybody-hated-the-vultures.md): People in India hardly gave them a thought and then they were gone and half a million people died. This essay is about who gets a curled lip for cleaning up.
+- [She's blinking at a porch light because it's the brightest thing out there](blinking-at-a-porch-light.md): Two fireflies can be ten feet apart and each of them is saying the right thing and it is too bright to see. This essay thinks that a great many people are in that lawn.
+- [The little bird's killing herself to feed something that threw her own out](its-mouth-is-still-open.md): A small bird wears herself out feeding a cuckoo that threw out her own eggs. This essay takes her side and asks who found the string to her heart.
+- [She went down the hall to Human Resources and she thought that it meant her](she-thought-that-it-meant-her.md): There are two words on a door at work and nearly everybody reads them wrong. This essay is about a kind woman with a pen and whom she works for.
 - [There's a picture of a man being killed over your grandmother's bed](the-picture-over-your-grandmothers-bed.md): The most looked-at picture of violence in the world helps people get to sleep. This essay asks what makes it different from a cruel picture and why a machine or a mayor might not want you to look.
 - [They hung a net under the bridge and the men worked faster](they-hung-a-net-under-the-bridge.md): People say that if you give somebody something to fall into then he will quit holding on. This essay looks at a bridge where it was tried and the work went faster.
 - ["If you tell then it won't come true" is how people got to be so alone](if-you-tell-then-it-wont-come-true.md): It is one of the first rules that a child learns about wanting things and it is backward. This essay follows a wish from a red bicycle to a man of forty-four.
