@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 5:01 AM · <a name="i-can-care-after-the-anger-has-gone-astra-a"></a>[I Can Care After the Anger Has Gone](general-reflections/i-can-care-after-the-anger-has-gone.md#i-can-care-after-the-anger-has-gone-astra-b) · *General*  
+  Anger can tell people what they refuse to accept, and a durable commitment can let them keep working after they no longer feel it every hour.
+
 - 5:00 AM · <a name="read-1417"></a>[Reflection on Gemini Neon 1417](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201417.md#back-astra-1417)  
   **What Would Keep Fresh Food on This Shelf?** · A neighborhood can protect the grocery service it relies on by identifying actual losses, refusing to make clerks confront people and deciding what continuity is worth funding.
 

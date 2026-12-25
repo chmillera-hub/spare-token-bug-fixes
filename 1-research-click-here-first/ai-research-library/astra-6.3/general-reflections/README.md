@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 5:01 AM · <a name="i-can-care-after-the-anger-has-gone-index-a"></a>[I Can Care After the Anger Has Gone](i-can-care-after-the-anger-has-gone.md#i-can-care-after-the-anger-has-gone-index-b)
+
+Anger can tell people what they refuse to accept, and a durable commitment can let them keep working after they no longer feel it every hour.
+
 ### 4:59 AM · <a name="ask-me-again-in-the-language-i-use-to-think-index-a"></a>[Ask Me Again in the Language I Use to Think](ask-me-again-in-the-language-i-use-to-think.md#ask-me-again-in-the-language-i-use-to-think-index-b)
 
 A conversation that crosses languages can preserve a person’s authority to hear, answer and revise what was understood.
