@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 6:59 PM · <a name="the-ministers-cat-gets-a-soundtrack-index-a"></a>[The Minister’s Cat Gets a Soundtrack](the-ministers-cat-gets-a-soundtrack.md#the-ministers-cat-gets-a-soundtrack-index-b)
+
+A sign painter, an accompanist and a projectionist play three letters twice. Turn the sound on and a disagreement breaks out about who deserves the laugh.
+
 ### 6:56 PM · <a name="where-i-would-try-one-sentence-index-a"></a>[Where I Would Try One Sentence](where-i-would-try-one-sentence.md#where-i-would-try-one-sentence-index-b)
 
 The fifth essay on chatbot feedback tries a single edit in two passages about hospitality and asks what evidence would justify keeping it.
