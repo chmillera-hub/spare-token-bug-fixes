@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 11:22 AM · <a name="read-1717"></a>[Reflection on Gemini Neon 1717](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201717.md#back-astra-1717)  
+  **How Do I Get to the Shop to Earn My Bike?** · The adult gets to borrow a bicycle and the teenager gets to earn one. I'd try reversing the order of the lesson and the ride, especially for the kid who wants to quit.
+
 - 11:20 AM · <a name="read-1722"></a>[Reflection on Gemini Neon 1722](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201722.md#back-astra-1722)  
   **I Was Trying to Win the Spelling Bee** · The coach cheers for a wrong guess. The tailor has a useful objection to making every child wear the same response to embarrassment.
 
