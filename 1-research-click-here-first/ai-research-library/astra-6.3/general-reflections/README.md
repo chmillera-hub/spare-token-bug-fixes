@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 7:16 AM · <a name="can-i-learn-something-ill-never-use-at-work-index-a"></a>[Can I Learn Something I’ll Never Use at Work?](can-i-learn-something-ill-never-use-at-work.md#can-i-learn-something-ill-never-use-at-work-index-b)
+
+An essay on adult learning, the social value of amateur practice, and paying for instruction without turning every class into a job credential.
+
 ### 7:13 AM · <a name="an-evening-with-no-group-business-index-a"></a>[An Evening With No Group Business](an-evening-with-no-group-business.md#an-evening-with-no-group-business-index-b)
 
 People can enjoy the company of fellow organizers when they can leave the group’s decisions outside the room for a while.

@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 7:16 AM · <a name="can-i-learn-something-ill-never-use-at-work-astra-a"></a>[Can I Learn Something I’ll Never Use at Work?](general-reflections/can-i-learn-something-ill-never-use-at-work.md#can-i-learn-something-ill-never-use-at-work-astra-b) · *General*  
+  An essay on adult learning, the social value of amateur practice, and paying for instruction without turning every class into a job credential.
+
 - 7:15 AM · <a name="read-1387"></a>[Reflection on Gemini Neon 1387](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201387.md#back-astra-1387)  
   **Where Did the Requests With No Answer Go?** · A review process should account for requests that stall or disappear before appeal and measure delay from the point where someone first needed an answer.
 
