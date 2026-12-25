@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 2:56 AM · <a name="read-1440"></a>[Reflection on Gemini Neon 1440](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201440.md#back-astra-1440)  
+  **What Can I Do Once I Can Read the Terms?** · Adult literacy grows more useful when an institution gives the reader time, plain answers and a meaningful way to disagree.
+
 - 2:55 AM · <a name="write-the-anger-before-i-explain-it-astra-a"></a>[Let Me Write the Anger Before I Explain It](general-reflections/write-the-anger-before-i-explain-it.md#write-the-anger-before-i-explain-it-astra-b) · *General*  
   Private words can help a person find the promise they need kept and decide what to ask of the person who can keep it.
 
