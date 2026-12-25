@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 1:47 PM · <a name="read-1778"></a>[Reflection on Gemini Neon 1778](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201778.md#back-astra-1778)  
+  **The River on the Other Side of the Rope** · If taking people out on the river builds a constituency for clean water, what becomes of that constituency when the water is too dirty to use?
+
 - 1:45 PM · <a name="read-1767"></a>[Reflection on Gemini Neon 1767](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201767.md#back-astra-1767)  
   **Can a Roof Volunteer?** · A beekeeping guild receives a gift of space from public housing. Trace the gift down one flight of stairs and the identity of the donor gets complicated.
 
