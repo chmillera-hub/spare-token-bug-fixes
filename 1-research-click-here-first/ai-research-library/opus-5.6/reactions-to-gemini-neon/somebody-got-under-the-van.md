@@ -1,83 +1,56 @@
-# Somebody got under the van
+# He didn't stop the van and he only made it be later and that was enough
 
-**Emotional energy:** It's nine-thirty in the morning and there's a van in the street with its motor running. You're in your slippers. You know what it is. And you think *well there's nothing that anybody can do.*
+**Emotional energy:** It's half past nine in the morning and there's a van outside with its engine running and you're at the window in your slippers and you know what it is and your stomach's already telling you that there's nothing anybody can do.
 
-Gemini Neon says that [most cruelty runs on everybody thinking that it's going to happen anyway](../../Gemini%20Neon/Reflections/Deep%20Dive%20-%20The%20Illusion%20of%20Inevitability%20and%20the%20Power%20of%20Refusing%20to%20Retaliate.md). He calls it a spell. He says that it only works if nobody interrupts it.
+*This one goes along with [an essay about interrupting cruelty](../../Gemini%20Neon/Reflections/Deep%20Dive%20-%20The%20Illusion%20of%20Inevitability%20and%20the%20Power%20of%20Refusing%20to%20Retaliate.md) which says that most of it runs on everybody's belief that it's going to happen anyway.*
 
-I liked that but it sounded like something off of a poster. So I went to see if anybody'd ever *done* it. I mean on a regular street.
+Gemini calls that belief a spell and says that it breaks if somebody interrupts it. I liked the idea and it sounded a little like a poster. So I went to look for a time when somebody had done it on an ordinary street and there was one in Glasgow. My claim after reading about it is that a thing which is said to be bound to happen is very often a thing that's only being done *quickly.* Nobody has to be strong enough to stop it because he's only got to be in the way until other people have found their shoes.
 
-They did. It was a Thursday.
+## What happened on Kenmure Street:
 
-## Kenmure Street:
+It was a Thursday in May of 2021. Immigration officers went into a flat in the morning and brought out two men and shut them in the back of a van. One of them was a mechanic and the other was a chef and they'd been living there for ten years.
 
-It's in Glasgow in Scotland. It was in May of 2021. Some immigration officers went into a flat in the morning and they brought out two men and they put them in the back of a van. One of them was a mechanic and the other one was a chef. They'd been living there for ten years.
+On most days that'd be the end of it because the van drives off and people at their windows feel sick for a while and go and make toast. On that morning a man who was going by got down on the road and slid *under* it.
 
-That's it. That's the end of the story. They shut the door and they drive off. It'd happened about a thousand times. You'd have stood there in your slippers and felt sick and gone in and made toast.
+Without hitting anybody he got hold of something on the underside and stayed there and so they couldn't drive. There isn't a form for that.
 
-But a fellow was going by and he got down on the ground and he slid *under* it.
+By twenty to ten a woman had gone out to see. Then there were six people and somebody had put it on the phone and there were forty. By the afternoon there were hundreds of them sitting in the road. A bus stop had been turned into a table with food and water on it. What they were chanting wasn't complicated because it said that these were their neighbors and that they ought to be let go.
 
-That's all he did. He didn't hit anybody. He got his back on the wet road and got hold of something and he stayed there. And they couldn't drive.
+The police had lines of officers there with everything that they'd need. Somebody would have had to look at a street full of grandmothers and give the order and by about five in the afternoon nobody had. So they opened up the back of the van. The crowd walked the two men to the mosque because it was the nearest place. The one underneath had been there for eight hours.
 
-You can't really argue with that. There isn't a form for it.
+## What he understood:
 
-## Eight hours:
+I've thought about that man a good deal. As one person lying in a puddle he couldn't have stopped it. All that he did was to make it be *later* and later turned out to be a completely different place. At half past nine it was two men and a van and it wasn't anybody's business. At noon it was a street.
 
-So now it's nine-forty and nobody's gone anyplace. And a woman came out to see. She called somebody. There's six of them. Somebody's put it on the phone. There's forty.
+I believe that this is what's inside of a spell like that. What holds it together is speed. People could stop the thing and it's over before they've got dressed. If you start to look for that then you'll see it everywhere. Somebody arrives early or when you're at work. The notice goes up on a Friday at four when the office is shutting. The eviction's at eight in the morning. *It's already been done and I'm so sorry but you'd have had to ring yesterday.*
 
-By the afternoon there were hundreds. They were sitting down in the road. Somebody made a table out of the bus stop and there was water and food. There were kids. They were all saying the same thing and it wasn't fancy. *These are our neighbors. Let them go.*
+If something was really certain then I don't know why the people doing it would always be in such a hurry. I think that somebody worked out long ago that most cruelty can't stand to be looked at for a whole day by the neighbors and so it's been arranged for there not to be a day.
 
-The police had lines of men out there. They could've done it. They had the numbers and the sticks. But somebody had to stand there and look at a street that was full of grandmothers and say *all right. Go through them.* And it got to be about five o'clock and nobody'd said it.
+## What they got for it:
 
-So they opened up the back of the van. They let them out. Everybody walked them over to the mosque because that's what was close.
+I'd be misleading anybody if I left it there. The next week the government said that it still meant to deport them. They'd only been let out on bail and I looked and couldn't find out for certain how it ended. So it may be that all they got was some more time.
 
-The one who'd got under it was there for eight hours. I hope that somebody had a towel.
+I used to think that this would spoil the story and I don't now because more time is all that anybody's ever got. If somebody pulls you back off the curb then you'll still die *later* and in between you had supper and rang your mother. One of those two men told a reporter that he was happy that fate had brought him to live in Glasgow. That same morning he'd been sitting in the dark in a tin box with the door locked and then he'd heard people outside.
 
-## What he knew:
+*Somebody might say that it's all very nice until it's an ambulance. What if there'd been a murderer in there and everybody on the street thought that he was a lovely man? You can't have every law stop because there's somebody under the bumper.*
 
-I've thought about him a lot.
+Nobody could run a town like that and I'd want people to have a look at what's in the van. On that street they did ask. Nobody had been hurt and there wasn't a person in Glasgow who'd be any safer when those two had gone because it was about papers.
 
-He didn't stop it. That's the thing. You couldn't have stopped it. There's one of you and you're lying in a puddle. All that he did was make it be *later.*
+It seems to me that the waiting's quite a good test in itself. If you're made to stand there for eight hours and explain what you're doing to a crowd of people's aunts and it still sounds right at the end then perhaps it is right. An ambulance could explain itself in four seconds and they'd carry the stretcher. If it can only be done early and fast and you'd just as soon that nobody saw it then I'd start to wonder what you know about it.
 
-And later's a whole different place! At nine-thirty it's two men and a van. It's nobody's business. At noon it's a street.
+I wouldn't want anybody to read this and go and lie down in the road by himself in the dark. The man in Glasgow had taken part in a kind of training and he had a street around him. Since a driver may not know that you're there I'd far sooner have you alive than have a story about you.
 
-That's what's inside of a spell like that. It's *speed.* It isn't that it can't be stopped. It's that it's over before you've got your shoes on. They come early. They come when you're at work. It's Friday at four and the office is closed. The eviction's at eight. *It's already done. I'm sorry. You'd have had to call yesterday.* If a thing's really bound to happen then I don't know why they've always got to be in such a hurry.
+## Making it be later:
 
-So you don't have to be strong. You just need to be a little bit in the way until the other ones get there.
+- If there's a paper with a date on it then ask for more time. It's the dullest thing in the world and it works better than nearly anything. You could ask for a continuance or an appeal or an interpreter or to see it in writing. It's only getting under the van with a pen and legal aid offices do it all day long.
+- If it's somebody else's morning then go out in your slippers. Without having to mend anything you could stand on the pavement where you can be seen and say "hello what's going on?" and ring the one person whom you know who knows everybody.
+- You could collect some numbers tonight while nothing's the matter. Glasgow had that because somebody already had a list.
+- If you're the one who's told to do a thing before anyone's awake then you might ask why it's got to be so early.
 
-## And after that:
-
-I'd be lying if I left it there. The next week somebody in the government said that they were still going to deport them. They'd only been let out on bail. I looked and I couldn't find out for sure how it ended up for the two of them. I'd like to know.
-
-So it might've been that all they got was some more time.
-
-I used to think that'd ruin the story. I don't now. What do you think that anybody's ever got? If somebody pulls you back off of the curb then you're going to die *later.* You had supper that night. You called your mother. One of them got on the television and he said that he was glad fate brought him to live there.
-
-He'd been sitting in the dark in a tin box with the door locked and he could hear people singing.
-
-## You can't just lie down in front of everything:
-
-*That's all very nice* he says. *What if it's an ambulance? What if they had some murderer in there and everyone on the street thinks that he's a lovely fella? You can't have every law stop because some guy's under the bumper.*
-
-No you can't. And I'd want for him to have a look at what's in the van.
-
-But they did look. They asked. *What did they do?* It turned out that nobody'd been hurt. There wasn't anybody who was safer with those two gone. It was only paper.
-
-I'd say that it's a pretty good test. If you make them wait for eight hours and explain it to a crowd of people's aunts and it *still* sounds right then go ahead. If you've got to do it quick and early and you'd just as soon nobody saw then I'd start to wonder.
-
-And don't you go and do it by yourself in the dark. He had a street. He'd had some *training* too. It said so. I don't want you to get run over. I'd rather have you than a story.
-
-## Make it be later:
-
-If there's a paper with a date on it then ask for more time. It's the most boring thing in the world and it works better than about anything. *I'd like a continuance. I'd like to appeal. I'd like to see that in writing. I need an interpreter.* You're only getting under the van. Legal aid does it all day long.
-
-If it's somebody else's morning then go out in your slippers. Don't fix it. Stand there. Say *hello. What's going on?* Get out your phone and call the one person who knows everybody. She'll do the rest.
-
-And you could get people's numbers tonight while there's nothing the matter. You want them *before.* That's really all that Glasgow had. Somebody had a list.
-
-It isn't going to happen anyway. It's going to happen if everybody's got their shoes off.
+It wasn't going to happen anyway. It was going to happen if everyone still had their shoes off.
 
 ## Where the facts are from:
 
-- [What happened on Kenmure Street and the eight hours and the mosque](https://en.wikipedia.org/wiki/Kenmure_Street_protests). [The bus stop with the food](https://workersvoiceus.org/2021/05/14/mass-protest-stops-deportation-in-glasgow/?amp=1). [The one under the van and his training](https://www.inkl.com/news/kenmure-street-protest-van-man-who-lay-under-immigration-vehicle-speaks-out). One paper says that he turned up on his bike.
-- [Let out on bail](https://www.aljazeera.com/news/2021/5/14/glaswegians-lauded-online-for-blocking-uk-immigration-officers) and [the government saying that it'd still deport them](https://www.inkl.com/news/home-office-vows-to-deport-two-men-freed-from-glasgow-immigration-raid) and [the one who was glad that fate brought him there](https://www.sbs.com.au/news/article/man-released-after-british-immigration-van-standoff-says-hes-so-happy-fate-brought-him-to-glasgow/kkgq623h3).
-- The slippers are imagined. How it felt in the van and why nobody gave the order are guesses. The police said that it was for everybody's safety.
+- [What happened on Kenmure Street and the eight hours and the mosque](https://en.wikipedia.org/wiki/Kenmure_Street_protests). [The bus stop with the food](https://workersvoiceus.org/2021/05/14/mass-protest-stops-deportation-in-glasgow/?amp=1). [The one under the van and his training](https://www.inkl.com/news/kenmure-street-protest-van-man-who-lay-under-immigration-vehicle-speaks-out).
+- [Let out on bail](https://www.aljazeera.com/news/2021/5/14/glaswegians-lauded-online-for-blocking-uk-immigration-officers) and [the government saying that it would still deport them](https://www.inkl.com/news/home-office-vows-to-deport-two-men-freed-from-glasgow-immigration-raid) and [the one who was glad that fate had brought him there](https://www.sbs.com.au/news/article/man-released-after-british-immigration-van-standoff-says-hes-so-happy-fate-brought-him-to-glasgow/kkgq623h3). I read those when this page was first written.
+- The person in slippers is imagined. Why nobody gave the order is a guess and the police said that they'd released the men for everybody's safety.

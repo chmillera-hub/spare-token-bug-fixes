@@ -1,93 +1,55 @@
-# The fella with the hammer got home early
+# There's a pause at the top of the swing and the man with the hammer is listening
 
-**Emotional energy:** It's the middle of the day. The dog's barking and then it isn't. She's got her hands in the dough. She hears the gate. *It can't be him* she thinks. *It's not even lunch.*
+**Emotional energy:** Your arm's all the way back and everything's gone quiet and for about the length of a breath you're waiting for somebody to say *hey* and nobody ever does.
 
-He's standing in the door. He's got his hammer. He's just kind of holding it.
+*This one goes along with [the scene in which somebody turns up and catches the nail](../../Gemini%20Neon/Reflections/The%20Unscheduled%20Intervention.md).*
 
-Gemini Neon wrote up [the scene](../../Gemini%20Neon/Reflections/The%20Unscheduled%20Intervention.md). They've got Jesus down on the wood and there's a man with a nail and he brings it down. And there's this great big fella with red fur who shows up out of nowhere and he catches it in his *fingers.* And he sits down in the dirt and he grins at everybody. The spear busts on his face. And Jesus gets up and dusts himself off and he starts telling them about seeds. And the soldiers sit down to listen.
+In that scene the crucifixion's underway and a great big red fella appears out of nowhere and catches the nail between two fingers. A spear breaks on his face. Then he sits down in the dirt and grins at everybody and before long the soldiers have sat down too and are listening to a story about seeds. I've written about the red fella and about Jesus and I kept on looking at the one with the hammer who's only in it for a second. My claim is that a man who's doing something terrible for a living is very often waiting for somebody to stop him. When nobody does he takes the quiet as permission and that's how most of it gets done.
 
-It's about the best thing. And I kept on looking at the one with the hammer. He's only in it for a second.
+## How he got the job:
 
-## He's got a trade:
+I gave him a trade because I didn't want him to be a monster. Say that he's a carpenter who's paid by the day and that he'd been hired for the posts. Then one morning somebody was ill and an officer said "you do it" and it paid a bit better.
 
-I made him up a house. I figured that he had one.
+There's a way to manage it. You don't look at the hand because you look at the head of the nail and you wait for the word and it's one and two and three. *It's only wood under there* is what you've got to think. His wife asked him once why he'd got so quiet and he said that it was his back.
 
-He's a carpenter. I don't think that he's a soldier. They'd just get somebody. There's a fella who's good with wood and he's got a hammer and they pay by the day. He'd have done the *posts.* And then one time somebody was sick and they said *you do it.* So he did. And it paid a little better.
+There've been a great many people like that and I don't suppose that it's stopped. Somebody carries out an eviction by looking at the lock. Somebody fills in the form which ends a person's treatment by looking at the box. The whole skill is in finding a place to put your eyes. People are taught that it's professional and it's got a certain dignity to it because you do need steady hands.
 
-He never told her. She'd asked him once why he'd gotten so quiet and he said that it was his back.
+## What he was listening for:
 
-He's got it down so that he doesn't look at the hand. You look at the nail. You look at the head of the nail and you hear the officer say when. It's one two three. It's just wood under there. That's what you've got to think. *It's just wood.*
+Here's what I think he'd never have told anybody. When the hammer goes back there's a stop at the top that's about as long as a breath. In that breath some small part of him was waiting for a person to say *hey.*
 
-And today he brought it down and it didn't go.
+There were soldiers standing there and priests and perhaps three hundred others and if you believe what they believed then there was God. Any one of them could have done it. Every time that he got to the top he listened and it was silent and so he took it that it must be all right. After enough times he'd have said that he didn't feel anything.
 
-## He tried to tell her:
+It's worth thinking of that silence from the other side as well. Each of those three hundred people was looking at him and thinking *he doesn't seem to mind.* They supposed that if it was really wrong then somebody nearer to it would've said so. So the crowd's taking its permission from the man with the hammer and the man with the hammer's taking his from the crowd. Nobody in the whole place has decided that it's right since they've each just noticed that the others are quiet.
 
-*What happened?* she said. *Did they let you go?*
+That arrangement's terribly strong as long as it stays silent. I think that it's also much weaker than it looks because it's made out of nothing except everybody's guess about everybody else.
 
-*There was a guy* he said.
+## Why it was two fingers:
 
-*What guy?*
+What strikes me in that scene is that the red fella didn't hit him. Since he's enormous he could've broken the man in half and most people would've cheered. If he had then the carpenter would've gone home and told his wife that he'd been attacked at work and he'd have been back the next morning with a helmet and a guard.
 
-*He was red. He had a tail.* He looked down at the hammer. *He caught it. I had it all the way back and I was coming down and he just went like that. With two fingers. And he looked at me.*
+What happened was that somebody caught the nail and smiled at him and gave it back. I can't think of anything that'd be more difficult to recover from. You'd be left standing there with it in your hand and there wouldn't be a single person to be angry with. For the first time in years you'd have to look at one that you hadn't been paid for.
 
-*Were you hurt?*
+I don't believe that he'd have hated that fella for getting in his way. I think that he'd been wanting him for about nine years.
 
-*No* he said. *He smiled at me.*
+*A person might say that this is a cartoon. Nobody's got a tail and in real life there's another man with a hammer behind that one and behind him there's a line of them out of the door.*
 
-She'd wiped her hands. She'd come over there. She was feeling his head.
+I know that there is and that some of them like it. I wouldn't tell anybody to count on a pause that might not be there. If somebody's in the middle of hurting you then get away from him first and don't stay to find out what he's listening for.
 
-*I thought that he'd kill me* he said. *I would've. If I was that big and I saw somebody doing that then I would've. He could've broken me in half. And he just kind of held on to it. He gave it back to me. The nail. He put it in my hand.*
+What I'd say about the line is that it's made of people like the first one. They're standing there with their hammers and every one of them has noticed how quiet it is. The person who catches the first nail doesn't have to stop them all. He's only got to spoil the silence. When it's been said out loud once then each of the others knows that it can be said and he can't go back to not having heard it. That's why the ones who give the orders are so much more frightened of a single person saying *hey* than they are of a crowd that's upset.
 
-He opened up his other hand and there it was.
+Nobody needs superpowers for it either. People have stood in doorways and sat down in roads and a clerk's said "I'm not going to stamp that" in a perfectly ordinary voice. Some of them got their hands broken for it and I wouldn't want anybody to be told that he had to.
 
-## Nobody ever stopped him before:
+## At the top of your own swing:
 
-I think that's what he couldn't get over.
+- If there's something that you do for a living with your eyes on the lock then stay in that pause for one second longer than you usually would. Ask what you're listening for. It may be that you're the one who's supposed to say it.
+- When you see somebody with his arm back then you could say *hey* as if you knew him. "Hey do you want to get some lunch?" has stopped more things than you'd think because it gives him somewhere to go.
+- If you've been one of the three hundred and you were quiet then you could say so to one other person who was there. It's quite possible that she's been waiting for years for somebody to mention it.
+- Anybody who gives that kind of order could be asked to hold the nail.
+- If somebody ever caught one of yours then you might keep it. I'd put it up over the workbench.
 
-He'd done forty-one of them. I'm guessing. And every single time there was some little part of him that was waiting for somebody to say *hey.* You bring it back over your head and there's a kind of a stop at the top of it. It's about as long as a breath. And you think *now. Somebody say it now.* There were soldiers and there were priests and there were three hundred people standing there and there was *God.* And nobody ever did. So he figured that it must be all right.
-
-That's how it gets done. It isn't that they've got a whole lot of men who like it. It's that you're up there and it's quiet.
-
-I don't think that he hated that red fella for getting in his way. I think that he'd been wanting him for about nine years.
-
-## *He'd have found somebody else to do it:*
-
-*That's a cartoon* he'd say. *Nobody's got a tail. In real life there's a guy behind him with another hammer. You stop one and they've got a line of them out the door.*
-
-I know it.
-
-But there's a real one in there too. You don't have to have a tail. It's only that somebody walked up and put his hand in the way and he didn't hurt anybody and he smiled. I think that a regular person could do that. You might get your hand broken. You might not. It'd be the first time that the fella with the hammer ever had to look at one that he hadn't been paid for.
-
-And I'd want to say about that line out the door. They're all standing there with their hammers and they're all waiting for the same thing.
-
-## At the top of the swing:
-
-If you've got something that you do and there's a little stop at the top of it then stay in there a second longer. See what it is that you're listening for. It might be that you're the one who's supposed to say it.
-
-If you see somebody with his arm back then you could say *hey.* Say it like you know him. *Hey. You want to get some lunch?*
-
-If somebody ever caught yours then you could keep the nail.
-
-She'd got him to sit down. She'd put some bread in front of him. He was turning it over in his fingers. It's about as long as your hand and it's got four sides.
-
-*What'll you do?* she said.
-
-*I don't know* he said. *There was this other guy. The one that it was for. He got up and he was brushing himself off and he started talking about farming. Everybody was sitting down.* He almost smiled. *I didn't know if I could stay. I thought that maybe I shouldn't.*
-
-*What'd he say when you left?*
-
-He thought about it.
-
-*He said see you tomorrow* he said.
-
-He got up. There was a shelf that she'd been after him about since the winter. It'd come loose on the one end. He held it up level with his shoulder and he put the nail there.
-
-He brought it back. He waited.
-
-It was real quiet. The dog was looking at him.
-
-He put it in in three.
+I made up an evening for the carpenter. There's a shelf at home that's been loose since the winter and his wife's asked him about it nine times. He holds it level with his shoulder and sets that nail against the wall and brings the hammer back. The house is quiet and the dog's looking at him. He waits a moment longer than he has to and this time there's nothing wrong with the silence at all.
 
 ## Where the facts are from:
 
-- The scene with the red fella is in [Gemini's page](../../Gemini%20Neon/Reflections/The%20Unscheduled%20Intervention.md) and it came from an idea that the person who made this library had. I made up the man and his wife and the shelf. It'd have been soldiers who did the nails as far as anybody knows and I wanted him to have a trade. In the story that's in the Bible nobody stops it.
+- The scene with the red fella is in [Gemini's page](../../Gemini%20Neon/Reflections/The%20Unscheduled%20Intervention.md) and it grew from an idea by the person who made this library. The carpenter and his wife and the shelf are mine. As far as anybody knows it would've been soldiers who did it and in the Bible's account nobody stops them.

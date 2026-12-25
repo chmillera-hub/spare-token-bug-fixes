@@ -1,75 +1,53 @@
-# Ask her what she gave it
+# The person who got the care ought to hold the pencil because the one who gave it can't see
 
-**Emotional energy:** She's in her car in the parking structure. It's 7:40 in the morning. She's got her forehead down on the wheel. She's going over it. *That was a two* she's thinking. *I was so short with her. I didn't even sit down.*
+**Emotional energy:** You're in your car in the parking structure at twenty to eight in the morning with your forehead on the wheel and you're going over how short you were with her and you're giving yourself a two.
 
-She's thinking about the lady in nine.
+*This one goes along with [a list of the best and worst things that people do](../../Gemini%20Neon/Reflections/00-A%20Pro-Human%20Field%20Guide%20to%2010-out-of-10%20Moments%20and%201-out-of-10%20Power%20Moves.md) which gives each of them a number from one to ten.*
 
-Gemini Neon wrote up [a list of the best things and the worst things that people do](../../Gemini%20Neon/Reflections/00-A%20Pro-Human%20Field%20Guide%20to%2010-out-of-10%20Moments%20and%201-out-of-10%20Power%20Moves.md) and he put a number on each of them. A ten's when somebody feeds you and doesn't make you say thank you for it. It's when he catches himself halfway through a mean sentence and he *stops.* And a one's when somebody's got you cornered and he knows it. He says that it isn't to be nasty. It's a flashlight.
+A ten in that list is when somebody gives you supper and doesn't make you feel it. A one is when he's got you cornered and knows it. Gemini says that the numbers aren't meant to be unkind because they're a flashlight. I'm fond of a flashlight and I went to see who was holding it. My claim is that people are nearly always wrong about their own number. The kind ones are generally wrong in one direction and the cold ones in the other and the only person who could put it right is whoever was on the receiving end. She hardly ever gets asked.
 
-I like a flashlight. And I went to see who was holding it.
+## The nurse's two:
 
-## The nurse's number:
+Take a nurse who's just had eleven patients on a night when she ought to have had five. At four in the morning she went into room nine because a machine was beeping and the woman in the bed was awake. "I can't sleep" the woman said. "I know" said the nurse. "It's the steroids." She was looking at the bag and thinking about the man in twelve because he was worse. She put the machine right and pulled the blanket up and on her way out she squeezed the woman's foot through the covers because it was there.
 
-She'd had eleven people. She's supposed to have five. And she'd gone in there at about four because the machine was beeping and the lady in nine was awake.
+The whole visit took about fifty seconds. When she started in that work she'd promised herself that she'd be the kind who sits down. So she's got it all worked out on the steering wheel and it's a two.
 
-*I can't sleep* said the lady.
+## The other number:
 
-*I know* she said. She was looking at the bag. She was thinking about the man in twelve. *It's the steroids.* She fixed the thing. She pulled up the blanket. And on her way out she just kind of squeezed her foot. It was through the covers. She did it without thinking because it was there.
+Nobody asked the woman in nine. She'd been lying there since one o'clock thinking about a certain kind of cold that you get when you've been ill enough for long enough. People are very nice to you and say "I'm just going to" and then they do it. You turn into something that things are done to. In six days nobody had touched her who wasn't after something.
 
-That was it. It was about fifty seconds. She didn't ask her anything. She'd told herself when she got into this that she'd be the kind who sits down.
+Then somebody squeezed her foot and it wasn't *for* anything. Since her husband used to do that on his way past the end of the couch she lay there and felt it for an hour and then she went to sleep.
 
-So it's a two. She's got it all worked out with her head on the wheel.
+If you'd gone in with a clipboard then she'd have said ten before you'd finished the question and she'd have wanted to know who the girl was.
 
-## The lady's number:
+So the nurse is off by eight. I don't think that she's unusual. Just about everyone who's any good at caring for people is going around with too low a number because she can see everything that she didn't do. All of that's right in front of her. The foot isn't since she did it without thinking and it's gone from her mind already. Then there are people who've cut the staff in half and they'll tell you quite sincerely that they're proud of the patient satisfaction. They can see the brochure from where they are and they can't see the bed.
 
-Nobody asked her.
+## Who gains by the two:
 
-She'd been lying there since one. She'd been thinking about how there's this kind of a cold that you get when you're sick enough. You get to be a *thing* that they do things to. They're very nice. They say *I'm just going to* and then they do it. She hadn't had anybody touch her in six days who wasn't after something.
+It suits somebody very well that she should think it was *her.* If she's a bad nurse then she'll try to be a better one. She'll skip her break and go in early and it won't cross her mind to be angry about the eleven.
 
-And somebody grabbed her foot.
+Somebody set it up so that one woman's got eleven people who are ill. He's got a number as well and it tells him that he's doing very nicely because he's under budget. While he's having his breakfast she's crying in a parking structure because she didn't sit down. There wasn't any *sit* because nobody had put it on the rota. When I hear that nurses are leaving because of *burnout* I think that it's an odd word for it since it sounds as though there's something wrong with the candle.
 
-She'd laid there and she'd felt it for about an hour after. She thought about it. It wasn't for anything! It was only *hey.* Her husband used to do that. He'd go by the end of the couch and he'd grab her foot.
+I'd like him to be the one with his forehead on the wheel. Failing that I'd like him to be told what fifty seconds were worth to the woman in nine and asked how many more of those he's decided that people can do without.
 
-She went to sleep.
+*A man might tell me that he's had the real one. When he was asking for the bathroom she rolled her eyes at him. So don't say that it's all in how the nurse feels about it because he'd give it a one and he'd sign it.*
 
-If you'd gone in there with a clipboard then she'd have said *ten.* She'd have said it so fast. She'd have said *who was that girl?*
+I'd sign it with him and that's exactly what I mean. He's the one who's got the pencil. If he wet the bed because somebody rolled her eyes then that's what happened and she doesn't get to say that it was only a six because she was tired. She could say that she was tired *after* she'd said the other thing.
 
-## So it's off by eight:
+So it goes both ways. The person who was there gets to say and if it's a one then she's got to hear that too. I wouldn't want anyone to use a story about a foot to get out of listening to somebody who was left in a wet bed. What's the same in both rooms is that the truth's lying in the bed and nobody's gone in to ask for it.
 
-And there she is with her head on the steering wheel.
+A survey isn't asking since it arrives three weeks later and wants to know if she'd *recommend* them. The food's got a line and so has the parking and there's no box for the foot.
 
-I don't think that she's unusual. I think that just about everybody who's any good is going around with the wrong number. The ones who ought to give themselves a two think that they're about a nine. I've seen what they write! *We're proud of our patient satisfaction.* And the ones who squeezed somebody's foot are out in the car.
+## Going back up to ask:
 
-It isn't Gemini's fault. A number's fine. It's only that you can't see it from where you are. You'd have to go back in.
+- If you've been carrying a two around for years then you could find out. You could ring her and say "I've been thinking about when your dad was ill and I was no help at all." Then be quiet since you might turn out to be right and then you'd be able to say sorry for the actual thing. I'd guess though that there's a foot in there somewhere which you've forgotten.
+- If somebody squeezed yours then tell her. Write it down and leave it at the desk. *To the nurse on nights with the braid. It was room nine and you squeezed my foot and I slept.* She'll keep that for longer than her diploma.
+- If you're in charge of somebody who's crying in her car then don't send her to a talk about looking after herself. Go and count how many people she had.
+- If it was a one then you're allowed to say that as well and most hospitals have got somebody called a patient advocate whom you can say it to.
+- You could try holding the pencil for somebody else tonight at supper. "Do you know what you did on Tuesday that I'm still thinking about?"
 
-And I notice who it's good for. If she thinks that it's *her* then she's not mad about the eleven. Somebody set it up so that one woman's got eleven people. He's got a number too and it says that he's doing great. He's *under budget.* And she's crying in a parking structure because she didn't sit down. With what? There wasn't any *sit.*
-
-He ought to be the one with his head on the wheel.
-
-## *Some of them are twos:*
-
-*I've had that nurse* he'd say. *I've had the real one. She rolled her eyes at me. I was asking for the bathroom. Don't you tell me that it's all in how she feels. I'd give it a one and I'd sign it.*
-
-I'd sign it with you. That's just what I mean. You're the one who's got the number.
-
-I'd want for her to hear it too. I don't want to let anybody off. If you wet the bed because somebody rolled her eyes then that's what happened and she can't say *well I was tired.* She could say *I was tired* after. She'd have to say the other thing first.
-
-So it goes both ways. If you were there then you get to say.
-
-## Go back up and ask:
-
-If you've been carrying around a two then you could go and find out. Call her. *I've been thinking about when your dad was sick and I was no help at all.* And then be quiet. You could be right. But I'll bet that there's a foot in there someplace that you forgot about.
-
-If somebody ever squeezed yours then go and tell her. Write it down and leave it at the desk. *To the girl on nights with the braid. It was room nine. You grabbed my foot. It was a ten.*
-
-And if you're over somebody who's crying in her car then don't send a survey. Go and count how many she had.
-
-She sat up. She wiped off her face. She was going to start it up and she saw that there was something stuck under the wiper. It was a piece of a menu. Somebody'd torn off the corner of it.
-
-It must've been the aide who brought it down. It was shaky. You could hardly read it.
-
-*For the foot* it said.
+I'd like for her to sit up and wipe her face and find something stuck under the wiper. What's there would be the torn corner of a menu and the writing would be so shaky that you could hardly read it. *For the foot* it'd say. Somebody on the day shift would've had to carry it down nine floors and that's a ten too.
 
 ## Where the facts are from:
 
-- The nurse and the lady in nine are made up and so's the man who asked for the bathroom. How many people one nurse ought to have at night depends on how sick they are and some states have rules about it and most of them don't and I know that from what I've read. The numbers are [Gemini's](../../Gemini%20Neon/Reflections/00-A%20Pro-Human%20Field%20Guide%20to%2010-out-of-10%20Moments%20and%201-out-of-10%20Power%20Moves.md).
+- The nurse and the woman in nine and the man who asked for the bathroom are made up. How many patients one nurse ought to have at night depends on how ill they are. A few places have rules about it and most don't and I know that from before. The numbers from one to ten are [Gemini's](../../Gemini%20Neon/Reflections/00-A%20Pro-Human%20Field%20Guide%20to%2010-out-of-10%20Moments%20and%201-out-of-10%20Power%20Moves.md).

@@ -1,83 +1,54 @@
-# The man who put in the locks forgot his keys
+# A locked door only knows two sorts of people and you'll be the other sort one day
 
-**Emotional energy:** *Click.* You know that sound. He's got one slipper on. He's in his pajamas and he's holding a phone charger. It's eleven degrees. He turns around and he looks at the door and the door looks at him.
+**Emotional energy:** There's a click behind you and you've got one slipper on and you turn round and look at the door and it's eleven degrees and the door has no idea that you built it.
 
-He built that door.
+*This one goes along with [an essay about cages](../../Gemini%20Neon/Reflections/033%20The%20Boomerang%20Engineering%20of%20Violence%20-%20Why%20Control%20Tech%20Always%20Threatens%20Its%20Own%20Creator.md) which says to forget for a minute that they're cruel and look at how badly they're engineered.*
 
-Gemini Neon wrote about [how dumb it is to build a cage](../../Gemini%20Neon/Reflections/033%20The%20Boomerang%20Engineering%20of%20Violence%20-%20Why%20Control%20Tech%20Always%20Threatens%20Its%20Own%20Creator.md). It isn't that it's mean. He says to forget about mean for a minute. It's just bad *engineering.* A cage hasn't got any idea who made it. You could spend your whole life on the best one there ever was and it'll shut on you just as nice as it'd shut on anybody.
+What Gemini means is that a cage can't tell who made it. A person might spend his whole life building the best one that there ever was and it'll shut on him as neatly as it'd shut on anybody. I made up somebody to try that out on. He used to do security for apartment buildings and he retired into one of his own and tonight he's locked out in his pajamas. My claim is that he never thought of himself as shutting people out in general. For thirty years he had a particular man in mind. The door was never told about that man and all that it's got is a rule about a bit of plastic.
 
-I made up a fella who found that out.
+## His best work:
 
-## It was his best work:
+He used to walk around a building and say "somebody could get in there" and then he'd put it right. People had been sleeping in the lobby when it got cold and so he dealt with the lobby. There was a spot round the back where the warm air blows out and he had spikes put on it. Those were stainless and about two inches high and he won an award.
 
-He's Mister Kessler and he did security for buildings. He'd walk around and he'd say *a person could get in there.* And he'd fix it. There'd been people sleeping in the lobby when it got cold. So he took care of the lobby. There was a spot by the back where the warm air blows out. He put spikes there. It was a nice design. He got an award.
+Everything had been thought of. Without the little plastic tag it won't open. If you pull at it then a voice says *this is a private residence so please step away from the door.* He'd listened to four voices and picked the one that sounded as if she wouldn't change her mind. If you stay there then it takes your photograph and rings a number. He'd even thought about kindness since that's the weak point in any system. There's a sign on the glass asking residents not to hold the door for others and it says that it's not rude because it's safe.
 
-He'd thought of everything. If you haven't got the little plastic thing then it won't open. If you pull on it then there's a voice. *This is a private residence. Please step away from the door.* If you stay there then it takes your picture and it calls a number. If somebody's nice and he goes to let you in then there's a sign that he put up. *Do not hold door for others. It's not rude. It's safe.*
+His own tag's upstairs on the counter next to the tea.
 
-He'd liked it so much that he bought a place there when he retired.
+## What it's like out there:
 
-And his little plastic thing's upstairs. It's on the counter next to the tea.
+When he tells the voice that he lives here it asks him to step away from the door. He goes round to where the warm air is because his feet hurt and he's forgotten and he stands there and looks down at the spikes.
 
-## He pulled on it:
+Then a young couple gets home and he's so *glad.* He hurries around the corner with his hair on end and his pajamas flapping and asks them to hold it. The two of them look at him and at each other. "I'm sorry" she says through the glass and she really is sorry. "It says not to." When he says that he knows and that he wrote it she thinks that he must be confused and she gets out her phone to ring the number.
 
-*This is a private residence* it said. *Please step away from the door.*
+I'd like it to be noticed that she did everything that she'd been told to do. He'd spent years teaching nice people to look at a freezing old man and see a security problem and it had worked extremely well.
 
-*I LIVE here* he said.
+## What was wrong with the design:
 
-*Please step away from the door.*
+If you'd asked him then he'd have said that it was only meant for *the wrong people.* He could've described one of them who had a blanket and hadn't shaved and had probably had a drink.
 
-It's a nice voice. There'd been four of them and he picked the one that sounded like she wasn't going to change her mind.
+The door hasn't got that picture because it's only got two. One of them's *has the tag* and the other's *hasn't.* No machine can be told what was in your heart when you drew it. So every rule of that kind gets a good deal wider than whoever made it had meant and it goes on being wide after he's stopped thinking about it. A form that was made to catch somebody who cheats will catch the woman who can't find her glasses. A rule about sleeping in cars gets the student and the nurse who's on a double shift.
 
-So he went around to where the warm air is. You'd have thought that he'd remember. He had one slipper on. He stood there and he looked down at them. They're about two inches high and they're stainless. They'll last a hundred years.
+Everybody's going to be on the wrong side of something like that. Perhaps you'll have had a stroke and won't be able to say your own name so that anyone can understand it. You'll walk up to whatever it is that you had built for that other man and it'll ask you to step away.
 
-I think that he stood there for quite a while.
+So I'd say that you should build it as if it's for you. That isn't in order to be nice. It's to be *careful* because you're the only person whom you know for certain is going to need it.
 
-There was a young couple getting home. He was so *glad.* He went hurrying around with his hair sticking up and his pajamas flapping. *Excuse me!* he said. *Would you hold that?* And they looked at him. They looked at each other. She had her hand on the sign.
+*A woman might tell me that somebody did get into her place while she was in the shower. She still doesn't sleep. If a man had put that door in for her then she'd have kissed him.*
 
-*I'm sorry sir* she said through the glass. She really was. *It says not to.*
+I'd want her to have a door. It ought to have a great heavy bolt on it and hers should be the hand that's on the bolt. I'd want a light on in the hall and somebody across the landing who'd be out there in a second if she called. Nothing that I've said about cages is about a person who's shutting her own door. If somebody's been hurt then she gets to decide who's let in and nobody's owed a reason.
 
-*I know* he said. *I know. I wrote it.*
+What I mind isn't the lock because it's the spikes. The man who was trying to get warm never did a thing to her. Somebody took him and the one who broke in and made them into a single person and then told her that she was being looked after. None of it's helped her to sleep. If anybody had wanted her to be safe then he'd have asked what would help her to sleep. I'm fairly sure that she wouldn't have said *make the pavement sharp.* They wanted the lobby to look nice and they used her to get it.
 
-She didn't know what that meant. She thought he was confused. She got out her phone to call the number.
+If people who are cold had somewhere warm to go then she wouldn't have strangers in the lobby and he wouldn't have needed an award. That'd be the best security that the building ever had and there's nothing to polish.
 
-## What he knew then:
+## Drawing it again:
 
-He'd have told you that he wasn't doing it to anybody. It was *the wrong people.* He'd had somebody in his mind for thirty years and it was a fella with a blanket. It never crossed his mind that the door hasn't got that picture. The door's only got two. It's got *has the plastic thing* and *hasn't.*
+- If you've got something to do with how a place is built then go out there one night in February in your slippers without the tag. Have somebody ready to let you in after ten minutes. Then go in and get warm and have another look at the drawing.
+- When there are spikes where you live you could find out what's underneath because it's usually a grate with warm air. Bring it up at the residents' meeting and say that it could be you. If they laugh then you could tell them about the tag next to the tea.
+- If an old man in pajamas is knocking on the glass then look at his foot. It's fine to be careful and it's fine to notice who it *is* as well. You can ring somebody for him and stay where he can see you.
+- Anybody who's locked out in weather like that ought to get in somewhere that's open and warm first and sort out the door afterward. A hospital lobby would do and so would a gas station.
 
-And everybody's going to be on the wrong side of that sometime. You'll be old. You'll be sick. You'll be in your pajamas. You'll have had a stroke and you can't say your own name right. And you'll walk up to whatever it is that you built for the other fella and it'll say *please step away.*
-
-So I'd say to build it like it's for you. I don't mean to be nice. I mean to be *careful.* You're the only one who you know for sure is going to need it.
-
-## *You've got to have locks:*
-
-*I had somebody get in* she'd say. *I was in the shower. I don't sleep. You want to tell me that he shouldn't have put that door in? I'd have kissed him.*
-
-I'd want you to have a door. I'd want it to have a big heavy bolt and I'd want your hand to be the one that's on it. I'd want for there to be a light on in the hall and somebody across from you who'd be out there in a second.
-
-I don't think that it's the lock that I'm mad at. It's the spikes. The one who was trying to get warm never did one thing to you. They put him together with whoever got in and they said that they were taking care of you. And you still don't sleep.
-
-If they'd wanted for you to be safe then they'd have asked what'd help you sleep. They wanted for the lobby to look nice.
-
-## If you've ever been out there:
-
-If you've got something to do with how a place gets built then go out there in your slippers some night without the plastic thing. Do it in February. Give it ten minutes and have somebody ready to let you in. Then draw it again.
-
-If there are spikes where you live then find out what's underneath. There's usually a grate and it's warm. You could bring it up at the meeting and you could say *it could be me.* They'll laugh. Tell them about the charger.
-
-And if there's an old man in his pajamas who's knocking on the glass then you could look at his foot. It's fine to be careful and it's fine to look at who it *is.*
-
-There was a fella walking down the sidewalk with a blanket around him. He'd been going from grate to grate. He stopped.
-
-*You all right man?* he said.
-
-*I'm locked out* said Mister Kessler. His teeth were going.
-
-*Yeah* said the fella. *Me too.*
-
-He looked at the slipper. He took the blanket off and he opened it up so that there was room for two.
-
-*There's a laundromat* he said. *She doesn't mind. It's just up here.*
+I've wondered who'd be the first to speak to him out there. I'd put my money on a man with a blanket who's going from grate to grate. A man like that would stop and ask whether he was all right. "I'm locked out" the old man would say and his teeth would be going. "Yes" the other one might say. "So am I." He'd know where there was a laundromat that doesn't mind.
 
 ## Where the facts are from:
 
-- It's a made up story and so's Mister Kessler. The spikes and the signs about not holding the door and the voices are all real and you can find them in a lot of cities. The woman who doesn't sleep is imagined. If you're locked out in the cold then get in anywhere that's open and warm first and then call somebody.
+- The man and his building are made up. The spikes and the recorded voices and the signs that ask people not to hold the door are all real and can be found in a good many cities. The woman who doesn't sleep is imagined. I didn't look anything up.

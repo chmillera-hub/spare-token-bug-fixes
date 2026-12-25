@@ -1,81 +1,58 @@
-# He used to run the place that he's standing in line at
+# The man who planned the line never put in any chairs because he wasn't going to stand in it
 
-**Emotional energy:** There's a number in his hand and it's 63. They're on 41. He's got on a good coat and the lining's falling out. There's a picture on the wall right across from him and it's got a frame on it and he's *in* it. He's holding some great big scissors.
+**Emotional energy:** The number in your hand's 63 and they're on 41 and there's a photograph on the wall straight across from you and you're hoping very much that nobody looks from it to you.
 
-He's hoping that nobody looks up.
+*This one goes along with [an essay about standing behind the machine](../../Gemini%20Neon/Reflections/031%20The%20Billionaire%20in%20the%20Woodchipper%20-%20An%20Unfiltered%20Look%20at%20the%20Stupidest%20Survival%20Strategy%20on%20Earth.md) which says that it's a bad bet to be pleased with how well it runs as long as you aren't in it.*
 
-Gemini Neon wrote about [the dumbest bet that anybody ever made](../../Gemini%20Neon/Reflections/031%20The%20Billionaire%20in%20the%20Woodchipper%20-%20An%20Unfiltered%20Look%20at%20the%20Stupidest%20Survival%20Strategy%20on%20Earth.md). There's a machine that chews people up. You can go in there because you got sick or you got old or some fella ran a red light. And there are people who'll stand behind it and say how good it's running. They think it's fine because *they're* not in it. He says you're a soft little animal and you're standing next to that thing with your sleeves rolled down.
+I didn't want to look at the machine again so I went looking for one of the people who'd stood behind it. The one whom I've made up had a siding business with forty men and he sat on the board of a food pantry. In the photograph he's got a pair of giant scissors and now he's in the line. My claim is that he wasn't a hypocrite or a cruel man. What he'd done was to make a set of small and sensible decisions for other people and what was wrong with every one of them could be found out in four minutes by standing where he's standing now.
 
-I didn't want to look at that machine so I went to find one of the fellas.
+## What he'd decided:
 
-## He wasn't a bad man:
+He believed in that place. In his talks he used to say that it was *a hand up and not a handout.* The numbers were his idea because people had been bunching up at the door. So was the form since some folks were showing up twice. You've got to have a bit of *friction* he'd say or people will take advantage.
 
-He had a business. It was siding. He had forty people. He was on the board of about three things and one of them was the food pantry. He believed in it. He'd say in his talks that it was *a hand up and not a handout.*
+There were some things that he voted for as well. If you asked him he couldn't tell you all of them. One was about how long a person ought to be able to stay on disability before somebody had a look at it. It sounded about right.
 
-He's the one who thought of the numbers because people had been bunching up. He's the one who said that there ought to be a form because some folks were showing up twice. He said that you've got to have a little *friction* or people will take advantage.
+Then he was fifty-nine and up a ladder and his left hand let go of the rung.
 
-And he voted for some things. He couldn't tell you all of them. It was about keeping the costs down. There was one about how long a person could be on disability before somebody had to look at it. It sounded about right.
+## How long it took:
 
-And then he was fifty-nine and he was on a ladder and his left hand let go.
+Nineteen months was all that it took. He'd have told you that he had plenty put by and I think that he did. For five weeks he was in the hospital and he couldn't speak properly for a while. The man who was second in charge turned out not to be very good at it. One treatment was something that the insurance wouldn't pay for because it was *rehabilitative* and another that they wouldn't pay for because it wasn't. His wife took time off to look after him and then there wasn't a job to go back to. The lake place was sold and then the truck.
 
-## It took nineteen months:
+After that he applied for the disability. Somebody's got to look at it and it's been eleven months.
 
-He'd have told you that he had plenty and I think that he did.
+I looked for a villain in that and I'd have liked to find one. What I found was one reasonable step after another. Every office that he went to had got a good reason and he'd have agreed with nearly all of them because he'd given the same reasons himself. The walk's about eleven feet from the side of the room with the scissors to the side with the number and it only takes one hand.
 
-He was in the hospital for five weeks. He couldn't talk right for a while. The fella who he'd had second in charge turned out to be not so good at it. There was a thing that the insurance wouldn't cover because it was *rehabilitative* and there was another one because it wasn't. His wife took off work and then she didn't have any work. They sold the lake place. They sold the truck.
+## What he can see from here:
 
-He put in for the disability. There's somebody who has to look at it. It's been eleven months.
+Nobody's got anywhere to sit. He'd never noticed since there hadn't been any chairs in the plan and nobody had said so at a meeting. A sign says *One Bag Per Household* with two exclamation marks and he'd always thought that it was cheerful.
 
-You'd want for there to be a villain in that. I looked for one. It was just one thing and then it was the next thing and every one of them had a very good *reason.* He'd have agreed with nearly all of them.
+The girl at the table's doing her best and she says the same two things to each person. "Have you been here before? Do you have proof of address?" Every one of them gets a certain look when she says it. That look passes over the face very quickly and is put away. He's been in this room thirty times and shaken their hands and he'd never seen it because he was always on the side that it was being hidden from. Now he can feel it getting onto his own face.
 
-It isn't a very long walk. From the side with the scissors over to the side with the number is about eleven feet and it only takes one hand.
+*Why didn't I put in some chairs?* is what he's thinking over and over.
 
-## What he's looking at:
+That's what I'd like people on boards to know. The things that hurt in that room aren't in any of the reports. A report would say how many bags went out and that the friction had cut down on people who showed up twice. No report can say that somebody's mother fainted because the ones who write it have never been told. If you've got a scarf and a clipboard then people will tell you that it's all wonderful and they'll thank you for it because they need the bag.
 
-He's got forty minutes and there's nothing to do in there but look.
+## Whether to be sorry for him:
 
-There's nowhere to sit. He'd never noticed because there were never any chairs in the plan. There's a sign that says *One Bag Per Household* and it's got two exclamation points on it. He'd thought that it was cheerful.
+*A person behind him might say good. I hope he stands there all day. She's been going there for six years and her mother passed out in that line. Is she meant to feel sorry for him because it's his turn?*
 
-There's a girl at the table and she's young and she's doing her best. She says the same thing to everybody. *Have you been here before? Do you have proof of address?* And they each get this look. It's very quick. It goes over their face and then they put it away. He'd been in this room maybe thirty times. He'd shaken their hands. He never saw that look because he'd been on the wrong side to see it.
+I don't need her to feel anything. Six years is a very long time to stand up and I'm sorry about her mother.
 
-He can feel it getting onto his own face.
+I'd only say that I don't want it to be his turn because I don't want it to be anybody's. If the thing goes round and gets him and everyone says *good* then it's still running. All that's happened is that it's taken somebody whom nobody liked and it'll be back. I don't want him in there with a number while she's out here with the scissors. I'd like for the two of them to unplug it.
 
-*It should've had chairs* he's thinking. He's thinking it over and over. *Why in the hell didn't I put in some chairs?*
+He might be some use with that. Having been on the *board* he knows where the plug is and which three people decide and what time they have lunch. People who've been on both sides of a counter are the most valuable ones in the building and they're nearly always too ashamed to speak. If somebody said "you'd know how to get them to change it" then he'd have something to do with his good hand.
 
-## *Well now he knows:*
-
-*Good* he'd say. *I hope he stands there all day. I've been going there for six years. My mother passed out in that line. You want me to feel sorry for him because it's his turn?*
-
-I don't need for you to feel anything. Six years is a long time to stand up. I'm sorry about your mother.
-
-I'd only say that I don't want it to be his turn because I don't want it to be anybody's. If it goes around and it gets him and everybody says *good* then it's still running. It just ate a fella who nobody liked. It'll be back around.
-
-I don't want for him to be in there and you to be out here holding the scissors. I'd like for somebody to unplug it.
-
-And he might be some help with that. He knows where the plug is. He was on the *board.*
+It'd be better still if nobody had to stand in it at all. A pantry's what you get when people who could have bought their own groceries have been left without the money to. I'd put in the chairs by Friday and then I'd want the board to spend the rest of the meeting on why there are sixty-three.
 
 ## Before it's your number:
 
-If you've got any say about a place like that then go and stand in the line. Don't tell them who you are. Bring your own paper and see if it's good enough. Then put in chairs. You could do that one by Friday.
+- If you've got a say over a place like that then go and stand in the line. Don't tell anyone who you are and bring your own papers and see whether they're good enough. Then you'll know what to do on Friday.
+- If you're doing all right then look at the last thing that you voted for as though it had your name on it. *What happens to me under this if I'm on the ladder?* I'm not trying to frighten you because it's only a great deal cheaper to mend while you've still got two hands.
+- If you're in the line and somebody in a good coat can't look at anyone then you know what that is because it's his first day. You could tell him where it's best to lean.
+- When a hand stops working or half of a face droops or the words turn out wrong all of a sudden then ring 911 at once. Don't wait to see whether it goes off since the first few hours matter most.
 
-If you're doing all right then you could look at what you've voted for like it had your name on it. *What happens if I'm on the ladder?* It isn't to scare you. It's only that it's a whole lot cheaper to fix it now while you've got two hands.
-
-If you're standing in it and you see somebody with a good coat on who can't look at anybody then you know what that is. It's his first day.
-
-They called 58.
-
-There was a woman behind him and she'd been looking at the picture. She looked at it and she looked at the back of his head.
-
-He could feel it. His ears got red.
-
-*Hey* she said. She said it low. *You want to know a trick? If you tell her that you can't lift then she'll give you a second bag so that it isn't so heavy. She's not supposed to. She's nice.*
-
-He couldn't say anything for a second.
-
-*Thank you* he said.
-
-*You ought to lean on the wall* she said. *It's a long time to stand.*
+I expect that the woman behind him has looked at the picture by now and at the back of his head. There's a good deal that she could say. Some people in that position have been known to lean forward and say quietly "if you tell her that you can't lift then she'll give you two bags so that they aren't so heavy." He sat on that board for nine years and he never knew that the girl did that.
 
 ## Where the facts are from:
 
-- It's a made up man and a made up pantry. That it can take most of a year or more to hear back about disability is so in a lot of places and I didn't look up what it is right now. If your hand quits working or your face droops or your words get mixed up all of a sudden then call 911 right then and don't wait to see if it goes away.
+- The man and the pantry are made up. That it can take most of a year or longer to get an answer about disability is so in many places in the United States and I didn't look up the present figure. The signs of a stroke are ordinary first aid.
