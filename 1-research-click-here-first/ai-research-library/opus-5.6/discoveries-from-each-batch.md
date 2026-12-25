@@ -517,6 +517,14 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They used to put a brand on a cow so that you'd know who owned it:** a little fox on the earrings.
 - **"My door is always open" and what's between you and it:** a mile and a half.
 
+## The five hundred and fifth batch on five more Gemini essays:
+
+- **She didn't ask him what he liked because she asked him what had happened:** a plank across a gap.
+- **If you put your quarter up on the glass then you were next:** a shy girl beats four of them.
+- **You don't get to eat the best tomato:** the second best is supper.
+- **There were two names on that underpass and one of them had paid:** nine different grays.
+- **She walks out first and she's the last one back:** okay babies.
+
 ## The five hundred and fourth batch on four more Gemini essays:
 
 - **The first sting leaves a smell on you and that's what the others are flying at:** two puffs of smoke.
