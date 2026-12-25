@@ -127,6 +127,16 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The old day of rest was a law about employers:** it lists the maid and the foreigner and the donkey.
 - **Some things only get said in the dark at ten to one:** why grown people could do with a sleepover.
 
+## Seven essays about being left out in plain sight:
+
+- **Everybody already knows how to treat a person who's asleep in public:** it's done every time that it snows at an airport and the difference is a ticket.
+- **A child who's no trouble may be telling you something:** the help goes to whoever's making a noise.
+- **There are two women at that counter:** one's been left out and the other's gone without and you can't tell them apart from the next room.
+- **A word like auntie gives a stranger a post:** a language without one leaves people as either family or nobody.
+- **A shy man looks as if he doesn't want anybody:** he's at the bookshelf because he wants it so much.
+- **Somebody's left holding the compliment:** a small exact one's more difficult to bat away.
+- **The silence is what's remembered:** there isn't a right sentence and so you can stop looking for one.
+
 ## The four hundred and forty-third batch on eight more Gemini essays:
 
 - **Every one of them rang *her:*** what a family's asking for when it asks somebody to forgive.
