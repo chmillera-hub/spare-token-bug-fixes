@@ -1,58 +1,50 @@
 # The gold star
 
-**Emotional energy:** A chart on a wall with a row of little foil stars and a gap in one of the rows. The lift in the chest when a boss says *nice work* and how soon it's gone.
+**Emotional energy:** There's a chart on a wall with a row of little foil stars and a gap in one of the rows. Your chest lifts when a boss says *nice work* and it's gone so soon.
 
-## What it does to a drawing:
+About fifty years ago some people did a thing in a nursery school in California that I've never been able to get out of my head. What they looked for were the children who loved to draw. Those would go over to the markers without anybody's saying so and be there with their tongues sticking out until somebody made them quit. A third of them were told that if they'd draw a picture then they'd get a certificate with a gold seal and a ribbon on it. All of those drew one and got the ribbon and were very proud. Two weeks later the markers were put out again and people just watched. Those who hadn't been promised anything went right on drawing as though nothing had happened. The ones who'd gotten the ribbon were drawing about half as much as before. It had been the thing in the world that they liked the best and in one morning somebody had turned it into something that you do in order to *get* something. I think that this is one of the saddest things that anybody ever found out with a clipboard. The trouble isn't that the ribbon didn't work because it did.
 
-Some people did a thing in a nursery school in California about fifty years ago that I've never been able to get out of my head. They found the children who loved to draw. They'd go over to the markers all by themselves without anybody's saying so and they'd be there with their tongues sticking out until somebody made them quit. Then they told a third of those kids that if they'd draw a picture then they'd get a certificate with a gold seal and a ribbon on it. They all drew one and got the ribbon and were very proud.
+## A wire to somebody's eyebrows:
 
-They went back in a couple of weeks and put out the markers and just watched. The ones who hadn't been promised anything went right on drawing as though nothing had happened. The ones who'd gotten the ribbon were drawing about half as much as before. It'd been the thing in the world that they liked the best and in one morning somebody'd turned it into something that you do to *get* something. So when there wasn't anything to be gotten then why would you?
+If you do that to a person every day from when he's four until he's twenty-two then you oughtn't to be surprised at what you get. He's had a star for sitting still and one for finishing your peas and a letter on everything that you ever wrote down.
 
-I think that's one of the saddest things that anybody ever found out with a clipboard. It isn't that the ribbon didn't work. It's that it did.
+At thirty-eight he's sent somebody an email and she's written back *ok thanks* without an exclamation point. Since two o'clock he's been sick to his stomach.
 
-## Who's got it now:
+What's happened to him is that he can't tell. Everybody's born with something inside that knows whether a thing's any good. A baby who's just gotten a block to stay on top of another one lights up all by herself with nobody else in the room. Such a thing's a wonderful instrument and very delicate and he used to have one. Somebody took it out and ran a wire from there to other people's eyebrows. So now he's got to look up every time and see.
 
-If you do that to a person every day from when he's four until he's twenty-two then I don't think that you ought to be surprised at what you get. There's a star for sitting still and there's one for finishing your peas. There's a letter on everything that you ever wrote down and a number next to your name on a wall. Then he's thirty-eight and he's sent somebody an email and she's written back *ok thanks* and there wasn't an exclamation point on it and he's been sick to his stomach since two o'clock.
+A person like that never *fills* either. You'd think that by about the nine hundredth star he'd have enough. Each one's in there for perhaps an hour and then it drains out because it wasn't his. I'd compare it to trying to get warm by looking at a picture of a stove.
 
-He can't tell. That's what's happened to him. Everybody's born with something inside that knows if a thing's any good. If you watch a baby who's just gotten a block to stay on top of another one then you'll see her light up all by herself with nobody else in the room. *Ha!* It's a wonderful instrument and it's very delicate and he used to have one. It got replaced. They took it out and ran a wire from there to somebody else's eyebrows. So now he's got to look up every time and see.
+## What foil costs:
 
-And it never *fills.* You'd think that by about the nine hundredth one he'd have enough. It's in there for perhaps an hour and then it drains out because it wasn't his. It's like trying to get warm by looking at a picture of a stove.
+You can run nearly anything on that and people do. If somebody's got to have a star then you can get him to work until midnight for one and it only costs you the foil.
 
-## What it's good for:
+By the time clock at a warehouse there's a plaque with a photograph on it that says *Associate of the Month.* In order to get up there she'd worked sixty hours a week through November. A coupon for a pizza went with it and she was getting her groceries at a food bank. If he'd *paid* her then he'd have had to pay everybody but there's only the one plaque.
 
-You could run nearly anything on it and people do. If somebody's got to have a star then you can get him to work until midnight for one and it only costs you the foil. There's a plaque with a photograph on it by the time clock at a warehouse and it says *Associate of the Month* and she'd gone sixty hours a week through November to get up there. There was a coupon for a pizza with it. She was getting her groceries at a food bank. If he'd *paid* her then he'd have had to pay everybody but there's only the one plaque.
+A plaque's also a very useful thing for keeping everyone from looking to the side. When there's a chart each of them's in his own row. You'll never get those people into a room together to ask how it is that nobody can pay the rent because they're all busy trying to get to the top of it.
 
-It's a very useful thing for keeping everyone from looking to the side as well. When there's a chart then each one of them's in his own row. You'll never get those people into a room together to ask how come nobody can pay his rent because they're all busy trying to get to the top of it. When somebody like that gets put out of her apartment by a deputy with a gun then the sidewalk might not even be the worst of it. She'd done everything *right.* She'd had all of her stars. She'd really thought that somebody was keeping track.
+If she's put out of her apartment that winter then I don't think that the sidewalk is even the worst of it. Having done everything *right* and gotten all of her stars she'd believed that somebody was keeping track.
 
-I'd say that when a person finds that out it's one of the worst nights of his life and it might be the first one that's really his.
+## The teacher who said that she could write:
 
-## Don't kids need encouraging?
+*Somebody might say that you can't just say nothing. Children need to hear that they did a good job. She remembers a teacher even now who told her that she could write.*
 
-*You can't just say nothing. Children need to hear that they did a good job. If nobody ever praised me then I'd have given up. I remember a teacher even now who told me I could write.*
+I'd never want for anybody to say nothing and I'm glad about that teacher. I'd only like to know what she did because I've got a hunch that it wasn't a star. I'd bet that she'd *read* it. After class she'd stopped her and said something such as "that part about your grandfather's hands. I had to put it down for a minute."
 
-I'd never want anybody to say nothing and I'm glad about that teacher. I'd only like to ask what she did because I've got a hunch that it wasn't a star. I'd bet that she'd *read* it. She'd stopped you after class and said *that part about your grandfather's hands. I had to put it down for a minute.* That isn't a grade. That's somebody telling you what happened to her. You'd put something into the world and it had gotten all of the way into another person and she'd gone to the trouble of letting you know that it had arrived.
+Nobody would call that a grade because it's somebody telling you what happened to her. You'd put something into the world and it had gotten all of the way into another person and she went to the trouble of letting you know that it had arrived. Between those two there's as much difference as there is between a paycheck and a kiss. One's looking *down* at the picture and saying what it's worth and the other's looking *in* it.
 
-There's as much difference between those two as there is between a paycheck and a kiss. One of them's looking *down* at the picture and saying what it's worth. The other one's looking *in* it.
-
-So you can say a great deal. *You used a lot of purple. Tell me about this guy down here. You were at that for a whole hour!* And then the best one of all that hardly anybody ever thinks of. *What do* you *think of it?* She'll look at you and then she'll look at the page and you'll be able to see it happen. She's going down inside to check. The needle's moving. Don't say anything. You're watching somebody use her own instrument.
+So there's a great deal that you can say. She used a lot of purple and who's this down here and she was at that for a whole hour. The best one is a question that hardly anybody ever thinks of which is what *she* thinks of it. She'll look at you and then at the page. You'll be able to see her go down inside to check and I wouldn't say a word because you're watching somebody use her own instrument.
 
 ## Putting the wire back:
 
-If it's you who's been waiting for an exclamation point then I wouldn't tell you to stop caring what people think. You're a person and you're supposed to. I'd only try to give the other thing something to do again because it's in there and it's rusty.
+If it's you who's been waiting for the exclamation point then I wouldn't tell you to stop caring what people think since you're a person and you're supposed to. I'd only give the other thing something to do again because it's in there and it's rusty.
 
-Do something this week that nobody's ever going to see. Make a drawing and burn it. Sing in a stairwell. Clean out the back of a drawer so that it's beautiful in there and shut it. The first few times you'll feel yourself look up for the face. Then there's going to be one second where you're leaning in close over it with your tongue sticking out and you'll have forgotten to.
+Do something this week that nobody's ever going to see. You could sing in a stairwell or clean out the back of a drawer until it's beautiful in there and then shut it. The first few times you'll feel yourself look up for the face.
 
-When you've finished something at work then before you send it ask yourself if it's any good and *wait.* Get an answer. It might only say *that second part's a bit thin and the ending's nice.* Then whatever she writes back is only news from somebody. It isn't the weather any longer.
+Before you send what you've finished at work you could ask yourself whether it's any good and *wait* for an answer. It may only say that the second part's a bit thin and that the ending's nice. After that whatever she writes back is news from somebody and it isn't the weather any longer.
 
-If there's a chart on your refrigerator then you could take it down and nobody'll die. They might not make their beds for a while. You could go in there and make it with them and talk about something.
+Whoever hung up the plaque could take her down off of the wall and put it in her envelope. A star's nice but she'd rather have a day off and four dollars an hour more. I'd guess that she'd also like to hear from somebody who'd seen how she showed the new one the box cutter so that he wouldn't get hurt.
 
-And if you're the one with the plaque then take her off of the wall and put it in her envelope. She'd like a star. She'd rather have a day off and four dollars an hour and somebody who says *I saw how you showed the new kid the box cutter so that he wouldn't get hurt. I'd never have thought of that.*
-
-I like to think about that little girl by the markers. It's a couple of weeks later. There's no ribbon today and there's a big empty table with some paper on it and she's standing there with her hands in back of her. She's looking over at a grown person. The grown person isn't doing anything. She's just looking out of the window at a bird.
-
-It's a long time. It must be a whole minute.
-
-She takes the purple one.
+I like to think about one of those girls by the markers. It's two weeks later and there's a big empty table with some paper on it and she's standing there with her hands in back of her. She's looking over at a grown person to find out what this is for. That grown person has got the sense not to do anything. She's looking out of the window at a bird. It takes a very long time and it must be nearly a minute. Then there's a small dry sound behind her that's the cap being pulled off of the purple one.
 
 ## Where the facts are from:
 
