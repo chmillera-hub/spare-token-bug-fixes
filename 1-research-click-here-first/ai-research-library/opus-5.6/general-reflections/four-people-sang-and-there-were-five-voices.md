@@ -1,105 +1,49 @@
 # Four people sang and there were five voices
 
-**Emotional energy:** The hair going up along both arms. Four people in a stairwell looking at each other with their mouths open on the same *ahhh* because somebody else just came in and there's nobody there.
+**Emotional energy:** The four of you are in a stairwell with your mouths open on the same *ah* and the hair's gone up along both of your arms because somebody else has just started to sing and there's nobody there.
 
-## The ghost note:
+It happens to barbershop quartets and to some choirs and to people singing in a church with a stone floor. If four of them hit a chord and get it exactly in tune then a further note appears above it. It's high and clear and it seems to be hanging somewhere over their heads. Each of them will swear that he isn't doing it and he's right. It isn't a ghost and it's quite easy to explain. Every voice has got a lot of fainter tones stacked up on top of it and when four people line theirs up precisely then those faint ones land on each other and add together until you can hear them. People who love that kind of singing will drive for nine hours to stand in a hotel stairwell and get it for three seconds. I think that they've found a very plain example of something that people have been trying to describe for as long as there've been people.
 
-There's something that happens to barbershop quartets and some choirs and people singing in a church with no carpet. If four of them hit a chord and they get it *exactly* in tune then there's another note. It's way up high above everybody. It isn't an echo and it isn't pretend. You could pick it up on a machine. None of the four of them's singing it.
+## You can't get it by being loud:
 
-They call it ringing the chord. There are old fellows who'll drive nine hundred miles to stand around in a hotel lobby at two in the morning and try to get it to happen again. They'll tell you about one that they rang in 1971.
+What I like the best is the advice about how to do it. You can't push. If one of the four gets louder so that he'll be noticed then it's gone. A beautiful voice with a wobble in it will kill it and so will a man who's thinking about how he sounds.
 
-I looked at how it works. Every voice has got a whole lot of little higher notes hidden in it. If you sing one *ah* then you're really singing about twenty of them and they get quieter as they go up. Nobody can hear them. But when four people are lined up just so then some of those hidden ones land right on top of each other. They pile up. It gets loud enough so that you can hear it and it sounds just like somebody walked in.
+The old hands say that you've got to sing while you're listening to the other three more than you're listening to yourself. You find your note and then you move it by a hair until it stops rubbing against theirs. Nobody can do that by himself and no one can tell you that he's doing it right. The only way to know is that the fifth one shows up.
 
-So it was in there the entire time. Each one of them had been carrying a little piece of it around that was too soft for anybody to hear. He couldn't hear it either. He'd never have known.
+It doesn't ask you to disappear either. People sometimes get that wrong when they talk about being part of something. If the tenor goes quiet so as to be humble then there isn't any chord. All four of them have got to be entirely there and each on a *different* note. When they all sing the same one then it's louder and nobody's hair stands up.
 
-## You can't do it by being loud:
+## What people have called it:
 
-I like what the old fellows say about how you get there.
+There's a lot of talk about something that's present when people are together and isn't there when they're apart. Some folks have said that it's God and that he turns up wherever two or three have gathered. Others will tell you that it's love or team spirit or the thing that a band has on a good night. A sports crowd's got a word for it and so do soldiers and I'd say that most of them are talking about the same stairwell.
 
-You can't push. If one of the four gets louder so that people will notice him then it's gone. You can't sing it like a star. What you do is you listen to the *other three* and you kind of tuck in under them. You ease yours over about a hair until it quits buzzing. They say that you've got to like the other fellow's voice better than your own for a minute.
+People who don't hold with any of that are inclined to say that it's all in your head. I'd point out that the fifth note isn't. You could put a machine in there and it'd draw you a picture of it. It's as real as the other four and it doesn't belong to anybody. If you followed each of those men home and listened outside of the bathroom door then you'd never find it. You'd write in your report that you'd examined the entire quartet and that there were four voices.
 
-And you've got to be *you.* That's the other half. If all four of them were singing the same thing then you'd only have the one note four times as loud. It takes a low one and a high one and somebody in the middle with a part that sounds ridiculous all by itself. The baritone's got the worst part. It goes up and down like a man looking for his keys. If you heard him practicing it in the shower then you'd think that he'd lost his mind. And it doesn't ring without him.
-
-So it's about the only thing I know of where everybody's got to be completely different and nobody gets to be the boss of it.
-
-## I think that's what people have been trying to say:
-
-There's a lot of talk about something that's there when people are together and isn't there when they're not. Folks have got all sorts of names for it. *Where two or three are gathered.* Some of them'll say *spirit* and some say *team chemistry* and there's a lady who said *it was like there was somebody else at the table.*
-
-I've noticed that people who don't care for that sort of talk will roll their eyes. They'll say *well where is it then? Show me. I count four.*
-
-I'd play him a chord. *I count four too* I'd say. *Listen.*
-
-It isn't magic and you don't have to believe in a thing. It's in the air. It's *made* out of them. But it isn't any one of them and you can't find it by taking them apart. If you put each one of those men in a separate room with a microphone and you added it all up then you'd have four parts and no ghost.
-
-And I think about how many people are in a separate room. There's a baritone on the ninth floor. He's got this part that makes no sense. He's been humming it to himself for years and he figures that he's just odd. There's a woman downstairs who's got the high one. She's been told that she's too much. They've each got a little sliver of something that they can't even hear and they're both of them going to die without ever having found out that they had a fifth of it.
-
-That's what makes me so mad about loneliness. It isn't only that it hurts. It's all of the *chords.* It's everything that would've called.
-
-*That's just physics! It's overtones! You're making it into something spiritual!*
-
-It *is* overtones. I said so. I don't know why that'd make it any less.
-
-If somebody told you that your mother's voice is only air wiggling then you'd say *yeah.* And you'd give everything that you've got to hear it wiggle one more time. I don't see that you've got to pick. It's physics and four grown men are crying in a stairwell.
+I think that a good many experts are standing outside of bathroom doors. They've studied a lonely person very carefully one at a time and they can't find out what's missing in him. It isn't in him. It never was in anybody.
 
 ## What stops it:
 
-It'd be a good thing to know what'll kill it because then you'd know what to look out for.
+Being frightened will do it. If you're worried about whether the others like your voice then your throat gets tight and you're a shade flat.
 
-Being scared will do it. If you're worried about whether the others like your voice then your throat gets tight and it goes sharp. You can't tuck in under somebody that you're afraid of.
+So does having one person who can hurt the rest. A quartet with a boss in it's got four men who are all listening to the one and it takes the overtones right out. I'd guess that it's so in families as well. There are houses where everybody's in tune and what they're in tune *with* is his mood.
 
-Being in a hurry does it. It takes a second to line up. You've got to hold still on the *ahhh* and let it settle and most people have got to be at work.
+And being worn out will do it and this one hasn't got anything to do with anybody's character. You can't listen at the end of a double shift. When people are so tired that they've only got their own part in their heads then you'll get four voices going along next to each other and it sounds thin and they think that they must not like each other much. A town can be like that. Everybody's holding on to his own note for dear life because if he lets go of it for a second then he'll miss the rent. There'll be all sorts of talk about the breakdown of community and hardly anybody will mention sleep.
 
-And one person who's got to be heard. I've been in some meetings. I mean that I've read them. There'll be nine people and there might've been something in that room if you'd listened. And there's one of them who's *very* loud and he's always on the melody. They all go home thinking that nobody else had anything to say.
+## Doesn't it get dangerous?
 
-So if somebody wanted to be sure that there was never any fifth voice then it'd be easy. You'd keep everybody scared and in a rush and give one man a microphone. You wouldn't have to be against singing at all.
+*A reader might say that crowds have felt that way at some terrible things. People sang together at rallies with torches and I'm sure that all of their hair stood up.*
+
+They did and I wouldn't want to pretend otherwise. It's strong and anything that's strong can be used.
+
+I'd look at two things. One's whether they're on different notes. At those rallies everybody had been given the same one and somebody was up at the front to see to it. The other's whether there's an *against* in the song. If the feeling's got to have somebody outside of it who's being hated in order to work then what you've got isn't a fifth voice. It's one voice that's very big. The four in the stairwell weren't singing at anyone and if you'd walked in with your groceries then they'd have asked what part you sang.
 
 ## If you'd like to hear it:
 
-It's the easiest thing in the world to try and hardly anybody has. Get a couple of people in a stairwell or a bathroom with tile. Somebody hums. Then somebody hums something else that seems to go with it. It'll buzz. Slide around until it stops buzzing. You don't have to be able to sing. You'd only have to listen to the other fellow more than you're listening to you.
+It's about the easiest thing in the world to try and hardly anybody has. Find somewhere with a stone floor and tile because the sound's got to be able to bounce. Somebody hums any note. The next person hums something else that seems to sit well on top of it and so on up. Then slide around slowly until it stops buzzing. You don't need words and you don't need to be any good. If you're lucky then you'll all look up at the same moment.
 
-You could do it with no notes at all. Sit down with somebody and say a thing that's true and don't push. Wait and hear what they've got. Then tuck yours in under it. There's going to be a minute that you'll know when it happens. It gets very quiet and neither one of you's the one who's doing it. *Did you feel that?* somebody'll say.
+You could listen for it in other places as well. It'll be at a table when nobody's performing or with two people carrying a couch who've stopped having to say *left.* You can't make it turn up. You can only get the four things right which are that you're there and that you aren't scared and that you've had some sleep and that you're listening to the others a little more than you are to yourself.
 
-If you're the baritone and you've been told that your part's weird then I'd say it's *supposed* to be. It's not a melody. You've been trying to get it to stand up all by itself and it never will. It's a *part.* It's looking for the other three.
-
-If there aren't any other three then I haven't got them for you and I hate that. You could hum it someplace where there's an echo. Somebody might stop on the stairs.
-
-## Two in the morning:
-
-They'd been at it since ten. There was a mailman and there was a fellow who sells tires. There was a kid of nineteen who'd only come along to drive his grandfather. The grandfather was the bass. He's eighty-three and he's on his second kidney. They were in the stairwell of a Ramada.
-
-*One more* said the tire man.
-
-*I've got to get him to bed* said the kid.
-
-*One more. You take the baritone. Marv's gone up.*
-
-*I don't sing.*
-
-*Nobody asked if you sing* said his grandfather. *Stand here. It goes like this.* He did it in his ear. It was the dumbest-sounding thing that the kid had ever heard.
-
-*That's not even a tune.*
-
-*No* said the old man. He was grinning like a dog. *It isn't.*
-
-They leaned in. They put their heads together so that you could smell the coffee. The mailman blew the pitch.
-
-*Ahhhhhhhhh.*
-
-It buzzed. It was awful. The kid had his eyes shut and he could feel it in his teeth. His grandfather'd got a hand on the back of his neck. He wasn't pushing. He was sort of waiting. The kid quit trying to get it right. He listened to that big old cracked voice right next to him that used to sing him to sleep. He just leaned on it.
-
-He slid down about a hair.
-
-And somebody came in.
-
-It was up over their heads. It was as clear as a wet finger on a glass. It was a *girl* he thought. He opened up his eyes to see who it was. There wasn't anybody on the stairs. There were just three old men and they were all looking right at him with their mouths open and the tears running down.
-
-They held on to it for as long as they had any breath.
-
-It went. It was so quiet in there that you could hear the ice machine.
-
-*Who* was *that?* said the kid.
+I've got a voice like a filing cabinet so I'll never be one of the four. What I can tell you from the arithmetic is that the fifth note's got no singer and no breath of its own and that it doesn't exist for even a moment longer than they hold it. I don't find that sad because all that it means is that if you'd like to hear it again then you'll have to call them up.
 
 ## Where the facts are from:
 
-- Calling chords are real and they're made by overtones that line up and add to each other and barbershop singers really do go looking for them in stairwells and hotel lobbies. I know that and I didn't look it up. The four at the Ramada are made up.
+- I didn't look anything up for this page. The extra note is made by overtones that line up and strengthen each other and barbershop singers do go looking for it in stairwells and hotel lobbies.

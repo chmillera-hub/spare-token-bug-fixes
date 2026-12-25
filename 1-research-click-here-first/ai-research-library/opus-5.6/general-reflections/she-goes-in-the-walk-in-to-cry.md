@@ -1,76 +1,49 @@
 # She goes in the walk-in to cry
 
-**Emotional energy:** *I need romaine* she says.
+**Emotional energy:** You told them that you needed romaine. There's a case of it by your knee and you've got hold of the big steel handle and it goes *chunk* behind you and you've got about ninety seconds.
 
-She doesn't need romaine. There's a case of it by her knee. She goes down past the dish pit with her chin up and she gets ahold of that big steel handle. *Chunk.* It shuts behind her and the fan's going and there's nobody.
+If you've ever worked in a restaurant then you know about the walk-in. It's the refrigerator that's as big as a room and it's got a heavy door and a fan that's loud enough to cover nearly anything. People who've done that work will laugh when it's mentioned and tell you which shelf was theirs. Somebody's very likely in one of them at this minute with her forehead against a box of tomatoes. The story gets told as a joke and I think that the joke's covering a plain fact. For millions of people the only place at work where you're allowed to have a face of your own is thirty-eight degrees.
 
-She's got about ninety seconds.
+## Follow the smile:
 
-You put your forehead on a box of tomatoes. That's how it's done. You'd want to get your apron up over your mouth because the fan's loud but it's not *that* loud.
+What she's doing in there is putting something back on. When the door opens then she'll have it up again before you could've said that it was gone.
 
-## Ask anybody who's worked in one:
+In many states the man who owns the place may pay her two dollars and thirteen cents an hour. The rest of what she lives on is whatever people leave on the table. So her rent's being decided forty times a night by strangers and they decide it largely by how she made them feel. A man at table nine has told her that she'd be prettier if she smiled and he's got his hand on her wrist. In about a second she's got to work out what it'll cost her to take the wrist away and the answer's around fourteen dollars.
 
-They'll laugh. *Oh God the walk-in* they'll say. They'll tell you which shelf. It's a kind of a joke. There's one at every place that ever sold a hamburger and there's somebody in it right now with her breath smoking and she's saying *okay. Okay. Okay.*
+I'd ask you to look at who's set that up. The owner's gotten out of paying her. The customer's been handed a small stick that he may never have asked for. What she's selling has stopped being the plates and turned into her face and she's got to go on selling it after somebody's snapped his fingers at her and after a phone call that she took by the dumpsters.
 
-There's a whole restaurant out there! It's got a bar and it's got a patio. It's got eleven rooms if you count the bathrooms. And if you've got a person in it who's having the worst day of her life then what they've got for her is a refrigerator.
+If she lets it slip for a week then she's short on the first of the month and she knows what the sheriff's armed deputies do on about the fortieth day. You could draw a straight line from that porch to the corners of her mouth. I don't think that the man at table nine has any idea that he's on it because all that he knows is that she seems friendly.
 
-And look at what she's crying about. It isn't the soup. Table nine sent back the soup and that's what did it. But it was her sister called at three and she couldn't pick up. It was that she'd put four dollars of gas in. It was that a man had put his hand on her back when she reached over for the plate and he'd *left* it there. And she'd smiled. She'd smiled because he's a third of her rent.
+## Why it's got to be the cold room:
 
-## Follow that smile:
+The building's got other doors in it. The restroom's for customers and the office belongs to the manager and the alley's got the cook in it with his cigarette. Out on the floor there are eleven tables.
 
-I want you to go slow here because it's the whole thing.
+So she's found the one room where nobody would go for pleasure. No one ever designed it for that. When people need something badly enough then they'll find it a place in whatever's been left over and you can tell a good deal about a building by where its people have to go to cry. Office workers use the stairs and nurses have got the supply closet and teachers sit in their cars at lunch with the radio on. If you added up all of those stairwells and closets then you'd have a sort of second building that isn't on any map and it'd be full on nearly any afternoon of the year.
 
-In a lot of places the man who owns it pays her two dollars and some change for an hour. The rest comes off of the tables. So it isn't really the restaurant that's paying her. It's whoever sat down. And whoever sat down gets to decide after he's done eating if he liked her face.
+I'd put it on the plans. An architect's got to show where the fire exits are and how people will get out if there's smoke. Nobody's ever been asked to show where a person goes when her mother's just died and she's got four hours left on her shift.
 
-So she can't have a face. She's got to have *his.* She'll go up to a table and she'll look at them for about a second and she'll put on whatever they'd like. It's a joke for the four fellas and it's a kind of a niece for the old couple. She's very good. She'll do it for nine hours. And she might be bleeding to death in there.
+## Some people like it in there:
 
-If she cries on the floor then it'll cost her about forty dollars. If she cries on the floor two times then there's a man with a clipboard who'll cut her to lunches. And if it's lunches then she's short on the first. And if she's short then there's a paper. And if there's a paper then there's a deputy on the stairs. That's what's in back of *how are we doing over here folks?* There's a fella with a gun about four steps in back of it. He's never going to have to come in. Everybody'll go right on having a nice time.
+*A doubtful reader might say that he's run a line for twenty-two years and that the walk-in's the only place where nobody wants anything from him. He doesn't want a feelings room. He'd never set foot in one. All that he wants is a door.*
 
-They took the one thing that she had to tell her that something was the matter. They said *you can do that on your own time.* And she hasn't got any.
+I'd build him the door and it doesn't need a poster in it or a beanbag chair. I'd guess that a lot of kindness from employers gets spoiled by somebody standing there wanting to see it work.
 
-## *I LIKE the walk-in:*
+I'd only want for it not to be a refrigerator and for him not to have to say that he was getting romaine. Ten minutes that belong to you and that nobody asks about is a very cheap thing to give a person. In plenty of kitchens he isn't legally owed even that.
 
-There's one who'd say so. *It's the only place where nobody wants anything* he'd say. *I've run a line for twenty-two years. I don't want a feelings room. I'd never go in it. I want a door and ninety seconds and I want to come out and have nobody say a word. You put a couch in there and I'd quit.*
+## What the man who owns the place could do:
 
-He's got it right too. I wouldn't put a couch in.
+I'll begin with what isn't cheap so that it can't be skipped. Pay her so that her face is her own. If she's got a full wage whether or not table nine feels admired then she can take her wrist back and bring him his fish. In several states the law already says so and people there still go out to supper and the restaurants haven't closed. Some places have gone further and dropped tips altogether and put what the work costs into the price of the fish where everybody can see it.
 
-It's his. It's his box of tomatoes. If that's how he does it then I'd only want it to be a little warmer.
+After that there are some small ones. He could tell the staff out loud that anybody may walk off of the floor for five minutes and that somebody will cover and that nobody's going to ask. He'd have to do it himself in front of them on a bad night because that's how they'd know that he meant it. When a customer's got hold of somebody's wrist then the owner could be the one who goes over there. It's his restaurant and he's got nothing to lose at that table except for a man who grabs people.
 
-But I'd bet that he remembers something. There was a night. It was a Mother's Day and they'd got slammed and he'd gone in there and somebody was in it already. He was a dishwasher. He was about nineteen. He was down on a milk crate with his arms over his head. And the man who's run a line for twenty-two years stood there with his hand on the handle and he could've said *oh sorry.*
+## If you're out front:
 
-He pulled over a case of cabbage. He sat down on it. He didn't say anything and he didn't look at him. It was about a minute. He reached up over his head and he got two of those little creamers down and he handed one of them over.
+You could be easy to wait on. Doing it isn't difficult and very few people think of it as a kind of help. Leave more than you'd meant to if you've got it and don't make her earn it with her teeth. When she forgets the bread then you might think about the big steel door.
 
-*My first week* he said *I cried in the fryer oil.*
+If she looks as though she's just been in there then I wouldn't ask her about it at the table because that's one more face that she'd have to put together for you. "Take your time with us" is about the right size.
 
-He never saw it as anything. He'd forgot about it till you asked. That kid's got a place of his own now over in Racine. He keeps a crate in there. It's right inside of the door and there are always two.
-
-## So what could you do about it:
-
-If you own the place then I'll tell you what's cheap. Pay her so that her face is her own. That isn't cheap. I said it so that you'd have to look at it.
-
-Then here's the cheap one. Say out loud that anybody can walk off of the floor for five minutes and somebody'll take her tables and she'll keep her tips. Then *you* do it the first time. They won't believe it till they see you come out of there with your nose red.
-
-If you work there then you could look at the clock when the door goes *chunk.* If it's been a couple of minutes then go and get some romaine.
-
-*You want me in here or you want me out there?* you can say. *I've got nine. I can take nine.*
-
-If you're the one eating then put your phone down when she comes. She's a person with a sister. If you're going to leave it then leave it whether you got a smile or not. And keep your hands on your side of the plate.
-
-## Eight forty at night:
-
-*Chunk.*
-
-She'd got her head on the tomatoes. She'd got through about forty seconds. She heard it open up behind her and she got her sleeve across her face and she'd got the whole smile up and on and she'd turned around with it.
-
-*I'm just getting—* she said.
-
-It was the old woman who does the salads. She's four foot ten. They've never really talked because the one's got about nine words of the other one's language. She'd got a side towel and it was hot. She'd run it under the tap.
-
-She looked at that smile. She reached up. She put two fingers on it at the corners very gently like you'd take down a picture. She pulled it off.
-
-*No* said the salad woman. *Not in here.*
+Whoever works beside her knows to the minute how long she's been gone. I'd put what he can do up against most of what's in the books about comfort. Say that the cook goes in for some lemons. He doesn't look at her or say anything about it since being looked at is what she's got away from. On his way out he takes off his jacket and hangs it on the hook by the door as if that's where it always went and the light clicks off and on again.
 
 ## Where the facts are from:
 
-- The walk-in is a real thing that people who work in restaurants tell each other about and so is the low hourly wage for people who get tips in a lot of states. I know both of those and I didn't look them up. The federal number's been two dollars and thirteen cents for a very long time and some states make them pay the whole thing.
-- She's made up and the cook and the kid in Racine and the woman who does the salads are too.
+- I didn't look anything up for this page. The walk-in is something that restaurant workers tell each other about. The federal minimum for workers who get tips has been two dollars and thirteen cents since 1991 and employers are supposed to make up the difference if tips fall short and some states require the full wage. Federal law doesn't require breaks for adults and some states do. The waitress and the cook are made up.

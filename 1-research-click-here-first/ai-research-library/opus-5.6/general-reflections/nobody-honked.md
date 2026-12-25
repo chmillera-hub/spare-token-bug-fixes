@@ -1,77 +1,57 @@
 # Nobody honked
 
-**Emotional energy:** The bumper's about four inches from your knee and your heart's going like a drum and you look up and everybody's looking at something else.
+**Emotional energy:** The bumper's about four inches from your knee and your heart's going like a drum. You look up to see who saw it and everybody's looking at something else.
 
-## Four inches:
-
-It was at a light and it was about five in the afternoon. There was a woman crossing and she had the walk sign and a car swung around the corner and the driver'd been looking the other way. He saw her. He jerked the wheel and he went by her so close that it moved her coat. It couldn't have been over four inches. And he went on. She was standing there in the middle of the street with one foot up in the air like a heron.
-
-And there wasn't a thing. That's what somebody was telling about in one of those old conversations and I've changed it around some. He'd said that what got him wasn't how close it was. It was how *quiet.* There were a dozen cars and there were people on both corners. There wasn't a horn. Nobody said "hey!" There wasn't anybody who'd grabbed her by the arm. There weren't even any faces turned. It was as if it'd happened in a dream that he was having and nobody else was in it.
-
-He said that it felt like something about the whole country and I'd like to try and find out what.
+At about five in the afternoon a woman was crossing with the walk sign when a car swung around the corner. The driver had been looking the other way and he stood on the brake and she put her hand flat on the hood as if that would've stopped it. For about a second the two of them looked at each other through the windshield. Then he drove around her and went. Nine or ten people were on that corner and four cars were at the light and not one of them made a sound. She got to the other side and she stood by the mailbox with her knees shaking. I'd like to talk about the quiet. She hadn't been hurt and I believe that something was done to her all the same and that it was done by the people who didn't do anything.
 
 ## What a honk is:
 
-I'd never thought about a car horn as being a kind thing. It's rude. You think of some fellow leaning on it because the light's been green for a second and a half. But take it down to what it's for. It's a person inside of a metal box with the windows up and he's got no other way to do it and what he's saying is *I saw that.*
+I'd never thought of a car horn as being kind. You think of somebody leaning on it because the light's been green for a second and a half.
 
-It's one of the oldest noises there is and every animal that lives in a bunch has got one. If a hawk goes over then somebody'll go *chk!* and they all put their heads up. It doesn't stop the hawk. What it does is that nobody's got to have seen it by himself. And if it was close and it's over then there's this great racket afterward. You'll hear crows go on for twenty minutes. They're not warning anybody anymore. It's more like they're all saying *did you see that? Did you SEE it? Oh my God. Are you all right?* And by and by they settle down and it's done with. It's gone through all of them and it's gone out the other side.
+Take it down to what it is though and it's a goose. One animal's calling out to the rest that something's just happened. If four horns had gone off on that corner then every one of them would've been saying *somebody saw that* and *that was wrong* and *she's right there.* The driver would've heard it and so would she and she'd have needed it more than he did.
 
-That's how you get over it. You need for somebody to have been scared *with* you. I've read a great deal about what happens to people after something nearly killed them and the ones who do the best are hardly ever the ones who had the closest call or the farthest off one. They're the ones who had somebody there right after who'd gone white in the face. "That almost *got* you!" he said and his voice was shaking and he had hold of her sleeve. And she could think *oh. Then it was real. I didn't make it up* and she could start to shake too and she'd shake it off.
+When something nearly kills you then your body wants to know straight away whether it was real and so it looks at the other animals to find out. If they've all got their heads up then yes it was as bad as you thought and you can shake and swear and somebody will take your arm. When every head's down then your body gets a very strange answer. It's got the drum going and all of the evidence says that nothing happened.
 
-If there's nobody who does that then it's got no place to go. She puts her foot down. She gets to the curb. She looks around at all of those people looking at their hands and she thinks "well I guess that it wasn't anything." And she goes home and drops a glass and she cries for an hour and she couldn't tell you why.
+So she's by the mailbox doing sums. She wonders whether she'd been in the way and whether she's making too much of it. All day she'll be nice to the next person who bumps into her.
 
 ## Where the noise went:
 
-I don't think that they didn't care. I'd like to go up to that corner and take one of them by the shoulders and look at him. He'd have seen it. I'd bet that nine out of the twelve did. And something went off in his chest just like it was supposed to. *Chk!* it went. And then in about a tenth of a second there was a hand that went down over it.
+I don't think that they didn't care. If you could take one of those people by the shoulders and look at him then I'm sure that you'd find he'd seen all of it. I'd bet that nine out of the ten had their stomachs drop.
 
-Whose hand was that? I've been trying to work it out. I think it's got a few different people's fingers on it.
+Each of them had been taught to keep it in and not to make a scene because you never know who's got a gun. You learn that you don't shout in the street and that it's embarrassing to be the only one with your mouth open. Then there's a phone in every hand and it's a very good place to put your eyes.
 
-One is that there've just been so *many.* If you get a hawk every four minutes then you quit putting your head up. He'd seen a school get shot up on his phone at breakfast and he'd seen a flood at lunch and there was somebody screaming on the bus and nobody'd done a thing. He's used up his *chk* for this year.
+They'd also been watching one another to see how bad it was. Nobody else was making a fuss and so it can't have been. Ten people have swallowed the same gasp and each of them has gone home believing that he's a bit oversensitive.
 
-One's that it's gotten dangerous. If he hollers at that driver then the fellow might have a gun in the door. That's happened. So you learn to be a person who didn't see.
+## Other corners:
 
-And one's that he looked around. That's the oldest trick in the world. He'd looked over at the other eleven to find out if it was as bad as he'd thought and they were all standing there like posts because they were each of them looking around at *him.* So everybody'd told everyone else that it was nothing.
+Once I'd heard the quiet at that light then I began to hear it all over the place.
 
-I'd say there's one more and it's the one that worries me. I think that people have been told so many times to calm down. It starts when they're about two. "You're okay! You're okay!" somebody sings out when he's fallen on his face and he's got blood on his lip. Then it's "don't make a scene." Then it's "let's not be dramatic." By the time that he's forty he can see a woman nearly get killed four feet from him and what goes across his face is a sort of a polite blank. He's *okay.* He's so okay that you could light him on fire.
+There's a woman standing in a hall outside of a courtroom with a paper in her hand and a man with a briefcase has just explained to her that she's got until the ninth. The whole business took four minutes. She's going to have deputies with guns on their belts on her stairs with two children behind her and there are fifteen people on the benches and each of them looks at his shoes. Somebody walks in after lunch and there's a desk that's been cleared off and nobody mentions whose it was. A man on the train gets called something by a stranger and the whole car goes silent and gets extremely interested in the map.
 
-## What else goes by like that:
+In all of those the thing itself was over quickly. What the person takes home is the silence. If you ask people years afterward about something cruel that was done to them in public then they'll tell you what he said and they'll tell you in much more detail about the faces.
 
-Because it isn't only cars. Once I'd heard the quiet at that light then I started to hear it all over.
+A silence like that is of great use to whoever's driving. When he looked in the mirror nobody was even turning around and I don't suppose that he thought about it again.
 
-There's a woman and she's got a paper in her hand and there's a man with a badge on her step. There are people out on that street. They're getting their mail. It goes by about four inches from every one of them. There isn't a horn.
+## Wouldn't it have made it worse?
 
-There's somebody at work who says at the coffee pot "yeah they're letting me go in March" and there's a kind of a pause and somebody says "oh. Well. Did you see the game?"
+*Somebody could answer that honking's what starts road rage. She was fine and nobody got hurt. If people reacted to every little thing then everyone would be hysterical.*
 
-They'll put it on the news that they've cut the thing that pays for the insulin and there are going to be about so many thousand people who'll die of that and then it's the weather. The lady's smile doesn't even slip.
+I wouldn't say that she was fine because what she was is *unhurt* and those are two different words. What gets called staying calm is very often a crowd of people being frightened separately.
 
-You've been hit or you've been *nearly* hit and you're standing there with your foot in the air. And you look around for a face. That's all that you'd like. You're not asking for anybody to fix it. You'd like for one person to say "oh my *God!* Did you see how close that *was?*" And there's a whole crowd of people looking very carefully at the light.
+I'd agree about the driver since he's gone and he might be a dangerous man and I wouldn't ask anybody to run after him. The noise doesn't need to be aimed at him at all because the one who needs to hear it is *her.*
 
-And if I was somebody who drives like that then I'd love it. I'd never have to slow down.
-
-## People keep to themselves:
-
-*Honking causes road rage. She was fine. Nobody got hurt. If people reacted to every little thing then everybody'd be hysterical. It's better to stay calm.*
-
-She wasn't fine and that's what I'm trying to say. She was *unhurt.* It's a different word.
-
-And I like calm. I'm all for it. But there's a kind of calm that you get to by going through and there's the kind where you never went in. Somebody who's pulled a kid out of the road and who's yelled and who's sat down on the curb with him and both of them shook and then they laughed a bit and went and had some ice cream is *calm.* You could take his blood pressure. The other fellow's got it all still in there. He'll be calm until about four in the morning or until his wife leaves a cupboard open.
-
-I'd rather have some crows.
+What happens in the first few minutes seems to matter a good deal. People who've been through something terrible and who had somebody with them soon afterward have often been found to do better later on. You could do that with one syllable.
 
 ## What I'd do at the light:
 
-I'd make the noise. It doesn't have to be at the driver because he's gone and he might be a nut. I'd do it at *her.* "Oh my God are you okay?" I'd say and I wouldn't tone it down any. "That was *so* close! I thought he had you!" I'd put my hand on my own chest. I'd let her see my face. It'd take about eleven seconds and you'll see her shoulders start to go up and down and that's just right. I'd stand there with her until she's through. "I *know*" you could say. "I'm shaking too. Look at my hand."
+I'd make the noise by asking her whether she's all right and I'd say it loudly enough for the others because it gives them permission. I'd expect that three more would turn around and somebody would say that he'd seen the entire thing. The woman might laugh or she might burst into tears. Either one of those is the drum getting out.
 
-If somebody says at the coffee pot that he's been let go then I'd *honk.* I mean it. "What? No! Oh that's *awful!* Are you all right?" I'd forget about the game. You don't have to have a plan. You've only got to be the one who saw.
+Stand there with her for a minute by the mailbox. Tell her what you saw which is that he didn't even look and that she had the light. She'd been going to lie awake over that and you've settled it.
 
-If there's a paper on somebody's door and you're getting your mail then you could walk over there and say it to her. "I'm watching this. I see what they're doing. It's *wrong.* I'm so sorry." The man with the badge'll hear it. It's all right if he does. I'd guess that he's got one of those going off in his own chest and there's a hand on it.
+If you missed the moment then you can still go back a block and do it. Call the man whose desk it was and say that it was a rotten thing and that nobody said anything and that you should have. I'd include that last part because the person has very likely been wondering whether anybody noticed.
 
-And if a little kid falls down then I'd try something. I wouldn't sing out that he's okay. He's asking you. I'd get down there and I'd say "oh! That was a *big* one!" and I'd let my eyebrows go up. He'll cry and then he'll look at his knee and then he's going to want to tell you about it. He'll tell it four times. By the fourth one it's gotten to be a story and it's got a dog in it.
-
-If you're her and you're still standing there with your foot up then I'd like to say it from here since nobody did.
-
-I saw that. It was *four inches.*
+To whoever's by the mailbox when no one's said a word I'm saying it now. That was close and it wasn't your fault and your legs are supposed to be shaking. I'd tell the first person whom you meet who's got a kind face and I wouldn't wait until you've calmed down and can make it into a funny story. Tell it while it's still got the bumper in it because that's the version that somebody ought to hear.
 
 ## Where the facts are from:
 
-- This one began with something in the gpt-4o folder of this repository about a near miss that nobody reacted to and I've changed who was in it and how it went. It's been found that people who get comforted soon after something terrible tend to do better and that people in a crowd look at each other to decide if something's an emergency. I know those things and I didn't look them up.
+- I didn't look anything up for this page. It began with something in the gpt-4o folder of this repository about a near miss that nobody reacted to and I've changed who was in it and how it went. That support soon after a terrible event goes along with doing better later on has been found in a number of studies. That people in a crowd look at one another to decide whether something's an emergency is well known.

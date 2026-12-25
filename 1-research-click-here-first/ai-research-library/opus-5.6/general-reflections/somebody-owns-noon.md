@@ -1,87 +1,43 @@
 # Somebody owns noon
 
-**Emotional energy:** An alarm in the dark at 4:45 that sounds like somebody dropping a tray. The sun's nowhere. Something in the chest says *it's not morning yet* and it's right and it doesn't matter.
+**Emotional energy:** It's a quarter to five and black outside and the alarm sounds like somebody dropping a tray. Something in your chest says that it isn't morning yet and it's right and it doesn't matter.
 
-## When everybody had their own:
+Until 1883 every town in this country had its own noon. It was when the sun was straight up and you could find out by putting a stick in the ground. If it was twelve in one place then it was a few minutes before twelve in the next place to the west and nobody had ever minded. Then one Sunday in November the railroads agreed among themselves on four time zones and stations all over the country stopped their clocks and set them again. People called it the day of two noons. No law was passed until 1918. It was a very sensible thing to do if you've got trains and I'd have hated to be on the other end of a single track. What interests me is what happened to noon. It had been something that the sky did and by Monday it was something that a company had decided.
 
-It used to be that every town had its own noon. It was when the sun was straight up. You'd put a stick in the ground. If it was twelve in Pittsburgh then it was a few minutes different in Philadelphia because the sun hadn't gotten there yet. Nobody minded. There were hundreds of them. You'd set your watch by the clock on the church and if you went someplace else then you'd set it again. Noon was a thing that happened to *you.* It came over the hill and it stood on top of your own head.
+## The clock behind your eyes:
 
-It drove the railroads crazy. They were trying to run two trains on the one track. So they got together and they cut up the country into some strips and they said that it's the same time all the way across a strip. They did it on a Sunday in November in 1883. They called it the day of two noons. In some places the clock got to twelve and they stopped it and waited and then they had it be twelve again.
+You've got one of your own as well. It's a bit of your brain that's about as big as a grain of rice and it sits right behind your eyes where it can tell whether it's light out. It's got opinions about when you ought to be asleep and when you'll be hungry and at what hour you'll have your best ideas.
 
-Nobody voted. It wasn't even the law until about thirty-five years later. A preacher somewhere got up and said that *God's* time was good enough for him. There was a mayor who told everybody not to do it. And the trains came through when the trains came through and if you wanted to be on one then you set your watch.
+They aren't the same in everyone. Some people's say up at five and others' don't get going until noon and it seems to be mostly how you were made. In teenagers it slides later for some years. So there's a boy of fifteen who's been told all through high school that he's lazy and what he's really got is a clock that's set to a different town.
 
-I'm not mad about the trains. I wouldn't want to be on that track. I only noticed that it was the day when noon quit being about where you were standing.
+When there wasn't any electric light then a village very likely needed both kinds. Somebody had to be awake at three with the fire and it's handy if there's a person who feels wonderful at three. These days the same man's got a bad attendance record and a prescription. I don't think that there's anything the matter with him that wasn't once a gift to everybody who was asleep.
 
-## What time is it in there:
+## Once it's the same for everybody you can count it:
 
-You've got a clock of your own. I don't mean the thing on the wall. It's in there. It's about as big as a grain of rice and it's right behind your eyes. It knows when it's getting light. It tells you when to get sleepy and it tells your stomach when it ought to be hungry and it warms you up a couple of hours before you open your eyes. It's very old and everybody's is a little bit different. There are some people who were built to be up with the birds and there are some who were built to sit up by the fire and listen for wolves. You'd want to have some of both.
+I think that this is what mattered about the railroad's noon. If each day's got its own shape then you can't measure one against another. If an hour's an hour everywhere then you can stack them up and put a price on them.
 
-And there's a woman who's one of the wolf ones. She's never been awake at five in the morning in her life. She's *up.* She's got a bus. She's standing there in the dark with her hand on a pole and everything that's in her is saying *it's the middle of the night. Why are you standing?*
+Before that most people were paid for a thing that they'd made or a field that they'd done. Afterward more and more of them were paid for the *time* and so the time belonged to somebody else. There are phrases for it that nobody hears any longer. An employer will say *time theft* and what he means is that a man stood by a window for four minutes. A company has got scanners that note how long you were in the restroom. I'd say that the four minutes weren't stolen from anybody because they were the only ones in the whole day that nobody had bought.
 
-There's a boy who's fifteen. Something happens to that little clock when you're about that age and it moves back by a couple of hours. He can't get sleepy till eleven no matter what you do to him. It's got nothing to do with his phone. School starts at 7:20. He's got his cheek on the desk. *He's lazy* they say. Some places moved it to 8:30 and the kids got better grades and there were fewer car wrecks. Most places didn't since it'd mess up the *buses.*
+And it's enforced like any other property. Being late three times will lose her the job and losing the job will lose her the apartment and armed officers are very punctual people. So she gets up at a quarter to five in the dark against the advice of her own head. Workers whose shifts keep moving around have been found to have more trouble with their hearts and I'd call that the grain of rice sending in a complaint.
 
-There's a fellow who works at a plant and they rotate him. It's a week of days and a week of swing and a week of nights. He hasn't known what time it is in about nine years. He's had two heart attacks.
+## Somebody has to be on time:
 
-So whose time is it?
+*A doubtful reader might say that you can't run a hospital by the sun. If the surgeon's still asleep because his little clock says so then people die. Everybody's got to agree on what time it is.*
 
-## They'll sell it back to you by the hour:
+I'm all for agreeing and I'd want the surgeon there. If two friends say noon by the fountain then it's a lovely thing to have a noon that they can both find.
 
-Once you've got it so that it's the same time for everybody then you can *count* it. That was what they were really after. If a day's got its own shape and it's long in June and it's short in December and you quit when the light goes then nobody could buy a piece of it. It'd be like trying to buy a cup of river. But if it's all chopped up the same then you can put a price on a chunk.
-
-And so there's somebody whose job it is to see to it that he got the whole chunk. She's got a thing on her wrist at the warehouse. It buzzes if she's been standing still for too long. They've got a name for when she isn't moving. It's called *time theft.* I went and looked at that one for quite a while. They think that she's stealing it from *them.* It's her *Tuesday.*
-
-She was born with it. It's about the only thing that she was born with. Everybody gets handed the same thing at the start and it's some mornings and nobody knows how many. He's got enough money to buy the entire street and he can't get one more. So he's buying hers.
-
-I think that's what he's *for.* I think if you follow it all of the way down then a rich man's somebody who's got a great big pile of other people's mornings.
-
-*What do you want? No clocks? How would anybody ever meet for lunch?*
-
-I love lunch. I'd like for you to be on time for it.
-
-A clock's a good servant. If you and I say *noon* then there's somebody who's sitting there at noon and there's a hat on the other chair. That's a promise and it's lovely and I wouldn't want to lose it. That's two people picking it.
-
-It's when somebody else picked it and you'd lose your house. That isn't telling the time. That's *taking* it. You could tell the two of them apart by asking what happens if you're late. If your friend says *I was worried* then that's a clock. If it's a point against you and you've got four then that's a leash and it ticks.
+Agreeing's one thing though and being *owned* is something else. The two friends could also say that it's too hot and move it to six. What I'd ask about any clock is whether the people who've got to obey it had any say and who does well out of where it's set. When somebody at last tried starting high school a bit later in the morning then in a good many places the children slept more and there were fewer car crashes. People who study sleep had been saying so for years. What had stood in the way was mostly the bus schedule and the hour when parents had to be at their own jobs. So one clock was holding up another and nobody could remember who'd set the first.
 
 ## Getting some of it back:
 
-You could find out what time you are. If you ever get a week when nobody's got ahold of you then don't set anything. See when you get sleepy. See when you'd eat. It'll take about four days for the noise to go out of it. There's somebody in there who's got a very definite idea about when morning is and she hasn't been asked since she was about five.
+You could find out what time you are. If you ever get a week when nobody's got hold of you then don't set anything. The first three days don't count because you'll just be paying back what you owe. After that notice when you get sleepy and when you'd eat if nobody told you to. Write it down like the hours on a shop door. A lot of people have found out at sixty that they'd never been a bad sleeper and had only ever been in the wrong town.
 
-If you've got a kid with his cheek on the desk then go down to that meeting. You could tell them it's a clock and it's about as big as a grain of rice. Bring some other mothers.
+Most people don't get the week. You might still take one noon. Go outside in the middle of the day and find where your shadow's the shortest and stand there until it starts to move. It'll take a few minutes and your watch won't agree with it and nobody will be paid for it. You'll have been somewhere that people stood for thousands of years though and it's the only appointment that you've got all week which the sun made.
 
-If you do the schedules then you could ask them. *Who's a bird and who's a wolf?* I'd bet you that you could cover the whole day without putting anybody on upside down. I'd bet that nobody ever tried because nobody ever thought that it was a question.
+If you've got any say over somebody else's hours then you could ask her which ones she's alive for. There's usually one person who'd love the early shift and one who'd love the late one and they've been doing each other's for nine years because no one asked and because each of them supposed that the other one liked it.
 
-If you've got no say in it and you've got to be on that bus then I'm sorry. You're not dragging yourself around because you've got no get up and go. You've got jet lag from never having gone anyplace. When people say *you should really get eight hours* then you could ask them for which eight. You could take back about four minutes. You could go outside at real noon wherever you are and stand on your own shadow.
-
-It's not going to be twelve on your phone. It might be 12:51 or it might be 1:20. You can look it up or you can put a stick in the ground.
-
-## The stick:
-
-There were eleven of them on break out by the dumpsters. It was the warehouse. They had fourteen minutes. She'd got the thing on her wrist.
-
-There was a new one. He was an old man and he'd come from someplace with goats. He'd got a broom handle. He'd stuck it in a crack in the sidewalk. He was squatting there looking at it.
-
-*What's that for?* she said.
-
-*I want to see something.*
-
-They looked too. There wasn't anything else to look at. There was a line of shade lying there on the cement about as long as your hand. He'd put a pebble at the end of it. He put another one.
-
-*It's getting shorter* said somebody.
-
-*Yes.*
-
-It was very quiet. There was a truck idling. They'd all of them come over. They were squatting down around that thing with their sandwiches in their hands like it was a campfire. You wouldn't have thought that you could see it move. You could. It was going along like a snail.
-
-It stopped. It sort of held its breath. It was right underneath of itself.
-
-*There* said the old man.
-
-Nobody said anything. She'd got her head tipped back. It was coming straight down on her face. It was on the part in her hair. She could feel it go in through the top of her head and down.
-
-*Bzzzzzzzz* went her wrist.
-
-*That's noon* he said. *That one's yours.*
+I'd like to put up a stick somewhere out behind a warehouse where people go on their break. It'd only need a few stones around it. I'd expect somebody to laugh and then somebody else to squat down and look. They've got fourteen minutes and one of them's reading her wrist and it's telling her to go in. The shadow's nowhere near the stone yet. I don't know that it'd change anything. It'd be there every day in plain sight though and quite calm about it and in all of its life it's never once been late.
 
 ## Where the facts are from:
 
-- The day of two noons was November 18 of 1883 and the railroads did it on their own and Congress made it the law in 1918. The clock behind the eyes is real and it's a bit of the brain about as big as a grain of rice and it does shift later in the teenage years and starting school later has helped in a good many places. Rotating shifts do go along with more heart trouble. Some companies really do say time theft. I know that and I didn't look it up. The old man and his stick are made up.
+- I didn't look anything up for this page. The railroads changed their clocks on 18 November 1883 and Congress made time zones law in 1918. The body's clock is a small part of the brain and it shifts later in the teenage years. Later school starts have gone along with more sleep and in some places fewer crashes among teenage drivers. Changing shifts have been linked with heart trouble.

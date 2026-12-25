@@ -1,94 +1,52 @@
 # You can say no to dying if you do it in the right order
 
-**Emotional energy:** You can't feel your feet. The man on the phone says *hang in there.* You're looking at the key.
+**Emotional energy:** You can't feel your feet any longer and the man on the phone says to hang in there. You're looking at the key in the ignition.
 
-There's a page on the government's website about when you're allowed to say *no* at work. It's for when they tell you to do something and you think that it's going to kill you.
-
-You're allowed! It's right there. You've just got to have all four.
-
-One. You asked them to fix it and they didn't. Two. You really do believe that it's about to happen. Three. A *reasonable person* would look at it and agree that you could die or get hurt bad. Four. There isn't time to call an inspector.
-
-And while you're doing all that you can't leave. You've got to stand there until they tell you to go. If they fire you for it then you've got thirty days to say so.
-
-If you've got three out of the four then you're just a man who wouldn't do his job.
+There's a page on a government website that explains when a worker's allowed to refuse a job that could kill him. I'd expected it to be one line long. Instead there are four conditions and all of them have got to be true at the same time. First the worker has to have asked his employer to fix the danger and it hasn't been fixed. Second is that he's got to believe in good faith that he might die. Third is that a *reasonable person* would have to agree with him. Last of all there mustn't be enough time to get an inspector out there. If he's got all four in his pocket then he may stay where he is and say no. I think that this is one of the strangest documents that I've ever read. Whoever wrote it took for granted that a man's body belongs to his employer during working hours and then it lists the exceptions.
 
 ## A reasonable person:
 
-Let's look at that third one. You're up on the roof. The wind's picking up and there's nothing to clip on to. You've got a feeling in your stomach like an elevator. That's a *body* telling you something and it's been right for about three hundred thousand years.
+Picture somebody up on a roof with the wind picking up and nothing to clip on to. There's a feeling in his stomach like an elevator. That feeling's about three hundred million years old and it's never needed a form before.
 
-It doesn't count yet. Somebody else has got to have it.
+What the rule asks him to do with it is to hold it up next to somebody who isn't there. Would a reasonable person be frightened? He's got to work that out while he's standing on the shingles and if a judge decides two years later that a reasonable person would've been fine then he had no right to be scared.
 
-And he isn't up there. He's going to be in an office in about eight months. He's got a cup of coffee and a file. He's going to lean back and think about if *he'd* have been scared. He's very reasonable. His feet are on the carpet.
+I'd like to know where the reasonable person is that day. I'd guess that he's indoors.
 
-I wonder who thought of him. They needed somebody who'd never fall off of anything.
+## He waited for three hours:
 
-## He waited three hours:
+One man's case went all the way up to a federal court and so there's a very exact record of it. One night in January he was hauling a trailer full of meat through Illinois. It was far below zero and the brakes on the trailer had frozen and the heater in his cab was broken. When he called they told him that somebody was on the way.
 
-This one's real and it went all the way up to the federal court.
+He fell asleep and when he woke up his skin was cracking and he couldn't feel his feet and his speech had gotten slurred. So he called again and the dispatcher said to hang in there. Later he was told that he could drag the trailer with its brakes locked or he could stay with it. So he unhitched it and drove the cab to where it was warm and he was back within about fifteen minutes of the repair truck.
 
-It was January in Illinois and it was below zero. A man was hauling a trailer full of meat. He was about out of gas and he pulled over and when he tried to go again the brakes on the trailer had frozen solid. The heater in the cab was broken. He called it in at 11:17 at night and they said that somebody would be there.
+The company fired him for leaving the load.
 
-He fell asleep. His cousin happened to call and it woke him up. His cousin said that he was slurring. He couldn't feel his feet and his whole middle was numb.
+In the end he won after about seven years. One of the judges didn't agree and wrote that what they'd told the man to do might've been unpleasant and that it was legal. The law protected a driver who wouldn't *operate* an unsafe truck and he'd operated it by driving off. If you follow that all of the way down then he'd have had a better case if he'd frozen.
 
-He called them back and they told him to hang in there.
-
-So he called his boss and he said that he couldn't breathe right and he was going to go and get warm. And the boss gave him two choices. He could drag the trailer down the interstate with the brakes locked up. Or he could stay put.
-
-He could go out and maybe kill somebody. Or he could sit there and maybe die. Those were *both* of them. I'd like to have seen that on a form. *Check one.*
-
-He unhooked the trailer and he drove off and he got warm. And then he went *back.* They'd finally sent the truck and he met the fellow and they got the brakes fixed. He did all of that.
-
-They fired him inside of a week. It said that he'd abandoned the load.
-
-It took until 2016. That's seven years! He won. It was two judges to one. And the one who said that he should've lost said it was because the law's about refusing to *operate* the truck. And he'd operated it. He drove it off. If he'd only sat there and froze then he'd have had a much better case.
-
-They gave that judge a promotion. You've heard of the place where he works now.
-
-## What the meat was worth:
-
-I looked at it for a good while and I kept thinking about how there wasn't anybody mad. I didn't find any shouting. The dispatcher sounds all right. *Hang in there.* The boss had a load that was late.
-
-It's just that somebody'd added it up already. The meat was worth so much. The trailer was worth so much. It'd all been written down in a contract and it had a dollar sign on it. And there wasn't any line on there for his feet.
-
-So nobody ever sat down and said *I'd rather that he died.* They'd have been shocked if you said it. They only said *don't leave the trailer.* It takes somebody else to finish the sentence.
-
-*Don't leave the trailer even if.*
-
-That's what a boss's order is a lot of the time. They stop talking before they get to the end of it and they let you hear the rest in your own head.
+What strikes me when I go through it is that nobody was angry. I couldn't find any shouting in it. The dispatcher sounds pleasant enough. Everybody was calmly working out what the meat was worth and not one of them had a line on his screen for what *he* was worth.
 
 ## Why he waited at all:
 
-This is what'd break your heart. He sat there for three hours!
+The part that I can't get past is that he sat there for three hours.
 
-He's a grown man and he's got legs and the heater's broken. If it was only him and the cold then he'd have been gone in ten minutes. Any animal would. A cow would've gone.
+Think of a grown man with two legs and a key. If it had been only him and the cold then he'd have been gone in ten minutes because any animal would. What held him in that seat was a mortgage or a rent and he could see all of the way down it. If you leave the load then you lose the job and if you've been fired for leaving a load then nobody will hire you to haul another. A couple of months after that there are armed officers on the porch. So he did a sum with his own feet on one side of it.
 
-But he had a job. And the job's the rent. And the rent's where you're warm for the *whole rest of the year.* So he had to sit in there and figure out if he'd freeze tonight or freeze in March. They'd got him to where the cold was on both sides of the door.
+Nobody had chained him to that truck. I think that people who write rules like those are quite sincere in believing that he was free to go. What they've left out is the chain and it's so ordinary that they don't see it because it's made of what it costs to have a door.
 
-You could have the finest law in the world about saying *no.* You could knock it down to one condition. It wouldn't be worth much to a man who's going to lose the apartment. He'll go up on that roof. He'll go up and he'll tell you that he likes the view.
+## Won't they all just go home?
 
-If you want to know if somebody's really free to say *no* then don't ask what the law says. Ask what happens to his supper.
+*Somebody could answer that you can't have every man deciding for himself. It's a bit breezy and he doesn't feel like it and there's a roof to finish. The whole crew would be calling it dangerous every Friday afternoon.*
 
-## Somebody's going to say that they'll all go home:
+I've thought about that and I'd be willing to try it. Nobody whom I've ever read about got up in the morning hoping to stand around in a parking lot with his friends in January. People who do dangerous work are mostly very proud of it and what they complain about is being made to do it stupidly.
 
-*You can't have every fella deciding for himself* he says. *It's a little breezy and he doesn't feel like it. I've got a job to finish. They'd be calling it dangerous every Friday at two.*
-
-Some of them might try it. I'd say that you'd get a few.
-
-But you're setting that up against somebody at the bottom of an elevator shaft. If ten men go home early on a Friday and there was nothing the matter then you've lost an afternoon. If one man *doesn't* and he should've then his kids have lost every afternoon that there is. They're not the same size.
-
-And I'd like to know how come it's always him that has to prove it. The boss doesn't have to have four things to send you up. He only needs to point.
+If ten men on a crew say that it isn't safe then it's possible that all ten of them are lazy. It's also possible that the ones who are standing on it know something that somebody in an office doesn't. I'd bet on the ten. The cost of being wrong in one direction is an afternoon and in the other it's a funeral and only one of those can be made up on Saturday.
 
 ## If you're standing there right now:
 
-Get it in writing if there's any way to. You could text it. *The brakes are frozen and I've got no heat. I can't feel my feet. I'm asking you to fix it or send somebody. I'm not refusing to work. I'll do something else until it's safe.* That's most of the four right there and it's got the time on it.
+I'm not a lawyer and what I can do is to tell you what the page says. Ask for it to be fixed and do it in writing if there's any way to because a text message will do. Say what's wrong and that you believe that it could kill you and that you're asking them to fix it or to give you other work. Then stay there unless you're told to leave or unless staying's the thing that'll hurt you. If they punish you for it then you've generally only got thirty days to complain to OSHA about it and the number's 1-800-321-6742. Truck drivers are covered by a different law and they've got longer.
 
-Don't just walk off if you can stand to stay because that's where they'll get you. But if it's your feet or the job then I'd like for you to have feet. I'm not your lawyer and I'd still say it.
+It's better with two. When a couple of people speak up together about their conditions then in most private jobs they've got some protection that one man by himself hasn't. Turn to whoever's next to you and ask whether he can feel his feet.
 
-The number's 1-800-321-6742. If they get back at you then call it *quick* and don't wait on the thirtieth day. If there's two of you then do it together. The law's kinder to two people who say it than it is to one.
-
-And if you're somebody that a person has to ask then you could make up your mind before they do. You could say it on a warm day when nobody needs it. *If you ever think that it's going to hurt you then stop. You don't have to prove it to me. I'll pay you for the day.*
-
-It'd take you about nine seconds. He'd remember it on the roof.
+If it's truly you or the load then I'd say go. A good lawyer can argue about it afterward with a living man. I know that it's easy for me to say because I haven't got a rent. I'd only like for you to have heard once from somebody that the feeling in your stomach is a complete sentence and that it doesn't need three others to go with it.
 
 ## Where the facts are from:
 
