@@ -1,55 +1,53 @@
-# As long as he's got a job
+# When your boss can take away your groceries you can't really tell him no
 
-**Emotional energy:** Your boss put his head in and said "have you got a minute?" and it was only about the printer and it took you until lunch to get your stomach back.
+**Emotional energy:** Your boss put his head in and asked whether you had a minute. It was only about the printer and it took you until lunch to get your stomach back.
 
 *This one goes along with [Help Without Jobs](../../Gemini%20Neon/Reflections/646%20Help%20Without%20Jobs%20-%20Why%20Tying%20a%20Human%20Being%27s%20Right%20to%20Survive%20to%20Employment%20Turns%20Every%20Paycheck%20Into%20a%20Quiet%20Threat.md) which asks people whether everybody deserves to eat and hears the same six words from nearly all of them.*
 
-I've written today about what it does to somebody at a party when the badge is gone and about who it is that gets called unemployed. What I want to look at in this one is the *minute.* "Have you got a minute?" If you've got a job then I'll bet that something in you just dropped. It's four words and he's smiling and you've done nothing wrong and your body's gone off like there was a snake.
+The six words are *as long as he's got a job.* I've written elsewhere about what that does to the ones who can't find one. This page is about the people who have one because I think that they're being harmed by the same sentence and don't notice. My claim is that when food and a roof depend on a job then nobody who's got a job can afford to tell the truth.
 
-It's right to. It knows what he's holding.
+## What he's holding:
 
-## What's in his hand:
+Think about what your stomach did when he said it. He was smiling and you hadn't done anything wrong and your body reacted as if there'd been a snake on the desk.
 
-He'd tell you that it's only a job. If it was *only* that then you'd feel about like you would if a friend said that he couldn't make it on Friday. You'd be sorry. But somebody's gone and tied the rest of it on. It's got the house on it. It's your daughter's inhaler and where she goes to school and whether there are peaches. He's a man who manages eleven people who sell carpet and he's got more say over whether your family eats than any king ever had over a farmer because the farmer at least had a cow.
+I'd say that your body was right. If it were *only* a job then losing it would feel about like a friend canceling on Friday. A whole life has been tied onto it though. The apartment's on there and so is your daughter's inhaler and so is where she goes to school. He's a man who manages eleven people who sell carpet and he's got more say over whether your family eats than most kings had over a farmer since the farmer at least had a cow.
 
-He never asked for it. I think that a good many of them hate it. He's got to be careful how he clears his throat.
+He never asked for that and I suspect that a good many managers hate it. He has to be careful about how he clears his throat.
 
-And what that does is it takes a *trade* and turns it into something else. If two people are trading then either one can say "nah." You need carpet sold and I need some money. Fine. But when one of them'll be out on the street by the first if it falls through and the other one'll put up an ad then that isn't a trade. It's more like when somebody's got hold of the ladder that you're on and says "so I was thinking that you and I could talk about your hours."
+All of this turns a trade into something else. When two people are trading then either of them can say no. You need carpet sold and I need some money and that's fine. When one of them will be put out on the street by armed deputies if it falls through and the other one will put up an ad then it isn't a trade. It's a conversation with somebody who's holding the ladder that you're standing on.
 
-## What it does to the word no:
+## What it does to a no:
 
-I'd say that you could tell how free a person is by listening to how he says it. When he's got a floor under him it's a short little word and it's got no perfume on it. *No. I can't do Saturday.* If he hasn't then you'll hear it get longer. "Oh gosh I'd really love to it's just that I sort of have this thing but I mean I could maybe move it?" That's a no. It's in there somewhere under all of those cushions. He's trying to get it out of the room alive.
+You can tell how free a person is by listening to him refuse something. With a floor under him it's a short word without any perfume on it. *No. I can't do Saturday.*
 
-Then after a few years he quits making it at all. He'll have a yes on his face before you've got the question out. People say that he's a pleasure to work with.
+Without a floor it gets longer. He'd really love to and it's only that he sort of has this thing but he could maybe move it. That was a no. It's in there somewhere under all of the cushions and he's trying to get it out of the room alive. After a few years he quits trying. He'll have a yes on his face before you've finished the question and everybody says that he's a pleasure to work with.
 
-And it isn't only Saturday that he can't say it about. She sees that they're putting something in the river. He's told to round it up. There's somebody getting his hand put on her back by the copier and everybody saw. If each of them's got a kid with an inhaler then that river's going to stay how it is. When folks say "how could all of those people have gone along with it?" I'd want to know what their rent was.
+Saturdays aren't the worst of it. Suppose that somebody sees the company putting something into the river that'll make people downstream sick. Suppose that a man puts his hand on a woman's back by the copier and nine people watch him do it. If each of the nine has a child with an inhaler then the river will stay how it is and so will he. People ask afterward how so many could have gone along with it. I'd want to know what their rent was.
 
-So it isn't just that the ones who can't find work go hungry. It's that the ones who *have* it can't tell anybody the truth.
+So the rule doesn't only leave some people hungry. It buys the silence of everybody who isn't and the price is very low because the owners don't have to threaten anyone. The threat's already built into the first of the month.
 
-*People should contribute something though. If you can eat without working then what's the incentive? It isn't cruel to expect able-bodied adults to earn their keep and most people feel better when they do.*
+## Shouldn't everybody contribute something?
 
-I think that most folks do want to and that it's one of the nicest things about them. You can hardly stop a person from it. If you put twelve people at a campsite then somebody's chopping and somebody's stirring and there's one who can't do a thing with her hands and she's making them all laugh. Nobody had to be told that he wouldn't get any stew.
+*Somebody might say that if you can eat without working then there's no reason to work. It isn't cruel to expect healthy adults to earn their keep and most people feel better when they do.*
 
-It's the *or else* that I can't go along with. If somebody's feeding you on the condition then you're not contributing. You're paying. And I'd ask who it's ever really for. A man who was born with nine million dollars has never earned his keep a day in his life and I haven't heard of anybody standing over his soup. Your mother-in-law's never going to ask *him* what his plans are.
+Most people do want to be useful and I think that it's one of the nicest things about them. You can hardly stop them. Put twelve people at a campsite and somebody's chopping wood and somebody's stirring and there's one who can't do a thing with her hands and she's making the others laugh. Nobody had to be told that he wouldn't get any stew.
 
-There's all of the other ones too. She's six. He's eighty-eight. She's got lupus. That one was laid off last Tuesday along with four hundred others because somebody in another country pressed something. If you've got to have a use this week in order to eat this week then you've said something about what a person *is* and I'd want for you to say it to each of those with your eyes open.
+What I can't go along with is the *or else.* If somebody feeds you on a condition then you aren't contributing anymore because you're paying. The condition also seems to be meant for only some people. A man who inherited nine million dollars has never earned his keep for a day in his life and I haven't heard of anybody standing over his soup to ask what his plans are.
+
+Then there's everyone else whom the six words leave out. One of them is six years old and another is eighty-eight. A woman has lupus and some mornings she can't close her hands. Four hundred people got laid off last Tuesday because an executive in another country moved a number. If a person has to be of use this week in order to eat this week then you've made a claim about what a person *is.* I'd want for whoever believes it to say it to each of those people out loud.
 
 ## Getting some of your no back:
 
-If you've got any money at all left over then I'd put it in something that I called the *no* jar. It's not for a rainy day. It's for a Saturday. When there's about six weeks in it then you'll notice that your voice has changed. I know that most people haven't got six cents. I wouldn't dare to tell you to save what you haven't got.
+Money put aside helps and I'd call that jar the *no* jar. It isn't for a rainy day since it's for a Saturday. With about six weeks in it you'd notice that your voice had changed. I know that a great many people haven't got six cents left over and I wouldn't tell anybody to save what she hasn't got.
 
-A no goes a lot further if there's more than one of you holding on to it. If one of the eleven says that he can't do Saturday then he's difficult. When eleven of them say it then it's a *scheduling issue.* I'd find out who's got one stuck in his throat. You could do it out by the cars. "Do you want to do Saturday?" "God no." "Me neither." That's two.
+A no goes a lot further when more than one person's holding it. If one of the eleven says that he can't do Saturday then he's being difficult. When all eleven say so then it's a scheduling problem and the manager has to solve it. You could find out by the cars who else has one stuck in his throat. In the United States a law generally protects most private workers who talk with each other about pay and conditions even without a union and it's worth looking up who's covered before you start.
 
-When you meet somebody new then you could leave it alone for as long as you can stand to. I mean what he does. See if you can get all of the way through a supper. You'll find that you've got to ask him *something* and it'll turn out that he's got a pigeon.
+You might also leave a new person's job alone for as long as you can stand to when you meet him. See whether you can get through an entire supper. You'll have to ask him about something and it might turn out that he keeps pigeons.
 
-If your own body does that thing every time that a door opens then I'd like for you to not be ashamed of it. There's nothing the matter with your nerves. Somebody's got hold of the ladder. If you've lost the job already and you're lying there with it going around then call 211 tomorrow at nine and get them to say out loud what there is for the rent and the food. If it's telling you tonight that you've got no use and ought not to be here then it's got that from *them.* It isn't so. You weren't ever supposed to be for something. Get somebody on the phone.
+If you've already lost the job and you're lying there with it going around then call 211 in the morning and have them tell you what there is for the rent and for food. Sometimes at that hour a voice tells a person that he's got no use and shouldn't be here. That voice learned it from the six words. It isn't so because you were never supposed to be *for* something. Get another human being on the phone tonight and you can call or text 988 after a look at their website about when they'd send somebody out.
 
-I'd love to be in that office on the first day after the law had changed. Everybody's got a roof no matter what. They're all at their desks. It turns out that nearly all of them showed up because there's carpet to sell and they like each other. The door opens and he puts his head in and says "have you got a minute?" and you could hear a pin.
-
-"No" she says. "I'm in the middle of something."
-
-He stands there. You can see him sort of feel around for the ladder. Then this very odd look goes over his face and it takes him a while to work out what it is. He's *relieved.* "Okay" he says. "Later then."
+I like to imagine the first week after the law had changed and everybody had a roof no matter what. I'd guess that nearly all eleven of them would show up because there's carpet to sell and they like each other. The manager puts his head in and asks whether somebody has a minute and a woman says no because she's in the middle of something. He'd stand there for a moment and feel around for the ladder. My guess is that what he'd feel next is relief since for the first time in his career somebody's yes would mean something.
 
 ## Where the facts are from:
-
 - I didn't look anything up for this page. A good many people in the United States couldn't cover a surprise bill of a few hundred dollars out of what they've got on hand and it's been found in surveys year after year.
+- The carpet company and the people in it are made up. The rules about workers talking with each other are different for farm workers and government workers and supervisors and this isn't legal advice.

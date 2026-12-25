@@ -1,53 +1,58 @@
-# It hurts when the feeling gets back
+# Kindness can hurt a lonely person for the same reason that thawing hurts frozen fingers
 
-**Emotional energy:** She only asked if you wanted the rest of her fries and you said no thanks and then you were in the restroom with the water running so that nobody'd hear.
+**Emotional energy:** She only asked whether you wanted the rest of her fries. You said no thanks and then you were in the restroom with the water running so that nobody would hear.
 
 *This one goes along with [Emotional Frostbite](../../Gemini%20Neon/Reflections/717%20Emotional%20Frostbite%20-%20How%20Years%20of%20Isolation%20Numb%20the%20Human%20Heart%20and%20Why%20Thawing%20Out%20Always%20Hurts%20a%20Little%20Before%20It%20Heals.md) which says that when a hand quits hurting in the cold it isn't because it's warm.*
 
-Anybody who's had frozen fingers knows about the second part. It's when you get in by the stove. You'd think that'd be the nice bit. For about twenty minutes you'd give anything to go back outside. They burn and they throb and there are needles in them and you're hopping up and down on the kitchen floor with tears in your eyes and somebody's saying "that's *good.* That means they're alive."
+Anybody who's had frozen fingers knows about the second part. You get inside by the stove and you'd expect that to be the pleasant bit. For about twenty minutes you'd give anything to go back outside because they burn and throb and feel as if they're full of needles. Somebody tells you that it's good because it means that they're alive.
 
-I'd like for everyone who's been alone for a long time to have that told to them ahead of time. Nobody does it. So a person's been all right for six years. He's got it down to a routine. Then somebody's kind to him and it hurts like the devil and he figures that it must be bad for him and he goes back out in the snow.
+My claim is that the same thing happens to people who've been alone for a long time and that nearly nobody warns them. So a man's been all right for six years and has it down to a routine. Then somebody's kind to him and it hurts terribly. He decides that kindness must be bad for him and he goes back out into the snow.
 
-## How you quit feeling it:
+## How a person quits feeling it:
 
-It isn't a decision. When a body gets cold enough then it does some arithmetic. It can't keep everything warm so it pulls the blood in from the edges and takes care of the middle. You can lose a finger and go on living. So it isn't stupid and it isn't weak. It's a very old kind of wisdom and it doesn't ask you first.
+Nobody decides to go numb. When a body gets cold enough it can't keep everything warm so it pulls the blood in from the edges and takes care of the middle. You can lose a finger and go on living. That's a very old kind of wisdom and the body doesn't ask your opinion first.
 
-I think that a heart does the same thing. If you reach out and there's nobody there then it stings. If you do it a few hundred times then something in there says *that's enough of that* and calls everybody in from the edges. You quit hoping that the phone's for you. You don't look up when somebody laughs. You could sit through a wedding and it's like watching one through a window. You're not sad. That's what's so peculiar. If somebody asked you'd say "I'm just not much of a people person" and you'd believe it because you've looked and there isn't anything out there that hurts.
+I think that a heart does something similar. Reaching out and finding nobody there stings. After a few hundred times something inside says that this is enough and calls everybody in from the edges. You no longer hope that the phone's for you. You don't look up when somebody laughs. You could sit through a wedding and it's like watching one through a window.
 
-People who haven't been through it think that loneliness is a feeling. It is at first. After a few years it's more like *not having hands.*
+What's peculiar is that you aren't sad anymore. If somebody asked then you'd say that you aren't much of a people person and you'd believe it because you've looked out there and nothing in it hurts. People who haven't been through this think that loneliness is a feeling. For the first while it is. After some years it's more like not having hands.
 
-## Then somebody puts something warm in them:
+## Then something warm touches them:
 
-It's nearly always small. A big thing you could've gotten ready for. It's the fries. The dentist's assistant pats your arm. There's an old woman on the bus who falls asleep and her head goes down on your shoulder and stays there for eleven stops. You don't move. You ride right on past your street.
+The thing that starts the thaw is nearly always small. A big occasion could've been prepared for. What gets through is half a plate of fries or a dentist's assistant who pats your arm. An old woman on the bus falls asleep and her head goes down on your shoulder and stays there for eleven stops and you ride right past your own street so that you won't wake her.
 
-And then it *starts.* You've got a lump in your throat that you can't get down. You might be furious. You could go home and find that you can't stand your own apartment and you'd never minded it before. You're lying there thinking about somebody who said goodnight to you in 1994. Everything that you hadn't felt for six years is lined up outside of the door and it's all got to be let in one at a time and every one of them's got cold feet.
+After that it begins. You've got a lump in your throat and you might be furious without knowing at whom. You go home and can't stand the apartment that you'd never minded before. You lie there thinking about somebody who said goodnight to you in 1994. Six years of feelings have lined up outside of the door and each one has to be let in.
 
-Most people think that they're getting worse. I'd want to say it as loudly as I can. That isn't you breaking. That's blood.
+Most people take that to mean that they're getting worse. I'd like to say as loudly as I can that it's more likely to be the blood going back.
 
-And it's why somebody who's been alone will do something that nobody can figure out. She had a lovely time and she never called back. He'd finally met someone who was good to him and he picked a fight over a spoon. It looks as if they don't want it. They'd gotten in by the stove and it hurt and they ran.
+Knowing this explains some things that look like ingratitude. She had a lovely evening and never called again. He finally met somebody who was good to him and he picked a fight over a spoon. From the outside it looks as if they didn't want it. They'd gotten in by the stove and it hurt and nobody had told them about the twenty minutes.
 
-*Some people should be left alone though. If somebody's numb because of something terrible that happened then you can do real damage by trying to warm him up. You're not supposed to rub frostbite.*
+## Isn't it better to leave some people alone?
 
-You're not. That's just right and I'm glad that somebody said it since people get it wrong with both. You don't rub it and you don't stick it into boiling water. If the skin's going to freeze again before he's safe then you're better off not thawing it at all because that's what does the worst harm.
+*Somebody might say that if a person's numb because of something terrible then you can do real damage by trying to warm him up. You're not supposed to rub frostbite.*
 
-So I'd take all of that and use it. Don't grab him. Don't throw a surprise party. If you show up with nine people and a lot of love on a Saturday and then nobody hears from you until June then you've thawed it and put it back out in the snow and I'd have rather that you hadn't. What it wants is lukewarm and it wants it *again.* It's a cup of something on a Wednesday and another one on the next Wednesday. It's someone who'll sit there and doesn't need for him to be doing any better.
+You aren't and I'm glad that somebody brought it up because the first aid is right for both. Frostbitten skin shouldn't be rubbed and it shouldn't go into boiling water. If it's going to freeze again before the person's safe then it's better not to thaw it yet because freezing twice does the worst harm.
 
-And he's the one who's got his hand on the tap. If he says that it's enough for today then it's enough.
+I'd take that rule very literally with people. Suppose that you show up on a Saturday with nine friends and a lot of love and then he doesn't hear from any of you until June. You've thawed him and put him back out in the snow. I'd sooner that you hadn't gone.
 
-There's a whole other thing if what happened to him was that somebody hurt him. He might want for whoever's by the stove to be a person who knows about burns. I'd never tell anybody that he's got to feel all of that by himself in order to be brave.
+What helps is lukewarm and it's the same thing again next week. You bring a cup of something on a Wednesday and you're there on the following Wednesday too. You sit with him and don't need for him to be doing any better. He's the one who decides how warm it gets and when he says that it's enough for today then it's enough.
 
-## If it's started:
+If what happened to him was that somebody hurt him then he may want for the person by the stove to be somebody who's trained in burns. A good counselor can be that and can cost more than he has so a clinic with a sliding price or a group that meets for nothing might be the way in. No one should be told that he has to feel all of it by himself in order to be brave.
 
-If you're in it right now then get something warm in your hands. I mean really. A mug would do. Then tell yourself what it is out loud. "This is the part that hurts since it's getting better." You don't have to do anything about 1994. It'll knock and you could just say "I see you. Sit down."
+## If it's started in you:
 
-I'd tell whoever had the fries. You needn't explain it. "That was nice of you and I went and cried in the bathroom. It's been a while." She'll never get over it. I'd be surprised if she didn't have a hand or two of her own that she can't feel.
+Get something warm into your hands and I mean that in the ordinary way because a mug would do. Then say out loud what's happening. *This is the part that hurts since the feeling's getting back.* You don't have to do anything about 1994 tonight. It'll knock and you could tell it that you see it and that it can sit down.
 
-Try and have it be a little and often. If it's been six years then I wouldn't go to a big dinner. I'd get a regular seat somewhere. I'd let one person know my name. If it hurts so badly when you get home that you'd do anything to have it stop then wait for the twenty minutes. It does ease off. If what it's telling you is that you ought to be dead then please don't be by yourself in that kitchen with it. It's the needles talking. You could have somebody on the line who'll hop up and down with you. There's 988 and you could look up beforehand how they decide about sending somebody out.
+I'd tell the person with the fries. You could say that it was nice of her and that you went and cried and that it's been a while. She'd probably remember it for the rest of her life and she might turn out to have a finger or two of her own that she can't feel.
 
-There's one more thing about frostbite and I can't leave it out. A person doesn't get it from having bad fingers. It was *cold* out there. Somebody'd locked the door. If a million people have all gone numb in the same winter then you could go around to each one of them with a pair of mittens and I'd be glad if you did. I'd also want for somebody to go down and find out who's got the key to all those buildings with the lights off and tell him that it's twenty below and that there are people out here who've quit complaining.
+After six years I wouldn't begin with a big dinner. A regular seat somewhere is better and so is letting one person there learn your name. When you get home and it hurts so badly that you'd do anything to make it stop then remember that thawing eases off. If what it's telling you is that you ought to be dead then please don't stay alone in the kitchen with it. Get somebody on the phone who'll hop up and down with you. You can call or text 988 and look beforehand on their website at how they decide about sending somebody out.
 
-He might take it for good news that it's gotten so quiet.
+## Who left them out in it?
+
+One more thing about frostbite is that people don't get it from having bad fingers. It was cold out there and somebody had locked the door.
+
+So when a million people have all gone numb in the same winter I'd be glad to see somebody go around to each of them with mittens. I'd want somebody else to go downtown and find out who's got the keys to the empty buildings and who shut the last three places where a person could sit for an hour without buying anything. A man who's put out by armed deputies when the rent goes up loses the neighbor who knew his name along with the roof. After it's happened to him twice he stops learning names. That isn't a personality.
+
+The owners and the council members may not notice because people who've gone numb don't complain. They might even take it for good news that it's gotten so quiet. Somebody ought to tell them what it means when a hand quits hurting at twenty below.
 
 ## Where the facts are from:
-
 - I didn't look anything up for this page. That thawing out hurts and that you shouldn't rub frostbite or thaw it if it's likely to freeze again is ordinary first aid.

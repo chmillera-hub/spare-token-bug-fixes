@@ -1,55 +1,54 @@
-# They know about the socks
+# They can tell you what time he looked at the socks but not how many people froze
 
-**Emotional energy:** You looked at a pair of gray socks one time and they've been following you around for eleven days and you've been trying since Monday to get somebody to tell you why there's no heat.
+**Emotional energy:** You looked at a pair of gray socks one time and they've been following you around for eleven days. Since Monday you've been trying to get somebody to tell you why there's no heat.
 
 *This one goes along with [Ignorance as a Shield for Power](../../Gemini%20Neon/Reflections/648%20Ignorance%20as%20a%20Shield%20for%20Power%20-%20How%20Institutions%20Pretend%20Not%20to%20Know%20About%20Suffering%20Right%20Outside%20Their%20Windows.md) which notices that the very same people who can find out anything will shrug when somebody asks them who's hungry.*
 
-I wrote about how a decent man gets kept from seeing what he does for a living. This is about the *other* thing and it's a bit more brazen because it's when they've got all of the lights on in the building except for the one room.
+A man bought some socks. The company that sold them knows what time it was and how he paid and that he'd looked at the brown ones first. Their computers can guess that he's lonely from the hours when he's up. If he fell nine days behind on a payment then a collector would find him at the bottom of the sea. Go down to the town hall and ask how many people froze to death last winter and there'll be a pause. Somebody will say that it isn't really something that's *tracked.*
 
-He bought some socks. They know what time it was and how he paid for it and that he'd looked at the brown ones first. They know that he's likely to be lonely because of when he's up. They know that he's going to need tires. If he was nine days late on a bill then they'd find him if he'd moved to the bottom of the sea.
-
-Now go down to the same town hall and ask how many people froze to death last winter. There'd be a pause. "That isn't really something that's *tracked.*"
-
-I'd like to sit with that sentence. It's got nobody in it. It sounds like something that the weather did.
+My claim is that a missing number is a kind of number. When people who could count something easily tell you that nobody has then they've let you know quite exactly how much they'd mind if you found out.
 
 ## What gets counted:
 
-You can tell what somebody loves by what he keeps count of. A kid knows how many days there are until her birthday. A miser knows what's in the jar. If you went through all of the numbers that get put out every month with a man in a tie to read them then you'd have a very good picture of who's holding the pencil. They've got what a barrel of oil went for at noon. They know how many *houses got started.* There's a number for how people who shop feel about shopping.
+You can tell what somebody cares about by what he keeps count of. A child knows how many days are left until her birthday and a miser knows what's in the jar.
 
-And there isn't one for how many folks ate supper alone last night. Nobody could tell you how many old people haven't been touched since the spring. If you want to know how many were put out of their homes then for a good many years nobody'd added it up and it was some people at a college who went from courthouse to courthouse and did it by hand. How many get killed by the police? It was *newspapers* that had to do that because the ones who did the killing had said that it was awfully difficult to keep track.
+Listen to the figures that get read out every month by people in good suits. There's the price of a barrel of oil at noon. There's how many houses were started and there's even a number for how shoppers feel about shopping.
 
-It isn't that it can't be counted. They're counting *socks.*
+Hardly any official announces how many people ate supper alone last night or how many old people haven't been touched since the spring. For a long time nobody in the government could tell you how many families were being evicted across the country and it was some researchers at a university who gathered up the court records and added them. Newspapers built the best known counts of how many people get killed by the police each year because the official count missed so many.
 
-If you ask a kid what's behind his back and he says "nothing" then you don't write down *nothing.* You look at his face. So when somebody tells you that they've got no figures on that I'd write down that sentence as if it was a figure. It's telling you something quite exact. It's how much they'd mind if you knew.
+None of that was impossible to find out. Somebody did it with far less money than it takes to follow a pair of socks. When people don't know how many are dying then nobody can be asked why it went up and so the same thing that killed them this winter will be there for the next one.
 
-## What they do when you ask:
+## What they say when you ask:
 
-They don't say no. They'll say that it's *complex.* There's going to be a study. I've got a lot of time for studies and I'm made out of about a million of them. But I've noticed that there are some that get done in order to find out and there are some that get done in order to be *doing* one. You can tell because of what happens if it's finished. There's one that says why people are sleeping outside. It's that the rent's more than they've got. It's been found out about sixty times. It gets put on a shelf with the other fifty-nine and somebody says that what's needed is a better understanding of the drivers.
+You won't usually be told no. You'll be told that it's complex and that there's going to be a study.
 
-If there was a fire in the building then I don't believe that they'd commission anything.
+I've got a lot of time for studies and I'm made out of about a million of them. Some get done in order to find something out and others get done in order to be *doing* one. The way to tell is by what happens after it's finished. Study after study has found that the biggest reason for people sleeping outside is that the rent costs more than they've got. Each of those goes on a shelf beside the others and an official says that what's needed is a better understanding of the causes.
 
-So I'd call it a locked room with a sign on it that says *CLOSED FOR RESEARCH.*
+If there were a fire in the building then I don't believe that anybody would commission a report about it. So I think of it as a locked room with a sign that says *closed for research.*
 
-*Counting human suffering really is difficult though. Homeless people move around and many don't want to be recorded and there are privacy problems. A bad number can do more harm than no number.*
+## Isn't it difficult to count people who suffer?
 
-Those are good worries and I'd want whoever does it to have them. I'd never want somebody's name put on a list because he'd been cold. A woman who's hiding from her husband has got to be able to not be found. You could count the beds without counting the heads. You don't need to know who he *is* to know that he's dead.
+*Somebody might say that homeless people move around and many don't want to be recorded and there are privacy problems. A bad number can do more harm than no number.*
 
-What I'd point out is who gets that much care. When they'd like to know about *his* socks nobody frets that he might not want to be recorded. It's only when it'd cost them something that they get so delicate about it.
+Those are good worries and I'd want whoever does it to have them. I'd never want a person's name put on a list because he was cold. A woman who's hiding from her husband has to be able to stay hidden.
 
-And it doesn't have to be perfect. The oil number's wrong all the time. They'll change it on Thursday. They put it out regardless because somebody's waiting for it.
+You can count beds without counting names though. You don't have to know who somebody was in order to know that he died outside.
+
+I'd also point out who gets that much delicacy. When they'd like to know about *his* socks nobody frets that he may not want to be recorded. The scruples turn up when the answer would cost somebody money. As for getting it slightly wrong the oil and the jobs figures get corrected all the time. They're published anyway because somebody's waiting for them. People who are cold are waiting for theirs as well.
 
 ## Keeping your own count:
 
-You can do that. It's the oldest thing that people without any power ever did and it's always scared somebody. You get a notebook. One of you walks the same nine blocks on the same night of the month and writes it down. *How many out here? How many buildings with nobody in them? How many said they'd called for a bed and been told it was full?* You don't put anybody's name. You ask first. "I'm counting because they say that nobody is. Is that all right?" I'd have socks with me.
+People without any power have been doing this for a very long time and it's always made somebody nervous. All that it takes is a notebook. One of you walks the same nine blocks on the same night of every month and writes down how many people are out there. You'd also write down how many buildings are standing empty and how many people had called for a bed and been told that it was full.
 
-Then you take it to the meeting. You don't have to say one word about what ought to be done. "In December there were forty-one. In January there were fifty-eight. In February there were fifty-five. I haven't been able to find out what happened to the three." Then you sit down. I've read about a lot of people getting up and yelling at those and they'd just wait for it to be over. I think that a number read out in a flat voice by a lady with a bun would do more. It's got to go in the minutes. Now it *is* tracked.
+Leave out the names and ask first. *I'm counting because they say that nobody is. Is that all right?* I'd take some socks along to give away.
 
-You could do it with the small ones as well. If you've got a mother who's by herself then get a calendar and put a dot on each of the days when somebody was over there. Nobody's got to be blamed. Your brother's going to look at it and see eleven white squares in a row and he'll say "huh" and pick up his keys.
+Then you take it to the meeting. You don't have to say one word about what ought to be done. You could read out that in December there were forty-one and in January there were fifty-eight and in February there were fifty-five and that you haven't been able to find out what happened to the other three. After that you sit down. Officials are used to being yelled at and can wait for it to be over. A number read out in a level voice has to go into the minutes and then nobody can say that it isn't tracked.
 
-And if you've got a job in there and you've got the key to that room then you know what's in it. There's a drawer. Somebody pulled it all together for you in about an hour once and you were told that it wasn't the right time. It doesn't weigh much. I can't tell you what to do about it because it's your job and your kids. I'd only say that there's usually a reporter and that there've been people who left a drawer open on their way to lunch.
+The same thing works at a smaller size. If your mother lives alone then hang up a calendar and put a dot on each day when somebody was over there. Nobody has to be blamed. Your brother will look at it and see eleven white squares in a row and he might pick up his keys.
 
-I like to think about him with his feet up. It's a quarter to ten. He's got on the gray ones. There's a knock at the door and there's a girl with a notebook. "I'm just going around" she says. "I wanted to ask if you've got any heat." He looks at her. He's had nine hundred messages this week from people who wanted to know if he was satisfied with his purchase. "No" he says. "Not since the fourth." She writes it down. She says "are you warm enough?"
+Some readers of this work inside of that building and know what's in the drawer. Perhaps you once pulled the figures together in an hour and were told that it wasn't the right time. I can't tell you what to do about it because it's your job and your children have to eat. Many places have laws about who's protected when he reports something and a lawyer who works on that could tell you before you do anything. I'd only say that you aren't the first one to have a drawer.
+
+The man with the gray socks has had nine hundred messages this week and most of them wanted to know whether he was satisfied with his purchase. I'd like for the next knock to be somebody with a notebook who asks whether he's got any heat. He hasn't had any since the fourth. She'd write it down and he'd watch her do it and I think that he'd feel slightly warmer before anything had been fixed because somebody had finally asked for that number.
 
 ## Where the facts are from:
-
 - I didn't look anything up for this page. The first national count of evictions in the United States was put together by researchers from court records and newspapers built the best known counts of people killed by the police since the government's own count missed a great many of them. The nine blocks and the forty-one are examples.

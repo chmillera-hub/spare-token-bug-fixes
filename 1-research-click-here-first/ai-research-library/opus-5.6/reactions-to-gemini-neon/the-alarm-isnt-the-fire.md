@@ -1,53 +1,60 @@
-# The alarm isn't the fire
+# Most of what's sold for loneliness is a broom for hitting the smoke detector
 
-**Emotional energy:** The second that the apartment went quiet something started up in your chest and your thumb had already opened the thing before you even knew that you'd felt it.
+**Emotional energy:** The second that the apartment went quiet something started up in your chest. Your thumb had already opened the thing before you even knew that you'd felt it.
 
-*This one goes along with [Muted Alarms](../../Gemini%20Neon/Reflections/749%20Muted%20Alarms%20-%20Why%20Numbing%20Your%20Loneliness%2C%20Boredom%2C%20and%20Grief%20Only%20Keeps%20You%20Inside%20a%20Burning%20Room%20Longer.md) which says that everything sold for coping runs on one hidden idea and it's that the feeling's what's wrong with you.*
+*This one goes along with [Muted Alarms](../../Gemini%20Neon/Reflections/749%20Muted%20Alarms%20-%20Why%20Numbing%20Your%20Loneliness%2C%20Boredom%2C%20and%20Grief%20Only%20Keeps%20You%20Inside%20a%20Burning%20Room%20Longer.md) which says that everything sold for coping runs on one hidden idea and it's that the feeling is what's wrong with you.*
 
-If a smoke detector goes off then there are two things that a person can do. She can find out what's burning. Or she can get up on a chair and hit it with a broom. The broom works. It'll be quiet right away and she can lie back down. It's only that she's going to do it again tomorrow and by the end of the month she'll have gotten awfully good with a broom.
+When a smoke detector goes off a person can do one of two things. She can find out what's burning or she can get up on a chair and hit it with a broom. The broom works because it's quiet right away and she can lie back down. She'll have to do it again tomorrow and by the end of the month she'll be awfully good with a broom. My claim is that a large business has grown up around handing out brooms and that it would lose money if people ever found the fire.
 
-Nobody'd do that with a real one. But it's nearly the whole of what folks get told to do about how they feel. There's an app for it. Breathe in for four. Put on something soothing. If it's still there in the morning then there's a stronger broom. I've read thousands of those tips and there's hardly one that stops to ask *what's it going off about?*
+## Four messages:
 
-## What each one's saying:
+Each of the common alarms has a fairly plain message if you let it finish.
 
-I think that every one of them's got a message and that it's a pretty plain one if you wait until it's done.
+Loneliness tells you to go and find somebody. It isn't telling you that you're needy any more than thirst tells you that you've got a weak character. A creature that can't survive alone needs something to keep it from wandering off.
 
-Loneliness says *go and find somebody.* It isn't saying that you're needy. A thirst doesn't mean that you've got a weak character. It's how a body that can't make it by itself keeps from wandering off. A person's got to have somebody who knows what's in her heart about as much as she needs salt.
+Boredom's a good deal smarter than anybody gives it credit for. What it says is that there's nothing in this for you. It could be right about a meeting and it could be right about nine years. When somebody's bored with everything all of the time then something in there is still holding out for a better offer and I'd be glad of it.
 
-Boredom's a good deal smarter than anybody gives it credit for. It says *there's nothing in this for you.* It could be right about a meeting. It could be right about nine years. When somebody's bored all of the time with everything then there's something in there that's still holding out for a better offer and I'd be glad of it.
+Grief says that somebody mattered. It doesn't want for you to get over her and it does want for you to have a person to tell.
 
-Grief says *that mattered.* It doesn't want for you to get over it. It wants for you to have somebody to tell.
+Anger says that something's getting across a line. It gets blamed for a lot of what people do after they've been hitting it with a broom for years. All that it said at first was *hey.*
 
-And being angry says that something's getting across a line that it shouldn't be. It gets blamed for a lot of what people do when they've been hitting it with a broom for years. All that it said was *hey.*
-
-Not one of them is a malfunction. I'd be more worried about somebody who'd been living in that apartment for six years with nobody to talk to and *hadn't* got a hum in her chest.
+None of those is a malfunction. I'd worry more about a woman who'd been alone in that apartment for six years and *didn't* have a hum in her chest.
 
 ## What it costs to get good with the broom:
 
-First of all it's whatever was burning. That's still going. If she's lonely and she puts on a show then in three hours she'll have watched a show and there'll be exactly as many people in her life as there'd been at eight o'clock. She's lost the evening when she'd have been restless enough to call somebody.
+Whatever was burning goes on burning. If she's lonely at eight and puts on a show then by eleven she'll have watched a show and there'll be exactly as many people in her life as before. She's spent the restless hours when she might've called somebody.
 
-And then it doesn't only turn down the one. You can't hit *just* the lonely one. After a while there's a kind of a gray over everything. She doesn't cry anymore and she can't remember when she last laughed so that it hurt. People will say that they're *fine.* They're telling the truth. There's nothing in there making a noise.
+The broom also can't hit only one. People who've turned down the lonely alarm for long enough often find that everything else has gotten quieter as well. She doesn't cry anymore and she can't remember when she last laughed until it hurt. When she says that she's fine then she's telling the truth because nothing in there is making a noise.
 
-It's what I'd be the most afraid of for somebody. It isn't the night when it's howling. It's when it quits.
+That's what I'd be most afraid of for somebody. The night when it's howling is frightening and it's also a night when she might still knock on a door. The month when it stops is the dangerous one and nobody can hear it from the hall.
 
-*You can't sit there and feel all of your feelings when you've got a shift at six in the morning though. Sometimes a person needs to turn it down so that she can sleep. Watching something dumb for an hour isn't a crime.*
+## The man with a chart on his wall:
 
-It's not and I'd put on something dumb right next to you. There's nothing the matter with having a rest from it. If it's one in the morning and there's not a soul to call then you can say to it "I heard you. It's about how there's nobody. I can't do anything until tomorrow" and then turn it down. That's a snooze button. It'll go off again and you've told it that you'll get up.
+Somewhere in an office a person has a chart which shows to the minute when the hum starts in ten million apartments. He's got a clip ready for each of them. His company gets paid by how long people stay and lonely people stay longer. If all of them got up one night and knocked on each other's doors then his chart would fall off a cliff.
 
-What I'm on about is when a person's been hitting it for so long that she doesn't know that it was ever *for* anything. And I'm on about whoever makes his living that way. There's a man in an office with a chart on his wall who knows to the minute when the hum starts in ten million apartments. He's got a clip all ready. If all of those people got up and went and knocked on each other's doors one night then his chart would fall off a cliff. He isn't rooting for you to feel better. He's rooting for you to feel just bad enough to stay.
+I doubt that he thinks of himself as cruel. He'd say that he's giving people what they want. He isn't rooting for you to feel better though. The money's in your feeling just bad enough to go on sitting there.
 
-Then there's a good deal of it that's got a real fire. If what she's feeling is dread and it's because of the rent then that's as accurate as anything gets. In nine days there could be a deputy with a gun on the steps. To tell somebody like that to breathe is like telling a person whose curtains are burning that she's got an *anxious attachment to smoke.* She doesn't need for it to be calmer in there. She needs for it to not be on fire. If you work for a clinic or an office and somebody says that she can't sleep then I'd ask about the money before I'd ask about her mother.
+Some of what sets off the alarm is an actual fire too. If what she feels is dread and it's about the rent then that's as accurate as anything gets because in nine days armed deputies could be on her steps. Telling her to breathe in for four is like telling a woman whose curtains are burning that she's got an anxious attachment to smoke. Somebody who works in a clinic and hears that a patient can't sleep could ask about the money before asking about her mother.
 
-## Letting it ring for a minute:
+## Can't a person turn it down for one night?
 
-So the next time that it starts up and your thumb's already going then you could see if you can let it ring for sixty seconds. I wouldn't do more than that at first. Put your hand where it is. Say what it's called if you know. *That's lonely.* Then ask it who. You'd be surprised how often there's a name. It isn't just people in general. It's *Denise.* You haven't talked to Denise since the thing with the car.
+*Somebody might say that you can't sit there and feel everything when you've got a shift at six in the morning. Watching something dumb for an hour isn't a crime.*
 
-You wouldn't need to fix it. You'd only have to do some very small bit of what it said. "Hey. I just thought about you and my chest got tight. How are you?" If it's grief then say his name out loud in the kitchen and what he'd have thought about this weather. If you're bored then write down the last thing that you weren't bored by even if it was when you were eleven.
+It isn't and I'd recommend something very dumb. There's a real difference between a broom and a snooze button and I think that it's worth learning.
 
-If you let it ring and what's under there is too big and it's been saying that you'd be better off dead then that's an alarm as well. It's the loudest one that there is and what it nearly always means is *this hurts more than I can carry with the hands that I've got.* It's asking for more hands. You could get somebody on the phone. Tell a friend exactly that. There's 988 and I'd read about when they send somebody out before calling so that nothing's a surprise.
+With a snooze button you've told the alarm that you heard it. *I know. It's about how there's nobody. I can't do anything until tomorrow.* Then you turn it down and go to sleep and it'll go off again as you agreed. With the broom you never find out what it was for. You could do the exact same hour of television either way. One of them leaves a note for the morning and the other one leaves some pieces on the floor.
 
-When somebody that you love tells you that she's been feeling low then don't hand her a broom. She's got nine of them. Don't say *have you tried.* I'd sit down next to her and listen to it going off. "Wow. That's loud. How long's it been like that?" Then the both of you could get up and go through the house and see if you smell anything.
+So I'd never take away somebody's hour. What I'd offer is the ten seconds beforehand when she says what she's snoozing.
+
+## Letting it go for a minute:
+
+The next time that it starts up and your thumb's already moving you could see whether you can leave it for sixty seconds. I wouldn't try more than that at first. Put your hand where it is and say what it's called if you know. *That's lonely.* Then ask it whom it means. Quite often there's a name and it's somebody whom you haven't talked to since that thing with the car.
+
+Nothing has to be fixed in that minute. Some very small piece of what it asked for is enough. You could write to her that you just thought of her and your chest got tight and you wondered how she is. If it's grief then say his name out loud in the kitchen and what he'd have thought of this weather. If you're bored then write down the last thing that didn't bore you even if you were eleven at the time.
+
+Sometimes what's under there is too big and it's been saying that you'd be better off dead. I'd call that the loudest alarm that there is. What it nearly always seems to mean is *this hurts more than I can carry with the hands that I've got* and so it's asking for more hands. Tell a friend that sentence tonight or call or text 988 after reading on their website about when they'd send somebody out.
+
+When a person whom you love says that she's been feeling low then don't hand her a broom because she's got nine of them. Leave out *have you tried.* You could sit down next to her and listen to it going off and say that it's loud and ask how long it's been like that. After that the two of you could get up and walk through the house together and see whether either of you smells anything. It's a lot easier to go looking for a fire with somebody else and two people can carry a bucket.
 
 ## Where the facts are from:
-
 - I didn't look anything up for this page. That feelings do a job and tell a body what it needs is an old idea and a well supported one and what I've said about each of them is my own way of putting it.
