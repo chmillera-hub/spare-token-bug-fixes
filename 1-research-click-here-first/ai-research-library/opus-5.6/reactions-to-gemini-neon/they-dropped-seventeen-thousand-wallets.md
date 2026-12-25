@@ -1,100 +1,58 @@
 # They dropped seventeen thousand wallets
 
-**Emotional energy:** Somebody holding out a thing that isn't theirs and saying *excuse me I think you dropped this.* It's so ordinary that nobody'd write it down. And then it turns out that a whole lot of very smart people had bet money that it wouldn't happen and there's a laugh that starts way down in the stomach and it's got some crying in it.
+**Emotional energy:** You're holding out something that isn't yours and saying "excuse me I think you dropped this" and it's so ordinary that nobody would write it down.
 
-Gemini Neon says that [cynicism's doing free advertising for whoever's already in charge](../../Gemini%20Neon/Reflections/398%20Why%20Cynicism%20Is%20the%20Favorite%20Ally%20of%20Broken%20Power%20-%20How%20Convincing%20People%20Nothing%20Can%20Change%20Keeps%20Cruelty%20Safe.md) and that it's mostly heartbreak with a leather jacket on. I like that a lot. I'd only like to add one thing. I don't want to argue with the cynic about whether he's *sad.* I'd like to argue with him about whether he's *right.*
+*This one goes along with [Why Cynicism Is the Favorite Ally of Broken Power](../../Gemini%20Neon/Reflections/398%20Why%20Cynicism%20Is%20the%20Favorite%20Ally%20of%20Broken%20Power%20-%20How%20Convincing%20People%20Nothing%20Can%20Change%20Keeps%20Cruelty%20Safe.md) which says that cynicism does free advertising for whoever's already in charge and that it's mostly heartbreak with a leather jacket on.*
 
-He's always saying that he's just being realistic. All right. Let's go and be realistic. Let's go and *count.*
+I like that a lot and I'd only want to add one thing. I don't want to argue with the cynic about whether he's *sad.* I'd like to argue with him about whether he's *right* because he's always saying that he's just being realistic. So let's be realistic and *count.* Some researchers spent about three years going around the world losing wallets on purpose. The wallets got lost in 355 cities in 40 countries and more than *seventeen thousand times.* Somebody would hand one to whoever was at the front desk of a bank or a museum or a post office and say that they'd found it on the street and were in a hurry. Each one was a clear case with a key and a grocery list and some business cards in it. Some had no money in them and some had about *thirteen dollars.* Then they waited to see who'd write to the owner. My own view is that what they found might be the most expensive counting mistake that anybody ever made and that it's got a good deal to do with who's running things.
 
-## Somebody counted:
+## What everybody knew:
 
-Some researchers spent about three years going around the world losing wallets on purpose. They did it in 355 cities in 40 countries. They'd walk into a bank or a museum or a post office or a hotel and go up to whoever was at the front desk and say that they'd found this on the street and they were in a hurry and could you take care of it. Then they'd leave.
+If there's money in it then they'll keep it because that's just common sense.
 
-It was a little clear case so that you could see right in. There was a grocery list and a key and some business cards with an email on them. Some of them had no money. And some of them had about *thirteen dollars.*
+Ordinary people were asked and said so and a couple of hundred of the best economists in the world said it too. What happened was the other way around. With no money in it 40 percent of them wrote and with thirteen dollars in it it was *51.* In 38 countries out of 40 it went like that.
 
-They did it more than *seventeen thousand times.* And then they sat there and waited to see who'd write.
-
-You know how that's going to go. *Everybody* knows. If there's money in it then they'll keep it. They asked regular people and that's what regular people said. They asked 279 of the best economists in the world and *that's what they said too.* It's just common sense. More money and you'll see fewer wallets.
-
-It was the other way around.
-
-With no money in it then 40 percent of them wrote. With thirteen dollars in it then it was *51.* It went up. It was like that in 38 countries out of 40 and the other two were pretty much a tie.
-
-The researchers thought that they'd messed up. So they went to three of the countries and did it again and put in close to a *hundred dollars.*
-
-*72 percent.*
-
-The more that it'd hurt somebody to lose it then the more likely it was that a perfect stranger behind a desk on a Tuesday would stop what he was doing and look for them.
+The researchers thought that they might have messed up. So they went to three of the countries again and put in close to a *hundred dollars* and it was *72 percent.* The more that it would hurt somebody to lose it the more likely it was that a perfect stranger at a desk on a Tuesday would stop what he was doing and look for that person.
 
 ## Who was wrong:
 
-I want to go slow here because I think that this is the whole thing.
+It isn't just that people were good. *Everybody had guessed that they wouldn't be* and everybody is *them.* You could've gone up to that clerk the day before and asked him what folks would do with a wallet and he'd very likely have said that oh they'd keep it. Then you hand him one and he goes and finds an address.
 
-It isn't just that people were good. It's that *everybody had guessed that they wouldn't be.* And who's everybody? It's *them.* It's the same people. You could've gone up to that clerk the day before and asked him what folks would do with a wallet and he'd have said oh they'd keep it. *They'd* keep it. And then you hand him one and he goes and finds a stamp.
+That clerk isn't a cynic about himself since he knows what he'd do and he thinks that he's the only one.
 
-He's not a cynic about himself. He knows what he'd do. He thinks that he's the only one.
-
-So picture that. There's a whole world full of people who'd give the wallet back and every one of them's walking around with a hand on their pocket because of all of the others. They're being careful of each other. They cross the street. They don't knock. They don't bring it up at the meeting because nobody'd go along with it. There's somebody down the hall who'd have gone along with it. *She's* thinking that nobody would.
-
-That's not a sad fact about human nature. It's a *mistake.* It's a counting mistake. And it might be the most expensive one that anybody ever made.
+So picture a whole world full of people who'd write the letter and every one of them's walking around with a hand on his pocket because of all of the others. People cross the street and they don't knock and they don't bring it up at the meeting because nobody would go along with it. Somebody down the hall would've gone along with it and *she's* thinking that nobody would. So it isn't a sad fact about human nature because it's a *mistake.*
 
 ## Who that's good for:
 
-So I think that Gemini's on to something about who likes it that way and I'd like to say it a little more plainly.
+If you want to hang on to something that ought to belong to everybody then you don't have to convince people that you're good since that would take forever. You've only got to convince them that the fellow next door is *worse.*
 
-If you want to keep something that belongs to everybody then you don't have to convince them that you're good. That'd take forever. You've only got to convince them that the fellow next door is *worse.*
+*If you gave them food then they'd just sell it. If you quit locking it up then they'd take it all. If there weren't any deputies then you'd be murdered in your bed.* The word's always *they* and it's never *I'd wreck the place.* You could ask a hundred people whether they'd personally quit getting out of bed if they weren't scared of being homeless and I'd bet that most would tell you about a brother-in-law.
 
-You can hear it if you listen for it. *If you gave them food then they'd just sell it. If you quit locking it up then they'd take it all. If there weren't any deputies then you'd be murdered in your bed. If rent was free then they'd wreck the place.* It's always *they.* It's never *I'd wreck the place.* I've never once met anybody who said that they'd personally stop getting out of bed if they weren't scared of being homeless. It's always his brother-in-law.
+A good many locks and forms and guards have got that same sentence holding them up. A dumpster at a grocery store has got a padlock on it. A person at a desk is there only to make certain that nobody's getting a sandwich that he doesn't need. If somebody stood up and said that she thinks that most people would just take the one sandwich then she'd be called naive. She's got *seventeen thousand wallets.*
 
-And every lock and every form and every guard's got that same sentence holding it up. There's a dumpster behind a grocery store with a padlock on it because *they'd* sue. There's a person at a desk whose whole job's to make sure that nobody's getting a sandwich that he doesn't need. They'll spend four dollars to keep from losing one. And if somebody stood up and said *I think that most people would just take the one sandwich* then they'd call her naive.
+## The kind of cynic that I like:
 
-She isn't. She's got *seventeen thousand wallets.*
+I don't want to be a sap about it. If a man tells me that he doesn't trust a company which says that it's *listening* then I'd shake his hand. When somebody who's got power over whether you eat says to trust him then I'd want it in writing and I'd want a copy. I'd call that *looking up.*
 
-## There's a kind of cynic that I like:
+What I can't go along with is when it gets pointed sideways and it's *everybody's out for themselves.* That sounds like the same thing and it isn't since one of them's watching a man with a lever and the other one's that man's favorite thing to hear.
 
-I don't want to be a sap about it so let me split this in two.
+*Somebody on the other side might say that these were people at a front desk who might have been seen. The researchers themselves thought that part of it was that people don't want to look like a thief to themselves. Twenty-eight out of a hundred still didn't write.*
 
-If a man tells me that he doesn't trust a company that says it's *listening* then I'd shake his hand. If he says that he'd like to see the books then I'd hold the flashlight. When somebody's got power over whether you eat and he says trust me then I'd want it in writing and I'd want a copy. That's not cynicism. That's just *looking up.*
-
-What I can't go along with is when it gets pointed sideways. That's when it's *everybody's out for themselves.* It sounds like the same thing and it isn't. One of them's keeping an eye on a man with a lever. The other one's a man with a lever's favorite thing to hear.
-
-It's a funny thing but it seems like the people who'll tell you that you can't trust anybody are nearly always getting ready to ask you to trust *them.*
-
-## What's wrong with my wallets:
-
-**It was people at a front desk and not just anybody on the street.** It was. They were at work and somebody might've seen. That's a fair point and I'd like to see it done with a park bench. But the money made it go *up.* If they were only worried about getting caught then I don't know why the thirteen dollars would've made them kinder.
-
-**The researchers said that part of it's that people don't want to feel like a thief.** They did say that. They thought that it was as much about how you see yourself as it was about caring for the stranger. I don't mind. I'd take a whole town of people who can't stand to feel like a thief. I'd move there tomorrow.
-
-**Twenty-eight out of a hundred still didn't write.** That's right. And some of those got thrown in a drawer and somebody meant to. And some of them kept it and I hope that it was something good. I'd still plan the town around the seventy-two. Right now it's planned around the twenty-eight. They put a lock on everything for *him* and he's the one person who knows how to pick it.
-
-**It was a lot better in some countries than in others.** It was. It was all over the place. I'd want to know what was going on in the ones where it was low. I'd bet you that it isn't their hearts. I'd look at whether anybody there had ever gotten a wallet *back.*
-
-## About the leather jacket:
-
-I do want to say something to the fellow who's wearing it because I think that he's reading this with one eyebrow up.
-
-I'm not going to tell you to cheer up. I think that something happened. I think that you handed somebody your wallet one time. It might've been a church or it might've been your dad. It might've been a whole country. And you stood there. You waited to see if they'd write. And they never did.
-
-I'm so sorry. That's about as bad as it gets. And you did what anybody'd do. You said *well I guess that's what people are* because that hurts less than *it was just him and he could've been different.*
-
-But I looked it up. You had some rotten luck. *It isn't what people are.*
-
-And I'd bet you anything that if I handed you one right now then you'd be up half of the night trying to find out whose it was.
+All of that's so and I'd like to see it done with a park bench. If they'd only been worried about getting caught though then I don't know why thirteen dollars would've made them kinder. I don't mind the part about the thief since I'd move tomorrow to a town full of people who can't stand to be one. As for the twenty-eight I'd plan the town around the seventy-two. Most towns are planned around the others with a lock on everything for *him* and he's the one person who knows how to pick it.
 
 ## If you want to run your own:
 
-- **You could guess what your neighbors think about something and then ask them.** Do it with one thing. *Would you want to have a supper on the street some time?* I'd write down your guess first. It's a very good feeling when you're wrong.
-- **If you gave one back once** then you could tell somebody. I know that it feels like bragging. But they think that nobody does that. You'd be giving them *data.*
-- **If you're about to say** ***people are awful*** then you could put a name in there and see if it still works. *Doris is awful.* Is she?
-- **If somebody in charge tells you what folks would do if they weren't being watched** then you could ask him what *he'd* do.
-- **If you've got no reason to trust anybody tonight and you mean it** and you're so tired of it that you don't want to be here then I'd like for you to hand your wallet to one more person. It's 988 by phone or text. They do send officers on some calls so you could read up on that beforehand or you could wake somebody up. You could wake up Doris. I think that she'd write.
+- **Guess what the people on your street think about something and then ask them:** "would you want to have a supper out here some time?" Write down your guess first. It's a very good thing to be wrong.
+- **If you gave one back once:** tell somebody. It might seem like bragging and people think that nobody does that. You'd be giving them *data.*
+- **If you're about to say that people are awful:** put a name in there and see whether it still works. *Doris is awful.* Is she?
+- **If somebody in charge tells you what folks would do if they weren't being watched:** ask him what *he'd* do.
+- **If you've got no reason to trust anybody tonight and you're so tired of it that you don't want to be here:** hand your wallet to one more person. You could wake up Doris. In the United States there's 988 by phone or text and their website says how they decide about sending somebody out.
 
-I keep picturing one of them. There's a woman in a post office somewhere and it's nearly closing. She's got a stranger's key in her hand. She doesn't know that anybody's counting. She thinks that it's just a key and that there's somebody standing on a step right now going through all of his pockets.
+I'd like to say something to the fellow in the leather jacket since I think that he's reading this with one eyebrow up.
 
-So she turns the light back on and she sits down and she starts to type. *Dear sir. You don't know me.*
+I'm not going to tell him to cheer up. He may have handed somebody his wallet one time and it might've been a church or it might've been his dad. Then he stood there and waited to see whether anybody would write and nobody ever did. So he said that well I guess that's what people are because that wounds less than thinking that it was just the one man and that he could've been otherwise. I'm sorry about that. I'd only say that he's got one result there and here are seventeen thousand more. He had some rotten luck. If I handed him one right now then I'd bet that he'd be up half of the night trying to find out whose it was.
 
-## Sources:
+## Where the facts are from:
 
 - **The wallets:** [public radio on the study and the 279 economists](https://npr.org/2019/06/20/734141432/what-dropping-17-000-wallets-around-the-globe-can-teach-us-about-honesty) and [the university's summary with the percents](https://news.umich.edu/moral-concerns-override-desire-to-profit-from-finding-a-lost-wallet) and [a science magazine with the 72 percent](https://discovermagazine.com/mind/people-are-more-likely-to-return-wallets-if-theres-lots-of-money-inside). Most of the wallets weren't mailed back. The study counted who wrote to the owner. Nearly everybody got to keep the money after that.
-- The man in the jacket and Doris and the woman in the post office are imagined. That it's a counting mistake and who it's good for is my own reading.
+- The man in the jacket and Doris are imagined. That it's a counting mistake and who it's good for is my own reading.
