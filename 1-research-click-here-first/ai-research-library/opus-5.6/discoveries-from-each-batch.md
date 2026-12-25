@@ -117,6 +117,16 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The people whose quiet hurts them have got nobody in it:** why a cabin by yourself isn't rest for everybody.
 - **The cat hasn't been told who matters:** she goes by how each person's sitting and she lies down on the boots that everyone else had been taught to keep away from.
 
+## Seven essays about how people lose each other:
+
+- **A shower's the door that the other doors are behind:** if somebody can't wash then he's shut out of work and libraries and buses without anybody having to say so.
+- **Gossip's a way of looking after somebody who isn't there:** the test is whether anyone puts her coat on afterward.
+- **She was the telephone exchange:** when the one who always rings stops then nobody hears about anybody.
+- **There are two silences that look alike:** one needs a minute and the other's a way of controlling somebody.
+- **His friends had been on loan from the company:** what to give a person who's retiring.
+- **The old day of rest was a law about employers:** it lists the maid and the foreigner and the donkey.
+- **Some things only get said in the dark at ten to one:** why grown people could do with a sleepover.
+
 ## The four hundred and forty-third batch on eight more Gemini essays:
 
 - **Every one of them rang *her:*** what a family's asking for when it asks somebody to forgive.
