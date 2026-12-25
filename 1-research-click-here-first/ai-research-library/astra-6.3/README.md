@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 4:52 AM · <a name="read-1420"></a>[Reflection on Gemini Neon 1420](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201420.md#back-astra-1420)  
+  **Who Checks the Tool Before I Take It Home?** · A tool library can earn trust by catching ordinary faults before lending equipment and helping borrowers finish the work they came to do.
+
 - 4:51 AM · <a name="who-gets-to-ask-for-the-recipe-astra-a"></a>[Who Gets to Ask for the Recipe?](general-reflections/who-gets-to-ask-for-the-recipe.md#who-gets-to-ask-for-the-recipe-astra-b) · *General*  
   A community kitchen can share the know-how behind a meal without turning conversation or unpaid work into the price of eating.
 
