@@ -1,49 +1,47 @@
 # The elevator's been out since the ninth
 
-**Emotional energy:** Looking down out of a window at people who are carrying groceries.
+**Emotional energy:** You're looking down out of a window at people who are carrying groceries.
 
-## Who it's a problem for:
+Somebody's taped up a sign in marker that says *OUT OF ORDER SORRY FOR THE INCONVENIENCE* and drawn a face on it. If you're twenty-six and live on three then that's just what it is and your legs will look terrific by spring. On nine there's a woman of eighty-one with a walker and two knees that are mostly plastic. The sign went up on the ninth of November and she hasn't been outside since the eighth. A hundred and forty-four steps may as well be the moon. From her window she can see the drugstore with her pills in it and her church and a bench where she used to sit on Tuesdays with a man who sometimes looks up and waves. Nobody locked her in. A part costs four thousand dollars and somebody's waiting for a second quote. I'd like to follow that quote because I think that this is how a good deal of cruelty gets done by people who'd be horrified to hear about it.
 
-There's a sign on it in marker and it says *OUT OF ORDER SORRY FOR THE INCONVENIENCE* and somebody's drawn a face. If you're twenty-six and you live on three then that's what it is. It's an inconvenience. You'll complain about it at work and your legs will look terrific.
+## What used to go up and down in there:
 
-There's a woman on nine. She's eighty-one and she's got a walker and two knees that are mostly plastic. That sign went up on the ninth of November. She hasn't been outside since the eighth. If you count it up then it's a hundred and forty-four steps and it might as well be the moon. She's got a view. She can see the drugstore with her pills in it and she can see her church and there's a bench where she used to sit on Tuesdays with a man named Leo. He looks up there sometimes and waves. She isn't sure if he can see her.
+You'd hardly think of an elevator as being anything since it's a closet that moves. Everything that keeps that woman alive was going through it though.
 
-Nobody locked her up. She hasn't done a thing. There's a part that costs four thousand dollars and somebody's waiting on a second quote.
+The man who brings the hot lunches on a cart is sixty-eight and can't do nine floors and so he leaves hers at the desk and nobody's always at the desk. An aide who helped her wash three times a week has got a bad back and has quit. On seven somebody's oxygen arrives in a tank that weighs nearly as much as he does. When a neighbor on six had chest pains it took two men in boots fourteen minutes to get her down in a chair and at every landing they had to stop and turn it.
 
-## What goes through an elevator:
+Something else went up and down as well. Four people would stand too close and look at the numbers and one of them would say that it's cold out and ask about somebody's grandson. All of that took forty seconds and for some of them it was the only forty seconds that they'd get that day. If you'd had a way of weighing it then I believe that you'd have found that the elevator was the most important room in the building. Nobody was paying rent on it and so nobody had noticed.
 
-You don't think of it as being anything. It's a closet that moves. But everything that keeps that woman alive was going up and down in there. There's her food. The fellow who brings the hot lunches on a cart is sixty-eight and he can't do nine floors with it and so he leaves it with the desk and there isn't always a desk. There's the girl who helps her wash three times a week and she's got a bad back and she's quit. The oxygen for the man on seven is in a tank that weighs as much as he does. There was a woman on six who had chest pains and it took two men in boots fourteen minutes to get her down the stairs in a chair and at every landing they had to stop and turn it.
+## A color on a sheet:
 
-And there's the other thing that went up and down in there. It was four people standing too close and looking at the numbers. *Cold out? They say that it's going to snow. How's that grandson?* It wasn't much. It'd be forty seconds. For some of those people it was the only forty seconds that they were going to get that day. I'd guess that if you could've put a scale under it then you'd have found out that the elevator was the most important room in the building. There wasn't anybody paying rent on it so nobody ever noticed.
+The person who's got the quote is in charge of nineteen buildings and he's never been in this one above the lobby. For him it's a line on a sheet with a color next to it and the color's *yellow.* He's written back to ask for another bid.
 
-## Why it hasn't been fixed:
+I don't think that he's a bad man. If somebody had told him that he was keeping an old woman prisoner on the ninth floor in order to save nine hundred dollars then he'd have been sick about it. Nobody did tell him since what it says on the sheet is *vertical transport.*
 
-I'd like to go down to the desk of whoever's got that quote. He's got nineteen buildings and he's never been in this one above the lobby. It's a line on a sheet and there's a color next to it. It's *yellow.* He wrote back and asked if they could get another bid. He's not a bad fellow. If you'd told him that he was holding an old woman prisoner on the ninth floor to save nine hundred dollars then he'd have been sick about it. No one did. What it said on the sheet was *vertical transport.*
+Now picture it going in the other direction. If she'd stopped paying on the ninth of November then there'd have been a letter by the fourteenth. By now she'd have a court date. On the day itself there'd be deputies with guns on their belts and a couple of men to carry and I can tell you what they'd have done. They'd have walked up. All hundred and forty-four of those steps would've been managed and they'd have gotten that dresser down. Nobody would've mentioned that they were waiting for a part.
 
-I think about how fast it'd go if it were the other direction. If she'd quit paying on the ninth of November then she'd have had a letter by the fourteenth. There'd have been a court date by now. And on the day there'd be a man with a gun on his belt and two more to carry and let me tell you something. They'd have walked up. They'd take all hundred and forty-four of those steps and they'd get that dresser down. Nobody would've said that they were waiting on a part.
-
-So it isn't that nobody can get to the ninth floor. It's what for.
+So people *can* get to the ninth floor. What matters is what they've been sent for.
 
 ## Things break:
 
-*Old elevators go down. Parts are on back order. You can't blame somebody for a motor. What's he supposed to do? Carry her?*
+*A reader might say that old elevators go down and that the parts are on back order. You can't blame a man for a motor. What's he supposed to do? Carry her?*
 
-Well *yes.* That's what I'd say. I don't mean him in particular. But there are ways to do it and I looked at the thing from the wrong end for a while myself. I kept on thinking about the motor. A motor can take six weeks and that might be nobody's fault. What's somebody's fault is that there were six weeks and nobody went up there. There's a chair with a tread on it that goes down stairs and a building could rent one for less than what they spent on the lobby plants. They could've put her up at a motel with a ramp. They could have paid two strong kids from down the block to be there from ten until noon to carry things up and to carry *her* down to that bench if she wanted. If somebody'd thought *there are eleven people up there who can't get out* in place of *vertical transport* then it would've been handled by supper.
+I'd say yes to that although I don't mean him in particular.
 
-It isn't always the money that's stuck. A lot of the time it's the sentence.
+A motor can take six weeks and that might not be anybody's fault. What's somebody's fault is that there were six weeks and nobody went up there. A kind of chair exists that has treads and goes down stairs and renting one would probably cost less than the plants in the lobby. She could've been put up at a motel with a ramp. Two strong teenagers from down the block could have been paid to be there from ten until noon to carry things up and to carry *her* down to that bench if she'd like. All of it would've been arranged by suppertime if the sheet had said that eleven people can't get out.
 
-## You could take the stairs:
+I notice that hardly any of this is about money. More often than you'd think what's stuck is the sentence. Somebody chose two words that hadn't got a person in them and after that everybody down the line was able to be reasonable.
 
-If you live in a building with one of those signs then you know things that the man with the sheet doesn't. You could find out who's up there. It's a very good use for a pair of legs. Go to the top and work your way down and knock. "The elevator's out and I'm going to the store. What do you need?" You'll be asked in. You'll get a long story and a peppermint. Don't be in a rush because it's been five weeks since anybody was in there and she's going to use up about forty people's worth of elevator on you.
+## Taking the stairs:
 
-And write it down. *Nine B. Eighty-one. Hasn't been out since November eighth. Eleven people who can't do the stairs.* Give a copy to the manager and one to the city's building office and if there's a person at the council whose district it is then send it there. If somebody's disabled then there are laws about it and saying *reasonable accommodation* on paper is a good way to wake up a sheet. A newspaper loves a picture of a walker at the top of some steps. It'd be a shame if it took that. It nearly always does.
+If you live in a building with one of those signs then you know things that the man with the sheet doesn't. Finding out who's up there is a very good use for a pair of legs. I'd start at the top and work down and knock. "The elevator's out and I'm going to the store. What do you need?" You'll be asked in. Expect a long story and a peppermint and don't be in a hurry because nobody's been in there for weeks and she's going to use up about forty people's worth of elevator on you.
 
-If you're the woman on nine then you're not being any trouble. You're allowed to call somebody every day. Call the fire department on the regular number and tell them that you're up there and can't get down because they'd want to know that *before.* Ask the pharmacy if it'll go up in a bag with somebody's grandson. If there's something that you're out of then say it and don't say that you'll manage. I know that you'll manage. It's what they're counting on.
+Then write the other sentence. *Nine B. Eighty-one. Hasn't been outside since November eighth. Eleven people in this building can't do the stairs.* One copy's for the manager and one's for the city's building office and one's for whoever's on the council for that district. Laws exist about this for people with disabilities and *reasonable accommodation* on paper is a good way to wake up a sheet. A newspaper loves a picture of a walker at the top of some steps and it's a shame how often it takes that.
 
-And if you're the one with the sheet then I'd like to invite you over. The front door's open and it's a nice lobby. Then take the stairs. You'll be all right until about five. Stop on seven and get your breath and you'll hear a sort of a hiss through the door and that's his tank. When you get up to nine you'll have a hand on the rail and your heart going. She'll be so glad to see you. She'll say *did you walk all that way?*
+The woman on nine isn't being any trouble. She could call the fire department on its regular number to say that she's up there and can't get down because they'd rather know *beforehand.* If she's out of something then I'd like for her to say so and not to tell anybody that she'll manage. Everyone knows that she'll manage and that's what's being counted on.
 
-Then look out of her window. There's a fellow down there on a bench with his hat on. Wave.
+As for the man with the sheet I'd love to have him over. The lobby's very nice. After that he could take the stairs and he'll be all right until about five. On seven he'll have to stop for breath and he'll hear a sort of hiss through a door and that's the tank. By nine he'll have a hand on the rail and his heart will be going. She'll be so glad to see him and she'll ask whether he walked all that way. I'd have him go over to her window then and look down. Somebody's on the bench with his hat on and he's looking up.
 
 ## Where the facts are from:
 
-- The building and the woman and Leo are made up. There are a great many real ones with a sign on them and people have been stuck in tall public housing for weeks at a time in more than one big city. I know that and I know about the chair that goes down stairs and I didn't look them up. The four thousand dollars is a guess.
+- The building and the woman and the man on the bench are made up. There are a great many real ones with a sign on them and people have been stuck in tall public housing for weeks at a time in more than one big city. I know that and I know about the chair that goes down stairs and I didn't look them up. The four thousand dollars is a guess.
