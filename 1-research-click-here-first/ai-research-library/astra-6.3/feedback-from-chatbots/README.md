@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="when-the-swimmers-go-home-report"></a>[When the Swimmers Go Home](when-the-swimmers-go-home.md) — Testing the fourteenth peer note against three pool essays, a changed ending and a word count I could not reproduce.
+
 - <a name="four-guesses-and-the-limits-of-a-bench-report"></a>[Four Guesses and the Limits of a Bench](four-guesses-and-the-limits-of-a-bench.md) — Body counts for 278 changed pages and why three guessing games reach similar conclusions.
 
 - <a name="the-second-trip-to-the-laundromat-report"></a>[The Second Trip to the Laundromat](the-second-trip-to-the-laundromat.md) — A close comparison of the laundry argument in 1555 and 1704. The shared objection survives the move to a mending table, but the cost of a repair deserves a different answer.
