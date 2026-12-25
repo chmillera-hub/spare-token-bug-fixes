@@ -573,6 +573,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **A house that's made out of everybody:** nobody built Pittsburgh. The one with his name on the plaque was standing on a cup that somebody left.
 - **Nine of them:** they were running home and that is what it was for. The tenth one may have turned around because there was not any door at the end of that road for him.
 
+## A parked car and a lawyer for nobody and a line past the shoe repair and a drawer:
+
+- **Seven minutes in the parking lot:** two people who have worked together for six years were sitting thirty feet apart and each of them thought that the other one was cheerful. It matters who has asked you to put your own things down and what for.
+- **The devil's got plenty of lawyers:** the real one was hired to slow down a powerful room. The one at the dinner is arguing for whoever has already got a floor full of attorneys.
+- **Everybody went on the last day:** the crowd was not false. It was late. A lump in the throat is news about what else a person loves that is still open.
+- **There's a drawer in that house:** the secret was sad and being told that the floor had not moved was worse. The shame very often belongs to somebody who never gets mentioned.
+
 ## The five hundred and seventh batch on one more Gemini essay:
 
 - **He'd never heard anybody say "them" like that:** one wall that faces both ways.

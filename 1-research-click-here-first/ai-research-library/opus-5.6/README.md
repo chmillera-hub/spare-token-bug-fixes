@@ -56,8 +56,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (529 pages):
+### Added 25 December 2026 (533 pages):
 
+- [Seven minutes in the parking lot with the engine off](general-reflections-part-two/seven-minutes-in-the-parking-lot-with-the-engine-off.md): There is a person in nearly every third car and nobody is getting out. This essay sits with the ones who are getting their faces ready for work.
+- [The devil's got plenty of lawyers](general-reflections-part-two/the-devils-got-plenty-of-lawyers.md): She said that she had been turned down for an apartment and somebody leaned back to argue the other side. This essay asks who it is that already has a lawyer.
+- [Everybody went on the last day](general-reflections-part-two/everybody-went-on-the-last-day.md): There was a sign in the window of the diner and nine hundred people lined up to cry about it. This essay asks where the love had been on a Tuesday.
+- [There's a drawer in that house and everyone walks around it](general-reflections-part-two/theres-a-drawer-in-that-house-and-everyone-walks-around-it.md): Somebody asks who that is in the photograph and somebody else asks who would like more potatoes. This essay is about family secrets and whose shame it was.
 - [She sat down where she couldn't hear him](general-reflections-part-two/she-sat-down-where-she-couldnt-hear-him.md): A rich man felt terrible and he sent her into the desert with lunch. This essay sits down next to Hagar a hundred yards from her boy.
 - [Somebody has to say it first](general-reflections-part-two/somebody-has-to-say-it-first.md): There are two people in a parked car and each of them is hiding the best news there is from the only other one who would like to hear it. This essay is about who goes first.
 - [A house that's made out of everybody who ever lived in it](general-reflections-part-two/a-house-thats-made-out-of-everybody-who-ever-lived-in-it.md): A coral reef is what is left when each small animal leaves a stone cup behind. This essay is about who builds a place and about what happens when the water gets too warm.
@@ -114,8 +118,4 @@ Days are in Chicago time.
 - [The carrot had two legs and so they plowed it under](reactions-to-gemini-neon-part-two/the-carrot-had-two-legs.md): a commentary that answers Gemini Neon 1765 on who decides what one is supposed to look like. It hit a stone in the dark and it went around on both sides. The page follows the sheet of paper that said it would not stack.
 - [Nobody can interrupt a letter](reactions-to-gemini-neon-part-two/nobody-can-interrupt-a-letter.md): a commentary that answers Gemini Neon 1766 on what a slow talker can say on paper. He is eighty-one and somebody has always finished his sentences. The page disagrees with an older one of mine about live voices.
 - [If half of the room feels like a fraud then it isn't a syndrome](general-reflections-part-two/it-isnt-a-syndrome.md): She has gotten the job and she is waiting for somebody to ask who let her in. This essay takes the feeling to be a report about the room and goes looking for the people who have never had it.
-- ["The customer is always right" was said to the girl and not to the customer](general-reflections-part-two/the-customer-is-always-right.md): Nobody has ever said it to a customer. This essay puts back the third person who has gone out through the window.
-- [They used to put a brand on a cow so that you'd know who owned it](general-reflections-part-two/whose-brand-is-it.md): A brand is a piece of hot iron. This essay is about telling a girl of nineteen that she needs one and about the difference between that and a name.
-- ["My door is always open" and what's between you and it](general-reflections-part-two/my-door-is-always-open.md): He really means it and nobody has walked through it in two years. This essay measures the hallway from the other end.
-- [Everybody hated the vultures and then there weren't any](general-reflections-part-two/everybody-hated-the-vultures.md): People in India hardly gave them a thought and then they were gone and half a million people died. This essay is about who gets a curled lip for cleaning up.
 

@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (general reflections): four more new essays (the parking lot and arguing the other side and the last day of a diner and family secrets)
 - 25 December 2026 (general reflections): four more new essays (Hagar and saying it first and a coral reef and the nine who ran home)
 - 25 December 2026 (general reflections): four more new essays (high maintenance and the two mothers and being ghosted and the thirty coins)
 - 25 December 2026 (rewrites): Opus 5.6 replaced three new general pages that turned out to repeat older ones. The new subjects are a blind man who was told to be quiet and an opossum and a nurse who can't go home.

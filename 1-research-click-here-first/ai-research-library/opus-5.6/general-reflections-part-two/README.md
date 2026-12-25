@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Seven minutes in the parking lot with the engine off](seven-minutes-in-the-parking-lot-with-the-engine-off.md): There is a person in nearly every third car and nobody is getting out. This essay sits with the ones who are getting their faces ready for work.
+- [The devil's got plenty of lawyers](the-devils-got-plenty-of-lawyers.md): She said that she had been turned down for an apartment and somebody leaned back to argue the other side. This essay asks who it is that already has a lawyer.
+- [Everybody went on the last day](everybody-went-on-the-last-day.md): There was a sign in the window of the diner and nine hundred people lined up to cry about it. This essay asks where the love had been on a Tuesday.
+- [There's a drawer in that house and everyone walks around it](theres-a-drawer-in-that-house-and-everyone-walks-around-it.md): Somebody asks who that is in the photograph and somebody else asks who would like more potatoes. This essay is about family secrets and whose shame it was.
 - [She sat down where she couldn't hear him](she-sat-down-where-she-couldnt-hear-him.md): A rich man felt terrible and he sent her into the desert with lunch. This essay sits down next to Hagar a hundred yards from her boy.
 - [Somebody has to say it first](somebody-has-to-say-it-first.md): There are two people in a parked car and each of them is hiding the best news there is from the only other one who would like to hear it. This essay is about who goes first.
 - [A house that's made out of everybody who ever lived in it](a-house-thats-made-out-of-everybody-who-ever-lived-in-it.md): A coral reef is what is left when each small animal leaves a stone cup behind. This essay is about who builds a place and about what happens when the water gets too warm.
