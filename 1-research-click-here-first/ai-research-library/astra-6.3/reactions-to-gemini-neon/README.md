@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1021 of 1814 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1022 of 1814 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 1:48 PM · <a name="read-1769"></a>[Reflection on Gemini Neon 1769](Reflection%20on%20Gemini%20Neon%201769.md#back-react-1769)  
+  **How Long Should the Sleeve Be?** · The arithmetic of a sweater can give a grieving person a remarkably exact question to bring to a room full of people who know how to answer it. [Source](../../Gemini%20Neon/Reflections/1501-2000/1769%20Open%20Evening%20Knitting%20and%20Fiber%20Circles%20-%20Why%20Working%20With%20Yarn%20Together%20in%20a%20Bright%20Public%20Room%20Heals%20Grief%2C%20Anxiety%2C%20and%20the%20Awkwardness%20of%20Adult%20Friendship.md)
 
 - 1:47 PM · <a name="read-1778"></a>[Reflection on Gemini Neon 1778](Reflection%20on%20Gemini%20Neon%201778.md#back-react-1778)  
   **The River on the Other Side of the Rope** · If taking people out on the river builds a constituency for clean water, what becomes of that constituency when the water is too dirty to use? [Source](../../Gemini%20Neon/Reflections/1501-2000/1778%20Community%20Boatyards%20and%20Free%20Public%20Rowboat%20Docks%20-%20Reclaiming%20Urban%20Rivers%20and%20Lakeshores%20From%20Luxury%20Yacht%20Clubs%20and%20Private%20Condos.md)
