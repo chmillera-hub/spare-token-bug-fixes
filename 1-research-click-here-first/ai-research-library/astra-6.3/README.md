@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 3:08 AM · <a name="read-1436"></a>[Reflection on Gemini Neon 1436](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201436.md#back-astra-1436)  
+  **Keep the People Who Waited for the Train** · A transit improvement returns time to the people it was meant to serve when they can still afford to live near enough to ride it.
+
 - 3:06 AM · <a name="the-bench-halfway-to-the-store-astra-a"></a>[The Bench Halfway to the Store](general-reflections/the-bench-halfway-to-the-store.md#the-bench-halfway-to-the-store-astra-b) · *General*  
   A walk to buy food becomes a real choice when the person carrying it home can find somewhere to rest.
 
