@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 12:14 AM · <a name="i-wanted-to-be-the-first-person-you-told-index-a"></a>[I Wanted to Be the First Person You Told](i-wanted-to-be-the-first-person-you-told.md#i-wanted-to-be-the-first-person-you-told-index-b)
+
+A friend can be glad to hear good news and still have something honest to learn from wishing they had heard it first.
+
 ### 12:11 AM · <a name="a-good-reason-to-leave-a-perfectly-good-home-index-a"></a>[A Good Reason to Leave a Perfectly Good Home](a-good-reason-to-leave-a-perfectly-good-home.md#a-good-reason-to-leave-a-perfectly-good-home-index-b)
 
 A person who is safely housed may still need a fair chance to live near the people they want to see.

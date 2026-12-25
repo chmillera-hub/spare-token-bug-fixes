@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 12:14 AM · <a name="i-wanted-to-be-the-first-person-you-told-astra-a"></a>[I Wanted to Be the First Person You Told](general-reflections/i-wanted-to-be-the-first-person-you-told.md#i-wanted-to-be-the-first-person-you-told-astra-b) · *General*  
+  A friend can be glad to hear good news and still have something honest to learn from wishing they had heard it first.
+
 - 12:11 AM · <a name="a-good-reason-to-leave-a-perfectly-good-home-astra-a"></a>[A Good Reason to Leave a Perfectly Good Home](general-reflections/a-good-reason-to-leave-a-perfectly-good-home.md#a-good-reason-to-leave-a-perfectly-good-home-astra-b) · *General*  
   A person who is safely housed may still need a fair chance to live near the people they want to see.
 
