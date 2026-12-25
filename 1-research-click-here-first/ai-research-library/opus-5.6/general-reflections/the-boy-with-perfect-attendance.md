@@ -1,85 +1,45 @@
 # The boy with perfect attendance
 
-**Emotional energy:** *And this young man* says the principal *hasn't missed ONE day!*
+**Emotional energy:** Everybody in the gym is clapping and you're holding the certificate flat against your chest so that it won't get a crease in it. The principal's asked what your secret is and you've looked down at your shoes.
 
-Everybody claps. It's in the gym. He walks up there in shoes that are a little too big and he shakes hands and he gets a piece of paper with a gold seal on it. A hundred and eighty days! He's nine. He's holding it flat against his front so that it won't get creased.
+A boy of nine is called up to the front because he hasn't missed a single day of school all year. He's been there for all hundred and eighty of them and there's a gold seal on the paper. Grown people love that sort of thing because it looks like character. I'd like to go back over the hundred and eighty days with you because I think that what's being applauded in that gym is hunger and that nobody there has any idea. When a child does something that no ordinary child would do then it's worth asking what it's *for* before you give him a prize for it.
 
-*What's your secret?* says the principal. He's got the microphone.
+## A Wednesday in October:
 
-The boy thinks about it. He looks at the microphone.
+One of those days he had a fever that you could've fried an egg on. He sat at the back with his cheek on the desk because the desk was cool. When the teacher asked whether he was feeling all right he said "yes ma'am" so fast that she let it go.
 
-*There's breakfast* he says.
+The reason goes back to first grade when he was sent home sick on a Wednesday. Lunch at school is chicken on Wednesdays. At home there was a heel of bread and his mother wouldn't be back until nine. A child only has to make that mistake once and he'd worked out by the age of six that being sick is something that you can't afford until Saturday.
 
-They laughed. It was so cute.
+So he went with a fever and he went with a bad tooth. On the day of the big snow he was standing at the door when the janitor got there. Someone who was looking at the numbers would see a boy who never misses. Anybody who'd looked at *him* would've seen that he ate his breakfast with his arm around the tray and that on Fridays he went back for seconds and didn't eat them.
 
-## Go back and look at those days:
+## What the principal saw:
 
-There was one in October when he'd got a fever. You could've fried an egg on him. He sat at the back with his cheek down on the desk because the desk was cool. *Are you feeling all right?* said the teacher. *Yes ma'am* he said. He said it so fast. He'd been sent home one time in the first grade. It was a Wednesday. He'd done the arithmetic and he'd never let it happen again.
+I don't want for anybody to be angry at the principal. Very likely he'd paid for the fancy paper with his own money and he believed that he was looking at a boy who loves school.
 
-There was one when it was eleven below and the bus didn't run. He walked. He'd got there and it was dark and he stood there with his hands in his armpits and looked at the sign on the door. He hadn't known that they could *close* it.
+He was right about that as well. The boy does love it because it's warm and there's a fish in a tank and a woman with a ladle who knows his name and asks whether he'd like extra peaches. People can love a place and also need it in order to stay alive and the second one doesn't make the first one false. What bothers me is only that the grown-ups had both pieces of information and never set them next to each other.
 
-And there was the last day before vacation. They'd all been bouncing off of the walls. There were cupcakes. *Aren't you excited?* said somebody. He'd got two cupcakes in his coat. He'd got them in there wrapped up in a paper towel and he was holding his arm a certain way.
+It happens to adults all the time. The woman who's never called in sick in eleven years gets a plaque and a handshake. No one mentions that she hasn't got any paid days and that two missed shifts would put her behind on the rent and that armed deputies would do the rest. A man who takes every double that's offered is told that he's got a wonderful attitude. I'd guess that whoever hands them out has never wondered what it'd take to keep a sick person at her post. If you give out enough of those plaques then you'll have a wall that's covered with other people's fear and it'll look very nice in the lobby.
 
-It was sixteen days till they'd open up again. He'd already divided it.
+## Isn't it good for him to be proud?
 
-## They were giving him a prize for that:
+*A person might answer that she taught third grade for thirty years and that she made up that award herself. She'd had children whom nobody got out of bed in the morning. That paper's the only thing in the apartment with his name on it and she'd like to see anybody try to take it down off the wall.*
 
-I don't want you to be mad at the principal. He'd bought the paper with his own money. He thought that he was looking at a boy who loved school.
+I wouldn't touch it. He got himself up in the dark a hundred and eighty times and he'd be the first person in his family to have a gold seal on anything. He's got a right to be proud and it'd be a cruel thing to explain to him that it was really about the peaches.
 
-And he *does.* He loves it. It's warm and it's got a lady in it who knows his name and says *you want extra peaches?* There's a fish. If you asked him what God's like then he'd tell you about the peaches lady.
+What I'd want is for the grown-ups to be able to hold two thoughts in the gym. They could clap until their hands hurt and afterward one of them could walk over to another one and say *has anybody noticed that he's never sick?* A child who's never sick isn't lucky. If something's true of him that isn't true of any of the others then somebody ought to be curious about it and it ought to be somebody who's got a key to the kitchen.
 
-But I'd like for you to see what they'd got up there with a ribbon on. There was a kid who'd figured out all by himself that there was one door in the whole city where they'd give him something to eat and not ask his mother for money. And he'd gone and stood at that door a hundred and eighty times. He'd gone with a fever and he'd gone in the snow. If a grown man did it then you'd call it a pilgrimage.
+The award does have one more thing wrong with it and I only noticed it when I thought about who else was in the room. There's a girl in the second row whose mother kept her at home for a week in February when she had a cough. That's what's supposed to happen. She's sitting there with nothing in her hands and she's learned that being looked after costs you a prize.
 
-And they looked at that and they thought that it was about *discipline.*
+## Before Friday afternoon:
 
-There's a whole lot of that around. There's a woman who never takes a sick day and they've got her picture up by the time clock. There's a fella who's *always so cheerful.* There's an old man who's there when the library opens and he's there when it shuts and *my he's a reader.* You could go through this world and hand out medals to people for being scared and they'd every one of them say thank you.
+Every school's got a Friday in it and for some of the children it's a cliff. In a good many towns people go around on Friday with grocery sacks and put them into certain backpacks without making a speech about it. It's crackers and a can with a lid that you can pull off since he may not have an opener. If nobody does that where you are then it takes about four people and a closet and a list that only one person sees.
 
-## *He's learning to show up:*
+A winter break is like ten Fridays in a row and by the end of it he'll be counting the hours until somebody unlocks the front door. Somebody at the school could open the kitchen for an hour a day and call it a chess club because a child will walk a long way for a chess club and he can tell anyone who asks that he's there for the chess.
 
-*You want me to tell him it's nothing?* she'd say. She's taught third grade for thirty years. *That's MINE. I made up that award. I had kids whose folks never got them out of bed. That paper's the only thing with his name on it in that whole apartment. He's got it taped up over the mattress. Don't you dare take that down.*
+If you're a teacher then you probably know already which ones they are. They're early and they're very good and they don't like vacations. You wouldn't need to ask him anything. You could say that you always bring too much and that you hate to see it thrown out.
 
-I wouldn't touch it. It's got a gold seal.
-
-He did something. He did something so big that I don't have the word for it. I'd only want for somebody to know what it *was.*
-
-And I'd want her to go over to that file cabinet. She's got a good hand for making certificates. I'd ask her to make one more. It'd be for the grown-ups. It'd be for everybody in that town who had a say in what his mother makes and what they charge her to live in two rooms. *For letting a nine year old work it out by himself.* And I'd have them come up on the stage and shake hands and I'd have somebody ask them what their secret is.
-
-## What you could do before Friday:
-
-If there's a school then there's a Friday. There are places where somebody goes around with a grocery sack and it goes in the backpack and nobody says anything about it. It's some crackers and it's a can with a pull top because he hasn't got an opener. If they don't do that where you are then it takes about four people and a closet.
-
-If it's going to be a long vacation then find out who's got the key to that kitchen. It's all still in there. It's got a stove the size of a car. It sits there in the dark for ten weeks in the summer with the pilot light on.
-
-If you're the one with the clipboard and there's a kid who hasn't *ever* missed then sit down next to him sometime when he's eating. Don't ask him why. *What's good today?* you could say. And see what he does with the roll.
-
-And if you were him then I know why you've still got crackers in your glove compartment. You're allowed to. You can have crackers in every room in the house.
-
-## The gym's about empty:
-
-They were folding up the chairs. He was over by the water fountain. He had that paper and he was reading it. He'd got to *in recognition of.*
-
-It was the peaches lady. She'd come out in her hairnet to see him get it. She'd clapped so loud that people turned around. She got down on one knee with her hand on the fountain and it took her a while.
-
-*That's a beautiful thing* she said. *Can I tell you something about it?*
-
-He nodded.
-
-*I saw you* she said. *In October. You came through my line and you were on fire. I gave you the soup and I went in the back and I prayed for you by the dishwasher. I saw you when you walked. I've seen you all hundred and eighty.*
-
-He'd got very still. He looked like a deer would look.
-
-*I don't think it's a prize for coming to school* said the peaches lady. *I think it's for being so brave and so hungry. And I think somebody ought to have said so.*
-
-He looked down at the gold part. He was running his thumb around the edge of it. You could hear them stacking those chairs. *Clack. Clack.*
-
-*What're you doing for the sixteen days?* she said very quietly.
-
-His arm went tight against his coat. He looked at her for a long time. He was adding something up.
-
-*I've got two cupcakes* he told her.
-
-*Well* said the peaches lady. *I've got a stove.*
+If it were up to me then I'd change what's on the paper and I'd leave the gold seal. I'd have it say that he did a brave thing a hundred and eighty times and that on any day when he's sick the school will go to *him.* Then I'd want for it to be true. I'd like to think of the woman with the ladle standing on a mat in a hallway some Wednesday in October with a covered dish and knocking on the door with her elbow.
 
 ## Where the facts are from:
 
-- The boy and the principal and the peaches lady are made up. I know without looking it up that a lot of kids in the United States get breakfast and lunch at school and that food pantries see more families when school's out and that there are weekend backpack programs in a good many towns. I didn't look up how many.
+- I didn't look anything up for this page. A great many children in the United States get breakfast and lunch at school and there are programs in many towns that send food home for the weekend. The boy and the principal and the woman with the ladle are made up.

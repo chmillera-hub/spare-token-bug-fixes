@@ -1,108 +1,54 @@
 # Thirty-five dollars for not having any
 
-**Emotional energy:** You check your phone in the parking lot before you go in. It says eleven dollars. You do the math on milk. You go in. And at six in the morning it says minus fifty.
+**Emotional energy:** You've checked your phone in the parking lot and it said eleven dollars and you did the sum on the milk. At six in the morning you look again and it says minus fifty and your stomach drops before you've worked out why.
 
-I want you to say this out loud and see if you can keep a straight face. *You didn't have enough money. So we took some.*
+I'd like for you to say this sentence out loud and see whether you can keep a straight face. *You didn't have enough money and so we took some.* That's what an overdraft fee is. There's a good deal of language wrapped around it about protection and coverage and courtesy. If you take all of that off then a person was fined for being poor by the people who were holding her money. I'd like to show what it does by following a single one of them from the store to the end of the line because it's usually talked about as if it were an annoyance and for some people it's the first step on a staircase.
 
-That's an overdraft fee. That's the entire thing. There's nothing else in there. People will hand you a brochure about it and it's got a picture of a couple on a porch swing. But that's what it is. They looked at the folks who'd run out and they said *there's a market.*
+## The machine knew:
 
-## Do the arithmetic slow:
+She was buying about twenty-six dollars of groceries and she had eleven. The machine could've beeped. It knows down to the penny what's in there and it knew that before she'd put the card in. She'd have been embarrassed and she'd have put back the cheese and gone home with the milk.
 
-You're buying some groceries and it comes to about twenty-six dollars. You had eleven. The machine could've gone *beep* and said no. It knows. It knows down to the penny and it's known since before you swiped. You'd have been embarrassed and you'd have put back the cheese.
+What it said was *approved.* So she thought that she'd counted wrong and that there was a bit more in there than she'd remembered. Then during the night she was charged thirty-five dollars for having been lent fifteen for three days. If a man in an alley offered you a loan like that then he'd be arrested. Worked out over a year the way that loans are supposed to be worked out it's a rate of many thousands of percent.
 
-It doesn't beep. It says *approved.* It's so friendly about it.
+Somebody decided that it shouldn't beep. There was a meeting about it and there was a chart. A beep earns nothing and *approved* earns thirty-five dollars and so the friendly word is the expensive one.
 
-And then they charge you thirty-five dollars.
+## Who pays it:
 
-You get paid on Friday and it's all paid back in about three days. So they lent you a few bucks for a long weekend and it cost you thirty-five. If you figured that as interest then it comes out to better than sixteen *thousand* percent. A loan shark would be ashamed. A loan shark would say *that seems high.* He's at least got to come and find you. The bank's already in your pocket.
+Most people with accounts hardly ever pay one of these and they're surprised to hear that anybody does. They'll say that you've just got to keep an eye on it. A government study some years ago found that about eight percent of the accounts were paying nearly three quarters of all the fees. The same people get charged over and over.
 
-## It isn't everybody:
+You could say that those are the careless ones. I'd say that they're the ones without a cushion. If there's always four hundred dollars at the bottom of your account then you can be as careless as you like and no one will ever know. Somebody who gets down to eleven dollars at the end of every pay period has to be right every single time and she knows the price of everything in that store. She's a good deal better at arithmetic than the man who thinks that she should keep an eye on it. He's never had to.
 
-Most people never pay one of these. If you've got a cushion then you've hardly heard of it. You might think *well just keep an eye on it.*
+Free checking for him is being paid for by her. No one put it that way in the brochure.
 
-The government looked at a bunch of bank accounts one time. About eight percent of them were paying the vast majority of the fees. It's the same people. It's the same ones over and over and over.
+## Down the stairs:
 
-So who do you suppose that is? It isn't somebody who's careless. She checks it in the *parking lot.* A rich man doesn't know what's in his account within four thousand dollars. She knows it to the dime. She knows what day the electric hits. She's running the tightest ship in the whole city and there just isn't enough water under it.
+The electric bill went through on the third and so that's another thirty-five. She's seventy dollars short of where she'd planned to be and the rent's nine hundred and she's got eight hundred and thirty. Her landlord doesn't take eight hundred and thirty.
 
-And it isn't as if the fee teaches her anything. What's it going to teach her? *Have more?* She got that part.
+He adds a late fee. Then he files and there's a court cost on top of that. She misses a day of work to go to court and that's another ninety that she won't have. Somewhere around the sixth week deputies carrying guns are standing on her stairs and a person in an office will write down that she was evicted for nonpayment. If you walked it all of the way back up then you'd find a box of cheese crackers and a machine that knew and said yes.
 
-What it does is it takes next week. That thirty-five was gas. So now she's short on Thursday for certain and it wasn't certain before. They knock her down and then they charge her for being on the floor.
+I'm aware that it isn't always like that. Plenty of people pay the thirty-five and swear and get over it. My point is that nobody who set the fee ever had to find out which kind of person she was. On their side it's the same number.
 
-Add it up and the whole country paid around twelve billion dollars of it in 2025. Two of the biggest banks took in about a billion each.
+## It had been fixed:
 
-I'd like you to picture that. It isn't *profits.* It's a billion dollars that came out of accounts that had *nothing in them.*
+What makes me want to go and stand outside for a minute is that people had already solved this. The government office that looks after people with bank accounts spent years on a rule and finished it at the end of 2024. The biggest banks would've been allowed to charge five dollars. If it really cost them more than that then they could show their work and charge what it cost.
 
-## They had it fixed:
+Banks sued. Then Congress voted to throw it out and the president signed that in 2025 before a single person had been charged five dollars in place of thirty-five. They used a kind of vote which also says that the office can't ever write one that's much like it again. So it wasn't that nobody knew what to do. A list of living people with names knew exactly what it'd do and that it'd save families billions of dollars every year and that's why they voted the way that they did.
 
-And here's the part that makes me want to go outside for a minute.
+## Isn't it a service?
 
-It was fixed. There was a rule. The people at the consumer office worked on it for years and they finished it in December of 2024. It said that a great big bank could charge you five dollars. If it really cost them more than that then they could show their work and charge that. Or they could call it a loan and tell you the interest like everybody else who lends money. It was supposed to start in October of 2025.
+*Someone who disagrees could say that the bank's doing her a favor. Lots of people would sooner pay thirty-five dollars than have the check for the rent bounce and somebody's got to pay for running the place.*
 
-It'd have left about five billion dollars a year with the folks who had eleven.
+For the rent I might feel the same way myself if I had any. So let them offer it to her at the register in plain words. *You're fifteen dollars short. The bank will cover that and it's going to cost you thirty-five. Would you like to?* I believe that very few people would press yes for crackers and those who did would've chosen it.
 
-It never started. Congress has a trick where they can throw out a new rule fast and they used it. It was close. The president signed it in May. So somebody got up that morning and put on a nice suit and went to work in a building with a dome on it and voted that *no* she should pay the thirty-five.
+The reason that nobody asks is that they know what she'd say. A favor that only works if you don't tell somebody about it until the next morning isn't a favor.
 
-I can't tell you what was in anybody's heart. I can tell you that there wasn't any crowd out front with signs that said PLEASE CHARGE US MORE. Nobody wrote in for that. They had the people who'd save five billion dollars on one side and they had the people who'd make it on the other. The first bunch was at work.
+## What can be done tonight:
 
-*It's about choice* they said. *It'll hurt the very people that it's trying to help. The banks will have to quit offering it.*
+You can call your bank and say that you'd like to *opt out of overdraft on your debit card.* In the United States they aren't allowed to charge you for card purchases and cash machines unless you've agreed to it and there's a good chance that you agreed to it years ago with a cheerful person who had a clipboard. After that it'll simply beep. It doesn't stop the fee on checks and automatic bills so ask what they do about those as well. Some banks and many credit unions have dropped the fee altogether.
 
-Then *let* them quit! Let it beep! Go and ask her which one she'd rather have.
+If you've just been charged then call and ask for it to be taken off. Say that it's the first time or that it was three days until payday. They take a surprising number of them off for anyone who asks and they don't advertise it.
 
-## Where it ends up:
-
-People talk about it like it's a nuisance. It's a latte. So walk it all the way down with me.
-
-Thirty-five on the first and thirty-five on the third because the electric went through too. That's seventy. The rent's nine hundred and she's got eight-forty. The landlord doesn't take eight-forty. It's late now so there's his fee. He files. Now there's a court fee on top. She misses work to go to it. And then on a Tuesday there's somebody at the door with a badge and a gun on his belt and he's very polite. He's got a paper. He's going to stand there while it all goes out on the grass.
-
-If you asked him what happened then he'd say *nonpayment.*
-
-It was a bag of groceries. It was cheese! The kid's sleeping in the car in his school clothes so that he won't have to change in there. He's cold and he's got a spelling test. And someplace there's a man on a call with some investors and he says that fee income was *resilient.*
-
-That's a hand in somebody's pocket and a gun at the end of it. It's got a very nice logo on it.
-
-## Money isn't even in there:
-
-And this is what gets me when I step back from it. Do you know what's in a bank account? It's a number. It's a number in a computer and somebody typed it.
-
-She was minus fifteen. That isn't a *thing.* Nobody had to go down to the vault with a lantern and bring up fifteen dollars. There were groceries and she needed to eat them. They were right there. They were sitting on the belt. There was plenty and nobody else was going to go without on account of it.
-
-So a kid was going to have some cheese. That was real. And a computer someplace said that a number had a little dash in front of it. That was the made-up part. And they looked at those two and they went with the dash.
-
-We've got it so backwards that you can lose a house over punctuation.
-
-## The best argument against me:
-
-*They're providing a service* he says. *She* wanted *it to go through. Lots of people would sooner pay thirty-five bucks than have the rent check bounce. And somebody's got to pay for the free checking.*
-
-Some would. If it's the rent then I might too.
-
-But then sell it to her! Say it at the register. *You're fifteen dollars short. We'll cover you and it'll be thirty-five dollars. Do you want to?* It could ask you that. It'd take one line of code. They ask you if you'd like to around up for the puppies.
-
-They don't ask because they know what she'd say.
-
-And listen to that last part. *Somebody's got to pay for the free checking.* So the man with forty thousand in there has got free checking. And she's who's paying for it. He's never met her. He'd be mortified.
-
-There's no reason for it to be like that. Some banks have quit doing it and they're still standing. The lights are on. They've still got the little bowl of candy.
-
-## What the people with the pen could do:
-
-They could put the five dollars back. It's all written. It's in a drawer. It'd have to go through Congress now because when they use that trick then the office isn't allowed to write one that's about the same.
-
-A bank could do it by Friday and not wait on anybody. Beep at zero. That's all.
-
-And a state could look at anything that costs sixteen thousand percent and call it what it calls it when a guy named Lou does it.
-
-## Tonight:
-
-Call your bank and say *I want to opt out of overdraft on my debit card.* You've got a right to it. They're not allowed to charge you on card swipes and cash machines unless you said yes and there's a good chance that you said yes to a cheerful person with a clipboard and you don't remember. After that it'll just beep. It won't stop it on checks and automatic bills. So ask about those too.
-
-If you've been hit this month then call them and ask for it back. Say *I'd like you to reverse that fee.* Say it in just that many words and then don't say anything. It works more than you'd think. If they say no then call back and get somebody else.
-
-Look for a bank or a credit union with no overdraft fees. There are a bunch. There's a kind of account that's certified for it and it's called Bank On.
-
-And if you ever see somebody up ahead of you putting things back. If you've got it and it wouldn't sink you. *I've got the cheese.* You don't have to say anything else.
-
-She's been doing math since the parking lot.
+A person who works at the desk where the chart is could try taking the chart into a grocery store at about eight in the evening on the twenty-ninth. I'd stand by the third register and watch somebody look at the cheese and look at the milk and move her lips. Then I'd decide whether it ought to beep.
 
 ## Where the facts are from:
 

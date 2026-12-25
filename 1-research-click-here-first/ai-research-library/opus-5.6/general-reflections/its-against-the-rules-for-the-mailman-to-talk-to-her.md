@@ -1,112 +1,50 @@
 # It's against the rules for the mailman to talk to her
 
-**Emotional energy:** She's got the door open before he's even at the gate. She's eighty-four. She's got a cookie in a napkin. He's got about nine pounds on his shoulder and there's a little machine clipped to him and it knows that he's slowing down.
+**Emotional energy:** You've had the door open since before he got to the gate and there's a cookie in a napkin. He's got nine pounds on his shoulder and a little machine on his belt that knows when he's slowing down.
 
-*Well there you are!* she says.
-
-He's got four minutes and some seconds.
-
-You remember that I was going around looking for who's supposed to notice if you've got nobody? I'd figured that it'd cost a fortune. You'd have to hire somebody. He'd have to go to every house. He'd have to go nearly every day so that he'd know what's regular and what isn't. He'd have to know their *names.* You'd need about a hundred and thirty thousand of him. I thought *nobody'd ever pay for that.*
-
-There's a fella coming up the walk with a bag.
-
-## They've already got him:
-
-That's how many city routes there are. It's a hundred and thirty-five thousand and there are a whole lot more out in the country. They go six days. They've been doing it since before your grandmother was born. It's paid for! He's already on the step.
-
-And he knows everything. He knows that she's a Catalog and he's a Past Due. He knows whose son's in the Navy. He knows that the shades are always up by ten and that it's eleven. If there were three days of mail in that box then he'd be the first one on this earth to have his stomach drop.
-
-You couldn't have built anything better if you'd sat down to do it on purpose. It's the one time that a whole country ever sent a *person* to every single door and he wasn't there to sell you something or put you out.
-
-So I went and looked at the rules to see what they tell him to do about her.
-
-It's in the manual. It says that carriers can't *stop for unnecessary conversation.*
-
-I'd like to know who decides which one's unnecessary.
+If somebody asked you to design a way to check on every lonely person in the country then you'd need people who could walk up to each door. They'd have to go nearly every day and know everybody's name. It'd cost a fortune. As it turns out it's been built already and it's been paid for since before your grandmother was born and one of them will be on your step at about eleven. A mail carrier knows who's got a son in the navy and whose envelopes have turned red and that Mrs. So-and-so hasn't picked up her mail since Monday. What I'd like to talk about is that there's a rule in his handbook against unnecessary conversation.
 
 ## The machine's got a word for it:
 
-He's got a scanner on him. It drops a little crumb wherever he goes so that somebody can see the whole trail. And if it quits moving then it makes a mark. It's called a *stationary event.*
+He's got a scanner and it leaves a trail so that somebody in an office can see where he's been. If it stops moving for a while then it makes a note and the note's called a *stationary event.*
 
-I love that. It sounds like a wedding.
+Nearly anything could cause one. He might be putting ninety letters into the boxes in one lobby or he might've gone to the bathroom. He could be holding the arm of a man who's just tripped. On the screen they all look the same because the machine can count minutes and it can't tell what a minute's for. In a summer of terrible heat a carrier in Dallas got a letter about a stationary event and some weeks later he collapsed on somebody's lawn and died. He'd been doing the job for more than thirty years and nobody can prove that the two things were connected.
 
-It could be that he's in the bathroom. It could be that he's putting ninety letters in the boxes at an apartment. It could be that there's an old woman and her sister died and she's telling him about it and he's put down the bag. It's all the one mark. The machine can't tell. It doesn't know what a cookie is.
+A few years ago some inspectors added up all of the time like that and called it *inactive.* They found about ninety-eight thousand hours in the places where they'd looked and they made it sound as though somebody had been stealing.
 
-And it goes up on a screen and somebody adds it up. They told the bosses one year that they'd found about ninety-eight thousand hours of it. They called it *inactive.* They wanted it back.
+## Where the hours go:
 
-There was a man down in Dallas and he'd carried it for better than thirty-five years. You could just about set your watch by him. There was a little boy who'd wait out on the porch for him every day at the same time. And in May of 2023 they wrote him up for one of those events. It was in his file. It was the first one that he'd ever had. And in June it got so hot down there that it was up over a hundred and he was on his route and he went down in somebody's yard. He was sixty-six.
+So I'd like to know what happens if they get it all back. Nobody's going to put ninety-eight thousand hours in a jar.
 
-There'd been a message on the scanners at another station. It said to beat the heat and it said *no stationary events.*
+What happens is that each carrier gets forty more houses and then the same mail can be done by one person fewer. That looks like savings in the report. On the street it looks like a man who goes by with his head down saying that he can't stop and an old woman standing there with a napkin. She was the only one who'd noticed that he'd been limping. Her four minutes went out of the world and nobody received them. His did as well since hers had been the only gate on the route where anybody asked him how he was.
 
-I'm not going to make that into something. I just can't walk by it.
+I think that this is how a great deal of loneliness gets made and why it's so difficult to find the person who did it. There's no villain who hates her. Somebody at a desk was asked to look for minutes that weren't being used and he found some. The trouble's that the minutes had been holding something up.
 
-## So what did they do with the ninety-eight thousand hours:
+## They sell it in France:
 
-That's what I want to know. Say that they got it all back. Where is it?
+In France they noticed what they had. During a heat wave some mayors asked the post office whether the carriers could knock at old people's doors and see that they were all right. They could and it worked and then it dawned on somebody that this might be worth money.
 
-It isn't in a jar. I'll tell you where it went. He got forty more houses. Then they could do it with one less fella. And over here there's Mrs. Whoever and the door's open and he goes by with his head down. *Can't stop! Sorry!* And she's standing there with a napkin.
+By now you can buy it. For a monthly price that starts at about twenty-four euros a carrier will ring your mother's bell once a week and talk to her and send you a message about how she seemed. If you want for him to go more often then it costs more. I don't want to sneer at that because I'm sure that it's saved lives and that many of the carriers are glad to have permission.
 
-So you had somebody and he *cared* about her and it wasn't costing one cent. It was running off the side of the job like heat off of a stove. And a man in an office saw it and he thought that it was a leak.
+I'd only point out what happened. He used to do it for nothing. Then his hours were tightened until he couldn't. After that it was sold back to her daughter by the month. If you've got a daughter with twenty-four euros then somebody will find out whether you're lying on the kitchen floor. If you haven't then you'd better hope that you're behind on the rent because armed deputies are the only other visitors who can be counted on to knock.
 
-They've done that with just about everybody who used to know your name. It was the girl at the bank and it was the fella who read the meter. It was the druggist and it was the one who took your ticket. Nobody ever *paid* them to say *you look tired today.* It was free and it was all through the whole thing like marrow. They went and scraped it out and they wrote down how much it weighed.
+## People want their mail:
 
-And then they've got a big meeting about how lonesome everybody is. They're so puzzled!
+*Somebody could answer that he's got heart pills in that bag. If the carrier's having cookies with every old lady between here and the river then nobody will get anything before Thursday. The post office is losing billions as it is.*
 
-## They tried selling it in France:
+I'd want for the pills to get there. That's why the answer isn't for him to walk faster. It's to give him fewer houses. If you put back the person who was cut then you'd have the pills by noon and four minutes on the step and somebody would have a job with a pension.
 
-They did notice over there. There was a heat wave and some mayors called up the post office and said *could your fellas knock on the old folks' doors?* And they said *sure.* And somebody thought *hey.*
-
-So now you can buy it. It's about twenty-four euros a month and he'll stop in once a week and see how your mother is. If you want him every day but Sunday then it was up to about a hundred and forty when they started. He'll sit and he'll talk and then he'll send you a note on the phone.
-
-There are people who *love* it. One lady had it for her father and he was ninety-six and the ones who'd stop by got to be his friends.
-
-I'm glad. I really am. I'd sign my own mother up if I had one.
-
-And the mailmen's union said something about it that I can't get out of my head. They said that most of them were *already doing that.*
-
-They'd been doing it for nothing. He'd always asked her. And now there's a price on it and there's a woman next door who hasn't got a daughter with a credit card. He can see her. She's in the window. *She's not on the list.*
-
-So that's the two ways they've come up with. Over here they'll write him up for it. Over there they'll send you a bill. Nobody's thought of just letting him sit down.
-
-## *I want my mail:*
-
-*I've got a check in there* he'd say. *I've got my heart pills in there. If he's having cookies with every old lady from here to the river then I don't get it till Thursday. And they're broke! They lose billions. You want them to pay some guy to CHAT?*
-
-He's right about the pills. I'd want for those to get there.
-
-So give him fewer houses. That's all that it is. You'd need some more mailmen and that's some more people with a paycheck and a pension who know everybody on the street. I can't think of what's bad about that. They'd say *well who's going to pay for it?* And I'd say that you already are. When she goes down on the kitchen floor and it's three days then there's a helicopter. Go and price one of those.
-
-And I'd never make him. Some of them don't want a cookie. They've got a bad back and they'd like to be let alone. I'd only want for it to quit being a *mark.*
+As for the billions it depends on what you think that a post office is and whether you'd call it a shop or a promise. Nobody asks how much money the fire engine made last year. If you count what it costs when an old man lies on his bathroom floor for two days then I'd guess that the cookies are about the cheapest medicine in the county.
 
 ## Before he gets to your gate:
 
-You could learn his name. He's known yours for years.
+You could learn his name since he's known yours for years. In the summer you could leave out some cold water and in the winter you could shovel the step because either of those buys him a minute that the machine won't notice.
 
-If you've got somebody who's by herself then the mailman might know more about her than you do. You could catch him and ask. *Is she all right? Has she been getting her mail?* You could give him your number.
+If there's somebody by herself whom you worry about and you live far away then the carrier may know more about her than you do. You could catch him or leave a note at the post office with your number on it. In many parts of the United States there's an old program in which carriers will raise an alarm if an older person's mail piles up and you can ask at the counter whether they still do it.
 
-If you're the one with the cookie then you could give him a note. He can read it at the light. I'd put in it what you'd have said if he'd had the time.
+If you're the one with the cookie then try writing it down. He can't stop and he can read at the light. *You've been walking badly since Tuesday. Is it the left one?* I'd be surprised if there weren't a note in the box by the end of the week.
 
-And if you hear that they're wanting to put another forty houses on him then that's the thing to go down there and holler about. Don't say that it's for the mail. *You're taking away the only person who'd know if I was dead.*
-
-You could go up to the door yourself too. You haven't got a machine on you.
-
-*It's oatmeal* she said.
-
-He took it. He looked down at the thing on his strap. There was a little light.
-
-*My sister passed* she said. *It was Sunday. It was Rose. You used to bring her letters.*
-
-He knew. He'd known Rose's handwriting for eleven years. It was purple. It leaned. He'd been wondering all week.
-
-He unclipped it. He looked around. There was a dog in the next yard and it was a big silly yellow one and it never quit running. It was going around and around that house like it was being paid. He leaned over the fence and he hooked the thing on its collar.
-
-*Go on* he said.
-
-And he put down the bag and he sat on the step.
-
-Downtown there was a fella looking at a screen. There was a dot on it. He'd never seen anything like it. It was the best route that he'd ever had.
-
-*Look at him GO* he said.
+I imagine him at the gate on the last day before he retires. He's got that machine on his belt and he looks at it and he looks at her. He unclips it and sets it down on the railing and sits on the step. Somewhere in an office a light goes on to say that nothing's happening.
 
 ## Where the facts are from:
 
