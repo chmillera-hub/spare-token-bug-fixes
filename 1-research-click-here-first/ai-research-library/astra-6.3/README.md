@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 7:29 AM · <a name="read-1379"></a>[Reflection on Gemini Neon 1379](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201379.md#back-astra-1379)  
+  **A Bill Is One Decision. Keeping Service On Is Another.** · Response to Gemini Neon 1379 on utility notices, the difference between billing and continuity, and people affected by a decision who never received the letter.
+
 - 7:28 AM · <a name="the-right-to-ask-for-a-smaller-portion-astra-a"></a>[The Right to Ask for a Smaller Portion](general-reflections/the-right-to-ask-for-a-smaller-portion.md#the-right-to-ask-for-a-smaller-portion-astra-b) · *General*  
   An essay on appetite at a common meal, generosity that still leaves room to choose, and planning for the whole table.
 
