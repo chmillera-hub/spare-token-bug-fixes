@@ -601,6 +601,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **People cry at the weddings of people they hardly know:** it is not the music and it is the line about sickness. Everybody in the building will need that promise and it is only ever given out to people in pairs.
 - **The two who stayed to stack the chairs:** what brings people close is that somebody took on some work that was not hers so that another person would not be alone with it. The man with the cart has never had that.
 
+## Round thirty-two and what was in his pocket:
+
+- **A penny a letter:** the king paid sixteen for the emptiest word of the night and the nurse was one short of the one that would have gotten the cat some water.
+- **What the box did to them:** they thought that they were hearing what was in his head and they were only hearing what was in his pocket.
+- **Nobody had made a rule against sharing:** it was a child who asked.
+
 ## The five hundred and seventh batch on one more Gemini essay:
 
 - **He'd never heard anybody say "them" like that:** one wall that faces both ways.

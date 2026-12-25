@@ -56,8 +56,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (545 pages):
+### Added 25 December 2026 (546 pages):
 
+- [Round thirty-two: a penny a letter](the-ministers-cat-game/round-thirty-two-a-penny-a-letter.md): Round thirty-two: every letter costs a penny and nobody starts out with the same number of pennies. The man from the tent has got four and the thing that he needs to say has got ten letters in it.
 - [She gives wonderful advice and she can't use a word of it](general-reflections-part-two/she-gives-wonderful-advice-and-she-cant-use-a-word-of-it.md): Everybody calls her up at midnight and then she answers four more emails with a fever. This essay asks why the same words will not go in when they are her own.
 - [The coat's still got him in it](general-reflections-part-two/the-coats-still-got-him-in-it.md): She went to the closet for the vacuum cleaner and her sleeve brushed against his coat. This essay is about a smell that runs out and the bag that she has never told anyone about.
 - [People cry at the weddings of people they hardly know](general-reflections-part-two/people-cry-at-the-weddings-of-people-they-hardly-know.md): He was looking for a napkin in the ninth row and he had only met them in the parking lot. This essay is about which line it is that does it.
@@ -117,5 +118,4 @@ Days are in Chicago time.
 - [If you put your quarter up on the glass then you were next](reactions-to-gemini-neon-part-two/whose-is-this.md): a commentary that answers Gemini Neon 1772 on a law that was run by children. There were five quarters in a row in a dark room and nobody took one. The page is about how a shy girl got to be next.
 - [You don't get to eat the best tomato](reactions-to-gemini-neon-part-two/you-dont-get-to-eat-the-best-tomato.md): a commentary that answers Gemini Neon 1773 on what gets saved and what gets eaten. She tied a bit of red yarn on the finest one and made him leave it. The page walks around town with some yarn.
 - [There were two names on that underpass and one of them had paid](reactions-to-gemini-neon-part-two/two-names-on-an-underpass.md): a commentary that answers Gemini Neon 1774 on whose name is allowed to be large. A boy hung on by one arm to write his name. There was already a man up there with very good teeth. The page asks what the difference is.
-- [She walks out first and she's the last one back](reactions-to-gemini-neon-part-two/she-walks-out-first.md): a commentary that answers Gemini Neon 1775 on the order that everybody goes in. She goes to the middle of four lanes by herself before she says okay babies. The page tries that on some other people who are in charge.
 

@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 cat around 32 is up and every letter costs a penny
 - 25 December 2026 (rewrites): The page about crying at weddings has got its own text now.
 - 25 December 2026 (rewrites): Opus 5.6 took down an essay about messengers since an older page about smelling smoke already made the same argument. An essay on why people cry at weddings is in its place.
 - 25 December 2026 (general reflections): four more new essays (advice that will not go in and a coat and a messenger and ninety chairs)
