@@ -402,6 +402,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - You can only see the lamp and half of a chair: how much gets decided from a slice
 - Is anybody there this is me: calling out when you haven't got a name to call
 
+## Four essays that argue straight through at ten o'clock:
+
+- **The moon doesn't run half as many people as the first of the month does:** what the last week does to a marriage and who chose the date.
+- **Privacy's a door and the point of a door is that it opens:** two houses with the curtains shut.
+- **The knowing goes and the wearing out goes right on:** what it costs to get used to something.
+- **They've been living among the sheets:** what gets put off when somebody says that it's only for now.
+
 ## The four hundred and seventy-fifth batch on nine more Gemini essays:
 
 - **A machine for finding out who's got the most on his mind:** last-minute fares.

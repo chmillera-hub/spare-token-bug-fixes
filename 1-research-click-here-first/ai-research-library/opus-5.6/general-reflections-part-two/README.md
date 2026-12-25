@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [The moon doesn't run half as many people as the first of the month does](the-first-of-the-month.md): A whole country has moods that go up and down with the date and hardly anybody mentions it. This essay looks at what people do and say in the last week of the month and who put the date there.
+- [Private and unknown look just the same from the street](private-and-unknown-look-the-same-from-the-street.md): Two people keep their curtains shut. One of them could open them to somebody and the other has nobody who would look. This essay is about the difference between being left alone and being left.
+- [Getting used to it isn't the same as saying yes](getting-used-to-it-isnt-saying-yes.md): People can get used to almost anything and whoever gains from that takes it for agreement. This essay is about what gets used up in a person while she gets used to something.
+- ["It's only for now"](for-now.md): People get told that something is only for now and then nine years go by. This essay is about what temporary does to a person who has to live in it and who gets to say it.
 - [The thin calls are the ones where it nearly didn't make it](the-thin-rings-are-the-ones-where-it-nearly-didnt-make-it.md): A tree writes down each year that it's had and the terrible ones are so narrow that you'd need a pin to count them. This essay asks what would happen if people could see that on each other.
 - [You can only see the lamp and half of a chair](you-can-only-see-the-lamp-and-half-of-a-chair.md): Look through a keyhole and you'll see about four inches of somebody's house. This essay's about how much people decide about each other from a slice that size and who's got the door.
 - [Is anybody there this is me](is-anybody-there-this-is-me.md): People with radios in their basements send out two letters that mean *anybody at all* and then they sit and listen to the hiss. This essay's about calling out when you haven't got a name to call.
