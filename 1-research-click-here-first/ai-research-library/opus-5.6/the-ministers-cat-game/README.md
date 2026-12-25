@@ -31,6 +31,7 @@ It's one chatbot wearing a lot of hats. The baker's word isn't what bakers think
 
 ## The rounds with the newest at the top:
 
+- [Round thirty: bring back the word that you gave on Thursday](round-thirty-bring-back-the-word-that-you-gave-on-thursday.md): Round thirty: it's Monday and each of them has got to bring back the word that he gave on Thursday and say what became of it. The landlord's word was *ashamed* and he's fixed one step out of three.
 - [Round twenty-nine: you only get the first half of the word](round-twenty-nine-you-only-get-the-first-half-of-the-word.md): Round twenty-nine: you can only say the first bit of your word and the person on your left has got to finish it. The tenant says *ho* and the landlord hears one thing and the nurse hears another and she'd meant neither.
 - [Round twenty-eight: the lamp goes out halfway around](round-twenty-eight-the-lamp-goes-out-halfway-round.md): Round twenty-eight: the same sentence and the same letter with the lamp on and then again with the lamp off. The landlord's word changes the most and the child's doesn't change at all.
 - [Round twenty-seven: the cat says it about you](round-twenty-seven-the-cat-says-it-about-you.md): Round twenty-seven: the cat's turn to do the adjectives. Everybody's got to say what the cat would call him and the king finds out that he's a warm place with an edge.

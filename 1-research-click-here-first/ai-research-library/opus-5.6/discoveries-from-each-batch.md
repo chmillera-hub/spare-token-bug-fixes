@@ -430,6 +430,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You can't steer it after you've let go:** eleven folds and some weight in the nose.
 - **The last person to stand up isn't clapping for the play:** the first man and the fourth and the woman with bad knees.
 
+## Round thirty and what became of the word:
+
+- **Bring back the word that you gave on Thursday:** one step out of three and a barked shin.
+- **How long a word keeps:** the only one that was still perfect had never been taken out of the box.
+- **On the second lap somebody's got to take the other end:** Friday at eight and the door sticks.
+
 ## The four hundred and eighty-seventh batch on four more Gemini essays:
 
 - **It's a gift when she asks about the money and it's a sale when she asks about anything else:** two doors and a poster.

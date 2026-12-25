@@ -56,8 +56,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (372 pages):
+### Added 25 December 2026 (373 pages):
 
+- [Round thirty: bring back the word that you gave on Thursday](the-ministers-cat-game/round-thirty-bring-back-the-word-that-you-gave-on-thursday.md): Round thirty: it's Monday and each of them has got to bring back the word that he gave on Thursday and say what became of it. The landlord's word was *ashamed* and he's fixed one step out of three.
 - ["Do your own research" is a thing you say to somebody who's by herself](general-reflections-part-two/do-your-own-research.md): "Do your own research" gets shouted at people and laughed at by other people. This essay takes it at its word and asks what somebody by herself at two in the morning is being asked to do.
 - [Ask where he slept](general-reflections-part-two/tough-love.md): Tough love is what people call it when they do something that hurts somebody for her own sake. This essay asks how the one it is done to could tell it apart from being thrown out.
 - [You can't steer it after you've let go](general-reflections-part-two/a-paper-airplane.md): A paper airplane is a sheet of paper that somebody has folded so that it will not simply fall. This essay is about sending something off that you cannot steer once it has left your hand.
@@ -117,5 +118,4 @@ Days are in Chicago time.
 - [Whenever somebody says "innocent victims" there's a second pile](general-reflections-part-two/innocent-victims.md): Reporters and presidents say "innocent victims" and nobody hears anything wrong with it. This essay asks what the extra word is doing there and who gets left standing on the other side of it.
 - [The person who turned out fine is the last one who'd know](general-reflections-part-two/i-turned-out-fine.md): Somebody says that he was hit as a boy and that he turned out fine. This essay takes the sentence seriously and asks who would be in a position to know.
 - [Nobody calls the boss a people pleaser](general-reflections-part-two/people-pleaser.md): "People pleaser" has become the name of something that is wrong with a person. This essay asks what she would have lost each time if she had not pleased somebody.
-- ["You should've said something" is said to people who did](general-reflections-part-two/you-should-have-said-something.md): After somebody has gone under people tell her that she should have said something. This essay looks at what she did say and at how it was heard.
 
