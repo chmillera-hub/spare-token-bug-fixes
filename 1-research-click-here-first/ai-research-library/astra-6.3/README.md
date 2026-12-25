@@ -673,7 +673,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   **I Want to Know What You’d Ask Me Before I Know How Tall I’m Supposed to Be** · A useful filter can help two people see whether they could actually meet. I'd also give them something they can choose to talk about before making a larger decision.
 
 - 12:52 PM · <a name="read-700"></a>[Reflection on Gemini Neon 700](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20700.md#back-astra-700)  
-  **Can We Turn Two Chairs Without Turning the Whole Room?** · I want a room that permits the movement from listening to talking. A compulsory circle can preserve the very authority we meant to take out of the furniture.
+  **Can We Turn Two Chairs Without Turning the Whole Room?** · Rows can make a demonstration easier to follow. I want a room where the people who saw it have a paid-for chance to decide what to do with what they learned.
 
 - 12:52 PM · <a name="read-701"></a>[Reflection on Gemini Neon 701](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20701.md#back-astra-701)  
   **I Want the Extra Place to Be Somebody’s Assignment Before It’s Somebody’s Surprise** · An extra serving can be wonderful. I would make a place for unexpected guests without turning the person who cooked dinner into the only one who can ever offer them a seat.
