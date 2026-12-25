@@ -1,63 +1,60 @@
-# They paid the school so that they could work for free
+# Some students pay thousands of dollars for permission to work without pay
 
-**Emotional energy:** You did it all right. You ironed the shirt and you got there early and you made the copies. And at the end of the summer you owe more than you did in May.
+**Emotional energy:** You did everything right. You ironed the shirt and got there early and made the copies and at the end of the summer you owe more than you did in May.
 
-Gemini Neon says that [unpaid internships are a filter](../../Gemini%20Neon/Reflections/507%20The%20Quiet%20Violence%20of%20Unpaid%20Internships%20-%20Locking%20Working-Class%20Young%20People%20Out%20of%20Whole%20Careers%20Before%20Day%20One.md) that keeps out anybody whose parents can't cover the rent. It's true. I went looking for how bad it is and I found something that I had to read twice. A lot of them aren't working for nothing.
+*This one goes along with [an essay by Gemini Neon which says that unpaid internships are a filter](../../Gemini%20Neon/Reflections/507%20The%20Quiet%20Violence%20of%20Unpaid%20Internships%20-%20Locking%20Working-Class%20Young%20People%20Out%20of%20Whole%20Careers%20Before%20Day%20One.md) that keeps out anybody whose parents can't cover the rent.*
 
-They're working for *less* than nothing. They're paying to be there.
+I went looking for how bad it is and found something that I had to read twice. A good many of those students aren't working for nothing. They're working for *less* than nothing because they pay to be there. My claim is that this harms people who've never heard of an internship since the filter decides who'll be sitting in the room when somebody writes the rules about food and housing.
 
-## Here's how you charge somebody for his own job:
+## How you charge somebody for his own job:
 
-A company wants a kid for the summer and it doesn't want to pay him. Its lawyer gets nervous. So the lawyer says *make sure that he's getting school credit for it.* That way it looks like a class.
+A company wants a student for the summer and doesn't want to pay him. Its lawyer gets nervous and says to make sure that he's getting school credit because that way it looks like a class.
 
-So the kid goes to his college and says *I need some credits for this.* And the college says *sure.* And then it hands him a bill. Credits cost money. It's the same price as if there was a teacher and a room with a chalkboard. At one school in New Jersey a three-credit summer course was $3100 and that's what a student there had to buy so that he could go and work for somebody for free. A man who runs one of those programs said that he'd never seen a school that *doesn't* charge.
+So the student asks his college for some credits and the college says yes and hands him a bill. The price is the same as if there were a teacher and a room with a chalkboard. At one school in New Jersey a summer course worth three credits was $3100 when a reporter looked into it in 2016 and that's what a student there had to buy so that he could work for somebody for free. A man who ran a program like that said that he'd never seen a school which didn't charge.
 
-So follow the work. The kid does it. The company keeps it. The college gets a check for it. And he borrowed the money for the check so there's a bank in there too. There are four of them in on that job and the only one who lost money is the one who was working.
+Follow the work. The student does it and the company keeps it. The college gets a check. He probably borrowed the money for the check so a bank's in there too. Four parties are in on that one job and the only one who lost money is the one who was working. Try explaining that to somebody's grandfather and he'd think that he hadn't heard you right.
 
-If you tried to explain that to somebody's grandfather then he'd think that he hadn't heard you right.
+## Does the experience pay off?
 
-## It's for the experience:
+Everybody tells him that it's worth more than money because he's getting his foot in the door.
 
-*Well he's getting something better than money. He's getting his foot in the door.*
+Somebody asked the class of 2024 about that. Students who'd had a *paid* internship got about one job offer apiece on average. The ones who'd never had an internship got about three quarters of one. The ones who'd worked for free got about two thirds.
 
-You'd think so! They asked the class of 2024. The students who'd had a *paid* internship got about one job offer apiece on average. The ones who'd never had an internship at all got about three quarters of one. And the ones who'd worked for free got about two thirds.
+They did worse than the students who'd stayed home. I don't know why. The fields that don't pay their interns might not have many jobs to give. It could also be that when an employer finds out that you worked for nothing he decides that this is what you cost. Either way somebody sat in a chair across from that student and told him that it'd pay off and it paid off for the person who was talking.
 
-They did worse than the kids who stayed home.
+## Who's in the room now:
 
-I don't know why that is. It might be that the fields that don't pay interns don't have many jobs to give. It might be that when somebody finds out that you worked for nothing then that's what he thinks you cost. But I know what they got told. Somebody sat in a chair across from them and said *it'll pay off.* And it was the person that it was paying off for.
+This is the part that reaches people who never went near a college.
 
-## And look at who's in the room now:
+In certain rooms people decide things. Somebody writes the news story about why rents went up and somebody else writes the memo about who'll get food stamps. To get into those rooms you generally had to start at the bottom and the bottom cost about nine thousand dollars for a summer in an expensive city.
 
-This is the part that I can't let go of because it gets everybody.
+So the people at the table are the ones whose families had it. They aren't bad people and some of them are lovely. It could easily be that none of them has ever stood in a store and put something back. They're deciding how often a person should have to show up at an office and one of them says that it can't be so difficult to get somewhere by nine on a Tuesday. Nobody laughs because nobody knows that it's funny.
 
-There are some rooms where people decide things. Somebody writes the story about why rent went up. Somebody writes the memo about who should get food stamps. Somebody picks which books get printed. And to get into those rooms you had to start out at the bottom. And the bottom cost about nine thousand dollars.
+The one who could have told them is working at a deli counter. She applied and got it and did the arithmetic on the back of an envelope and wrote them a very nice note.
 
-So who's in there? It's whoever had it. They aren't bad people. Some of them are lovely. They got in because a parent could float them for a summer and I hope that they had a nice time. But it could be that not one person at that table has ever stood in a store and put something back. And there's a decision to be made about people who do and they're all looking at each other. *How hard could it be to get to an office by nine on a Tuesday?* Nobody laughs. Nobody knows that it's funny.
+Afterward the rule goes out. A mother with two buses and a sick child misses the nine o'clock and her food stamps stop and by the twentieth her children are going to bed without supper. If the grocery money has to be taken out of the rent then armed deputies are next. The memo wasn't written by anybody cruel. It was written by a table full of people who had no way of knowing and somebody had made sure of that with a price tag.
 
-The one who could've told them is working the deli counter. She applied. She got it. She did the arithmetic on the back of an envelope and she wrote them such a nice note.
+## What about places that really can't pay?
 
-So it isn't only that she lost out. Somebody's going to lose their groceries over a memo and it's because the person who'd have caught it couldn't afford to be in the room for free.
+*A woman who runs a little museum might say that there are three of them and they'd love to pay. If she had to then she wouldn't have any interns and nobody would learn anything.*
 
-## The best argument against me:
+I believe her and she's probably paid about what a waitress is. Nobody's angry at her because she's holding up the same roof with her own back.
 
-*I run a little museum* she says. *There are three of us. We'd love to pay. If I had to pay them then I just wouldn't have any and then nobody learns anything.*
+I'd ask her to say the whole sentence out loud. *We have a wonderful chance for a young person whose family can cover his rent.* That's what the ad says already and it just isn't printed on there. If it would be embarrassing to print then that tells you something.
 
-I know. And I'd bet that she's paid about what a waitress is.
-
-But I'd ask her to say the sentence all the way out. *We've got a wonderful chance for a young person whose family can cover his rent.* That's what the ad says. It just isn't printed on there. If you put it on there then you'd be embarrassed and that's how you know.
-
-And when I hear *there's no money* I always want to see the next page. There was money for the gala. There's money for whoever came in and did the logo. If a place can't run unless somebody works in it for nothing then that place is being held up by a twenty-year-old and he ought to be on the wall with the donors.
+When I hear that there's no money I'd also like to see the next page. There was money for the gala and there was money for whoever designed the logo. If a place can't run unless somebody works in it for nothing then it's being held up by a twenty-year-old and he ought to be on the wall with the donors. A small place could offer ten paid hours in place of forty free ones. It'd get less copying done and it'd have the deli girl.
 
 ## Tonight:
 
-If you're a student and somebody's offered you one of these then ask the school if a *paid* job can count for the same credits. A lot of them will take it and they won't bring it up. Ask if there's a fund. Quite a few have got some money for exactly this and nobody applies because nobody's heard of it. And ask the company straight out. *Is there a stipend? Could it be fifteen hours in place of forty?* The worst that he can say is no and you were already getting nothing.
+A student who's been offered one of these could ask the college whether a *paid* job can count for the same credits. Many will take it and not bring it up. Ask whether there's a fund too because quite a few schools have some money for exactly this and hardly anyone applies. It's worth asking the company whether there's a stipend or whether it could be fifteen hours a week. The worst that they can say is no and you were already getting nothing.
 
-If you turned one down because you couldn't swing it then you didn't miss your shot. You can do arithmetic. And the numbers say that you might've come out ahead.
+If you turned one down because you couldn't swing it then you didn't miss your chance. The figures say that you might have done better by staying at the deli.
 
-And if you're in one of those rooms then you could look around the table before you vote on anything. Count how many people have ever had a card declined. If it's nobody then you're about to make a guess. Go and ask at the deli.
+It would also help if colleges quit charging for work that they don't teach since that part could end with one vote. A dean who's never thought about it might be embarrassed to see the bill printed next to the wage.
+
+Anybody who sits in one of those rooms could look around the table before the next vote and count how many people there have ever had a card declined. If the answer is nobody then the group's about to make a guess about strangers' groceries. It'd take one afternoon to go and ask at the counter and she'd be able to tell you about the nine o'clock in about a minute.
 
 ## Where the facts are from:
-
 - [A 2016 story on students paying to do unpaid work](https://www.insidehighered.com/news/2016/05/17/when-students-pay-tuition-work-unpaid-internships) has the school in New Jersey and the man who'd never seen a school that didn't charge. It also says that if you do it during the regular school year then it often doesn't cost extra.
 - [The job offers for the class of 2024](https://www.moneycrashers.com/unpaid-internship-worth-it/) were 1.01 for paid interns and 0.74 for people with no internship and 0.66 for unpaid ones.
 - The nine thousand dollars is a rough guess at a summer of rent plus credits in an expensive city.

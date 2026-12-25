@@ -1,51 +1,52 @@
-# "Breathe" said the ones who were standing on the hose
+# Her boss bought a meditation app because it was cheaper than hiring four people
 
-**Emotional energy:** There's a very kind voice in your ear and it wants you to let go of the day and there's a number in the corner of the screen and it's the minutes until they need you back.
+**Emotional energy:** There's a very kind voice in your ear and it wants you to let go of the day. In the corner of the screen there's a number and it's the minutes until they need you back.
 
 *This one goes along with [Meditation and Productivity](../../Gemini%20Neon/Reflections/650%20Meditation%20vs.%20Productivity%20-%20Why%20Even%20Stillness%20Gets%20Hijacked%20Into%20a%20Performance%20Hack%20for%20the%20Workplace.md) which sits in a parked car with somebody who's got half of a sandwich in one hand and an app from her boss in the other.*
 
-The man who first sat down under a tree about twenty-five hundred years ago had just *quit.* I think that people forget that part. He'd had about the best job in the world and he walked out on it in the middle of the night since he'd seen an old man and a sick man and a dead one and he couldn't get anybody at work to talk about it. What he worked out while he was sitting there was that you're all tied up in knots because you're grabbing at things and that you could open up your hand. He spent the rest of his life going around telling people. He'd never own anything again but a bowl.
+The story goes that about twenty-five hundred years ago a prince saw an old man and a sick man and a dead man and couldn't stop thinking about them. So he walked out of his palace in the middle of the night. After years of looking he sat down under a tree and worked out that people get tied up in knots because they're grabbing at things and that you can open your hand. People forget that he'd just *quit.* Somebody took what he found and put it on a phone and gave it to a woman in a parked car so that she could go back in and grab better.
 
-So somebody took what he'd found and he put it on a phone and gave it to the woman in the car so that she'd be able to grab better.
+My claim is that there's nothing wrong with what the voice is telling her. What's wrong is who's telling her and what he's standing on.
 
-*Release all tension.* It's 12:24. *Notice any thoughts about work and let them go.* It's got a little chime.
+## The man on the hose:
 
-## What's on the hose:
+Suppose that nothing in your garden is getting any water. You'd go and look along the hose and you might find a man in nice shoes standing on it. You point this out and he says that he can see how thirsty everything looks and that he's brought some pamphlets for the tomatoes.
 
-If you've got a garden and nothing's getting any water then you'd go and look along the hose. There's a fellow in nice shoes standing on it. You say "hey you're on the hose" and he says that he can see how thirsty everything looks and that he's brought some pamphlets for the tomatoes.
+It's maddening because the pamphlet is *right.* She does need to breathe. If she'd found that voice for herself on some Sunday then it might have changed her life.
 
-That's what makes it so maddening because the pamphlet's *right.* She does need to breathe. It's a good voice. If she'd found it for herself on some Sunday then it might have changed her life. But the reason why she's not breathing is that there are three people doing the work of seven and she's got her lunch in a car because if she sits in the break room then they'll ask her for something. He knows that. He signed off on it. Hiring the other four would run him a couple of hundred thousand and this was six dollars a head.
+She isn't breathing because three people are doing the work of seven. She's eating in a car because if she sits in the break room then somebody will ask her for something. He knows that and he signed off on it. Hiring the other four would've cost a couple of hundred thousand dollars a year and the app was about six dollars a head.
 
-And it's got a very sly thing in it. As soon as she's got the app then it's on *her.* If she's still a wreck in March then well did she do her sessions? They can see that. There's a chart of it. So she's got one more thing that she's behind on and it's being at peace.
+The app also moves the blame without anybody noticing. If she's still a wreck in March then people can ask whether she did her sessions because there's a chart of it. So she's behind on one more thing and it's being at peace. Meanwhile her blood pressure is climbing and people die of that and if she quits before it happens then she can't pay for the apartment and armed deputies will empty it. No chart shows that part.
 
-## What they took out:
+## What got left in the wrapper:
 
-I'd look at what got left in the wrapper. Whoever put it on the phone went through that old teaching and he took what would fit in ten minutes. There's a whole lot in there that he set to one side. There's *don't hurt anybody.* There's a bit about how you earn your living and that it ought not to do harm. There's how you're not a separate thing from everybody else and if one of them's cold then so are you. There's *give things away.* If she got to that part then she might take out the earphones and go back in there and look at her boss in a new way.
+I'd look at what the designers left out. The people who built the app went through a very large and old teaching and kept what would fit into ten minutes.
 
-What's left when you've taken all of that out is a way to not mind. That's a very handy thing for somebody to have who's being stood on. I'd be careful of any kind of peace that somebody'd be glad for you to have because then you'd quit asking about the hose.
+A good deal got set aside. The teaching says not to hurt anybody and that the way you earn your living shouldn't do harm. Another part says that you aren't really separate from everybody else so if one of them is cold then in a way so are you. Somewhere in there people are told to give things away. If she got as far as that part then she might take out the earphones and go back in there and look at her boss in a new light.
 
-And there's something sad about what it does to being still. It was the last thing in the world that wasn't *for* anything. You could sit on a step and look at a wall. Now there's a streak. "Ten minutes a day can increase your focus by fourteen percent." If you've got to have a reason to sit down then you haven't sat down. You're only working with your eyes shut.
+Take all of that out and what's left is a way of not minding. That's a very handy skill for a person to have when somebody's standing on her. I'd be careful of any kind of peace that your boss would be glad for you to have because its first effect is that you no longer ask about the hose.
 
-*It helps people though no matter who's paying for it. If a stressed worker gets ten minutes of calm that she wouldn't have had otherwise then that's a good thing. You can fix the staffing and offer meditation.*
+Stillness gets spoiled along the way too. Sitting on a step and looking at a wall was one of the last things that wasn't *for* anything. Now there's a streak to keep up and a claim that ten minutes a day will improve your focus. If you need a reason to sit down then you haven't really sat down. You're working with your eyes shut.
 
-I'd say take it. If the voice gives her ten minutes then those are hers and I wouldn't want for her to feel like a fool for liking it. There's nothing wrong with the water in the pamphlet. And if he hired the four and *then* put in a nice quiet room with a cushion then I'd shake his hand.
+## Doesn't it help people anyway?
 
-It never does seem to be both. That's how I'd find out what it's for. I'd ask for the four people and see what his face does.
+*Somebody might say that it helps no matter who's paying for it. A worker gets ten minutes of calm that she wouldn't have had and you can fix the staffing and offer meditation as well.*
 
-If somebody truly wanted for her to be at peace then he'd ask what's bothering her. It's a very cheap question. I expect that it costs less than six dollars.
+She should take the ten minutes. Those minutes are hers and I wouldn't want her to feel foolish for liking them. If he'd hired the four people and *then* put in a quiet room with some cushions then I'd shake his hand.
+
+The trouble is that it seldom turns out to be both and that's how you can find out what it's for. Ask for the four people and watch what his face does.
+
+If somebody truly wanted her to be at peace then he'd ask what's bothering her. That question doesn't cost anything at all. Asking would take him about as long as the chime on the app. He hasn't asked it because he already knows the answer and it has a price on it.
 
 ## What she could do with the ten minutes:
 
-She could use it for just what the man under the tree did. He *looked.* He didn't sit there so that he'd feel better about the palace. So when the voice says "notice what's here" then go ahead and really do it. *There's a knot in my back. I'm scared of the woman who does my review. I haven't seen the sun since Sunday. I miss my brother.* And when it says to let that go then you might not. You could say "no. I think I'll hang on to that one. I'm going to need it."
+She could use them for just what the man under the tree did which was to *look.* He didn't sit there in order to feel better about the palace. When the voice says to notice what's here then she could really do it. *There's a knot in my back. I'm scared of the woman who does my review. I haven't seen the sun since Sunday. I miss my brother.* When it tells her to let those go she might decide not to. Some of them she's going to need.
 
-You could turn it off and call him. You've got four minutes left. That's a lot longer than you'd think.
+Four minutes is also long enough to call her brother because it takes about four seconds to say that she misses him and he might've been wondering for a month whether he ought to call.
 
-If there's another car over there with somebody in it who's got a sandwich and her eyes shut then I'd go and knock on the glass. You'll scare her to death. "Are you doing the *thing?*" "...yeah." The both of you'll start to laugh. By about the third day you'll be eating on the hood and somebody else's going to walk over. You're not doing anything. You're breathing. I'd bet that on around the second week one of you says "how many of these jobs did they used to have in here?"
+If there's another car over there with somebody in it who's got a sandwich and her eyes shut then she could go and knock on the glass. Two people who both turn out to be doing the *thing* usually start to laugh. By the third day they might be eating on the hood and somebody else will walk over. Nobody would call that organizing because all that they're doing is breathing. Around the second week one of them's going to ask how many of these jobs there used to be in here.
 
-I'd like to go back and see that fellow in the nice shoes. I don't think that he's got any idea what he's standing on. He's got an app too. It's got him up at five. He's got a spot between his shoulders that's like a golf ball and nobody's asked him what's bothering him since he was made a vice president. He'd look down if you told him. "Oh my God" he'd say. "How long have I been..." And he'd lift up the one shoe.
-
-You ought to hear the sound that it makes when it starts to go. It coughs a couple of times and there's some mud. Then all of the way down at the other end where she's sitting there's a sort of a hiss.
+I doubt that the man in the nice shoes has any idea what he's standing on. He's probably got the app too and it gets him up at five. There's a spot between his shoulders like a golf ball and nobody's asked him what's bothering him since he was made a vice president. Somebody could tell him to look down. If he lifted his foot then he'd have to explain the cost to whoever's above him and he'd be frightened. He'd also be the first person in years who'd done anything for the tomatoes.
 
 ## Where the facts are from:
-
 - I didn't look anything up for this page. The story of the prince who left his palace after seeing an old man and a sick man and a dead man is how the life of the Buddha's traditionally told. How much an app does for people who are overworked has been studied and it's mostly been found to help a little and not to do much about what's causing it.
