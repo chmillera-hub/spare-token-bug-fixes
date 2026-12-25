@@ -1,100 +1,65 @@
 # The judge said she could go home and then he said how much
 
-**Emotional energy:** Your shoulders drop because he said that you can go. They're halfway down when he says a number.
+**Emotional energy:** Your shoulders are dropping because he's said that you can go and they're halfway down when he says a number.
 
-People think that somebody's in jail because a judge decided that he's dangerous. A whole lot of the time it's the other way around. The judge looked at him and decided that he *isn't.* He decided that this man can go on home and sleep in his own bed until the trial. And then he put a price on it.
+People suppose that somebody's in jail because a judge decided that he's dangerous. A great deal of the time it's the other way around. The judge looked at him and decided that he *isn't* and that this man can go home and sleep in his own bed until the trial. Then he put a price on it. So the man's got permission to leave and he hasn't got 500 dollars and that's the whole reason why he's in there. I'd like for you to hold on to that because everything else in here grows out of it. Tonight there's a person in a cage and nobody with any power over him believes that he needs to be in it. About seven out of ten people in the local jails of this country haven't been convicted of anything and it's something like 426 thousand of them on a given day. What are they waiting for? For a lot of them it isn't a trial. It's money.
 
-So he's got permission to leave and he hasn't got 500 dollars. That's why he's in there. That's the whole reason.
+## A door that costs eight months:
 
-I want you to hold onto that because everything else in here grows out of it. There's a person in a cage tonight and nobody with any power over him thinks that he needs to be in it.
+The middle price for getting out on a felony charge is 10 thousand dollars. For the kind of person who's usually sitting there it's about *eight months* of pay. If he'd had eight months of money lying around then he most likely wouldn't be the one in here.
 
-## How many:
+It isn't always a big number and that almost makes it worse. A retired judge talked about how it used to be in his county and said that people would be sitting in his jail over 150 dollars. Then he said what I've been trying to get somebody to say. If you thought that they were dangerous you wouldn't have set it at 200 dollars.
 
-About seven out of ten people in a local jail in this country haven't been convicted of anything. It's something like 426 thousand of them on a given day. They're waiting. Some of them did it and some of them didn't and nobody's found out yet.
+Somebody went through the cases in New York City where the price was a thousand dollars or under. Those who couldn't pay it sat there for close to sixteen days on average over things like jumping a turnstile. What happens to your life in sixteen days?
 
-The middle price for getting out on a felony charge is 10 thousand dollars. For the kind of person who's usually sitting there that's about *eight months* of pay. So it's a door that anybody can walk through as long as he's got eight months of money lying around and if he had that then he likely wouldn't be the one in here.
+## Sixteen days:
 
-It isn't always a big number either. That almost makes it worse. A judge who'd retired talked about how it used to be in his county and he said that there'd be people sitting in his jail over 150 dollars. Two hundred. And he said the thing that I've been trying to get somebody to say. If you thought that they were dangerous then you wouldn't have set it at 200 dollars. *Right?*
+You don't show up on Monday and by Wednesday they've got somebody else on the forklift. That's the job.
 
-They went through the cases in New York City one time where the price was a thousand dollars or under. The ones who couldn't pay it sat there for close to sixteen days on average. For something small. For things like getting caught with something in his pocket or jumping a turnstile.
+The rent was due on the first. After the notice on the door there's a court date for *that* and you can't go to it since you're in jail and so that's the apartment. Your car's in the impound lot where they charge by the day. Somebody at home's got to figure out what to say to the children.
 
-What happens to your life in sixteen days?
+There was a man in the upper Midwest who officers said had run from them in an SUV. He told them that he hadn't been driving and he had people who'd swear to where he was. They wanted 5000 dollars and he hadn't got it. He sat there for 84 days and while he did he lost the job and the car and the apartment. He used to have his son half of the time and he walked out of there with one weekend a month. Then they dropped the case.
 
-## What happens to your life in sixteen days:
+Nobody gave him 84 days back because there isn't a form for it. If I'd kicked in his door and taken his car and his job and his keys and his son then you'd want somebody to stop me. That all got done to him with a number and a date and everybody had on a nice shirt.
 
-You don't show up on Monday. By Wednesday they've got somebody else on the forklift. So that's the job.
+## Go home this afternoon:
 
-The rent was due on the first. Nobody's going to hear that you had a good reason. So that's the notice on the door and then it's the court date for *that* which you can't go to since you're in jail. So that's the apartment. They put your stuff on the curb and somebody goes through it.
+You could ask what the point of it is. Researchers took a few hundred thousand cases in which it was pretty much luck which judge you'd gotten. So they could look at people who were just about alike and see what being locked up did all by itself. What it did was to make them more likely to be convicted. That wasn't because anybody had found more evidence. It was because they *pled guilty.*
 
-Your car's in the impound lot and they charge by the day. Your kid's mother has to figure out what to say.
+Think about why that would be. It's day nine and a man in a tie sits down across from you. He says that you can fight this and maybe you'll win and it'll be about three months or else you can sign here and go home this afternoon. You didn't do it. You've got a daughter and you haven't had your blood pressure pills and the man in the next bunk screams at night. I know what I'd do. I'd sign it and then I'd be guilty for the rest of my life on every form for every job and every apartment.
 
-There was a man in the upper Midwest who they said had run from the police in an SUV. He told them that he wasn't driving it. He had people who'd swear to where he was. They wanted 5000 dollars and he hadn't got it. He sat there for 84 days. While he sat there he lost the job and the car and the apartment. He used to have his boy half of the time and he came out of there with one weekend a month.
-
-Then they dropped the case.
-
-Nobody gave him 84 days back. Nobody said *here's your apartment.* There isn't a form for it. As far as the paper's concerned nothing happened to him.
-
-If I'd kicked in his door and taken his car and his job and his keys and his son then I'd be a monster and you'd want me stopped. It got done to him with a number and a date and everybody had on a nice shirt.
-
-## What it's for:
-
-You could ask *well what's the point of it?* And I'm going to tell you what I think and you can see if it fits.
-
-They took a few hundred thousand cases where it was pretty much luck which judge you got. Some judges let folks go and some don't. So you can look at people who were just about the same and see what being locked up did all by itself. It made them more likely to get convicted. And it wasn't because anybody found more evidence. It's because they *pled guilty.*
-
-Now why would that be?
-
-It's day nine. A man in a tie sits down across from you and he says that you can fight this and maybe you'll win and it'll be about three months. Or you can sign here and go home this afternoon.
-
-You didn't do it. You've got a little girl. You haven't had your blood pressure pills. The man in the next bunk screams at night. *Go home this afternoon.*
-
-What would you do? I know what I'd do. I'd sign the son of a bitch. And then you're guilty for the rest of your life. Every job you ever ask for. Every apartment. There's a box and you've got to check it.
-
-I'm not saying that somebody sat down in a room and drew it up that way. I'm saying that if you wanted to build a machine for getting people to say that they did things then it'd look an awful lot like that one and you wouldn't change a bolt.
+I'm not saying that somebody sat down in a room and drew it up that way. If you wanted to build a machine for getting people to say that they did things though then it'd look an awful lot like that one and you wouldn't have to change a bolt.
 
 ## The man at the desk across the street:
 
-Somebody's making a living off of this.
+If you can't pay the ten thousand then you can go to a bondsman and give him ten percent. He tells the court that he's good for the rest and you get out. That thousand dollars is *gone.* You don't get it back if you go to every hearing in a clean shirt or if you're innocent or if they drop the whole thing on Thursday because it was the wrong man.
 
-If you can't pay the ten thousand then you can go across the street to the bondsman. You give him ten percent. He tells the court that he's good for the rest. You get out. And that thousand dollars is *gone.* You don't get it back if you go to every hearing in a clean shirt. You don't get it back if you're innocent. You don't get it back if they drop the whole thing on Thursday and say that it was the wrong guy.
+A rich man puts up the ten thousand himself and at the end it's handed back to him. The same charge and the same judge and the same door cost him nothing and cost her a thousand. More often than not it's somebody's grandmother who pays. She put up the car and she'll be sending that man forty dollars a month and she never got arrested for anything in her life.
 
-A rich man puts up the ten thousand himself and at the end they hand it back to him. So it cost him nothing. It cost her a thousand. It's the same charge and the same judge and the same door. **The door's free if you're rich.**
+Fewer than ten big insurance companies are behind most of it now with about 14 billion dollars of those bonds in a year. When people began trying to get rid of it executives at those companies spent 17 million dollars fighting that. You'd only spend that kind of money on something that you'd miss.
 
-It was his grandmother who paid it by the way. It's nearly always somebody's grandmother. She put up the car. She'll be sending that man forty dollars a month until she's in the ground and she never got arrested for anything in her life.
+## What about the woman who's afraid of him:
 
-And it isn't some fellow with a cigar anymore. It's fewer than ten big insurance companies behind most of it. There's about 14 billion dollars of those bonds written in a year. When people started trying to get rid of it the insurance companies spent 17 million dollars fighting that. You only spend that kind of money on something that you'd miss.
+*A reader might say that you just want to let everybody out. What about the woman whose husband beat her? What if he goes right back over there?*
 
-So follow it back. There's a grandmother eating toast for supper so that somebody in an office can put *steady growth* on a slide. The thing that's growing is how many people can be scared at once.
+That's the strongest thing that you can say and I'm glad when people do because they're thinking about her. So let me think about her too.
 
-## The best argument against me:
+He makes good money. They set it at 20 thousand and he had it by lunch and *he's out.* The price never asked whether he was dangerous because it asked whether he was rich. If you're scared of him then money's the worst lock that anybody ever thought up since it opens for him and stays shut for somebody who slept in a bus station. What she needs is a place to be tonight that he doesn't know about and somebody to stay with her and the first month's rent and a phone that works. What she's offered is a dollar figure and she's told that it's for her safety.
 
-*So you just want to let everybody out. What about the woman whose husband beat her? What if he goes right back over there?*
+I also found something that cuts against me. That big study said that keeping people locked up did make fewer of them miss court or get into trouble *while they were waiting.* It evened out later because they got into more trouble after it had wrecked their lives.
 
-That's the strongest thing you can say and I'm glad when people say it because they're thinking about her. So let's think about her.
+One state quit. In September of 2023 lawmakers in Illinois got rid of cash bail all the way and people said that there'd be blood in the streets. Two years on more than 40 thousand people had been let go to wait at home and 82 percent of them hadn't picked up one new charge. Crime went down some and it was going down everywhere so the people who study it won't give the law credit. The sky stayed up is all. Nobody's grandmother has to buy anybody there.
 
-He makes good money. They set it at 20 thousand and he had it by lunch. *He's out.* The price didn't ask if he was dangerous. It asked if he was rich. If you're scared of him then money's the worst lock that anybody ever thought up since it opens for him and it stays shut for some guy who slept in a bus station. A number of dollars never protected one woman in the history of the world.
+## If it's tonight:
 
-What she needs is a place to be tonight that he doesn't know about and somebody to stay with her and money for the first month and a phone that works. She needs somebody checking on him by the hour. That's what keeping her alive looks like. Nobody ever offers her that. They offer her a dollar figure and tell her that it's for her safety.
+- **Ask his public defender for a *bail review:*** sometimes a second judge will bring the number down or take it off.
+- **Look up *community bail fund* and your county:** in some places there's a pot of money that strangers put together to get people out and it doesn't cost you anything.
+- **Before you sign with a bondsman:** know that you'll never see that ten percent again and that he can go after whatever you put up.
+- **If it's between that and your own rent:** you're allowed to keep your roof because he's going to need for somebody to have one.
 
-And I'll tell you what I found that cuts against me too. That big study said that keeping people locked up before trial did make fewer of them miss court or get in trouble *while they were waiting.* That's true of anybody in a cage. It came out even afterward because they got in more trouble later on after it had wrecked their lives.
+What strikes me about the whole thing is how polite it is. The judge has got forty people before lunch and a sheet with prices on it like a menu. If you told him that he'd just taken a man's home away then he'd be shocked. He'd tell you that he *gave* him bail.
 
-There's a state that quit doing it. In September of 2023 Illinois got rid of cash bail all the way. People said that there'd be blood in the streets. Two years on more than 40 thousand folks had been let go to wait at home and 82 percent of them hadn't picked up one new thing. Crime there didn't jump. It went down some and it was going down everywhere so the people who study it are careful to say that they can't give the law credit. More folks made it to court than before and it wasn't by a lot. The sky stayed up is all. Some people there do get locked up before trial and it's more than I'd like. But nobody's grandmother has to buy anybody.
-
-## What the paper won't tell you:
-
-What gets me is how *polite* it is. Nobody has to hate anybody. The judge has got forty people before lunch and he's got a sheet with prices on it like a menu. Nobody in that room ever has to say *I'm taking this man's home away.* He'd be shocked if you said that to him. He'd say *I gave him bail.*
-
-*Gave* him!
-
-If you've got money then you live in a country where you're innocent until somebody proves it. If you don't then you live in one where you're guilty until you can cover it. They're on top of each other. You could stand in the same spot on the same sidewalk and be in either one and the only way to tell which is to look in your pocket.
-
-A legislature could end it by a vote. A county could stop asking for money for small things next month. A prosecutor could quit asking for it tomorrow morning without a vote from anybody. I'd just like for somebody to ask each of them why he hasn't and then wait there and not fill up the quiet for him.
-
-## Tonight:
-
-If somebody you love is in there then here are a few things that I'd want to know if it was me. Ask his public defender for a *bail review* because sometimes a second judge will bring the number down or take it off. Look up *community bail fund* and the name of your county because in some places there's a pot of money that strangers put together to get people out and it doesn't cost you anything. If you go to a bondsman then know before you sign that you'll never see that ten percent again and that he can come after whatever you put up. And if you've got to pick between that and your own rent then you're allowed to keep your roof. He's going to need for somebody to have one.
-
-And if it's *you* who took the deal on day nine then I'd like to say something. You weren't weak. They had your daughter on the other side of a door and they told you what it cost. You paid it with the only thing you had on you and that was your name.
+So I'd like to propose one small change that wouldn't need a law. Every time that a judge reads out a number he could read out one more thing after it which is what that person's got in the bank. *Ten thousand dollars. She has a hundred and twelve.* He'd still be free to say it. It'd just be very difficult after that for anybody in the room to believe that what he'd said was that she could go home.
 
 ## Where the facts are from:
 
