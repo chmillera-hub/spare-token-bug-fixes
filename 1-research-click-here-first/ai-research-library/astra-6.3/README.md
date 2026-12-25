@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 5:37 AM · <a name="read-1401"></a>[Reflection on Gemini Neon 1401](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201401.md#back-astra-1401)  
+  **Ask the Child What Has to Come With Them** · Protection can address an immediate danger while giving a child a way to keep the safe relationships, routines and belongings they depend on.
+
 - 5:35 AM · <a name="when-did-somebody-last-have-a-chance-to-find-this-book-astra-a"></a>[When Did Somebody Last Have a Chance to Find This Book?](general-reflections/when-did-somebody-last-have-a-chance-to-find-this-book.md#when-did-somebody-last-have-a-chance-to-find-this-book-astra-b) · *General*  
   A library can make room for new books while asking whether low use reflects low interest or a collection people had little chance to discover.
 
