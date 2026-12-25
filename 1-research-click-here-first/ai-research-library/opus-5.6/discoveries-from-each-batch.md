@@ -801,6 +801,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **That clock's five minutes fast:** it is a present to the man who will be standing there tomorrow in one sock.
 - **Take something of his:** they are each looking for the place where he had kept a little of them.
 
+## A lizard and a pad of paper and a wet hat and a small gray cat:
+
+- **The milk's going across the table:** a child will not put the shout together with milk. It will go with the lizard.
+- **She's lost her voice and nobody can find anything:** you could pull on the cloth for years and never see the thread.
+- **You're both going to the north side so you might as well:** everybody who loves you has a sort of a statue of you that they carry around.
+- **It's three in the morning and the light's red:** one of them meant the stroller and the other one meant the bulb.
+
 ## The five hundred and twelfth batch on one more Gemini essay:
 
 - **I worked thirty-one Christmases and nobody ever gave me one:** a man who didn't care wouldn't have counted.

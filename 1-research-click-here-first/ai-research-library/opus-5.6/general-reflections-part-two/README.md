@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [The milk's going across the table](the-milks-going-across-the-table.md): Somebody has caught the glass with an elbow and nobody at the table is looking at the milk because all of them are looking at your father. This essay stops the glass there and goes around the chairs.
+- [She's lost her voice and nobody can find anything](shes-lost-her-voice-and-nobody-can-find-anything.md): She has got a scarf around her neck and a pencil on a string and four people are walking from room to room with their hands out. This essay listens to a house with the sound of her taken out.
+- [You're both going to the north side so you might as well](youre-both-going-to-the-north-side-so-you-might-as-well.md): There was one cab and two of you had a hand on the door and now the windows have gone white. This essay asks how eighty minutes with a stranger could do what thirty years of Thanksgivings had not.
+- [It's three in the morning and the light's red](its-three-in-the-morning-and-the-lights-red.md): You can see for a mile in all four directions and there is not a soul and you have got your foot on the brake. This essay finds two different people sitting in the same seat.
 - [Left at the blue mailbox says a voice from the third row](left-at-the-blue-mailbox.md): There is a substitute behind the wheel of the bus and he has driven straight past Oak Street. This essay is about thirty-one children who know the way and a man with a sheet of paper from 2016.
 - [Hold still or you'll lose an ear](hold-still-or-youll-lose-an-ear.md): You are on the high stool in the kitchen with a dish towel around your neck and your mother has got the scissors. This essay asks what people have gotten hold of when the hand stays up there.
 - [That clock's five minutes fast](that-clocks-five-minutes-fast.md): You have seen the clock over the stove and your heart is in your throat and somebody says that one is fast. This essay hears out both of the people who live under it and then a third.

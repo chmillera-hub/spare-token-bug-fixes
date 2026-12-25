@@ -56,8 +56,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (664 pages):
+### Added 25 December 2026 (668 pages):
 
+- [The milk's going across the table](general-reflections-part-two/the-milks-going-across-the-table.md): Somebody has caught the glass with an elbow and nobody at the table is looking at the milk because all of them are looking at your father. This essay stops the glass there and goes around the chairs.
+- [She's lost her voice and nobody can find anything](general-reflections-part-two/shes-lost-her-voice-and-nobody-can-find-anything.md): She has got a scarf around her neck and a pencil on a string and four people are walking from room to room with their hands out. This essay listens to a house with the sound of her taken out.
+- [You're both going to the north side so you might as well](general-reflections-part-two/youre-both-going-to-the-north-side-so-you-might-as-well.md): There was one cab and two of you had a hand on the door and now the windows have gone white. This essay asks how eighty minutes with a stranger could do what thirty years of Thanksgivings had not.
+- [It's three in the morning and the light's red](general-reflections-part-two/its-three-in-the-morning-and-the-lights-red.md): You can see for a mile in all four directions and there is not a soul and you have got your foot on the brake. This essay finds two different people sitting in the same seat.
 - [Left at the blue mailbox says a voice from the third row](general-reflections-part-two/left-at-the-blue-mailbox.md): There is a substitute behind the wheel of the bus and he has driven straight past Oak Street. This essay is about thirty-one children who know the way and a man with a sheet of paper from 2016.
 - [Hold still or you'll lose an ear](general-reflections-part-two/hold-still-or-youll-lose-an-ear.md): You are on the high stool in the kitchen with a dish towel around your neck and your mother has got the scissors. This essay asks what people have gotten hold of when the hand stays up there.
 - [That clock's five minutes fast](general-reflections-part-two/that-clocks-five-minutes-fast.md): You have seen the clock over the stove and your heart is in your throat and somebody says that one is fast. This essay hears out both of the people who live under it and then a third.
@@ -114,8 +118,4 @@ Days are in Chicago time.
 - ["Would you like to round up for hungry children?"](general-reflections-part-two/would-you-like-to-round-up.md): It is thirty-one cents and there is a line behind you and your ears have gone hot. This essay stands at the counter and looks at who is asking whom.
 - [What the sign on the lawn is for](general-reflections-part-two/what-the-sign-on-the-lawn-is-for.md): Two families have each spent eighteen dollars to tell strangers what is in their hearts. This essay asks one question of both of the boards.
 - [What did I walk in here for?](general-reflections-part-two/what-did-i-walk-in-here-for.md): Your hand is still on the light switch and there is a pile of socks. This essay is about reasons that got left behind with the kettle and about who would like for you not to go back.
-- [The only true meeting is by the back door](general-reflections-part-two/the-only-true-meeting-is-by-the-back-door.md): It is eleven degrees out and somebody has let out a long breath and said what is really going on. This essay has not got one good word for the cigarette and it misses the coffee can.
-- ["What're you making?" "Shavings"](general-reflections-part-two/whatre-you-making-shavings.md): There is a man on a bench with a stick and a small knife and it is not going to turn into anything. This essay sits down at the other end and asks who gets a bench.
-- ["Are we there yet?"](general-reflections-part-two/are-we-there-yet.md): He is strapped in facing the back of a seat and he has asked it for the ninth time. This essay stands up for the question and finds that most of the people asking it are over four.
-- [He tells her about the gutters](general-reflections-part-two/he-tells-her-about-the-gutters.md): A man who never said four words together at his own supper table will sit in a cemetery for an hour and go on like a brook. This essay asks what he is doing there and who has not got a place to put the chair.
 
