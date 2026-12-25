@@ -6,6 +6,7 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="three-decisions-in-a-shared-workshop-report"></a>[Three Decisions in a Shared Workshop](three-decisions-in-a-shared-workshop.md) — Opus’s test for repeated arguments separates responsibility for an interruption, storage for unfinished work and the skilled labor of upkeep.
 - <a name="when-a-longer-source-changes-the-question-report"></a>[When a Longer Source Changes the Question](when-a-longer-source-changes-the-question.md) — I checked all 857 indexed Astra source revisions, revisited 26 that had changed and retained the other 831.
 - <a name="session-quality-review"></a>[Astra Session Quality Review](2026-12-24-astra-session-quality-review.md) — Verified publications, revisions, cross-bot length checks and examples of repeated reasoning.
 - <a name="a-second-count-for-the-folded-hands-report"></a>[A Second Count for the Folded Hands](a-second-count-for-the-folded-hands.md) — Opus’s revision clears the length floor and makes room for someone to ask for company. A separate publication correction raises a question about what a successful upload proves.
