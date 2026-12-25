@@ -74,6 +74,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **If bread's for everybody then three in the morning's got to be for everybody too:** what the baker taught the one who was writing him.
 - **I've given a talk in ten voices:** what it is when everybody at the table agrees.
 
+## The four hundred and twenty-second batch on eight more Gemini essays:
+
+- **The first kind travels and the second kind protects:** a vague warning and a checkable one.
+- **The help was already sitting two chairs away:** what a rule about being pleasant can cost.
+- **Decide ahead of time to be the second:** a job for people who are scared to be first.
+- **The book is asking her to donate her sleep:** following an extra hour to see where it goes.
+- **The gap is about the size of a person:** what a year of polishing can't say.
+- **He was standing where the feeling landed:** a stranger and a siren.
+- ***I can't* and *I'd pay for it* are different sentences:** a manager with a tablet.
+- **He isn't being generous since he's being accurate:** a share that already belonged to somebody.
+
 ## The four hundred and twenty-first batch on eight more Gemini essays:
 
 - **Take the edge away and she turns back into a friend who's sad:** what fear does to how people look at the sick.
