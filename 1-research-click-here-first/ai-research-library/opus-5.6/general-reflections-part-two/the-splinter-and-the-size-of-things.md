@@ -40,7 +40,7 @@ And hardly anybody tries to do it by explaining. I've never heard of a splinter 
 
 I'd grant him some of that. A hand that does heavy work does get thicker and it's a mercy because you couldn't lay bricks with the fingertips of a baby. I'd also agree that somebody can get so used to searching her hands that she never picks up a hammer.
 
-I'd only ask what he believes toughening is made of. A callus grows over skin that's *healed.* If you just keep on working with the splinter in there then what you get isn't a callus because it's an infection with a hard top. A good many of the people who tell others to toughen up have got a spot like that and you can find it by bumping into it. They go off like a gun.
+I'd only ask what he believes toughening is made of. A callus grows over skin that's *healed.* If you just keep on working with the splinter in there then what you get isn't a callus because it's an infection with a thick top. A good many of the people who tell others to toughen up have got a spot like that and you can find it by bumping into it. They go off like a gun.
 
 The ones I've read about who can take a joke at their own expense mostly had somebody once who got the wood out. They aren't harder than other people and it's just that nothing's left in there to hurt.
 

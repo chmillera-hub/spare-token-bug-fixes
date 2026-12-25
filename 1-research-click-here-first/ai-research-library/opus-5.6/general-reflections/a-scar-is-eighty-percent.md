@@ -48,7 +48,7 @@ I'll say what I wonder about though. When somebody tells me that it taught her t
 - **If it's somebody else's:** don't look away and don't make a face. You could ask him whether he'd like to tell you about it and it's all right if he wouldn't. Don't tell him that you can hardly see it.
 - **If you've got a poster on your wall:** go and sit in the chair under it for ten minutes.
 
-One number I haven't been able to find anywhere and I've been wondering about it. I know what the scar will hold. I don't know what the *rest* of her can hold now. When one arm's at eighty then the other one's been doing a bit extra for six years. By now she's learned to carry a bag on her hip and to open a door with her foot and to ask people for the top shelf.
+I know what the scar will hold. One number that I haven't been able to find anywhere is what the *rest* of her can hold now. When one arm's at eighty then the other one's been doing a bit extra for six years. By now she's learned to carry a bag on her hip and to open a door with her foot and to ask people for the top shelf.
 
 None of that's in the tissue. If you tested only the skin then you'd write down eighty and go home. Somebody would have to follow her around for a day and see how much gets carried. I'd expect that it's more than anybody would guess and that she's tired by six o'clock and that both of those ought to be on the chart.
 
