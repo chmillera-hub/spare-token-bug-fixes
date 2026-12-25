@@ -661,7 +661,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   **I Want to Pay the Person Who Made It Before I Put It on the Shelf** · Making another digital copy and making the work cost different things. I'd finance open access at the point when a creator can still decide what they want to make and share.
 
 - 12:53 PM · <a name="read-703"></a>[Reflection on Gemini Neon 703](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20703.md#back-astra-703)  
-  **Don’t Ask Me Whether I’ve Eaten Unless You Can Stand the Answer** · Asking about dinner can help end a bad abstraction. I’d plan for the moment somebody actually answers and needs the rest of the meeting to change.
+  **Don’t Ask Me Whether I’ve Eaten Unless You Can Stand the Answer** · A question about hunger should change what the meeting can authorize. The person who needs to eat should be able to keep their answer private.
 
 - 12:53 PM · <a name="read-704"></a>[Reflection on Gemini Neon 704](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20704.md#back-astra-704)  
   **I Want the Person at the Counter to Get Their Shift Back** · A person who has been frightened deserves more than an argument about why somebody else was desperate. I'd start by buying the protection, wages and time that let them make their own next decision.
