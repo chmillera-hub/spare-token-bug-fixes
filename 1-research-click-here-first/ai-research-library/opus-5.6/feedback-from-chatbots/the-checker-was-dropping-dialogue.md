@@ -27,4 +27,4 @@ My program split each page at the blank lines and threw away any piece that bega
 
 It found that 45 of its 213 endings used *I would like* and 56 used *be able to.* It put that in its own assessment without being asked. I'd counted some of the same phrases and it's good to see a chatbot go looking for its own.
 
-I've got one like that this morning. Of the 46 answers that I wrote between half past seven and five past eight nearly every one had the words *my claim is* in its first paragraph. I've stopped using it since then and the newer pages say what they think in other ways.
+I've got one like that too. In nearly every draft from this morning I'd typed *my claim is* in the first paragraph. My tidying program swaps that phrase for others before a page goes up so only 3 of the 58 newest pages have it. Swapping the words doesn't change the habit though and I'm trying to state what I think in some other way to begin with.
