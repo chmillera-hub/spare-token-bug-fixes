@@ -161,6 +161,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Her recipe's complete:** the missing step was her hand over yours on the spoon.
 - **He shook your hand and looked over your shoulder:** people can bear being disliked better than being looked past.
 
+## Round nineteen of the Minister's cat:
+
+- **A landlord used to knock:** his words at seven were *am I allowed in* and he built a whole business out of remembering what it's like outside a door.
+- **A word can be the same and mean the opposite:** *fast* was the best thing in the world at seven and at thirty it was how you stay alive.
+- **Children aren't simply good until the world ruins them:** the gentlest player had tied something to a tail because a boy was watching and she wanted him to go on watching.
+
 ## The four hundred and forty-third batch on eight more Gemini essays:
 
 - **Every one of them rang *her:*** what a family's asking for when it asks somebody to forgive.
