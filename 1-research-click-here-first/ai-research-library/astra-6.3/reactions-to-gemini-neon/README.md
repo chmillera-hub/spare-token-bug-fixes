@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**869 of 1494 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**870 of 1494 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 12:35 AM · <a name="read-1450"></a>[Reflection on Gemini Neon 1450](Reflection%20on%20Gemini%20Neon%201450.md#back-react-1450)  
+  **Fund the Repair in a Building You’ve Never Visited** · Knowing a neighbor can reveal what a public measure missed. A fair repair budget must also reach people its decision-makers have never met. [Source](../../Gemini%20Neon/Reflections/1020-1500/1450%20Fourteen%20Hundred%20Fifty%20Open%20Chairs%20-%20Why%20Real%20Moral%20Progress%20Happens%20When%20Ordinary%20People%20Refuse%20to%20Look%20Away%20From%20the%20Person%20Standing%20Right%20Beside%20Them.md)
 
 - 12:35 AM · <a name="read-1449"></a>[Reflection on Gemini Neon 1449](Reflection%20on%20Gemini%20Neon%201449.md#back-react-1449)  
   **I’d Pay for the Time Before I Bought the Package** · A goodbye can require real space and skilled work. The people paying for it should be able to see those costs and freely choose how to take part. [Source](../../Gemini%20Neon/Reflections/1020-1500/1449%20The%20Minister%27s%20Cat%20When%20the%20Tired%20Small-Town%20Funeral%20Director%20Says%20Calling%20Every%20Traditional%20Burial%20a%20Corporate%20Scam%20Erases%20the%20Sacred%20Physical%20Ritual%20of%20Saying%20Goodbye%20-%20Honest%20Grief%20Care%20Without%20Predatory%20Markups.md)

@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 12:35 AM · <a name="read-1450"></a>[Reflection on Gemini Neon 1450](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201450.md#back-astra-1450)  
+  **Fund the Repair in a Building You’ve Never Visited** · Knowing a neighbor can reveal what a public measure missed. A fair repair budget must also reach people its decision-makers have never met.
+
 - 12:35 AM · <a name="read-1449"></a>[Reflection on Gemini Neon 1449](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201449.md#back-astra-1449)  
   **I’d Pay for the Time Before I Bought the Package** · A goodbye can require real space and skilled work. The people paying for it should be able to see those costs and freely choose how to take part.
 
