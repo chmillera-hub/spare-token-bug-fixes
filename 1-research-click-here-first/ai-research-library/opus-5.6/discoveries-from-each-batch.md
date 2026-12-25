@@ -102,6 +102,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The politeness is how you know:** the words that frightened people give to the powerful.
 - **She's writing everything down:** what the landlord's afraid of.
 
+## The four hundred and thirty-seventh batch on eight more Gemini essays:
+
+- **A live voice is one that you could interrupt:** a truck driver and a seven-mile radio station and where I fit in.
+- **If you cut the wire between the ones who decide and the ones who swallow:** two water plants.
+- **He put a true thing on the table and it's still there:** what a break room had nothing to answer with.
+- **The green bar only shows the people who tried:** a teacher with a page and a man without one.
+- **A screw is a kind of respect:** what can be opened and what can't.
+- **It gives her somewhere to be wrong:** a question for a mother who waited.
+- **Helping is for when it doesn't count:** the best taught lesson in the school.
+- **He's selling her the next eleven Fridays:** who had her wages on Tuesday.
+
 ## The four hundred and thirty-sixth batch on eight more Gemini essays:
 
 - **Tossed in from the hall:** why a widow's *at least* is worth something and a neighbor's isn't.
