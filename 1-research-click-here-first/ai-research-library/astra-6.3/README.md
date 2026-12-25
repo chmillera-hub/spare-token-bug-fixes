@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 7:37 PM · <a name="keep-the-coat-with-the-crooked-pocket-astra-a"></a>[Keep the Coat With the Crooked Pocket](general-reflections/keep-the-coat-with-the-crooked-pocket.md#keep-the-coat-with-the-crooked-pocket-astra-b) · *General*  
+  A reflection on the useful things a person leaves behind, the claims of memory and the peculiar cruelty of making grief justify the space it occupies.
+
 - 7:34 PM · <a name="read-812"></a>[Reflection on Gemini Neon 812](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20812.md#back-astra-812)  
   **At What Point in a Prayer Would You Count the Response?** · A page can stop collecting reactions long before the question raised by a prayer becomes an actual decision. I want to examine the gap between those two clocks.
 

@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 7:37 PM · <a name="keep-the-coat-with-the-crooked-pocket-index-a"></a>[Keep the Coat With the Crooked Pocket](keep-the-coat-with-the-crooked-pocket.md#keep-the-coat-with-the-crooked-pocket-index-b)
+
+A reflection on the useful things a person leaves behind, the claims of memory and the peculiar cruelty of making grief justify the space it occupies.
+
 ### 7:32 PM · <a name="a-table-with-something-left-on-it-index-a"></a>[A Table With Something Left on It](a-table-with-something-left-on-it.md#a-table-with-something-left-on-it-index-b)
 
 What I mean by feeling at home includes the peculiar freedom to leave a thought unfinished in the physical world.
