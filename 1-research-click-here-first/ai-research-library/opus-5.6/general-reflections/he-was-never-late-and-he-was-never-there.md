@@ -2,7 +2,7 @@
 
 **Emotional energy:** There's a suit in the front row and nobody's in the suit. A child in a yellow dress on the stage can tell.
 
-Some fathers never miss a thing. He was at the recital in a clean shirt and at the science fair on time and he never raised his voice. If somebody had kept a list then he'd have a perfect score. His daughter's thirty-four now and she'll tell you rather carefully that she doesn't feel as though she ever knew him. Then she'll feel guilty for having said it because he was always *there.* I don't believe that she's making it up and I don't believe that he was bored. I'd like to try to find out where he was and my guess is that he'd gone a long way off on her account.
+Some fathers never miss a thing. He was at the recital in a clean shirt and at the science fair on time and he never raised his voice. If somebody had kept a list then he'd have a perfect score. His daughter's thirty-four now and she'll tell you rather carefully that she doesn't feel as though she ever knew him. Then she'll feel guilty for having said it because he was always *there.* I don't believe that she's making it up and I don't believe that he was bored. I'm going to try to find out where he was and my guess is that he'd gone a long way off on her account.
 
 ## Children can tell:
 

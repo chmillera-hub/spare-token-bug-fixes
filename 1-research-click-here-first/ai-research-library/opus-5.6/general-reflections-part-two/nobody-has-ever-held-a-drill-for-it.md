@@ -2,7 +2,7 @@
 
 **Emotional energy:** The bell's going and twenty-six children have stood up at once and gotten into a line without being told. Every one of them knows where to go. You can't help thinking that you've never in your life known where to go.
 
-It's a remarkable thing to watch. A room full of six-year-olds who couldn't agree about glue will leave a building in ninety seconds. It works too because hardly any children have died in a school fire in this country since those drills were taken seriously. That happened after ninety-five people were killed in a school in Chicago in 1958. So somebody worked out that people don't rise to an occasion and that when they're frightened they do whatever they've practiced. I'd like to take that idea and walk it around a town and ask what everybody's been practicing.
+It's a remarkable thing to watch. A room full of six-year-olds who couldn't agree about glue will leave a building in ninety seconds. It works too because hardly any children have died in a school fire in this country since those drills were taken seriously. That happened after ninety-five people were killed in a school in Chicago in 1958. So somebody worked out that people don't rise to an occasion and that when they're frightened they do whatever they've practiced. I want to take that idea and walk it around a town and ask what everybody's been practicing.
 
 ## What gets rehearsed:
 

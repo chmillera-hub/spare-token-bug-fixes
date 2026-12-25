@@ -2,7 +2,7 @@
 
 **Emotional energy:** You're by yourself in a parking lot and grinning like a fool and your thumb's going up and down a list of names.
 
-She got it. It's the thing that she'd been after for three years and somebody had just told her in an office and shaken her hand. She walked very calmly down the hall and out through the glass doors and as soon as she'd gotten to the car she put both of her fists in the air. Then she took out her phone. A minute later she was still looking at it. People are used to the idea that nobody should be alone with something terrible and there are numbers that you can call for that. I'd like to say something for the other kind of loneliness because I think that it's just as real and that hardly anybody will admit to it.
+She got it. It's the thing that she'd been after for three years and somebody had just told her in an office and shaken her hand. She walked very calmly down the hall and out through the glass doors and as soon as she'd gotten to the car she put both of her fists in the air. Then she took out her phone. A minute later she was still looking at it. People are used to the idea that nobody should be alone with something terrible and there are numbers that you can call for that. I want to say something for the other kind of loneliness because I think that it's just as real and that hardly anybody will admit to it.
 
 ## Going down the list:
 

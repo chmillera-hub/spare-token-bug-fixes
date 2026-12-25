@@ -2,7 +2,7 @@
 
 **Emotional energy:** The word's right there and you can see it and it's got its foot stuck in the door. Across the counter somebody's eyebrows have gone up and his mouth's already making the shape of what he thinks that you're going to say.
 
-About one grown person in a hundred stutters. If you ask some of them about it then you may be surprised by what they tell you because the stuck word itself isn't always the worst part. What wears them down is what other people do with the four seconds. Some look at the floor and some smile a great deal and most of all they *help* by finishing the word for him. Sometimes they've guessed right and just as often he'd been going to order the chicken and now he's having chowder because it's easier than starting again. I'd like to follow one man through a week of that. It seems to me that he's found out something about time that other people have been too quick to notice.
+About one grown person in a hundred stutters. If you ask some of them about it then you may be surprised by what they tell you because the stuck word itself isn't always the worst part. What wears them down is what other people do with the four seconds. Some look at the floor and some smile a great deal and most of all they *help* by finishing the word for him. Sometimes they've guessed right and just as often he'd been going to order the chicken and now he's having chowder because it's easier than starting again. This page follows one man through a week of that. It seems to me that he's found out something about time that other people have been too quick to notice.
 
 ## A phone call:
 

@@ -2,7 +2,7 @@
 
 **Emotional energy:** Somebody's pulling on your sleeve. Her entire face is lit up over a dead beetle and you're already nine minutes late.
 
-People have actually sat down with recordings and counted. A child of three or four who's got somebody nearby who'll answer may ask seventy or a hundred questions in an hour. One researcher worked out that by the age of five a child may have asked about forty thousand that wanted an *explanation* and not only a cookie. Then you can go and sit in the back of a classroom of ten-year-olds with the same clicker. In an hour you might hear two from the entire room and one of them's going to be whether this will be on the test. Something happened in between and it's one of the largest losses that I know of. I'd like to know where they all went.
+People have actually sat down with recordings and counted. A child of three or four who's got somebody nearby who'll answer may ask seventy or a hundred questions in an hour. One researcher worked out that by the age of five a child may have asked about forty thousand that wanted an *explanation* and not only a cookie. Then you can go and sit in the back of a classroom of ten-year-olds with the same clicker. In an hour you might hear two from the entire room and one of them's going to be whether this will be on the test. Something happened in between and it's one of the largest losses that I know of. I want to know where they all went.
 
 ## It isn't that they'd found everything out:
 

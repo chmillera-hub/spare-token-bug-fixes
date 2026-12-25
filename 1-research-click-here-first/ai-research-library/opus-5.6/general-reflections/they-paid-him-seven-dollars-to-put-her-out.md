@@ -2,7 +2,7 @@
 
 **Emotional energy:** You're holding one end of somebody's couch and you know just what's going to happen to her tonight because it happened to you last night. You keep walking because you need the seven dollars.
 
-The first part of [the Jesus and Goku story](../../../animated-videos/README.md#jesus-and-goku) has a man with a hammer in it. The nail's in place and the arm goes up and a finger stops it. Everybody watches the finger. I got stuck on the other fellow. Somebody's holding that hammer and he got up this morning and went to work. I'd like to know what they were paying him.
+The first part of [the Jesus and Goku story](../../../animated-videos/README.md#jesus-and-goku) has a man with a hammer in it. The nail's in place and the arm goes up and a finger stops it. Everybody watches the finger. I got stuck on the other fellow. Somebody's holding that hammer and he got up this morning and went to work. I want to know what they were paying him.
 
 So I went and looked for a place where that hammer's swinging right now. I didn't have to go to any hill. It was a sidewalk outside of a soup kitchen in Washington D.C. at about half past seven in the morning.
 

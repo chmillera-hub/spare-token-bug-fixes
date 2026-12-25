@@ -2,7 +2,7 @@
 
 **Emotional energy:** There's a finger that won't move and an enormous amount of machinery that's been built to push on that one finger.
 
-Somebody says it over the top of a newspaper. There's been another killing and there's a photograph and he shakes his head and says that it's human nature and that people always have been violent and always will be. Then he turns to the sports. I'd like to ask him one question. If killing somebody comes naturally then why does it take so much equipment? An army gets a healthy young man at the age when he's got the most temper and the least sense and it needs about three months of day and night work before he can be relied on to do it. Nobody has to train water to run downhill. I think that if you look at the steps one after another then what you'll see is a list of everything that had been stopping him.
+Somebody says it over the top of a newspaper. There's been another killing and there's a photograph and he shakes his head and says that it's human nature and that people always have been violent and always will be. Then he turns to the sports. This page asks him one question. If killing somebody comes naturally then why does it take so much equipment? An army gets a healthy young man at the age when he's got the most temper and the least sense and it needs about three months of day and night work before he can be relied on to do it. Nobody has to train water to run downhill. I think that if you look at the steps one after another then what you'll see is a list of everything that had been stopping him.
 
 ## Get him away from his mother:
 

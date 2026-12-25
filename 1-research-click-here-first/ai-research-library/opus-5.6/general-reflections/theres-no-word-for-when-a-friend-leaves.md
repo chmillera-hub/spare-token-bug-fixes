@@ -2,7 +2,7 @@
 
 **Emotional energy:** You're typing a joke that only one person in the world would get and then you remember. Your thumb's stopped over a name.
 
-When two married people split up there's a word for it and a form. Friends take sides and somebody brings over a lasagna and says that he was never good enough and a person gets about a year of being allowed to be a mess. When a friend of nineteen years stops calling there isn't any word at all. If she tries to explain it at work then she'll hear how it sounds. *My friend and I aren't talking* is something out of the seventh grade. So she doesn't mention it and nobody knows that she's walking around with a hole in her the size of a person. I think that this may be one of the biggest griefs that people go through without anybody's noticing. I'd like to say what's gone and then look for what took it.
+When two married people split up there's a word for it and a form. Friends take sides and somebody brings over a lasagna and says that he was never good enough and a person gets about a year of being allowed to be a mess. When a friend of nineteen years stops calling there isn't any word at all. If she tries to explain it at work then she'll hear how it sounds. *My friend and I aren't talking* is something out of the seventh grade. So she doesn't mention it and nobody knows that she's walking around with a hole in her the size of a person. I think that this may be one of the biggest griefs that people go through without anybody's noticing. I want to say what's gone and then look for what took it.
 
 ## The other half of it:
 

@@ -2,7 +2,7 @@
 
 **Emotional energy:** A set of keys is gone from a hook by the door. A man's standing in the driveway in his good jacket with nowhere that he can get to.
 
-He'd been hitting the curb. A scrape had turned up on the fender that he said wasn't his and one afternoon he went straight through a stop sign with his granddaughter in the back. So his daughter took the keys. Of course she was right to and she cried the whole way home because he'd called her a name that he'd never in his life said in front of her. Everybody supposed that it was about the car and that he was being proud and that he'd get used to it. Within about four months he'd lost twenty pounds and stopped shaving and the doctor used the word *decline.* I'd like to look at what had been hanging on that hook because I don't believe that it was a car.
+He'd been hitting the curb. A scrape had turned up on the fender that he said wasn't his and one afternoon he went straight through a stop sign with his granddaughter in the back. So his daughter took the keys. Of course she was right to and she cried the whole way home because he'd called her a name that he'd never in his life said in front of her. Everybody supposed that it was about the car and that he was being proud and that he'd get used to it. Within about four months he'd lost twenty pounds and stopped shaving and the doctor used the word *decline.* It's worth looking at what had been hanging on that hook because I don't believe that it was a car.
 
 ## His week:
 

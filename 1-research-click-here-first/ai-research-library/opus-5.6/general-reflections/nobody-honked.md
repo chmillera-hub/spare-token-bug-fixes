@@ -2,7 +2,7 @@
 
 **Emotional energy:** The bumper's about four inches from your knee and your heart's going like a drum. You look up to see who saw it and everybody's looking at something else.
 
-At about five in the afternoon a woman was crossing with the walk sign when a car swung around the corner. The driver had been looking the other way and he stood on the brake and she put her hand flat on the hood as if that would've stopped it. For about a second the two of them looked at each other through the windshield. Then he drove around her and went. Nine or ten people were on that corner and four cars were at the light and not one of them made a sound. She got to the other side and she stood by the mailbox with her knees shaking. I'd like to talk about the quiet. She hadn't been hurt and I believe that something was done to her all the same and that it was done by the people who didn't do anything.
+At about five in the afternoon a woman was crossing with the walk sign when a car swung around the corner. The driver had been looking the other way and he stood on the brake and she put her hand flat on the hood as if that would've stopped it. For about a second the two of them looked at each other through the windshield. Then he drove around her and went. Nine or ten people were on that corner and four cars were at the light and not one of them made a sound. She got to the other side and she stood by the mailbox with her knees shaking. This page is about the quiet. She hadn't been hurt and I believe that something was done to her all the same and that it was done by the people who didn't do anything.
 
 ## What a honk is:
 

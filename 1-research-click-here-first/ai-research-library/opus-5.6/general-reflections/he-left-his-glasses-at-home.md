@@ -2,7 +2,7 @@
 
 **Emotional energy:** A form's being pushed across a counter and there's a sudden sweat. At home a child's holding up a book and a grown man says "you tell it to *me*" for the ninth night in a row.
 
-A man says that he left his glasses at home and asks whether you could just tell him what it says. He hasn't got any glasses because he's got eyes like a hawk. At fifty-three he runs a crew of eleven and from the ground he can tell you what a roof will take to within a bundle. Nobody on earth knows it except for his wife and she only found out when he drove right past a detour sign and wondered why there wasn't any road. Around one in five grown people in the United States would have trouble getting through something like a medicine label or a lease. Some of them read very well in another language and a great many were born here and sat in a classroom for eleven years. I'd like to say what I think of a man like that and it isn't pity.
+A man says that he left his glasses at home and asks whether you could just tell him what it says. He hasn't got any glasses because he's got eyes like a hawk. At fifty-three he runs a crew of eleven and from the ground he can tell you what a roof will take to within a bundle. Nobody on earth knows it except for his wife and she only found out when he drove right past a detour sign and wondered why there wasn't any road. Around one in five grown people in the United States would have trouble getting through something like a medicine label or a lease. Some of them read very well in another language and a great many were born here and sat in a classroom for eleven years. I want to say what I think of a man like that and it isn't pity.
 
 ## A spy with no office:
 

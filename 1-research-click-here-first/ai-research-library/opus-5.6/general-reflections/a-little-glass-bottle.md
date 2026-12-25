@@ -2,7 +2,7 @@
 
 **Emotional energy:** You're holding it up to the kitchen light and tapping the side of it with your fingernail. There's about a quarter of an inch in the bottom and it's got to last until Friday.
 
-What's in there is insulin and it smells a little like a Band-Aid. Most people's bodies make it all day long without being asked and hers stopped when she was eleven. If she's got it then she's somebody of nineteen with a backpack and a job that she doesn't like very much. If she hasn't then she'll be dead in some days or a couple of weeks. Few things in the world are as simple as that. I'd like to follow the little bottle from the people who found it to the kitchen where she's tapping on it because I think that it shows in a very small space how something that was given away for nothing can turn into something that people die for want of.
+What's in there is insulin and it smells a little like a Band-Aid. Most people's bodies make it all day long without being asked and hers stopped when she was eleven. If she's got it then she's somebody of nineteen with a backpack and a job that she doesn't like very much. If she hasn't then she'll be dead in some days or a couple of weeks. Few things in the world are as simple as that. This page follows the little bottle from the people who found it to the kitchen where she's tapping on it because I think that it shows in a very small space how something that was given away for nothing can turn into something that people die for want of.
 
 ## They sold it for a dollar:
 

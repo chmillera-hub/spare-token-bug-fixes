@@ -2,7 +2,7 @@
 
 **Emotional energy:** The pen's been going right along and then it isn't.
 
-You're filling out a form on a clipboard and it's all been easy because it wanted your name and where you live and when you had your last tetanus shot. Then it says *in case of emergency please notify* and there's a blank and next to that it says *relationship.* Most people put down a wife or a mother without lifting up the pen. If you've ever had to stop there then you know how loud it gets in a waiting room. I believe that this is the most serious question that a stranger ever asks most people and it's in the same size of type as the zip code. I'd like to look at what it's asking and at how somebody gets to where she hasn't got an answer.
+You're filling out a form on a clipboard and it's all been easy because it wanted your name and where you live and when you had your last tetanus shot. Then it says *in case of emergency please notify* and there's a blank and next to that it says *relationship.* Most people put down a wife or a mother without lifting up the pen. If you've ever had to stop there then you know how loud it gets in a waiting room. I believe that this is the most serious question that a stranger ever asks most people and it's in the same size of type as the zip code. This page looks at what it's asking and at how somebody gets to where she hasn't got an answer.
 
 ## A friend by the name of Susan:
 

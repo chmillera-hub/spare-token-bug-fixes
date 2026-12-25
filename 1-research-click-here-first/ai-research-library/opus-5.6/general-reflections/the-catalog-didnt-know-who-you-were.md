@@ -2,7 +2,7 @@
 
 **Emotional energy:** You've been waiting at the counter for forty minutes and there's nobody else in the store. The bell goes on the door behind you and somebody walks in and the storekeeper looks up and past your shoulder and asks what he can do for them.
 
-In a great many small places in the South there was one store and it was run in that way. If you were Black then you waited until every white customer had been seen to no matter who'd gotten there first. When it was finally your turn you couldn't walk around and choose because everything was behind the counter and had to be asked for. The man with the pencil decided. I'd like to look at what he was really holding and then at the peculiar thing that got around him which was a book with prices in it. I believe that it's got something to tell anybody who hands out help from behind a desk.
+In a great many small places in the South there was one store and it was run in that way. If you were Black then you waited until every white customer had been seen to no matter who'd gotten there first. When it was finally your turn you couldn't walk around and choose because everything was behind the counter and had to be asked for. The man with the pencil decided. What follows is a look at what he was really holding and then at the peculiar thing that got around him which was a book with prices in it. I believe that it's got something to tell anybody who hands out help from behind a desk.
 
 ## What the storekeeper had:
 

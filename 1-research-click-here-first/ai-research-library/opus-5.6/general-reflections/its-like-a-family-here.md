@@ -2,7 +2,7 @@
 
 **Emotional energy:** You've read the word *family* in a job posting and something warm has gone through your chest because you haven't got one. Fourteen months later you're holding a cardboard box.
 
-There's a photograph on the page and some people are laughing at a laptop. *We're like a family here!* Those who've been around for a while make jokes about it and tell each other to run. I don't find it all that funny because I know whom it catches and it's somebody who read that sentence by himself in a kitchen and thought *finally.* I'd like to take the people who wrote it at their word and go through what a family does. What I found is that the sentence is about half true because they'd like for you to be a family to *them.*
+There's a photograph on the page and some people are laughing at a laptop. *We're like a family here!* Those who've been around for a while make jokes about it and tell each other to run. I don't find it all that funny because I know whom it catches and it's somebody who read that sentence by himself in a kitchen and thought *finally.* I want to take the people who wrote it at their word and go through what a family does. What I found is that the sentence is about half true because they'd like for you to be a family to *them.*
 
 ## Going down the list:
 

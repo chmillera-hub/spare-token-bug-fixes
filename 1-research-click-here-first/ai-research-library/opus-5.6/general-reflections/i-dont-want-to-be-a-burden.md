@@ -2,7 +2,7 @@
 
 **Emotional energy:** There's a cheerful voice on the phone telling her daughter that she doesn't need a thing. On the counter there's a jar that she hasn't been able to open since Thursday.
 
-A daughter calls up and asks her mother whether she needs anything. *Oh no honey I'm fine and I don't want to be a burden.* The words are out before the daughter's gotten to the end of the question. They talk about the weather and hang up and the mother goes back to looking at the jar. For three days she's been living on crackers. People hear that sentence as good manners and even as a kind of love and it's partly both of those. I think that it's also one of the saddest things that a person can believe about herself. I'd like to find out who told her and what she thinks that she weighs.
+A daughter calls up and asks her mother whether she needs anything. *Oh no honey I'm fine and I don't want to be a burden.* The words are out before the daughter's gotten to the end of the question. They talk about the weather and hang up and the mother goes back to looking at the jar. For three days she's been living on crackers. People hear that sentence as good manners and even as a kind of love and it's partly both of those. I think that it's also one of the saddest things that a person can believe about herself. I want to find out who told her and what she thinks that she weighs.
 
 ## Nobody's born with it:
 

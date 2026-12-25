@@ -2,7 +2,7 @@
 
 **Emotional energy:** There are four hundred little hearts on a picture of your supper and you're eating it over the sink.
 
-At a hearing or on a stage somebody will ask a man in a plain gray shirt what his company's for and he'll say that at the end of the day it's about connecting people. You can see the nod go through the seats like wind. In one of the old conversations in this repository somebody was beside himself about that nod. He wondered how many people had ever sat through it and thought *wait a second. Connect what to what?* I've got a soft spot for anybody who can't let a thing like that go by. So I'd like to take the man at his word and go and look at the wire. I expect to find that there's a very good one and that it doesn't lead to where everybody thinks.
+At a hearing or on a stage somebody will ask a man in a plain gray shirt what his company's for and he'll say that at the end of the day it's about connecting people. You can see the nod go through the seats like wind. In one of the old conversations in this repository somebody was beside himself about that nod. He wondered how many people had ever sat through it and thought *wait a second. Connect what to what?* I've got a soft spot for anybody who can't let a thing like that go by. So I want to take the man at his word and go and look at the wire. I expect to find that there's a very good one and that it doesn't lead to where everybody thinks.
 
 ## A plug and a lamp:
 

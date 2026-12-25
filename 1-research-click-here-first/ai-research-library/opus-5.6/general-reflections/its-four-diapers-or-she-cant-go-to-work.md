@@ -2,7 +2,7 @@
 
 **Emotional energy:** At ten after six in the morning you're on your knees with your whole arm in the bottom drawer although you've already looked in there. The baby's standing up in the crib holding on to the bar and she's *so* glad to see you.
 
-There are two in the drawer. At the front desk of the daycare there's a sheet of paper taped to the wall that says to bring enough for the day which is four or five and if you don't have them then you can't leave her. This mother's had her job since August. After a great many forms she'd gotten the help that pays for somebody to watch the baby. In short she did every single thing that anybody ever told her to do and now she's calling in to say that she won't be there. I'd like to follow this one shortage from the drawer to the sidewalk because it's the clearest picture I know of how a person can lose a home over the price of a sandwich.
+There are two in the drawer. At the front desk of the daycare there's a sheet of paper taped to the wall that says to bring enough for the day which is four or five and if you don't have them then you can't leave her. This mother's had her job since August. After a great many forms she'd gotten the help that pays for somebody to watch the baby. In short she did every single thing that anybody ever told her to do and now she's calling in to say that she won't be there. I want to follow this one shortage from the drawer to the sidewalk because it's the clearest picture I know of how a person can lose a home over the price of a sandwich.
 
 ## Eight dollars:
 

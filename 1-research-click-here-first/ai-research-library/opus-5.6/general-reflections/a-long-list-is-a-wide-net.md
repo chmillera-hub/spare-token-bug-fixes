@@ -2,7 +2,7 @@
 
 **Emotional energy:** Somebody's reading out a list and you're only half listening. Then your stomach drops because the next line's yours.
 
-You'll have read one of those pieces that goes on naming people. It's for the ones who work nights and the ones who can't sleep and the ones who lost the house and you're nodding along and being nice about it. Then it says *for the ones who eat standing up at the sink* and you put the phone down on the table. Nobody had aimed that at you since whoever wrote it has never met you. I'd like to work out how it got into the house. The arithmetic turns out to be simple and it also explains something much less friendly which is how an office can turn away nearly everyone without anybody's having said no.
+You'll have read one of those pieces that goes on naming people. It's for the ones who work nights and the ones who can't sleep and the ones who lost the house and you're nodding along and being nice about it. Then it says *for the ones who eat standing up at the sink* and you put the phone down on the table. Nobody had aimed that at you since whoever wrote it has never met you. I want to work out how it got into the house. The arithmetic turns out to be simple and it also explains something much less friendly which is how an office can turn away nearly everyone without anybody's having said no.
 
 ## The arithmetic of finding yourself:
 

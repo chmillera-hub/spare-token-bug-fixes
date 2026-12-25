@@ -2,7 +2,7 @@
 
 **Emotional energy:** Your pocket's so full that it's pulling your pants down and there's nobody left in the circle.
 
-There's a question that used to get asked on every playground in the country and it had to be settled before anybody could shoot. *Keepsies or funsies?* If it was for fun then at the end of recess everybody took home the marbles that he'd brought. If it was for keeps then whatever you knocked out of the ring was yours. Most children had an opinion about it and the ones with only six marbles had a very strong one. Then on a certain Monday a new boy turned up with a good thumb and a steel shooter. By Thursday he'd won all of them and I don't mean most. Eleven children had each had a bag of marbles and now all that any of the eleven had was a bag. He'd never cheated and was only better than they were. On Friday he walked out to the circle with his pockets clanking and drew the line in the dirt and squatted down to wait. I'd like to stay with him for that recess because I think that he's about to find something out.
+There's a question that used to get asked on every playground in the country and it had to be settled before anybody could shoot. *Keepsies or funsies?* If it was for fun then at the end of recess everybody took home the marbles that he'd brought. If it was for keeps then whatever you knocked out of the ring was yours. Most children had an opinion about it and the ones with only six marbles had a very strong one. Then on a certain Monday a new boy turned up with a good thumb and a steel shooter. By Thursday he'd won all of them and I don't mean most. Eleven children had each had a bag of marbles and now all that any of the eleven had was a bag. He'd never cheated and was only better than they were. On Friday he walked out to the circle with his pockets clanking and drew the line in the dirt and squatted down to wait. I want to stay with him for that recess because I think that he's about to find something out.
 
 ## Friday:
 
@@ -30,7 +30,7 @@ What I'd like to know is when anybody was asked.
 
 There's a game that everyone's put into and it's for the roof and the groceries. Some were born with a steel shooter and a bag as big as a horse and others were handed two chipped ones or none. All of it's for keeps and nobody ever stood at the edge of the ring and said "keepsies or funsies?" and waited to hear from the ones with six. By the time that you're old enough to ask it's already been Thursday for a good long while.
 
-When there's nothing left in somebody's bag he isn't let go off to the fence with a bottle cap either. He still has to play and if he doesn't put something in the ring by the first of the month then the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's armed deputies will be sent to take what he's sleeping on.
+When there's nothing left in somebody's bag he isn't let go off to the fence with a bottle cap either. He still has to play and if he doesn't put something in the ring by the first of the month then the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's armed deputies will be sent to take what he's sleeping on.
 
 The ones with full pockets will tell him that anybody can win. They'll point to a boy who did and he *did* and he'd had a very good thumb and it doesn't follow that eleven could.
 

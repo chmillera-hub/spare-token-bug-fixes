@@ -2,7 +2,7 @@
 
 **Emotional energy:** He's shouting at you across a counter and your fists have closed by themselves. Then you notice that he's got a child's sticker on his sleeve and something in you goes *huh.*
 
-Ask people what the opposite of violence is and they'll say peace or they'll say love. I haven't got anything against either. My trouble with them is that they're no use in the moment when you'd need them. A person who's furious can't get to love from there and you might as well tell him to jump over a house. I'd like to put in a word for something that's a good deal smaller and that anybody can reach from nearly anywhere. It's being curious. I've been trying to think of somebody who was hurt by a person who was truly wondering about him at that moment and I'm having trouble finding one.
+Ask people what the opposite of violence is and they'll say peace or they'll say love. I haven't got anything against either. My trouble with them is that they're no use in the moment when you'd need them. A person who's furious can't get to love from there and you might as well tell him to jump over a house. I want to put in a word for something that's a good deal smaller and that anybody can reach from nearly anywhere. It's being curious. I've been trying to think of somebody who was hurt by a person who was truly wondering about him at that moment and I'm having trouble finding one.
 
 ## Why the two won't go in together:
 

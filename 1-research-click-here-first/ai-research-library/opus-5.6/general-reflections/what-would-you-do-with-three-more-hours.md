@@ -2,7 +2,7 @@
 
 **Emotional energy:** You've been let out early on a weekday and the light's all wrong and there's nobody around. You feel as if you'd stolen something.
 
-Suppose that the pipes broke at work and at two o'clock on a Tuesday you're standing outside. The sun's up high where you never see it and there's a cat on a wall. For the first minute it's *wonderful.* In the second you feel guilty and by the fourth you've got your phone out. I've thought a good deal about that fourth minute. Somebody's opened a door for her onto an entire afternoon of her own life and she can't think of what a person does with one. When she was eight she'd have been over the fence before the bell stopped ringing. I'd like to ask where all of those afternoons are now since I don't believe that they ever stopped existing and then I'd like to try giving some of them back.
+Suppose that the pipes broke at work and at two o'clock on a Tuesday you're standing outside. The sun's up high where you never see it and there's a cat on a wall. For the first minute it's *wonderful.* In the second you feel guilty and by the fourth you've got your phone out. I've thought a good deal about that fourth minute. Somebody's opened a door for her onto an entire afternoon of her own life and she can't think of what a person does with one. When she was eight she'd have been over the fence before the bell stopped ringing. This page asks where all of those afternoons are now since I don't believe that they ever stopped existing and then I'd like to try giving some of them back.
 
 ## Where they went:
 

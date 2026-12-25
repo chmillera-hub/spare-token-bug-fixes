@@ -2,7 +2,7 @@
 
 **Emotional energy:** You've gone to sit down and she's screamed because you were about to sit on him. So now you're standing in the kitchen with your plate and you're saying sorry to a chair and you find that you mean it a little.
 
-A good many children between about three and eight have a friend whom nobody else can see. Usually he's got a name and a set of opinions and he doesn't like peas. Parents used to be told to worry about it and most people now would tell you that it's harmless and rather sweet. I'd like to go further than that because I think that the child's doing one of the most serious things that a person can do. She's practicing how to hold another mind inside of hers and she's doing it before she's had much of a chance to be hurt by one.
+A good many children between about three and eight have a friend whom nobody else can see. Usually he's got a name and a set of opinions and he doesn't like peas. Parents used to be told to worry about it and most people now would tell you that it's harmless and rather sweet. I want to go further than that because I think that the child's doing one of the most serious things that a person can do. She's practicing how to hold another mind inside of hers and she's doing it before she's had much of a chance to be hurt by one.
 
 ## What he's for:
 

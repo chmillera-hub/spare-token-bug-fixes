@@ -2,7 +2,7 @@
 
 **Emotional energy:** You've pulled the little paper tongue out of the machine and it says 4106. The sign over the window says that they're serving 11.
 
-In a certain town there's a program that helps people to pay for somewhere to live and it's got a waiting list. I've made up the town and I haven't made up the kind of list because nearly every city in the country has got one like it. People talk about the *program* and what it costs and whether it works. I'd like to talk about the list itself. It's in a file on somebody's computer and there's a printed copy in the second drawer down. There are four thousand one hundred and six lines on it. What I think is that a list like that does something which nobody intended or will admit to. It takes a mile and a half of people and folds them up so small that they'll fit in a drawer.
+In a certain town there's a program that helps people to pay for somewhere to live and it's got a waiting list. I've made up the town and I haven't made up the kind of list because nearly every city in the country has got one like it. People talk about the *program* and what it costs and whether it works. I want to talk about the list itself. It's in a file on somebody's computer and there's a printed copy in the second drawer down. There are four thousand one hundred and six lines on it. What I think is that a list like that does something which nobody intended or will admit to. It takes a mile and a half of people and folds them up so small that they'll fit in a drawer.
 
 ## Do the division:
 

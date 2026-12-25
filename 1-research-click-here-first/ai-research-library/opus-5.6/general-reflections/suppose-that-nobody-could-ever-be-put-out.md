@@ -2,7 +2,7 @@
 
 **Emotional energy:** A knock on a door and a stomach that doesn't drop. The strangeness of lying in a bed and knowing for certain that it'll be there.
 
-I'd like to try something. Don't change anything else. Leave the houses where they are and the jobs and the money and all of the people just as foolish as they were on Sunday. I only want to take out one thing and it's a small thing and it's so ordinary that most folks have never noticed that it was a *thing* at all. From Monday on there isn't anybody anywhere who can be made to leave the place where she sleeps by a man with a gun because of money. That's it. He can ask her for the rent. He can be upset. There just isn't anyone to send.
+I want to try something. Don't change anything else. Leave the houses where they are and the jobs and the money and all of the people just as foolish as they were on Sunday. I only want to take out one thing and it's a small thing and it's so ordinary that most folks have never noticed that it was a *thing* at all. From Monday on there isn't anybody anywhere who can be made to leave the place where she sleeps by a man with a gun because of money. That's it. He can ask her for the rent. He can be upset. There just isn't anyone to send.
 
 **By Monday night:** Nothing's happened. It's rather quiet. There were a few thousand people who were supposed to be put out today and they weren't and most of them don't believe it. They've got everything in boxes. There's a woman who's sitting on hers with her coat on and she's looking at the door. The deputies went in and somebody told them and they stood around by the coffee and one of them said *huh.* He went and sat in his car for a while. He was surprised at what his face was doing.
 

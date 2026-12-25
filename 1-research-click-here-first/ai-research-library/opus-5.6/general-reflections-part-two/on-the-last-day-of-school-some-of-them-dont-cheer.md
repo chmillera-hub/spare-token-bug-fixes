@@ -2,7 +2,7 @@
 
 **Emotional energy:** The doors have banged open and the whole school's pouring out into the sun with its shirt untucked. There's one girl who's still at her desk and she's putting her pencils back in the box very slowly in order of size.
 
-Everybody knows what the last day of school is supposed to feel like. People write songs about it. A good teacher can look down the hall though and pick out four or five who aren't running and she'll usually be right about why. I'd like to say plainly what they're losing that afternoon because grown-ups tend to miss it. For some children the school isn't where they have to go. To them it's the only building where there's breakfast and heat and an adult who's in the same mood every day and in June somebody locks the door.
+Everybody knows what the last day of school is supposed to feel like. People write songs about it. A good teacher can look down the hall though and pick out four or five who aren't running and she'll usually be right about why. I want to say plainly what they're losing that afternoon because grown-ups tend to miss it. For some children the school isn't where they have to go. To them it's the only building where there's breakfast and heat and an adult who's in the same mood every day and in June somebody locks the door.
 
 ## What goes away at three o'clock:
 

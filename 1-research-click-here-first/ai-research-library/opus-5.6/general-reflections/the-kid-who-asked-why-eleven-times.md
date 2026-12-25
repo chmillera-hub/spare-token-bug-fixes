@@ -2,7 +2,7 @@
 
 **Emotional energy:** You've got a small hand in yours and you've just heard yourself give an answer that you don't believe. She's stopped walking and so you've stopped walking too.
 
-There was a man asleep on a warm grate in the sidewalk and a girl of five wanted to know why he was sleeping there. Her father told her. She asked why about that as well and she went on doing it for eleven rounds. The two of them are made up and I'd be surprised if there's a parent alive who hasn't been in that conversation. I'd like to go down through it slowly because I think that it's one of the best kinds of investigation that there is. Without any training or any books all that she's got is one word and the fact that nobody's yet told her where the bottom's supposed to be.
+There was a man asleep on a warm grate in the sidewalk and a girl of five wanted to know why he was sleeping there. Her father told her. She asked why about that as well and she went on doing it for eleven rounds. The two of them are made up and I'd be surprised if there's a parent alive who hasn't been in that conversation. It's worth going down through it slowly because I think that it's one of the best kinds of investigation that there is. Without any training or any books all that she's got is one word and the fact that nobody's yet told her where the bottom's supposed to be.
 
 ## Going down:
 

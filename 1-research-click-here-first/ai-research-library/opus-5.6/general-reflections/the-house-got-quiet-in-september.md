@@ -2,7 +2,7 @@
 
 **Emotional energy:** There's one cereal bowl in a sink that used to have six in it. You're standing in a doorway to a room with a made bed and some thumbtacks.
 
-Two parents have driven the last one off to a school or a job or an army and carried the boxes up three flights and she's told them that they can go now. For about ninety miles nobody says anything and then they walk in at the front door and it's so quiet that they can hear the clock. For twenty-two years somebody in that house has been looking for a shoe. A certain step used to creak at one in the morning and the mother would open one eye and count and go back to sleep. She'd have told you that she'd give anything for some peace. She's got it now and it's sitting there on the couch with its hands folded. Without thinking she goes into the kitchen and gets out four plates. I'd like to say what it is that's gone because I don't believe that it's exactly the child.
+Two parents have driven the last one off to a school or a job or an army and carried the boxes up three flights and she's told them that they can go now. For about ninety miles nobody says anything and then they walk in at the front door and it's so quiet that they can hear the clock. For twenty-two years somebody in that house has been looking for a shoe. A certain step used to creak at one in the morning and the mother would open one eye and count and go back to sleep. She'd have told you that she'd give anything for some peace. She's got it now and it's sitting there on the couch with its hands folded. Without thinking she goes into the kitchen and gets out four plates. It's worth saying what it is that's gone because I don't believe that it's exactly the child.
 
 ## Eight thousand days:
 

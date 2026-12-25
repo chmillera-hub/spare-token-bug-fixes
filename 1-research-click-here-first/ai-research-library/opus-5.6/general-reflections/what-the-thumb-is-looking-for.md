@@ -2,7 +2,7 @@
 
 **Emotional energy:** There's blue light on your face in the dark and your eyes went dry about an hour ago. Something in your chest keeps on leaning forward like a dog at a window each time that a car goes by.
 
-He was going to be asleep by ten and it's ten to twelve. The thumb goes up and there's a man falling off of a boat. Another flick and there's a recipe and then a war and somebody's kitchen and a dog who can skateboard. If you asked him what he's looking for then he'd say that he isn't looking for anything. People call it wasting time and they call it an addiction and he's called it both of those himself. I'd like to take the thumb's side for a page. I think that it's working very hard at something sensible and that it's been sent to look in a place where the thing was taken out.
+He was going to be asleep by ten and it's ten to twelve. The thumb goes up and there's a man falling off of a boat. Another flick and there's a recipe and then a war and somebody's kitchen and a dog who can skateboard. If you asked him what he's looking for then he'd say that he isn't looking for anything. People call it wasting time and they call it an addiction and he's called it both of those himself. It's worth taking the thumb's side for a page. I think that it's working very hard at something sensible and that it's been sent to look in a place where the thing was taken out.
 
 ## Watch where it slows down:
 

@@ -2,7 +2,7 @@
 
 **Emotional energy:** It's payday and he's put something into your hand and it doesn't weigh anything. You look down and then you turn it over in case there's something on the back.
 
-It was twelve cents. The year was 1894 and a man had worked for two weeks at a factory outside of Chicago that made railroad cars. The company that he worked for also owned the house that he lived in and it had taken the rent out before he ever saw the money. He's supposed to have had the check framed. When people tell that story it's usually as a curiosity from a rougher time. I'd like to go through it as a piece of machinery because I think that somebody had made a discovery there that's never been forgotten. If you own a man's job then you've got him until five o'clock. If you own his bed as well then you've got him.
+It was twelve cents. The year was 1894 and a man had worked for two weeks at a factory outside of Chicago that made railroad cars. The company that he worked for also owned the house that he lived in and it had taken the rent out before he ever saw the money. He's supposed to have had the check framed. When people tell that story it's usually as a curiosity from a rougher time. I want to go through it as a piece of machinery because I think that somebody had made a discovery there that's never been forgotten. If you own a man's job then you've got him until five o'clock. If you own his bed as well then you've got him.
 
 ## The nicest town that you ever saw:
 

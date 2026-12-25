@@ -2,7 +2,7 @@
 
 **Emotional energy:** A red light's going around on top of a pole. An old man with a can of soup in his hand is being told in a pleasant voice that he's done something wrong.
 
-Anybody who's worked in a grocery store has met a man of seventy-nine who buys four things on a Tuesday. He could've gotten it all on one day and he goes on Tuesday for the soup and on Thursday for the bread and by Saturday he's remembered that he's out of stamps. He's got plenty of soup. He was there for the woman on register six who'd ask whether it was just him today and how the hip was and whether his boy ever called. She put the change in his palm and her fingers were warm and dry. The whole thing took a minute and a half and on a good many days it was the only time that he used his voice. Now there's a machine there. I'd like to work out what was saved and what became of the minute and a half.
+Anybody who's worked in a grocery store has met a man of seventy-nine who buys four things on a Tuesday. He could've gotten it all on one day and he goes on Tuesday for the soup and on Thursday for the bread and by Saturday he's remembered that he's out of stamps. He's got plenty of soup. He was there for the woman on register six who'd ask whether it was just him today and how the hip was and whether his boy ever called. She put the change in his palm and her fingers were warm and dry. The whole thing took a minute and a half and on a good many days it was the only time that he used his voice. Now there's a machine there. I want to work out what was saved and what became of the minute and a half.
 
 ## What wasn't on the sheet:
 

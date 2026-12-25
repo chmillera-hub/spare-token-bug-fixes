@@ -2,7 +2,7 @@
 
 **Emotional energy:** There's a clip-on tie and a big hand on a small shoulder. That night he goes around in his pajamas and checks all of the locks and his heart's going like anything.
 
-Somebody nearly always does it at the funeral. It's an uncle or a neighbor or a man from the plant and he gets down on one knee so that they're eye to eye. *You're the man of the house now and you've got to look after your mother.* There are tears in his eyes and he thinks that he's giving the boy something to hold on to. The boy's nine and he nods because it's the most serious thing that anyone's ever said to him. He doesn't cry at the cemetery after that since he's on duty. I'd like to look at what he was handed and at who'd put it down before it got to him.
+Somebody nearly always does it at the funeral. It's an uncle or a neighbor or a man from the plant and he gets down on one knee so that they're eye to eye. *You're the man of the house now and you've got to look after your mother.* There are tears in his eyes and he thinks that he's giving the boy something to hold on to. The boy's nine and he nods because it's the most serious thing that anyone's ever said to him. He doesn't cry at the cemetery after that since he's on duty. I want to look at what he was handed and at who'd put it down before it got to him.
 
 ## What the job turned out to be:
 

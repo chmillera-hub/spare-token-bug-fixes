@@ -2,7 +2,7 @@
 
 **Emotional energy:** A teacher's squinting at a list and there's a child who already knows which one she's stopped on. Later on somebody calls him and it takes him a tenth of a second to remember that it's him.
 
-People who've heard that pause can feel it before it arrives. She's been going down the names on the first day and then she brings the paper closer to her face and laughs a little and says that she's going to butcher this one. Twenty-six heads turn around. The boy's got a name with a meaning and it might be the sound of water a long way off. His grandmother picked it out and whispered it in his ear before anybody else in the world had said a word to him. He's six and he says that she can call him Nick. "Nick!" says the teacher and she's so relieved. She isn't a bad woman and she'll never know what just went by. I'd like to say what it was.
+People who've heard that pause can feel it before it arrives. She's been going down the names on the first day and then she brings the paper closer to her face and laughs a little and says that she's going to butcher this one. Twenty-six heads turn around. The boy's got a name with a meaning and it might be the sound of water a long way off. His grandmother picked it out and whispered it in his ear before anybody else in the world had said a word to him. He's six and he says that she can call him Nick. "Nick!" says the teacher and she's so relieved. She isn't a bad woman and she'll never know what just went by. I want to say what it was.
 
 ## It wasn't that she couldn't:
 

@@ -2,7 +2,7 @@
 
 **Emotional energy:** It's been sticking for eleven years and everybody's got a shoulder that knows how to do it and somebody's knelt down with a screwdriver and there's a small *tick* and the door's swung open by itself and nobody in the room can speak.
 
-I'd like to say something for tiny improvements because they've got a bad name. People who care about hunger and about folks who've got nowhere to go want something as big as the problem and I don't blame them. All the same I'd argue that a very large part of what's keeping people out is a quarter of an inch wide and that if you've got a choice between a grand plan for next year and a screwdriver now then you ought to pick up the screwdriver while you're waiting.
+I want to say something for tiny improvements because they've got a bad name. People who care about hunger and about folks who've got nowhere to go want something as big as the problem and I don't blame them. All the same I'd argue that a very large part of what's keeping people out is a quarter of an inch wide and that if you've got a choice between a grand plan for next year and a screwdriver now then you ought to pick up the screwdriver while you're waiting.
 
 ## Most walls are made out of small things:
 

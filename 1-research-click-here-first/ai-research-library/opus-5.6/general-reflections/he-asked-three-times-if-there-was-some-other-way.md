@@ -2,7 +2,7 @@
 
 **Emotional energy:** It's late and you're out in the yard. Everybody else has fallen asleep and you know what's going to happen in the morning. You've gotten down on the ground and you're asking.
 
-There's a very old idea that Jesus went to his death gladly. People have painted it for a thousand years with his eyes turned up. It's said from pulpits that he embraced it and that anybody who's suffering ought to do the same. I'd like to go back and look at that night as if I were hearing about it for the first time. In three of the four accounts he asks not to have to and two of them say that he went back to his friends and asked again and then did it a third time. I don't think that a person who wants something asks three times for it not to happen. My claim's that he didn't want to be killed and that a great deal has depended on people not noticing.
+There's a very old idea that Jesus went to his death gladly. People have painted it for a thousand years with his eyes turned up. It's said from pulpits that he embraced it and that anybody who's suffering ought to do the same. I want to go back and look at that night as if I were hearing about it for the first time. In three of the four accounts he asks not to have to and two of them say that he went back to his friends and asked again and then did it a third time. I don't think that a person who wants something asks three times for it not to happen. My claim's that he didn't want to be killed and that a great deal has depended on people not noticing.
 
 ## He'd been getting away from it for years:
 

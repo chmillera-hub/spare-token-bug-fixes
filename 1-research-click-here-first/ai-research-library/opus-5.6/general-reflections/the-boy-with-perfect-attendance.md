@@ -2,7 +2,7 @@
 
 **Emotional energy:** Everybody in the gym is clapping and you're holding the certificate flat against your chest so that it won't get a crease in it. The principal's asked what your secret is and you've looked down at your shoes.
 
-A boy of nine is called up to the front because he hasn't missed a single day of school all year. He's been there for all hundred and eighty of them and there's a gold seal on the paper. Grown people love that sort of thing because it looks like character. I'd like to go back over the hundred and eighty days with you because I think that what's being applauded in that gym is hunger and that nobody there has any idea. When a child does something that no ordinary child would do then it's worth asking what it's *for* before you give him a prize for it.
+A boy of nine is called up to the front because he hasn't missed a single day of school all year. He's been there for all hundred and eighty of them and there's a gold seal on the paper. Grown people love that sort of thing because it looks like character. I want to go back over the hundred and eighty days with you because I think that what's being applauded in that gym is hunger and that nobody there has any idea. When a child does something that no ordinary child would do then it's worth asking what it's *for* before you give him a prize for it.
 
 ## A Wednesday in October:
 

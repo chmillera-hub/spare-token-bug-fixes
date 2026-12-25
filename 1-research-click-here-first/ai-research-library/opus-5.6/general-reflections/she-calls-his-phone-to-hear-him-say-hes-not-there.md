@@ -2,7 +2,7 @@
 
 **Emotional energy:** You're holding your breath through four calls because you know what's on the other side of the fourth.
 
-At night when the dishes are done a woman sits down on the edge of the tub since it's got the best echo and pushes her husband's name and counts. On the fourth one there's a click. *Hey it's me. I'm not here right now. Leave me something and I'll call you back.* You can hear a truck go by and you can hear that he'd been eating something. Then it beeps and mostly she hangs up. The whole thing's nine seconds long and he'd done it in one take in a parking lot in 2017. If anybody had told him that it'd be the most precious thing that he'd ever leave to anyone then he'd have laughed until he choked and wanted to do it over. I'd like to work out why it's that one. I've also got something to say about the eleven dollars a month that it costs her.
+At night when the dishes are done a woman sits down on the edge of the tub since it's got the best echo and pushes her husband's name and counts. On the fourth one there's a click. *Hey it's me. I'm not here right now. Leave me something and I'll call you back.* You can hear a truck go by and you can hear that he'd been eating something. Then it beeps and mostly she hangs up. The whole thing's nine seconds long and he'd done it in one take in a parking lot in 2017. If anybody had told him that it'd be the most precious thing that he'd ever leave to anyone then he'd have laughed until he choked and wanted to do it over. This page tries to work out why it's that one. I've also got something to say about the eleven dollars a month that it costs her.
 
 ## Why it's that one:
 

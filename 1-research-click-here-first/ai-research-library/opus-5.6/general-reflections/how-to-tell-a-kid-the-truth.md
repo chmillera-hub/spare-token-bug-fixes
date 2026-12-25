@@ -2,7 +2,7 @@
 
 **Emotional energy:** You've got your hand up to knock and you've had it up there for some time. There's a cartoon going on the other side of the door and he's laughing at it.
 
-Somebody has died or somebody's leaving or there's an illness with a long name. You've got to go in there and tell a child of six. Nearly everyone who's ever stood in that hallway has believed that he was about to carry something terrible into a room where there wasn't anything. I'd like to say something that might make it a bit lighter which is that he knows already. He doesn't know what it is and he knows that there's something because children can read a house the way that a dog reads weather. You aren't about to frighten him because what you're going to do is to go in and sit down with him in a fright that he's been having by himself.
+Somebody has died or somebody's leaving or there's an illness with a long name. You've got to go in there and tell a child of six. Nearly everyone who's ever stood in that hallway has believed that he was about to carry something terrible into a room where there wasn't anything. It's worth saying something that might make it a bit lighter which is that he knows already. He doesn't know what it is and he knows that there's something because children can read a house the way that a dog reads weather. You aren't about to frighten him because what you're going to do is to go in and sit down with him in a fright that he's been having by himself.
 
 ## What he's been doing with it:
 

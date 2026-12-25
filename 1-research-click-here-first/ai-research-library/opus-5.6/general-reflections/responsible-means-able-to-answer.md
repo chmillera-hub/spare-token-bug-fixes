@@ -2,7 +2,7 @@
 
 **Emotional energy:** Somebody tells you that it's your responsibility and walks off and you can hear the door.
 
-If you open up the word then there are two pieces in it and they're *response* and *able.* All that it ever said was that a person's able to answer. Somebody calls out and you can turn around and say "yes? I'm right here. What do you need?" It'd be a good thing to put on a gravestone. I'd like to know how it got from there to where it is now because I can't think of a word that's been used to hit more people. *Take some personal responsibility* has got a finger on the end of it. Nobody ever says that to you in order to find out what you need and as a rule it's what gets said just before somebody hangs up. I think that half of the word's been taken out and that it's possible to say who took it.
+If you open up the word then there are two pieces in it and they're *response* and *able.* All that it ever said was that a person's able to answer. Somebody calls out and you can turn around and say "yes? I'm right here. What do you need?" It'd be a good thing to put on a gravestone. I want to know how it got from there to where it is now because I can't think of a word that's been used to hit more people. *Take some personal responsibility* has got a finger on the end of it. Nobody ever says that to you in order to find out what you need and as a rule it's what gets said just before somebody hangs up. I think that half of the word's been taken out and that it's possible to say who took it.
 
 ## Taking away the able:
 

@@ -2,7 +2,7 @@
 
 **Emotional energy:** There's blood on the linoleum and it's yours. A neighbor's in the doorway with her phone out and you use what breath you've got to say *don't.*
 
-That happened in a town in Pennsylvania in 2012. A man whom she'd been seeing had already hit her with a brick on an earlier night and this time he'd hurt her so badly that she needed to be flown to a hospital in a helicopter. She'd begged people not to call. Nobody could say that she was confused or that she was protecting him because she'd done a very clear piece of arithmetic on the kitchen floor and it had turned out that she could live or she could keep her home. I'd like to go through that sum because somebody had written it for her and it's been written for a great many other women in a great many other towns.
+That happened in a town in Pennsylvania in 2012. A man whom she'd been seeing had already hit her with a brick on an earlier night and this time he'd hurt her so badly that she needed to be flown to a hospital in a helicopter. She'd begged people not to call. Nobody could say that she was confused or that she was protecting him because she'd done a very clear piece of arithmetic on the kitchen floor and it had turned out that she could live or she could keep her home. I want to go through that sum because somebody had written it for her and it's been written for a great many other women in a great many other towns.
 
 ## She'd used up her strikes:
 

@@ -2,7 +2,7 @@
 
 **Emotional energy:** A phone's ringing in a kitchen and nobody knows who it's for and so everybody looks up.
 
-It was yellow and it was on the wall by the refrigerator with a cord that had been pulled so many times that it hung to the floor in a snarl. Five people lived in that house and it was the only one. If you were sixteen and you were calling one of the daughters then you stood at the other end with your hand sweating and had it all planned out and then a man would pick up. He'd ask who this was although he knew. For about a minute you'd have to be a person to him and he'd ask how the team was doing and you'd say something dumb. Then he'd put the receiver down on the counter and you could hear their whole house with a television and a dog and somebody laughing. I'd like to talk about that minute. I think that something important used to go on in it and that nobody noticed until it was gone.
+It was yellow and it was on the wall by the refrigerator with a cord that had been pulled so many times that it hung to the floor in a snarl. Five people lived in that house and it was the only one. If you were sixteen and you were calling one of the daughters then you stood at the other end with your hand sweating and had it all planned out and then a man would pick up. He'd ask who this was although he knew. For about a minute you'd have to be a person to him and he'd ask how the team was doing and you'd say something dumb. Then he'd put the receiver down on the counter and you could hear their whole house with a television and a dog and somebody laughing. This page is about that minute. I think that something important used to go on in it and that nobody noticed until it was gone.
 
 ## What was in it:
 

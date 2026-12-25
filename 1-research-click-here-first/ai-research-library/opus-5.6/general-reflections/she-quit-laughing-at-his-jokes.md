@@ -2,7 +2,7 @@
 
 **Emotional energy:** In a break room the boss has just gotten to the end of the one about the parrot. There's half a second of silence and everybody's rent is in it.
 
-A man who runs an office has told that joke for eleven years and everybody laughs. Nobody's decided to. Somewhere around *so the parrot says* they can all feel it getting closer and their faces get ready for it as you'd brace for a bump in the road. He thinks that he's funny and he's got no way of finding out. Then on a Tuesday one of them doesn't. She'd been up all night with a sick child and the parrot got to the end and her face simply didn't go. It was so quiet in there that you could hear the refrigerator. I'd like to stay in that quiet for a while because I think that it's a bill that nobody had ever itemized.
+A man who runs an office has told that joke for eleven years and everybody laughs. Nobody's decided to. Somewhere around *so the parrot says* they can all feel it getting closer and their faces get ready for it as you'd brace for a bump in the road. He thinks that he's funny and he's got no way of finding out. Then on a Tuesday one of them doesn't. She'd been up all night with a sick child and the parrot got to the end and her face simply didn't go. It was so quiet in there that you could hear the refrigerator. It's worth staying in that quiet for a while because I think that it's a bill that nobody had ever itemized.
 
 ## What it had been buying:
 

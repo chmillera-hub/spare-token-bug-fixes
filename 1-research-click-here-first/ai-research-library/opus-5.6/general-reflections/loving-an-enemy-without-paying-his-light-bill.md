@@ -2,7 +2,7 @@
 
 **Emotional energy:** You've got both feet planted and your hands are open. Your voice is shaking and it isn't going to stop saying it and it isn't going to hate him either.
 
-The idea that you ought to love your enemies is about the wildest thing that anybody has ever said out loud. You'd think that it would've turned the whole world over by now. What mostly happens to it is that somebody who's got his foot on another person will reach down and hand it to her. He'll tell her that she's supposed to love him. I'd like to take the teaching back from him. I think that it's a very exact instruction and that people have been reading it as if it said *put up with your enemies* or *pretend that you haven't got any.* The words say neither of those and when you look at them one at a time there's a good deal of iron in there.
+The idea that you ought to love your enemies is about the wildest thing that anybody has ever said out loud. You'd think that it would've turned the whole world over by now. What mostly happens to it is that somebody who's got his foot on another person will reach down and hand it to her. He'll tell her that she's supposed to love him. It's worth taking the teaching back from him. I think that it's a very exact instruction and that people have been reading it as if it said *put up with your enemies* or *pretend that you haven't got any.* The words say neither of those and when you look at them one at a time there's a good deal of iron in there.
 
 ## It starts by calling him that:
 

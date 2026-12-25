@@ -2,7 +2,7 @@
 
 **Emotional energy:** You know exactly what you'd say and there isn't any door to say it at.
 
-It had taken him about nineteen years. In the beginning he had a lot of reasons and later on fewer and then one night he was brushing his teeth and found that there weren't any left and there was only what he'd done. *You told me that you were scared and I laughed.* He's got it in his mouth and he looks around for somebody to give it to and she's been dead since 2016. Or she isn't dead and lives in Ohio with a husband and two boys and has let it be known that she'd be glad never to hear his name again. I'd put those two next to each other because it's the same trouble. He's got something that belongs to another person and he can't deliver it. I'd like to work out where such a thing can go because I've noticed that if it's left lying there then it turns.
+It had taken him about nineteen years. In the beginning he had a lot of reasons and later on fewer and then one night he was brushing his teeth and found that there weren't any left and there was only what he'd done. *You told me that you were scared and I laughed.* He's got it in his mouth and he looks around for somebody to give it to and she's been dead since 2016. Or she isn't dead and lives in Ohio with a husband and two boys and has let it be known that she'd be glad never to hear his name again. I'd put those two next to each other because it's the same trouble. He's got something that belongs to another person and he can't deliver it. This page tries to work out where such a thing can go because I've noticed that if it's left lying there then it turns.
 
 ## Whose it is:
 

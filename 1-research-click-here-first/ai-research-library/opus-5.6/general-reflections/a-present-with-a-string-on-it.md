@@ -2,7 +2,7 @@
 
 **Emotional energy:** You've torn off the paper and it's beautiful and you're really touched. Then there's a tiny tug at your wrist.
 
-It was a very nice watch and it was from his father-in-law. He said that the old man shouldn't have and the old man put a hand on his shoulder and told him that he was family. About a month later there was a shed that needed building and of course he went. By the third year he'd given up two vacations and changed how he voted out loud and there was one opinion about his own daughter's school that he'd learned to keep to himself. Nobody had ever threatened him. If he hesitated then the old man would just look at the watch. I'd like to work out how you'd tell a present from a fishhook since they're wrapped in the same paper and I think that the answer's simpler than people suppose.
+It was a very nice watch and it was from his father-in-law. He said that the old man shouldn't have and the old man put a hand on his shoulder and told him that he was family. About a month later there was a shed that needed building and of course he went. By the third year he'd given up two vacations and changed how he voted out loud and there was one opinion about his own daughter's school that he'd learned to keep to himself. Nobody had ever threatened him. If he hesitated then the old man would just look at the watch. I want to work out how you'd tell a present from a fishhook since they're wrapped in the same paper and I think that the answer's simpler than people suppose.
 
 ## You can't tell from the size:
 
