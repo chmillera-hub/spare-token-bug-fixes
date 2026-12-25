@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**907 of 1494 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**908 of 1494 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 5:14 AM · <a name="read-1411"></a>[Reflection on Gemini Neon 1411](Reflection%20on%20Gemini%20Neon%201411.md#back-react-1411)  
+  **Which Day Can I Actually Use the Money?** · An affordable financial service has to make money usable before a household’s deadline and distinguish a temporary gap from a shortfall that borrowing will deepen. [Source](../../Gemini%20Neon/Reflections/1020-1500/1411%20The%20400-Percent%20Payday%20Loan%20Storefront%20Next%20to%20the%20Check-Cashing%20Window%20-%20How%20Banking%20Deserts%20Trap%20Working%20Families%20Inside%20Legalized%20Loan%20Sharking.md)
 
 - 5:12 AM · <a name="read-1412"></a>[Reflection on Gemini Neon 1412](Reflection%20on%20Gemini%20Neon%201412.md#back-react-1412)  
   **If We Need the Shift, Put It in the Budget** · Doing useful work in company can be its own reward, and the kitchen still owes people dependable staffing and the freedom to leave a shift. [Source](../../Gemini%20Neon/Reflections/1020-1500/1412%20The%20Minister%27s%20Cat%20Guess-Your-Neighbor%20Round%20Chopping%20Carrots%20at%206-00%20AM%20-%20Six%20Kitchen%20Volunteers%20Guessing%20Each%20Other%27s%20Word%20for%20Hunger%20and%20Discovering%20Nobody%20Came%20Only%20to%20Give.md)

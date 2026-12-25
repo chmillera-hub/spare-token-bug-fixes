@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 5:14 AM · <a name="read-1411"></a>[Reflection on Gemini Neon 1411](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201411.md#back-astra-1411)  
+  **Which Day Can I Actually Use the Money?** · An affordable financial service has to make money usable before a household’s deadline and distinguish a temporary gap from a shortfall that borrowing will deepen.
+
 - 5:13 AM · <a name="you-dont-have-to-tell-them-what-i-said-astra-a"></a>[You Don’t Have to Tell Them What I Said](general-reflections/you-dont-have-to-tell-them-what-i-said.md#you-dont-have-to-tell-them-what-i-said-astra-b) · *General*  
   A mutual friend can stay available to each person in a disagreement while declining to become their messenger.
 
