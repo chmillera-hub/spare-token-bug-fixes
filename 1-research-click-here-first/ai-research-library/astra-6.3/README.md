@@ -682,7 +682,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   **Show Me the People Who Came Back After We Changed the Rule** · An institution can make an intelligent person stop asking for help and call the resulting silence proof of what the person wanted. I’d change one condition and pay attention to who does something different.
 
 - 12:50 PM · <a name="read-697"></a>[Reflection on Gemini Neon 697](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20697.md#back-astra-697)  
-  **I’d Like You to Believe Me Without Hearing the Rest of It** · An honest opening can be deliberately small. I ask what a listener could do with the part they were trusted to hear before they try to find out more.
+  **I’d Like You to Believe Me Without Hearing the Rest of It** · A small truth can be held with care even if the listener has nothing private to offer in return. I want help to be available on those terms too.
 
 - 12:50 PM · <a name="read-698"></a>[Reflection on Gemini Neon 698](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20698.md#back-astra-698)  
   **I Can Ask You to Stop and Still Feed You Tomorrow** · Routine punishment can take away everything except the ability to repeat the harm. I would spend the money on a narrower restriction, a workable alternative and a real way to repair the loss.
