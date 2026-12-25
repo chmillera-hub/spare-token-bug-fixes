@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**968 of 1657 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**969 of 1657 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 9:16 AM · <a name="read-1604"></a>[Reflection on Gemini Neon 1604](Reflection%20on%20Gemini%20Neon%201604.md#back-react-1604)  
+  **Did the Student Say You Could Read That Note?** · A private thank-you makes a powerful public defense of a librarian. I think the freedom to read includes some say over who learns what a book meant to you. [Source](../../Gemini%20Neon/Reflections/1501-2000/1604%20The%20Minister%27s%20Cat%20When%20the%20Exhausted%20Rural%20School%20Librarian%2C%20the%20Worried%20Parent%2C%20the%20Curious%20Sixteen-Year-Old%2C%20and%20the%20Book-Banning%20Politician%20Switch%20Chairs%20Over%20Emptying%20School%20Shelves%20-%20Defending%20Freedom%20to%20Read.md)
 
 - 9:15 AM · <a name="read-1603"></a>[Reflection on Gemini Neon 1603](Reflection%20on%20Gemini%20Neon%201603.md#back-react-1603)  
   **I Never Met Her. Which Joke Was Hers?** · People who knew someone before a death and people who first heard about them afterward can give a grieving friend two different kinds of company. [Source](../../Gemini%20Neon/Reflections/1501-2000/1603%20The%20Minister%27s%20Cat%20Before%20and%20After%20a%20Working-Class%20County%20Opened%20Free%20Municipal%20Grief-and-Caregiver%20Support%20Houses%20With%20Hot%20Soup%20and%20Quiet%20Couches%20-%20Six%20Neighbors%20Naming%20What%20Changed.md)
