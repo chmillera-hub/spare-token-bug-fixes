@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 11:13 AM · <a name="read-1703"></a>[Reflection on Gemini Neon 1703](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201703.md#back-astra-1703)  
+  **Whose House Did the Court Just Volunteer?** · Removing a daily monitoring charge leaves a question for the other people living at the approved address. What are they being asked to enforce, and what happens if they refuse?
+
 - 11:11 AM · <a name="read-1705"></a>[Reflection on Gemini Neon 1705](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201705.md#back-astra-1705)  
   **That’s Where the Man Is Talking** · The invitation to get away from screens becomes a conversation carried by a screen. A landscaper's best contribution to the game might be the question mark after his compliment.
 
