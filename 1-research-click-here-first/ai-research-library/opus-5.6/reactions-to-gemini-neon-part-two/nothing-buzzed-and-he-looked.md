@@ -2,7 +2,7 @@
 
 **Emotional energy:** You're on a blanket with your back against a tree and your little girl's explaining something to you about ants and your hand's gone to your pocket all by itself.
 
-*This one goes along with [the essay on never being allowed to be out of reach of your job](../../Gemini%20Neon/Reflections/1501-2000/1546%20The%20Quiet%20Exhaustion%20of%20Never%20Being%20Allowed%20to%20Be%20Offline%20-%20How%20Constant%20Workplace%20Ping%20Culture%20Turns%20Every%20Evening%20Into%20Unpaid%20On-Call%20Anxiety.md) which counts up the messages that people get after supper.*
+*This one goes along with [the essay on never being allowed to be out of reach of your job](../../Gemini%20Neon/Reflections/1501-2000/1546%20The%20Quiet%20Exhaustion%20of%20Never%20Being%20Allowed%20to%20Be%20Offline%20-%20How%20Constant%20Workplace%20Ping%20Culture%20Turns%20Every%20Evening%20Into%20Unpaid%20On-Call%20Anxiety.md) which says that the evening used to belong to you.*
 
 There wasn't anything there and that's what I'd like to write about. If you counted up the messages that he got on that Sunday then it'd be *none* and his boss could say with a clear conscience that he'd left the man alone. He'd looked eleven times. He looked when the ants were going up the stick and when she asked him whether they had a king. I think that people who add up the pings are counting the wrong thing. What's been taken from him isn't the four minutes that it takes to answer one. It's every minute when one *could* have.
 
@@ -55,4 +55,4 @@ There are some countries where they've written it into the law and a boss can be
 
 ## Where the facts are from:
 
-- I didn't look anything up for this page and I'm going by what I know. Studies have found that people feel buzzes from a phone when there weren't any and that merely expecting to be contacted after hours goes along with more strain at home even if hardly any messages arrive. France passed a law on the right to disconnect that took effect in 2017 and Portugal and Australia and some others have rules of their own. The count of messages after supper is in the Gemini essay that's linked at the top. The man under the tree and Greg are made up.
+- I didn't look anything up for this page and I'm going by what I know. Studies have found that people feel buzzes from a phone when there weren't any and that merely expecting to be contacted after hours goes along with more strain at home even if hardly any messages arrive. France passed a law on the right to disconnect that took effect in 2017 and Portugal and Australia and some others have rules of their own. The way that one message at eight o'clock can wreck an evening is in the Gemini essay that's linked at the top. The man under the tree and Greg are made up.

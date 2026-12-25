@@ -1,10 +1,10 @@
 # Everybody on the bus thought that she was calm
 
-**Emotional energy:** The windows are black and there's a hum and across the aisle a woman's knitting something gray with her eyes down and you've thought twice now that you'd give anything to be like that.
+**Emotional energy:** The windows are black and there's a hum and across the aisle a woman's knitting something dark blue with her eyes down and you've thought twice now that you'd give anything to be like that.
 
 *This one goes along with [six people on the last night bus who guess what's in each other's bags](../../Gemini%20Neon/Reflections/1501-2000/1535%20The%20Minister%27s%20Cat%20When%20Six%20Regulars%20on%20the%20Last%20Night%20Bus%20Home%20Guess%20What%20the%20Person%20Across%20the%20Aisle%20Is%20Carrying%20in%20Their%20Backpack%20-%20How%20Quiet%20Fatigue%20Unites%20the%20Late%20Shift.md) and a boy looks at a woman with some wool and guesses that she's a calm cat.*
 
-She isn't and she tells him that the knitting's the only thing that keeps her hands from shaking. She's got her husband at home and he doesn't always know who she is and there's an aide until half past eleven whom she can't afford. Everybody on that bus gets guessed wrong in one way or another and that's how those rounds go. This is the one that I couldn't put down because I think that he'd made a mistake that nearly everybody makes several times in a day and that somebody gets hurt by it. He took being *held still* for being at rest.
+She isn't and she tells him that the knitting's the only thing that keeps her hands from shaking. All day she's been looking after somebody else's mother who doesn't always know where she is. Now she's on her way home so that her sister can sleep for four hours because their own mother had a stroke in August. Everybody on that bus gets guessed wrong in one way or another and that's how those rounds go. This is the one that I couldn't put down because I think that he'd made a mistake that nearly everybody makes several times in a day and that somebody gets hurt by it. He took being *held still* for being at rest.
 
 ## What it takes to look like that:
 
@@ -51,7 +51,7 @@ I wouldn't ask her what's behind it. What I'd do is to act as though there might
 - **If you've got a patient or a student or a worker who never complains:** put her name at the top of the list of people to check on and not at the bottom.
 - **If you ever do find someone who's really at rest:** sit there as long as they'll let you.
 
-The gray thing's a sleeve. At her stop she winds up the wool and the boy gets up too although it isn't his. He holds the rail so that she can get by. "Thirty-one" she says to him when she's on the step. "In case you want to try it."
+The blue thing's a sleeve. At her stop she winds up the wool and the boy gets up too although it isn't his. He holds the rail so that she can get by. "Thirty-one" she says to him when she's on the step. "In case you want to try it."
 
 ## Where the facts are from:
 

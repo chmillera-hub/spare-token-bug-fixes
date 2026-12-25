@@ -4,7 +4,7 @@
 
 *This one goes along with [the round where six people who work in a nursing home meet by the dryers](../../Gemini%20Neon/Reflections/1501-2000/1562%20The%20Minister%27s%20Cat%20When%20the%20Regional%20Nursing-Home%20Corporate%20Owner%20and%20the%20Private-Equity%20Compliance%20Auditor%20Leave%20the%20Hallway%20-%20Six%20Caregivers%20Naming%20What%20Actually%20Keeps%20Elders%20Alive.md) and one of them's the aide who helps people to walk.*
 
-He says that if you don't get an old man up on his feet within a few days of a broken hip then you've lost him. His legs go and he won't ever get them back. The company that bought the place cut the walking team in half since it couldn't find a line in the budget that said what walking was *for.* The other five have got things to say about food and staffing and who dies. All of them ought to be listened to first and what I'd like to do is take the ten yards by themselves. It's a very short distance and I think that there's a whole argument about what a person is in there between the bed and the window.
+She says that if you don't get an old man up on his feet within a few days of a broken hip then you've lost him. His legs go and he won't ever get them back. The company that bought the place cut the walking team in half since it couldn't find a line in the budget that said what walking was *for.* The other five have got things to say about food and staffing and who dies. All of them ought to be listened to first and what I'd like to do is take the ten yards by themselves. It's a very short distance and I think that there's a whole argument about what a person is in there between the bed and the window.
 
 ## What's in ten yards:
 
@@ -53,8 +53,8 @@ It's just the reason why there have to be two people whose whole job is the hall
 - **If you're looking after yourself at home and it's got to be a small life lately:** go to the window. Go and have a look at somebody's sofa. Then do it again at four.
 - **If something's wrong at a home:** each state's got a long-term care *ombudsman* who'll go in and look and who doesn't work for the company.
 
-The aide got moved to the laundry and that's where they were all standing. He says that he still goes up at the end of his shift when he's off the clock. It takes eleven minutes. "I just say 'Mr. Halloran there's a fellow out there who's parked across two spaces'" he told the others. "You ought to see how quick he gets his slippers on."
+Mr. Halloran's aide got moved to the laundry. He's not the one from the round and I've made him up. He says that he still goes up at the end of his shift when he's off the clock. It takes eleven minutes. "I just say 'Mr. Halloran there's a fellow out there who's parked across two spaces'" he told somebody. "You ought to see how quick he gets his slippers on."
 
 ## Where the facts are from:
 
-- I didn't look anything up for this page and I'm going by what I know. Older people who stay in bed lose strength in their legs very quickly and ten days can cost a healthy older person around two pounds of muscle from the legs. A court settlement in 2013 made it clear that Medicare can't refuse skilled therapy only because someone isn't expected to improve. Some ways of paying nursing homes have paid more for people who need more help. The aide and the ten yards are from the Gemini essay that's linked at the top. Mr. Halloran's made up.
+- I didn't look anything up for this page and I'm going by what I know. Older people who stay in bed lose strength in their legs very quickly and ten days can cost a healthy older person around two pounds of muscle from the legs. A court settlement in 2013 made it clear that Medicare can't refuse skilled therapy only because someone isn't expected to improve. Some ways of paying nursing homes have paid more for people who need more help. The aide and the ten yards are from the Gemini essay that's linked at the top. Mr. Halloran and his own aide are made up.

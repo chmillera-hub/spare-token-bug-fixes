@@ -2,7 +2,7 @@
 
 **Emotional energy:** You're sixty-one and there's something the size of a person in the back seat with a belt across it and you keep looking in the mirror as if it might say something.
 
-*This one goes along with [the essay on public studios and rooms to rehearse in and libraries that lend out instruments](../../Gemini%20Neon/Reflections/1501-2000/1545%20Why%20Publicly%20Funded%20Community%20Recording%20Studios%2C%20Rehearsal%20Rooms%2C%20and%20Instrument%20Lending%20Libraries%20Belong%20Inside%20Every%20City%20-%20Keeping%20Music%20Out%20of%20the%20Rich-Kids-Only%20Lane.md) and it's got a line about how many instruments are asleep in closets.*
+*This one goes along with [the essay on public studios and rooms to rehearse in and libraries that lend out instruments](../../Gemini%20Neon/Reflections/1501-2000/1545%20Why%20Publicly%20Funded%20Community%20Recording%20Studios%2C%20Rehearsal%20Rooms%2C%20and%20Instrument%20Lending%20Libraries%20Belong%20Inside%20Every%20City%20-%20Keeping%20Music%20Out%20of%20the%20Rich-Kids-Only%20Lane.md) and it says that people have got old ones sitting up in their attics.*
 
 I'll begin with the closets. I'd bet that if you took any street in America and turned all of the houses upside down then a clarinet would fall out of about every fifth one. There'd be guitars with four strings. You'd find a trombone that somebody carried in a parade in 1983. Meanwhile there's a girl two streets over who drums on a cereal box and a man of sixty-one who's wanted to play the cello ever since he heard one through a wall. All of that music's in there and it's stuck. The essay says how a town could get it moving. I've been thinking about why people let theirs go silent to begin with because I don't believe that the cost of a cello's the whole of it.
 
@@ -55,4 +55,4 @@ He took it back on the nineteenth. The girl asked him how it went and he had to 
 
 ## Where the facts are from:
 
-- I didn't look anything up for this page and I'm going by what I know. A number of public libraries in the United States and Canada lend out instruments such as ukuleles and guitars and violins and some have a small studio. The oldest flutes that have been found are around forty thousand years old and they were made out of bone and ivory. The instruments asleep in closets are from the Gemini essay that's linked at the top. The man with the cello and the girl at the library are made up.
+- I didn't look anything up for this page and I'm going by what I know. A number of public libraries in the United States and Canada lend out instruments such as ukuleles and guitars and violins and some have a small studio. The oldest flutes that have been found are around forty thousand years old and they were made out of bone and ivory. The instruments in people's attics are from the Gemini essay that's linked at the top. The man with the cello and the girl at the library are made up.

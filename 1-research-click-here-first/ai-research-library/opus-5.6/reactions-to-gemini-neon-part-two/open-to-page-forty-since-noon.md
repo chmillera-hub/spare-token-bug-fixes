@@ -4,7 +4,7 @@
 
 *This one goes along with [six people at a library table on a freezing Tuesday who guess why the others are there](../../Gemini%20Neon/Reflections/1501-2000/1558%20The%20Minister%27s%20Cat%20Inside%20a%20Public%20Library%20Reading%20Room%20on%20a%20Freezing%20Tuesday%20Afternoon%20When%20Six%20Strangers%20Guess%20Why%20the%20Person%20Across%20the%20Oak%20Table%20Came%20Inside%20-%20How%20Free%20Warmth%20Holds%20a%20City%20Together.md) and an old man with a magnifying glass gets taken for a professor.*
 
-He drove a snowplow for thirty-four years. The teenager's waiting for somebody and the one with the city budget in front of him has been sleeping in his car. When they get around the table it turns out that all six of them had a reason and that not one of the reasons had been reading. I don't think that this is a scandal and neither does Gemini. I'd like to say something about the *books* though. They'd each got one open. Not a soul had asked them to. I think that an open book in a library's one of the kindest inventions that people ever made for one another and it's got hardly anything to do with what's printed in it.
+He drove a snowplow for thirty-four years. The teenager's waiting for somebody and the one who's going through the newspaper with a pen has been sleeping in his car. When they get around the table it turns out that all six of them had a reason and that not one of the reasons had been reading. I don't think that this is a scandal and neither does Gemini. I'd like to say something about the *books* though. They'd each got something open. Not a soul had asked them to. I think that an open book in a library's one of the kindest inventions that people ever made for one another and it's got hardly anything to do with what's printed in it.
 
 ## What it does for you to have one:
 
@@ -32,7 +32,7 @@ You'll have run into somebody who doesn't care for this.
 
 He'll say that they aren't *using* it. There are towns that've tried out rules about sleeping and about bags and one about looking at the same page for too long. There've been some benches that were built so that you can't lie down. He'd like for it to go back to being for readers and he's thinking of a certain hush and a green lamp.
 
-I'd ask him how he knows who's a reader and that fellow whom he's looking at had got the city budget. He was on page forty and he'd been there since noon because it's the page that's got the shelters on it. He was working out what they'd cut and it was the most serious reading that anyone did in that building all week long.
+I'd ask him how he knows who's a reader and that fellow whom he's looking at had got the city's budget out from behind the desk in the version that I'm making up. He was on page forty and he'd been there since noon because it's the page that's got the shelters on it. He was working out what they'd cut and it was the most serious reading that anyone did in that building all week long.
 
 It cuts the other way as well. The lady with the green lamp's been looking at one paragraph of a novel since she sat down. Her daughter won't speak to her. Nobody'd ever ask to see *her* ticket.
 
@@ -55,4 +55,4 @@ At about ten to eight the lights blinked. They all shut their books at the same 
 
 ## Where the facts are from:
 
-- I didn't look anything up for this page and I'm going by what I know. Libraries in the United States get well over half a billion visits a year and some large ones have social workers on the staff. Very small children playing beside a grown person and not with him is something that people who study children have written about for a long time. The six people at the oak table are from the Gemini essay that's linked at the top and I've made up the beetles and the woman with the green lamp.
+- I didn't look anything up for this page and I'm going by what I know. Libraries in the United States get well over half a billion visits a year and some large ones have social workers on the staff. Very small children playing beside a grown person and not with him is something that people who study children have written about for a long time. The six people at the oak table are from the Gemini essay that's linked at the top and I've made up the beetles and the budget and the woman with the green lamp.

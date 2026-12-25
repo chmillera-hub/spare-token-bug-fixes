@@ -2,9 +2,9 @@
 
 **Emotional energy:** You're on your knees in the mud with a plant in a paper cup and you've dug the hole and you can't seem to put it in because once it's in then it'll have to be watered.
 
-*This one goes along with [six people around a tool shed who guess why the others took up gardening](../../Gemini%20Neon/Reflections/1501-2000/1548%20The%20Minister%27s%20Cat%20Around%20a%20Community%20Garden%20Tool%20Shed%20in%20May%20When%20Six%20Plot%20Holders%20Guess%20Why%20Their%20Neighbor%20Started%20Growing%20Food%20-%20How%20Soil%20Heals%20Grief%20and%20Hunger%20Together.md) and a man with ruler-straight radishes guesses that the woman beside him writes about food.*
+*This one goes along with [six people around a tool shed who guess why the others took up gardening](../../Gemini%20Neon/Reflections/1501-2000/1548%20The%20Minister%27s%20Cat%20Around%20a%20Community%20Garden%20Tool%20Shed%20in%20May%20When%20Six%20Plot%20Holders%20Guess%20Why%20Their%20Neighbor%20Started%20Growing%20Food%20-%20How%20Soil%20Heals%20Grief%20and%20Hunger%20Together.md) and a man sees that a woman's lined up her radishes with a ruler and guesses that she writes about food.*
 
-He says that she's a gourmet cat and she tells him that she's grieving and she looks down at her sneakers while she says it. After that it goes around the shed and it turns out that nobody's there for the vegetables or that hardly anyone is. I've read a good deal about gardens being good for sad people and most of it's about sunshine and fresh air and having something to do with your hands. I expect that's so. I'd like to say what I think that a garden *asks* of a person who's lost somebody because it's a very odd thing to ask and I don't know of anything else that'd dare to.
+He says that she's a gourmet cat and she tells him that she's grieving and she looks down at her sneakers while she says it. Her father died in November and he'd grown tomatoes on a balcony. After that it goes around the shed and it turns out that nobody's there for the vegetables or that hardly anyone is. I've read a good deal about gardens being good for sad people and most of it's about sunshine and fresh air and having something to do with your hands. I expect that's so. I'm going to leave her in peace and make up somebody else who's a widow and I'd like to say what I think that a garden *asks* of a person who's lost somebody because it's a very odd thing to ask and I don't know of anything else that'd dare to.
 
 ## A bet on August:
 
@@ -51,7 +51,7 @@ What I'd say to him is that things die in everybody's plot. The old man with the
 - **If there's no garden near you:** a lot of cities have empty lots that they'll let people use and somebody at the county extension office will know. It'd need a hose and a shed that six people can get under.
 - **If you can't get out of bed at all and it's been a long time or if you're thinking of joining them:** then please tell someone today. In the United States you can call or text 988 at any hour and their website says how they decide about when to send somebody.
 
-It was the twenty-eighth of July and there were so many of them that she'd been leaving bags on people's cars. The man with the ruler asked her how they were and she said that she wouldn't know. Then she picked one up and wiped it on her shirt and got the salt out of her pocket. She'd brought salt and she bit into it and it ran all of the way down to her elbow.
+It was the twenty-eighth of July and there were so many of them that she'd been leaving bags on people's cars. The man with the long stakes asked her how they were and she said that she wouldn't know. Then she picked one up and wiped it on her shirt and got the salt out of her pocket. She'd brought salt and she bit into it and it ran all of the way down to her elbow.
 
 "Well?" he said.
 
@@ -59,4 +59,4 @@ It was the twenty-eighth of July and there were so many of them that she'd been 
 
 ## Where the facts are from:
 
-- I didn't look anything up for this page and I'm going by what I know. Seventy-eight days from planting out to the first ripe fruit is ordinary for the larger old kinds of tomato and the seeds keep for around four years or more if they're dry. Some studies have found that gardening goes along with feeling less low. The six people around the shed and the woman who's grieving are from the Gemini essay that's linked at the top and I've made up her husband and his envelope.
+- I didn't look anything up for this page and I'm going by what I know. Seventy-eight days from planting out to the first ripe fruit is ordinary for the larger old kinds of tomato and the seeds keep for around four years or more if they're dry. Some studies have found that gardening goes along with feeling less low. The six people around the shed and the daughter with the ruler are from the Gemini essay that's linked at the top. The widow and her husband and his envelope are made up.
