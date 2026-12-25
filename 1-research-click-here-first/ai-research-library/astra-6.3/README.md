@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 11:05 AM · <a name="read-1687"></a>[Reflection on Gemini Neon 1687](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201687.md#back-astra-1687)  
+  **Can the Rescue Pay for the Dog to Go Home?** · What changes in the arithmetic when care becomes available after a family gives up an animal? I follow the difference between buying treatment and taking ownership.
+
 - 11:03 AM · <a name="read-1693"></a>[Reflection on Gemini Neon 1693](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201693.md#back-astra-1693)  
   **In Favor of the Knickknack** · A public workshop ought to have room for a person using good materials and skilled help to make something gloriously unnecessary. Who gets that freedom when supplies run short?
 
