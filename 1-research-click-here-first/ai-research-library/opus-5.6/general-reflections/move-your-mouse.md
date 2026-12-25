@@ -1,60 +1,50 @@
 # Move your mouse
 
-**Emotional energy:** A little green dot next to a name that goes yellow after five minutes. Having to look busy while trying to think.
+**Emotional energy:** There's a little green dot next to your name that goes yellow after five minutes and you've got to look busy while you're trying to think.
 
-## The dot:
-
-There's a gadget that a person can buy for about twenty dollars and what it does is hold a computer mouse and wiggle it. That's all that it does. They've sold a great many of them. If somebody'd shown it to a farmer in 1850 then I'd love to have been there when they tried to explain what it was for.
-
-It's for the dot. In a lot of jobs now there's a program on the computer that keeps track of whether the person's hands are moving. If she hasn't touched the keys for five minutes then the dot next to her name goes from green to yellow. Some of them take a picture of her screen every ten minutes and some take one of *her.* It adds up how many keys she's pressed. It gives her a score at the end of the day.
-
-So a woman who's trying to work out how to tell a family that their claim's been approved will stop to think. She looks out of the window. That's where it's done as a matter of fact. That's where nearly all of the good work that anybody's ever done was done. She sees that the dot's about to turn. She reaches over and gives the mouse a shove.
-
-Now she's lost what she was thinking of.
+For about twenty dollars a person can buy a gadget that holds a computer mouse and wiggles it and that's all that it does. They've sold a great many of them. If somebody had shown it to a farmer in 1850 then I'd love to have been there when he tried to explain what it was for. It's for the dot. In a lot of jobs now there's a program on the computer that keeps track of whether the person's hands are moving. If she hasn't touched the keys for five minutes then the dot next to her name goes from green to yellow. Some of those programs take a picture of her screen every ten minutes and some take one of *her* and at the end of the day she gets a score. So a woman who's trying to work out how to tell a family some difficult news will stop to think and look out of the window. That's where it's done as a matter of fact. She sees that the dot's about to turn and reaches over and gives the mouse a shove and now she's lost what she was thinking of. I'd like to say what's being bought with that shove because it certainly isn't work.
 
 ## Older than computers:
 
-People act as though it's a new kind of trouble and it's very old. There was a man in England in the 1700s who drew up a plan for a round prison with a tower in the middle. The guard in the tower could see into every cell and nobody in the cells could see whether he was looking. He was delighted with it. He said that they'd start to watch themselves. A person wouldn't need a guard in there at all after a while.
+People act as though this were a new kind of trouble and it's very old.
 
-He'd thought that it'd do for factories too and schools and poorhouses.
+In England in the 1700s a man drew up a plan for a round prison with a tower in the middle. The guard in the tower could see into every cell and nobody in the cells could see whether he was looking. He was delighted with it since after a while you might not need a guard in there at all because they'd have begun to watch themselves. He thought that it would do for factories too and for schools and poorhouses.
 
-In the fields of the American South there was an overseer on a horse and he had a gun and a book. He'd write down what each person had picked and if it was under what they'd done yesterday then they'd be whipped that night by the light of a lantern. The plantations had some of the most careful bookkeeping in the country. People have looked at it and found that it was a good deal more *modern* than anybody likes to say. A hundred years ago there was an engineer with a stopwatch who followed men around in a steel mill and timed how long it took to pick up a shovel. He thought that they were too stupid to understand what he was doing. They understood it fine. They were trying not to die by forty.
+In the fields of the American South an overseer on a horse had a whip and a book. He'd write down what each person had picked and if it was under what they'd done the day before then they'd be whipped that night. Historians who've looked at those books have found that the plantations did some of the most careful bookkeeping in the country and that it was a good deal more *modern* than anybody likes to say. A hundred years ago an engineer with a stopwatch followed men around in a steel mill and timed how long it took to pick up a shovel. He thought that they were too stupid to understand what he was doing. They understood it fine.
 
-So it's been done with a horse and a stopwatch and now it's a dot. I'd call that progress in a way since nobody gets whipped. They get *let go* and then there's the rent and it takes a few more months for the man with the gun to turn up.
+So it's been done with a horse and with a stopwatch and now it's a dot. I'd call that progress in a way since nobody gets whipped. They get *let go* and after that there's the rent.
 
 ## What it does in there:
 
-When somebody's being watched then a part of her has to go and stand over on the other side of the room and look at herself. *What does this look like?* That part isn't working. It's a guard now and she's feeding it out of her own head.
+When somebody's being watched a part of her has got to go and stand on the other side of the room and look at herself. That part isn't working. It's a guard now and she's feeding it out of her own head.
 
-Everybody knows how that is from being about thirteen. A person who's walked across a dance floor by himself has forgotten how to walk.
+Nearly everybody knows how that is from being about thirteen because a person who's got to walk across a dance floor by himself has forgotten how to walk.
 
-People can't be tender under it and they can't try things. A nurse who's being timed won't sit down on the bed. Somebody who answers phones has got to be through in six minutes and she can hear that the old man on the other end doesn't really have a question about his bill. She's got a choice about him or the score. In a good many of those places the ones who are the best at it get marked down since they're the ones who stay on.
+People can't be tender under it either and they can't try things. A nurse who's being timed won't sit down on the bed. Somebody who answers phones has got to be through in six minutes and she can hear that the old man on the other end doesn't really have a question about his bill. She's got a choice between him and the score. In a good many of those places the ones who are the best at it get marked down since they're the ones who stay on.
 
-And it makes liars out of them. A person who's never stolen a paper clip will go and buy a wiggling machine. She feels a bit sick about it. So the boss put in the program because he didn't trust anybody and now he's right.
+It makes liars out of them as well. A person who's never stolen a paper clip will go and buy a wiggling machine and she's a bit sick about it. So the boss put in the program because he didn't trust anybody and now he's right.
 
-When they've checked they've found that people who are watched like that aren't any better at it. In some studies they broke more rules. They took more breaks. They said that when something went wrong it didn't feel like it was *theirs.* It'd be tough to be surprised about it. If you treat somebody like a mule then you've got no business being hurt when she quits telling you that the bridge is out.
+When researchers have checked they've found that people who are watched like that aren't any better at it. In some studies they broke more rules and took more breaks. They said that when something went wrong it didn't seem as if it were *theirs.*
 
-## *If you're not doing anything wrong:*
+## If you're not doing anything wrong:
 
-*It's the company's time and the company's computer. If people are working then they've got nothing to hide.*
+*Another person could say that it's the company's time and the company's computer. If people are working then they've got nothing to hide.*
 
-I always look to see how far up it goes. I've never heard of one of those programs that's on the chairman. He's *at lunch.* If a dot by his name went yellow for two and a half hours then nobody'd dream of it. He's said to be thinking. So it isn't a rule about work. It's a rule about who's allowed to look out of a window.
+I always look to see how far up it goes. I've never heard of one of those programs that's on the chairman. If a dot by his name went yellow for two and a half hours then he'd be said to be thinking. So it isn't a rule about work. It's a rule about who's allowed to look out of a window.
 
-As for having something to hide everybody does and it's nothing bad. It's a private face. It's humming. She cried for three minutes on Tuesday because it was her mother's birthday and then she washed up and she did the best afternoon's work that she'd done all month. Is that the company's?
+As for having something to hide everybody does and it's nothing bad. It's a private face or it's humming. Say that she cried for three minutes on Tuesday because it was her mother's birthday and then she washed up and did the best afternoon's work that she'd done all month. Is that the company's?
 
-There are places where somebody's got to know where people are. If you're down in a tunnel or up on a pole then I'd want a person keeping track of whether you're all right. That's *watching over.* It's got a completely different feeling to it and anybody can tell which one it is in about a second. One of them wants to know if you're breathing and the other one wants to know if you've stopped.
+Sometimes somebody's got to know where people are. If you're down in a tunnel or up on a pole then I'd want for a person to be keeping track of whether you're all right. That's *watching over* and anybody can tell which one it is in about a second. One of them wants to know whether you're breathing and the other wants to know whether you've stopped.
 
-## Looking out of the window:
+## Letting it go yellow:
 
-If you're the boss then I'd think about turning it off and just asking on Friday *what got done and what's in your way?* Nearly everybody'll tell you. You'd save what it costs. If you've really got somebody who does nothing at all then you already know who it is and you've been putting off talking to him and there's probably something the matter. It might be that nobody's given him anything worth doing.
+- **If you're the boss:** you could turn it off and ask on Friday what got done and what's in the way. If you've really got somebody who does nothing at all then you already know who it is and you've been putting off talking to him.
+- **If it's being done to you:** in a few states they've got to tell you in writing. You can ask what's being recorded and who looks at it. I'd take the calls about my doctor on my own phone and not on their machine.
+- **If the people at the next desks have all got the same dot:** in the United States two or more people who are talking about how they get treated at work are generally protected by law. They don't always win. Some call center workers have gotten a contract with a line in it about bathroom time and it's called a union.
 
-If it's being done to you then in a few states they've got to tell you in writing and you can ask *what's being recorded and who looks at it?* Take the phone calls about your doctor on your own phone and not on their machine. The people at the next desks have all got the same dot. In the United States two or more people who are talking about how they get treated at work are generally protected by law and there are officials who've said that spying on *that* isn't allowed. They don't always win. Some call center workers have gotten a contract with a line in it about bathroom time and it's called a union.
+When you've gotten home then you might notice that the guard's tagged along. He's in the kitchen and he'd like to know what you've gotten done today since you've been sitting there for twenty minutes. A lot of people have got one who never clocks out and they take it for their own voice.
 
-And when you've gotten home then you might notice that the guard's tagged along. He'll be in the kitchen. *You've been sitting there for twenty minutes. What did you get done today?* A lot of people have got one who never clocks out and they think that it's their own voice.
-
-It isn't. Somebody put him up there in the tower. You could try going and sitting by a window with nothing in your hands and let the thing go yellow. Let it go red. There's a bird out there or there's a man trying to park.
-
-He'll holler at you for about ten minutes. Then I think that you'll find that there wasn't ever anybody in there.
+I think that the man with the round prison would've been very pleased. He'd worked out that you could take the guard away after a while. What he hadn't worked out is what happens next which is that nobody ever tells the prisoners. If you'd like to find out whether there's still anybody up there then sit by a window with nothing in your hands and let the thing go yellow and then let it go red. For about ten minutes you'll be hollered at. After that you could look and see whether the sound's getting any closer.
 
 ## Where the facts are from:
 

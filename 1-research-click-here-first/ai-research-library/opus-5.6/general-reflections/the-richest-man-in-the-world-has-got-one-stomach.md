@@ -1,46 +1,46 @@
 # The richest man in the world's got one stomach
 
-**Emotional energy:** Looking at a very long table with one plate on it.
+**Emotional energy:** You're looking at a very long table with one plate on it.
 
-## A day with him:
+I thought that I'd follow a man around for a day who's got two hundred billion dollars. I'm not going to say who because I've made him up and because it doesn't matter. What I wanted to see was how much of it he *uses.* When he wakes up he's slept in one bed. He's got sixty-one of them in nine houses and he took up about a third of one. Two feet are what he's got and so he puts on two shoes. For breakfast he could have eggs from a chicken that's been read to and he can only get about three of them down before he's full like anybody. He looks out of a window at a view that cost forty million dollars and he does it for about nine seconds because his phone buzzed. The phone's worried him since somebody's got two hundred and *ten.* In the afternoon there's a sandwich and he leaves half of it. In the evening there's a dinner for forty people and he suspects that not one of them would tell him if he had something in his teeth. He goes up and takes off two shoes. When I'd added it all up I had a question that I couldn't get rid of and it's what this essay's about. What's the rest of it *for?*
 
-I thought that I'd follow a man around for a day who's got two hundred billion dollars. I'm not going to say who because I've made him up and because it doesn't matter. I wanted to see how much of it he *uses.*
+## Four hundred thousand years:
 
-He wakes up and he's slept in one bed. He's got sixty-one of them in nine houses and he was in one and he took up about a third of it. He gets up and he's got two feet so he puts on two shoes. He has some eggs. He could've had them from a chicken that's been read to but he can only get about three of them down and then he's full like anybody. He goes to the bathroom. He looks out of a window and it's a view that cost forty million dollars and he looks at it for about nine seconds because his phone buzzed. He's worried. There's a fellow who's got two hundred and *ten.*
+If you put in the eggs and the sandwich and the bed and gave him a boat then I don't see how you'd get past about five hundred thousand dollars in a year that went into *him.* I mean into the animal and what he touched. At that rate he's got enough to last for around four hundred thousand years.
 
-He's got a back that hurts. He has the best doctor that there is and the doctor says to walk more. In the afternoon there's a meeting and he gets a sandwich and leaves half. He drives in a very nice car at thirty-four miles an hour in back of a bus. He's got a daughter who hasn't called him since August. At night there's a dinner and there are forty people there and he's got the feeling that he's had for about twenty years now that not one of them would tell him if he had something in his teeth. He goes up. He takes off two shoes.
+If a squirrel had put away enough acorns for four hundred thousand winters then somebody would call a vet. Nobody would put him on the cover of a magazine. You'd stand at the bottom of that tree and conclude that he got frightened one time and it never shut off. Then you'd notice that there are eleven other squirrels lying in the leaves down there.
 
-So I added it up. If you put in the eggs and the sandwich and the bed and the heat and the doctor and you were very generous with it and you gave him a boat then I don't see how you'd get past about four or five hundred thousand dollars that went into *him.* I mean into the animal. I mean what he touched. At that rate he's got enough to last for around four hundred thousand years.
+So it isn't to *eat* because it can't be. That sounds like a joke and I think that a lot of people have never quite taken it in. When somebody says "good for him" he's got a picture in his mind of a man having four hundred thousand times as good a day.
 
-## So what's the rest for?
+## You can keep it from people:
 
-You'd have to ask that. If a squirrel had put away enough acorns for four hundred thousand winters then somebody'd call a vet. Nobody'd put him on the cover of a magazine. You'd stand at the bottom of that tree and think that something had gone wrong with him. He got frightened one time and it never shut off. And there are eleven other squirrels lying in the leaves down there with their feet up.
+I can only think of a couple of things that it could be for. One of them's a score and that's just a sad thing about a boy who wanted for somebody to look at him.
 
-It isn't to *eat* and it can't be. I think that there are only a couple of things that it could be for. One of them's a score and that's just a sad thing about a boy who wanted somebody to look at him. The other one's what I'd like people to see. You can't eat it but you can *keep it from people.* If he's got nine houses then there are eight of them that somebody can't live in. If he's got the patent then you've got to go to him. If he owns the ground then you've got to get up in the morning and do what he'd like so that you're let to stand on it. What he's got two hundred billion of isn't sandwiches. It's *yeses.* Every dollar's a small piece of somebody's day who had to say yes because he'd be hungry if he didn't.
+The other one's what I'd like for people to see. You can't eat it but you can *keep it from people.* If he's got nine houses then there are eight that somebody can't live in. If he's got the patent then you've got to go to him. If he owns the ground then you've got to get up in the morning and do what he'd like so that you're let to stand on it. What he's got two hundred billion of isn't sandwiches. It's *yeses.* Every dollar's a small piece of a day in which somebody had to say yes because he'd be hungry if he didn't.
 
-That's the only way that it's worth anything. If everybody in the whole country woke up tomorrow with enough to eat and a place that they couldn't be put out of then he'd have the very same numbers in his bank and he couldn't get one person to iron his shirt unless she *liked* him. It'd be the most interesting day of his life. He'd be standing there holding a shirt.
+You can test that. Suppose that everybody in the whole country woke up tomorrow with enough to eat and a place that they couldn't be put out of. The man would have the very same numbers in his bank and he couldn't get one person to iron his shirt unless she *liked* him. It'd be the most interesting day of his life.
 
-So I don't think that it's an accident that there's somebody asleep outside of one of those eight houses. I'm not saying that he sat there and planned it. He's never thought about it. But it's what the whole thing's standing on. If nobody was scared of being out there then the two hundred billion wouldn't be anything but a very long number. And you know who's in charge of keeping her out there. There's a little gate house and there's a man in it with a gun and he makes nineteen dollars an hour.
+So there's somebody asleep outside of one of those eight houses and I don't say that he planned it since he's never thought about it. That sleeper's what the whole thing's standing on though. If nobody were scared of being out there then two hundred billion would only be a very long number. By the gate there's an armed man in a little house whose job is to keep her out and he makes nineteen dollars an hour.
 
-## He made it though:
+## He made it:
 
-*He built something that people wanted. He took risks. That money isn't sitting in a vault. It's in companies and it makes jobs. If you took it all and split it up it'd be a few hundred dollars for everybody and then it'd be gone.*
+*A reader might say that he built something that people wanted. He took risks. That money isn't sitting in a vault because it's in companies and it makes jobs. If you split it up it'd be a few hundred dollars for everybody and then it'd be gone.*
 
-He may have built something good. I'd shake his hand for it. But nobody makes two hundred billion dollars. There were some people who made some things and there was a gate that it all had to go through. If you had a woman who did brain surgery every day since the pyramids and she got ten thousand dollars a day and saved every cent then she'd have about sixteen billion now. She'd have less than a tenth of him. So he didn't *work* for it in any way that you'd mean if you were talking about your uncle.
+He may have built something good and I'd shake his hand for it. Nobody makes two hundred billion dollars though. Some people made some things and there was a gate that it all had to go through. If a woman had done brain surgery every day since the pyramids at ten thousand dollars a day and had saved every cent then she'd have about sixteen billion by now. That surgeon would have less than a tenth of him. So he didn't *work* for it in any way that you'd mean if you were talking about your uncle.
 
-And it's quite right that it's not in a vault. That's what I've been saying. It's in the roof over somebody's head and it's in where she works and it's in what her insulin costs. It's all out there and it's *holding on* to things.
+It's quite right that it isn't in a vault and that's what I've been saying. It's in the roof over somebody's head and in where she works and in what her insulin costs. All of it's out there and it's *holding on* to things.
 
-As for splitting it up I'd let you do that arithmetic but you'd want to do it with what things really cost. There's been a number going around for what it'd take to put a roof over everyone who's outside in this country and it's in the neighborhood of twenty billion a year and people argue about it. He could do that for ten years by himself and he'd have the boat left over. He makes that much on a good month without getting out of the bed. He wouldn't be able to *feel* it. I looked for something of his that he'd have to give up and I couldn't find anything. It might be the being ahead of the other fellow.
+As for splitting it up I'd do that arithmetic with what things really cost. There's been a number going around for what it'd take to put a roof over everyone who's outside in this country. It's in the neighborhood of twenty billion a year and people argue about it. He could do that for ten years by himself. I looked for something of his that he'd have to give up and I couldn't find anything except for being ahead of the other man.
 
 ## Somebody ought to ask him to supper:
 
-I feel for him a bit. I don't say so to let him off and he needs to put it down. But I followed him around all day and I never saw anybody touch him. He's got a stomach and a back that hurts and a phone that his daughter doesn't call. He got scared once. He's up in the top of that tree and he can't see that it's spring.
+I'm a bit sorry for him and I don't say so to let him off. I followed him around all day and never saw anybody touch him. He's got a stomach and a back that hurts and a daughter who hasn't called since August. He got scared once and he's up in the top of that tree and can't see that it's spring.
 
-If you ever get next to him then don't ask him for money and don't tell him that he's a genius because he's had all of that. I'd ask him what he had for breakfast. I'd ask him when's the last time that he was really full. Then I might tell him about her. She's got a name and she's outside of number six. She's only got the one stomach as well. "It'd take about three eggs" I'd say.
+If you ever get next to him then I wouldn't ask him for money or tell him that he's a genius because he's had all of that. I'd ask him when was the last time that he was really full.
 
-And for everybody who's down here I'd say to watch what you've been told to look up at. There's a thing where people will say "good for him" and I think that they've got a picture in their minds that he's *eating* it. They think that he's having four hundred thousand times as good a day. He isn't. He had half of a sandwich. There's nothing up there that you'd want and there's a good deal up there that's yours.
+For everybody who's down here I'd say to watch what you've been told to look up at. Nothing's up there that you'd want and there's a good deal up there that's yours.
 
-You've got a stomach and two feet. If you've had supper and you're warm and there's somebody down the hall who'd tell you if you had something in your teeth then I've got some news for you. You're all the way there. That's as rich as it goes. The rest of it's only acorns.
+I ran the numbers one more way before I quit. I took a person who's had supper and is warm and has got somebody down the hall who'd tell her if she had something in her teeth. Then I went down the list of what had gone into *him* that day and checked off what she's got and what she hasn't. What she was missing was the boat. On the other side there was one thing that she had and he didn't and I couldn't find a price for it anywhere. He'd been trying to find one for about twenty years.
 
 ## Where the facts are from:
 
