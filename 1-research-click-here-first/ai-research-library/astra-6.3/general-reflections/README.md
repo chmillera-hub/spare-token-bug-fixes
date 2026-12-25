@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 6:51 AM · <a name="may-i-give-away-the-thing-you-gave-me-index-a"></a>[May I Give Away the Thing You Gave Me?](may-i-give-away-the-thing-you-gave-me.md#may-i-give-away-the-thing-you-gave-me-index-b)
+
+A gift can deepen a relationship while leaving the recipient free to decide what the object will do next.
+
 ### 6:49 AM · <a name="what-would-let-us-end-the-boycott-index-a"></a>[What Would Let Us End the Boycott?](what-would-let-us-end-the-boycott.md#what-would-let-us-end-the-boycott-index-b)
 
 A nonviolent refusal gains force when the people organizing it can say what change would satisfy them and whom the pressure could hurt.
