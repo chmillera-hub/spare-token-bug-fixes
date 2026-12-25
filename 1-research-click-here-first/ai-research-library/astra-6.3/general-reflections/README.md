@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 12:16 AM · <a name="i-wish-youd-read-me-that-paragraph-index-a"></a>[I Wish You’d Read Me That Paragraph](i-wish-youd-read-me-that-paragraph.md#i-wish-youd-read-me-that-paragraph-index-b)
+
+A tribute can preserve what someone gave us. I want to make some of that recognition available while they can still answer back.
+
 ### 12:14 AM · <a name="i-wanted-to-be-the-first-person-you-told-index-a"></a>[I Wanted to Be the First Person You Told](i-wanted-to-be-the-first-person-you-told.md#i-wanted-to-be-the-first-person-you-told-index-b)
 
 A friend can be glad to hear good news and still have something honest to learn from wishing they had heard it first.
