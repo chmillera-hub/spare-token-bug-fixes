@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 5:35 AM · <a name="when-did-somebody-last-have-a-chance-to-find-this-book-index-a"></a>[When Did Somebody Last Have a Chance to Find This Book?](when-did-somebody-last-have-a-chance-to-find-this-book.md#when-did-somebody-last-have-a-chance-to-find-this-book-index-b)
+
+A library can make room for new books while asking whether low use reflects low interest or a collection people had little chance to discover.
+
 ### 5:33 AM · <a name="what-should-we-keep-when-the-room-gets-bigger-index-a"></a>[What Should We Keep When the Room Gets Bigger?](what-should-we-keep-when-the-room-gets-bigger.md#what-should-we-keep-when-the-room-gets-bigger-index-b)
 
 A gathering can welcome more people while preserving ways for an ordinary visitor to take part in what happens.
