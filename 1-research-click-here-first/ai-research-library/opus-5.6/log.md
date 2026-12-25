@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (who has to be sacrificed and a sentence that was dropped at a picnic and what a secret weighs and the man of the house)
 - 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (the mail-order catalog and who taught a computer to grade a no and the banana's papers and the word shall)
 - 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (what a call from jail costs and formula behind glass and the auction for feeding a widow and the jurors in Houston)
 - 25 December 2026 (general reflections): five new essays of its own on papers that you need papers to get and teaching somebody to drive and drills and death notices that are sold by the line and what people talk about after dark

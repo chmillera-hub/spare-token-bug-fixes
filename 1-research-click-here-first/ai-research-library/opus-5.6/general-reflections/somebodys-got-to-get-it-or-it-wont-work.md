@@ -1,98 +1,60 @@
 # Somebody's got to get it or it won't work
 
-**Emotional energy:** Everybody in the meeting is being very sad. They've got nice voices. Somebody says *unfortunately* and somebody else nods and you look around the table and you notice that it isn't going to be any of them.
+**Emotional energy:** Everybody in the meeting is being very sad about it and they've all got nice voices. You look around the table while somebody says *unfortunately* and you notice that it isn't going to be any of them.
 
-There was a meeting about Jesus before there was ever a hammer. It's in there. The men who ran the temple were scared. He was getting a crowd and if the Romans got jumpy then they'd send in the army and everybody'd lose the whole works.
+In the story of Jesus there's a meeting about him some time before there's a hammer. He'd been drawing a crowd and the men who ran the temple were afraid that the Romans would send in soldiers and that everybody would lose everything. The one at the head of the table said that they weren't thinking it through. Wouldn't it be better for one man to die than for the whole lot of them to go down? It's sound arithmetic and you could do it on a napkin. I'd like to follow that napkin around for a while because it's still in use. My claim is that when you hear that somebody's got to be given up for everybody else's sake then you should ask for proof and you should look at who's holding the pencil.
 
-And the one at the head of the table said that they weren't thinking it through. Wouldn't it be better for *one* man to die than for everybody to go down?
+It was a handful of men in positions that the Romans let them keep and it wasn't a *people.* That mix-up has gotten a great many families killed over two thousand years and it was Rome that had the nails.
 
-It's good arithmetic. It's one and it's everybody. You could do it on a napkin.
+## Two and a half million:
 
-I'd just like to point out who said it. When people tell me nowadays that he *had* to die or it wouldn't have worked they say it like it's the most loving thing that they know. I believe that they mean it. But the first person in that book who ever said it out loud was the fellow who wanted him dead.
+In June of 2022 eggs and gas and nearly everything else had gotten expensive. A man who used to run the Treasury stood up in front of an audience in London and told them what the country needed. It needed five years with more than five people in a hundred out of work or else a single year with ten in a hundred.
 
-It was a handful of men with good jobs that the Romans let them keep. It wasn't a *people.* Folks have gotten murdered over that mix-up for two thousand years. And it was Rome that had the nails.
+At the time it was about three and a half in a hundred. To get to even the gentler of his figures you'd have to take something like two and a half million people who had a job that morning and see to it that they didn't. A couple of months later the man at the head of the central bank said in a speech in Wyoming that what they were doing would bring *some pain to households* and he called that an unfortunate cost.
 
-## The napkin's still around:
+I don't think that either of them was being cruel. I just notice the words. *Pain* and *cost* and *households* are lids and nobody in either room lifted one to look.
 
-In June of 2022 everything cost too much. You remember it. It was eggs and it was gas.
+So I'd like to lift one. Suppose that she does the books at a place that makes cabinets. The bank wants more for its loan now and so the owner lets her go on a Friday and he cries about it. She's got savings for seven weeks. In the third month there's a paper on the door and in the fourth there are deputies carrying guns in the hall. She sleeps in a parking lot with her son when it's nineteen degrees and she keeps a hand on his back all night so that she can feel him breathing.
 
-There was a man who used to run the Treasury and he got up in front of some people in London and told them what it'd take. He said that the country needed five years with more than five out of a hundred people out of work. Or it could be ten out of a hundred for one year if you wanted to get it over with.
+If someone told her that it was for everybody's sake then she might like to know when she'd been asked.
 
-He said *we need.*
+## Then it turned out that they weren't needed:
 
-Just then it was about three and a half out of a hundred. So to get to where he wanted you'd have to take somewhere around two and a half million people who had a job that morning and see to it that they didn't. For five years. And that's his *slow* one.
+What stays with me is what happened after that. A year went by and prices had been going up by nine percent and now they were going up by three. The number of people out of work was just about what it had been before.
 
-He wasn't being mean about it. He was doing the napkin.
+I don't want to make it prettier than it was. Food still cost more and plenty of people were hurt and those who study it don't agree on why it went that way. But he'd said that the country *needed* them. He'd been certain and he'd had charts. The thing for which there had to be a sacrifice had mostly happened without one.
 
-A couple of months later the man who ran the central bank gave a talk in the mountains in Wyoming. He said that what they were doing was going to bring *some pain to households.* He called it the unfortunate cost.
+I think of that whenever somebody tells me that there's no other way. It's usually what gets said when the other way hasn't been tried by anyone who'd have to pay for it.
 
-You notice that nobody in there says *people are going to sleep in the car.* It's pain. It's a cost. It's *households.* It's like listening to somebody describe a hammer by telling you about the wood.
+## Two people got their coats:
 
-## So let's go and look at one:
+If you'd like to find out whether something's got to happen then you can take your hand off of it and watch.
 
-Say that she's one of the two and a half million. She does the books at a place that makes cabinets. The bank wants more for the loan now so he lets her go on a Friday and he cries about it.
+In February of 2006 a man was going to be put to death in California at one minute after midnight. A judge had ruled that there had to be doctors present to make sure that he was unconscious. Two of them drove out to the prison. When they learned that they'd be expected to step in if he woke up they said that this wasn't something that a doctor could do and they went home.
 
-She's got a little saved. She's got seven weeks. She quits buying the good cheese and then she quits buying the cheese. She sells the couch. She's up at three in the morning doing arithmetic too and hers doesn't work out. In the third month there's paper on the door and in the fourth there's a deputy with a belt on. She sleeps in a parking lot with her boy and it's nineteen degrees and she's got her hand on his back so that she can feel him breathing.
+He'd killed a girl of seventeen. Her mother was waiting that night for it to be over and I wouldn't say one word to her about how she ought to feel because she'd lost her whole world. I only want to point at how it stopped. There was a governor and a warden and a room with straps in it and two people didn't pick up their end. The next night nobody with a license could be found who'd do it. California hasn't put anybody to death since then and it's been twenty years. Judges and a later governor had a lot to do with that too.
 
-That's what the word *pain* was a lid on.
+Everybody in the building had been told that it was going to happen. It was only ever going to happen if somebody did it.
 
-And somebody'd say *it was for everybody.* And I'd say *did anybody ask her?*
+Somebody tried the same thing on that Friday long ago as well. While the governor was sitting in judgment he was handed a note from his wife who'd had a dream about the man and couldn't shake it and wanted him left alone. She's the only one in the story who asks for him to *live* before it's too late. There are whole churches that keep a day in her honor. He read it and then he went and washed his hands.
 
-## Then it didn't even need it:
+## You've never had to run anything:
 
-Here's what gets me. A year went by. Prices had been going up better than nine percent a year and it was down to three. And how many people were out of work? It was the same as it was before. It was about three and a half out of a hundred.
+*Somebody in charge might say that there really are days with ten people and food for nine. Prices were eating poor families alive and if he'd done nothing then they'd have been hurt as well. Somebody's got to decide.*
 
-The thing that they said that they had to have a sacrifice for went and mostly happened *without the sacrifice.*
+There are days like that. Somewhere tonight there's a doctor with two patients and one machine and I'd never raise my voice to her.
 
-I don't say that it was free. Food still cost more and plenty of people got hurt. It isn't as if somebody waved a wand. But the man had said that he *needed* them. He was sure. He had charts.
+I'd look at how she does it though. She's looking at both of them and she knows their names. She'd give a year's pay for another machine and if you told her that there was one down the hall then she'd *run.* That's how I'd tell the two kinds apart. Ask whoever's deciding what they'd do if nobody had to be given up. If his face lights up then he was stuck. If he's annoyed with you then he wasn't stuck because he'd already chosen.
 
-So I think about that whenever somebody tells me that there's no other way. They always say that. It's what you say when the other way hasn't been tried by anybody who'd have to pay for it.
+In that year for example there was a good deal of money in the country that hadn't been asked for anything. Nobody got up in London and said that what was needed was five years of slightly smaller yachts.
 
-## The two who went home:
+## Asking for the name:
 
-You can find out if a thing *has* to happen. Take your hand off of it and see.
+The next time that you're in a room where somebody says that someone's going to have to take the hit you could ask *who.* You can be as pleasant as you like about it. "What's her name?" is a fair question and it tends to be followed by quiet. If they can't tell you then they haven't looked and if they can then you might ask whether she knows. When you need that job in order to eat then it can be asked afterward and of only one person.
 
-In February of 2006 they were going to put a man to death in California. A judge had said that they had to have doctors in there to make sure that he was asleep for it. So they got two. They drove out to the prison at night. And then somebody told them that if he woke up then they'd have to do something about it. They'd have to help.
+If it turns out that the somebody's you then file for unemployment today since in most places it counts from the day when you filed. Call 211 and tell them that you've lost your job and that you'd like to get ahead of the rent before there's any paper on the door. You didn't do anything wrong because all that happened is that you were on a napkin.
 
-They said *no.* They said that it wasn't right for a doctor. And they went home.
-
-He was a man who'd killed a girl. She was seventeen and her mother was waiting that night for it to be over and I won't say one word to her about how she ought to have felt. She'd lost her whole world.
-
-But it had been all set for one minute after midnight. There was a warden and a governor and a table with straps. And two people didn't pick up their end and it *stopped.* They tried again the next night and they couldn't find anybody with a license who'd do it. And California hasn't put anybody to death since. That's twenty years.
-
-They didn't tackle a guard. They got their coats.
-
-Everybody in that building had been told that it was going to happen. It was only ever going to happen if somebody did it.
-
-## His wife sent him a note:
-
-There was somebody who tried it that Friday too. The governor was up there in his chair and he was about to do it and somebody handed him a note. It was from his wife. She'd had a dream and she couldn't shake it and she said to leave that man alone.
-
-She's the only one in the whole story who tried to talk him out of it before the hammer. She asked for him to *live.* She must not have heard that it was rude.
-
-And they made her a saint. There are whole churches that keep a day for her.
-
-He read it and he went and washed his hands.
-
-## *You can't save everybody:*
-
-That's what he'd tell you. He isn't a bad man and he's tired. *You've never had to run anything. Sometimes there's ten people and there's food for nine. Prices were eating poor folks alive. If I do nothing then they get hurt too. Somebody has got to decide.*
-
-I'll give him the first part. There *are* days like that. There's a doctor somewhere with two people and one machine and I'd never holler at her.
-
-But she looks at the two of them. She knows their names. She'd give her right arm for another machine and she won't sleep for a week. And if you told her that there was one down the hall then she'd *run.*
-
-That's how you tell. If you say *what if nobody had to?* and his face lights up then he was stuck. If you say it and he gets mad at you then he wasn't stuck. He'd picked. And I notice that the one on the napkin's never the one who's got the pencil.
-
-## When they say *somebody:*
-
-The next time that you're in the room and they say *somebody's going to have to take the hit* then put your hand up. You can be as nice as pie. Say *who? What's her name?* Then wait. It gets very quiet. If they can't tell you then they haven't looked and if they can tell you then ask if she knows.
-
-You might get in trouble for it. If you need that job to eat then you could ask it afterward and ask only one person.
-
-If you're the somebody then go and file for unemployment today. Don't wait until you feel up to it because in most places it goes by the day that you *filed.* Call 211 and say *I lost my job and I want to get ahead of the rent* before there's any paper on the door. You didn't do anything wrong. You were on a napkin.
-
-And if they ever hand you the hammer and say that it's got to be done and it's for everybody then you could just go and get your coat.
+It may also be that one day somebody holds out the hammer to you and explains that it's for everyone's good and that there's nobody else to do it. That last part's worth hearing twice. If there's nobody else to do it then you're holding a great deal more than a hammer. It's cold out and it's a long drive and I'd get my coat.
 
 ## Where the facts are from:
 
