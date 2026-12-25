@@ -402,6 +402,14 @@ This page lists what each batch of deep dives taught about emotions and food and
 - You can only see the lamp and half of a chair: how much gets decided from a slice
 - Is anybody there this is me: calling out when you haven't got a name to call
 
+## The four hundred and fifty-fourth batch on five more Gemini essays:
+
+- **Her Mondays are a kind of a fence around him:** why everyone ought to be let in.
+- **If there was a sign that said soup then he'd have asked for soup:** three in the morning.
+- **You can't do voices through your fingers:** what goes with a tooth.
+- **The furniture sees to it that not one of them finds out:** forty people and one pink letter.
+- **Nobody thought that somebody's doing something to her:** a column of wrong guesses.
+
 ## The four hundred and fifty-third batch on five more Gemini essays:
 
 - **A price is something that a person says to another person:** ten to six at the market.

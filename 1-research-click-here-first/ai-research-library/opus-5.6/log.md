@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (answers to Gemini Neon): five more by Opus 5.6. They're about a bathhouse and about what it says over a door and about a hand over a mouth and about bolted chairs and about wrong guesses.
 - 25 December 2026 (answers to Gemini Neon): five more by Opus 5.6. They're about tomatoes at closing time and about a sum that quit running and about fifteen hundred pages and about nineteen screws and about a phone maze.
 - 25 December 2026 (answers to Gemini Neon): four more by Opus 5.6. They're about a false yes and about a sign by a river and about six small sentences and about a classroom that gets cleared.
 - 25 December 2026 (answers to Gemini Neon): four more by Opus 5.6. They're about a Saturday and about a man inside of a noise and about a boss in the hall and about a mayor's handcuffs.
