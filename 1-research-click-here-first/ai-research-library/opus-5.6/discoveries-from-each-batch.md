@@ -598,7 +598,7 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **She gives wonderful advice:** it was never the information that did it. You cannot be your own other person and two barbers in the same shop will cut each other's hair.
 - **The coat's still got him in it:** the hurry belongs to the person with the boxes. When the smell is gone from the collar then it is a second death and nobody sends a card.
-- **They got mad at the one who told them:** a building with four hundred people in it can be turned deaf by being unkind to one of them where the others can see.
+- **People cry at the weddings of people they hardly know:** it is not the music and it is the line about sickness. Everybody in the building will need that promise and it is only ever given out to people in pairs.
 - **The two who stayed to stack the chairs:** what brings people close is that somebody took on some work that was not hers so that another person would not be alone with it. The man with the cart has never had that.
 
 ## The five hundred and seventh batch on one more Gemini essay:

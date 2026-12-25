@@ -4,7 +4,7 @@ This folder carries on from [the first one](../general-reflections/README.md) be
 
 - [She gives wonderful advice and she can't use a word of it](she-gives-wonderful-advice-and-she-cant-use-a-word-of-it.md): Everybody calls her up at midnight and then she answers four more emails with a fever. This essay asks why the same words will not go in when they are her own.
 - [The coat's still got him in it](the-coats-still-got-him-in-it.md): She went to the closet for the vacuum cleaner and her sleeve brushed against his coat. This essay is about a smell that runs out and the bag that she has never told anyone about.
-- [They got mad at the one who told them](they-got-mad-at-the-one-who-told-them.md): Nobody is looking at what she pointed to and they are all looking at her. This essay is about what happens in the second after somebody says something true.
+- [They got mad at the one who told them](people-cry-at-the-weddings-of-people-they-hardly-know.md): He was looking for a napkin in the ninth row and he had only met them in the parking lot. This essay is about which line it is that does it.
 - [The two who stayed to stack the chairs](the-two-who-stayed-to-stack-the-chairs.md): The interesting people have found their coats and there are ninety chairs. This essay is about the last half hour and why it is the best part.
 - ["I'm just a cashier"](im-just-a-cashier.md): Somebody at a party asked her a friendly question and she answered it with an apology. This essay is about the word just and whom it pays.
 - ["Don't get your hopes up"](dont-get-your-hopes-up.md): People say it out of love and it is supposed to make the fall shorter. This essay asks whether it does and what it costs to have somebody at the bottom of the ladder.
