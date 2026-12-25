@@ -4,6 +4,13 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## A page on swiping from a funny face to a prayer:
+
+- **The giggle was already on its way out and he happened to be standing there:** laughing at the wrong moment isn't the same as making fun.
+- **You've gone from being the audience to being somebody who's opened the wrong door:** a funny face looks at you and a man praying doesn't know that you're there.
+- **They might be turning down the quiet:** what rushes into five silent seconds is whatever a person was scrolling to get away from.
+- **Two lonely people and a till standing between them:** what it does to put a price on being heard.
+
 ## Five pages on words that sound alike:
 
 - **The teardrop let them in:** it sounds like the tier and it's spelled like the rip and it's the one part of all that anybody else can see.
