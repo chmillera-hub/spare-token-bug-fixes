@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [They hung a net under the bridge and the men worked faster](they-hung-a-net-under-the-bridge.md): People say that if you give somebody something to fall into then he will quit holding on. This essay looks at a bridge where it was tried and the work went faster.
+- ["If you tell then it won't come true" is how people got to be so alone](if-you-tell-then-it-wont-come-true.md): It is one of the first rules that a child learns about wanting things and it is backward. This essay follows a wish from a red bicycle to a man of forty-four.
+- [A lobster can only grow on the days when anybody could hurt him](a-lobster-can-only-grow-when-hes-soft.md): He has to climb out of his armor in order to get any bigger. This essay is about people who have just climbed out of something and who goes looking for them with a flashlight.
+- [Nobody's in charge of the starlings and each of them is watching seven others](each-of-them-is-watching-seven-others.md): Thirty thousand birds turn at once and nobody is giving the orders. This essay asks who your seven are and who has got you in his.
 - [It isn't dangerous to wake a sleepwalker and it's no good shouting at him either](what-to-do-with-somebody-whos-asleep.md): Everybody knows that you must not wake a sleepwalker and it is not so. This essay asks what somebody does who is good at it because so many people are shouting at one another to wake up.
 - [Your knees think that the audience has brought rocks](your-knees-think-theyve-brought-rocks.md): Sixty people are looking at you and nobody is making a sound. This essay takes the side of the shaking knees and asks who never has any.
 - [A man who really can't see color asks somebody](a-man-who-really-cant-see-color-asks-somebody.md): One man in twelve cannot tell red from green and he gets along by asking. This essay sets him next to a man who says that he does not see color.

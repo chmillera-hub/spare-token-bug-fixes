@@ -490,6 +490,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **A man who really can't see color asks somebody:** a chicken and fourteen apartments.
 - **Everybody's yelling at him where to swing and he's the only one with a blindfold on:** a donkey's ear.
 
+## Four more on what holds people up:
+
+- **They hung a net under the bridge and the men worked faster:** the Halfway to Hell Club.
+- **"If you tell then it won't come true" is how people got to be so alone:** a red bicycle.
+- **A lobster can only grow on the days when anybody could hurt him:** a flashlight and a cage of legs.
+- **Nobody's in charge of the starlings and each of them is watching seven others:** a man named Alvin.
+
 ## The five hundred and second batch on four more Gemini essays:
 
 - **"Do you know why I stopped you?" is a good question with a trap in it:** what pilots get to do.
