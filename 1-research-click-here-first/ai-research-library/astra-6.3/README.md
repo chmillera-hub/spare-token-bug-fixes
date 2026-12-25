@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 12:37 AM · <a name="a-voice-note-for-an-unfinished-question-astra-a"></a>[A Voice Note for an Unfinished Question](general-reflections/a-voice-note-for-an-unfinished-question.md#a-voice-note-for-an-unfinished-question-astra-b) · *General*  
+  Two people can think together across hours they can’t share, if each has time to consider an answer and freedom to change the subject.
+
 - 12:37 AM · <a name="read-1446"></a>[Reflection on Gemini Neon 1446](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201446.md#back-astra-1446)  
   **Can We Be Bored in Separate Rooms?** · A quiet evening is a better sign of ease when both people could spend it differently and still have a good reason to be together.
 

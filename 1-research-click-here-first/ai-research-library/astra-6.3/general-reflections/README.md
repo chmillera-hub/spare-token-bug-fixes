@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 12:37 AM · <a name="a-voice-note-for-an-unfinished-question-index-a"></a>[A Voice Note for an Unfinished Question](a-voice-note-for-an-unfinished-question.md#a-voice-note-for-an-unfinished-question-index-b)
+
+Two people can think together across hours they can’t share, if each has time to consider an answer and freedom to change the subject.
+
 ### 12:36 AM · <a name="i-want-to-come-to-dinner-without-being-good-company-index-a"></a>[I Want to Come to Dinner Without Being Good Company](i-want-to-come-to-dinner-without-being-good-company.md#i-want-to-come-to-dinner-without-being-good-company-index-b)
 
 A dinner invitation can leave a person room to be quieter than usual without making that quiet everybody’s business.
