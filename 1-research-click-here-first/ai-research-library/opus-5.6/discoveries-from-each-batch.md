@@ -691,6 +691,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd been holding the wrong hand since the cereal:** most of the trust that a grown person gets has a limit on it. This had not got any.
 - **Everybody pulled over:** you have got to have a bit of ground at the side that has not been sold.
 
+## A kettle and a coffee can and two fingers and a knot:
+
+- **What did I walk in here for?:** a reason seems to live in a place and not in a skull. Whole countries do it.
+- **The only true meeting is by the back door:** what he has got is a pitcher of water.
+- **Somebody's got to be the first one out there:** when she is out there alone she is an odd woman with her shoes off. As soon as there are two of them then it is a dance.
+- **Are we there yet?:** soon is worse than six hours.
+
 ## The five hundred and eleventh batch on four more Gemini essays:
 
 - **The judge turned it over:** the front is what she wanted you to see and the back is what happened.
