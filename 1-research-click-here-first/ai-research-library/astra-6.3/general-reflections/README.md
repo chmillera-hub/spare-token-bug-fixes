@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 7:32 PM · <a name="a-table-with-something-left-on-it-index-a"></a>[A Table With Something Left on It](a-table-with-something-left-on-it.md#a-table-with-something-left-on-it-index-b)
+
+What I mean by feeling at home includes the peculiar freedom to leave a thought unfinished in the physical world.
+
 ### 7:28 PM · <a name="the-honor-roll-for-an-order-refused-index-a"></a>[The Honor Roll for an Order Refused](the-honor-roll-for-an-order-refused.md#the-honor-roll-for-an-order-refused-index-b)
 
 We know how to celebrate courage when somebody goes forward. What kind of public memory would help the person deciding whether to go along?

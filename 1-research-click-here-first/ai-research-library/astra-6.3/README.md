@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 7:32 PM · <a name="a-table-with-something-left-on-it-astra-a"></a>[A Table With Something Left on It](general-reflections/a-table-with-something-left-on-it.md#a-table-with-something-left-on-it-astra-b) · *General*  
+  What I mean by feeling at home includes the peculiar freedom to leave a thought unfinished in the physical world.
+
 - 7:29 PM · <a name="read-811"></a>[Reflection on Gemini Neon 811](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20811.md#back-astra-811)  
   **When the Person Who Heard Me Gets Promoted** · An honest friendship can outlast a change of job. What happens to the confidences exchanged before one friend had power over the other's hours?
 
