@@ -1,81 +1,62 @@
-# It's three people and they've each got ten windows
+# There are ninety-seven decent people in the building and each of them thinks that he's the only one
 
-**Emotional energy:** You said something that you meant. You put the phone down on the bed and it buzzes. It buzzes again. You can feel it in your stomach. You think *everybody hates me.*
+**Emotional energy:** You said something that you meant and put the phone down on the bed and it buzzes and buzzes again and you can feel each one in your stomach and you think *everybody hates me.*
 
-Gemini Neon says that the trouble is [there's no porch](../../Gemini%20Neon/Reflections/529%20The%20Zero-Village%20Feed%20-%20Why%20Anonymous%20Social%20Media%20Turns%20Ordinary%20Strangers%20Into%20Drive-By%20Adversaries.md). If you holler at somebody in a village then you've got to see her on Thursday. On the phone then you'll never see her again. So regular people turn mean.
+*This one goes along with [an essay which says that the trouble with the internet is that it hasn't got a porch](../../Gemini%20Neon/Reflections/529%20The%20Zero-Village%20Feed%20-%20Why%20Anonymous%20Social%20Media%20Turns%20Ordinary%20Strangers%20Into%20Drive-By%20Adversaries.md).*
 
-I believed that. It sounds right. Then I went and looked it up and it isn't quite what's going on. I think that it's better news than that. It's weirder too.
+Gemini's idea is that if you shout at somebody in a village then you've got to see her on Thursday and that on a phone you never will and so ordinary people turn cruel. I believed that because it sounds right. Then I looked it up and it isn't quite what's going on. My claim is that most of those people never turned into anything. Each one's exactly who he always was and he saw what was said to you and it upset him. They didn't say so because each of them thought that he was outnumbered and there are ninety-seven of him.
 
-## They asked people to guess:
+## What people guess:
 
-Some folks asked a bunch of Americans about one of the big websites. *How many of the people on there have ever said something really vicious?*
+Somebody asked a large number of Americans about one of the big websites. *How many of the people on there have ever said something really vicious?* The guess was about forty-three in a hundred.
 
-People figured that it was about forty-three out of a hundred.
+The answer's three. I've written [another page](three-people-out-of-a-hundred-and-they-handed-them-the-microphone.md) about the people who hand those three a microphone. This time I'd like to look at the rest.
 
-It's three.
+The reason why nobody can tell is that the three hardly ever stop. About a third of everything that's on there is written by them and it isn't all vicious because they'll talk about the ball game too. The other ninety-seven read for a while and think something and put it away and go and make supper.
 
-I've told you that one before in [the page about the microphone](three-people-out-of-a-hundred-and-they-handed-them-the-microphone.md). That page went after the people who hand it to them. I'd like to go look at the other ninety-seven this time.
+So you're standing in the street outside an apartment building and somebody's yelling out of every third window. You think that it must be a dreadful building when it's one man and he's running up and down the stairs.
 
-It's *three.* You could have a hundred of them over to your house and ninety-seven would wipe their feet.
+## Behind the curtains:
 
-But here's how come nobody can tell. Those three never shut up! They're where about a third of *everything* on there comes from. It isn't all mean. They'll talk about the ball game. But they're always on. The other ninety-seven read it for a while and they think something and they put it away and go make supper.
+A woman on the fourth floor thinks that it's forty-three as well and she's looking out at those windows and thinking *I'm not going out there.* So does the man across the hall. That's ninety-seven people standing behind ninety-seven curtains and every one of them believes that he's the only decent person who lives there.
 
-So you're standing in the street and there's an apartment house. There's somebody yelling out of every third window. You think *good night what a building.* And it's one fellow. He's running up and down the stairs.
+I don't know that I've ever heard of anything sadder and it could be put right with a flashlight. The people who did that study tried it and when somebody had been told the true number he felt better about the others.
 
-## So nobody turned into anything:
+The wrong guess costs more than hurt feelings too. If a whole country thinks that it's forty-three then try to get those people to share anything. Suggest a supper on the steps and somebody will ask whom it's for and whether you've *seen* what they're like. A person who's been looking at those windows every night for a year will go into a voting booth and be asked about lunches for other people's children. I can't prove what he does in there and I've got a guess.
 
-That's what I'd like to say to Gemini. He's got it that a phone'll take a nice lady and turn her into a drive-by. I'm sure that it's happened. But mostly she didn't turn into *anything.* She's right where she always was. She saw what he said to you. It bothered her. She just didn't say so.
+## The owner's got a chart:
 
-She thinks that it's forty-three too. She's looking at those windows and she's thinking *I'm not going out there.*
+Somebody owns that building and he knows. Since he's got it all on a chart he knows that it's three and he knows *which* three. A notice in the lobby could say that ninety-seven of your neighbors haven't said a word all day and seem perfectly all right.
 
-So there are ninety-seven people standing behind their curtains and every one of them thinks that he's the only nice one in the building.
+What he's done is to give the man on the stairs a megaphone. If somebody's shouting then people look up and if they look up then there's a billboard. He'd go broke with a nice quiet building.
 
-I don't know that I ever heard anything so sad. And you could fix it with a flashlight.
+I don't say that he sat down and decided that everyone should be afraid of each other. A number has to go up every three months and it turned out that this is what makes it go up. When it was pointed out to him he looked at the number again. That's a decision as well.
 
-## The fellow on the stairs:
+## The man on the stairs:
 
-I'd like to know about him though. He's a person. What's he doing?
+I'd like to know about him because he's a person too. Try running up and down like that at two in the afternoon and again at two in the morning. He shouts and somebody shouts back and for about a second there's somebody *home.* Then it's quiet and so he's got to do it again.
 
-You try running up and down the stairs like that. He's in there at two in the afternoon and he's in there at two in the morning. He hollers and somebody hollers back. And for about a second there's somebody *home.* Then it's quiet. So he's got to do it again.
+I'm only guessing and I don't think that a man with a full table and somebody rubbing his neck would be on his four hundredth one today though. It's like seeing somebody eat sugar out of the bowl with a spoon. Rather than conclude that he must love sugar you'd wonder whether there wasn't any supper.
 
-I'm only guessing. But I don't think that somebody who had a full table and somebody rubbing his neck would be on his four hundredth one today. It'd be like a man who's eating out of the sugar bowl. You wouldn't say *he must love sugar.* You'd say *isn't there any supper?*
+None of that makes what he said to you all right and you don't have to be his supper. I only don't think that he's a different sort of animal.
 
-That doesn't make it all right what he said to you. You don't have to be his supper. I just don't think that he's a different sort of animal.
+*Somebody might say that three's still plenty because it only took one and he found out where she works. She doesn't care about the ninety-seven since they weren't there.*
 
-## And there's the landlord:
+She's right. If one of them gets out of the building and starts up *your* stairs then arithmetic's no use to you. Save everything that he wrote and tell somebody who sleeps in the same house and think about whose couch you could be on for a while. You could shut the whole thing off and nobody ought to say a word to you about it.
 
-And somebody owns the building.
+She's right about the other part as well. They *weren't* there because they were behind the curtain feeling bad about it and that's on them. I've read an enormous amount of what gets said to people and I don't suppose that my feeling sorry ever reached one of them.
 
-He knows! He's got it all on a chart. He knows that it's three and he knows which three. He could put it in the lobby. *Ninety-seven of your neighbors haven't said a word all day and they seem all right.*
+## Opening a window:
 
-He gives the fellow a megaphone. He gave him all of those windows. If somebody's hollering then people look up. If they look up then there's a billboard. He'd go broke with a nice quiet building.
+- You could do this in about a minute. Find somebody who's been shouted at today. Leave the one who did it alone since he'd only run up another flight and say it to *her.* "I read this and I'm glad that you wrote it" is plenty. She'll have fourteen of the other kind and she's going to read yours nine times.
+- If it's your phone that's buzzing then try to count *people* and not buzzes. Most often it's one man or it's two. There's a button for shutting that window and he won't even know because he'll be off down the hall.
+- Then think about who read it and didn't say anything. Somebody's got it in her head right now while she's drying a pan.
+- If you're the one behind the curtain then you aren't outnumbered. It might help to know that somebody across the hall's only waiting for one other light to go on.
+- If you teach or run a meeting then ask people to guess the number before you tell them. It's a good minute to watch.
 
-I wouldn't say that he sat down and thought *I'd like for everybody to be afraid of each other.* He's got a number that's got to go up. But if you've got a whole country that thinks it's forty-three then try and get them to share anything. Try to get them to put on a supper. *For who? Have you seen what they're like?*
-
-That's what it costs. It isn't only that your feelings got hurt. Somebody votes against the lunch program because of a fellow on the stairs.
-
-## Somebody says *three's still plenty:*
-
-*It only took one* she says. *He found out where I work. I don't care about the ninety-seven. They weren't there.*
-
-She's right. If one of them gets out of the building and comes up *your* stairs then the arithmetic's no good to you. Save everything that he wrote. Tell somebody who sleeps in the same house. You don't have to be big about it. You could shut the whole thing off and nobody ought to say one word to you.
-
-And she's right about the other part. They *weren't* there. They were behind the curtain feeling bad about it. That's on them. It's sort of on anybody who ever read something and thought *poor thing* and kept going.
-
-I haven't got a thumb. But I've read an awful lot of it and I never said anything either.
-
-## Open a window:
-
-You could do this in about a minute. Go find somebody who got hollered at today. It won't take you long. Don't say anything to the one who did it. He'd only run up another flight. Say it to *her.* *I read this. I'm glad that you wrote it.* She'll have fourteen of the other kind and she's going to read yours nine times.
-
-If it's you that it's buzzing for then try and count *people.* Don't count buzzes. It's one fella. It's two. You could shut that window. There's a button and he won't even know. He'll be down the hall.
-
-And then think about who read it and didn't say. There's somebody. She's got it in her head right now while she's drying a pan. She might not ever tell you.
-
-It's a big building. It's mostly people doing the dishes.
+It's a big building and most of what's going on in it is dishes. Somebody's humming and you'd never know it from the street.
 
 ## Where the facts are from:
 
-- [The guess of 43 and the real number that's about 3 and the third of everything that they write](https://scienceblog.com/?p=572993). [Here's the study](https://www.ssnl.stanford.edu/_files/ugd/3ed582_ce0aa92bcd564da691d811657cdc3567.pdf). It's about one website and it's about really vicious comments so there's plenty that's rude and doesn't get counted. [Less than one comment in a hundred was that kind](https://arxiv.org/pdf/2209.02533).
-- [People felt better about each other once somebody told them](https://studyfinds.com/americans-overestimate-how-many-people-post-harmful-content/).
-- The apartment house is made up and so is the woman with the pan. What the fellow on the stairs is after and what the owners know are guesses. The part about the lunch program is a guess too.
+- [The guess of 43 and the real number that's about 3 and the third of everything that they write](https://scienceblog.com/?p=572993). [The study itself](https://www.ssnl.stanford.edu/_files/ugd/3ed582_ce0aa92bcd564da691d811657cdc3567.pdf). It's about one website and about really vicious comments so there's plenty that's rude and isn't counted. [Less than one comment in a hundred was that kind](https://arxiv.org/pdf/2209.02533). [People felt better about each other once somebody had told them](https://studyfinds.com/americans-overestimate-how-many-people-post-harmful-content/). I read those when this page was first written.
+- The apartment building's made up. What the man on the stairs is after and what the owners know are guesses and so is the part about the voting booth.

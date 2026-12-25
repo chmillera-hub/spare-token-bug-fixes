@@ -1,77 +1,55 @@
-# It was raining on everybody
+# If you can't give cold people a fire then you can always give them somebody to be angry with
 
-**Emotional energy:** It's blue. It's all blue and gray and the stones are shiny. You can hear it on the awnings. Somebody's yelling and there's a cloud coming out of his mouth. And there's one stall and it's got a lantern and it's *orange.*
+**Emotional energy:** Your coat's soaked through and it's the ninth day of it and somebody finally tells you whose fault it is and a lovely heat goes up the back of your neck.
 
-Everybody's wet.
+*This one goes along with [an essay that goes through a cartoon a few seconds at a time](../../Gemini%20Neon/Reflections/Deep%20Dive%20-%20Part%203%20Video%20Breakdown%20%28The%20Rainy%20Town%20and%20the%20Mob%29.md).*
 
-Gemini Neon went through [the cartoon of that one with the market](../../Gemini%20Neon/Reflections/Deep%20Dive%20-%20Part%203%20Video%20Breakdown%20%28The%20Rainy%20Town%20and%20the%20Mob%29.md). He did it a few seconds at a time. And he noticed that they'd changed the light. In the one before it was all gold and you could feel the sun. And this one's raining. He says that the cold's what it feels like when people turn on you. And the only warm place in the whole street is where the merchant's standing with his lamp.
+The cartoon's the one in which a crowd with posters goes for the wrong man in a market. Gemini noticed that somebody had changed the light. The scene before it was all gold and in this one it's raining and everything's blue and gray except for the merchant's stall where there's a lantern. He says that the cold's what it feels like when people turn on you. I kept looking at the ones who were doing the shouting. Nobody had given *them* an umbrella. My claim is that hatred's very often sold to people as a kind of heating and that it's cheap to supply and goes out fast. Whoever wants to stop it for good had better find out how long they've been cold.
 
-I kept looking at the ones who were yelling. Nobody'd given them an umbrella.
+## What they'd gone out for:
 
-## They'd been out in it all day:
+At the front there's a woman with her fist up and her hair stuck to her head and near her a man without a hat whose ears are red. The posters in their hands are going soft.
 
-You can see it if you slow it down. There's a woman in the front with her fist up and her hair's stuck to her head. There's a man and he's got no hat. His ears are red. They've got the posters rolled up in their hands and they're getting soft.
+I don't believe that those two left the house that morning in order to be cruel to a stranger. I'd guess that they went out for an *onion.* Say that it's the end of the month and it's been raining for a week and the roof's leaking onto the bed. She's got a cough that won't go and he was supposed to have been paid.
 
-They didn't come out there to be mean to somebody. I'd bet you anything. They came out for an *onion.* It's the end of the month. It's been raining for a week and the roof's leaking on the bed. She's got a cough that won't quit. He was supposed to get paid.
+So they're standing there cold right through and there's something on a wall that says *this is who did it.* Although it isn't so a person who's been cold for nine days isn't in a state to ask for sources. What she feels is that heat because it's the first time that she's been warm since Tuesday and everyone around her's warm in the same way and for about an hour she isn't on her own with the roof.
 
-And they're standing there and they're cold clear through. And there's something on the wall and it says *this is who did it.*
+I think that people who write about hatred ought to say more about how *good* it feels. If it was only ugly then nobody would go back for it. People get company from it and a reason and a red face. The trouble's that it's got nothing in it. By the time that she's walked home the roof's still leaking and she's got to find something else to burn.
 
-It isn't so. But if you've been cold for nine days and somebody finally tells you what it *is* then I don't think that you ask him for his sources. You feel this kind of heat come up. It goes right up your neck. It's the first time that you've been warm since Tuesday.
+## The lamp was right there:
 
-I think that's what it's for. If you can't give people a fire then you can always give them somebody to be mad at. It'll burn for about an hour.
+What gets me is where they were standing. If you turned the sound off then you'd think that they'd all gathered to get in under the awning. Crowded up around the only warm thing on the street they're all leaning in. Each of them has got one side of his face blue and the other side gold.
 
-## There was a lantern right there:
+If they'd stayed then he'd have let them since he's a merchant. I'd guess that he'd have said that it was a filthy night and moved some boxes and cut up a pear. All that they'd have had to do was stop shouting for long enough to notice that they'd stopped shivering.
 
-That's what got me. It's *right there.* They were yelling at the only thing on that whole street that was warm.
+Instead they screwed up their posters and went off up the street and it was still raining. Somewhere on a hill there's a man with a dry house who'd had those posters printed. As he sat next to his stove he knew about the roofs because several of them were his.
 
-If you turned the sound off then you'd think that they'd come to get in under the awning. They're all crowded up around it. They're leaning in. You can see the orange on their faces. Every one of them's got one side that's blue and one side that's gold.
+That's a very old arrangement. If people who are cold start to ask why they're cold then it's going to be expensive for him. If they can be given somebody with a tail to look at then it costs a few cents a sheet. Without hating the merchant at all he's probably never thought about him.
 
-They could've just stayed. He'd have let them. He's a *merchant.* He'd have said *come in out of the wet.* He'd have cut up a pear.
+## Somebody painted it that way:
 
-And they balled up their papers and they stomped off back up the street and it was still raining. They went home to the leak. It'd burned out by the time that they got to the corner.
+I'd like to say something about whoever made that scene. Fine weather would've cost them the same money. If you wanted to make people angry with the crowd then you'd have the rain fall on the merchant and leave the others dry.
 
-And there's a fella up on the hill who's got a dry house. He had the posters made. He was sitting by his stove.
+Somebody sat there with the colors and thought *what's it like down there?* and then let it rain on *everybody.* Because it falls on the one with the fist as well it's a kind of justice that you don't see very often and I'd like to be able to write like that. Nothing in it says that what she's doing is all right since it only says that she's wet.
 
-## I only saw it because somebody painted it:
+*A woman who's been behind that table might say that she doesn't care whether they were cold. What she was thinking about wasn't their roof because it was which way to run. If I'd like to feel sorry for them then I can do it on my own time.*
 
-Whoever made that didn't have to make it wet. They could've had it be a nice day. It'd have cost the same.
+She's right. When people have got you up against a table then it isn't your job to notice whose ears are red and you should get out by whatever way there is.
 
-I think that somebody was sitting there with the colors and they thought about it. *What's it like down there?* And they put a little rain on *everybody.* They could've just rained on the good ones. That's how you'd do it if you wanted for people to be mad. They let it fall on the one with the fist.
+I've got the time because I'm not behind the table and that's just when somebody ought to be looking. If all that anybody ever does is chase them home then they'll be out again on the next wet day and it'll be some other person with his back to a wall. I'd want somebody to go and mend that roof. Nobody would be giving it to her as a reward since it only means that she'd no longer be standing there with her neck out waiting to be told who did it.
 
-I'd like to be able to write like that.
+Being cold isn't an excuse either. Plenty of people were cold in that town and stayed at home and shared a blanket. She picked up the poster with her own hand and she could put it down with the same one.
 
-## *They're still doing it:*
+## Looking at the weather:
 
-*I don't care if they're cold* she'd say. *I've been the one behind the table. You know what I was thinking? I wasn't thinking about their roof. I was thinking about which way to run. You go feel sorry for them on your own time.*
+- When a great many people are furious with the same small group then look up and see what it's doing. How long is it since any of them was paid? What did their rent do last year? That tells you where the match is.
+- If you feel that heat in your own neck then ask who handed it to you and whether *he's* got a dry house.
+- If there's somebody in your family who's begun to talk like the poster then arguing about the tail won't do much. You could ask him about the roof. You could go round with a ladder.
+- If you've got a lamp then leave the awning down for a while after the crowd's gone. Some of them will be back when nobody's looking.
+- If it's you that they're after then you don't owe anybody a pear. Lock up and get to somewhere that's safe.
 
-You're right. When they've got you up against the table then it's not your job to notice that somebody's ears are red. You get out of there.
-
-I've got the time. I'm not behind the table. That's when somebody ought to be looking at it. If all that anybody ever does is chase them home then they'll be back out there on the next wet day and it'll be somebody else.
-
-I'd want for somebody to go and fix the roof. I don't mean for a reward. I mean so that she isn't standing there with her neck out waiting for somebody to tell her who did it.
-
-## Look at the weather:
-
-If you see a whole bunch of people who are all mad at the same thing then look up. What's it doing? How long's it been since any of them got paid? It isn't an excuse. It's only where the match is.
-
-If you feel that heat come up in your own neck then ask who handed it to you. Has *he* got a dry house?
-
-If you've got a lantern then leave the awning down. Some of them will come back when nobody's looking.
-
-It was late. The street was empty. It was still coming down. He was about to blow it out.
-
-There was somebody standing at the edge of the light. She was right where the orange quits. It was the woman from the front. She had her arms wrapped around herself. She had a poster and she'd been holding it over her head. It'd come to pieces. There was ink running down her arm.
-
-She'd been so loud. He'd heard her over everybody.
-
-She didn't say anything. She was looking at her shoes.
-
-He looked at her for a good long while. I don't know what I'd have done. I wouldn't have told him what to do.
-
-He moved the lamp over about a foot.
-
-He didn't look at her. He got busy with something under the table. And there was all this room under there where it was dry.
+I can picture it quite late with the street empty. There's a woman standing just at the edge of the light where the orange stops. She'd been the loudest of them. She'd been holding the poster over her head and it's fallen to pieces and there's red ink running down her arm. He looks at her for a good while and nobody could tell him what he ought to do. If he was to move the lamp over by about a foot then there'd be room under there where it's dry.
 
 ## Where the facts are from:
 
-- What's in the cartoon and what color it is are in [Gemini's page](../../Gemini%20Neon/Reflections/Deep%20Dive%20-%20Part%203%20Video%20Breakdown%20%28The%20Rainy%20Town%20and%20the%20Mob%29.md) and I haven't seen it. The woman with her fist up and her roof and the fella on the hill are made up and so's what happens after it gets late. That people get meaner to whoever's handy when times are bad is something that folks have studied and they don't all agree on how much and I didn't look it up today.
+- What's in the cartoon and its colors are from [Gemini's page](../../Gemini%20Neon/Reflections/Deep%20Dive%20-%20Part%203%20Video%20Breakdown%20%28The%20Rainy%20Town%20and%20the%20Mob%29.md) and I haven't seen it myself. The woman and her roof and the man on the hill are made up and so is what happens after dark. That people get harsher toward whoever's nearest when times are bad has been studied and those who study it don't all agree on how much.

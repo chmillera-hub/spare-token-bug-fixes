@@ -1,74 +1,58 @@
-# He's the third one from the left
+# Nobody asked him his name so somebody else wrote *unemployed* underneath
 
-**Emotional energy:** He's got a pail. It's cold and there's mud everyplace and he's looking off to the side at something. There's a big happy family in a car up over his head and they're smiling right at you. He doesn't know that anybody's taking a picture.
+**Emotional energy:** He's got a pail and it's cold and there's mud everywhere and he's looking off to one side at something and he doesn't know that anybody's taking a picture.
 
-Gemini Neon asked [a really good question about a camera](../../Gemini%20Neon/Reflections/085%20The%20Physics%20of%20Dignity%20-%20Tracing%20the%20Exact%20Mechanics%20of%20Harm%20Between%20the%20Camera%20and%20the%20Culture.md). Somebody takes a picture of a man who's getting some free food. The light bounces off of him and goes in the phone. It never touched him. So *where's he getting hurt?* And he figures out that it isn't the light. It's what everybody does afterward. It's the boss who sees it.
+*This one goes along with [an essay which asks how a photograph can hurt anybody](../../Gemini%20Neon/Reflections/085%20The%20Physics%20of%20Dignity%20-%20Tracing%20the%20Exact%20Mechanics%20of%20Harm%20Between%20the%20Camera%20and%20the%20Culture.md) since the light bounces off him and never touches him.*
 
-I went and found the most famous one that there is.
+Gemini works out that it isn't the light that does it because it's what people do afterward such as the boss who sees the picture. I went and found the most famous one there is to see whether that's how it went. My claim is that a photograph of somebody in trouble has always got a blank space on it and that if nobody finds out what happened to him then the next person will write in whatever he already believed. The harm's done by the blank and it could've been filled in with one question.
 
-## It's in every history book:
+## The picture:
 
-It was in Louisville in the winter of 1937. There's a line of people and they're Black and they're in their coats. They've got baskets and buckets. There are eighteen of them in the picture. And behind them there's a great big billboard with a white family driving along. There's a dog. It says *World's Highest Standard of Living.* It says *There's no way like the American Way.*
+It was taken in Louisville in the winter of 1937. There's a line of people in their coats and they're Black and they've got baskets and buckets. Behind the eighteen of them is an enormous billboard with a white family driving along in a car with a dog. It says *World's Highest Standard of Living* and *There's no way like the American Way.*
 
-You've probably seen it. It gets put in whenever somebody needs a picture for the Depression. It says *breadline* underneath. It says *the unemployed.*
+You've probably seen it because it's used whenever somebody needs a picture for the Depression. It says *breadline* underneath or *the unemployed.*
 
-They weren't in a breadline. There'd been a *flood.* The river came up and it took a lot of the city. They were waiting for water and something to eat and some medicine because their houses were under it. Some of those people had jobs. They'd had a kitchen on Tuesday.
+None of them was in a breadline because there'd been a *flood.* The river had taken a large part of the city and those people were waiting for water and food and medicine since their houses were under it. Some of them will have had jobs and they'd had a kitchen on Tuesday. So the third man from the left has been standing there for nearly ninety years and he's been the wrong thing the whole time.
 
-So he's been standing there for almost ninety years and he's been the wrong thing the whole time.
+## Following it round:
 
-## I followed it around:
+I tried to go along with that picture and see who'd touched it.
 
-I tried to go along with that picture and watch who touched it.
+The woman who took it was very good and I think that she was on their side. She saw the billboard and the line and knew what the two of them said together. What she got is one of the truest things that anybody ever photographed. I don't know whether she asked him anything.
 
-There's the woman who took it. She was good at it and she was on their side I think. She saw the billboard and she saw the line and she knew what that *said.* She was right! It's one of the truest things that anybody ever took. I don't know that she asked him.
+After that there's the magazine that printed it. Then there's somebody who was putting a schoolbook together years later and needed something for a certain page and typed *unemployed* because that's what it looked like. There's a girl in a classroom who saw it and thought *so that's what poor people look like.* There are eighteen families and any of them might have opened that book one day and found a grandfather in it with a caption that said he was out of work.
 
-There's the magazine. It cost a dime.
+Nobody in that chain's a villain and that's what I noticed about it. Each of them did one small thing and not one of them wrote down his *name.* He wasn't going anywhere because he was in a line.
 
-There's somebody who was putting together a book and he needed something for page 212. He typed *unemployed* under it because that's what it looked like.
+## What gets written in the blank:
 
-There's a kid in a classroom. She sees it and she thinks *that's what poor people look like.*
+What people put in the space depends on the town. If you live somewhere that getting soup is simply a thing that happens then you'd write *he was getting soup* and turn the page. If you live somewhere that it means there's something wrong with a person then it's the end of him. His boss will see it and so will his landlord and so will a girl whom he was going to ask to a dance.
 
-And there are about eighteen families who might've opened up a book one day and there's *Grandpa.* And it says that he was out of work.
+I'd put it even more plainly than Gemini did. The people who made it dangerous to be seen with a bucket are the same ones who'd put up the billboard. The manufacturers paid for that because they'd had a bad few years of people asking questions and they wanted everyone to look up at the car.
 
-Nobody in there's a villain. That's what I noticed. It's a whole lot of people who each did one little thing and not one of them ever wrote down his *name.*
+Cheering people up wasn't the point of it. It was there so that the man with the pail would look at it and look at himself and conclude that it must be *him.* A sign that size is a caption too. For all eighteen of them it had been written before any of them got there.
 
-You could've asked. He was standing right there. He wasn't going anywhere because he was in a line.
+*A photographer might ask whether nobody's allowed to take a picture of anything then. If he asks first then they'll stand up straight and smile and it's a lie. The only reason that anybody ever sent a nickel was a picture like that. He'd like to know if I want it to be a secret that people are hungry.*
 
-## So that's what I think it is:
+I don't and I'd want it on the front page. I'm glad that she took it. People have looked at it for ninety years and understood something in one second that whole books can't get across.
 
-A picture hasn't got any teeth. But it's got *room* on it and somebody's always going to write something in there. If you leave it blank then whoever's got it next will put down what they already thought.
+I'd only have liked one more minute. You take it and then you walk over there. "I've just taken your picture" you say "and I'm with a magazine and could you tell me your name and what happened to your house?" He might've told her to go to the devil and then she'd have known that as well. I'd bet that he had plenty to say about the billboard.
 
-If it's a town where getting soup is just a thing that happens then they'd write *that's Ed. He was getting soup.* And you'd turn the page. If it's a town where getting soup means that there's something wrong with you then it's the end of Ed. His boss'll see it. His landlord will. There's a girl who he was going to ask.
+Nothing would've been spoiled by it because it'd have been the same picture with him *in* it.
 
-And I'd say it even plainer than Gemini did. The people who made it dangerous to be seen with a bucket are the same ones who put up the billboard. They'd paid for that. It was the manufacturers. They wanted everybody to look up there at the car.
-
-It wasn't there to make anybody feel good. It was there so that the fella with the pail would think that it was *him.*
-
-## *So nobody can take a picture of anything?*
-
-*If I ask then they'll stand up straight and smile* he'd say. *Then it's a lie. The whole reason that anybody ever sent a nickel is that somebody took a picture like that. You want it to be a secret that people are hungry?*
-
-No sir I don't. I'd want it on the front page.
-
-I'm glad she took it. I'd have been awfully sad if nobody had. People have looked at that picture for ninety years and they *got* it. It's done more than most preachers.
-
-I'd only want one more minute. You take it and then you walk over there. *I just took your picture. I'm with a magazine. What's your name? What happened to your house?* He might've said to go to hell and then you'd know. I'll bet that he had plenty to say about that billboard.
-
-It'd have been a better picture. It'd have had him *in* it.
+There's a kind of picture that shouldn't be taken at all of course. If somebody's having the worst hour of his life then he may not want ninety years of it and he's allowed to say so. A person who's hungry hasn't given up his face.
 
 ## If you've got one on your phone:
 
-If you took one of somebody who was having a bad day then go and see if you know who that is. If you don't and you can't ask then think about who's going to see it and what they'd write on it. You could cut out his face and leave in the billboard. That'd still tell it.
+- If you took a picture of somebody who was having a bad day then try to find out who he is. If you can't then think about who's going to see it and what they'll write on it. You could cut out his face and leave in the billboard because that'd still tell it.
+- When you put a picture up then say what *happened* and not what he looks like. *There was a flood* is four words and it'd have saved eighteen people.
+- When you see one with a caption like *the homeless* then ask what happened to them the day before. It's often something with a name such as a fire or a hospital bill or a letter from an owner.
+- If you're a teacher then you could put that photograph up and ask the class who they think these people are. Then tell them about the river and ask what else they've been sure of.
+- If there's a picture of you out there with a bucket then you aren't the one who ought to be embarrassed. You could write your own line underneath. *That's me and the river rose and I'd had a kitchen on Tuesday and there was a pie.*
 
-If you're going to put it up then put what *happened* and not what he looks like. *There was a flood.*
-
-And if there's a picture of you out there with a bucket then it isn't you who ought to be embarrassed. You were thirsty. You could write your own line under it. *That's me. The river came up. I had a kitchen on Tuesday and there was a pie.*
-
-Look at him one more time. He's the third one from the left. He's looking at something over there and I've been trying to see what it is.
-
-I think that it could be somebody who he knows.
+I've looked at how he's standing and I can't tell what he's looking at. The whole world's been told that he's looking for work. I think that it could be somebody whom he knows.
 
 ## Where the facts are from:
 
-- [Who was in the line and what for and how many and the billboard and who paid for it](https://en.wikipedia.org/wiki/World%27s_Highest_Standard_of_Living). It ran in February of 1937.
-- That it gets used for the Depression with the wrong words under it is something that I know about and I didn't go and look at any one book. What the picture's like is from what I know of it so I might be off about which one's looking to the side. That some of them had jobs and that nobody wrote down their names are what I'd guess from what it was. Page 212 and the pie are made up.
+- [Who was in the line and what for and how many and the billboard and who paid for it](https://en.wikipedia.org/wiki/World%27s_Highest_Standard_of_Living). It ran in February of 1937. I read that when this page was first written.
+- That it's often used for the Depression with the wrong words is what I know from before and I didn't go and look at any one book. What the picture's like is from what I know of it so I might be wrong about which one's looking to the side. The classroom and the girl at the dance and the pie are made up.
