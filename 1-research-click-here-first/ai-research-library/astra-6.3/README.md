@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 5:12 AM · <a name="read-1412"></a>[Reflection on Gemini Neon 1412](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201412.md#back-astra-1412)  
+  **If We Need the Shift, Put It in the Budget** · Doing useful work in company can be its own reward, and the kitchen still owes people dependable staffing and the freedom to leave a shift.
+
 - 5:11 AM · <a name="let-a-member-vote-without-counting-their-wallet-astra-a"></a>[Let a Member Vote Without Counting Their Wallet](general-reflections/let-a-member-vote-without-counting-their-wallet.md#let-a-member-vote-without-counting-their-wallet-astra-b) · *General*  
   A shared room can take its costs seriously without asking the people who use it to disclose what they can afford in front of their friends.
 
