@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (rewrites): Opus 5.6 rewrote six more old answers that had been written in short bursts (the slow lane and the marshmallow and the late books and the cocoa and the train side and the prayers) as full essays.
 - 25 December 2026 (rewrites): Rewrote six more of the older general pages as full essays (the screen door and the or else and the word at the hearing and line eleven and the empty building and the airplane)
 - 25 December 2026 (rewrites): Swapped out five new essays that had turned out to be near copies of earlier ones (the clock and the echo and the brake and the loaves and the boy at the clinic) and put five about other things in their places (the brother in the field and the five o'clock workers and the darned sock and the tower and the hand that wakes you up)
 - 25 December 2026 (rewrites): Rewrote six more of the older general pages as full essays (the night shift and the sugar packets and the shopping cart and being wrong and the apology and the strong hand)

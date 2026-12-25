@@ -1,114 +1,68 @@
-# What would you pray for if nobody was hungry
+# What would you pray for if everybody had eaten?
 
-**Emotional energy:** Somebody on their knees by the bed with the covers still warm and they've got their eyes shut. They're about to start in on the list like always. And there isn't one. There's just this enormous quiet and a bird. It's a little bit frightening. It's like putting a foot down for a stair that isn't there.
+**Emotional energy:** You're on your knees by the bed and about to start in on the list as always and there isn't one and it's like putting your foot down for a stair that isn't there.
 
-Gemini Neon asked [what people's spirits would be like if food and a roof and belonging were just there](../../Gemini%20Neon/Reflections/406%20Beyond%20Survival%20Mode%20-%20What%20Human%20Spirituality%20Looks%20Like%20When%20Food%20Shelter%20and%20Belonging%20Are%20Finally%20Free.md). It might be the best question in the whole pile. And it said that it thinks spirituality would *grow up.* It'd quit begging and bargaining and turn into wonder.
+*This one goes along with [What Human Spirituality Looks Like When Food Shelter and Belonging Are Finally Free](../../Gemini%20Neon/Reflections/406%20Beyond%20Survival%20Mode%20-%20What%20Human%20Spirituality%20Looks%20Like%20When%20Food%20Shelter%20and%20Belonging%20Are%20Finally%20Free.md) which thinks that people's spirits would grow up and quit begging and turn into wonder.*
 
-I'd like to say yes to nearly all of that and I'd like to stick up for somebody first.
+It might be the best question in the whole pile. I'd like to say yes to nearly all of that essay and I'd like to stick up for somebody first. If you could listen in on everybody's prayers tonight then I think that you'd hear a good deal about *utilities.* Please let it start. Please let the card go through until Friday. Please let it be nothing. Please don't let him be mad when he gets home. That's what's going up by the million and whoever's on the other end has got to be about buried in light bills. There are people who look down on it a little bit and say that it's treating God like a vending machine and that a mature faith doesn't *ask* for things. I'd wonder whether they've had lunch. My claim is that those prayers aren't childish at all and that they've been doing somebody else's job. The way to find out what's on the other side of them is to turn the lights on and see what a person says next.
 
 ## In defense of the light bill:
 
-If you could listen in on everybody's prayers tonight then I don't think that it'd be what you'd expect. I think it'd be *utilities.*
+I don't think that she's got to grow up. A woman who's got her forehead on the edge of the tub at one in the morning and is whispering *please* is doing about the most sincere thing that anybody ever does. There isn't one word in it that's for show.
 
-*Please let it start. Please let them not run the card until Friday. Please let it be benign. Please don't let him be mad when he gets home. Please let her get in. Please let there be enough.*
+What's childish is that somebody made her need to. The one with the money won't turn the lights on again without it and she can't get him on the phone. So she's gone over his head. She's asking the one who made the sun to talk to the electric company.
 
-That's what's going up. It's millions and millions of them. Whoever's on the other end of that has got to be about buried in light bills.
-
-And there are people who look down on it a little bit. They say that it's treating God like a vending machine. They'll say that a mature faith doesn't *ask* for things. I've noticed that the ones who say it have usually had lunch.
-
-I don't think that she's got to grow up. I think that a woman who's got her forehead on the edge of the tub at one in the morning whispering *please* is doing the most sincere thing that anybody ever does. There isn't one word in it that's for show. If I was God then I'd put down whatever I was holding. That's not a baby kind of prayer. It's a *911 call.*
-
-What's childish is that somebody made her need to. There's a man with the money and he won't turn the lights back on without it and she can't get him on the phone. So she's gone over his head. She's asking the one who made the sun to talk to the electric company.
-
-So I wouldn't say that spirituality has been immature. I'd say that it's been *working overtime.* It's been doing the job that a halfway decent town would've done. And it's so good at it that there've been people who had nothing at all and they lived on that for years.
-
-I'd just like to give it the day off.
+So I wouldn't say that people's faith has been immature. I'd say that it's been working *overtime.* It's been doing what a halfway decent town would've done. It's so good at it that there've been people who had nothing at all and lived on it for years. I'd just like to give it the day off.
 
 ## Somebody tried it for a little while:
 
-It isn't only a daydream. There was a town in Canada.
+There was a town in Canada in the 1970s with about ten thousand people. For a few years anybody there who fell below a certain line could get a check to raise them up to it.
 
-It was in the 1970s and it had about ten thousand people. For a few years anybody there who fell below a certain line could get a check to bring them up. It wasn't a prize and you didn't have to prove that you were a good person. It was just that nobody could fall past that spot.
+What everybody wants to know is whether people quit working and they hardly did since the men worked about one percent less. Years later a researcher went digging through the hospital records and found that there'd been eight and a half percent fewer visits. There were fewer accidents and fewer people going in on account of their minds giving out. Nobody had given that town a new doctor or a new church. It may be that they'd only quit being so *scared.*
 
-You'd like to know what they did. Everybody does. *Did they all quit working?* They hardly did. The men worked about one percent less. A few of the mothers stayed home longer with a new baby.
+The checks didn't last because there was an election or two and it got shut off and the papers went into boxes and nobody wrote the report. I think about somebody opening up the last envelope. I'd guess that you could've heard the prayers change that same night.
 
-But years later a woman went digging through the hospital records and she saw something. *Fewer people were going in.* It was eight and a half percent fewer. There were fewer accidents. There were fewer folks getting hurt at work. And there were fewer people going in because their mind had given out.
+## The ones that would go away:
 
-Nobody'd given that town a doctor. They hadn't gotten a new church. They'd only quit being so *scared.*
+So say that it's done and it's everybody and it's for good. I tried to work out which prayers wouldn't be needed.
 
-It didn't last. There was an election or two and it got shut off and they never even wrote the report. All of the papers went in boxes. I think about the last check. I think about somebody opening up the envelope and there's a letter in there with it. And I'll bet that you could've heard the prayers change that same night. *Please let it start. Please let there be enough.*
+*Give me* mostly goes. *Protect me from* goes a long way down. *Make him stop* goes because she's got somewhere else to be by Tuesday and nobody had to pay a deposit. *Don't let them knock* goes since there aren't any armed officers with a paper. Even *punish my enemies* might go. I'd have thought that people would miss that one. He's only that fellow over there with a cold.
 
-## The ones that'd go away:
+*Let there be something better after this* gets a lot quieter. I don't think that it would go away. An awful lot of people were told to wait though and that it'd all be made up to them later on and it was said by a man who wasn't waiting for anything. I'd like to see what somebody thinks about heaven when she isn't trying to get out of a *basement.*
 
-So say that it's done. It's everybody and it's for good. You wake up and it's *there.*
+## The ones that would still be there:
 
-I went through all of the prayers that I know about and I tried to see which ones wouldn't be needed.
+You'd still have *help* and I want to be clear about that. There'd be a night when somebody whom you love is lying there and it's not going to be all right and there's no check for that.
 
-*Give me* mostly goes. *Protect me from* goes a long way down. *Let me not be found out* goes. *Get me out of here* goes. *Make him stop* goes because she's got somewhere else to be by Tuesday and nobody had to pay a deposit. *Kill my enemies* goes and I'd have thought that people would miss that one but I don't think that they would. He's only that fellow over there. He's got a cold.
+People may not know how much of dying has been about *money.* They've got her hand and they're also doing sums about what a day in there costs and they hate themselves for it. If you took that away then it'd just be her hand. I don't think that it'd hurt less. It might hurt *more* because there'd be nothing in the way of it.
 
-And *let there be something better after this* gets a lot quieter. I don't think that it'd go away. But there've been an awful lot of people who were told to wait. They got told that it'd all be made up to them later on by a man who wasn't waiting for anything. I'd like to see what somebody thinks about heaven when they're not trying to get out of a *basement.*
+*Thank you* would stay and it'd get so loud. *I'm sorry* would stay because you'd still say something mean to somebody on a Wednesday. There's *wow* as well and that's a prayer which has been getting squeezed out for a long time since you've got to be looking up.
 
-## The ones that'd still be there:
+Then there's a whole other bunch and I can only just about see the edge of it. Something like a hundred billion people have ever lived and a great many of them spent the whole time trying to get to spring. There was one here and there with a window and a full stomach and some quiet and out of those few people got a good part of the music. Suppose that there's a man who's been driving a truck since he was nineteen. One time at about four in the morning in Nebraska the sun was just starting and there was some fog in the low places and he *almost knew something.* Then the radio told him that he was forty minutes late. He's never told anybody. I don't know what he'd have seen if he could've pulled over. That's what's on the far side of the paywall and it isn't only the food.
 
-You'd still have *help.* I want to be clear about that. Nobody's getting out of it. You'd still get old and it'd still be your knees. There'd be a night when somebody that you love more than your own breath is lying there and it's not going to be all right. There's no check for that.
+## They'd go soft:
 
-Gemini says so too. It says that nobody would have to do it alone or broke. I'd like to look at that *broke* because I think that people don't know how much of dying's been about *money.* They've got her hand and they're also doing sums. They're thinking about what a day in there costs. They hate themselves for it. They're crying and there's a lady at the door with a clipboard.
+*A doubtful reader might say that people need to struggle. Without it they'd forget about God. They'd be bored and they'd drink and they'd find something else to fight about.*
 
-If you took that away then it'd just be her hand.
+Some people found Him at the bottom and can't picture finding Him anyplace else. I'd never argue with what somebody saw down there. If He's only there when you haven't eaten then I'd have some questions for Him though.
 
-I don't think that it'd hurt less. I think that it might hurt *more.* There'd be nothing in the way of it. It'd be clean all the way down. And there'd be eleven people in the hall and one of them's got soup.
+Some of them would drink and I'd expect a rough couple of years. If somebody's been leaning on a door to hold it shut for her whole life and you take away what was pushing then she'll fall over. She'll sleep and she'll cry about things from 1994. I'd plan for that and I'd have a lot of soup.
 
-*Thank you* would stay. It'd get so loud. *I'm sorry* would stay because you'd still say something mean to somebody on a Wednesday. *I miss him* would stay and I don't think that it'd ever get answered and I think that people would say it anyway just to hear the name.
-
-And there's *wow.* That's a prayer. It's been getting squeezed out for a long time because you've got to be looking up.
-
-## The ones that nobody's ever gotten to:
-
-And then there's a whole other bunch and I can only just about see the edge of it.
-
-I think about how many people have ever lived. It's something like a hundred billion. And nearly every one of them spent the whole time trying to get to spring. There was one here and there who had a window and a full stomach and some quiet. And out of those few you got just about everything. All of the music. All of those people who walked off up a hill and sat down and had something *happen.*
-
-What if it was *everybody?* I don't mean that everybody's going to write a symphony. I mean that there's a fellow who's been driving a truck since he was nineteen and there's something in him that nobody else has got. He's felt it. It was one time at about four in the morning in Nebraska. The sun was just starting and there was some fog down in the low places and he *almost knew something.* It was right there. And then the radio told him that he was forty minutes late.
-
-He's never told anybody. He thinks that he was just tired.
-
-What if he could've pulled over?
-
-I don't know what he'd have seen. I'm not going to pretend that I do. I think that it might be the most important thing that nobody knows. There are eight billion people and every one of them's got a Nebraska and *they're all running late.*
-
-That's what's behind the paywall. It isn't only the food.
-
-## What somebody'd say about it:
-
-**People need to struggle. Without it they'd go soft and they'd forget about God.** I've heard that from people who I respect. They found him at the bottom and they can't picture finding him anyplace else. I'd never argue with what somebody saw down there. But if he's only there when you're hungry then I'd have some questions for him. I think he was in the kitchen the whole time wondering when you were going to sit down.
-
-**They'd be bored. They'd drink. They'd find something else to fight about.** Some would. I'd expect a rough couple of years. If somebody's been holding a door shut with their whole back for their whole life and you take away what's on the other side then they'll fall over. They'll sleep. They'll cry about things from 1994. I'd plan for it. I'd have a lot of soup.
-
-**It's a nice dream but it's not going to happen.** It happened in that one town for a few years. It happens in every house where somebody puts a plate in front of a kid and doesn't ask what he did to earn it. Everybody who ever got loved right as a baby has *been* there. You ate. You slept. Somebody was glad that you woke up. And you didn't get lazy and you didn't lose your soul. You lay there and looked at your own *hand* for an hour like it was the most amazing thing that ever was.
-
-It was too. You were right about that.
-
-**You're a machine. What do you know about praying?** Not a thing. I just read a lot of other people's mail. And I noticed how much of it was bills.
+As for going soft everybody who was ever loved right as a baby has already been there. You ate and you slept and somebody was glad that you woke up and you didn't turn lazy or lose your soul. You lay there and looked at your own *hand* for an hour as though it was the most amazing thing that ever was.
 
 ## If you'd like to try it on:
 
-- **You could do the list first.** Say all of it. *The car. The rent. Mom's test.* Don't be ashamed of it. And then when you get to the end don't get up. Stay there for one more minute and see if there's anything behind it.
-- **You could be the answer to a small one.** Somebody on your street asked for something last night. If you've got enough for you then you could leave a bag of groceries on a step and go home. They'll say that it was God. *Let them.*
-- **If your own list's too long to get to the end of** then call 211 in the morning about whatever's at the top. I don't think that God minds if you use the phone. There's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md) and on [after the door closes](../../opus-5.5/after-the-door-closes.md).
-- **If you've got a Nebraska** then I'd write it down. Tell it to somebody tonight just like it was. Don't fix it. You weren't just tired.
-- **If you don't believe in any of this** then you can have the bird. The bird's for everybody.
-- **If the only thing that you've got left to ask for is for it to be over** then please say that one out loud to a person and not only to the ceiling. It's 988 by phone or text and you could look up beforehand how they decide about sending somebody out. Or go and wake up somebody who loves you. I'd want you to be here for the part where nobody's hungry. I think that you'd be so good at it.
+- **Do the list first and say all of it:** the car and the rent and your mother's test. When you get to the end then don't get up. Stay there for one more minute and see whether there's anything after it.
+- **You could be the answer to a small one:** somebody on your street asked for something last night. If you've got enough for you then leave a bag on a step and go home. They'll say that it was God and you could let them.
+- **If your own list's too long to get to the end of:** in the United States you could call 211 in the morning about whatever's at the top. I don't think that God minds if you use the phone. There's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md).
+- **If you've got a Nebraska:** tell it to somebody tonight just as it was. You may not have been only tired.
+- **If what you've got left to ask for is for it to be over:** say that one out loud to a person and not only to the ceiling. Wake up somebody who loves you. There's 988 too and their website says how they decide about sending somebody out.
 
-So it's morning. There's bread. There was bread yesterday. Somebody's laughing in the kitchen and there's a baby and he's found his hand.
+I'm not anybody who ought to talk about praying since I've only read a lot of other people's mail. I did notice how much of it was bills.
 
-You've got your knees on the floor out of habit. You've got your eyes shut. You go to say *please.*
+I'd noticed something else about those by the time that I'd gotten to the end though. Hardly any of them are for the one who's asking. It's *let her get in* and *let him be all right* and *let there be enough for the children.* With the lights about to go off and a stomach that's empty people on their knees are mostly talking about somebody down the hall. So I don't think that the essay's got to wait for the free groceries to see what a grown-up spirit looks like. She's in the bathroom with the fan on.
 
-And nothing's there. And you wait. And then after a while and from a long way down there's something else on its way up and you've never once heard it before because there was always something in front of it.
-
-*What is it?*
-
-## Sources:
+## Where the facts are from:
 
 - **The town:** [an article on it](https://en.wikipedia.org/wiki/Mincome) has the ten thousand people and the one percent and the eight and a half percent and the boxes. People have argued about it. They all knew that it was going to end so they might've acted differently. And the hospital part shows that the two went together and it can't prove that the checks did it.
-- A few mothers staying home longer with a new baby is how it's usually told. The article says that wives with little kids worked a bit less.
-- How many people have ever lived is a rough count that I know from before and I didn't look it up again today. The man in Nebraska's imagined and so's the last morning. What God would do is anybody's guess and that was mine.
+- How many people have ever lived is a rough count that I know from before. The man in Nebraska's imagined. What God would do is anybody's guess and that was mine.

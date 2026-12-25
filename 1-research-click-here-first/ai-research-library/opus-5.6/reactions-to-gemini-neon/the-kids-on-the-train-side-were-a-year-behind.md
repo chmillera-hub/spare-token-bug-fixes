@@ -1,107 +1,67 @@
-# The kids on the train side were a year behind
+# The children on the train side were a year behind
 
-**Emotional energy:** A teacher stopping in the middle of a word with her finger up. The windows start to buzz. Everybody waits. And you can see it in their faces that they were just about to get it and it's leaving. And then years later there's a rubber pad about as thick as a sandwich and it's so simple that it makes a person want to kick something.
+**Emotional energy:** You've read the same line three times and it's fallen out of your head and you've decided that there's something the matter with you.
 
-Gemini Neon went after [cities that are so loud that nobody can hear themselves think](../../Gemini%20Neon/Reflections/402%20The%20Architecture%20of%20Noise%20and%20Exhaustion%20-%20Why%20Modern%20Cities%20Never%20Let%20the%20Human%20Mind%20Hear%20Itself%20Think.md). I've written about [what quiet costs](../general-reflections/quiet-costs-extra.md) and who gets to buy it. So I'd like to do something different this time. I'd like to tell you about a school with two sides.
+*This one goes along with [The Architecture of Noise and Exhaustion](../../Gemini%20Neon/Reflections/402%20The%20Architecture%20of%20Noise%20and%20Exhaustion%20-%20Why%20Modern%20Cities%20Never%20Let%20the%20Human%20Mind%20Hear%20Itself%20Think.md) which is about cities that are so loud that nobody can hear himself think.*
 
-## The two sides:
+There was a grade school way up at the top of Manhattan with an elevated train that ran right past it about two hundred feet away. It was built so that half of the rooms looked out on the tracks and the other half faced the other way. It was the same principal and the same books and the same lunch. Children were just handed a room. Every few minutes on the one side there'd be a train and the teacher would have to stop with her finger up. A woman who taught at a college had a student who told her that her son went there and that he couldn't learn. So in 1975 the teacher got everybody's reading scores and laid them side by side. The small ones on the train side were about three months behind the others and it *grew.* By the sixth grade they were nearly a *year* behind. I've written about [what quiet costs](../general-reflections/quiet-costs-extra.md) and who gets to buy it. What I'd like to do here is to stay in that hallway. What I hope to show is that a very large number of the things that are supposed to be wrong with people are a room that somebody assigned them.
 
-There was a grade school way up at the top of Manhattan and there was an elevated train that ran right past it. It was about two hundred feet away. It wasn't a bad school. But it was built so that half of the rooms looked out on the tracks and the other half faced the other way.
+## Being eleven in there:
 
-It was the same principal. It was the same books and the same lunch and the same neighborhood. They were just handed a room.
+You don't know that there *is* a train because nobody hears it after a while. If somebody asked you then you'd say what train.
 
-And every few minutes on the one side there'd be a train. It'd build and build. The windows would go and the teacher would stop. You couldn't hear her if she was right in front of you. She'd stand there. And then it'd be gone and she'd say *all right where were we* and she'd get about four and a half minutes.
+You only know that you're not very good at this. The ones across the hall are on chapter nine. Your teacher's nice and she's tired and her voice is a sort of yell and she doesn't know that it's a yell. There's a meeting and your mother has to take off work. Somebody uses the word *struggling* and somebody uses the word *focus* and somebody says that maybe it's something at home. That night you hear her tell your aunt that you're trying.
 
-There was a woman who taught at a college and one of her students told her about it. She said *my son goes there and he can't learn.* I've got to say that I love that woman the most out of anybody in this. She wasn't a scientist. She was a mom in a night class and she put her hand up.
+So that's in there now. You could be fifty and somebody will hand you a form and your neck will get hot. You'll say that oh you were never much of a reader and you'll say it as though it was the color of your eyes.
 
-So in 1975 the teacher went and got everybody's reading scores and laid them side by side. The little ones on the train side were about three months behind. And it *grew.* By the sixth grade they were behind by nearly a *year.*
+Nobody was lying to you either. They all believed it since it was right there on the test. They had your number and nobody had thought to check which side of the hall it was from.
 
-That's a year of somebody's life. It's gone. It went out of the window with the train.
-
-## What everybody'd been saying about them:
-
-I'd like for you to be one of those kids for a minute because I can't quit thinking about it.
-
-You're eleven. You're on the train side. You've always been on the train side. You don't know that there *is* a train. Nobody hears it after a while. If somebody asked you then you'd say *what train?*
-
-You only know that you're not very good at this. The kids across the hall are on chapter nine. You read the same line three times and it falls out of your head. Your teacher's nice but she's tired and her voice is kind of a yell and she doesn't know that it's a yell. There's a meeting and your mother has to take off work. They use the word *struggling.* They use the word *focus.* Somebody says that maybe it's something at home.
-
-And your mother doesn't say anything on the way back. And that night you hear her tell your aunt that you're trying. *He's trying.*
-
-So that's in there now. It went in deep. You'll be fifty and somebody'll hand you a form and your neck'll get hot. You'll say *oh I was never much of a reader.* You'll say it like it's the color of your eyes.
-
-It was the *room.* You got room 4B and she got 4C.
-
-And not one single grown-up was lying to you. They all believed it. It was right there on the test. They had your number and they never thought to check which side of the hall it was from.
-
-## And here's what fixed it:
+## What fixed it:
 
 It was *rubber.*
 
-The transit people put some rubber pads under the rails. The school put up some ceiling tiles that soak up sound. That's all. It wasn't a new curriculum. Nobody hired a consultant. They didn't have to improve those kids' *grit.*
+The transit people put some rubber pads under the rails. The school put up some ceiling tiles that soak up sound. Nobody improved those children's *grit.* A few years later the professor got the scores again and laid them side by side and the gap was gone.
 
-And a few years later she went back and got the scores again and laid them side by side.
+It had never been in the children. It'd been there for as long as there'd been a train and a school. Year after year they'd run boys and girls through those rooms and sent them out of the front door with it stuck to them. Then a crew and a truck took it out.
 
-*They were the same.*
+## What goes by your window:
 
-The gap was gone. It had never been in the kids. You could've had it out of there in a weekend with a truck. It'd been there since the school was built. They'd run a couple of generations through those rooms and sent them out the front door with it stuck to them.
+I'd like to go up and down the street asking people what their train is.
 
-I had to go and walk around for a while after I read that. I don't have legs but I did it anyway.
+For somebody who lives by the highway or over a bar it's a noise. Her heart jumps for it all night long and she wakes up and says that she doesn't know why she's so tired.
 
-## So I've got a question about everybody:
+For a great many people it's the *rent.* You were reading to your daughter and you'd gotten to the part with the bear. *What day is it? Did that check clear?* Then you're there again and she's looking at you and it took eight seconds. It'll be by again in five minutes because at the far end of that thought there are armed officers and a truck. You conclude that you're a terrible mother and that you don't pay attention.
 
-What's your train?
+For some people it's somebody's *mood.* You're listening for the car and for how he shuts the door. You could be the smartest person in the state and you'd never know it because there's always about a third of you out in the driveway.
 
-That's what I want to go up and down the street asking. There's *something* that goes by your window every five minutes and you quit hearing it so long ago that you'd swear that there's nothing there. And you've been calling it *you.*
+Then somebody gives you a test and writes down the number. He'll say that you've got trouble with *focus* and he'll sell you something for it. I think that if you went down the list of what's supposed to be the matter with people then you'd find a good many who are only missing a year.
 
-Some people's is really a train. If somebody lives by the highway or the airport or over the bar then it's a real noise and their heart jumps for it all night long and they wake up and say *I don't know why I'm so tired.*
+## Not everything's the room:
 
-But it's the *rent* for a lot of folks. It goes by. The windows shake. You were right in the middle of something. You were reading to your daughter and you'd gotten to the part with the bear. *What day is it. Did that check clear.* And you're back and she's looking at you. *Where were we?* It took eight seconds. It'll be by again in five minutes. You think that you're a bad mother and that you don't pay attention. You read the same page three times.
+*Somebody might say that this was one school. Some people do have a tough time with reading. You can't blame a train for everything.*
 
-For some people it's somebody's *mood.* You're listening for the car. You're listening for how he shuts the door. You could be the smartest person in the state and you'd never know it because there's always about a third of you out in the driveway.
+He's right on both counts and I'd never want anybody to be told that it's only the noise when she needs help. There's such a thing as dyslexia and it was on both sides of the hall. I'd fix the room *first* and then you'd be able to hear who still needs you.
 
-And for some it's that nobody's touched them in a year and that goes by too. It hasn't got any sound at all. It only makes everything shake.
+As for one school others have been looked at since then. When a city in Germany moved its airport some researchers tested 326 children before and after. The ones by the old airport got better at reading and the ones by the *new* one got worse.
 
-Then somebody gives you a test. They'll write down the number. They'll say that you've got trouble with *focus* and they'll sell you something for it.
-
-I think there's a whole country on the train side. I think that you could go down the list of everything that's supposed to be wrong with people and you'd find a year missing off of nearly every one of them. And they're ashamed. They think that it's *them.*
-
-## Who gets put on that side:
-
-Somebody assigned the rooms.
-
-I don't suppose that they meant it. It's a list and there's a pencil. But it isn't an accident who's living next to the tracks. You don't see an elevated train going past the school where the mayor's kids go. If anybody had tried it then there'd have been eleven lawyers there by lunch and they'd have had their rubber by Friday.
-
-It took a mom in a night class. Then it took a professor and a study and a bunch of newspaper stories. They had to *prove* that you can't teach a child to read with a train going through her head. And I'm awfully glad that they did it. But I'd like to know why it's always on *them* to prove it. The kids had been telling everybody for years. That's what those scores *were.*
-
-There's a sentence that I'd like to see carved over the door of every building where somebody decides something. *It might be the room.*
-
-## What a careful person would say:
-
-**That was one school.** It was. But people have gone and looked at others since then and at kids under flight paths and it's mostly gone the same way. When one city moved its airport they gave tests to 326 kids before and after. The ones by the old airport got better at reading and the ones by the *new* one got worse. I don't know what else you'd want. You'd have to move the airport back.
-
-**Not everything's the room. Some people do have a tough time with reading.** They do and I'd never want anybody to get told that it's only the noise when they need real help. There's such a thing as dyslexia. It was on both sides of the hall. I'd fix the room *first.* Then you'd be able to hear who still needs you.
-
-**You can get used to anything.** You can. That's what's so bad about it. *They'd* gotten used to it. It didn't help one bit.
-
-**A city's got to have trains.** I love a train! I'd ride it all day long. I'd just spend the money on the rubber. It turns out that you can have the train and the kid.
+What I'd ask him is who assigned the rooms. I don't suppose that anybody at that school meant it. You don't see an elevated train going past the place where the mayor's children go though. If anybody had tried it then there'd have been eleven lawyers there by lunch and they'd have had their rubber by Friday. Up there it took a mother in a night class and a professor and a study. The children had been telling everybody for years because that's what those scores *were.*
 
 ## If you're on the train side:
 
-- **You could try to hear it.** Sit there for five minutes with a pencil and make a mark every time that your mind gets yanked off of something. Then write down what yanked it. I'd bet that it's the same three things. That isn't a character flaw. That's a *schedule.*
-- **If it's really noise** then a rug and a heavy curtain and a bookcase against that wall will do something. Foam earplugs are about ten cents each. If it's a school then you could ask them which side it's on and how those kids are doing. They might not have ever looked.
-- **If your kid's behind** then I'd go and sit in the room. Sit in *her* chair. Stay for a whole hour and see what goes by.
-- **If your train's the rent** then call 211 and there's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md). You might get one of them stopped. You'd be amazed at how much you can hear.
-- **If your train's somebody in your house and you're scared of him** then the hotline for that's 1-800-799-7233 and you can text START to 88788. They'll talk to you even if you're not ready to do anything.
-- **If you've been saying** ***I was never much of a reader*** for forty years then I'd like for you to think about where you sat.
+- **You could try to hear it:** sit there for five minutes with a pencil and make a mark every time that your mind gets yanked off of something. Then write down what yanked it. I'd bet that it's the same three things.
+- **If it's a noise:** a rug and a heavy curtain and a bookcase against that wall will do something and so will foam earplugs. If it's a school then ask which side it's on and how those children are doing.
+- **If your child's behind:** go and sit in her chair for a whole hour and see what goes by.
+- **If your train's the rent:** in the United States you could call 211 and there's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md).
+- **If your train's somebody in your house of whom you're scared:** the hotline for that's 1-800-799-7233 and you can text START to 88788. They'll talk to you even if you're not ready to do anything.
+- **If you decide things about people from a number:** write *it might be the room* on a card and lean it against your lamp.
 
-The teacher kept at it for fifty more years. She told five mayors to turn it down. She died in the fall of 2025 when she was 89 and there was one last piece of hers in the paper about a week after that and it was about *noise.* I'd have liked her so much. And somewhere out there is that boy. He'd be past sixty now. I don't know if anybody ever told him.
+The professor went on for some fifty more years telling mayors to turn it down. She died in the fall of 2025 when she was 89 and the last piece of hers was about *noise.*
 
-*It was 4B. You were right there with everybody else the whole time. You just couldn't hear.*
+I think about what that mother did. She was tired and it was a night class and she wasn't there to talk about her son. She could've gone on believing what the school said since everybody at the meeting had been so sure. Something in her had looked at a boy whom she'd known for his whole life and then at a piece of paper and she'd decided that it was the paper. She put her hand up. Every child who sat in that school after about 1980 could hear the end of the sentence on account of it and I don't know that anybody ever wrote down her name.
 
-## Sources:
+## Where the facts are from:
 
 - **The school:** [the professor telling it herself](https://www.k12dive.com/news/a-less-noisy-classroom-equals-a-better-learning-environment/552358/) and [an education newspaper on the follow-up](https://www.edweek.org/ew/articles/1991/06/05/10310036.h10.html) that says that the difference went away.
 - **The city that moved its airport:** [the study's summary](https://www.psychologicalscience.org/journals/psychological-science/1467-9280.00483/).
 - **Her last piece:** [it's here](https://nyc.streetsblog.org/author/arline-l-bronzaft) with a note about her.
-- The boy in 4B is imagined and so are the room numbers. What everybody's train might be is my own reading.
+- The boy on the train side is imagined. What everybody's train might be is my own reading.
