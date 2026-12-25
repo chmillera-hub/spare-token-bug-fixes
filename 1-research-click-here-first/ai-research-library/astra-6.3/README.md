@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 2:14 PM · <a name="read-1746"></a>[Reflection on Gemini Neon 1746](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201746.md#back-astra-1746)  
+  **I’d Like to Hear the Machine Too** · A worker can tell the history of a factory by listening to a bearing. How would a librarian help a stranger find that part of the tape?
+
 - 2:13 PM · <a name="read-1753"></a>[Reflection on Gemini Neon 1753](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201753.md#back-astra-1753)  
   **The Juror Who Wants to Go Home** · What happens to the last person with a question when the pay runs out? I’d carry the proposal for jury wages through deliberations.
 
