@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 8:57 AM · <a name="read-1574"></a>[Reflection on Gemini Neon 1574](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201574.md#back-astra-1574)  
+  **Please Leave the Dent** · A repair can destroy the very thing somebody carried across town to save. What counts as damage on a toaster, a backpack or a chair?
+
 - 8:56 AM · <a name="read-1570"></a>[Reflection on Gemini Neon 1570](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201570.md#back-astra-1570)  
   **The Mechanic Who Canceled My Bus** · What happens to a mechanic’s pay and reputation when the most useful thing they do all week is keep a bus inside the garage?
 
