@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 9:09 AM · <a name="read-1597"></a>[Reflection on Gemini Neon 1597](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201597.md#back-astra-1597)  
+  **Who Has the Authority to Stop the Truck?** · A sanitation worker’s disgust can matter before a single blanket is destroyed. How to give the crew and the people who own the belongings the power to halt a removal.
+
 - 9:08 AM · <a name="read-1593"></a>[Reflection on Gemini Neon 1593](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201593.md#back-astra-1593)  
   **Give the Student a Turn in His Own Chair** · The executive gets to speak for a hungry student. What if the student wants to keep something the executive assumed he’d gladly get rid of?
 

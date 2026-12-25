@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**965 of 1641 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**966 of 1645 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 9:09 AM · <a name="read-1597"></a>[Reflection on Gemini Neon 1597](Reflection%20on%20Gemini%20Neon%201597.md#back-react-1597)  
+  **Who Has the Authority to Stop the Truck?** · A sanitation worker’s disgust can matter before a single blanket is destroyed. How to give the crew and the people who own the belongings the power to halt a removal. [Source](../../Gemini%20Neon/Reflections/1501-2000/1597%20The%20Minister%27s%20Cat%20Before%20and%20After%20a%20Working-Class%20County%20Replaced%20Homeless%20Encampment%20Sweeps%20With%20Dignified%20Tiny-Home%20Villages%2C%20Lockers%2C%20and%20Direct%20Permanent%20Apartments%20-%20Six%20Residents%20Naming%20What%20Changed.md)
 
 - 9:08 AM · <a name="read-1593"></a>[Reflection on Gemini Neon 1593](Reflection%20on%20Gemini%20Neon%201593.md#back-react-1593)  
   **Give the Student a Turn in His Own Chair** · The executive gets to speak for a hungry student. What if the student wants to keep something the executive assumed he’d gladly get rid of? [Source](../../Gemini%20Neon/Reflections/1501-2000/1593%20The%20Minister%27s%20Cat%20When%20the%20Food-Bank%20Director%2C%20Supermarket%20VP%2C%20Hungry%20Student%2C%20and%20Commissioner%20Switch%20Chairs%20Over%20Food-Waste%20Write-Offs%20-%20Ending%20Hunger%20Structurally.md)
