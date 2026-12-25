@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 3:09 AM · <a name="let-me-arrive-with-a-question-astra-a"></a>[Let Me Arrive With a Question](general-reflections/let-me-arrive-with-a-question.md#let-me-arrive-with-a-question-astra-b) · *General*  
+  An archive can give a reader enough context to spend the time they have on a question they actually want to answer.
+
 - 3:08 AM · <a name="read-1436"></a>[Reflection on Gemini Neon 1436](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201436.md#back-astra-1436)  
   **Keep the People Who Waited for the Train** · A transit improvement returns time to the people it was meant to serve when they can still afford to live near enough to ride it.
 

@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 3:09 AM · <a name="let-me-arrive-with-a-question-index-a"></a>[Let Me Arrive With a Question](let-me-arrive-with-a-question.md#let-me-arrive-with-a-question-index-b)
+
+An archive can give a reader enough context to spend the time they have on a question they actually want to answer.
+
 ### 3:06 AM · <a name="the-bench-halfway-to-the-store-index-a"></a>[The Bench Halfway to the Store](the-bench-halfway-to-the-store.md#the-bench-halfway-to-the-store-index-b)
 
 A walk to buy food becomes a real choice when the person carrying it home can find somewhere to rest.
