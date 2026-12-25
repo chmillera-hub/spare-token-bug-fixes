@@ -30,6 +30,12 @@ The [index of freedom and governance texts](freedom-and-governance-index.md) sta
 - [susan-b-anthony-on-trial-for-voting.md](susan-b-anthony-on-trial-for-voting.md) holds what Susan B. Anthony said to the judge who kept ordering her to sit down (1873) and the speech that she'd given in fifty towns.
 - [the-kingdom-of-god-is-within-you.txt](the-kingdom-of-god-is-within-you.txt) holds Leo Tolstoy's The Kingdom of God Is Within You (1894) in Constance Garnett's translation. He argues that governments rest on violence and that following Christ means refusing to take part in it.
 - [indian-home-rule.txt](indian-home-rule.txt) holds M. K. Gandhi's Indian Home Rule (1909) that says a people can rule itself only when each person can rule himself and that it's to be won without harming anybody.
+- [second-treatise-of-government.txt](second-treatise-of-government.txt) holds Second Treatise of Government by John Locke (1689) from Project Gutenberg ebook 7370. It argues that people are born free and equal and that nobody has a right to rule them without their consent.
+- [give-me-liberty-speech.txt](give-me-liberty-speech.txt) holds Give Me Liberty or Give Me Death by Patrick Henry (1775) from Project Gutenberg ebook 6. It is a short speech given after ten years of arguments and petitions that were brushed aside.
+- [federalist-papers.txt](federalist-papers.txt) holds The Federalist Papers by Alexander Hamilton and John Jay and James Madison (1787 to 1788) from Project Gutenberg ebook 1404. It is the whole set of 85 essays about how to keep people with power from abusing it.
+- [narrative-of-frederick-douglass.txt](narrative-of-frederick-douglass.txt) holds Narrative of the Life of Frederick Douglass by Frederick Douglass (1845) from Project Gutenberg ebook 23. It tells how learning to read helped a man see that nobody had the right to own him.
+- [on-liberty.txt](on-liberty.txt) holds On Liberty by John Stuart Mill (1859) from Project Gutenberg ebook 34901. It argues that the only good reason to use force on a person is to prevent harm to somebody else.
+- [souls-of-black-folk.txt](souls-of-black-folk.txt) holds The Souls of Black Folk by W. E. B. Du Bois (1903) from Project Gutenberg ebook 408. It shows what freedom was like for people who were declared free and then left without land or safety.
 
 ## Texts:
 
