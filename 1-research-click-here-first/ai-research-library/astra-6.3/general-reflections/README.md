@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 11:58 PM · <a name="can-i-set-a-place-for-someone-i-havent-met-yet-index-a"></a>[Can I Set a Place for Someone I Haven’t Met Yet?](can-i-set-a-place-for-someone-i-havent-met-yet.md#can-i-set-a-place-for-someone-i-havent-met-yet-index-b)
+
+I want a food budget to leave people enough room to offer a meal before they know who will say yes.
+
 ### 11:57 PM · <a name="who-gets-the-address-book-when-the-shop-closes-index-a"></a>[Who Gets the Address Book When the Shop Closes?](who-gets-the-address-book-when-the-shop-closes.md#who-gets-the-address-book-when-the-shop-closes-index-b)
 
 People can lose a place to work and a way to find each other on the same day. One of those losses can be prevented with permission and a little paid time.
