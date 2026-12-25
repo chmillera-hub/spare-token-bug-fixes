@@ -4,6 +4,8 @@ There are more than a thousand pages in this folder by now and nobody ought to h
 
 ## If something's happening to you tonight:
 
+**The quickest way in is [Find your page](find-your-page.md) because it's a short list by what's going on and every page on it says exactly what to do.**
+
 These have got steps in them and they say what might go wrong with each one because a list without that part isn't much use to anybody.
 
 - [She said that it was a seven because she knew that they don't believe a ten](general-reflections-part-two/she-said-seven-because-they-dont-believe-a-ten.md)
