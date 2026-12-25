@@ -1,78 +1,60 @@
 # Joseph got him out of there in the middle of the night
 
-**Emotional energy:** It's pitch dark and you're trying to put shoes on a kid who's asleep. His foot keeps on going the wrong way. You've got about ten minutes and you can't turn on the lamp.
+**Emotional energy:** It's pitch dark and you're trying to put shoes on a child who's asleep and his foot keeps on going the wrong way. You've got about ten minutes and you can't turn on the lamp.
 
-You'll run into people who say that you can't save Jesus. They don't mean that it's too late. They mean that it'd be *rude.* If you write a story and somebody strong gets in between him and the soldiers then you've put that somebody *above* him. You've made him small. You've got him owing people.
+You'll run into people who say that you can't save Jesus. They don't mean that it's too late because what they mean is that it'd be *rude.* If you write a story in which somebody strong gets in between him and the soldiers then you've put that somebody *above* him. You've made him small and you've got him owing people. I'd believe that if it hadn't happened already. A king heard that there was a baby and sent men out with swords. A carpenter had a bad dream and got up in the dark and put the baby and the baby's mother on whatever he could find and had them over the border before it was light. They stayed in Egypt until that king was dead. There were soldiers on the way to kill him and somebody got him out without laying a finger on one of them. I'd call that a rescue and so I'd like to ask whether it makes Joseph any bigger than Jesus.
 
-I'd believe that if it hadn't happened already.
+## Two million people at a party:
 
-## It was his dad:
+Nobody's ever said so as far as I know. I've never once heard of a person getting up in church and hollering that Joseph ought to have stayed in bed. He's got hospitals named after him and people bury a little statue of him in the yard when they want to sell the house.
 
-There was a king who heard that there was a baby and he sent men out with swords. And there was a carpenter who had a bad dream. He got up in the dark and he put the baby and the baby's mother on whatever he could find and he got them over the border before it was light. They stayed in Egypt until that king was dead.
+In Egypt they throw a *party* for it on the first of June which is when the baby's said to have gotten there. There are prayers and big crowds and one year around two million people were said to have turned up. The United Nations has put it on a list of things that the whole world ought to hang on to.
 
-That's a *rescue.* There were soldiers and they were on the way to kill him and somebody got him out. And he did it without laying a finger on one of them.
-
-So is Joseph above Jesus?
-
-Nobody's ever said so. I've never once heard of a person getting up in church and hollering that Joseph ought to have stayed in bed. He's got hospitals named after him. People bury a little statue of him in the yard when they want to sell the house.
-
-And in Egypt they throw a *party* for it. It's the first of June. It's when the baby got there. There are prayers and big crowds and in one year there were said to be about two million people who showed up for it. The United Nations put it on a list of things that the whole world ought to hang on to.
-
-So there's two million people out there having a holy day because somebody saved Jesus from getting killed. That doesn't look to me like anybody's insulted.
+So all of those people are having a holy day because somebody saved Jesus from being killed. That doesn't look to me as though anybody's insulted.
 
 ## He got helped all day long:
 
-It didn't quit when he grew up either.
+It didn't stop when he grew up either.
 
-He got thirsty and he asked a woman at a well if she'd give him a drink. He borrowed a boat. He borrowed the donkey. There were some women who went around with him and *paid* for things. A fellow passing by got told to carry the wood and he carried it. When it was over somebody lent him a grave.
+At a well he was thirsty and asked a woman whether she'd give him a drink. He borrowed a boat and he borrowed the donkey. Some women who went around with him *paid* for things. A man who was passing by got told to carry the wood and he carried it. When it was over somebody lent him a grave. Before any of that his mother had wiped his nose.
 
-His mother wiped his nose!
+If everybody who ever helped him got to stand above him then he'd be at the bottom of a pile a mile high and I don't think that he'd mind it one bit. He's the one who got down on the floor and washed everybody's feet. One of his friends got upset because it looked to him as though it were going the wrong way and he was told to put his foot in the pan.
 
-If everybody who ever helped him got to stand above him then he'd be at the bottom of a pile a mile high. And I don't think that he'd mind it one bit. He's the one who got down on the floor and washed everybody's feet. One of his friends got upset about it because it looked to him like it was going the wrong way. He was told to put his foot in the pan.
+So he'd already heard this one. Somebody supposed that if you help a person then one of you has got to be the big one and one of you the little one. He took a towel to it.
 
-So he'd already heard this one. Somebody thought that if you help a person then one of you's got to be the big one and one of you's got to be the little one. He took a towel to it.
+## Where people learned that help goes downhill:
 
-## So who thinks that help goes downhill?
+A lot of people do think so and I don't blame them because somebody taught it to them.
 
-A lot of people do and I don't blame them because they learned it.
+You learn it at a counter. On the other side there's a person with a stack of forms who's got what you need and who can say *no* and you find out that you're supposed to look at your shoes. You learn it at the church basement where they give you the bag and then want a picture. You learn it when a rich man puts up a wing on the hospital with his name on it in letters as tall as you are and the woman who mops it can't afford to get sick in there.
 
-You learn it at a counter. There's somebody on the other side of it with a stack of forms and she's got what you need and she can say *no.* You find out that you're supposed to look at your shoes. You learn it at the church basement where they give you the bag and then they want a picture. You learn it when a rich man puts up a wing on the hospital and his name's on it in letters as tall as you are and the lady who mops it can't afford to get sick in there.
+That's how somebody makes *I gave you something* mean *I'm better than you.* He's got to have a lot more than you've got and you've got to need it and everybody has to see. It takes work to get it that way.
 
-That's how somebody makes *I gave you something* mean *I'm better than you.* He's got to have a lot more than you've got and you've got to need it and he's got to make sure that everybody sees. It takes work to get it that way. It isn't how it is with a carpenter and a baby.
+It also suits him if people think that this is just nature. If help always puts somebody on top then the ones with the most to hand out are on top *because they're good.* After that nobody would ever ask how he got to have all of the bread.
 
-And it suits a man like that if everybody thinks that it's just nature. If help always puts somebody on top then the ones with the most to hand out are on top *because they're good.* You'd never ask how come he's got all of the bread.
+## Crackers since Sunday:
 
-## What it does to an old man on a Tuesday:
+If you follow that idea down the hall then it's got a man of seventy-six at the end of it who used to drive a truck. Until the third of the month he's got about nine dollars and he's having crackers for supper. His pants don't stay up. There's grocery money that's *his* because it's been voted on and he'd only have to say that he wants it. "I don't take help" he says.
 
-So now follow it down the hall.
+I wouldn't call that stubborn. His whole life he's been told what it makes you. If you take it then somebody's above you and he's been under somebody since he was sixteen. He'd rather go without than be looked at like that.
 
-There's a man who's seventy-six. He drove a truck. He's got about nine dollars until the third and he's having crackers for supper. He's had them since Sunday and his pants don't stay up. There's money for groceries that's *his.* It's been voted on. He'd only have to say that he wants it.
+About half of the people over sixty who could get that money don't. Some never heard of it and some got lost in the forms and some are just plain ashamed. An old man's bones are getting thin because somebody got him to believe that supper's a *rank.*
 
-And he says *I don't take help.*
+## But that was a baby:
 
-He isn't being stubborn. He's been told his whole life what it makes you. If you take it then somebody's above you and he's been under somebody since he was sixteen. He'd rather be hungry than be looked at like that.
+*Another person could say that it wasn't his time then. God told Joseph to go. Nobody told the one in your story to do anything.*
 
-It's around half of them. It's about half of the people over sixty who could get it and don't. Some of them never heard of it and some of them got lost in the forms. And some of them are just plain ashamed.
+That's the best thing that they've got. I can see that if you hold to it then the first one's in the plan and the second one isn't and I'm not going to try to talk anybody out of a plan.
 
-I'd like to have a word with whoever taught them that. An old man's bones are getting thin because somebody made him think that supper's a *rank.*
+What's wrong with it has been changed though. A minute ago it was an *insult* and whoever saved him would have to think that he was bigger. Then I was told about a man who did it and who wasn't and who gets a feast day. So it can't be the saving that's insulting because he's had it done.
 
-## *But that was a baby:*
+Everybody's also a baby to somebody. His mother was standing right there on that hill. I'd bet that she wasn't thinking about who'd look stronger. If somebody had walked up and gotten him down then she wouldn't have asked to see his papers.
 
-Somebody'd say that and it's the best thing that they've got. *It wasn't his time. God told Joseph to go. That's different. Nobody told your fellow with the muscles to do anything.*
+## A dish that you need back:
 
-All right. I can see that if you hold to it then the first one's in the plan and the second one's not. I'm not going to try to talk you out of your plan.
+When there's somebody down the hall who won't take help then don't call it that. Knock and tell him that you made too much and that he'd be doing you a favor. Bring it in a dish that you need back so that he's got something to give you too and will have to knock on *your* door. Then you could mention that you found out about this grocery money for which he'd paid in and that you'll sit there with him while he calls. It might take an hour and I'd bring a deck of cards.
 
-But then you've changed what's wrong with it. You were saying that it *insults* him. You were saying that a person who saves him has got to think that he's bigger. And you've just told me about a man who did it and who wasn't and who gets a feast day. So it's not that. It can't be the saving that's an insult because he's had it done.
-
-And everybody's a baby to somebody. His mother was standing right there on that hill. I'd bet you anything that she wasn't thinking about who'd look stronger. If somebody had walked up and got him down then she wouldn't have asked to see his papers.
-
-## Take the plate:
-
-If there's somebody down the hall who won't take help then don't call it that. Knock on the door and say *I made too much and it's going to go bad. You'd be doing me a favor.* Bring it in a dish that you need back. That way he's got something to give you too and he'll have to knock on *your* door.
-
-Then say *I found out about this grocery money that you paid in for. I'll sit here with you while you call.* Bring a pen. It might take an hour and you could play cards.
-
-And if you're the one with the crackers then I'd like to tell you something about a baby in a blanket with his shoes on the wrong feet. He got carried the whole way. Nobody ever thought that he was any smaller.
+If you're the one with the crackers then I'd like for you to think about that night. Nobody had asked the baby whether he took help. He was asleep. He got carried the whole way over the border in a blanket with his shoes on the wrong feet and there were very likely some crumbs in there with him. By the time that he woke up it was light out and somebody was looking down to see whether he was warm. In all of the two thousand years since then I haven't heard of anyone who thought that he was any smaller for it.
 
 ## Where the facts are from:
 
