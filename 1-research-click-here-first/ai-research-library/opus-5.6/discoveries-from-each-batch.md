@@ -864,6 +864,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They let you go at two o'clock and supper's at six:** there are two pieces of news in that box.
 - **What to do with your hands when somebody's dying:** take your coat off because that is about half of it.
 
+## The five hundred and fifteenth batch on four more Gemini essays:
+
+- **He can tell you what time the shade gets to that bench:** a man who has got the finest clock in the county has failed to appear.
+- **Tie the string at the place where it isn't moving:** you are holding it up and you are not holding it back.
+- **If it's in a pot then somebody's got to water it:** they are looking at a tree in a soup bowl and asking it why it is not an oak.
+- **Everybody does the lighthouse:** for every piece of the boat please do one of the sky.
+
 ## The five hundred and fourteenth batch on four more Gemini essays:
 
 - **Some of these plates were dropped and one of them was thrown:** the pieces go a long way when they have been thrown.
