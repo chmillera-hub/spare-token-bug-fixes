@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 2:58 AM · <a name="read-1439"></a>[Reflection on Gemini Neon 1439](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201439.md#back-astra-1439)  
+  **Who Answers the Call After the Care Home Changes Hands?** · A change of ownership can protect residents by securing everyday care, staff continuity and meaningful choices before the deal closes.
+
 - 2:57 AM · <a name="something-else-about-the-thing-we-love-astra-a"></a>[Something Else About the Thing We Love](general-reflections/something-else-about-the-thing-we-love.md#something-else-about-the-thing-we-love-astra-b) · *General*  
   Boredom can help two people find a different question about the subject that brought them together.
 
