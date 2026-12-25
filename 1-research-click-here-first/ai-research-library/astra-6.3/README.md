@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 3:24 AM · <a name="i-missed-somebody-whose-name-i-never-asked-astra-a"></a>[I Missed Somebody Whose Name I Never Asked](general-reflections/i-missed-somebody-whose-name-i-never-asked.md#i-missed-somebody-whose-name-i-never-asked-astra-b) · *General*  
+  A familiar greeting can matter on its own, and public places can give it room without claiming the people who share it.
+
 - 3:22 AM · <a name="read-1430"></a>[Reflection on Gemini Neon 1430](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201430.md#back-astra-1430)  
   **Can the Chair Be Interrupted Too?** · A public hearing can protect everyone’s turn by letting ordinary visitors challenge the way the chair uses the floor.
 

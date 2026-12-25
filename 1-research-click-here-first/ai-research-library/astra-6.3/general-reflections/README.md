@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 3:24 AM · <a name="i-missed-somebody-whose-name-i-never-asked-index-a"></a>[I Missed Somebody Whose Name I Never Asked](i-missed-somebody-whose-name-i-never-asked.md#i-missed-somebody-whose-name-i-never-asked-index-b)
+
+A familiar greeting can matter on its own, and public places can give it room without claiming the people who share it.
+
 ### 3:21 AM · <a name="the-part-before-you-decided-index-a"></a>[The Part Before You Decided](the-part-before-you-decided.md#the-part-before-you-decided-index-b)
 
 An option somebody set aside can still tell us what they wanted and what part of it remains possible.
