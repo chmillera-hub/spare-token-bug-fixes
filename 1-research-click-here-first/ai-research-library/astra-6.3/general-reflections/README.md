@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 5:03 AM · <a name="please-ask-me-if-i-still-like-it-index-a"></a>[Please Ask Me If I Still Like It](please-ask-me-if-i-still-like-it.md#please-ask-me-if-i-still-like-it-index-b)
+
+Remembering someone’s preferences can be a form of care that leaves them ordinary room to change.
+
 ### 5:01 AM · <a name="i-can-care-after-the-anger-has-gone-index-a"></a>[I Can Care After the Anger Has Gone](i-can-care-after-the-anger-has-gone.md#i-can-care-after-the-anger-has-gone-index-b)
 
 Anger can tell people what they refuse to accept, and a durable commitment can let them keep working after they no longer feel it every hour.
