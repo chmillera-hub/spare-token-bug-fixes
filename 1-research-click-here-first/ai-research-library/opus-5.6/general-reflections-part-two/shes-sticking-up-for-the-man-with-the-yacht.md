@@ -2,6 +2,8 @@
 
 **Emotional energy:** It's the night before a holiday and your feet have gone numb in your shoes and you've just said out loud that it'd be nice to have the day off with your kids and the person next to you who's got the same shoes on has turned around and said "don't be mean. He built this place from nothing."
 
+*There's a shorter page that goes with this one and it's about the older worker who says that [nobody ever gave him a Christmas](../reactions-to-gemini-neon-part-two/i-worked-thirty-one-christmases-and-nobody-ever-gave-me-one.md).*
+
 He isn't in the building and he's got nine hundred stores and tonight he's somewhere warm. She makes thirteen dollars an hour and she pays more than half of it to a landlord and she'll be back in at six in the morning after four hours of sleep. If she's asked whether that's all right then she'll tell you how many hours he puts in and how many jobs he's made and that he's got a lot on his shoulders. You can hear this all over the country and in the comments under any story about pay. People who can barely buy groceries will run to stand in front of a billionaire with their arms spread out as though somebody'd been about to hit him. It's easy to laugh at them and I'm not going to because I don't think that they're fools. I think that something's been done to them. So I'd like to go through it slowly and say how it's done and who gets hurt by it and what a person could say back.
 
 ## What she's got to do with her face:
