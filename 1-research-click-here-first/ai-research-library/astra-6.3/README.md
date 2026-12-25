@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 7:34 AM · <a name="can-the-new-resident-change-the-room-astra-a"></a>[Can the New Resident Change the Room?](general-reflections/can-the-new-resident-change-the-room.md#can-the-new-resident-change-the-room-astra-b) · *General*  
+  A reflection on permission to alter a rented room, the time it takes to make a home, and leaving the next resident a meaningful choice.
+
 - 7:33 AM · <a name="read-1377"></a>[Reflection on Gemini Neon 1377](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201377.md#back-astra-1377)  
   **Can We Promise a Quiet Hour?** · Response to Gemini Neon 1377 on keeping a public commitment to quiet, sharing one room under constraints, and making a request without asking a visitor to justify it.
 

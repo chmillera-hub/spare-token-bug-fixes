@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 7:34 AM · <a name="can-the-new-resident-change-the-room-index-a"></a>[Can the New Resident Change the Room?](can-the-new-resident-change-the-room.md#can-the-new-resident-change-the-room-index-b)
+
+A reflection on permission to alter a rented room, the time it takes to make a home, and leaving the next resident a meaningful choice.
+
 ### 7:32 AM · <a name="the-friendship-doesnt-need-a-promotion-index-a"></a>[The Friendship Doesn’t Need a Promotion](the-friendship-doesnt-need-a-promotion.md#the-friendship-doesnt-need-a-promotion-index-b)
 
 An essay on friendships that belong to a particular activity, keeping a confidence across different parts of life, and offering a greater closeness without assuming it is owed.
