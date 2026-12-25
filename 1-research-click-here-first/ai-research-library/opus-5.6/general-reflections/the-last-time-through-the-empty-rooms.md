@@ -1,55 +1,47 @@
 # The last time through the empty rooms
 
-**Emotional energy:** Your own footsteps in a room that never used to have any sound.
+**Emotional energy:** The truck's running outside and you've told them that you only want to check. Your own footsteps are making a sound in a room where they never used to make one.
 
-## Going back in:
+If you've ever moved out of a place then you've done this. You say that you'll just be a second and you go back in alone. You know very well that nothing's been left because you swept it yourself. You go through every room all the same and you put your hand on things because something in you isn't finished. This page is about two walks like that. In the first one somebody takes as long as she likes. In the second she's got four minutes. I think that if you hold them next to each other then you'll see that an eviction takes something which isn't on any list of belongings and that hardly anybody has a word for.
 
-If you've ever moved out of a place then you've done it. The truck's loaded and somebody's got the engine going and you say "hang on. I just want to check" and you go back in by yourself. You aren't checking. You know that there's nothing in there because you swept it. You go through anyhow and you put your hand on things.
+## The first walk:
 
-It's a different house. That's what always gets me about it. It was full of your life about four hours ago and somebody pulled the plug out and it all ran down the walk and into a truck and what's left is just some *walls.* It's got an echo. You'd never noticed that the window in there was so big. There's a square on the wallpaper where it's darker because that was where the clock hung and there are four dents in the rug and you could put a table back down on them. And you're standing there and you can see the whole thing as plain as day going on around you. That's where he was sitting when he told you. She took her first steps from there to there. You look at the corner where the tree went.
+It's a different house without the furniture. It was full of your life about four hours ago and now it looks like a place where somebody could live. A rectangle's still on the wall where the picture was. Down by the back door are some pencil marks with dates next to them and you hadn't remembered until now that you can't pack a door frame.
 
-I've thought about what somebody's looking for in there. I think she's looking for *herself.* It's like when you pat your pockets.
+A good deal of what people know isn't really kept in their heads. They keep it in places. One stair creaks and each time that you stepped on it for nineteen years something small in you was told that you were home. If you'd like to remember your father then you don't go looking for him in your mind because it's much easier to stand by the back door. There he is with his boots off. Somebody once worked out that you can learn a very long speech by heart if you walk through a house that you know and leave one line in each room. People have been doing that without meaning to all of their lives.
 
-## What a house was holding:
+So what you're doing with your hand on the wall is something like collecting the mail. You go around to each of the places and you ask it for whatever it's been holding. One spot's got her first step in it and another's got where you were sitting when they called. Collecting all of that takes about forty minutes. Then you say something out loud to a room with nobody in it and you go out and pull the door until it clicks and you can walk to the truck.
 
-I'd say that a good deal of what you know you don't really keep in your head. You keep it in places. There's a stair that creaks and so every time that you stepped on it for nineteen years there was some little part of you that knew that you were home. If you want to remember your father then you don't go looking for him in your mind. You go and stand by the back door and there he is with his boots off. It's all been hung up around the place on hooks. So when you go then you're not only leaving a house. You're leaving most of your memory and you can't put that in a box.
+People who get to do that are usually all right. They cry at the first stoplight and by the second one they're arguing about where to eat.
 
-That's why people touch the walls. She'll put her hand flat on the door frame where the marks are. There's a pencil line and it says *Danny 6* and there's one a bit higher. I've known of somebody who took the whole board. He got a crowbar and he pried it off and he took it with him on his lap and they had to pay for that out of the deposit and he'd tell you that it's the only thing that he ever stole and he'd do it again.
+## The second walk:
 
-And if somebody's got the time to do that then I think it's a very good thing. It hurts but it's the kind that you'd want. You go from room to room and you say goodbye to it. I've heard of families who go through all together and each one says one thing that happened in there. "This is where I threw up on Aunt Carol." By the end of it they're all laughing and their faces are wet and somebody turns off the light. You could *leave* after that. You've picked yourself back up off of the hooks.
+Now it's another morning and she'd thought that she had until Friday.
 
-## Four minutes:
+Armed deputies are at the door and one of them's got a paper in his hand. Without being mean about it he told her that she's got twenty minutes and that was sixteen minutes ago. Two men in gloves whom she's never seen before are carrying her bed out sideways. She's got a trash bag and she's trying to *think* of what a person takes. So far she's put in the medicine and the birth certificates and a bag of rice and a lamp. She can hear her own heart and the little one's asking where the cat went.
 
-So I'd want you to take that and put a man in the door.
+With her arms full she goes past the back door and doesn't stop. Not until that night in the car does she remember the pencil marks.
 
-It's a different morning. She'd thought that she had until Friday. He's got a gun on and he's got a paper and he isn't mean about it. "You've got twenty minutes ma'am" and that was sixteen minutes ago. There are two fellows who she doesn't know and they've got gloves on and they're carrying her bed out sideways. Nobody's sweeping anything. She's got a trash bag in her hand and she's trying to think. She's got to get the medicine. She's got to get the papers. The boy's school things. She's grabbing whatever's in front of her and later on she'll find out that she saved an extension cord and a jar of olives.
+The law's got a list of what she's allowed to go back for. In some places they've got to keep her things for so many days if she can pay for the storage. Nobody's ever heard of a form where you could ask for your son to be nine again on the frame of a door. The marks had been perfectly safe there and now somebody's going to paint over them by the weekend because he's got a showing.
 
-She stops in the hall. She's looking at the door frame. She takes about one step toward it. "Ma'am" says the man.
+I believe that this is part of why people who've been put out like that will say years later that they can't remember much about the place. They'd left it all in the walls and no one let them go around and get it. Researchers have found that mothers who've been evicted are more likely to be depressed even two years afterward. I'd expect somebody to be when she's been handed the loss and was never given the goodbye.
 
-And that's it. It's shut. She heard the drill.
+## It's only walls:
 
-People will count up what somebody loses in one of those and I've done it myself and I've put down the couch and the deposit and the days off. I'd never thought to put down *that.* She didn't get to go back in. She's got nineteen years of herself hanging up in there on hooks and she never got to go around and take it down and it's going to go to whoever's next and he'll see some pencil marks and he'll paint over them. There've been a good many people who lost a home and years afterward they'll be lying in bed in some perfectly nice place and they're going through the old one in the dark. They go from room to room. They've never quit *looking.* Somebody'll say that she can't get over it. I don't think that it's that. I think that she never got her four minutes.
+People will tell you that home's where the heart is and that you take your memories with you. They mean it kindly and nearly all of them got to do the first walk.
 
-## It's just a building:
+You do take them with you if you're given the time to pack them. The difference between the two mornings isn't how much she loved the house. The woman in the first one was *leaving* and the one in the second was being *removed.* When you choose the day then a door's a thing that you go out through. When somebody else has chosen it then it's a thing that's been shut on your hand.
 
-*Home is where the heart is. It's just walls and a roof. You take your memories with you. People move all the time and they're fine. You can't expect the whole legal process to stop so that somebody can have a moment.*
+I've heard it argued that you can't stop a legal process so that everybody can have a moment. I'd like to say to whoever makes that argument that he's quite right about its being a process. Four people were paid to be there that morning and somebody had worked out what each of them would cost. Forty minutes for her would've cost about the same as the paint. No one had thought of it because the only person in the building who knew what the house was full of was the one with the trash bag.
 
-A lot of folks move and they're fine and I'd say that a big part of why they're fine is that they got to hang on until they were done. If you can pick when then it's a door that you're going out of. If you can't then it's a hole.
+What I'd really want is for there not to be a second walk at all and I don't mean a slower or a kinder one. A person ought not to have armed men in her kitchen over seven hundred dollars.
 
-And you do take them with you. But I'd like for you to try something. Think about your grandmother. Now where is she? I'd bet that she's in a *kitchen.* You didn't just see her standing out in some fog. There's a stove. There was a window over the sink with something growing in a jar. You take that away and see how much of her you've got left.
+## Forty minutes for somebody:
 
-I don't see why it couldn't stop. It's one morning. It'd cost somebody about an hour. There was a time when even if a man was going to be hanged they'd let him have his supper.
+Anybody who's about to leave a place and has got a choice about it shouldn't let the truck hurry him. Send them on ahead. Begin with the farthest room. You could take some photographs of the ordinary things because everybody's already got the ones of the birthdays. I'd get the light switch and the view from the sink and the crack that looks like Florida. If there's a frame with pencil on it then I'd bring a sheet of long paper and trace it.
 
-## Four minutes for somebody:
-
-If you're about to go and you've got any say in it then don't let the truck rush you. Send them on ahead. Go back in with nothing in your hands and do it properly and start from the farthest room. I'd say something out loud in each one. It doesn't matter what because the echo's going to say it back to you. Take a picture of the ordinary things and not the good ones. I'd get the light switch and the crack that looks like Florida. If there's a door frame then you know what I'd do.
-
-If it's happening to somebody who you know and there's a man in the door then you might be the one who's got her head on. She can't think. You could go in there and put your arm around her and say "what's the one thing?" She'll know. It won't be what you'd guess. And you could be the one who talks to him. I'd say it very quietly. "She raised three kids in there. Would you give her four minutes by herself? I'll stand right here with you and you can hold your watch." There are a lot of them who'd do that. There've been ones who took off their hats.
-
-If you're him then you've got that and nobody can take it away from you. It isn't in the paper but I've looked and it doesn't say that you can't. You could say "I've got to go and check something in the car."
-
-And if you're the one who's lying there in the dark and you're going through it again then I'd like to say that you're allowed to. You didn't get to finish. I'd go slowly this time because there's nobody in the door. I'd start with the back bedroom. Put your hand on the wall. Go on down the hall. There's the board and there's *Danny 6.* You could stay by that for as long as you want to. When you get to the front then I'd turn around and I'd look at it one more time and I'd get the light.
+If somebody whom you know has had the other kind then you could offer to take her back. She can't go in and yet the two of you can park across the street with the engine off while she tells it to you room by room. You'd be amazed at what's still in the walls when somebody who loves her is sitting there and nobody's looking at a watch. I'd bring a pencil because she'll know how tall he was since she can see it with her eyes shut and a new door frame won't mind having some old numbers on it.
 
 ## Where the facts are from:
 
-- This one's reasoning. That people remember things better in the place where they learned them and that a walk through a house is one of the oldest tricks for remembering anything are both well known and I know them and didn't look them up. How long somebody's given on the day of an eviction is different from place to place and it can be only a few minutes. Everybody in it's made up.
+- I didn't look anything up for this page. Placing things to be remembered in the rooms of an imagined house is a very old memory method. The finding about mothers who'd been evicted and depression two years later is from a study published in 2015. How long somebody's given on the day and what's done with her belongings differ from place to place. The people are made up.

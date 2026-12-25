@@ -1,94 +1,52 @@
 # That's only a two out of ten stop
 
-**Emotional energy:** You've got your hand on somebody's shoulder and he says *quit it.* And you say *well how much do you mean it?* And your hand's still there.
+**Emotional energy:** Somebody's hand is on your shoulder and you've told him to quit it. He's asked you how much you mean it and his hand's still there.
 
-I want you to look at that hand.
+I'd like for you to look at that for a second because it's quite a trick. You said a word that means one thing and in place of doing it he's picked it up and turned it over and given it a grade. Now the two of you are discussing the grade and nobody's discussing the hand. The same thing happens on playgrounds and in marriages and in courtrooms and in emergency rooms and I believe that it's always the same move. Somebody who ought to stop has appointed himself the judge of whether he's been told to.
 
-A lot of folks could listen to that and they'd get interested in the question. *Did he mean it a lot? Was he clear? He sort of laughed when he said it.* They could go around on that for an hour. And the whole time that they're talking the hand hasn't moved.
+## How to earn a two:
 
-That's what the score's for.
+No one ever announces that he's about to give you a number so it sounds like ordinary conversation.
 
-## How you get a two:
+If you said it quietly then you can't have meant it. If you shouted then you're out of control and nobody has to listen to that. If you laughed because you were nervous then you were enjoying it. If you've only said it once then he'd thought that you were joking and if you've said it nine times then you're a nag. When you explain why then he's got something to argue with and when you don't explain why then he'd like to know what your problem is.
 
-Nobody ever says *I'm going to give you a number now.* It sounds like regular talk. It goes like this.
+You'll notice that there isn't any way to get a ten. I've tried to work out what a ten would sound like and I can't do it and that's how you can tell that it isn't a scale. A real scale's got a top on it and this one's a door with a man in front of it who keeps on remembering another thing that you'd need.
 
-If you said it quiet then you must not have meant it. If you hollered then you're out of control and who'd listen to that. If you cried then you're being manipulative. If you didn't cry then it couldn't have been that bad. If you said it right away then you're touchy. If you waited then *why didn't you say something before?* You wrote it in a text and that's cold. You said it to his face and that's an attack. You gave your reasons and now he's got something to argue with. You didn't give any and *well I can't read your mind.*
+## Look at who's got the pencil:
 
-Go back over that and look for the one that gets a ten.
+If you want to find out what the number's about then don't look at the number and look at who's writing it down.
 
-There isn't one! He's got a complaint ready for each door that you could walk through. It isn't a test that you did badly on. A test has a way to pass it.
+The one with the pencil is also the one with his hand on your shoulder. He'd have to stop if it came out high. In a decent contest you wouldn't let one of the players keep the score and here he's keeping it and he's also explaining the rules. If I'd like to go on doing something to you then I'm the last person in the world who ought to be asked how clearly you've objected.
 
-So you can quit studying. A lot of people have been studying for that thing since they were six years old.
+Turn it around and it's obvious. If your boss tells you to stop leaning on the counter then you don't say that you're only getting about a three from that. You'd never dream of it. So people do know how to obey a quiet word at once because they do it all day long for anybody who can hurt them. The grading's only for people who can't.
 
-## Who's got the pencil:
+## It's been done with a pencil and paper:
 
-If you want to know what the number's really about then don't look at the number. Look at who's writing it down.
+I'm not only talking about somebody on a playground. For a long time in this country a woman who'd been raped had to show that she'd resisted *to the utmost.* In one case in Wisconsin in 1906 a court threw it out since she hadn't fought him for long enough. She'd screamed and she'd tried to get away and some men in robes went over it and gave it a grade.
 
-It's the fellow with his hand on your shoulder. He's the one who's got to stop if you pass. So he's grading a paper and if you get it right then he loses something. What do you think that you're going to get?
+It's done to people who need a room. In a lot of cities there's been a form with points on it and you'd get one for having been attacked and one for being sick and so on up to seventeen. Somebody who got a three was told that he could manage. So a person's sitting across from a stranger and explaining what's been done to her and she can see that he's adding.
 
-He might not even know that he's doing it. Some do and some don't. There are people who do it on purpose and they've found out that it works like a charm. You say *don't* and they say *that wasn't very well put* and now you're over there working on your wording and they've got the rest of the evening. And it does the same thing to you whichever kind he is. Your shoulder can't tell.
+Pain gets it as well. A woman tells a doctor that it's an eight. He looks at her and he writes down *patient reports eight* and she can hear what he's done with it. She'll wonder afterward whether she ought to have cried. If she had cried then she'd have been anxious.
 
-## They've done it with a pencil and paper:
+## Somebody has to sort them:
 
-I'm not making up a cute example. People have sat down in rooms and voted for this.
+A nurse with nine people in the waiting room and two beds has to give out numbers. If she didn't then the one with the sore throat would go ahead of the one who's having a stroke. I'd never argue with her about it and I'd bring her a coffee.
 
-There were states where if a woman was raped then she had to have fought him *to the utmost.* That was the bar. In 1906 the judges on the high court in Wisconsin threw out a man's conviction. She'd struggled and she'd screamed. They said that it had to be every single thing that her body could do. Some men in robes read about a woman screaming and they gave it a number. It wasn't high enough.
-
-Most states quit writing it that way in the 1970s and 80s. That's within the lifetime of somebody you know.
-
-And here's one that's from right about now. There's a form for people who don't have anyplace to sleep. It goes up to seventeen. Somebody with a clipboard asks you the questions and it's supposed to take about seven minutes. If you've been attacked or beaten up since you've been out there then that's a point.
-
-It's *one.*
-
-And if your whole number's a three or under then what it says next to it is *no housing intervention.* You could've been beaten up on Tuesday and slept on a grate on Wednesday and gone in there on Thursday and told a stranger about it. And you'd have a one. You'd need to go and get some more things wrong with you.
-
-I don't think that the worker with the clipboard's the villain. I'd bet that she goes home and can't eat. She's got forty people and four keys. But somebody decided on four keys. There's a county board and there's a legislature and there are people in Washington and they all vote on a budget and every one of them's got a house. The number's what they've got so that nobody has to go out there and say it to him in words. *I heard that you got beat up. No.*
-
-You couldn't say that to a man's face. You can say *three.*
+The difference is what the number's *for.* She's using it to decide whom to run to first. Nobody who gets a two from her is told that it doesn't hurt or that he can go home. She's sorry about the two beds as well and she'd like for there to be nine. When it's the hand on your shoulder then the number's being used to decide whether anything has to happen at all. A no isn't in a line with other noes and waiting for its turn because there isn't any shortage of stopping.
 
 ## What it does to you after a while:
 
-You start doing it before they can.
+You start to do it before they can.
 
-You'll have something in your throat and you'll hold it up to the light. *Is this bad enough? Other people have it worse. He didn't actually hit me. It's probably a four.* And you put it back. You've got a little clerk in there now with a stamp and he's turning you away and he works for free.
+You'll have something in your throat and you hold it up to the light. You tell yourself that other people have it worse and that he didn't actually hit you. You take off a few points for having been tired and a few more because you did go over there of your own accord. By the time that you've finished with it then it's a one and you swallow it. No one had to say a thing because you've got a little man with a pencil living in your neck.
 
-And the next one's got to be bigger. That's the part that scares me. If a four didn't count then you'll wait until it's a six. If they laugh at the six then you'll wait for the eight. And somebody who's hurting you is going along with you the whole way. By the time that you've got something that anybody would call a ten then you might be in the back of an ambulance. That's a very clear boundary. Everybody respects it. They'll bring flowers.
+I think that this is the worst of the harm and it doesn't leave a mark. A person's sense of *stop* is a very old and exact instrument and it's meant to work before you've got any reasons. If you've been taught to send every reading off for review then you've been left alone out there without it.
 
-I'd rather that they'd listened to the two.
+So I'd like to be plain and say that a two's plenty. Think of a stop sign out on a county road that's faded and leaning and has got a hole shot through it. No one pulls up to that and says that he doesn't find it very persuasive. The sign says what it says. *I'd rather you didn't* is a stop. So's a hand that's been taken away and so's a long quiet and a joke that's got nothing funny in it.
 
-## A two's plenty:
+If you got a two today from somebody then it still counted. You didn't leave anything out the first time and you don't need to come up with a better one. If it's safe to then you can say exactly the same words again in the same voice and add nothing. If it isn't safe then you can go and say them to someone else who hasn't got a pencil.
 
-You know a stop sign that's out on a county road. It's all faded and somebody shot at it. It leans. Nobody pulls up to it and says *I don't find that very persuasive.* It says stop.
-
-And a door that's shut is shut. It could be a big oak door with brass on it or it could be a bedsheet on a nail. If somebody's behind there getting dressed then you don't get to walk in because it's only a sheet.
-
-If a baby pushes the spoon away then she's done. She can't even *talk.* And you put down the spoon.
-
-It doesn't need to be good. It only needs to be hers.
-
-## Somebody has to sort them though:
-
-I can hear a nurse saying that and she ought to. *I've got nine people in the waiting room and two beds. I give them numbers. If I don't then the one with the sore throat goes in and the one with the heart attack dies in a chair. So don't tell me about numbers.*
-
-She's right and I wouldn't take that away from her for anything.
-
-But her number says *when.* It doesn't say *whether.* If you've got the sore throat then you're going to be there a long time and it's going to be awful and somebody's going to look in your mouth. She never told you that your throat didn't hurt. And if there was nobody else in the room then you'd go right in.
-
-It's the difference between *you're ninth* and *you don't count.* If somebody tells you *you're ninth* and there's never a doctor then that's the other one wearing her uniform. And when a person says *quit touching me* then there isn't any line. It doesn't cost a bed. You could do it for nine people at once. You just pick up your hand.
-
-## If you got a two today:
-
-It still counts. You can say it again the very same way if it's safe to and you don't have to fix it up any. *I said quit it.* You didn't leave anything out the first time.
-
-You can say *I'm not taking a grade on that.* You can also not say another thing and go get your coat. You don't owe him a better draft. If he's somebody who hurts you when you say *no* then getting yourself someplace with a door between you is worth more than any sentence I could write.
-
-And if somebody did something to you and you've been thinking that it probably wasn't bad enough to call about then I'd like you to have this. It's 1-800-656-4673 in the United States and it's for anybody who's been sexually assaulted. You don't have to give your name. You can hang up whenever you want. There isn't a number that you've got to get to first.
-
-If it's you that's holding the pencil and I've held it myself then there's just the one thing to do and it takes about a second. You move your hand. You can wonder about it afterward. You could ask him about it next week if he wants to talk. But you do the first part first.
-
-*Quit it* he says.
-
-And you quit.
+Anybody who catches himself with his hand still on somebody's shoulder while he's asking what the matter is could do it in a better order. The hand goes first and after that he can be as curious as he likes.
 
 ## Where the facts are from:
 

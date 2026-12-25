@@ -1,67 +1,53 @@
 # They took the doll out of his hands
 
-**Emotional energy:** A small boy patting something on the back and looking up to see why it's gotten quiet. A big man standing in a delivery room with his arms out in front of him like a forklift.
+**Emotional energy:** You're three and you've got her up against your shoulder and you're going from one foot to the other. Everybody's stopped talking and you look up to see what's the matter.
 
-## What he was doing:
+He'd found it at his cousin's house. He was patting it on the back and humming something and nobody had shown him how. A big man laughed and said "hey now buddy. Let's get you something better." He took the doll and put a truck in its place. The boy stood there for a moment with his arms still in the shape of it. Nobody in that room was cruel and if you asked the uncle about it then he'd have forgotten by suppertime. I've been thinking about the shape of those arms. I believe that it's one of the more expensive things that gets done to boys and that the bill arrives about thirty years afterward.
 
-He was three and he'd found it at his cousin's. He'd put it up against his shoulder and he was going from one foot to the other and he was patting it and he was humming. Nobody'd shown him. He'd seen it done and it must have looked to him like the most important thing that a person could be in charge of. He had his cheek down on the top of its head.
+## What each of them's practice for:
 
-His uncle laughed. He didn't mean one thing by it. *What are you raising over there?* he said to the boy's father and his father's ears went red and he got down and said *here you go bud. Here's a truck.* He took it out of his arms. It took about four seconds and it was done very nicely.
+I like trucks and I'd want for every girl on earth to have one. I'd only like to look at what a child's rehearsing because a toy's practice for something.
 
-The boy looked at his hands. He looked around at all of their faces. He couldn't have told you what he'd learned and he'd learned it so well that he'd never need to be told again. It was that there was a thing that he'd been doing with his entire heart and it was wrong and he ought not to be seen with it.
+With a truck you're practicing making a thing go and you find out about weight and corners and what happens at the edge of the table.
 
-He drove the truck. He made the noise. They were all so pleased.
+With a doll you've got somebody in your arms who can't tell you what's wrong. So you've got to guess whether she's cold or hungry or had a bad dream and you work that out by imagining what it'd be like to be her. You're practicing wondering how it is for somebody else and then doing something about it. If you had to choose one skill that keeps human beings alive then I'd have thought that it'd be that one. I find it peculiar that a truck was called *something better.*
 
-## What a truck's for:
+So what the uncle did was to excuse him from a class without mentioning that it was one. The boy only learned that when he did that thing with his shoulder then the room went quiet.
 
-I like trucks. I'd want every girl on earth to have one. I'd only like to look at what goes along with each of those because a toy's practice for something.
+## They hand it back:
 
-If you've got a doll then you've got somebody who's *upset.* That's the whole game. She's crying and you don't know why and you've got to try things. Is she cold? Is she hungry? You rock her and it doesn't work so you sing. You're asking yourself all day long *what's it like to be her?* A lot of little girls will put in some thousands of hours at that by the time that they're ten. Then they sit around in a circle on a rug and say *are you mad at me? You look like you're mad.* It drives everybody crazy and it's like watching somebody practice the violin.
+Thirty years go by and he's a good man and he's standing in a hospital in a paper gown. A nurse says "here you go Dad" and she puts seven pounds in his arms and he goes stiff as a plank. With his elbows out he's got the look of somebody who's been handed a bomb.
 
-A truck hasn't got any feelings. You can crash it. When it's broken then you either fix it or you get another one and it never once looks at you. So for those same thousands of hours he's learning about ramps. Nobody'd planned it. They'd only wanted to spare him from being laughed at. But if you take two people and give one of them ten years of violin and give the other one none and then you put them on a stage together when they're thirty then you oughtn't to stand there and say that women are just *naturally* musical.
+She'll laugh about it with the other nurses because they've seen so many of them. His wife's laughing too although she's awfully tired. No one says what it is which is that he used to be able to do this and that he was wonderful at it.
 
-## The day that they hand it back:
+He'll very likely decide that he's just no good at it and that she's a natural. In fact she'd had about nine years of rehearsal by the time that she was twelve and another ten looking after her brother. So she does it all since she's quicker and he stands in the door asking whether he can get anybody a glass of water. In a year or two she'll be furious and he'll be lonely in his own house and each of them will think that it's to do with the other one.
 
-She's so small. She's got a hat on. The nurse says *here you go Dad!* and there it is in his arms and it weighs seven pounds and he's gone as stiff as a plank. He's got his elbows stuck out. Everybody laughs. *Look at him! He looks like he's holding a bomb!* He laughs as well.
+A lot of fathers do find it again and it's generally at about three in the morning when nobody's looking. She won't settle and he's walked up and down until he's stopped thinking and then he notices that he's going from one foot to the other and that there's a hum. I'd love to know whether it's the same tune as the one that he was humming at his cousin's house when the room went quiet.
 
-He's thirty-three years old and there's something going on under his shirt that he hasn't got any word for. His hands know. They'd known when he was three. There's a way that they want to go and it's *up* against the shoulder and the cheek goes there and you go from one foot to the other. And he can't. It's as if somebody'd be along in a minute to take her.
+## Who's got a use for him like that:
 
-So he hands her back. *You're better at it* he says. She *is* better at it since she's had the practice and she'll go right on getting better because he keeps on handing her back. In about eleven years she's going to be screaming at him in a kitchen that he's never here. He'll be thinking *I put a roof on for you! I drove all night!* They'll both be right. He brought her everything that you could get with a truck.
+I don't think that it was only the uncle because it's worth a great deal to certain people for men to be made that way.
 
-## What somebody gets for it:
+Somebody who can't help wondering what it's like to be her is very difficult to use. You couldn't easily get him to fire forty people before Christmas. You'd have trouble getting him to point a gun at a stranger's house or to carry somebody's crib down the stairs and leave it on the grass. For any of that you need men who've had the wondering taken out of them early and who've been told that it's what makes them strong. The uncle wasn't working for an army and he'd been put through the same thing by *his* uncle and had been told that this was love.
 
-I don't believe that it's only uncles. It's worth a great deal to some people for a man to be like that. If he'd kept on asking *what's it like to be her?* then you'd have had a terrible time getting him to do about half of what gets asked of men.
+Being made like that kills the men as well. Someone who never learned to ask what's wrong with a doll can't tell you what's the matter with himself either. He's got something in his chest and there's nobody in there going from one foot to the other.
 
-You couldn't very well give him a gun and send him to stand in a doorway while a woman carries out her crib. He'd look at the baby. His shoulder would remember. So somebody'd better have gotten hold of him when he was about three. It's the same if you need a fellow to go down in a hole for sixty hours a week and never say that he misses his kids or if you need a few hundred thousand of them to climb up out of a trench. The first thing that they do at boot camp is to yell at him for *nurturing* anything. Somebody'd already done most of the work.
+## His own son used it for a hammer:
 
-And look at what it does for whoever's paying. There's one person who's home with the baby for nothing since it's supposed to be so *natural* for her and there's another one who won't ever ask to go home early. You've got two people for the price of about one and a half and not one of the four of them's happy if you count the kids.
+*Somebody could answer that she gave her boy a doll and that he hit things with it. Boys and girls are just different and you can't force it.*
 
-## Boys and girls are just different:
+Some boys do that and I'd let him hammer. Some girls do it too. I've got no wish to hand out dolls with instructions and I'd never want for a child to be made to put down a truck so that a grown-up can feel good about it.
 
-*My son turned everything into a gun. I gave him a doll and he used it for a hammer. You can't force it. It's biology.*
+People argue a great deal about what's there from the start and I can't settle it for them. What I'd notice is how much trouble everybody goes to. If it were all biology then no one would've needed to take it out of his hands. You don't have to tell a fish not to climb trees. When a thing has to be laughed at and swapped and corrected in front of people at the age of three then I'd say that it was there and that somebody wanted it gone.
 
-Some do and I'd let him hammer. I'd never want somebody to take the truck out of a boy's hands and give him a doll. That's the very same thing with the colors turned around. There may well be some difference in there to begin with and people have argued about how much for as long as there've been people.
+## If you see him doing it:
 
-I'm only talking about the one who'd *already picked it up.* Nobody'd forced him. If it were all biology then you wouldn't have had to laugh.
+Leave him be or go over there and ask him in a whisper whether she's asleep. He'll put a finger up to his lips. You could ask whether there's anything that he needs and he might send you for a blanket.
 
-## If you've got one:
+If somebody's about to take it away then you could get there first. Nobody needs a lecture because "he's got her nearly down" is enough when it's said in the voice that you'd use to another parent. Uncles hear that voice and I've even got some hope for this one. If you were to hand *him* the doll for a second because you've got to tie your shoe then I'd watch what his arms do.
 
-If you see him doing it then for God's sake leave him alone. Or you could go over there and whisper. *Is she asleep? What's her name? Do you need anything?* He'll put his finger up to his lips. You've just told him that he's good at it. If there's an uncle then you could get in between. You don't have to make a speech. *He's putting her down for her nap. Keep your voice down.* I'd love to see his face. And then I'd hand *him* the bottle.
-
-If you're the one who did the laughing then you could get down on the rug yourself. You've got it in you. I'd bet that somebody took one from you.
-
-If you're standing there with your elbows out then don't give her back. I know that everything in you says to. Tell them to all go out and get some coffee and shut the door. Take off your shirt. Put her up there where it's warm. She doesn't know that you're bad at it. She's never had anybody else. She thinks that this is what a father is and that it's got hair on it. You'll do it wrong and she'll holler and you'll try something else and that's all that anyone ever did. You're only about nine thousand hours behind and she's going to be up all night.
-
-It's two in the morning. Everybody's asleep. He's in the hall in his shorts with no lights on and she's been going for an hour. He's tried the bottle. He's tried the other thing. He's so tired that he's quit thinking about it.
-
-His weight goes over on to his left foot. Then it goes onto his right.
-
-There's something that he's humming and he couldn't tell you where he got it. His hand's going on her back and it's just about the right size. She's hiccupped. She's let out a long breath all down his neck.
-
-He's got his cheek on the top of her head.
-
-He looks up at the end of the hall. There isn't anyone there.
+As for the one who's standing there stiff in a paper gown she won't mind that you're out of practice. Put her up against your shoulder and wait for your feet to remember because they'll very likely get there before you do. She's heavier than the last one and there's more to it. You've done this before though and somebody interrupted you.
 
 ## Where the facts are from:
 
-- Little boys do play at taking care of babies if there's one around and nobody stops them. How much of what's different about boys and girls was there from the start is something that people go on arguing about. I know those things and I didn't look them up. The boy and his uncle are made up.
+- I didn't look anything up for this page. Small boys do play at looking after babies when there's one around and nobody stops them. How much of the difference between boys and girls is there from the start is argued about by people who study it. The boy and his uncle are made up.

@@ -1,96 +1,56 @@
 # He took the rent out first
 
-**Emotional energy:** It's payday. You've got your hand out and he puts something in it and it doesn't weigh anything. You look down. You turn it over in case there's something on the back.
+**Emotional energy:** It's payday and he's put something into your hand and it doesn't weigh anything. You look down and then you turn it over in case there's something on the back.
 
-It was twelve cents.
-
-He'd worked two weeks. He built train cars and they were the finest ones in the world. They had velvet in them. And the man at the window took out what he owed for the house and gave him what was left over. It was a paper check and it was for *twelve cents.*
-
-I heard that he framed it.
+It was twelve cents. The year was 1894 and a man had worked for two weeks at a factory outside of Chicago that made railroad cars. The company that he worked for also owned the house that he lived in and it had taken the rent out before he ever saw the money. He's supposed to have had the check framed. When people tell that story it's usually as a curiosity from a rougher time. I'd like to go through it as a piece of machinery because I think that somebody had made a discovery there that's never been forgotten. If you own a man's job then you've got him until five o'clock. If you own his bed as well then you've got him.
 
 ## The nicest town that you ever saw:
 
-It was outside of Chicago in 1894. A rich man had built a whole town for the people who worked in his shop. There were brick houses with gas and water. It had a library and it had flower beds. People took the train down to look at it.
+The owner had built an entire town for the people who worked in his shop and visitors traveled a long way to admire it. There were brick houses with gas and running water. There was a library and a park and a theater. If you'd seen where most working people in that city were living at the time then you'd have thought that he must be some kind of saint.
 
-He owned all of it. He owned your house and he owned the store. He owned the church and he'd *rent* it to you. If you had a job there then you lived there. It cost about a fifth more than it would've down the road.
+You couldn't buy one of the houses. You could only rent and it cost about a quarter more than a similar place outside. The library had a fee. The church stood empty for a while because no congregation could pay what he asked for it. An inspector might walk in. There wasn't a saloon and there wasn't anywhere to complain except to him.
 
-Then times got bad. He cut everybody's pay by about a quarter and some people lost a lot more than that.
+One of the men who lived there is remembered for having said that they were born in his house and fed from his shop and taught in his school and that when they died they'd go to his hell. I've put it in my own words and that's about the size of it.
 
-And he didn't bring down the rent.
+## Two hands that hadn't met:
 
-They went and asked him about it. They said *you've cut what you give us. Could you cut what you take?*
+In 1893 there was a crash and orders dried up. He cut the wages by about a quarter and some people lost far more than that. He didn't cut the rents.
 
-And he told them that those were two different things. There was the company that paid them. And there was the company that owned the houses. The one hadn't got a thing to do with the other.
+Some of the workers went to see him about it. What he told them is the part that I'd like to have carved somewhere. He said that the one thing had nothing to do with the other. The wages were a matter for the car company and the rents were a matter for the land company. It so happened that he owned both.
 
-I've got to hand it to him. He looked at a man who worked for him and lived in his house and he said it with a straight face. It's like if I had you by the collar and I said *you'll have to take that up with my other hand.*
+I find that I've got to admire it as a piece of thinking. There was a man standing in front of him who earned nine dollars and owed fourteen and it was the same man. He'd been cut down the middle and each half of him was being dealt with perfectly fairly by a separate office. If you ever hear somebody say that two things which are happening to you are unrelated then I'd ask who's at the other end of each.
 
-He didn't cut his own pay either. He didn't cut the managers'. The people who owned stock got the same as they'd always got.
+A girl of about nineteen sewed curtains and carpets for those cars. Her father had worked there for years and when he died he'd been behind on his rent by about sixty dollars and it was taken out of *her* pay. She got up and told a hall full of railroad men about it.
 
-## There was a girl who sewed:
+## What it's really for:
 
-She was nineteen or so and she sewed the curtains for those cars. Her father'd worked there for ten years or better and he died. When he died he was behind on the rent by about sixty dollars. So they went to *her.* They took it out of her pay every time until it was paid.
+It wasn't only about the money.
 
-She got up in front of a hall full of railroad men and told them about it. She couldn't have weighed a hundred pounds. And they went out on strike all over the country. The trains stopped from Chicago to California.
+If somebody who owns nothing but your job is cruel to you then you can walk home and slam your door. You can say what you think of him at your own table. When it's his table then you'd better keep your voice down. A foreman's wife lives across the way. If you go on strike then you haven't only lost your wages because in a few days armed men will be along about the house.
 
-You know how that ends. They sent soldiers. Better than thirty people got killed.
+They did strike. Railroad workers all over the country stopped moving those cars and the government sent in thousands of soldiers. Something like thirty people were killed. The leader of the union went to jail. The company gave some of the men their jobs back if they'd sign a paper to say that they'd never join a union again.
 
-And right in the middle of it Congress gave everybody a *holiday.* It's the one in September. It got signed at the end of June and the troops were in there by the fourth of July. They gave you a day off with one hand and they had the other one on a rifle.
+I'd say that they'd been fighting about twelve cents only on the surface. Underneath they'd found out that there wasn't one square foot that they could stand on while they said no.
 
-You've probably had a hot dog on it.
+## He'd given them running water:
 
-## So who'd do that now?
+*A doubtful reader might say that they'd have been in a swamp without him. He was losing money on some of the cars that he built that winter just to keep the shop open. He didn't have to give them anything.*
 
-I figured that it'd be a museum piece. I went and looked.
+That's what he thought too and I believe that it hurt him very much. He died a few years later and he'd left orders for his coffin to be sunk in concrete under steel rails because he was so afraid of what the people from the nicest town in America would do to him.
 
-There's a kind of a worker who gets brought in from another country to pick what you eat. He's here on a paper that's got one boss's name on it. He can't go down the road and work for somebody else. For years the rule was that the farmer had to give him a place to sleep and couldn't charge him for it. It makes sense. He didn't ask to move to the middle of a tobacco field.
+I'd let him have the credit for the pipes. What I'd say is that anybody can be kind to a person who isn't able to leave. It's a kindness that hasn't been tested. If the water had been so good and the houses so fine then he could've sold them to the people in them. The one thing that he wouldn't do was to let go of the string.
 
-In October of last year they changed it. In North Carolina they dropped what he's got to be paid from sixteen dollars and sixteen cents to twelve seventy-eight. So that's about a fifth of it gone.
+## It's still being done:
 
-And then they said that the farmer can take out for the *house.* It's a dollar sixty-nine.
+I'd have been glad to leave it in 1894. A man's brought in from another country to pick what you'll eat tonight and the paper that lets him be here has got one name on it. That's whom he works for and it's also whose bunk he sleeps in with seven others. If he complains about the pay then he's lost his bed and his right to be in the country in the same minute. There've been cases where they took his passport to keep it safe.
 
-That's not by the day. It's by the *hour that he works.*
+It turns up in gentler clothes. Somebody manages an apartment building and gets a basement apartment with it. A home aide lives in. Some companies that can't find workers because nobody can afford to live there have started building houses for them and I can see why and I'd want to read the lease. More widely than any of that there's health insurance which is a bed of a kind and which most people in this country get from whoever signs their check.
 
-I read that line about five times. If he works sixty hours then his bed costs more than if he works forty. It's the same bed! He's in it *less!*
+Anyone who lives where he works ought to find out this week what happens to the house if you lose the job. Do it before there's a quarrel. In a lot of places you've got more time than he lets on and he's still got to go through a court. Where there's a choice I'd keep one thing with a different name on it such as a phone or a savings account or a key to your sister's.
 
-Some people went to see one of those houses this summer. There were eight men in two bedrooms. There were three burners that worked. One room had an air conditioner and it was August. Between them they were paying about nineteen hundred dollars a month for it.
+Whoever's offering the house may mean very well. He could prove it by putting it in the lease that it isn't tied to the job and that anyone who leaves has got six months. For the one who's moving in it'd be the first thing in the whole arrangement that he could lean on.
 
-He'd have loved it. He'd have said *now why didn't I think of that.*
-
-## What it's for:
-
-It isn't only the money. I'd like you to see the other thing that it does.
-
-If your boss has got your job then he's got you till five o'clock. If he's got your job and your *bed* then he's got you when you're asleep. You can't get mad at him. You can't go home and say what you think because it's his wall. If you get hurt then you don't tell. If somebody puts a hand on your sister then you'd have to stop and count how many people are sleeping in that room before you said a word.
-
-You lose it all on the same afternoon. There's your pay and there's your roof and there's a man standing there with a list.
-
-That's worth more to him than a dollar sixty-nine. He's bought himself some *quiet.*
-
-And you don't have to be on a farm. There's the live-in nurse and the man who runs the building and gets the basement. There's anybody whose insurance is through the job and their kid's got asthma. It's not a house but it's got you by the same collar.
-
-## *He didn't have to give them anything:*
-
-*You ever see where they lived before?* he'd say. *It was a swamp. He gave them running water. He was losing money on every car that he built that winter and he kept that shop open so that they'd have* something. *What was he supposed to do? You can't run a town on nice.*
-
-He said just about that himself and I think that he believed it to the day he died. He'd thought of it as a gift. It broke his heart that they weren't grateful.
-
-He was so scared of them at the end that his family buried him at night. They put him under tons of concrete with steel rails across it. They thought that somebody'd dig him up.
-
-I don't know what you'd call a man like that. He'd built everybody a lovely house and then he was afraid of them. It never crossed his mind that you could just *ask.* He could've gone and sat down in somebody's kitchen and said *how bad is it?* They'd have given him coffee. They'd have told him about the twelve cents.
-
-That's all that it would've taken. He could've brought down the rent.
-
-## If it's all on the one piece of paper:
-
-If you live where you work then find out *tonight* what happens if you lose the job. You might have more time than he lets on. In a lot of places he's still got to take you to court and he can't just change the lock. Call legal aid and ask it like that. *I live in his house. If he fires me then how long have I got?* Keep a bag with your papers in it at somebody else's place.
-
-Look at the stub. Add it up. If there's something coming out of it that you never signed for then take a picture of it and ask what it is. Don't ask by yourself if you're scared to. There are groups that do nothing but farmworkers and they know the way in after dark.
-
-If you eat then you're in on this one. Somebody slept eight to a house so that you could have a sweet potato. You could find out what the outfit's called that goes out and checks on them where you live. They're always short of somebody who can drive.
-
-And on the first Monday in September you might tell the kids about the girl with the curtains.
-
-She had the needle marks in her fingers and everything.
+If somebody at a meeting tells you that wages are one matter and rents are another then you could say that you've got something for him to look at. You wouldn't need a speech. I'd just hold up my hand with the twelve cents in it and ask him which office that ought to go to.
 
 ## Where the facts are from:
 
