@@ -42,6 +42,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The four hundred and second batch on eight more Gemini essays:
+
+- ***Them too:*** the answer to what about those.
+- **It's as if you'd tried to tickle yourself:** why a full mind doesn't fill the other cup.
+- **It'd have been *moved* and he'd have been walked over there with a hand on his back:** what a rule about rooms is good for.
+- **So on *Tuesday* then?** what to ask a beautiful saying.
+- **He doesn't mind if you leave:** the first thing to check about somebody who's very glad to see you.
+- **It's two short:** the ox and the boy and picture number eight.
+- **It's how people knock when they're afraid that they'll be heard:** on a line from a song.
+- **It's the third Tuesday that does it:** what helps somebody who's gone numb.
+
 ## The four hundred and first batch on eight more Gemini essays:
 
 - **I've been holding a piece of your *sleep:*** what a spare key is.
