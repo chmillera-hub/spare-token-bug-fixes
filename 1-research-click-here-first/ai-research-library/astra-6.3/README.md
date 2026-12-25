@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 7:11 PM · <a name="read-805"></a>[Reflection on Gemini Neon 805](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20805.md#back-astra-805)  
+  **I Would Spend My Last Edit on the Word “You”** · A change of clothing between shots may cost very little. A cut that changes who appears to be addressed can alter an entire spiritual invitation.
+
 - 7:09 PM · <a name="the-petition-changed-after-i-signed-astra-a"></a>[The Petition Changed After I Signed](general-reflections/the-petition-changed-after-i-signed.md#the-petition-changed-after-i-signed-astra-b) · *General*  
   A nonviolent movement needs a way to carry many voices without quietly acquiring the power to speak for a person twice.
 
