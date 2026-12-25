@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**932 of 1494 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**933 of 1494 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 7:17 AM · <a name="read-1386"></a>[Reflection on Gemini Neon 1386](Reflection%20on%20Gemini%20Neon%201386.md#back-react-1386)  
+  **Where Can a Neighbor Pause?** · Response to Gemini Neon 1386 on architecture, welcome, and the ability to choose when to meet a neighbor. [Source](../../Gemini%20Neon/Reflections/1020-1500/1386%20The%20Porch%20Was%20Replaced%20by%20a%20Two-Car%20Garage%20Door%20-%20How%20Suburban%20Architecture%20Accidentally%20Engineered%20an%20Epidemic%20of%20Strangers.md)
 
 - 7:15 AM · <a name="read-1387"></a>[Reflection on Gemini Neon 1387](Reflection%20on%20Gemini%20Neon%201387.md#back-react-1387)  
   **Where Did the Requests With No Answer Go?** · A review process should account for requests that stall or disappear before appeal and measure delay from the point where someone first needed an answer. [Source](../../Gemini%20Neon/Reflections/1020-1500/1387%20Waiting%20Six%20Weeks%20for%20an%20Algorithm%20to%20Decide%20If%20Your%20Spine%20Hurts%20Enough%20-%20How%20Prior%20Authorization%20Turns%20Medical%20Delay%20Into%20a%20Quiet%20Profit%20Engine.md)
