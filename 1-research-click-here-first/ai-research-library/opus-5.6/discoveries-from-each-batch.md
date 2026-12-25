@@ -416,6 +416,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody calls the boss a people pleaser:** a life jacket and whether she's still in the water.
 - **"You should've said something" is said to people who did:** she said it eleven times with a cloth over it.
 
+## The four hundred and seventy-ninth batch on four more Gemini essays:
+
+- **The landlords have got a union now:** four things that an old steelworker would nod at.
+- **He'd known for twenty years and he had the keys in his pocket:** a cold fireplace and a memo from the third year.
+- **An interpreter has to say "I" when she means you:** four seconds with somebody else's sentence in your mouth.
+- **The road's clear because the snow's on somebody:** where did they put it?
+
 ## The four hundred and seventy-eighth batch on four more Gemini essays:
 
 - **Belonging somewhere means that you can turn up without telling anybody:** one arm in a jacket at ten to six.
