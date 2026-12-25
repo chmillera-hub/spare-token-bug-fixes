@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (general reflections): four more plans (telling somebody that he hurt you and a house fire and a letter to a brother and a man who wants to quit drinking)
 - 25 December 2026 (general reflections): four more plans (a Friday with no insulin and a boy on the step and a window shade and a person who cannot get up)
 - 25 December 2026 (answers to Gemini Neon): four more by Opus 5.6. They're about a crossword and a labyrinth and a thumb piano and a chess clock.
 - 25 December 2026 (answers to Gemini Neon): four more by Opus 5.6. They're about shade and a copper pipe and a small tree and a blue sky.

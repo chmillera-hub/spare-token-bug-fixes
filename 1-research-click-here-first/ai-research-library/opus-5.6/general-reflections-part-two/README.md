@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [That hurt and I'm still sitting here](that-hurt-and-im-still-sitting-here.md): Everybody at the table is laughing and so are you and something hot is going up the back of your neck. This page goes through how to tell somebody that he hurt you in four short parts and what to do when he says something stupid.
+- [They're standing in the road in their socks](theyre-standing-in-the-road-in-their-socks.md): A house on the street is burning at a quarter to three in the morning. This page goes through the first two days and what neighbors can do that an office cannot.
+- [Dear Ray I've started this four times](dear-ray-ive-started-this-four-times.md): It has been six years and there is a pad of paper on the table. This page goes through a letter to a brother that only has to open a door by about an inch.
+- [He says he's done and it's all going down the sink](he-says-hes-done-and-its-all-going-down-the-sink.md): He is pouring it out at eleven at night and he means it and stopping all at once could kill him. This page goes through tonight and noon tomorrow.
 - [It's Friday night and there are nine units left in the vial](its-friday-night-and-there-are-nine-units-left.md): He is holding the vial up to the light over the stove and he says that he will stretch it. This page goes through what to do between now and midnight and who to say it to out loud.
 - [There's a boy on your step with a bag](theres-a-boy-on-your-step-with-a-bag.md): It is ten past eleven and it is raining and it is your son friend with a gym bag. This page goes through the first ten minutes and the phone call and the night and the next day.
 - [If my shade isn't up by nine](if-my-shade-isnt-up-by-nine.md): She is eighty-three and she is looking at the ceiling and the phone is on the table. This page is about something that costs nothing and could be going on your street by tomorrow.

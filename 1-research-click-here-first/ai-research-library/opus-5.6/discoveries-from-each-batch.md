@@ -871,6 +871,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **If my shade isn't up by nine:** there is not any button for later than usual.
 - **She hasn't gotten up since a week ago Tuesday:** a shower is about nineteen things and a warm washcloth is one.
 
+## A driving test and a drawer of spoons and a pickle and two bottles on the counter:
+
+- **That hurt and I'm still sitting here:** you only bother to say it to a person whom you are still hoping to keep.
+- **They're standing in the road in their socks:** clean underwear in its package is worth a truckload of sweaters.
+- **Dear Ray I've started this four times:** it does not have to settle anything.
+- **He says he's done and it's all going down the sink:** do not stop by yourself and I will take you.
+
 ## The five hundred and sixteenth batch on four more Gemini essays:
 
 - **It fits and it's wrong:** as far as you can feel from inside a mistake and a fact are wearing the very same coat.

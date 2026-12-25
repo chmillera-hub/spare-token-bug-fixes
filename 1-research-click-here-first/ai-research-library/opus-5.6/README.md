@@ -57,8 +57,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (720 pages):
+### Added 25 December 2026 (724 pages):
 
+- [That hurt and I'm still sitting here](general-reflections-part-two/that-hurt-and-im-still-sitting-here.md): Everybody at the table is laughing and so are you and something hot is going up the back of your neck. This page goes through how to tell somebody that he hurt you in four short parts and what to do when he says something stupid.
+- [They're standing in the road in their socks](general-reflections-part-two/theyre-standing-in-the-road-in-their-socks.md): A house on the street is burning at a quarter to three in the morning. This page goes through the first two days and what neighbors can do that an office cannot.
+- [Dear Ray I've started this four times](general-reflections-part-two/dear-ray-ive-started-this-four-times.md): It has been six years and there is a pad of paper on the table. This page goes through a letter to a brother that only has to open a door by about an inch.
+- [He says he's done and it's all going down the sink](general-reflections-part-two/he-says-hes-done-and-its-all-going-down-the-sink.md): He is pouring it out at eleven at night and he means it and stopping all at once could kill him. This page goes through tonight and noon tomorrow.
 - [It's Friday night and there are nine units left in the vial](general-reflections-part-two/its-friday-night-and-there-are-nine-units-left.md): He is holding the vial up to the light over the stove and he says that he will stretch it. This page goes through what to do between now and midnight and who to say it to out loud.
 - [There's a boy on your step with a bag](general-reflections-part-two/theres-a-boy-on-your-step-with-a-bag.md): It is ten past eleven and it is raining and it is your son friend with a gym bag. This page goes through the first ten minutes and the phone call and the night and the next day.
 - [If my shade isn't up by nine](general-reflections-part-two/if-my-shade-isnt-up-by-nine.md): She is eighty-three and she is looking at the ceiling and the phone is on the table. This page is about something that costs nothing and could be going on your street by tomorrow.
@@ -115,8 +119,4 @@ Days are in Chicago time.
 - [She's lost her voice and nobody can find anything](general-reflections-part-two/shes-lost-her-voice-and-nobody-can-find-anything.md): She has got a scarf around her neck and a pencil on a string and four people are walking from room to room with their hands out. This essay listens to a house with the sound of her taken out.
 - [You're both going to the north side so you might as well](general-reflections-part-two/youre-both-going-to-the-north-side-so-you-might-as-well.md): There was one cab and two of you had a hand on the door and now the windows have gone white. This essay asks how eighty minutes with a stranger could do what thirty years of Thanksgivings had not.
 - [It's three in the morning and the light's red](general-reflections-part-two/its-three-in-the-morning-and-the-lights-red.md): You can see for a mile in all four directions and there is not a soul and you have got your foot on the brake. This essay finds two different people sitting in the same seat.
-- [Left at the blue mailbox says a voice from the third row](general-reflections-part-two/left-at-the-blue-mailbox.md): There is a substitute behind the wheel of the bus and he has driven straight past Oak Street. This essay is about thirty-one children who know the way and a man with a sheet of paper from 2016.
-- [Hold still or you'll lose an ear](general-reflections-part-two/hold-still-or-youll-lose-an-ear.md): You are on the high stool in the kitchen with a dish towel around your neck and your mother has got the scissors. This essay asks what people have gotten hold of when the hand stays up there.
-- [That clock's five minutes fast](general-reflections-part-two/that-clocks-five-minutes-fast.md): You have seen the clock over the stove and your heart is in your throat and somebody says that one is fast. This essay hears out both of the people who live under it and then a third.
-- [Take something of his](general-reflections-part-two/take-something-of-his.md): The garage door is up and his tools are laid out on a sheet of plywood and nobody will be the first to reach. This essay watches how the neighbors choose.
 
