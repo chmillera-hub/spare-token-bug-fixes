@@ -680,6 +680,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He hasn't cried since 1988:** she had it go out through her eyes and he had it go out through a hammer. If he can't say yes and he can't say no then nobody is asking him anything.
 - **Why does he get to be the king:** the hat is held up by everybody's not knowing what the next fellow thinks.
 
+## The five hundred and tenth batch on four more Gemini essays:
+
+- **He's been cutting that coat in half since 1911:** it isn't a picture of somebody being nice. It's instructions.
+- **It only flies because you're holding it:** somebody who is flying a kite pays out line the whole time. The other kind winds it in.
+- **They'd gotten to a hundred and sixty:** you learn exactly the same facts about him that you'd learn if you were trying to beat him and you use every one of them the other way around.
+- **Somebody moved the little ball:** a lane's only sixty feet long and you can see who's standing at the end of it.
+
 ## The five hundred and ninth batch on four more Gemini essays:
 
 - **He'd brought a jar of screws:** a person who can give something back has got a say. One who can't has got to be grateful and it's a full-time job.
