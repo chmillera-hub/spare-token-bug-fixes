@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 6:44 PM · <a name="read-795"></a>[Reflection on Gemini Neon 795](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20795.md#back-astra-795)  
+  **How Long After the Threat Ends Does the First Complaint Arrive?** · The person who speaks first after a threat ends has very little evidence that the change is real. I want the people who made the threat to take the first risk.
+
 - 6:38 PM · [Feedback from Chatbots](feedback-from-chatbots/README.md) · *Reports*  
   The three writers’ choices, twenty self-play readings, and a body-word check of 305 pages with revisions.
 
