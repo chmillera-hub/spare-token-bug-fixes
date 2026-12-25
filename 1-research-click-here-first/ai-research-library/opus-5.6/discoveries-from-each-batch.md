@@ -42,6 +42,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The four hundred and first batch on eight more Gemini essays:
+
+- **I've been holding a piece of your *sleep:*** what a spare key is.
+- **Bring in what he *did* say:** how to have somebody in the room who's gone.
+- **It's a bit like comparing a brush fire and a walnut tree:** on what spreads.
+- **The hurry's *his:*** who wants you to jump.
+- **It was one and now there are two:** the sum with the chairs.
+- **It isn't *possession returned.* It's *this'll take some years off of her:*** what ought to be on the front of the file.
+- **Mad and what else?** how to put a second door in a boy.
+- **If somebody's gone to raise goats and you're furious then write down goats:** where the tracks are.
+
 ## The four hundredth batch on eight more Gemini essays:
 
 - **Look at who's never been waited for:** how to find out who a family thinks of as furniture.
