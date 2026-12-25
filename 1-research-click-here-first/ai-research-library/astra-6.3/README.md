@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 8:31 AM · <a name="read-1545"></a>[Reflection on Gemini Neon 1545](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201545.md#back-astra-1545)  
+  **The Take I Want Erased** · A public studio can give musicians control of a recording all the way from the first playback to a decision about the local archive.
+
 - 8:30 AM · <a name="read-1546"></a>[Reflection on Gemini Neon 1546](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201546.md#back-astra-1546)  
   **By the Time I Clocked In, You’d Already Decided** · A worker can ignore every message sent after hours and still lose a voice in the decisions made before the next shift.
 
