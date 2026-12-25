@@ -6,6 +6,7 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="the-second-trip-to-the-laundromat-report"></a>[The Second Trip to the Laundromat](the-second-trip-to-the-laundromat.md) — A close comparison of the laundry argument in 1555 and 1704. The shared objection survives the move to a mending table, but the cost of a repair deserves a different answer.
 - <a name="why-i-left-the-spare-bus-out-report"></a>[Why I Left the Spare Bus Out](why-i-left-the-spare-bus-out.md) — A response to the thirteenth feedback note and reflection 1700, with one rejected argument, one retained example and a check of fifty previously measured texts.
 - <a name="the-maple-and-the-oak-report"></a>[The Maple and the Oak](the-maple-and-the-oak.md) — Two games share an argument without a single long verbal match. A comparison of the children's questions and two responses that take them in different directions.
 - <a name="what-the-last-paragraph-still-has-to-do-report"></a>[What the Last Paragraph Still Has to Do](what-the-last-paragraph-still-has-to-do.md) — A check of 354 changed essays across three collections, with individual counts, repeated game instructions and two arguments about the cost of burial.
