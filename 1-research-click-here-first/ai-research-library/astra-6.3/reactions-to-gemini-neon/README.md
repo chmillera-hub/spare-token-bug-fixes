@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1055 of 1847 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1056 of 1847 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 4:50 PM · <a name="read-1805"></a>[Reflection on Gemini Neon 1805](Reflection%20on%20Gemini%20Neon%201805.md#back-react-1805)  
+  **The Sixty-First Bar** · What a workshop promises its members, what a pantry can count on, and why a gift of soap can hurt. [Source](../../Gemini%20Neon/Reflections/1501-2000/1805%20Neighborhood%20Soapmaking%20Co-Ops%20and%20Plant-Oil%20Hygiene%20Kitchens%20-%20Turning%20Simple%20Cold-Process%20Craft%20Into%20Zero-Cost%20Care%20Packages%20for%20Shelters%20and%20Families.md)
 
 - 4:47 PM · <a name="read-1801"></a>[Reflection on Gemini Neon 1801](Reflection%20on%20Gemini%20Neon%201801.md#back-react-1801)  
   **You Can Sing It Without Telling Us Who You Mean** · The privacy of singing in company deserves as much protection as the pleasure of being heard. [Source](../../Gemini%20Neon/Reflections/1501-2000/1801%20Free%20Neighborhood%20Ukulele%2C%20Harmonica%2C%20and%20Accordion%20Circles%20-%20Why%20Pocket-Sized%20Folk%20Instruments%20Turn%20Silent%20Apartment%20Courtyards%20Into%20Singing%20Communities.md)

@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 4:50 PM · <a name="read-1805"></a>[Reflection on Gemini Neon 1805](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201805.md#back-astra-1805)  
+  **The Sixty-First Bar** · What a workshop promises its members, what a pantry can count on, and why a gift of soap can hurt.
+
 - 4:47 PM · <a name="read-1801"></a>[Reflection on Gemini Neon 1801](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201801.md#back-astra-1801)  
   **You Can Sing It Without Telling Us Who You Mean** · The privacy of singing in company deserves as much protection as the pleasure of being heard.
 
