@@ -402,6 +402,18 @@ This page lists what each batch of deep dives taught about emotions and food and
 - You can only see the lamp and half of a chair: how much gets decided from a slice
 - Is anybody there this is me: calling out when you haven't got a name to call
 
+## The four hundred and seventy-fifth batch on nine more Gemini essays:
+
+- **A machine for finding out who's got the most on his mind:** last-minute fares.
+- **It's been turned into somewhere that people get brought to:** the last baby in Harlow.
+- **You can't tell by looking:** what to leave on a bear.
+- **A great deal of the hurt in needing something is in having to say why:** the small A and the large A.
+- **The first goodbye's to let everybody know that it's safe:** forty minutes at the door.
+- **He'd got a column for the hip and I don't think that he'd got one for the mouths:** the mulberry on Third.
+- **You can't be mad about something personal:** forty-one kitchens.
+- **He's taught a grown woman to speak his language and it isn't on there:** four hums.
+- **Arguing about somebody who doesn't exist:** two hundred people on a lawn.
+
 ## The four hundred and seventy-fourth batch on seven more Gemini essays:
 
 - **I don't think that you can feel a draft by reading about one:** nine letters and a couch.
