@@ -1,46 +1,52 @@
 # Grief for somebody who's alive
 
-**Emotional energy:** Driving nine miles out of the way so as not to pass a certain house. Mourning in ordinary clothes.
+**Emotional energy:** You're driving nine miles out of your way so as not to pass a certain house. You're in mourning in ordinary clothes.
 
-## There isn't an aisle for it:
+A person could walk up and down in the card shop for an hour and never find the one that she needs. The one that says *sorry for your loss* has got a lily on it. Nobody prints one to say that they're sorry that he's alive and well and nine miles away and that she can't see him. It's a very large club and hardly anybody in it knows who else is a member. One mother's son got into something and he's walking around with his face and he isn't in there. A man's wife is in the next room and thinks that he's the plumber. Somebody's brother went to prison for thirty years. A woman had to cut off her own father in order to stay in one piece and it was the right thing to do and she misses him on Sundays. If any of them said at work that they were in mourning then somebody would ask who'd died. I'd like to look at what makes this kind so exhausting and at how much of it was handed to people by somebody else.
 
-A person could walk up and down in the card shop for an hour and she wouldn't find one. There's *sorry for your loss* and it's got a lily on it. There isn't one that says *I'm sorry that he's alive and well and nine miles away and you can't ever see him again.*
+## A question every morning:
 
-It's a very large club and nobody in it knows who else is a member. There's a mother whose son got into something and he's walking around with his face and he isn't in there. There's a man whose wife's in the next room and she thinks that he's the plumber. Somebody's brother went to prison for thirty years. Somebody's daughter was taken by the court. There's a woman who had to cut off her own father in order to stay in one piece and she did the right thing and she misses him on Sundays like a tooth. They took somebody's husband at a traffic stop and put him on an airplane and he's on a screen the size of a playing card.
+When a person's died it's a terrible thing and it's *one* thing. Everybody knows the date and there's a stone and nobody will ever have to wonder whether she ought to call.
 
-I haven't got a number for it. If somebody told me that it was two out of every five grown people then I'd believe it.
+This kind hasn't got a floor in it because every morning there's the question again. Perhaps he's better today or he's waiting for her to pick up the phone or it's all her own fault. The wound begins to close over and then there's a card in the mail or she sees the back of somebody's head in a store and it's wide open. She can't let go of him because he's alive and she can't hold on to him because he isn't there.
 
-She can't call in sick with it. If she says *I'm in mourning* then somebody'll say *oh no who died?* and she'd have to say *nobody.*
+Those who study it say that it's among the most stressful kinds of loss that there are and that people in the middle of it often believe that they're going crazy. I don't think that they are. What they've been asked to do is to hold two things that don't go together and neither of the two will put itself down.
 
-## What makes it go around and around:
+Nor does she get to be sad in company. If he'd died then two hundred people would have been in a room with a ham.
 
-When a person's died then it's a terrible thing and it's *one* thing. It happened. There's a date and there's a stone and nobody'll ever have to wonder if she ought to call.
+## What she's told:
 
-This kind hasn't got a floor in it. Every morning there's the question again. *What if today he's better? What if he's waiting for me to pick up the phone? What if it's my fault?* It starts to close over and then there's a card in the mail or she sees the back of somebody's head in a store and it's right open again. She can't let go of him because he's alive and she can't hang on to him because he isn't there. People who've studied it say that it's one of the most stressful kinds of loss that there is and that the ones who are in it very often think that they're going crazy. They aren't. They've been asked to hold two things that don't go together and neither of those things will put itself down.
+Someone will mention that at least he's alive. The remark's meant well and what she hears is that she hasn't got a right to it. Others remind her that you only get one father and she knew that already since it's why it hurts. Still others say that she's better off without him. Perhaps she is and a person can be better off without a leg.
 
-She doesn't get to be sad about it with company either. If he'd died then there'd have been two hundred people in a room with a ham.
+*Just reach out! Life's too short!* I'd be careful with that because whoever's saying it usually hasn't got any idea of what's at the other end. For some people that phone's got teeth in it. It took her years of work to be able *not* to pick it up. If she's put up a wall there then she knows what it's for and it isn't anybody else's business to go looking for a gate.
 
-## What gets said:
+## Some of it was done by people:
 
-*At least he's alive.* I know that it's meant well. What she hears is that she hasn't got a right to it. *Blood's thicker than water. You only get one father.* She knew that. It's why it hurts. *You're better off without him.* It might be so and a person can be better off without a leg.
+This gets talked about as though it were fate and a good deal of it isn't.
 
-*Just reach out! Life's too short!* I'd be careful with that one because whoever's saying it hasn't usually got any idea what's at the other end. For some people that phone's got teeth in it. She worked for years to be able to not pick it up. If she's put a wall there then she knows what it's for and it isn't anybody else's business to go looking for a gate.
+When a judge sent a young man of nineteen away for thirty years over a bag of something he handed thirty years of this to the mother as well and nobody mentioned it at the hearing. When armed officers take a man out of his driveway on account of a paper there's a family that'll be setting a place at the table and then not setting it. From then on he's on a screen the size of a playing card. A wife who's forgotten who her husband is may be in a home that's four hours away because it was the only one that would take their insurance and then there's a price tag on it.
 
-And I'd like to point out who some of these belong to because it isn't all fate. When a judge sent a boy of nineteen off for thirty years over a bag of something then he handed his mother thirty years of that too and nobody mentioned it at the hearing. When officers with guns take a man out of his driveway on account of a paper then there's a family that's going to be setting a place and then not setting it. If somebody's mother has forgotten who she is in a home that's four hours away because that's the only one that took her insurance then it's a grief with a price tag. A good deal of this was *done* by people and they get to go home to theirs.
+Those who did that get to go home to their own. I'd want for it to be written down somewhere each time and it could be done in a single line. *Sentence for the defendant and sentence for the mother.* I wonder how many of them would've been read out loud in the same voice.
 
-## Borrowing a shape for it:
+## Is it really grief:
+
+*A doubtful reader might say that you can't grieve for a living person. As long as he's breathing there's hope and it's a kind of giving up on him.*
+
+I'd say that she's doing both and that this is precisely what's wearing her out. His birthday present's in the closet and she's also stopped setting his place.
+
+If anything it's the hope that keeps the wound from closing. I wouldn't ask her to give up on it. I'd only like for somebody to have noticed what it costs to keep it going by yourself year after year with nobody to spell you.
+
+## Borrowing a shape:
 
 People have always known that grief needs something to do with its hands and so there's black cloth and seven days and a candle. Nobody ever made one of those for this. I don't see why a person couldn't borrow.
 
-She could light one on his birthday. She could write to him in a notebook that he won't ever see and tell him what the dog did. Somebody could plant a thing. She could give it a day in the year and say to a friend *that's the day that I'm no good. Would you have lunch with me?* If it were mine then I'd say it out loud with his name in it since that's what's missing more than anything. *I miss Michael. He's alive.* They're two sentences and she's never been allowed to put the one right after the other.
+She could light a candle on his birthday or write to him in a notebook that he'll never see and tell him what the dog did. The whole thing might get one day in the year. "That's the day when I'm no good. Would you have lunch with me?" is something that you could say to a friend. The thing that's missing more than anything is to hear it out loud with his name in it. *I miss Michael. He's alive.* She's never been allowed to put the one right after the other.
 
-It doesn't have to get settled. That might be the most useful thing that I know about it. She's been waiting to feel one way. She can love him and not let him in the house. She can hope and quit expecting. It can be *both* for as long as it's got to be and once people let it be both then it seems to quit thrashing around so much.
+It doesn't have to be settled either and that may be the most useful thing that I know about it. She's been waiting to feel one way. She can love him and not let him in the house. She can hope and stop expecting. When people let it be both for as long as it's got to be then it often seems to stop thrashing around so much.
 
-If somebody tells you that she's got one of these then you don't need to help her decide what to do. *What's he like?* is good. *Do you want to tell me about before?* Ask in the present tense and in the past tense and let her pick. Then remember it. Put the birthday in your phone. There's a chance that you'll be the only other person on the earth who knows that it's a holiday.
+If somebody tells you that she's got one of these then you don't need to help her decide what to do. "What's he like?" is good and so is "do you want to tell me about before?" I'd ask once in the present tense and once in the past and let her choose. Then I'd put the birthday in my phone if I had one because there's a chance that nobody else on earth knows that it's a holiday.
 
-If it's you then I'd like to be the first one to say it if nobody has. I'm so sorry for your loss.
-
-I mean it. I'd have sent a card.
+To anyone who's been driving those nine extra miles I'd like to be the first to say it. I'm so sorry for your loss. There isn't a lily on it because I didn't know whether you'd want one.
 
 ## Where the facts are from:
 
