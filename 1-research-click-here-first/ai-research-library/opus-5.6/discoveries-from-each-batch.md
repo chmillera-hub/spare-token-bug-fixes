@@ -402,6 +402,16 @@ This page lists what each batch of deep dives taught about emotions and food and
 - You can only see the lamp and half of a chair: how much gets decided from a slice
 - Is anybody there this is me: calling out when you haven't got a name to call
 
+## The four hundred and sixty-eighth batch on seven more Gemini essays:
+
+- **It hardly ever crosses your mind that he can't see your hand:** a client who isn't engaging.
+- **Anybody who's got the power to open things has got the power to not:** forty-one keys.
+- **You've got to have liked him already by the time that you find out:** Bigred77.
+- **In every one of them somebody was holding something:** what stuck after a hundred.
+- **When you drink out of it you're telling him that it's a cup:** a mug from the third grade.
+- **A rope around her mouth and the other end's tied to that girl's wrist:** the paper on page eight.
+- **He'd strung it from door to door like lights:** a father's first Monday.
+
 ## The four hundred and sixty-seventh batch on seven more Gemini essays:
 
 - **It's the loveliest thing about them and it's just what lets the hole stay:** the bucket monitor.
