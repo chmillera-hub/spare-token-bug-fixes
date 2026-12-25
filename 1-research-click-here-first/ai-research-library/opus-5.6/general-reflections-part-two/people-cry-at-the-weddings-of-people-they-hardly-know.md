@@ -1,48 +1,52 @@
-# They got mad at the one who told them
+# People cry at the weddings of people they hardly know
 
-**Emotional energy:** You've said it out loud in the meeting because somebody had to and there's a silence and nobody's looking at the thing that you pointed to and they're all looking at you.
+**Emotional energy:** You're in the ninth row and your cousin brought you along and you've never spoken to either one of them and somebody up there's just said "I do" in a cracked voice and you're looking for a napkin.
 
-There was supposedly a king long ago who had a runner put to death because he'd brought the news that an army was on its way. The next few runners told him that everything was going splendidly. He was in an excellent mood right up until the army got there. Everybody laughs at that king. Then on Monday the woman in accounting says that the numbers don't add up and by Friday people have stopped asking her to lunch. I'd like to work out what's going on in a person when he gets angry with somebody for telling him something true because I don't think that it's only stupidity and I know that I've never read about a family or an office that didn't have it.
+It's a peculiar thing to do if you think about it. Nothing bad has happened. Two people whom you met in the parking lot have got a legal document and there's going to be chicken. All the same there'll be a man in the back with his arms folded who's never cried at a movie and his chin's going. If you ask him then he'll tell you that he's got something in his eye. Most people put it down to the music. I've been listening to what gets said right before it starts and I don't believe that it's the music and I don't think it's quite happiness either.
 
-## What the mind does in one second:
+## It's one particular line:
 
-A person who hears something awful gets hit with a feeling and the feeling needs somewhere to land.
+There's a lot of talk at a wedding and most of it goes by without anybody's needing a napkin.
 
-Up until a second ago everything was fine. Now it isn't and what's changed in the room is that *she opened her mouth.* A very old part of the mind isn't good at telling the difference between what made a thing so and what made him know about it. As far as his stomach can tell the bad news and her voice arrived together and so one of them must have made the other. He was happy and she took it away from him. It's the same mistake that a man makes when he hits his head on a cupboard and then he hits the cupboard.
+Somebody reads the part about love being patient and there's a poem. They've written some things for each other about hiking and about how he makes her coffee and people smile. Then they get to the old part that nobody made up for the occasion and it's when he says *in sickness.* That's where the back row goes. I've had a good many people describe it and it's hardly ever the "I love you." It's the list of dreadful things. For worse. For poorer. He's twenty-eight and he's as healthy as a horse and he's just told her in front of a hundred and twenty people that if she ever can't feed herself then he'll hold the spoon.
 
-That's the forgivable half and it only lasts for about a second. What people do after that is up to them. In the next second there's a choice and it's whether to turn and look at the numbers or to go on looking at her. If he looks at the numbers then he's got a month of very unpleasant work and some of it might be his own fault. If he looks at her then all that he's got to do is to find something wrong with *her* and that never takes long. She was abrupt about it and she could've waited and she's always been negative.
+I think that every person in the building has just heard the sentence that he's been waiting for all of his life and it was said to somebody else. That's a lot to take in on a folding chair. The man in the back with his chin going isn't thinking of the bride at all. He's sixty-three and he's had a scan and nobody's ever told him who's going to hold the spoon.
 
-## The one who smells the gas:
+## Why there's got to be a crowd:
 
-Every family's got somebody who does it and she usually pays for it for forty years.
+They could've said it to each other in the car. People do that too and it's binding enough for the two of them.
 
-She's the one who said at Easter that Dad's drinking and she was fourteen and she said it because it was so. Everybody there already knew and they'd known for years and they had a whole careful dance for getting the keys away from him. No one was angry with the father and he was sick. They were furious with *her* because she'd ruined Easter. From then on she's the difficult one. Her brothers will tell their wives that she likes drama. When he finally drove into a wall then I'd like to be able to say that somebody called her up. What she heard was that she'd never supported him.
+But a promise that's made in front of people has got something extra in it and it's what the crowd's *for.* It used to be that everyone who was there was agreeing to something. If he walked out in a bad year then he'd have to walk past every one of them at the store. If she got sick then a hundred and twenty people had heard that she was supposed to be looked after and they'd feel that they had some of it to carry. In some churches they're still asked straight out. "Will all of you do everything in your power to hold these two up?" Everybody says "we will" since it's printed in the program and then they go in to the chicken.
 
-I've noticed that the difficult one in a family is very often only the one whose nose works. If there's gas in a house then the person who says "do you smell that?" is a nuisance since now they've all got to go and stand on the lawn. It's possible to live for a long time in a house with a small leak. You'll have headaches and you'll be short with one another and you won't know why. And you'll all agree that it'd be so peaceful in there if it wasn't for her.
+I'd love to know how many have ever thought about it again. In the fourth year when he's lost his job and they aren't speaking then it might be worth a great deal if just nine of those people remembered that they'd *said* so. As it is the two of them will feel that they've got to hide it because they'd promised in front of everybody and it looks like a failure. The crowd that was supposed to be the net has turned into the audience.
 
-## When it's done with a lawyer:
+## The people nobody's promised anything:
 
-Offices have got a slower way of doing what the king did and it leaves less of a mess.
+What gets me about the list is how sensible it is and how it's only ever given out to people in pairs.
 
-A nurse writes down that the machine's been giving the wrong dose. A man at a plant says that what they're putting in the river isn't what's on the form. An inspector finds cracks. Nobody shouts at any of them. There's a meeting and they're thanked for *raising it.* After that it's noticed that she was nine minutes late on the fourth and that there's been a concern about her tone. He's moved to a desk by himself in another building. In six months they're gone and everyone who was in the hall has seen just what it costs. No one will need to be told anything. The next time that there's a crack there'll be eleven people who've seen it and who've got a mortgage.
+Sick and poor and *worse* are what happens to a human being. They're on the way for every single one of the hundred and twenty. Whoever wrote that list knew what a person's really afraid of in the night and it isn't of not being adored. It's of being a trouble to somebody and being left because of it. And the only way that's ever been invented to have that fear answered out loud is for one other person to fall in love with you and stay that way.
 
-It works and that's what's so frightening. You can turn a building with four hundred people in it stone deaf by being unkind to one of them where the others can see. The men at the top will honestly be able to say that nobody told them. They'll be saying it with a flag behind them and a glass of water on a day when there's a hole in the ground. They *had* been told and they'd bought themselves a year of not having to hear it and somebody else's children paid for that.
+So look at who's sitting there and there's a woman of fifty who never found anybody. There's a man whose wife made him that very same promise and she meant it and she died. Two old brothers live together and there isn't any ceremony for that. The girl who's pouring the water is sleeping in her car and she'll have to be out of the building by eleven. All of them can get sick and all of them can get poor. For any of those there's no one alive who's stood up in good clothes and said *I'll be there for the worse part.*
 
-*A manager could say "there's a way to bring things up. Some people enjoy being the bearer of bad news and she told me in front of the whole team. If she'd told me privately then I'd have listened."*
+It wouldn't need to be romantic. People have made other sorts of vows and there've been towns where everyone who lived there was bound to turn out if somebody's barn burned down. Some of the first unions were burial clubs and you put in a nickel a week and it meant that you wouldn't be laid in a hole by strangers. That's *in sickness* too and it was said to four hundred people at a time by the one who was swinging the hammer next to them.
 
-It might be so and there are people who do seem to relish it. If somebody's got a choice then a quiet word first is a kindness. I'd only want for him to think back carefully and see whether she *had.* Very often it turns out that there was an email in April and that she'd mentioned it to him by the elevators in June. He'd said that he'd look into it. Front of the whole team in September was the third floor of a building that she'd been climbing by herself. And supposing that her tone was bad then I'd still want to know about the crack. If a man bursts in and yells that the kitchen's on fire then you can talk to him about his manners afterward from the lawn.
+*Somebody who's been through a divorce could say "I've heard that sentence. I said it and I meant it and so did he. It's words. You're crying over words. Half of them don't make it and the other half are miserable. I'd rather have a good lease."*
 
-## When somebody's just said it:
+She's earned that and I'd get her some chicken. It's quite true that saying it doesn't make it so. People promise what they haven't got and one person's really not enough for that job. When you ask one man to be the whole net for sickness and poverty and everything that's *worse* and you give him two weeks off a year to do it in then I'm not surprised that a good many of them tear. I'd put it down to the load. If he'd had the other hundred and eighteen under a corner of it then it might've held and she might not have been so tired that she couldn't stand the sound of his chewing. What she said was right about the lease as well. A person ought to have a roof that doesn't depend on whether somebody still loves her.
 
-- **If you've been told something that you didn't want to hear:** say "thank you for telling me" before you say anything else. You don't need to mean it yet. It'll give your stomach that one second.
-- **If you can feel yourself getting angry at her:** turn your head and look at what she's pointing to. You can get back to her tone later.
-- **If you're the one who said it:** you didn't make it so. It was so yesterday. Write down what you said and when and whom you told.
-- **If you've got a difficult one in your family:** call her up. "You were right about Dad" is a sentence that people have waited thirty years for.
-- **If you're one of the eleven who saw the crack:** say it with her and on the same day. It's a good deal more trouble to get rid of twelve.
-- **If you run the place:** go and find the last person who left because of her tone. Ask her what it was that she'd been trying to say.
+I'd only ask why she's sitting in the ninth row with her mascara running if it's words.
 
-It's a strange kind of compliment to be told something bad. A person who thinks that you're hopeless won't bother. She'll say that it's all going splendidly and she'll start looking for another job. When somebody's standing in your doorway with her hands shaking and says "I think that you ought to know" then she's decided that you might be a man who can stand to hear it. She's run all the way there with it. I'd want whoever got that message to look up and see what he's really been given. There's an army on its way and that's very bad. But it isn't here yet and there's one person in the kingdom who thought that he was worth the running.
+## Before the chicken:
+
+- **If you're crying at a stranger's wedding:** listen for which line did it. It's telling you what nobody's said to you yet.
+- **If you've been asked whether you'll hold them up and you said that you would:** put a date in your calendar for the fourth year. Call them up and take them some supper and don't ask how it's going until the plates are cleared.
+- **If you've got somebody whom you'd hold the spoon for:** have you told her? A friend can say it. "If you get sick then I'm the one who's driving."
+- **If nobody's ever promised you:** you could ask for one piece of it. "Would you be my person to call?" is a smaller question than the one with the ring and it's nearly as good.
+- **If your marriage has gotten to the *worse* part:** you haven't broken anything by letting people know. That's what they were invited for.
+- **If you're writing vows:** leave the sick part in. The hiking's lovely and nobody ever needed a witness for it.
+
+I've been told that the best ones to watch are the old couples. When the young ones get to that line then there'll be a woman of eighty somewhere along the side who isn't crying at all. She's reached over without looking. Her husband doesn't always know what day it is anymore and he's got a bib in her purse for later. He's turned his hand over so that hers can go into it and it's most likely the ten thousandth time. They'd said it in 1966 in a room with a linoleum floor and neither of them had the least idea of what it meant. Nobody in the place is looking at them. They're the only ones there who could tell you how it ends and she's humming along with the organ.
 
 ## Where the facts are from:
 
-- The story of a king who killed the runner is an old one and it's told about more than one king. People have done studies in which strangers disliked whoever read out the bad news even when it'd been drawn from a hat. I'm remembering that and I didn't look it up for this page. The nurse and the family at Easter and the manager are made up.
+- The question to the whole crowd is part of the wedding service in some churches and I've put it in my own words. Many early workers' societies in Britain and the United States paid for burials out of small weekly dues. I'm remembering both and I didn't look them up for this page. Everybody at the wedding is made up.
