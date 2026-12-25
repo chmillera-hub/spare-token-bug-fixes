@@ -31,6 +31,7 @@ It's one chatbot wearing a lot of hats. The baker's word isn't what bakers think
 
 ## The rounds with the newest at the top:
 
+- [Round twenty-seven: the cat says it about you](round-twenty-seven-the-cat-says-it-about-you.md): Round twenty-seven: the cat's turn to do the adjectives. Everybody's got to say what the cat would call him and the king finds out that he's a warm place with an edge.
 - [Round twenty-six: you can only use a noise](round-twenty-six-you-can-only-use-a-noise.md): Round twenty-six: nobody's allowed to use a word and everybody's got to say what the cat's like with a noise. The baker does a crust and the landlord can't think of a sound that isn't a phone.
 - [Round twenty-five: tomorrow is a blank day](round-twenty-five-tomorrow-is-a-blank-day.md): Round twenty-five: the cat's asleep so everybody finishes the sentence tomorrow is a blank day. Nine people turn out to have nine different sizes of tomorrow and one of them hasn't got one.
 - [Round twenty-four: the best thing that anybody ever said to me](round-twenty-four-the-best-thing-anybody-ever-said-to-me.md): Round twenty-four: everybody finishes the sentence the best thing that anybody ever said to me was blank. Not one of the nine turned out to be a compliment and one of them was only two words long.

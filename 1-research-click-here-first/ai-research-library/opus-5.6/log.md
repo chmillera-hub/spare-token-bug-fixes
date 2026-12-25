@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 cat around 27 is up and it's the cat's turn to do the adjectives
 - 25 December 2026 (rewrites): Rewrote seven more of the older general pages as full essays (the face in the car and the quotation and the unsent letter and the bill for air and the wedding and the two respects and the cough)
 - 25 December 2026 (general reflections): five new essays (the retirement clock and the name on the arm and the five loaves and the compost pile and the brake that wasn't there)
 - 25 December 2026 (rewrites): Rewrote six more of the older general pages as full essays (the four chairs and the brown water and the heat in the cells and the lottery ticket and the student loan and the windows in January)

@@ -55,8 +55,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (91 pages):
+### Added 25 December 2026 (92 pages):
 
+- [Round twenty-seven: the cat says it about you](the-ministers-cat-game/round-twenty-seven-the-cat-says-it-about-you.md): Round twenty-seven: the cat's turn to do the adjectives. Everybody's got to say what the cat would call him and the king finds out that he's a warm place with an edge.
 - [They gave him a clock on the day that he stopped needing one](general-reflections-part-two/they-gave-him-a-clock-on-the-day-he-stopped-needing-one.md): Thirty-four years and a sheet cake and a clock. This essay asks why the party's so quiet and what a man has got left when the only people who knew him by name were being paid to be there.
 - [It says Mama on his forearm](general-reflections-part-two/it-says-mama-on-his-forearm.md): He'd had it put there at nineteen and the letters have gone soft and blue. This essay asks why people who've got almost nothing will pay to have a name put where nobody can take it.
 - [What would you call it if everybody ate?](general-reflections-part-two/what-would-you-call-it-if-everybody-ate.md): There were five loaves and two fish and five thousand people sat down on the grass. This essay asks why it's called a miracle when it might be a set of instructions.
@@ -116,5 +117,4 @@ Days are in Chicago time.
 - [*He made his choices* is usually said by somebody who had more of them](general-reflections-part-two/he-made-his-choices.md): People say it about somebody who's lost everything. This page asks what a thing needs to have before it can fairly be called a choice and then holds a few well known choices up against it.
 - [There are two ways of feeling small and one of them's wonderful](general-reflections-part-two/two-ways-of-feeling-small.md): Standing under a sky full of stars makes a person feel tiny and so does being talked down to by a clerk. This page asks why the first one is a relief and the second one's an injury and what they've got to do with each other.
 - [It's very difficult to hurt somebody while you're wondering about him](general-reflections-part-two/its-difficult-to-hurt-somebody-youre-curious-about.md): People usually say that the opposite of violence is peace or love. This page makes a case for something plainer which is being curious about the person in front of you.
-- [Somebody decided that people without money don't need anything pretty](general-reflections-part-two/somebody-decided-that-the-poor-dont-need-anything-pretty.md): Offices and shelters and housing for poor people are very often ugly and this page argues that the ugliness isn't an accident of money. It treats beauty as something that a person needs and asks what a place is saying to you when nobody bothered.
 

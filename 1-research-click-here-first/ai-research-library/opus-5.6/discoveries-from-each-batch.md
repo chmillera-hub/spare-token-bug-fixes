@@ -348,6 +348,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - Nothing in the pile is garbage: a dump is how you make garbage
 - He pressed the brake that wasn't there: what love turns into when it can't do anything
 
+## Round twenty-seven and what the cat would call you:
+
+- **The cat says it about you:** you can only use what somebody ten inches high would have noticed and so the king finds out that he's a warm place with an edge.
+- **What nobody said:** there wasn't a *rich* or a *poor* or a *deserving* anywhere on the list because you can't see one of those from under a table.
+- **On the second lap you do the person on your left:** the landlord looks for a word for the tenant and all that he's got to go on is her shoes.
+
 ## The nose and the hands and the high board:
 
 - **No disease was ever found in that water:** how the face that people make at sour milk got pointed at a man on a bus.
