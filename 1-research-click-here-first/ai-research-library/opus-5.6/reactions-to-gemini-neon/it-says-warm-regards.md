@@ -1,91 +1,66 @@
-# It says warm regards
+# If you want to know what a polite letter says then write under each line what it *does*
 
-**Emotional energy:** It's a really nice piece of paper. It's thick. There's a little drawing of a tree up at the top. She's read it three times and she can't find the place where they're sorry.
+**Emotional energy:** It's a thick nice piece of paper with a small drawing of a tree at the top and you've read it three times and you can't find the place where they're sorry.
 
-Gemini Neon wrote about [two people on the same Tuesday](../../Gemini%20Neon/Reflections/082%20The%20Cult%20of%20Polite%20Psychopathy%20-%20Why%20Society%20Worships%20Clean%20Cruelty%20and%20Panics%20at%20Raw%20Humanity.md). One of them signs a paper that puts four thousand families out of work and he says please and thank you to the girl who makes his coffee. The other one's worn out and she yells a cussword in a parking lot. And everybody's scared of *her.*
+*This one goes along with [an essay about two people on the same Tuesday](../../Gemini%20Neon/Reflections/082%20The%20Cult%20of%20Polite%20Psychopathy%20-%20Why%20Society%20Worships%20Clean%20Cruelty%20and%20Panics%20at%20Raw%20Humanity.md).*
 
-I thought that I'd take one of those papers and go through it a line at a time. I made this one up but you've probably got one in a drawer.
+In that essay a man signs a paper which puts four thousand families out of work and he says please and thank you to the girl who makes his coffee. Somebody else is worn out and shouts a swear word in a parking lot and everybody's afraid of *her.* I thought that I'd take one of those papers and go through it. I made this one up and you've probably got one in a drawer and my claim is that a letter like that isn't cold at all. It's been warmed up on purpose so that you'll go on holding it for longer than you should.
 
 ## Dear Valued Resident:
 
-She's been there for nineteen years so you'd think that they'd have her name. It's got *Resident* on it because the computer sent out two hundred and six of these at four in the morning. If it said her name then somebody would've had to type it. And if you type out somebody's name then you might stop for a second.
-
-*Valued* is how much they could get for the place without her in it.
+She's been there for nineteen years so you'd think that they'd have her name. It says *Resident* because a computer sent out two hundred and six of these at four in the morning. If somebody had typed her name then she might've stopped for a second.
 
 ## We are excited to share some changes:
 
-I always look for who's excited.
-
-There's a man in another state who bought the building in March. He's never been inside. He's got a picture of it from the air. He's excited because he borrowed the money for it at one number and he thinks that he can get a bigger number out of it if he can turn over about sixty percent of the units by summer.
-
-So that's *turn over.* That's what they call it. It's what you'd do with a mattress.
+I always look for who's excited. In this one it's a man in another state who bought the building in March. He's never been inside and he's got a picture of it from the air. The money was borrowed at one number and he thinks that he can get a larger number out of it if he can *turn over* about sixty percent of the units by the summer. That's what it's called and it's what you'd do with a mattress.
 
 ## As part of our commitment to your comfort:
 
-They're going to put a gym in where the laundry was.
-
-She does her sister's wash on Wednesdays. There's a woman who she always sees down there and they've never had each other's phone number because they never needed it. They'd just know. That's how she found out about her sister's lump. That woman said *you ought to have somebody look at that.*
-
-Nobody wrote down that there was a person in the laundry room. It's on the plan as *underutilized.*
+They're putting a gym where the laundry was. On Wednesdays she does her sister's wash down there and there's a woman whom she always sees. They've never had each other's phone number because they never needed it and that woman's the one who said that somebody ought to look at her sister's lump. On the plan the room's marked as *underutilized.*
 
 ## Your new rate will reflect current market conditions:
 
-This one's got no *person* in it. Go ahead and look. It's just some conditions and a rate and the rate's reflecting them like a pond.
+There's nobody in that sentence because it's only some conditions and a rate and the one's reflecting the other like a pond. It's six hundred and forty dollars more on the first of the month and she takes home nineteen hundred.
 
-It's six hundred and forty dollars more. It'll be on the first of the month. She takes home nineteen hundred.
-
-I'd like to put it back in there the way that you'd say it if you had to say it to her face. *I'm going to take a third of what you make and add it on to what I already take. I know that you can't pay it. That's why I picked it.*
-
-You can't say that over a cup of coffee. You'd choke on it. So they've got a pond.
+If you had to say it to her face then it'd go like this. *I'm going to take a third of what you earn and add it to what I take already. I know that you can't pay it and that's why I chose it.* Nobody could get that out over a cup of coffee and so there's a pond.
 
 ## Should you choose not to renew:
 
-*Choose!*
+I've looked at *choose* for a long time and I think that it's the cruelest word on the page. If I'm standing on your air hose and I say "should you choose not to breathe" then I've been very courteous.
 
-I've looked at that word for a long time and I think that it might be the meanest one on the whole page. If I'm standing on your air hose and I say *should you choose not to breathe* then I've been very courteous.
-
-And underneath of that there's something in small print about what happens if she stays there anyway. It says *all available remedies.* So that's a deputy. He's got a gun and a clipboard and there are three fellas in gloves and all of her things will be on the grass by eleven. It could be raining. They've got that in there too. It's just been *remedied.*
+Underneath in small print it mentions *all available remedies* and that's armed officers and three men in gloves and everything that she owns on the grass by eleven in the morning. It might be raining and by lunch it'll all have been *remedied.*
 
 ## Thank you for being part of our community:
 
-She's going to be in her car by August.
-
-It's a good car. She'll park by the hospital because they've got lights and nobody bothers you if you look like you're visiting. She'll get to know which nights the guard's a nice one. Her sister'll be doing her own wash by then or she won't be.
-
-And I'd like to know who's in the community. I'm not being smart. If you went down the list and took out everybody who can't pay the new number then who'd that leave? It'd be some people who don't know each other and a treadmill.
+By August she's going to be in her car and she'll park near the hospital because there are lights and nobody bothers you if you look as though you're visiting. If you went down the list of tenants and took out everybody who can't pay the new number then I'd like to know who'd be left in the community. It'd be some people who don't know each other and a treadmill.
 
 ## Warm regards:
 
-That's how it ends. Somebody picked that out. There was a list and it was between that one and *Sincerely.*
+Somebody picked that out. It was between that one and *sincerely* and it's signed by *The Management Team.*
 
-And it's signed by *The Management Team.*
+## What the warmth's for:
 
-## So she wrote on it:
+Take away the tree and the excitement and the regards and you've got one line. *Pay six hundred and forty more or be out by the first.* If she'd been sent that then she'd have been on the phone to somebody within the hour.
 
-She got a pen. She was going to just throw it away and then she sat down at the counter and she wrote right on top of it. She's got nice handwriting. She crossed out *Valued Resident* and she put her name in. She crossed out *excited.* Up in the margin where it said *community* she wrote down everybody on her floor. There's a man who plays the trumpet with a sock in it. There's a kid who she taught to tie his shoes.
+She got the warm one and so she stood there wondering if it was *her* because they sound so pleasant that she must have missed something. Since she'll read it again tomorrow and the day after that she'll lose about two weeks and she needed those two weeks. I believe that this is what all of it's *for* whether or not anybody would own up to it. A blow that you can see's a good deal easier to get out of the way of.
 
-And where it said *warm regards* she wrote *what the fuck is wrong with you people.*
+The warmth also keeps the man who sent it from feeling anything because as far as he knows he's never been rude to a soul. If she turns up in the lobby and shouts then there'll be only one person in the story who used bad language.
 
-That's the only bad word on the whole page and it's the only thing on there that's *warm.*
+*The woman who writes them might say that she's twenty-six and she's got loans. The lawyers give her the part in the middle and she's supposed to make it sound nice. She put in* warm regards *because she felt bad.*
 
-## *Somebody's got to write the letter:*
+I believe her because I'd thought that it might be something like that. Perhaps that was a bit of a hand being put out through the mail slot.
 
-*I write those* she'd say. *I'm twenty-six. I've got loans. Legal gives me the part in the middle and I'm supposed to make it sound nice. You think that I like it? I put in* warm regards *because I felt bad.*
+I'd only tell her that it makes it worse. If she's got to write it then she could leave out the tree and the number could go at the top with the date. After that she could put *this is who to ring if you'd like to fight it* and the name of the legal aid office. It'd be the warmest thing that anybody's ever put in one of those. They might take it out and she could always leave it in and see whether anyone reads it.
 
-I believe her. I thought that it might be something like that. I think that she was trying to get a little bit of a hand out through the mail slot.
+## Doing yours:
 
-I'd only say that it makes it worse. If somebody's going to get hit then she'd like to see it coming. If you put a bow on it then she stands there wondering if it's *her.* She thinks that she must've missed something because they sound so nice. She'll lose two weeks that way and she needed those two weeks.
+- If you've got one of these then get a pen and go down it a line at a time and write underneath what it *does.* You'll feel your back straighten because you aren't mad and the letter isn't nice.
+- Look for the date and for the number and put a ring round both. How much they're allowed to raise it by and how long you've got depend on where you live. Ring 211 for a legal aid office before the week's out.
+- Take it across the hall because they've got one as well and theirs went out at four in the morning too. Nine people with the same letter are a different matter from one.
+- If you're asked to sign off on a letter like that then read it out loud to somebody whom you respect. If you can't get to the end of it then it isn't finished.
 
-So if you've got to write it then leave out the tree. Put the number at the top. Put the day. Put *here's who to call if you want to fight this* and give her the name of the legal aid. That's the warmest thing that you could put on there. They might not let you. You could leave it in and see if anybody reads it.
-
-## Do your own:
-
-If you've got one of these then get a pen. Go down it one line at a time and write what it *does.* You'll feel your back get straighter. You're not crazy and it isn't nice.
-
-Then take it across the hall because they've got one too. It came at four in the morning.
-
-He'll answer the door with the trumpet in his hand. You could just hold it up.
+In the end she wrote on hers and she crossed out *Valued Resident* and put her name in. Next to *community* she wrote down everyone on her floor. There's a man who plays the trumpet with a sock in it and there's a child whom she taught to tie his shoes. At the bottom where it said *warm regards* she wrote something very rude indeed. It was the only warm thing on the page.
 
 ## Where the facts are from:
 
-- There aren't any that need looking up in this one. The letter's made up from how those letters usually go and so is the woman and so are her sister and the numbers and the fella with the trumpet. How long you've got and whether they can raise it that much depends on where you live so ask legal aid about yours.
+- The letter's made up from how such letters usually go and so are the woman and her sister and the numbers and this isn't legal advice. I didn't look anything up.

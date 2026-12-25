@@ -1,78 +1,64 @@
-# It's fifteen thousand dollars to quit
+# Before you ask why she didn't leave you could go round and read the price on the door
 
-**Emotional energy:** You've written the letter. It's in your pocket. You've had it in there since Tuesday and it's gone soft along the folds.
+**Emotional energy:** You've written the letter and it's in your pocket and it's been in there since Tuesday and it's gone soft along the folds.
 
-Gemini Neon says that [walking away from a rotten place isn't quitting](../../Gemini%20Neon/Reflections/464%20The%20Quiet%20Courage%20of%20Walking%20Away%20From%20Toxic%20Power%20-%20Why%20Leaving%20a%20Rigged%20Room%20Is%20Not%20Quitting.md). He says that it takes guts.
+*This one goes along with [an essay which says that walking away from a rotten place isn't quitting](../../Gemini%20Neon/Reflections/464%20The%20Quiet%20Courage%20of%20Walking%20Away%20From%20Toxic%20Power%20-%20Why%20Leaving%20a%20Rigged%20Room%20Is%20Not%20Quitting.md).*
 
-I agree with him about the guts. I'd just like to go and look at the door.
+Gemini says that it takes guts and I agree with him about the guts although I'd like to go and look at the door. My claim is that when people stay somewhere bad it's hardly ever because they haven't got the nerve. It's usually because somebody's put a price on leaving and he's sitting on the other side with a cash box and nobody ever goes round to look at him because they're all busy asking what's wrong with *her.*
 
-## What was on page nineteen:
+## Page nineteen:
 
-A young woman got out of nursing school. She'd wanted to do it since she was seven. She got on at a hospital and there was a stack of papers and somebody said *sign here and here and here.* There's always a stack. It was a nice day.
+A young woman finished nursing school and got a job at a hospital and there was a stack of papers with small arrows on them because there's always a stack. It was a nice day and nobody reads a stack on a nice day.
 
-She's on the floor for five months. There aren't enough of them. She's got more people than she can look at and there's a man down the hall who's pushing his button. She can hear it. *Ding.* She goes home and she sits in the car. She thinks that somebody's going to die and that it's going to be her fault. So she says *I can't do this. I'm going to go someplace else.*
+After five months on the floor she's got more patients than she can look at. A man down the hall's pushing his button and she can hear it. She goes home and sits in the car because she thinks that somebody's going to die and that it'll be her fault. So she tells them that she can't do it and that she'll go somewhere else.
 
-And they say *that'll be fifteen thousand dollars.*
+"That'll be fifteen thousand dollars" they say because it was for the *training* and it was on page nineteen. If you leave before two years are up then you've got to pay it back although a good many nurses said that the training was mostly being shown where things were. In some of those contracts you'd owe it if you were *fired* as well.
 
-It was for the *training.* It was on page nineteen. If you leave before two years are up then you've got to pay it back. A lot of the nurses said that the training was mostly showing you where things were.
+When somebody asked around in 2020 it was close to one worker in ten in the United States who'd signed a paper of that sort. It isn't only nurses since there are truck drivers and people who'd groom your dog.
 
-They'd have her pay it if they *fired* her too.
+## What leaving is for:
 
-There are a lot of these. When somebody asked around in 2020 it was close to one worker in ten who'd signed a paper like that. It isn't only nurses. There's truckers and there's folks who'd groom your dog.
+It used to be that you could always say "all right then I'm going." A working person might not have a union or a dollar. She had two feet and he knew it and that's what kept him a little bit polite.
 
-## The word *no* with a price tag on it:
+If it costs fifteen thousand dollars to say then she hasn't got it and he knows that too. So watch what happens on the floor. She used to be the one who spoke up when there ought to have been another person on that night. She's stopped because if they fire her then she'll owe it. One of the nurses in that story said just that and she was frightened of talking about what wasn't safe.
 
-It used to be that you could always say *all right then I'm leaving.* It's about the only thing that a working person's ever had. You might not have a union. You might not have a dime. But you had your two feet and he knew it. It's what kept him a little bit polite.
+Now there's nobody to say it. The man down the hall never signed anything and he doesn't know that she can't leave and he's only pushing his button.
 
-If it costs fifteen thousand dollars to say it then you haven't got it. And he knows that too.
+Her silence is what was really bought. They'd got it for nothing as well since if she broke it then she'd have to pay *them.* I doubt whether anybody in the office ever put it to himself like that. He'd have said that it was about turnover.
 
-So watch what happens on the floor. She'd been the one who spoke up. She'd say *we need another person tonight.* She's stopped. If they fire her then it's fifteen thousand. One of the nurses said that. She was scared to talk about what wasn't safe.
+## A cash box on nearly every door:
 
-So now there's nobody to say it. The man down the hall never signed anything. He doesn't know that she can't quit. He's just pushing his button.
+Once you've seen it you'll see it all over the place. She can't leave the job because the insurance is on it and she's got a boy with asthma. He can't leave the apartment because it's the first month and the last month and a deposit. Another woman can't leave *him* since her name isn't on anything and he's got the car. There's a boy of sixteen in a house where they pray at him and he's got nowhere to go.
 
-That's who they bought. They got her to be quiet and they got it for *free.* She'd have to pay them!
+"Why didn't you just leave?" people say as though there was a door with a handle on it and a better question's what it would have cost. When you've heard the number then you can ask whether you'd have paid it.
 
-## There's one on nearly every door:
+That goes for the whole of how a town works too. If people had somewhere to sleep and something to eat whatever happened then nobody could put a price on anybody's door and although she'd still have quarrels with her boss he'd have to win them.
 
-Once you've seen it then you'll see it all over.
+*He might say that he put real money into those girls and had a teacher on them for twelve weeks. They find their feet and go across the street for two dollars more and he's running a school for the other fella. How's that right?*
 
-She can't leave the job because it's got the insurance on it. She's got a boy with asthma. That's a price tag. He can't leave the apartment because it's first and last and a deposit. She can't leave *him* because her name isn't on anything and he's got the car. There's a kid who can't leave a place where they pray at him because he's sixteen and where would he go.
+It's a fair question because it does cost something to teach a person.
 
-And then somebody says *well why didn't you just leave?* They say it as if there's a door there. You could walk up to it. It's got a handle on it and everything.
+There's an old way of keeping people though because he could give *her* the two dollars. He could put another nurse on. If they all run as soon as they've been taught then I'd want to go up there on a Tuesday night and see what they're running from. Nobody has to lock the door of a good restaurant to keep people at the tables.
 
-They ought to say *what'd it cost you?*
+I noticed as well that he never says it out loud because if he thought that it was so fair then he'd begin with it. *Welcome and it's fifteen thousand dollars if you change your mind.* One of the biggest hospital companies in the country said in 2023 that it would stop and some states went after it all the same and it settled in 2025. Nobody's hospital fell down.
 
-I think that when somebody stays in a bad place then most people look at *her.* They want to know what's the matter with her. Was she raised like that? Is she weak? They never go around to the other side of the door and look at the man who's sitting there with a cash box.
+## Who else it's done to:
 
-## They'll say that they paid for it:
-
-*I put real money into those girls* he says. *I had a teacher on them for twelve weeks. They get their feet under them and they go across the street for two dollars more. I'm running a school for the other fellow. How's that right?*
-
-It's a fair question. It does cost something to teach somebody.
-
-There's an old way to keep people though. You could give *her* the two dollars. You could put another nurse on. If they all run as soon as you've taught them then I'd want to go up there on a Tuesday night and see what they're running from. You don't have to lock a good restaurant.
-
-And he never tells them about it out loud. I noticed that. If he thought that it was so fair then he'd lead with it. *Welcome aboard! It's fifteen thousand dollars if you change your mind.*
-
-One of the biggest hospital companies in the whole country gave it up. It said in 2023 that it'd quit and some states went after it anyway and it settled in 2025. Nobody's hospital fell down.
+I've thought about the nurses who *stayed.* On paper that hospital's keeping its people very well and somebody will have put the number on a slide. A person who's staying because she wants to and a person who's staying because she can't pay to go look just the same in a spreadsheet. The man with the slide may truly believe that everyone's happy. So if you run anything at all then it's worth knowing how many of yours would still be there on Monday if the door was free.
 
 ## How to go when it costs:
 
-Get out the papers first. Look for *repayment* and *training* and *in the event of.* If you can't find them then ask for a copy of everything that you signed and don't say why. *It's for my records.*
+- Get out the papers first and look for the words *repayment* and *training.* If you can't find them then ask for a copy of everything that you signed and say that it's for your records.
+- Don't pay it just because they said so. A bill's only somebody's *opinion* until a judge agrees and some of these don't hold up. A legal aid office or a union or your state's attorney general will look at it for nothing.
+- If it's a person whom you're leaving then it's the same with papers. Get your birth certificate and the children's and put them at somebody's house and get twenty dollars at a time. Don't tell him about the door. The National Domestic Violence Hotline's at 1-800-799-7233.
+- If you can't go yet then you aren't a coward because you've looked at the price and you're saving up.
+- You could be on the other side of it for somebody and I'd like to see more of that. She doesn't need to be told that she's brave. "You can sleep on my couch for a month and I've got a car seat" takes about four thousand off straight away.
 
-Don't pay it because they said so. A bill's just somebody's *opinion* until a judge says so. Some states have thrown these out and some of these papers don't hold up. A legal aid office or a union or your state's attorney general will look at it for free. You don't have to belong to the union to call them.
-
-If it's a person that you're leaving then it's the same thing with the papers. Get your birth certificate and the kids' and put them at somebody's house. Get twenty dollars at a time. Don't tell him about the door. 1-800-799-7233.
-
-And if you can't go yet then you're not a coward. You looked at the price and you're saving up.
-
-You could be on the other side of it for somebody. That's what I'd like to see more of. You don't need to tell her to be brave. She's *brave.* Say *you can sleep on my couch for a month and I've got a car seat.* That's about four thousand off right there.
-
-She's had that letter since Tuesday.
+She's had that letter since Tuesday. I'd like for somebody to ask her what's on it and then not say a word about guts. "How much are you short?" would do.
 
 ## Where the facts are from:
 
 - [Nurses who'd owe the hospital if they quit or got fired before two years and the ones who were scared to speak up about what wasn't safe](https://www.nbcnews.com/news/rcna74204). [As much as fifteen thousand dollars](https://www.aol.com/news/indentured-servitude-nurses-hit-hefty-110000929.html).
 - [Close to one worker in ten in 2020](https://www.nbcnews.com/business/business-news/companies-charging-employees-for-job-training-after-quitting-rcna52601).
 - [The company stopped in May of 2023](https://www.healthaffairs.org/content/forefront/training-trapping-paradox-training-repayment-agreements-nursing) and [three states went after it](https://protectborrowers.org/state-AGs-halt-abusive-training-debt-scheme-by-giant-hospital-operator-freeing-nurses-in-california-colorado-nevada-from-traps/). [Nevada's got a law against it now](https://nurse.org/news/nevada-bans-nurse-trap-contracts-hca-settlement).
-- The young woman and page nineteen and the man who runs the school are imagined out of what a lot of nurses have said.
+- I read those when this page was first written. The young woman and page nineteen and the man who'd paid for the teaching are imagined out of what a lot of nurses have said.

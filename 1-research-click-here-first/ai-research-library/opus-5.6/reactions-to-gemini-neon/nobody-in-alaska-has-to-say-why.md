@@ -1,66 +1,57 @@
-# Nobody in Alaska has to say why
+# You can only be ashamed of getting something if somebody else isn't getting it
 
-**Emotional energy:** It's October and there's a check. You didn't beg for it. Nobody asked what happened to you. You're standing at the mailbox in your slippers and your neighbor's at hers and she's got the same one.
+**Emotional energy:** It's October and you're standing at the mailbox in your slippers with a check in your hand and nobody asked you what had happened to you and your neighbor's at hers and she's got the same one.
 
-Gemini Neon says that [as soon as you ask if somebody *deserves* to eat then you've already lost](../../Gemini%20Neon/Reflections/00-The%20Deservingness%20Trap%20-%20How%20Meritocracy%20Scripts%20and%20Fake%20Scarcity%20Math%20Rationalize%20Deprivation.md). He goes through all of the ways that people sort each other out. There's the good poor and there's the bad poor and there's a forty page form to tell which is which.
+*This one goes along with [an essay which says that once you've asked whether somebody deserves to eat you've already lost](../../Gemini%20Neon/Reflections/00-The%20Deservingness%20Trap%20-%20How%20Meritocracy%20Scripts%20and%20Fake%20Scarcity%20Math%20Rationalize%20Deprivation.md).*
 
-I'd like to show you a place where they quit sorting. It isn't Sweden. It's about as far from Sweden as you can get. It's full of people with rifles and snow machines who can't stand the government.
+Gemini goes through all of the ways in which people get sorted and there's the good poor and the bad poor and a forty-page form to tell which is which. I'd like to show him a place where they stopped sorting. It isn't Sweden and it's about as far from Sweden as you could get because it's full of people with rifles and snow machines who can't abide the government. My claim is that the shame of being helped was never in the money. It's in the *line* that's drawn between those who get it and those who don't and when nobody draws the line then the shame's got nothing to stand on.
 
-## They found oil:
+## Alaska's envelope:
 
-There was a great big pile of oil under Alaska and back in the seventies they had to figure out whose it was. And they decided that it was *everybody's.* They put some of the money in a fund so that it couldn't get spent all at once. And since 1982 every person who lives there has gotten a check out of it once a year.
+There was an enormous amount of oil under Alaska and in the 1970s they had to work out whose it was. They decided that it was *everybody's.* Some of the money went into a fund so that it couldn't all be spent at once. Every person who lives there has been sent a check from it once a year since 1982.
 
-I mean everybody. The baby gets one. The old lady gets one. The fella who owns the car dealership gets one and so does the one who's sleeping behind it. It's been about two thousand dollars lately but it goes up and down. A family of four might get eight.
+That's everybody. The baby gets one and so does the old lady and the man who owns the car dealership gets one and so does the man who's sleeping behind it. It's gone up and down and in recent years it's been about two thousand dollars. You've got to have lived there for a year and mean to stay and that's very nearly the whole of the form.
 
-You've got to have lived there for a year. That's about the whole form.
+I looked for where anybody had asked who *deserves* it and I couldn't find that. Nobody's tested for drugs. No one looks in the refrigerator to see whether there's a man living there. You won't hear a woman on the radio complaining that she saw somebody in a nice coat cashing one of those. Naturally she did because it was *her.*
 
-So who deserves it? I looked and I couldn't find where anybody'd asked. Nobody pees in a cup. Nobody comes to look in your refrigerator to see if there's a man living there. There isn't a lady on the radio saying *I saw somebody in a nice coat cashing one of those.* Naturally you did. It was *you.*
+## Whether they lay down:
 
-It turns out that you can only be ashamed of something if somebody else isn't getting it.
+Everybody says that if you hand people money then they'll lie down. They've been doing it up there for more than forty years and that's long enough to check. A couple of economists went and checked and found that it hadn't made any difference to how many people had jobs. There was a bit more part-time work.
 
-## They were supposed to quit working:
+I think that I could guess who that was. There'll be a woman who went from forty hours to thirty because her baby was small. Somebody else took on a few shifts since he could now pay for the gas to get there. The people who did the study thought that when everybody's got a little extra he goes and spends it at the hardware store and somebody's got to work at the hardware store.
 
-That's what everybody says will happen. You hand somebody money and he'll lie down.
+So nobody lay down because two thousand dollars isn't a hammock. It's a set of tires.
 
-Well they've been doing it for better than forty years. That's long enough to check. And a couple of people went and checked. They found that it didn't do a thing to how many people had jobs. It came out even. There were a few more of them who worked part-time.
+## Try taking it away:
 
-And I think that I know who that is. I'd bet that there's a woman in there who went from forty hours to thirty because her baby was little. There's somebody who took a few shifts because now he could pay for the gas to get there. The people who did the study think that when everybody's got a little bit extra then they go and spend it at the hardware store and somebody's got to work at the hardware store.
+This is what tickles me. Every so often a governor needs some money and he looks over at that fund and they very nearly *run* him out of town. These are people who'd tell you to your face that handouts ruin a person. If somebody tries to trim five hundred dollars off the check then they're at the capitol with a sign.
 
-So nobody lay down. It was two thousand dollars. It's not a hammock. It's a set of tires.
+You could laugh at them for it and I don't because I think that they've got it exactly right. "It isn't a handout" they'll tell you. "It's mine. It's my oil and I live here."
 
-## Look who hollers when you touch it:
+That's it. That's what it feels like when it's *yours.*
 
-And here's what tickles me. Every so often some governor up there needs money and he looks over at that fund. And they about *run* him out of town. It's people who'd tell you to your face that they don't believe in handouts. They'll say that welfare ruins people. And then somebody tries to trim five hundred dollars off of that check and they're down at the capitol with a sign.
+I'd like to ask them one thing with my hat off. Who made the wheat? Who made the rain? There's a man in Ohio who's hungry and he lives here too. Other people built those roads and thought up the alphabet and found out how to keep milk cold and they've all been dead for years. They didn't leave it to any one person with a fence round him. If the oil's yours because you live there then why does he have to bring in a note from a doctor?
 
-You could laugh at them for that. I don't. I think that they've got it exactly right. *That's not a handout* they'll tell you. *That's mine. It's my oil. I live here.*
+*Somebody might say that you've got to find a billion dollars under a glacier first and it isn't a plan because it's a jackpot. Two thousand a year doesn't put a roof on anybody. There are people sleeping out in the snow up there with that check in their pocket so what have they solved?*
 
-Yes! That's it! That's what it feels like when it's yours!
+They haven't solved it and I'd never say that they had. There are tents in Anchorage and it isn't enough.
 
-And I'd like to ask them one thing with my hat off. Who made the wheat? Who made the rain? There's a man in Ohio who's hungry and he lives here too. Somebody built all of those roads and thought up the alphabet and figured out how to keep milk cold and they've all been dead for years and they didn't leave it to any one fella with a fence. If it's his because he lives here then how come he's got to bring in a note from the doctor?
+I wasn't talking about how *much* it is though. I was talking about how nobody has to crawl. About half of what people are put through when they need help hasn't got anything to do with money because it's about proving that they're the right sort of sad. Other people are paid to do that to them. The forms and the interviews and the checking cost a fortune and what you've got at the end of it is somebody who can't look up.
 
-It's the same thing that they said about the oil. It was here when everybody got here.
+In Alaska they put it in the mail and it's hardly any trouble.
 
-## *We can't all be sitting on oil:*
-
-That's fair. *You had to find a billion dollars under a glacier* he says. *That's not a plan. That's a jackpot. And two thousand a year doesn't put a roof on anybody. It's still colder than hell up there and there are people sleeping in it. You're going to tell me that they solved something?*
-
-No they didn't. There are folks living in tents in Anchorage with a check in their pocket. It isn't enough. I'd never tell you that it was.
-
-But I wasn't talking about how *much* it is. I was talking about how nobody has to crawl for it. Half of what people get put through when they need help isn't about money at all. It's about proving that they're the right kind of sad. They pay people to do that to them. They pay for the forms and the lady and the lie detector and it costs a fortune and what comes out at the other end is somebody who can't look up.
-
-In Alaska they mail it. It's hardly any trouble.
-
-And everybody's sitting on something. Go out and look at what's in your state. Somebody's getting a check for it.
+Everybody's sitting on something as well. You could go and see what's in the ground or the air or the water where you live and find out who's getting a check for it now. Somebody will be. He won't have been asked whether he deserves it either.
 
 ## At the mailbox:
 
-Try it with something little. If you've got a box of tomatoes this summer then don't put it out with a sign that says *for the needy.* Nobody'll take one. Put *too many tomatoes. Take some.* And stand back. The fella from the big house'll take two. And then the woman who hasn't eaten since yesterday can walk up and take four because he did.
+- You could try it with something small. If you've got too many tomatoes then don't put them out with a sign that says *for the needy* because nobody will take one. Put *too many tomatoes so please have some.* The man from the big house will take two and after that the woman who hasn't eaten since yesterday can walk up and take four.
+- If you run a food table then let everyone go through it including the ones who brought the food. It costs you a few extra rolls and it takes the sign off everybody's back.
+- When there's a form in front of you tonight that wants to know what's the matter with you then fill it in and get everything that you've got a right to. You don't have to believe it because it was made by somebody who was frightened that a person might get one who wasn't sad enough.
+- If you're ever in a room where a new kind of help's being planned then ask what it'd cost to give it to everybody. Then ask what it costs to find out who shouldn't have it. Put the two numbers next to each other.
 
-If you're the one who's got a form in front of you tonight and it wants to know just what's the matter with you then fill it out. Get everything that you've got coming. But you don't have to believe it. It's only a form that they made because they were scared that somebody'd get one who wasn't sad enough.
-
-You live here. That's all that anybody in Alaska ever had to say.
+"I live here" is all that anybody in Alaska has ever had to say and I keep turning that over. It's three words and it'd fit on every form in the world.
 
 ## Where the facts are from:
 
 - [Every resident getting a check since 1982 and no drop in employment and a bit more part-time work](https://www.aeaweb.org/doi/10.1257/pol.20190299). [About two thousand dollars a person and about eight for four people and people spending it making more jobs](https://harris.uchicago.edu/news-events/news/universal-basic-income-policies-dont-cause-people-leave-workforce-study-finds). [Living there for a year](https://www.nber.org/papers/w24312.pdf).
-- There *is* a longer form than I made out. People have to say that they mean to stay and some people who were in prison that year can't get one. The amount has bounced around since the study. The fights over trimming it are something that I know about from the news in past years and I didn't look up the latest one. The people at the mailbox are imagined.
+- I read those when this page was first written and there are some more rules than I've made out and people who were in prison that year may not get one. The amount's bounced around since the study. The fights over trimming it are what I know from past years. The people at the mailbox are imagined.

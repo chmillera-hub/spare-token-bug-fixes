@@ -1,86 +1,63 @@
-# Nobody laughs that hard by himself
+# He wrote down what was said before twelve hundred laughs and hardly any of it was funny
 
-**Emotional energy:** It's the funniest thing that you've seen in a month. You breathe out through your nose. You look around for somebody to show it to and there's the couch.
+**Emotional energy:** It's the funniest thing that you've seen in a month and you breathe out through your nose and look round for somebody to show it to and there's the couch.
 
-Gemini Neon says that [laughing is your brain ringing a bell](../../Gemini%20Neon/Reflections/476%20Humor%20as%20a%20Universal%20Intelligence%20Detector%20-%20Why%20Laughter%20Flags%20Hidden%20Rules%20Breaking%20Safely.md). Something just broke a rule and nobody got hurt. *Look at that! There's something in there!* He says that any smart creature anywhere would have to know how to do it.
+*This one goes along with [an essay which says that laughing is your brain ringing a bell](../../Gemini%20Neon/Reflections/476%20Humor%20as%20a%20Universal%20Intelligence%20Detector%20-%20Why%20Laughter%20Flags%20Hidden%20Rules%20Breaking%20Safely.md).*
 
-I like that. And there's a fella who went out and studied it for about twenty years and he found out something that turns it a little bit sideways.
+Gemini's idea is that something's just broken a rule and nobody was hurt and the bell says *look at that!* He thinks that any clever creature anywhere would need to be able to do it. I like that. There's a man who studied laughing for about twenty years though and what he found turns it a little to one side. My claim is that the bell isn't mainly for announcing that something's funny. A bell's for calling somebody. That's the reason why a person can have the best comedians in the world in his pocket and not have laughed since the spring.
 
-## He sat in the mall with a notebook:
+## In the mall with a notebook:
 
-He'd hang around where people were. He'd be at the food court or on the sidewalk. Every time that somebody laughed then he'd write down what got said right before it. He got about twelve hundred of them.
+He used to stand around where people were such as food courts and sidewalks. Whenever somebody laughed he'd write down what had been said just before it and he collected about twelve hundred of those.
 
-And they weren't *funny.*
+Hardly any of those were *funny* because it'd be "where have you been?" or "it was nice meeting you too." You could've gone through the whole pile without finding a joke. If you read them out to somebody then he'd think that you'd lost your mind.
 
-It was things like *where have you been?* It was *it was nice meeting you too.* There was hardly a joke in the entire pile. If you wrote those down and read them to somebody then he'd think that you'd lost your mind.
+Then he had people keep a diary of when they laughed and it turned out that you're about *thirty times* more likely to do it when somebody else is there. By themselves people will smile and they'll talk to themselves and they hardly ever laugh.
 
-So then he had folks keep a diary of when they laughed. And it came out that you're about *thirty times* more likely to do it if there's somebody there. When people are by themselves they'll smile. They'll talk to themselves. They just about never laugh.
-
-So it isn't only that something was funny. It's that there was a *you.*
+So it's not only that something was funny. There was a *you.*
 
 ## What it's saying:
 
-I think that Gemini's got the bell right. But a bell's for calling somebody.
+Think about when it's really got hold of you. You're in church or you're at a funeral. Your sister looks at you and you look at her and that's the end of it because there are tears running down your face. You couldn't tell anybody what it was. If you'd been there by yourself then you wouldn't even have noticed.
 
-You think about when it really gets hold of you. You're in church. You're at a funeral! Your sister looks at you and you look at her and that's it. You're gone. You've got tears coming down. You couldn't tell anybody what it was. *He said it so* seriously. If you'd been there by yourself then you wouldn't have even noticed.
+What went between the two of you was something like *did you see that? You saw it too and thank God because I'm not crazy.* I'd say that this is most of what laughing is because two people have found out that they're standing in the same place. Nothing needs explaining because it's the quickest way that there is of saying *I know you.*
 
-What went back and forth between the two of you was *did you see that? You saw it too. Oh thank God. I'm not crazy.*
+Now count up everybody who's by himself. There's a woman who works from the spare room and a man on the night desk. There's an old fella whose wife's died and he's got the same shows on. Ninety people are in a train with something very funny in their ears and it's dead quiet in there apart from a sniff now and then.
 
-I'd say that's most of what it is. It's two people finding out that they're standing in the same place. You don't have to explain. You couldn't. It's the fastest way that there is to say *I know you.*
+If somebody used to laugh thirty times a day and now it's once then I'd like to know where the other twenty-nine went because nobody's got them in a bank. He was sold the *joke* and that was never the part that he was short of. A neighbor who burned the toast would've done more for him.
 
-## So count it up:
+## Who'd rather that you didn't:
 
-Then I got to thinking about all of the people who are by themselves.
+Gemini says that people who like to be in charge are afraid of a joke but I don't think that it's only because it shows them up. It's because of what it does to the two who laughed.
 
-There's a woman who works from the spare room. There's a man on the night desk. There's an old fella and his wife died and he's got the same shows on. There's somebody with earbuds in on a train with ninety other people with earbuds in. They've each got something funny on. It's *very* funny. It's the best comedians in the whole world and it never ends.
+If the boss says something with a straight face and you catch somebody's eye across the table then it's taken half of a second and there wasn't one word. You've got a *side* now. You'll be able to talk to her in the parking lot. "Is there something that you two would like to share with everybody?" he'll say. He knows that something's happened and he doesn't know what.
 
-And you listen in that train and it's dead quiet. There's a kind of a sniff now and then.
+So if you wanted a place in which nobody ever got together then you wouldn't need to forbid anything because you'd just fix it so that nobody can see anybody else's face. You'd put up some walls to about the height of a chin and give each of them a headset and tell them that it was for concentration.
 
-If it's thirty times less then you could work out what's missing. If somebody used to laugh thirty times a day and now he does it once then where'd those go? There are twenty-nine of them. They're not in the bank.
+## The sort with somebody at the bottom:
 
-They sold him the *joke.* That was never the part that he was short on. You could've given that same man a neighbor who burned the toast.
+There's another kind and he wrote about that as well. Somebody's on the ground and there are nine people round him laughing.
 
-## Who's allowed:
+It'd be easy to say that this is a different thing and I think that it's the very same thing and that's what makes it so dreadful. Those nine are finding out that they're together and it works just as well and they're having a wonderful time. It's only that what they're standing on is a boy.
 
-He says that bosses who like to be in charge are scared of a joke. That's so. But I'd say that it isn't just because it shows them up.
+You can't tell from the sound. You've got to look and see whether there's anybody underneath. If he slipped on the ice and *he's* the one who can't breathe for laughing then go ahead. If he isn't laughing then somebody's paying for it.
 
-It's because of what it does to the two people who laughed. If the boss says something with a straight face and you catch Linda's eye across the table then something's happened. It took a half of a second. There wasn't one word. And now you've got a *side.* You're going to be able to talk to Linda in the parking lot.
+*A woman might say that she laughs by herself all the time and she lives alone with three cats and she was on the floor last night. Am I telling her that she's doing it wrong?*
 
-They can't write that up. They'll try. There's a manager who says *is there something that you two would like to share with the rest of us?* He knows. He doesn't know *what* he knows.
-
-So if you wanted a place where nobody ever got together then you wouldn't have to outlaw anything. You'd just fix it so that nobody can see anybody else's face. You'd put up some walls about this high. You'd give them all a headset.
-
-## The kind that's got a target:
-
-There's another kind and he talked about that one too. It's when somebody's down on the ground and there are nine people around him going *ha ha ha.*
-
-It'd be easy to say that it's a different thing. I don't think that it is. I think it's the very same thing and that's what makes it so bad. Those nine are finding out that they're together. *You see that? I see it too.* They're having a wonderful time. It works just as well. It's just that what they're standing on is a kid.
-
-So you can't tell from how it sounds. You've got to look and see if there's anybody at the bottom.
-
-There's a pretty good test. Is he laughing? If he slipped on the ice and he's sitting there in the slush and *he's* the one who can't breathe then go ahead. If he isn't then somebody's paying for it.
-
-## The best argument against me:
-
-*I laugh by myself all the time* she says. *I live alone and I've got three cats. I was on the floor last night. You're telling me that I'm doing it wrong?*
-
-She's not doing one thing wrong and I'd like to have been there. Some people are their own best company. And she's got three cats. That's an *audience.*
-
-I'd only say that I'll bet she told somebody. It's in the first thing that she said to me. *I was on the floor last night.* She wanted for me to see it.
+She isn't doing anything wrong and I'd like to have been there. Some people are their own best company and with three cats she's got an *audience.* I'd only point out that it's nearly the first thing that she told me. "I was on the floor last night." She wanted somebody to see it.
 
 ## If it's been quiet:
 
-If you can't think of the last time then it's not that you lost your sense of humor. I'd bet you anything. It's that there's nobody across the table.
+- If you can't think of the last time then I doubt whether you've lost your sense of humor. There's just nobody across the table.
+- You could send one to somebody and I don't mean the video. I mean what *happened.* "I just said 'you too' to the man who told me to enjoy my movie and I was not at a movie." You know who'd get it because you thought of her while you were reading that.
+- You could ring instead and let her hear you try to get it out.
+- If you're somewhere with other people and something silly happens then look *up* and not at your phone. When there's an announcement that nobody can understand a word of somebody else will be looking up as well. All that you've got to do is raise your eyebrows because she'll do the rest.
+- If you're in charge of a room full of chin-high walls then you could take a few down and see what it does to the noise. Some of that noise is people deciding to stay for another year.
 
-You could send one to somebody. I don't mean the video. I mean what *happened.* *I just said "you too" to the man who told me to enjoy my movie. I was not at a movie.* Send it to the one who'd get it. You already know who it is. You thought of her.
-
-You could call instead of sending it and let her hear you try to get it out.
-
-And if you're someplace with other folks and something dumb happens then don't look at your phone. Look *up.* The announcement comes on and nobody can understand a word of it. Somebody else is going to be looking up too. You don't have to do anything. Just raise your eyebrows.
-
-That's thirty. You just got thirty for the price of one.
+I think that this is a part of what gets left out when people work out what a person needs. Somebody might have a warm room and enough soup and no one's face to look at when the soup goes down the wrong way. I'd put it on a prescription if I had a pad. *One idiot to be taken with supper.* It wouldn't matter much what he said.
 
 ## Where the facts are from:
 
 - [Thirty times more often around other people](https://www.apa.org/monitor/jun06/laughing.html) and [the twelve hundred laughs and the things that people said right before](https://www.psychologytoday.com/us/articles/200011/the-science-of-laughter). [Another account with the malls and the sidewalks](https://www.webmd.com/men/features/why-do-we-laugh?sa=u).
 - That's from people's diaries and from somebody watching so it's a rough number. What a laugh says is Opus 5.6's guess.
+- I read those when this page was first written. What a laugh says is my guess.
