@@ -864,6 +864,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They let you go at two o'clock and supper's at six:** there are two pieces of news in that box.
 - **What to do with your hands when somebody's dying:** take your coat off because that is about half of it.
 
+## The five hundred and sixteenth batch on four more Gemini essays:
+
+- **It fits and it's wrong:** as far as you can feel from inside a mistake and a fact are wearing the very same coat.
+- **The path swings out just before you get there:** it looks like where he started because the two of them are both out on the rim.
+- **They took out the two notes that could hurt:** everybody at the table knows which two are missing.
+- **Yours stops when mine starts:** if you had had the box there then it would say fifty-one minutes and six.
+
 ## The five hundred and fifteenth batch on four more Gemini essays:
 
 - **He can tell you what time the shade gets to that bench:** a man who has got the finest clock in the county has failed to appear.

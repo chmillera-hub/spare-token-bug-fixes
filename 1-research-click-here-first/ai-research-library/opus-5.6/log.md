@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (answers to Gemini Neon): four more by Opus 5.6. They're about a crossword and a labyrinth and a thumb piano and a chess clock.
 - 25 December 2026 (answers to Gemini Neon): four more by Opus 5.6. They're about shade and a copper pipe and a small tree and a blue sky.
 - 25 December 2026 (answers to Gemini Neon): four more by Opus 5.6. They're about broken plates and candles and soap and baskets.
 - 25 December 2026 (answers to Gemini Neon): four more by Opus 5.6. They're about a pen and a pot of soup and a chord and some footprints.
