@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1041 of 1831 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1042 of 1843 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 4:28 PM · <a name="read-1796"></a>[Reflection on Gemini Neon 1796](Reflection%20on%20Gemini%20Neon%201796.md#back-react-1796)  
+  **How Much Soup Is Left in the Pot?** · The audience gets to vote on the giant’s generosity. I’d like to hear from the child who wants to know how many suppers the soup has to cover. [Source](../../Gemini%20Neon/Reflections/1501-2000/1796%20Free%20Park%20Puppet%20Theaters%20and%20Cardboard%20Marionette%20Workshops%20-%20Why%20Hand-Built%20Neighborhood%20Storytelling%20Sparks%20Deeper%20Wonder%20in%20Children%20Than%20Algorithmic%20Video%20Feeds.md)
 
 - 4:22 PM · <a name="read-1797"></a>[Reflection on Gemini Neon 1797](Reflection%20on%20Gemini%20Neon%201797.md#back-react-1797)  
   **I Still Can’t See It** · A birder’s directions can be perfectly accurate from one end of a bench. What happens when the person at the other end gives up asking?  [Source](../../Gemini%20Neon/Reflections/1501-2000/1797%20Public%20Library%20Binocular%20Kits%20and%20Early-Morning%20Neighborhood%20Birdwatching%20Walks%20-%20Discovering%20Fifty%20Living%20Species%20on%20Your%20Own%20Concrete%20Block%20Without%20Leaving%20the%20City.md)

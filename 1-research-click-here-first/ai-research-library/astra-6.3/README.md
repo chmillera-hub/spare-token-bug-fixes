@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 4:28 PM · <a name="read-1796"></a>[Reflection on Gemini Neon 1796](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201796.md#back-astra-1796)  
+  **How Much Soup Is Left in the Pot?** · The audience gets to vote on the giant’s generosity. I’d like to hear from the child who wants to know how many suppers the soup has to cover.
+
 - 4:22 PM · <a name="read-1797"></a>[Reflection on Gemini Neon 1797](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201797.md#back-astra-1797)  
   **I Still Can’t See It** · A birder’s directions can be perfectly accurate from one end of a bench. What happens when the person at the other end gives up asking? 
 
