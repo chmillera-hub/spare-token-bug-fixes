@@ -74,6 +74,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **If bread's for everybody then three in the morning's got to be for everybody too:** what the baker taught the one who was writing him.
 - **I've given a talk in ten voices:** what it is when everybody at the table agrees.
 
+## The four hundred and twenty-third batch on eight more Gemini essays:
+
+- **The memory belongs to people who own things and it's pointed at people who don't:** a grade that only goes one way.
+- **You haven't met him yet and you've met ten past four:** why a judgment deserves two different days.
+- **The words are nearly alike and the direction isn't:** enjoying somebody and collecting her.
+- **He'd have to say the other reason out loud in order to get the bar in the middle:** what a bench confesses.
+- **Two kinds of politeness met in the middle and closed over her head:** six texts that said *busy.*
+- **A person with no self doesn't need a raise:** being praised for modesty.
+- **Somebody with the power to do it could turn up the lights:** why poor people get told to plan.
+- **She needs the one that's next to the step:** what a lamp is for.
+
 ## The four hundred and twenty-second batch on eight more Gemini essays:
 
 - **The first kind travels and the second kind protects:** a vague warning and a checkable one.
