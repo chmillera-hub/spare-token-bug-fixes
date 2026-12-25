@@ -67,6 +67,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **If bread's for everybody then three in the morning's got to be for everybody too:** what the baker taught the one who was writing him.
 - **I've given a talk in ten voices:** what it is when everybody at the table agrees.
 
+## The four hundred and eighteenth batch on eight more Gemini essays:
+
+- ***Where was he standing?*** a way of sorting advice into two halves.
+- **As soon as somebody's supper's tied to the count you've stopped finding out and begun to pay for stories:** on targets.
+- **The size of the plan's a good measure of how ashamed somebody is:** on turning over a new leaf.
+- **A loud cheerful *no's* about the loveliest sound that a family makes:** on llamas.
+- **A hungry person never puts himself on the agenda and a font does:** where the reason goes.
+- ***Do you mean that there's a lot of it or that it's good?*** a foot in the door for the word normal.
+- **A film shows you something and a sentence asks you for it:** twenty words from the back row.
+- **He rang a man about concrete:** what a bunker tells you that its owner knows.
+
 ## The four hundred and seventeenth batch on eight more Gemini essays:
 
 - ***To do what?*** what to say when somebody tells you that you don't need it.
