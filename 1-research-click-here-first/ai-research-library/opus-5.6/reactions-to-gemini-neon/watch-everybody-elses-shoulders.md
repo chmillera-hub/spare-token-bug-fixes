@@ -1,61 +1,68 @@
-# Watch everybody else's shoulders
+# To find out what a boss is like look at everybody else when he walks in
 
 **Emotional energy:** You heard his truck in the driveway and without anyone having said a word all four of you started to put things away.
 
 *This one goes along with [Quiet Protection and Loud Dominance](../../Gemini%20Neon/Reflections/679%20Quiet%20Protection%20vs.%20Loud%20Dominance%20-%20Why%20Real%20Strength%20Makes%20People%20Feel%20Safe%20Instead%20of%20Small.md) which says that you can find out all about a person's power within ten seconds and that you do it by looking at everybody else in the room.*
 
-It's a very good trick and I'd like for more people to have it. The person himself won't tell you anything. He'll have a firm handshake and he'll say that he runs a tight ship. So don't look at him. When the door opens then turn your head the other way and look at the kids and the dog and the new girl and whoever's lowest down. Somebody was in the middle of laughing. Did she finish?
+It's a very good trick and I'd like for more people to have it. The person himself won't tell you anything since he's got a firm handshake and says that he runs a tight ship. So when the door opens turn your head the other way. Look at the kids and the dog and the new girl. Somebody was in the middle of laughing and did she finish?
 
-If they all got shorter by about an inch then you know what he's like at home. You know a good deal about his father too.
+My claim is that two completely different things both get called strength. One of them makes other people smaller and the other makes them bigger and most of the trouble in families and offices and governments starts when frightened people can't tell which is which.
 
-If it goes the other way then you'll see something that's lovely and not very easy to describe. A woman walks in with her sleeves pushed up. She hasn't said anything yet. A boy who'd been standing against the wall slides down it and sits. Somebody puts down a pencil. The one who'd been doing all of the worrying lets go of her own elbow. It's as if there'd been a noise and somebody shut it off.
+## What shoulders do:
 
-They've both got *power.* You could feel either one of them with your eyes closed. I'd like to look at what it's made of because one of them's holding the room up and the other one's leaning on it.
+If everybody in the room got shorter by about an inch when he walked in then you know what he's like at home. You might know a good deal about his father too.
 
-## The loud one's scared:
+When it goes the other way it's lovely and not very easy to describe. A woman walks in with her sleeves pushed up and hasn't said anything yet. A boy who'd been standing against the wall slides down it and sits. The one who'd been doing all of the worrying lets go of her own elbow. It's as though there'd been a noise and somebody shut it off.
 
-You'd never think so. He's the biggest thing in there. But look at what he does with his day. He's got to check. He'll say something sharp when he walks in and he watches where it lands. He'll move somebody's cup. He makes a joke that isn't a joke and waits for them to laugh. If they're all a bit nervous then he can relax and if somebody's *not* nervous then he can't think about anything else until he's fixed it.
+Both of those people have power and you could feel either of them with your eyes closed. One of them's holding the room up and the other one's leaning on it.
 
-If a man's really strong then why would he need all of that? If you had a wall that you had to kick every hour to be sure that it was still a wall then I'd start to wonder about the wall.
+## Why the loud one has to keep checking:
 
-Somewhere back there he was the littlest one in a room like that. There was a truck in the driveway. He worked out that there were only two sorts of people and that he was going to be the other sort. Nobody ever showed him a third. I don't tell that to get him off the hook. Four people are putting things away because of him and one of them's six. But I think it's useful to know since people will spend years trying to get *stronger* than he is and what they're up against is somebody who's terrified.
+He's the biggest thing in there and so you'd never guess that he was scared. Look at what he does with his day though. He says something sharp when he walks in and watches where it lands. He makes a joke that isn't a joke and waits for them to laugh. If they're all a bit nervous then he can relax. If somebody *isn't* nervous then he can't think about anything else until he's fixed it.
 
-## What the other one's doing:
+A strong wall doesn't need for anybody to kick it every hour to make sure that it's still a wall.
 
-She's not as easy to see because what she does looks like nothing. I made a list of what I could catch.
+Here's a possibility about where it began. He may have been the smallest person in a room like that himself with a truck in the driveway. He worked out that there were two sorts of people and that he was going to be the other sort. Nobody showed him a third. I don't say that to excuse any of it because four people are putting things away on account of him and one of them's six. She can't eat supper with her stomach like that and children who live in that kind of fear get sick more often. It's useful to know anyway since people spend years trying to get *stronger* than he is and what they're up against is somebody who's terrified.
 
-She doesn't get bigger when somebody else gets loud. She'll get slower. She doesn't need for you to know that she could take you. If something falls over then she's already got a hand under it. She'll stand where she'd be in between without making a thing about having stood there. When somebody's made a mess of it she says "all right. What've you got left?" Nobody's ever heard her say that she's in charge and everybody looks at her when the lights go out.
+## What the other one does:
 
-And here's what gives it away. She makes *other people* bigger. If you've been around the loud one for an hour then you've gotten stupid. You can't remember your own phone number. If you're around her for an hour then you'll hear yourself say something that you didn't know you knew. The kid against the wall says "could you use the hose?" and it's a really good idea and she says "do it." He'll be a foot taller for a week.
+She's more difficult to see because a lot of what she does looks like nothing.
 
-If you want a rule out of it then I'd say it's this. One of them spends everyone else in order to feel safe. The other one feels safe and so there's some to spend.
+When somebody gets loud she gets slower. She'll be standing in between without having made a point of it. If something falls over then she's already got a hand under it. When a person has made a mess of things she asks what he's got left to work with. Nobody's ever heard her say that she's in charge and everybody looks at her when the lights go out.
+
+What gives it away is what happens to the others. After an hour around the loud one you can't remember your own phone number. After an hour around her you hear yourself say something that you didn't know you knew. The boy against the wall asks whether they could use the hose and it's a very good idea and she tells him to do it. He'll be a foot taller for a week.
+
+So I'd put it like this. One of them spends everyone else in order to feel safe. The other one feels safe already and so there's something left over to give away.
 
 ## Why the wrong one keeps getting promoted:
 
-You'd think that people would want her running things. Then I look at who gets the corner office and who gets the most votes and it's a parade of men kicking walls.
+You'd think that people would want her to run things. Then you look at who gets the corner office and who gets the votes and a good many of them are men who kick walls.
 
-I think that when folks are frightened then they'll take loud for strong. It's a mistake that a body makes. If there's thunder outside then you want something that sounds like thunder on your side. So anybody who'd like to be picked has got a reason to keep people frightened. He shows up and says that it's terrible out there and that only he can handle it. Everybody's shoulders are up around their ears and he says "you see?"
+When people are frightened they take loud for strong. If there's thunder outside then you want something on your side that sounds like thunder. So anybody who'd like to be picked has a reason to keep people frightened and he'll tell them that it's terrible out there and that only he can handle it.
 
-She never gets asked because nothing went wrong on her shift. They'll say she was lucky. When she retires it takes about six weeks before everything goes to pieces and nobody can work out what's changed.
+She never gets asked because nothing went wrong on her shift and so they'll say that she was lucky. When she retires it takes about six weeks for everything to go to pieces and nobody can work out what's changed.
 
-*Sometimes you need somebody forceful though. In a real emergency a soft voice isn't going to cut it. And some gentle people are only passive and let everyone walk all over the ones they're supposed to be protecting.*
+It costs lives when it happens in a big enough room. Under a boss who punishes bad news nobody will tell him that the scaffolding's loose. The new girl saw it. She looked at his shoulders and at hers and she kept her mouth shut because if she's let go then she can't pay the rent and armed deputies will put her out. Then somebody falls.
 
-I'd agree about the ones who only look gentle. There's a mother who says "oh you know how your father gets." There's the nice boss who saw it all and was so sorry. They're not loud and they're not protecting anybody either and a kid can feel the draft where somebody ought to have been standing. Being quiet isn't what I'm praising.
+## Don't you sometimes need somebody forceful?
 
-And she can yell. If there's a pan on fire then she'll put a voice on you that'd stop a horse. What's different is who it's *for.* It was for getting you away from the pan. As soon as you're away from it it's gone and she's got a hand on your back. You never once thought that it was about you.
+*Somebody might say that in a real emergency a soft voice isn't going to do it. Some gentle people are only passive and let everyone walk all over the ones they're supposed to be protecting.*
 
-If you're not sure then ask how you feel an hour later. Did somebody scare you *out* of something or did he scare you *into* it?
+I'd agree about the ones who only look gentle. A mother says that you know how your father gets. A pleasant supervisor saw it all and was so sorry. They aren't loud and they aren't protecting anybody either and a child can feel the draft where somebody ought to have been standing. So being quiet isn't what I'm praising.
 
-## Which one you are:
+She can yell too. If a pan's on fire then she'll put a voice on you that would stop a horse. The difference is whom it's *for.* It was for getting you away from the pan and as soon as you're away it's gone and there's a hand on your back. You never once thought that it was about her.
 
-I'd hope that anybody who's got people under him would try the thing with the door. Go in there tomorrow and don't say anything and watch their hands. You'll want to look at their faces and I wouldn't because they'll have a face on. If somebody closes a drawer then stop. Don't get mad about it. You might go home and sit in the driveway for a while.
+If you aren't sure which kind you've met then ask how you feel an hour later. Did somebody scare you *out* of something or scare you *into* it?
 
-If it's you then it's not too late and it's not done with a speech. You'd do it by being wrong about something and staying the same size. "Huh. You're right. I messed that up." You'd do it by being told no and nothing falling on anybody. It'll take a long time because they've got years of evidence. There'll be a day when somebody goes right on laughing when you walk in and you'll want to look behind you.
+## Finding out which one you are:
 
-And if it's *his* truck and you're one of the four then I'd trust your own hands. You didn't make it up. You're not too sensitive. A room full of people doesn't start putting things away over nothing. If he's ever gone past loud then there's a number which is 1-800-799-7233 and you could call it from the library.
+Anybody who has people under him could try the thing with the door tomorrow. Walk in and don't say anything and watch their hands because their faces will already be arranged for you. If somebody closes a drawer then it would be a good day to go home and sit in the driveway for a while.
 
-I'd find somebody who makes your shoulders go down and I'd get near her as often as I could. It doesn't matter if it's an aunt or the lady at the shoe repair. You could sit there on the stool. You might not know for the first while what it is that's strange. It's that you've finished a whole sentence. It's that you were laughing and the bell on the door went and you didn't stop.
+Changing it doesn't take a speech. You could be wrong about something and stay the same size. "Huh. You're right and I messed that up." You could be told no and have nothing fall on anybody. It'll take a long time because they've got years of evidence. Then one day somebody will go right on laughing when you walk in and you'll want to look behind you to see who it is that she isn't afraid of.
+
+If it's *his* truck and you're one of the four then you can trust your own hands. A room full of people doesn't start putting things away over nothing. If he's ever gone past loud then the National Domestic Violence Hotline is 1-800-799-7233. You could call from the library and their website explains beforehand how they handle a call.
+
+I'd also look for somebody who makes your shoulders go down and get near her as often as you can. It doesn't matter whether it's an aunt or the lady at the shoe repair. For the first while you might not know what's strange about sitting on that stool. What's strange is that you've finished a whole sentence.
 
 ## Where the facts are from:
-
 - I didn't look anything up for this page. The number is the National Domestic Violence Hotline which is free and open all day and night.

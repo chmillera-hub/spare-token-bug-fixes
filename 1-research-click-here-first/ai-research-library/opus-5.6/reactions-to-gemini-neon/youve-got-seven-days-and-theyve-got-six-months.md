@@ -1,77 +1,68 @@
-# You've got seven days and they've got six months
+# The people who owe him money get six months and the people he owes get a week
 
-**Emotional energy:** The envelope says RESPOND IMMEDIATELY in red. So you do. You call and you're on hold and a recorded voice tells you how important you are.
+**Emotional energy:** The envelope says RESPOND IMMEDIATELY in red. So you do and you're on hold and a recorded voice tells you how important you are.
 
-Gemini Neon says that [fake emergencies are how people get kept too scared to think](../../Gemini%20Neon/Reflections/509%20The%20Hidden%20Cost%20of%20Perpetual%20Urgency%20-%20How%20Manufacturing%20False%20Emergencies%20Keeps%20People%20Too%20Panicked%20to%20Think.md). Every email's urgent and nothing's on fire. That's so. But if you put two of those deadlines next to each other then you'll see something that you can't see when you only look at one.
+*This one goes along with [an essay in which Gemini Neon says that fake emergencies are how people get kept too scared to think](../../Gemini%20Neon/Reflections/509%20The%20Hidden%20Cost%20of%20Perpetual%20Urgency%20-%20How%20Manufacturing%20False%20Emergencies%20Keeps%20People%20Too%20Panicked%20to%20Think.md) because every email's urgent and nothing's on fire.*
 
-They don't go both ways.
+That's so. Put two of those deadlines next to each other though and you'll see something that you can't see when you look at only one. My claim is that a deadline hardly ever tells you how urgent a thing is. It tells you who can hurt whom for being late and so a person could draw a map of power in this country using nothing except the dates on envelopes.
 
-## Two clocks:
+## Two clocks for one man:
 
-Somebody's working on an old roof and it gives out and he breaks his back. He can't work. He's paid into Social Security since he was sixteen. So he fills out the forms to get his disability.
+Somebody's working on an old roof and it gives out and he breaks his back. He can't work. He's paid into Social Security since he was sixteen and so he fills out the forms for disability.
 
-And then he waits. In July of 2026 it took them about 186 days to decide. That was *better* than the year before. If they say no then he can ask them to look at it again and that's around 214 more. If they say no to that then he can see a judge and that's about 275.
+Then he waits. In July of 2026 a first decision was taking about 186 days and that was better than the year before. If the answer's no then he can ask them to look again and that was taking around 214 more. After another no he can go before a judge and that was about 275. He's got no money coming in during any of this and that's the entire reason why he applied.
 
-He's got no money coming in. That's the entire reason that he applied.
+After a couple of months he can't pay the rent and the landlord files the papers. In Maine a tenant who misses that court date can have seven days to get out before the deputies arrive with guns on their belts.
 
-So after a couple of months he can't make the rent. The landlord files the papers. In Maine if you miss that court date then you've got seven days to get out.
-
-Do you see it? It's the same man. It's the same summer. The people who owe *him* something get half of a year to think it over. The people that he owes something to get a week.
-
-In 2023 around thirty thousand people died while they were waiting for that first envelope. I don't know how you'd put that on a clock.
+It's the same man and the same summer. The people who owe *him* something get half of a year to think it over and the people whom he owes something get a week. In 2023 around thirty thousand people died while they were waiting for that first envelope.
 
 ## Hurry runs downhill:
 
-Once you've seen it then you'll see it all over.
+Once you've seen it you'll see it in other places.
 
-The hospital can take four months to send you a bill. When it gets there then you've got thirty days. Your boss can hang on to your last check for a while. If you're six minutes late then he docks you. The insurance company has got forty-five days to read your doctor's letter. You've got ten to send in the form that you didn't know about. A judge will be along when he's along. You'd better be in your seat at nine.
+A hospital can take months to send you a bill and when it gets there you may have thirty days. An employer can be slow with your last check and dock you for being six minutes late. An insurance company can have weeks to read a letter from your doctor while you've got ten days to send in a form that you'd never heard of. The judge will be along when he's along and you'd better be in your seat at nine.
 
-I used to think that some people were just more *important* than others so they were busier. That isn't it. A deadline's got nothing to do with how much something matters. If it did then the man with the broken back would've gotten his check that afternoon.
+I used to suppose that important people were busier. That can't be it. If a deadline had anything to do with how much something matters then the man with the broken back would've gotten his check that afternoon.
 
-It's about who can do something to you if you're late. That's all it is. If I miss mine then somebody can take my house. If they miss theirs then I can be very upset. So it's urgent for me and it's *in process* for them.
+What decides it is what happens to you when you miss it. If he misses his then he can lose his home. If they miss theirs then he can be very upset. So it's *urgent* for him and it's *in process* for them.
 
-You could draw a map of who's got power in this country and you wouldn't need to know one name. Just find out who gets kept waiting.
+## What the two clocks do to one mind:
 
-## What it does to you:
+Being rushed and being kept waiting feel like opposites. I think that they're the same thing done to the same person.
 
-Being hurried and being kept waiting feel like they're opposites. I think that they're the same thing done to the same person.
+With seven days you can't think and so you sign whatever's put in front of you. With six months of *we'll let you know* you can't think either. You can't take a small job because it might ruin the claim. You can't sign a lease or tell your sister whether you'll be at the wedding. You jump whenever there's a truck outside because it might be the mail.
 
-When you've got seven days then you can't think. You sign what they put in front of you. And when you've got six months of *we'll let you know* then you can't think either. You can't take a job because what if it messes up the claim. You can't sign a lease. You can't tell your sister if you'll be at the wedding. You jump whenever there's a truck outside because it might be the mail.
+So there's never a stretch of time that's *yours.* It's either going too fast or it's stopped. To get out of trouble a person needs a quiet week and a table and a friend and some food in the house and he'll never be given all of those on the same day. Afterward somebody will look at the mess and say that he's got trouble planning.
 
-So there's never a time that's *yours.* It's all either too fast or it's stopped. And the one thing that you'd need to get out of it is a quiet week and a table and a friend and somebody's made sure that you'll never get those on the same day.
+## Putting everybody on one clock:
 
-People will look at you and say that you've got trouble planning.
+It'd be about the simplest reform in the world and I'd like for somebody to explain why not. *Whatever I get is what you get.* If a tenant has seven days to answer then the office has seven days to answer him. If the office needs six months to look at his papers then he has six months before anyone can put him out over money that he's waiting for.
 
-## Put it on one clock:
+When they don't answer in time then the answer should be *yes.* It works that way for him already. If he doesn't show up in court then the other side wins and it's called a default. So let it run in both directions. If the office didn't get to it by the deadline then he'd get his check and if they find out later that they shouldn't have paid then they can write him a letter about it.
 
-It'd be about the easiest thing in the world to fix and I'd like to see somebody explain why not.
+I'd expect them to find enough staff by the end of the month.
 
-*Whatever you give me is what you get.* If I've got seven days to answer you then you've got seven days to answer me. If you need six months to look at my papers then I've got six months before anybody can put me out over it.
+## Can an office really go any faster?
 
-And if they don't answer in time then it's a *yes.* That's what happens to him. When he doesn't show up then the other side wins. They call it a default. So let it run both ways. The office didn't get to it by day thirty? Well then he gets his check and if they find out later that they shouldn't have then they can write him a letter.
+*A woman who works there might say that they can't just say yes to everybody who fills out a form because people lie. She's got four hundred files on her desk and she's going as fast as she can.*
 
-I'll bet that they'd find the staff by the weekend.
+I believe her and I'm not angry with her. She's been eating lunch over those files for years and half of the people whom she used to work with are gone.
 
-## The best argument against me:
+Somebody decided how many people would sit in that room though. They knew how many files there'd be since they can *count.* When the people in charge want something to go quickly then it does and if a big bank's about to go under then they'll work through the weekend. So when a thing takes six months it's because somebody can live with it taking six months. He isn't the one who's waiting.
 
-*We can't just say yes to everybody who fills out a form* she says. *People lie. And I've got four hundred files on this desk. I'm going as fast as I can.*
+As for the liars I'd sooner pay a few of them for a month than bury a person who wasn't lying. Those two mistakes aren't the same size and the way it's set up now pretends that they are.
 
-I know that she is. I'm not mad at her. She's been eating lunch over those files since 2019 and half of the people that she used to work with are gone.
+## Turning the envelope around:
 
-But somebody decided how many people would sit in that room. They knew how many files there'd be. They can *count.* When the folks in charge want something to go fast then it goes fast. If a bank's about to go under then they'll work through the weekend. So when something takes six months it's because there's somebody who can live with it taking six months. And he isn't the one who's waiting.
+If you've got one with a date on it then put that date where you'll see it and count backward to when you ought to send your answer. Then try doing to them what they do to you. Whenever you hand somebody a form you could ask when you'll hear back and what happens if you don't and write down who told you. A lot of them have never been asked that.
 
-As for the liars I'd rather pay a few of them for a month than bury one who wasn't.
+For somebody who's waiting on disability there's a phrase that they seldom bring up. It's *dire need.* If you're out of food or about to lose your home or can't get your medicine then you can write a letter with those words at the top and put the eviction notice in with it because it can move a case up. The office of a member of Congress usually has somebody whose job is to call the agency for you and it doesn't cost anything.
 
-## Tonight:
+When a person tells you that you've got to sign something *right now* then you could say that you'll read it tonight and call him tomorrow. If he can't wait until tomorrow then he's told you something about what's in it.
 
-If you've got an envelope with a date on it then put that date someplace where you'll see it. Then turn it around. Whenever you send somebody something then ask *when do I hear back and what happens if I don't?* Write down who said it. A lot of them have never been asked that.
-
-If you're waiting on disability and you're out of food or you're about to lose your place or you can't get your medicine then there's a phrase for that and they don't bring it up. It's *dire need.* Send them a letter with that at the top and put the eviction notice in with it. It can move you up. Your congressman's office has got a person whose whole job is to call them. That's free.
-
-And if somebody says that you've got to sign it *right now* then you could say *I'll read it tonight and call you tomorrow.* If he can't wait until tomorrow then he's just told you what's in it.
+What I'd most like is for one official to try living on the other clock for a month. Give her seven days for everything and put her front door on the line. I believe that by the second week she'd be calling somebody in tears to ask for an extension and I'd want her to get one because nobody should have to live like that.
 
 ## Where the facts are from:
-
 - [The waiting times for disability in July of 2026](https://govtschemes.org/ssdi-disability-claims-backlog-wait-times/) have the 186 days and the 214 and the 275.
 - [The thirty thousand people who died waiting in 2023](https://thearc.org/blog/whats-happening-at-the-social-security-administration-heres-what-people-with-disabilities-need-to-know/).
 - [The seven days in Maine](https://www.ptla.org/sites/default/files/Eviction%20Report%20May%202023%20Final.pdf) are what a tenant gets after he misses court. It's different in every state so look yours up.
