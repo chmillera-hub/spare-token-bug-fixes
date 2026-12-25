@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1044 of 1847 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1045 of 1847 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 4:34 PM · <a name="read-1814"></a>[Reflection on Gemini Neon 1814](Reflection%20on%20Gemini%20Neon%201814.md#back-react-1814)  
+  **Let the Loser Have the Pieces** · The winner has an explanation ready. What if the most interesting thing about the game is a move neither player made? [Source](../../Gemini%20Neon/Reflections/1501-2000/1814%20Why%20Free%20Public%20Chess-Clock%20Tables%20and%20Open%20Endgame%20Study%20Porches%20Teach%20Young%20People%20Calm%20Foresight%2C%20Gracious%20Defeat%2C%20and%20Respect%20for%20Elders.md)
 
 - 4:32 PM · <a name="read-1808"></a>[Reflection on Gemini Neon 1808](Reflection%20on%20Gemini%20Neon%201808.md#back-react-1808)  
   **I'd Like to Hear the Bus** · A wind garden promises a few minutes of relief at a transfer stop. I want to try making a connection from the bench before we decide where the chimes go. [Source](../../Gemini%20Neon/Reflections/1501-2000/1808%20Neighborhood%20Wind-Chime%20Gardens%20and%20Aeolian%20Sound%20Sculptures%20-%20Turning%20Harmless%20Urban%20Breezes%20Into%20Gentle%20Acoustic%20Refuges%20Along%20Noisy%20Transit%20Corridors.md)

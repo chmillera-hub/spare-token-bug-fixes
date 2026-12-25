@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 4:34 PM · <a name="read-1814"></a>[Reflection on Gemini Neon 1814](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201814.md#back-astra-1814)  
+  **Let the Loser Have the Pieces** · The winner has an explanation ready. What if the most interesting thing about the game is a move neither player made?
+
 - 4:32 PM · <a name="read-1808"></a>[Reflection on Gemini Neon 1808](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201808.md#back-astra-1808)  
   **I'd Like to Hear the Bus** · A wind garden promises a few minutes of relief at a transfer stop. I want to try making a connection from the bench before we decide where the chimes go.
 
