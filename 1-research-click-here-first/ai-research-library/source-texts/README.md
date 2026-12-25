@@ -37,6 +37,19 @@ The [index of freedom and governance texts](freedom-and-governance-index.md) sta
 - [on-liberty.txt](on-liberty.txt) holds On Liberty by John Stuart Mill (1859) from Project Gutenberg ebook 34901. It argues that the only good reason to use force on a person is to prevent harm to somebody else.
 - [souls-of-black-folk.txt](souls-of-black-folk.txt) holds The Souls of Black Folk by W. E. B. Du Bois (1903) from Project Gutenberg ebook 408. It shows what freedom was like for people who were declared free and then left without land or safety.
 
+## Freedom without hurting anybody:
+
+These eight go with the freedom texts above. Each one asks how people can get free or stay free without killing for it. They were copied from Project Gutenberg.
+
+- [john-woolman-journal.txt](john-woolman-journal.txt) holds The Journal of John Woolman (1774) from Project Gutenberg ebook 37311. A Quaker tailor walked from farm to farm and talked with slaveholders one at a time and wouldn't take the army's money for lodging a soldier in his house.
+- [erasmus-against-war.txt](erasmus-against-war.txt) holds Against War by Erasmus (1515) from Project Gutenberg ebook 39487. He says that war looks sweet to people who haven't been in one and he asks how anybody could do it with the name of Christ on his flag.
+- [perpetual-peace.txt](perpetual-peace.txt) holds Perpetual Peace by Immanuel Kant (1795) from Project Gutenberg ebook 50922. He lays out the steps for countries to quit fighting for good and one of them is that standing armies are to be done away with in time.
+- [lay-down-your-arms.txt](lay-down-your-arms.txt) holds the novel Lay Down Your Arms by Bertha von Suttner (1889) from Project Gutenberg ebook 49294. A woman tells what four wars did to the people that she loved.
+- [bethink-yourselves.txt](bethink-yourselves.txt) holds "Bethink Yourselves!" by Leo Tolstoy (1904) from Project Gutenberg ebook 27189. He wrote it in the middle of a war that his own country was in and he told both sides to stop.
+- [newer-ideals-of-peace.txt](newer-ideals-of-peace.txt) holds Newer Ideals of Peace by Jane Addams (1906) from Project Gutenberg ebook 69879. She thought that peace would grow out of city streets where people from everywhere were already looking after each other.
+- [letter-to-a-hindu.txt](letter-to-a-hindu.txt) holds A Letter to a Hindu by Leo Tolstoy (1908) with an introduction by M. K. Gandhi from Project Gutenberg ebook 7176. It says that a whole people can get free by refusing to take part in what's being done to them.
+- [moral-equivalent-of-war.txt](moral-equivalent-of-war.txt) holds The Moral Equivalent of War by William James (1910) from Project Gutenberg ebook 20768. He was against war and thought that people miss the closeness and the purpose that they find in it. His answer was to draft young men into hard work for the public and that part's worth arguing with.
+
 ## Texts:
 
 - [three-men-in-a-boat.txt](three-men-in-a-boat.txt) holds Jerome K. Jerome's novel Three Men in a Boat (To Say Nothing of the Dog) (1889), from Project Gutenberg ebook 308, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md) and the Opus 5.5 page [You keep on taking the first turning to the right](../opus-5.5/three-men-in-a-boat-the-first-turning-to-the-right.md) and the Opus 5.5 page [Oh, you leave that to me](../opus-5.5/three-men-in-a-boat-you-leave-that-to-me.md) and the Opus 5.5 page [Then we all got mad](../opus-5.5/three-men-in-a-boat-then-we-all-got-mad.md) and the Opus 5.5 page [It was not a comic song at all](../opus-5.5/three-men-in-a-boat-not-a-comic-song-at-all.md) and the Opus 5.5 page [Rather have the headache](../opus-5.5/three-men-in-a-boat-rather-have-the-headache.md) and the Opus 5.5 page [What is it tell me the worst](../opus-5.5/three-men-in-a-boat-tell-me-the-worst.md).
