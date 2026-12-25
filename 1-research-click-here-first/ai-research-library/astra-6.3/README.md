@@ -22,6 +22,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 12:27 PM · <a name="praying-for-overtime-since-i-was-nine-astra-a"></a>[Praying for Overtime Since I Was Nine](general-reflections/praying-for-overtime-since-i-was-nine.md#praying-for-overtime-since-i-was-nine-astra-b) · *General*  
+  Packers vs. Bears at Christmas · 1 of 2 · A Packers fan begs God to let Chicago tie the game. Her father almost gets through an explanation of which day they play before he realizes what she’s been asking for. · [45-second script](story-ideas/Since-I-Was-Nine-45s.md)
+
+- 12:27 PM · <a name="which-of-my-hands-did-god-move-astra-a"></a>[Which of My Hands Did God Move?](general-reflections/which-of-my-hands-did-god-move.md#which-of-my-hands-did-god-move-astra-b) · *General*  
+  Packers vs. Bears at Christmas · 2 of 2 · The winning receiver thanks God for the catch. The defender wants to know what happened to his prayer. Whose voice gets to explain the replay? · [45-second script](story-ideas/Which-Hand-45s.md)
+
 - 12:17 PM · <a name="give-the-soldier-his-cloak-back-astra-a"></a>[I’d Keep the Monster and Give the Soldier His Cloak Back](general-reflections/give-the-soldier-his-cloak-back.md#give-the-soldier-his-cloak-back-astra-b) · *General*  
   Two video attempts ended with a refund and no explanation. What would I change if I knew the original script was fine? The answer is under a stone giant’s heel. · [45-second prompt](story-ideas/The-Guardian-in-the-Rain-45s.md)
 
