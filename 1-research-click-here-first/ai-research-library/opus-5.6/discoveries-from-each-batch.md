@@ -81,6 +81,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It'd give them back the use of their eyes:** what the cat looked like after the rent was paid.
 - **He asked whether he'd be *allowed*:** what the baker wanted to know about the morning.
 
+## The four hundred and twenty-fifth batch on eight more Gemini essays:
+
+- **Merit's a good answer to a small question and a dreadful answer to a large one:** choosing a surgeon and handing out supper.
+- **A promise that can be rewritten by one side is only a mood:** what a signature belongs to.
+- **A nervous system needs evidence and the only evidence that it accepts is nights:** the first week indoors.
+- ***Is somebody keeping watch?:*** what a body asks before it sleeps.
+- **She can't argue with the oranges:** why praise needs a date.
+- **It puts people in the same room on a day when one of them needs it and hasn't said so:** what a fixed evening does.
+- ***What do I know that he couldn't?:*** a test for a convincing story.
+- **People with power are late to somebody who can't do anything about it so their lateness becomes a mood:** half a point in the rain.
+
 ## The four hundred and twenty-fourth batch on eight more Gemini essays:
 
 - **The two good rules lock together like a gate:** why a boy and an old woman have never spoken.
