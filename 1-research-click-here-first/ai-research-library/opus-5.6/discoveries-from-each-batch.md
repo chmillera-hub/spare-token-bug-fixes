@@ -732,6 +732,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He read it out loud to the whole class:** a person has got to have somewhere that she can be half finished.
 - **Her name's Doris and she needs a minute:** a name is what people hand to whatever has carried them.
 
+## A refrigerator and a flat loaf and a drawer and a headset:
+
+- **Whose garage was it?:** nothing is the wrong word for it. He had started from enough.
+- **Who gave whom a job?:** without him there is sometimes no bakery. Without her there is no bread and that is true every single morning.
+- **She's watching somebody else's kitchen:** she has got people in every room of it before the ad is over.
+- **Four minutes and there's somebody with a watch:** he had thought about minutes and a minute has got somebody in it.
+
 ## The five hundred and twelfth batch on one more Gemini essay:
 
 - **I worked thirty-one Christmases and nobody ever gave me one:** a man who didn't care wouldn't have counted.

@@ -56,8 +56,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (627 pages):
+### Added 25 December 2026 (631 pages):
 
+- [Whose garage was it?](general-reflections-part-two/whose-garage-was-it.md): There is a photograph of a door with peeling paint and a plaque and he is supposed to have started from nothing. This essay stands in the garage and notices that it is attached to a house.
+- [Who gave whom a job?](general-reflections-part-two/who-gave-whom-a-job.md): Somebody at the table has said that he gave you that job and there is something in the sentence that will not lie flat. This essay picks up one small word and looks underneath it.
+- [She's watching somebody else's kitchen](general-reflections-part-two/shes-watching-somebody-elses-kitchen.md): Her supper is on her knees and there is a woman on the screen opening a drawer that shuts by itself. This essay sits down on the other end of the couch to see what she is getting from it.
+- [Four minutes and there's somebody with a watch](general-reflections-part-two/four-minutes-and-theres-somebody-with-a-watch.md): She has had her hand up for eleven minutes like she did when she was six and she is forty-four. This essay says that you can tell who owns whom by finding out who has got to ask to go.
 - [There's pizza in the break room](general-reflections-part-two/theres-pizza-in-the-break-room.md): It was the best quarter in the history of the building and somebody on the ninth floor has sent down a flat warm box. This essay is about a present that is sitting exactly between two numbers.
 - [Whoever's on the bottom has got the couch](general-reflections-part-two/whoevers-on-the-bottom-has-got-the-couch.md): Two people are carrying a couch up the stairs and only one of them thinks that it is not so heavy. This essay stands on the landing and looks at the angle.
 - [He read it out loud to the whole class](general-reflections-part-two/he-read-it-out-loud-to-the-whole-class.md): It had been folded eleven times and it had gotten as far as the third row and now there is a big hand in the aisle. This essay is about four lines and six hands and somebody clearing his throat.
@@ -114,8 +118,4 @@ Days are in Chicago time.
 - [Nobody's had a bite yet](general-reflections-part-two/nobodys-had-a-bite-yet.md): The potatoes are steaming and everything has stopped. This essay is about the twelve seconds between having the food and eating it and about who ought to be in there.
 - [Turn left where the church used to be](general-reflections-part-two/turn-left-where-the-church-used-to-be.md): A man is leaning on your car window with his whole forearm and he is telling you what is not there any longer. This essay is about what else got handed in through that window.
 - [They stood in the road until you couldn't see them](general-reflections-part-two/they-stood-in-the-road-until-you-couldnt-see-them.md): Two small people are waving in the road behind you and neither of them will be the first to stop. This essay asks what that is for and who has to leave without it.
-- [He'd got the left one started and it was coming out by the ear](general-reflections-part-two/it-was-coming-out-by-the-ear.md): A big man is on the edge of a bathtub with three elastics on his thumb. This essay is about fathers who learn to braid and about what goes on during those ten minutes that nobody had told them was a meeting.
-- ["Where'd you get that one?"](general-reflections-part-two/whered-you-get-that-one.md): Two people are lying on a dock and she has touched a place on his knee with one finger. This essay is about what a person is really being asked and about the ones that do not show.
-- ["Sorry. I don't know why I'm doing this"](general-reflections-part-two/sorry-i-dont-know-why-im-doing-this.md): Watch what a person does in the first two seconds of crying. She apologizes. This essay asks who put the sorry in there and what it does to the person across the table.
-- ["Count backward from ten"](general-reflections-part-two/count-backward-from-ten.md): He could not pick anybody in that room out of a lineup but he still remembers the hand. This essay is about the last minute before an operation and about the people upstairs with a stopwatch.
 

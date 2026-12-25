@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Whose garage was it?](whose-garage-was-it.md): There is a photograph of a door with peeling paint and a plaque and he is supposed to have started from nothing. This essay stands in the garage and notices that it is attached to a house.
+- [Who gave whom a job?](who-gave-whom-a-job.md): Somebody at the table has said that he gave you that job and there is something in the sentence that will not lie flat. This essay picks up one small word and looks underneath it.
+- [She's watching somebody else's kitchen](shes-watching-somebody-elses-kitchen.md): Her supper is on her knees and there is a woman on the screen opening a drawer that shuts by itself. This essay sits down on the other end of the couch to see what she is getting from it.
+- [Four minutes and there's somebody with a watch](four-minutes-and-theres-somebody-with-a-watch.md): She has had her hand up for eleven minutes like she did when she was six and she is forty-four. This essay says that you can tell who owns whom by finding out who has got to ask to go.
 - [There's pizza in the break room](theres-pizza-in-the-break-room.md): It was the best quarter in the history of the building and somebody on the ninth floor has sent down a flat warm box. This essay is about a present that is sitting exactly between two numbers.
 - [Whoever's on the bottom has got the couch](whoevers-on-the-bottom-has-got-the-couch.md): Two people are carrying a couch up the stairs and only one of them thinks that it is not so heavy. This essay stands on the landing and looks at the angle.
 - [He read it out loud to the whole class](he-read-it-out-loud-to-the-whole-class.md): It had been folded eleven times and it had gotten as far as the third row and now there is a big hand in the aisle. This essay is about four lines and six hands and somebody clearing his throat.
