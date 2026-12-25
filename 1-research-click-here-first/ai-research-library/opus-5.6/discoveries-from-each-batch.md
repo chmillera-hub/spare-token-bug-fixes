@@ -273,6 +273,14 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The frying pan:** a man who sleeps in a tent hung one up by a string because nobody can knock on nylon.
 - **A second lap on your feet:** you go outside and knock for somebody else in the way that she'd hoped for.
 
+## Five essays about hands and how you can tell what they're doing:
+
+- **Feet don't laugh:** how to tell whether somebody who's laughing wants you to go on.
+- **In all of the time that there've been canyons not one of them has said hello first:** three tests for telling an echo from an answer and the writer takes them too.
+- **Could somebody have gone around?** a question for telling the tide from a foot.
+- **The hand that's any good gets lighter:** what a bicycle seat has got to do with a woman who lost nine hundred dollars of child care over a raise of two dollars an hour.
+- **After a gift you've got a damp sleeve and you're both laughing in a doorway:** the geometry of one umbrella.
+
 ## The four hundred and forty-third batch on eight more Gemini essays:
 
 - **Every one of them called *her:*** what a family's asking for when it asks somebody to forgive.
