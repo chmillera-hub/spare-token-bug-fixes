@@ -673,6 +673,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody's looking at the same rubber flap:** a paper tail costs a cent and a half and it means that somebody is expecting to see you again.
 - **Your knees don't know that it's a toast:** they have looked at the room and asked the only question that ever mattered and it is whether you will be let stay.
 
+## A watch and a lamp and a mint and a heavy hat:
+
+- **Watch his other hand:** you were paying the closest attention of anybody in the room and that is what he had used.
+- **There's nobody in the lighthouse:** the bulb was supposed to be a present to the keeper. The machine did the chore and it was the other part which they got rid of.
+- **He hasn't cried since 1988:** she had it go out through her eyes and he had it go out through a hammer. If he can't say yes and he can't say no then nobody is asking him anything.
+- **Why does he get to be the king:** the hat is held up by everybody's not knowing what the next fellow thinks.
+
 ## The five hundred and seventh batch on one more Gemini essay:
 
 - **He'd never heard anybody say "them" like that:** one wall that faces both ways.

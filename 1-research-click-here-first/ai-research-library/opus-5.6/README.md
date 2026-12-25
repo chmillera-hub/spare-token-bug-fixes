@@ -56,8 +56,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (581 pages):
+### Added 25 December 2026 (585 pages):
 
+- [Watch his other hand](general-reflections-part-two/watch-his-other-hand.md): You were being so careful with the coin that you have not noticed your watch is gone. This essay borrows what magicians know and asks what was signed on the Thursday.
+- [There's nobody in the lighthouse](general-reflections-part-two/theres-nobody-in-the-lighthouse.md): The light is going around just as it always has and there has not been a person in there for years. This essay asks what a sailor used to get from it besides where the rock was.
+- [He hasn't cried since 1988](general-reflections-part-two/he-hasnt-cried-since-1988.md): Everybody in the row has got a tissue and he has got a dry face. This essay stands next to him and looks at what people do to somebody whose sadness does not match the picture.
+- ["Why does *he* get to be the king?"](general-reflections-part-two/why-does-he-get-to-be-the-king.md): She is five and she has put her finger on the crown. This essay goes through all of the answers and then looks out of the car window the next morning.
 - [They dug it up so that they could bury it](general-reflections-part-two/they-dug-it-up-so-that-they-could-bury-it.md): A man two miles down brings up a pea of yellow metal and it is carried around the world and put back underground. This essay tries to explain that to a visitor.
 - [He's looked at it for twenty-two years](general-reflections-part-two/hes-looked-at-it-for-twenty-two-years.md): The guard in gallery eleven has had the same twelve paintings since he was a young man and one Tuesday he saw somebody in the shadow. This essay is about who it is in the building who knows something.
 - [Everybody's looking at the same rubber flap](general-reflections-part-two/everybodys-looking-at-the-same-rubber-flap.md): Two hundred people are standing by a belt that is not moving. This essay is about what is in the bag and about what happens to the last nine and about people who were never given a claim ticket.
@@ -114,8 +118,4 @@ Days are in Chicago time.
 - [Somebody has to say it first](general-reflections-part-two/somebody-has-to-say-it-first.md): There are two people in a parked car and each of them is hiding the best news there is from the only other one who would like to hear it. This essay is about who goes first.
 - [A house that's made out of everybody who ever lived in it](general-reflections-part-two/a-house-thats-made-out-of-everybody-who-ever-lived-in-it.md): A coral reef is what is left when each small animal leaves a stone cup behind. This essay is about who builds a place and about what happens when the water gets too warm.
 - [Nine of them didn't go back to say thank you](general-reflections-part-two/nine-of-them-didnt-go-back-to-say-thank-you.md): The story of the ten gets read out loud to people who are standing in line for groceries. This essay says something for the nine.
-- [What does it cost to run you?](general-reflections-part-two/what-does-it-cost-to-run-you.md): She asked for a text when he got home and he told the table that she was high maintenance. This essay asks who gets called that and who has got thirty people to look after him.
-- [There were two mothers and only one of them got looked at](general-reflections-part-two/there-were-two-mothers-and-only-one-of-them-got-looked-at.md): A king settled whose baby it was with a sword and everybody was very impressed. This essay goes back for the woman whose own had died in the night.
-- [She never found out why he quit writing back](general-reflections-part-two/she-never-found-out-why-he-quit-writing-back.md): The last message on the screen is hers and it has been there for twelve days. This essay is about what a person does with a blank and about the offices that are run on it.
-- [What they bought with the thirty coins](general-reflections-part-two/what-they-bought-with-the-thirty-coins.md): They would not put blood money back in the box because it was against the rules. This essay follows the silver to the field that they bought with it.
 

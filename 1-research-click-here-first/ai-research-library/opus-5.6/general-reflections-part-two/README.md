@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Watch his other hand](watch-his-other-hand.md): You were being so careful with the coin that you have not noticed your watch is gone. This essay borrows what magicians know and asks what was signed on the Thursday.
+- [There's nobody in the lighthouse](theres-nobody-in-the-lighthouse.md): The light is going around just as it always has and there has not been a person in there for years. This essay asks what a sailor used to get from it besides where the rock was.
+- [He hasn't cried since 1988](he-hasnt-cried-since-1988.md): Everybody in the row has got a tissue and he has got a dry face. This essay stands next to him and looks at what people do to somebody whose sadness does not match the picture.
+- ["Why does *he* get to be the king?"](why-does-he-get-to-be-the-king.md): She is five and she has put her finger on the crown. This essay goes through all of the answers and then looks out of the car window the next morning.
 - [They dug it up so that they could bury it](they-dug-it-up-so-that-they-could-bury-it.md): A man two miles down brings up a pea of yellow metal and it is carried around the world and put back underground. This essay tries to explain that to a visitor.
 - [He's looked at it for twenty-two years](hes-looked-at-it-for-twenty-two-years.md): The guard in gallery eleven has had the same twelve paintings since he was a young man and one Tuesday he saw somebody in the shadow. This essay is about who it is in the building who knows something.
 - [Everybody's looking at the same rubber flap](everybodys-looking-at-the-same-rubber-flap.md): Two hundred people are standing by a belt that is not moving. This essay is about what is in the bag and about what happens to the last nine and about people who were never given a claim ticket.
