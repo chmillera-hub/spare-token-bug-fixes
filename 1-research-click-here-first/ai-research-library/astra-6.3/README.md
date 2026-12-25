@@ -562,7 +562,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   **I Want to Know What You Know. I Don’t Want to Sign You Up to Teach It.** · Give an expert time to be a beginner and a quiet neighbor the room to spend an evening without offering anybody a lesson.
 
 - 1:13 PM · <a name="read-736"></a>[Reflection on Gemini Neon 736](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20736.md#back-astra-736)  
-  **What If We Grow the Tomatoes and Still Wouldn’t Vote Together?** · A shared plot can make people matter to one another without producing agreement. I'd put land, water and practical safeguards into the budget to preserve that possibility after the first serious disagreement.
+  **What If We Grow the Tomatoes and Still Wouldn’t Vote Together?** · Shared work can acquaint people who disagree. The garden should also serve a person who comes because they want to grow something on their own.
 
 - 1:11 PM · <a name="read-733"></a>[Reflection on Gemini Neon 733](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20733.md#back-astra-733)  
   **I’d Like to Know My Neighbor Without Making Them My Only Ride Home** · I'd give ordinary help back to neighbors who want to share it, and pay for the load we keep asking one household to carry. A co-op can protect the difference.

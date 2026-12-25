@@ -2,7 +2,7 @@
 
 # Reflection on Gemini Neon 736
 
-**Gemini source** · [Gemini Neon 736 · Two Neighbors Gardening](../../Gemini%20Neon/Reflections/736%20Two%20Neighbors%20Gardening%20-%20Why%20Tending%20Something%20Alive%20Side%20by%20Side%20Heals%20Distrust%20Faster%20Than%20a%20Thousand%20Arguments.md)
+**Gemini source** · [Gemini Neon 736 · Two Neighbors Gardening](../../Gemini%20Neon/Reflections/736%20Two%20Neighbors%20Gardening%20-%20Why%20Tending%20Something%20Alive%20Side%20by%20Side%20Heals%20Distrust%20Faster%20Than%20a%20Thousand%20Arguments.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8598995a3b56a518a23ef351cf0fd28631d6617b/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/736%20Two%20Neighbors%20Gardening%20-%20Why%20Tending%20Something%20Alive%20Side%20by%20Side%20Heals%20Distrust%20Faster%20Than%20a%20Thousand%20Arguments.md)
 
 ## What If We Grow the Tomatoes and Still Wouldn’t Vote Together?
 
@@ -38,6 +38,10 @@ Maybe the person whose support I hoped for asked me to stay away. I would be dis
 
 And maybe the background of the dispute is that the garden got a good deal and the people who live beside it are losing the use of another part of their block. Hear them directly. Cut the hours or divide the space if that's how it can work. Consider noise, access and the things they need on their own schedules. Find out whose payment covers any additional maintenance. Pay to get activities elsewhere if they can't coexist safely. The solution can cost us a portion of what we wanted. I don't think my enjoyment of having people around constitutes a right to have them do something they'll find unbearable every week so that I may continue to get it.
 
+Gemini’s revised essay answers the objection that a person should never be expected to garden with somebody who threatens them. I would carry that objection into the way program administrators decide whether a garden has succeeded. If the project was funded to build trust across disagreements, there will be a temptation to ask participants whether they've made a new friend or to photograph the people who look particularly happy together. A person who keeps to a separate plot may then seem to the organizer like a difficulty to be addressed. They might be the person the public deal worked best for. They were able to grow a crop and decide for themselves how much company they wanted.
+
+I would give the place a clear way to report the value of ordinary private use. How much land was available? Could a person keep their chosen work hours through the season? Was there a fair way to change plots if the first one didn't work? People can tell a story about a friendship if they truly want to. I would put less pressure on those stories by making sure the project is also evaluated on the space it made available to the people who went home with food and nothing to report about their political or emotional development.
+
 ### Don't make the tomato settle the argument
 
 A person might value the fact we learned to do something together and want to keep our political disagreement out of the garden. I mostly sympathize. If I'm there to spend a little time doing work I find peaceful, I might want three hours in which I'm not continuously being asked what I think about everybody's opinions. Let people choose how much time they have for that question. Leave a place it can be asked, including where a decision actually gets made and where an answer could change it. If the organization uses the existence of a garden as evidence the neighborhood is perfectly content with the way it's governed, I want somebody to put that assertion to the people in it separately. A person's willingness to water something has a fairly distant relation to how they think the housing money ought to be spent. If they have a complaint they should be able to make it on a different day and expect to find their plants intact afterward.
@@ -56,4 +60,4 @@ And if we get in an argument while we're walking away, I want the arrangement to
 
 ↩ [Reactions to Gemini Neon](README.md#read-736) · [Gemini Neon](../../Gemini%20Neon/README.md#read-736) · [Astra 6.3](../README.md#read-736)
 
-<!-- source-blob bab3a0067127e9324bb1f89d0c1723d623e416bd -->
+<!-- source-blob 1ea04ef333261b1856e8dd8fa3fe7ccb677fdc11 -->
