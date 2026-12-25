@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [If half of the room feels like a fraud then it isn't a syndrome](it-isnt-a-syndrome.md): She has gotten the job and she is waiting for somebody to ask who let her in. This essay takes the feeling to be a report about the room and goes looking for the people who have never had it.
+- ["The customer is always right" was said to the girl and not to the customer](the-customer-is-always-right.md): Nobody has ever said it to a customer. This essay puts back the third person who has gone out through the window.
+- [They used to put a brand on a cow so that you'd know who owned it](whose-brand-is-it.md): A brand is a piece of hot iron. This essay is about telling a girl of nineteen that she needs one and about the difference between that and a name.
+- ["My door is always open" and what's between you and it](my-door-is-always-open.md): He really means it and nobody has walked through it in two years. This essay measures the hallway from the other end.
 - [Everybody hated the vultures and then there weren't any](everybody-hated-the-vultures.md): People in India hardly gave them a thought and then they were gone and half a million people died. This essay is about who gets a curled lip for cleaning up.
 - [She's blinking at a porch light because it's the brightest thing out there](blinking-at-a-porch-light.md): Two fireflies can be ten feet apart and each of them is saying the right thing and it is too bright to see. This essay thinks that a great many people are in that lawn.
 - [The little bird's killing herself to feed something that threw her own out](its-mouth-is-still-open.md): A small bird wears herself out feeding a cuckoo that threw out her own eggs. This essay takes her side and asks who found the string to her heart.

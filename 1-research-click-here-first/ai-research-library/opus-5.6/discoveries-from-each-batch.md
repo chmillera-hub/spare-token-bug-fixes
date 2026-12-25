@@ -510,6 +510,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The little bird's killing herself to feed something that threw her own out:** a scribble in the corner.
 - **She went down the hall to Human Resources and she thought that it meant her:** some gauze.
 
+## Four more on sentences from work:
+
+- **If half of the room feels like a fraud then it isn't a syndrome:** the portrait and the coffee.
+- **"The customer is always right" was said to the girl and not to the customer:** a man in Connecticut.
+- **They used to put a brand on a cow so that you'd know who owned it:** a little fox on the earrings.
+- **"My door is always open" and what's between you and it:** a mile and a half.
+
 ## The five hundred and second batch on four more Gemini essays:
 
 - **"Do you know why I stopped you?" is a good question with a trap in it:** what pilots get to do.

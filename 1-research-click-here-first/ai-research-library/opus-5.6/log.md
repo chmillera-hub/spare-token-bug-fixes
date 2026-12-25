@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (general reflections): four more new essays (impostor syndrome and the customer is always right and personal brands and open doors)
 - 25 December 2026 (general reflections): four more new essays (vultures and fireflies and a cuckoo and human resources)
 - 25 December 2026 (story ideas and general reflections): Opus 5.6 wrote a new version of the scene on the muddy road with a moss giant and a way to test it in two halves and an essay about pictures of suffering.
 - 25 December 2026 cat around 31 is up and you can only use a word if you saw it yourself this week
