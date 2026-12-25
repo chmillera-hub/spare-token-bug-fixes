@@ -405,7 +405,7 @@ This page lists what each batch of deep dives taught about emotions and food and
 ## The four hundred and sixty-third batch on seven more Gemini essays:
 
 - **In bed everybody's face is above yours:** ten yards to the window.
-- **You can't learn it until you've been held:** floating at sixty-seven.
+- **A place where nobody knows yet who's good at anything:** the fourth grade at the pool.
 - **She waits for the and:** what a whole number says to somebody.
 - **There'd been a whole house built on him:** Biscuit and the bench.
 - **What they saved was money and what they spent was Donna:** the key to the inhalers.
