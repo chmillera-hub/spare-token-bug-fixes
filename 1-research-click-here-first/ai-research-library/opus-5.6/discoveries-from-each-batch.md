@@ -50,6 +50,16 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who'd be standing there on the twenty-ninth day with his hat in his hand?** ask that before you throw anything out.
 - **If somebody can't say no to you then you've never really had a yes from him:** you've only had quiet.
 
+## Four more rounds of the Minister's cat:
+
+- **The first five words are his job and the next three are his worries:** what's past the gap is from before he was ten.
+- **One of them can't get in and the other can't get out:** the king and the man in the tent landed on the same word.
+- **There's no way to defend a word without standing where it's true:** the landlord had to say *let-in* as if it were his.
+- **A word that one person uses for keeping people out turns into a medal:** the nurse and *unauthorized.*
+- **When she says Almighty it's got a door in it and when the king says it it's a wall:** what goes in the blank before God.
+- **Which one's the baker?** eight clocks and eight cats and one Tuesday.
+- **If you live by yourself then nobody knows what time it is with you:** what people in a kitchen know about each other.
+
 ## The four hundred and tenth batch on eight more Gemini essays:
 
 - **One of those pots hadn't been on the boil:** why one city was quiet and one went up in smoke.
