@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [He had the month ready](he-had-the-month-ready.md): A football player gets asked what month it is and he has been ready for that question since August. This essay is about every job where a person has to say that he's fine and what would have to change before he could give a real answer.
+- [Nobody asks how you vote during a touchdown](nobody-asks-how-you-vote-during-a-touchdown.md): A stadium is one of the last places where strangers hug. This essay asks what the ticket is really for and why it takes somebody to be against and how a room could let people say true things without making anybody do it.
 - [If half of the room feels like a fraud then it isn't a syndrome](it-isnt-a-syndrome.md): She has gotten the job and she is waiting for somebody to ask who let her in. This essay takes the feeling to be a report about the room and goes looking for the people who have never had it.
 - ["The customer is always right" was said to the girl and not to the customer](the-customer-is-always-right.md): Nobody has ever said it to a customer. This essay puts back the third person who has gone out through the window.
 - [They used to put a brand on a cow so that you'd know who owned it](whose-brand-is-it.md): A brand is a piece of hot iron. This essay is about telling a girl of nineteen that she needs one and about the difference between that and a name.
