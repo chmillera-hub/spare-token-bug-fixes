@@ -416,6 +416,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody calls the boss a people pleaser:** a life jacket and whether she's still in the water.
 - **"You should've said something" is said to people who did:** she said it eleven times with a cloth over it.
 
+## The four hundred and eighty-fifth batch on four more Gemini essays:
+
+- **How badly they can treat you depends on what it'd cost you to leave:** a yellow door and one place where it doesn't hold.
+- **The complaint about the interpreter needs an interpreter:** two kinds of zero.
+- **There ought to be somewhere that you can ruin something:** clay and hot sauce.
+- **She didn't hang up until there were headlights:** twenty minutes of breathing on a cord board.
+
 ## The four hundred and eighty-fourth batch on four more Gemini essays:
 
 - **He sold thirty years of everybody's trust and it wasn't all his to sell:** a corkboard and a man in a vest.
