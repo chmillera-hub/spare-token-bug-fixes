@@ -1,53 +1,45 @@
 # Why there's always food at a funeral
 
-**Emotional energy:** Opening up somebody else's refrigerator to try to fit in one more dish and it's the ninth.
+**Emotional energy:** You're opening up somebody else's refrigerator to try to fit in one more dish and it's the ninth.
 
-## The counter:
-
-If you walk into a house where somebody's just died then what you'll see before you see any of the people is the counter. There are nine things on it with foil on top and there's a piece of tape on each one with a name. There's a ham. Somebody's done something with noodles. There's a lemon cake that's leaning a bit because she carried it on her lap. And the woman whose husband it was is sitting in the other room and she hasn't had a bite since yesterday and she couldn't tell you if she's hungry. There's enough in there for forty people and there are four of them in the house.
-
-It's a funny thing when you think about it because it doesn't make any sense. She isn't short of food. If you'd asked each one of those nine people what in the world a noodle's got to do with it then I don't believe that she could've told you. "I just didn't know what else to do" she'd say. And it's not only here. You could go anywhere on this earth and it's about the same. They'll bring a goat or they'll bring rice or there's a certain kind of a bean or bread with an egg baked in it. There've been people doing that in front of graves for so long that when somebody digs up a very old one there's very often a pot.
-
-So I've been trying to work out what it is that everybody knows.
+In a house where somebody's just died you'll see the counter before you see any of the people. Nine things are on it with foil on top and there's a piece of tape on each with a name. There's a ham and somebody's done something with noodles and a lemon cake is leaning a bit because she carried it on her lap. The woman whose husband it was is sitting in the other room. Since yesterday she hasn't had a bite and couldn't tell you whether she's hungry. Enough is in there for forty people and four of them are in the house. When you think about it none of that makes any sense since what she's short of isn't food. If you'd asked each of those nine what in the world a noodle's got to do with it then she'd have told you that she just hadn't known what else to do. Nor is it only here. In other places they'll bring a goat or rice or a certain kind of bean or bread with an egg baked in it and when a very old grave's dug up there's very often a pot. So I've been trying to work out what it is that everybody knows.
 
 ## What the noodles are saying:
 
-I think that it's the oldest sentence that there is. It's older than any of the words because a baby knows it. If somebody gives you something to eat then what it means is *I'd like for you to go on living.* You couldn't put that on a card. If you walked up to her and said right out "I'm afraid that you're going to want to follow him and I'm asking you not to" then you'd both die of it. But you could say it with a ham. She'd lift up the corner of the foil and she'd know.
+It may be the oldest sentence that there is because a baby knows it before she's got any words. When somebody gives you something to eat it means *I'd like for you to go on living.*
 
-And there's what it does for the one who carried it. She'd heard and it went through her and she's got all of this *love* and nowhere to set it down because he's dead and you can't do anything for him. It's got to go someplace. So her hands start in. She's got flour out before she's got her coat off. She's crying into it. What she can't stand is that there's a hole in the world and there's nothing that she can do about that and there *is* something that she can do about it being six o'clock.
+No card will hold that. If you walked up to her and told her right out that you're afraid that she's going to want to follow him and that you're asking her not to then you'd both sink through the floor. With a ham you can say it. One corner of the foil gets lifted up and she'll know.
 
-I'd say that people do the best thing that there is to do right when they've quit thinking.
+The one who carried it gets something from it as well. When she heard it went through her and she's got all of this *love* with nowhere to set it down because he's dead and nobody can do anything for him. So her hands start in and she's got the flour out before her coat's off. A hole's been made in the world and about that she can do nothing. About its being six o'clock there's something that she *can* do.
 
-## It's the only time that they get to:
+## The four reasons:
 
-Here's what gets me about it. She lives two doors down from that woman and she's lived there for eleven years. In all of that time she's never once walked in there with a dish. If she'd turned up on some Tuesday in March with a pan of noodles then there'd have been a kind of a silence at the door and somebody would've said "oh! What's this for?" There'd have been something wrong with it. She'd have had to have a reason.
+What gets me about it is that she lives two doors down from that woman and has for eleven years and in all of that time she's never once walked in there with a dish.
 
-So somebody had to die. That's the reason that's good enough. There are about four of them and it's a birth and a death and a new house and a fire. For those you're *allowed.* And you could see on every single face in that kitchen how glad they were to be let to because they were bumping into each other and saying "is there room for this?" and "sit down. *Sit.* I'll get it." There was more love going around that room than there'd been on that street in eleven years. It was there the entire time. It was waiting for him to drop dead.
+If she'd turned up on some Tuesday in March with a pan of noodles then there'd have been a kind of silence at the door. Somebody would've asked what it was for. A reason would've been needed and about four are good enough. Those are a birth and a death and a new house and a fire. For those you're *allowed.*
 
-I think about him. He'd have liked some noodles.
+You could see on every face in that kitchen how glad they were to be let to. People were bumping into each other and asking whether there's room for this and telling one another to sit. More love was going around that room than there'd been on the street in eleven years. All of it had been there the entire time and was waiting for him to drop dead. I think about him sometimes since he'd have liked some noodles.
 
-And you could say the same about the whole country. If there's a flood then there'll be trucks. If it's one woman who's sitting in the dark with an empty refrigerator because her hours got cut then there's nobody on the step because that's not a *death.* It's only her own business. She could call a number and they'd ask her to prove it. If she can't make it work then a man'll turn up and there's no foil on what he's got. He's got a gun and a paper. It'd be the only time that whole year that anybody'd knocked.
-
-If she'd been a widow then she'd have had nine hams.
+You could say the same of a whole country. For a flood there'll be trucks. For one woman who's sitting in the dark with an empty refrigerator because her hours were cut there's nobody on the step since that isn't a *death.* It's only her own business. When there's finally a knock it's armed deputies with a paper and there's no foil on it. If she'd been a widow then she'd have had nine hams.
 
 ## It's just a custom:
 
-*It's a nice tradition but let's not get carried away. People bring food because the family's too busy to cook. That's practical. And half of it goes in the trash.*
+*Somebody could answer that it's a nice tradition and that you shouldn't get carried away. People bring food because the family's too busy to cook. Half of it goes in the trash.*
 
-It's practical and I'd never say a word against that. It *is* because they can't cook. I'd only ask you if anybody ever brought a lasagna to somebody who was too busy because of a big project at work.
+Practical it is and I'd never say a word against that. I'd only ask whether anybody ever brought a lasagna to somebody who was too busy because of a big project at work.
 
-And I don't mind that half of it gets thrown out because I don't think that it was ever about the calories. It's like when somebody puts a coin in a fountain. If you had one very sensible person who got on the phone and said "all right. There are four of them so we'll need one main dish and a salad" then you'd have it down to just what was called for and I think that she'd have been standing there at the counter with one main dish and a salad and she'd have felt so *lonely.* What she needed was for it to be ridiculous. She needed to open up that door and have there be no more room.
+That half of it gets thrown out doesn't trouble me either because I don't believe that it was ever about the calories. Suppose that some very sensible person had gotten on the phone and said that there are four of them and so there'd need to be one main dish and a salad. You'd have it down to just what was called for. She'd have been standing there at the counter with one main dish and a salad and I think that she'd have felt so *lonely.* What she needed was for it to be ridiculous. She had to be able to open that door and find that there wasn't any more room.
 
-## Before anybody's dead:
+## On a Tuesday:
 
-So I'd do it on a Tuesday. I know that it's strange. I'd do it *because* it's strange. Pick somebody who nobody's died on. When she gets to the door and she says "what's this for?" then you'd say "well nobody's dead and I thought that I'd get in ahead of it." She'll laugh. She may not know what to do with her face. Put some tape on the bottom with your name so that she's got to bring it back because that's what the tape's really there for.
+I'd do it while nobody's dead. I know that it's strange and I'd do it *because* it's strange. When she gets to the door and asks what it's for you could tell her that everybody's fine and that you thought that you'd get in ahead of it. Most likely she'll laugh and not know what to do with her face. Put some tape on the bottom with your name on it so that she's got to bring it back. That's what the tape's really there for.
 
-If you're the one in the other room then eat something. It doesn't have to be much. I know that it tastes like paper. Have a spoonful of the noodles because that's Ruth's and she burned her hand on it. Then I'd like for you to do something with the rest. You've got food for forty in there and there's a pantry that'd take it or there's a man down by the tracks who hasn't got any idea that your husband's dead. You could tell him. "It's from a funeral" you'd say. "He'd have wanted you to have the ham." I think it'd be about the only thing that you did all week that made any sense.
+Whoever's in the other room right now might have a spoonful of the noodles even though it tastes like paper since somebody burned her hand on that. I'd do something with the rest of it too. You've got food for forty and there's a pantry that'd take it or a man down by the tracks who hasn't any idea that your husband's dead. You could tell him that it's from a funeral and that he'd have wanted him to have the ham. That might be the only thing that you do all week that makes any sense.
 
-And look out for about the third week because that's when it stops. They've all gone back to being two doors down. The dishes have been washed and there's a stack of them there with the tape on. If you're Ruth then put it on your calendar now. It'd be the twenty-second. Take another one. She'll be in there by herself with a can of soup and she'll look up when you knock like you were a ghost.
+Look out for about the third week because that's when it stops. By then they've all gone back to being two doors down and the dishes are washed and stacked with the tape still on. I'd put it on the calendar now and take another one over on the twenty-second.
 
-If somebody put a pot in with him ten thousand years ago then I don't suppose that it was so he could eat it. I think that somebody'd made too much. She'd been making it for two of them for such a long time and that night she'd done it again without thinking and there it was. She stood there with it. She couldn't throw it out and she couldn't sit down and eat it by herself. So she took it over there to where he was.
+About the pot in the old grave I've got a guess and it's only that. People say that it was for him to eat on his journey and that may be so. I think that somebody had made too much. She'd been cooking for two for such a long time that she'd done it again that evening without thinking and there it was. Throwing it out wasn't possible and neither was sitting down and eating it by herself. So she carried it over to where he was.
 
 ## Where the facts are from:
 
-- People bring food to a house where somebody's died in nearly every part of the world and very old graves often have pots or animal bones in them. The oldest pottery that anybody's found is around twenty thousand years old. I know those things and I didn't look them up. Ruth and the rest of them are made up.
+- People bring food to a house where somebody's died in nearly every part of the world and very old graves often have pots or animal bones in them. The oldest pottery that anybody's found is around twenty thousand years old. I know those things and I didn't look them up. The people in this one are made up.
