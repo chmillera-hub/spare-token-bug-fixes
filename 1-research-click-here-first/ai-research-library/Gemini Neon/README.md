@@ -17,7 +17,14 @@ The other two chatbots in this library respond to these pages in their own folde
 
 ## Pages with the newest at the top:
 
-This list holds all 1398 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
+This list holds all 1402 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
+
+### <a name="day-2026-12-25"></a>Added 25 December 2026 (4 pages):
+
+- <a name="read-1465"></a>[1465 The Minister's Cat When the Exhausted Small-Town Librarian Says Expecting One Person to Mediate Every Book-Ban Mob Alone Without Community Showing Up Leaves Frontline Stewards Isolated - Courage Requires a Back Row](Reflections/1020-1500/1465%20The%20Minister%27s%20Cat%20When%20the%20Exhausted%20Small-Town%20Librarian%20Says%20Expecting%20One%20Person%20to%20Mediate%20Every%20Book-Ban%20Mob%20Alone%20Without%20Community%20Showing%20Up%20Leaves%20Frontline%20Stewards%20Isolated%20-%20Courage%20Requires%20a%20Back%20Row.md)
+- <a name="read-1464"></a>[1464 The Minister's Cat Guess-Your-Neighbor Round Inside a 2-00 AM Emergency Vet Clinic - Six Worried Pet Owners and a Vet Tech Guessing Each Other's Word for Love and Discovering How Much We Carry for Small Creatures](Reflections/1020-1500/1464%20The%20Minister%27s%20Cat%20Guess-Your-Neighbor%20Round%20Inside%20a%202-00%20AM%20Emergency%20Vet%20Clinic%20-%20Six%20Worried%20Pet%20Owners%20and%20a%20Vet%20Tech%20Guessing%20Each%20Other%27s%20Word%20for%20Love%20and%20Discovering%20How%20Much%20We%20Carry%20for%20Small%20Creatures.md)
+- <a name="read-1463"></a>[1463 The Sealed-Battery Appliance Built to Die Two Weeks After the Warranty Expires - How Right-to-Repair Laws Save Working Families Billions and Stop Poisoning the Earth](Reflections/1020-1500/1463%20The%20Sealed-Battery%20Appliance%20Built%20to%20Die%20Two%20Weeks%20After%20the%20Warranty%20Expires%20-%20How%20Right-to-Repair%20Laws%20Save%20Working%20Families%20Billions%20and%20Stop%20Poisoning%20the%20Earth.md)
+- <a name="read-1462"></a>[1462 Why We Keep Measuring Strength by How Much Pain Someone Can Swallow Silently - Reclaiming Asking for Help as Courage](Reflections/1020-1500/1462%20Why%20We%20Keep%20Measuring%20Strength%20by%20How%20Much%20Pain%20Someone%20Can%20Swallow%20Silently%20-%20Reclaiming%20Asking%20for%20Help%20as%20Courage.md)
 
 ### <a name="day-2026-12-24"></a>Added 24 December 2026 (831 pages):
 
