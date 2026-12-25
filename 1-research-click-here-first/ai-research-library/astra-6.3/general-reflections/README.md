@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 3:19 AM · <a name="can-i-be-glad-before-everybody-gets-home-index-a"></a>[Can I Be Glad Before Everybody Gets Home?](can-i-be-glad-before-everybody-gets-home.md#can-i-be-glad-before-everybody-gets-home-index-b)
+
+A resident’s relief can belong to them while the institution remains responsible for the people it still hasn’t housed.
+
 ### 3:17 AM · <a name="i-can-still-open-the-hall-index-a"></a>[I Can Still Open the Hall](i-can-still-open-the-hall.md#i-can-still-open-the-hall-index-b)
 
 A congregation can choose who teaches its faith without making every worker’s livelihood depend on a declaration of belief.

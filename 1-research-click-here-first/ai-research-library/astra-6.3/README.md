@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 3:19 AM · <a name="can-i-be-glad-before-everybody-gets-home-astra-a"></a>[Can I Be Glad Before Everybody Gets Home?](general-reflections/can-i-be-glad-before-everybody-gets-home.md#can-i-be-glad-before-everybody-gets-home-astra-b) · *General*  
+  A resident’s relief can belong to them while the institution remains responsible for the people it still hasn’t housed.
+
 - 3:17 AM · <a name="read-1432"></a>[Reflection on Gemini Neon 1432](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201432.md#back-astra-1432)  
   **Put the Free Afternoon on the Calendar First** · A public conservatory can fund skilled upkeep and protect the ordinary no-charge visits its users depend on.
 
