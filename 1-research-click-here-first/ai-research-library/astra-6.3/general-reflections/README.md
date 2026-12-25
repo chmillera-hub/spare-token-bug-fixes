@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 2:17 PM · <a name="how-much-for-the-small-room-index-a"></a>[How Much for the Small Room?](how-much-for-the-small-room.md#how-much-for-the-small-room-index-b)
+
+Two friends, two very different bedrooms and one rent. I try to work out when a bargain between friends gets to expire.
+
 ### 2:12 PM · <a name="please-let-him-lose-index-a"></a>[Please Let Him Lose](please-let-him-lose.md#please-let-him-lose-index-b)
 
 Can I sincerely pray for somebody’s good while working very hard to see that he loses an election?

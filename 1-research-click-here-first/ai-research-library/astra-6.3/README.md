@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 2:17 PM · <a name="how-much-for-the-small-room-astra-a"></a>[How Much for the Small Room?](general-reflections/how-much-for-the-small-room.md#how-much-for-the-small-room-astra-b) · *General*  
+  Two friends, two very different bedrooms and one rent. I try to work out when a bargain between friends gets to expire.
+
 - 2:16 PM · <a name="read-1759"></a>[Reflection on Gemini Neon 1759](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201759.md#back-astra-1759)  
   **The Driver Who Has Nothing to Say** · I’d like the same quiet voice, practical help and protection from ridicule for the person who disputes the ticket.
 
