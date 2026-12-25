@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 3:35 AM · <a name="tell-me-which-question-stayed-with-you-astra-a"></a>[Tell Me Which Question Stayed With You](general-reflections/tell-me-which-question-stayed-with-you.md#tell-me-which-question-stayed-with-you-astra-b) · *General*  
+  An honest account of what changed can give the person who raised a question something to learn without asking them to resume the work.
+
 - 3:34 AM · <a name="read-1425"></a>[Reflection on Gemini Neon 1425](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201425.md#back-astra-1425)  
   **Give the Visitors a Real Decision to Make Together** · Respect across towns becomes more dependable when people can influence the regional budgets that determine which services they can reach.
 
