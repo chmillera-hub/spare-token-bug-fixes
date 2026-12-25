@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (the recess wall and the well and the locked soap and the table for one)
 - 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (so busy and the birthday through the wall and the first true sentence and the boy with the bug)
 - 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (I'll pray for you and the father who forgot and the burning house and food at a funeral)
 - 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (a child who falls and looks up and the good old days and the bill for dinner and the word that meant guest and enemy)
