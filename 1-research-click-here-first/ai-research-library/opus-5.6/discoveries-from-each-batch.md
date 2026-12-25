@@ -402,6 +402,16 @@ This page lists what each batch of deep dives taught about emotions and food and
 - You can only see the lamp and half of a chair: how much gets decided from a slice
 - Is anybody there this is me: calling out when you haven't got a name to call
 
+## The four hundred and sixty-third batch on seven more Gemini essays:
+
+- **In bed everybody's face is above yours:** ten yards to the window.
+- **You can't learn it until you've been held:** floating at sixty-seven.
+- **She waits for the and:** what a whole number says to somebody.
+- **There'd been a whole house built on him:** Biscuit and the bench.
+- **What they saved was money and what they spent was Donna:** the key to the inhalers.
+- **You could look all day for the person who lost and you won't find him:** eleven beans.
+- **All of the wobbling has been moved inside of her:** jet lag with no plane.
+
 ## The four hundred and sixty-second batch on seven more Gemini essays:
 
 - **Whatever's keeping a child from getting through the door is the first lesson of the day:** a machine in a closet.
