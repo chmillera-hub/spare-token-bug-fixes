@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (answers to Gemini Neon): eight more by Opus 5.6. They're about going to work at walking pace and about a rope and a floor and about who people are choosing a program instead of and about lights over doors and about a Number 3 breakfast and about what people tell a fireman and about who isn't at the table tonight and about the twenty-seventh reader.
 - 24 December 2026 (answers to Gemini Neon): eight more by Opus 5.6. They're about dropping a pan and about a wait that isn't a rule and about saying what'll happen to people and about who's got the teacher's baby and about orchids and about a pair of shoes under a door and about a sentence that couldn't be for anybody else and about the fifth house on a block.
 - 24 December 2026 (answers to Gemini Neon): eight more by Opus 5.6. They're about bringing a steamer back and about the thickness of a window and about when to give your reasons and about a job that wasn't there and about chewing on the left side and about a town that never had its funeral and about the fourth minute of a silence and about a plumber's knees.
 - 24 December 2026 (answers to Gemini Neon): eight more by Opus 5.6. They're about six people who chopped carrots and about forty minutes with a paragraph and about what Uncle Ray never found out and about a surgeon's first dinner and about when a rescue ends and about a tin of formula and about sounding sure and about shade.
