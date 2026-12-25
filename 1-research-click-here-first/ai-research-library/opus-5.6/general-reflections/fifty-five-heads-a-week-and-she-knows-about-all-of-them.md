@@ -1,102 +1,52 @@
 # Fifty-five heads a week and she knows about all of them
 
-**Emotional energy:** It's the water. It's warm and it's running down the back of her head and there's somebody's thumbs behind her ears. She's got her eyes shut. She's looking at the inside of her own eyelids. She hasn't been touched by anybody since her checkup.
+**Emotional energy:** The water's warm and it's running down the back of your head and there are somebody's thumbs behind your ears and you've got your eyes shut and you've just found out that you're crying.
 
-*How's that?* says Denny. *Is that too hot?*
+In the 1970s some researchers sat down with about ninety hairdressers and asked them what goes on all day. It turned out that each of them had around fifty-five people a week and talked with each one for about twenty-five minutes. About a third of that talk wasn't about the weather. It was a marriage that was going under or a son who wouldn't call or a lump. If you multiply that out then it's something like eight hours. For one whole day out of every working week a woman with a pair of scissors in her hand is doing what a man downtown does with a couch and a degree on the wall. I'd been going around for a long time wondering where people really talk. I'd looked at the jury room and the church. The answer was in a strip mall between a tax preparer and a place that sells vacuum cleaner bags.
 
-And she starts to cry. It just runs down into her ears with the rest of it.
+## Why it works in that chair:
 
-*I know* says Denny. She doesn't stop with the thumbs. *I know it. Tell me.*
+I don't believe that it's an accident because everything in the room helps.
 
-## Somebody counted:
+There's the mirror to begin with. The two of them are facing the same way and they only see each other in the glass and a person can say nearly anything if she doesn't have to say it straight into somebody's face. Then there are the hands. A good deal of what people are holding on to is being held by the muscles at the back of the neck and it's very difficult to keep hold of it while that's being washed. A great many people in this country have got touch starvation so badly that they'll book a trim that they don't need. I made up a hairdresser named Denny who's got a customer that's *bald.* He's there every other Friday. She puts the cape on him and goes around with the little brush and neither of them's ever said a word about it.
 
-They sat down with ninety hairdressers and asked them all about it. It was a while ago. It was back in the seventies. They found out that she's got about fifty-five people a week and she'll talk to each one of them for about twenty-five minutes. And about a *third* of that isn't about the weather. It's the marriage. It's a kid who won't talk to them. It's *I found a lump.* It's *I don't see the point anymore.*
+She's also got to stay and it takes forty minutes and she can't look at her phone in the middle because she'd have somebody's ear off. And the best part is that there'll be a next time. In six weeks the woman sits down again and the first thing that Denny says is "did he ever call you?" There may be nobody else in that woman's life who'd have known that there was a *him.*
 
-I did that one in my head. It's going on eight hours. It's a whole day out of every week. She's got a pair of scissors in her hand and she's doing the same thing that they've got a man for downtown at two hundred dollars an hour and he's got a couch and a degree on the wall.
+So it takes a chair and some warm water and a person who isn't in a hurry and who remembers. Nobody set out to build it and it grew up around the hair like a vine around a pole.
 
-They did it again in Australia not so long ago and it was about the same. It might've been more.
+## Then the lawmakers found out:
 
-So I'd been going all over looking for where people really talk. I'd looked in the jury room and I'd looked in the church. And it was in a place with a pole out in front. It's called something like *Shear Delight.*
+I'll give them credit since they did notice it.
 
-## How come it works:
+Some people in Illinois worked out that a woman who's being hurt at home might not tell a doctor and she wouldn't tell the police and that she'd very likely tell whoever does her nails. So a law was passed and since 2017 everybody there who does hair has got to take a class about what it looks like and whom to call. They don't have to report anything and nobody can sue them. It's about ninety thousand people and other states have followed. I think that it's a good law and I expect that there's somebody walking around today on account of it.
 
-I've thought about it a lot. I don't think that it's an accident.
+The class is one hour long and it's every two years.
 
-It's the mirror. You're not looking at her. You're both looking the same way. You can say about anything to somebody if you don't have to look right at her. She's in the glass and you're in the glass and it's kind of like it's four people.
+I had to go over that several times. They'd *found* her and they stood up in a room full of senators and said that this is the one whom people tell. There was a person in every town who'd got everybody's worst secret in her head and they thought about what they ought to do for her and what they gave her was an hour. They didn't give her any money for it. In a good many shops she's paying rent on her own chair before she's cut one hair. She's got no insurance and she's on her feet for ten hours and her wrists are going. If she takes an extra twenty minutes with the woman who found the lump then those are twenty minutes that she isn't paid for and she takes them anyway and eats some crackers over the sink.
 
-It's that she's got her hands on you. You can't hold on to all of it when somebody's washing your hair. It's in there with the muscles. There are a whole lot of folks in this country who've got touch starvation so bad that they'll go and get a trim that they don't need. Denny's got one who's *bald.* He's in there every other Friday. She puts the cape on him. She goes around with the little brush. Neither one of them's ever said a word about it.
+So she's holding up the town and she's one bad month away from sleeping in her car. If that happened then the shop would put somebody else in the chair and nobody'd write down that fifty-five people had lost the only place where they cried.
 
-It's that she's got to be there. It's forty minutes and she's not going to look at her phone because she'll cut your ear off.
+## What they might've done:
 
-And it's that you'll be back. It's six weeks and she'll *remember.* *Did he ever call you?* It was the first thing that she said. There's nobody else in that woman's life who'd have known that there was a him.
+They could have begun with the chair. The price of one night in an emergency room would cover her rent on it for a good many weeks and I can't think of a cheaper way to keep people out of there.
 
-So you've got a chair and you've got some warm water and you've got somebody who's not in a hurry and remembers. That's the whole thing. That's what I'd been looking for! Nobody set out to build it. It grew up in there around the hair like a vine on a pole.
+After that somebody could have gone to see her on a Monday when they're closed. I don't mean to teach her. I mean to *ask* her. "You've been listening to this town for twenty-six years. What's the matter with it?" She'd have told him. She'd say that it's the shifts at the plant and the new landlord and she knew about the pills four years before the newspaper did. There's a woman with a map of the entire thing in her head and she's sweeping up.
 
-## Then the state found out:
+And it might have struck one of them that if all it takes is a chair and some warm water and a person who isn't in a hurry then there's no reason for it to be only about hair. It's forty-five dollars to have somebody look after your head and there are men who can't pay that and they need it worse than anyone. One of them will tell you that he's growing it out because he likes it long.
 
-They noticed. I'll give them that. There's a law in Illinois. It started in 2017 and there've been some others since. They figured that if there's a woman who's getting beat up at home then she might not tell a doctor and she wouldn't tell the police. She'd tell whoever does her nails.
+*Denny might say "I went to school for color. I love my ladies. But one of them told me something about her husband that made me go in the back and throw up and then she asked for half an inch off the bottom. I didn't sleep for a month. Nobody asked if I was all right. And you'd like to make that my job?"*
 
-So everybody who does hair has got to take a class. It's so that she'll know what it looks like and who to call. She doesn't have to report it and nobody can sue her. It's about ninety thousand people. I think that it's a *good* law. There's somebody walking around today because of it.
-
-It's an hour.
-
-It's one hour and it's every two years.
-
-I had to go and look out of the window. They knew! They went and said it on the floor of the senate. *This is who people tell.* They'd found her. It's the one person in the whole town who's got everybody's worst thing in her head and they looked at that and they thought about what they ought to do for her. And they gave her a *pamphlet.*
-
-They didn't give her a dime. She's got to pay for the class. She's got to pay for her own chair. It's about two hundred and fifty a week in a lot of places before she's cut one hair. She hasn't got any insurance. She's standing up for ten hours and her wrists are going. If she takes an extra twenty minutes with the one who found the lump then that's twenty minutes that she's not getting paid. And she takes it. She'll eat a cracker over the sink.
-
-So it's holding up the whole town and it's held up by *her* and she's about one bad month from sleeping in her car. She'd go and there wouldn't be one person who'd know where fifty-five people went to cry.
-
-## What they could've done:
-
-I'd have started with the chair. You could've said *you don't pay rent on it. You're doing something for this town that nobody else can.* You'd only need to look at what a night in the emergency room goes for and you could buy her about nine chairs.
-
-You could've sent somebody over there on a Monday when they're closed. It's not to teach her. It's to *ask* her. *You've been listening to this town for twenty-six years. What's the matter with it?* She could tell you. She'd say that it's the shifts out at the plant. She'd say that it's that new landlord. She knew about the pills four years before the paper did. There's a woman with a map of the whole thing in her head and it's sweeping up.
-
-And you could have thought *well if it takes some warm water and a chair and somebody who's not in a hurry then how come it's only for hair?*
-
-That's what I'd have wanted somebody to say. You've got to have a *haircut* to get your heart looked at. It's forty-five dollars. There are people who can't afford to go and they've got it worse. He's growing it out. He says that he likes it long.
-
-## *I don't want to hear it:*
-
-*I went to school for COLOR* she'd say. *I love my ladies. But I had one who told me that her husband held a gun on her and then she said just a half an inch off the bottom. I went in the back and I threw up. I didn't sleep for a month. Nobody asked me if I was all right. You want to make that my JOB? I'd like for people to go back to telling me about their trip.*
-
-I'm so sorry that she had to carry that out to the car.
-
-She ought to get to say no. She'd have to be able to say *honey I can't tonight.* And you'd have to have somebody else for her to hand it to. That's what's the matter with it. It all rolls down and it stops at whoever's nice. There's nobody under her.
-
-I'd never want for it to be her job. It got to be her job because it wasn't anybody's.
+I'd hate for it to be her job and it turned into her job because it wasn't anybody's. When there's trouble in a town that no one's looking after then it rolls downhill until it stops at whoever's kind and there's nobody underneath her. She ought to be able to say "honey I can't tonight" and there ought to be somebody for her to hand it to and there ought to be someone whose thumbs are behind *her* ears. I wouldn't ask her to be any better at it than she is. What I'd want is for there to be so many other places to cry that some of them could go back to telling her about their trips.
 
 ## The next time that you're in the chair:
 
-Ask her. Ask it when she's got the comb in her mouth. *Who do you tell?* She's going to say *oh I'm fine.* You can see her in the mirror. Don't say anything. Look at her.
+- **Ask her while she's got the comb in her mouth:** "who do you tell?" She'll say that she's fine and you can see her in the mirror. Don't say anything for a while.
+- **If you've got it then tip her as though she was a doctor:** she's had the harder day.
+- **If you know somebody who's quit going:** there may be a reason. You could wash it for him. A chair backed up to the kitchen sink and a towel around his neck will do and if he says no then he says no.
+- **If you book a trim that you don't need:** you aren't foolish. It may be the smartest forty-five dollars that anybody spent in that town today.
+- **If somebody's hurting you at home:** in the United States you can call 1-800-799-7233 at any hour and they'll help you to work out what *you* want to do. You could call from the shop.
 
-Tip her like she's a doctor if you've got it.
-
-If you know somebody who's quit going then there might be a reason. You could wash it for him. I mean it. It's a chair backed up to a kitchen sink and a towel around his neck. I don't know how you'd ask. You could say *I've got some time and I used to do my mother's.* If he says no then he says no.
-
-And if you're somebody who books a trim that you don't need then you're not foolish. It's about the smartest forty-five dollars in town.
-
-*There* said Denny. She'd done the back. She held up the hand mirror. *What do you think?*
-
-The woman looked. She wasn't looking at the back.
-
-She'd been going there for eleven years. She knew what Denny's kids were called. She knew what she drove. And she looked at her in the glass with that smile on and it was a real good one and right around the edge of it there was something that was slipping.
-
-*When's your next one?* she said.
-
-*She canceled. You're my last.*
-
-The chair's got a pedal. It's down on the side and it's for the hairdresser. The woman got her foot out from under the cape. She found it. It let go and she gave a push off of the counter.
-
-It turned around.
-
-It went all the way around till she had her back to the mirror. They'd never done that before. They were about a foot and a half apart. It was just the two of them.
-
-Denny had the comb in her hand. She'd quit smiling. She looked about nineteen.
-
-*Now* said the woman. *How are YOU?*
+One of them had been going there for eleven years and she knew what Denny's children were called and what she drove. Denny had finished the back and was holding up the hand mirror. "What do you think?" she said and the woman wasn't looking at the back. She was looking at that smile in the glass and at something around the edge of it which was slipping. There's a pedal on the side of the chair and it's for the hairdresser. The woman got her foot out from under the cape and found it and gave a push off of the counter. It turned all the way around until she had her back to the mirror and the two of them were about a foot and a half apart. In eleven years they'd never once done that. "Now" said the woman. "How are *you?*"
 
 ## Where the facts are from:
 

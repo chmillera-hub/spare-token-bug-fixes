@@ -1,94 +1,42 @@
 # There's a bed in the mattress store
 
-**Emotional energy:** A nose against a plate glass window at eleven at night. On the other side of it there are forty pillows and every one of them's been plumped.
+**Emotional energy:** You've got your forehead against a plate glass window at eleven at night and there are forty pillows on the other side of it and every one of them's been plumped.
 
-## The Dream Center:
+There's a mattress store in nearly every town and I've made one up and called it the Dream Center. It's got forty beds in it. There are big ones for couples and small ones with rocket ships on them and each of them has got a comforter that's been turned back at one corner as though somebody was just about to get in. The lights stay on all night so that people will look. On the night that I'm thinking of somebody is looking. He's got a cart with him and it's twenty-six degrees and he's leaned his forehead on the glass so that there's a little circle of fog. He isn't doing any harm and he's only picking one out. If you saw that drawn in a puzzle book for children then it'd be too easy because there are forty beds with nobody in them and there's one man without a bed.
 
-That's what it's called. It's on the corner of Third. It's got forty beds in it. There are kings and there are queens and there are twins with rocket ships on. They've all got a comforter turned back at the corner as if somebody was just about to get in.
+## The question that sounds foolish:
 
-They leave the lights on. It's so that you'll look.
+Everybody knows why he can't go in and it's so plain that you'd feel silly asking. I'd like to ask it anyway.
 
-And somebody is. There's a man there and he's got a cart. He's got his forehead up against the glass so that there's a little circle of fog. It's about twenty-six degrees. He's not doing anything. He's just picking. *That one* he's thinking. *No. That one. It's got the thing on the end for your feet.*
+He can't go in because it's a store. Why can't he lie down in a store? It'd spoil the bed for whoever buys it. Suppose that he'd had a shower first and that he lay on top of a clean sheet. Well there isn't a shower and anyhow it's the principle since you can't just let people sleep in a mattress store. Why not? The answer to that one takes a second or two and then somebody will usually say it. "Because then why would anybody pay for a bed?"
 
-I'd like to leave everything just the way it is for a second and count. There are forty beds and there's nobody in them. There's one man and there's no bed. If it was a puzzle in a book for a kid then it'd be too easy. They'd take it out.
+It only takes about four questions to get down to the bottom of it and what's at the bottom isn't dirt. The bed's of no use to the store *as a bed.* It's of use only as something that he hasn't got. If a tired man's asleep on it then it's done what it was made for and it's stopped being worth nine hundred dollars. So when the owner leaves the lights on he's got to be sure that people can see it and that nobody can have it and it's got to be both at once. The window's showing the man with the cart what he'd have if he were somebody else.
 
-## What everybody knows about it:
+## Down the rest of the block:
 
-Everybody knows why he can't go in. It's so plain that it'd sound dumb to ask. *Because it's a STORE.*
+Once you've noticed that then you can't walk down a street in the same way again.
 
-I like to ask the dumb ones. Let's go ahead.
+Next door there's a place with winter coats in it. Nine figures with no heads are standing there in down parkas and they've never been cold in their lives. A shop farther along has got a hundred lamps and all of them are on and three streets away there's a girl who's doing her spelling with a flashlight because the electricity's been shut off. The restaurant's closed for the night and a man's putting the chairs up and there are eleven loaves of bread in a bag by the back door with a lock on the bin.
 
-Why can't he lie down on it? *Because then nobody would buy it.* All right. He might have some dirt on him. Say there's a shower. *Well there isn't a shower.* Say that he lay down on top of a sheet of plastic. *It's the PRINCIPLE. You can't just let people sleep in a mattress store.* Why's that? *Because then why would anybody pay for a bed?*
+It's as if somebody had gone around and asked what it is that people need in order to stay alive and had written it all down and then had every item put behind a quarter of an inch of glass. I doubt that there's ever been quite such a thing before. When a village was starving then you'd look into the pot and the pot was empty and everybody's eyes were big. That's a terrible thing and nobody had to feel that it was about *him.* To be cold outside of a window that's full of coats is a different sort of cold because it's got an opinion about you.
 
-And there it is. It takes about four questions to get down to it. It isn't the dirt. If a man could lie down when he's tired then what would make him pay?
+## The man with the keys:
 
-So the bed's no good to them *as a bed.* That's what I finally figured out. It's only any good to them as something that he hasn't got. The minute that somebody's asleep on it then it's just a bed.
+*Somebody will say that you can't let everyone take everything. There wouldn't be a store left in a week. The man who owns it has got a family too and a mortgage and a bad heart. What did he ever do?*
 
-That whole big window with the lights on is showing him something. It says *here's what you'd have if you weren't you.*
+I'd say that he did nothing and I wouldn't take one pillow from him. He's more like the man with the cart than he knows since he's about three slow months from losing the place. What I'm after is how it got to be so that he's got to be afraid of somebody who's tired. If people had a bed to begin with then nobody would be at his window with his forehead on it. He'd be selling to people who wanted a nicer one and he could leave the lights off. It's only when a bed can be kept from a person that anybody can charge whatever he likes for it and it isn't the fellow in the shop who's done well out of that and he rents too.
 
-## A walk down Third:
+And there's something that he could do that wouldn't cost him anything he's got. From nine at night until nine in the morning nobody's in there and he's paying to heat it. Some churches have done it for years with nothing better than a gym floor and a poster with the rules on it. They bring the sheets and they bring two people to sit up and it's only for the nights when it's under twenty degrees. I'd bet that he's thought of it. He's most likely stood there with his hand on the light switch and looked at that little circle of fog and wondered whose it was.
 
-Once you've got that in your eye then you can't get it out.
+## If you're walking by:
 
-Next door there's a place with coats. They're on people with no heads. It's twenty-six degrees and there are nine dummies in there in down parkas. They're very warm. They've never been cold in their lives.
+- **If you see him at the window:** go and stand next to him. You might ask which one he'd get. He's thought about it more than anybody has and for a minute you'll be two people who are shopping.
+- **If you'd like to do more than that:** ask where he's sleeping tonight. If he'd like some help then you could call 211 and stay on the line with him while they've got him on hold. If they haven't got anything then ask him what he's done on other nights like this one.
+- **If you've only got a hat:** give him the hat if you can spare it.
+- **If you own a place that's warm and empty for twelve hours:** find somebody who's run a winter shelter and ask about the insurance and the fire exits and who stays awake. Try one night.
+- **If you're the one at the glass:** I'd have picked the one with the thing for your feet as well. If you're in danger from the cold then go into a hospital's emergency room and say so because they've got to look at you.
 
-There's a place with a hundred lamps in it and they're all of them on. She's got a kid at home doing his spelling by a flashlight.
-
-There's a restaurant. It's after closing. There's a man putting chairs up on the tables and there are about eleven loaves of bread in a bag by the back door.
-
-There's a shop with nothing but clocks. I don't know what to say about that one.
-
-It's as if somebody'd gone around and asked what it is that people need and then he went and got every single one of them and put it behind a piece of glass a quarter of an inch thick. It's all *there.* It's right there. You could breathe on it.
-
-I don't think there's ever been a people before who did that. If you were starving in a village then there just wasn't any. You'd look in the pot and the pot was empty and everybody's eyes were big. It's something else to be cold outside of a window that's full of coats. That's a different kind of cold. That's got an opinion.
-
-*So you'd just let everybody TAKE everything? You'd have no stores in a week! The man who owns it has got to feed his family too!*
-
-He does and I'd like him to. He's got a bad heart and a second mortgage. I wouldn't take one pillow off of him.
-
-I'm not after *him.* I'd be after how it got to be so that he's got to be scared of a tired man. If people had a bed to begin with then nobody'd be at his window with his forehead on it. He'd sell mattresses to folks who wanted a nicer one. He could sleep at night.
-
-And it's not as though anybody'd need to break anything. That's a thing that people always jump to. There are forty beds and it's from nine at night until nine in the morning that there's nobody in there. He's paying to heat it. I'll bet that he's thought about it. I'll bet you that there's been a night when he was locking up and he saw that circle of fog.
-
-## Twelve hours a day:
-
-A person could do something with twelve hours.
-
-If you've got a place that's warm and it's empty then you could call up somebody who knows how. There are folks at churches who've done it for years with nothing but a gym floor and some rules on a piece of poster board. They'd bring the sheets. They'd bring two people to sit up. You could try one night. You could do it when it's under twenty and see if the sky falls.
-
-If you're only walking down Third then you could go and stand at the window next to him. You don't need to say anything about it. *Which one would you get?* you could say. He'll have thought about it more than anybody. He'll tell you. He'll say *that one. You'd have to try it first though. My back.* And you'd be two people who're shopping.
-
-Then you could ask him where he's sleeping and see if there's anything that you could do about it and you might have to call 211 and stay on the line with him while they put you on hold. You might only have a hat. I'd give him the hat.
-
-If you're him then I'm sorry about the window. I'd have picked the one with the feet too. If it's really cold and there's nothing open then a hospital's got to let you come in if you're in trouble and there's no glass on that.
-
-## 11:20:
-
-*They've got a sale on* said somebody.
-
-He jumped. He started to take ahold of his cart. *I'm just looking* he said. *I'm going.*
-
-*No you're all right.* It was a short man with keys. He was about seventy. He'd come back for his glasses. He'd got a coat on over a pajama top. He was standing there on the sidewalk and he had his breath coming out and he was looking at that little round place on the glass. He was looking at it as if he'd seen it before.
-
-*I see that every morning* said the man. *I thought that it was kids.*
-
-Neither one of them said anything. There was a bus. It was all lit up and it had nobody on it.
-
-*Which one is it?* said the man with the keys.
-
-*What?*
-
-*Which one do you look at?*
-
-He didn't want to say. He'd got his chin down in his collar. He pointed. *The one with the blue. It's got that thing for your feet.*
-
-*That's the Serenity* he said. He'd said it the way that he'd said it for thirty-eight years. *It's individually wrapped coils. It's got* — He quit. He took his glasses off and he remembered that he hadn't got any on. He'd rubbed at his eyes.
-
-*You know I've sold about nine thousand beds* said the old man. *I've never once seen anybody asleep.*
-
-He was looking at the keys. There were a lot of them. He had to find the one.
-
-*It's got a ten-year warranty* he said. *I ought to be able to tell people how it holds up.*
+I've imagined the owner going back that same night since he'd left his glasses in the office and he's about seventy and he's got a coat on over his pajama top. The man grabs his cart and says that he was only looking and that he's going. "I see that every morning" says the owner and he means the circle on the glass. "I thought that it was kids." Neither of them says anything for a while. Then he asks which one it is and the man doesn't want to tell him and finally he points. "That's the Serenity" the owner says in the voice that he's used for thirty-eight years and he gets as far as the coils and he stops. He's sold about nine thousand beds and it's just struck him that he's never once seen anybody asleep. He looks down at the keys and there are a lot of them and he's got to find the right one. "It's got a ten-year warranty" he says. "I ought to be able to tell people how it holds up."
 
 ## Where the facts are from:
 

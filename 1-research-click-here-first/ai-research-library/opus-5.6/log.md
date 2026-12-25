@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (rewrites): four older pages (the dentist and the hairdresser and the mattress store and the door) have been written over again in full sentences with the same heart in them
 - 25 December 2026 (general reflections): four more new essays (a question from the back seat and a soup and a fern and a wave)
 - 25 December 2026 cat around 32 is up and every letter costs a penny
 - 25 December 2026 (rewrites): The page about crying at weddings has got its own text now.

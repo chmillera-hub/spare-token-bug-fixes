@@ -1,76 +1,47 @@
 # The minutes that you can hold a door
 
-**Emotional energy:** A shoulder against cold glass. Somebody's hurrying across a parking lot with her arms full. *Don't run. Don't run. I've got it.*
+**Emotional energy:** You've got your shoulder against cold glass and somebody's hurrying across the parking lot with her arms full and you're calling out to her that she doesn't need to run.
 
-## It doesn't stay open:
+At the top of a store door there's a metal arm with a spring and some oil in it. As soon as you let go then the door begins to shut and it isn't being mean because that's how it was hung. I got to thinking about it on account of how people talk. They'll say that a door *is* open as though being open was something that a door could do by itself. "My door's always open" says the sign in the office. I've gone over every door that I've read about and I don't believe that there's one like that anywhere. If you see a door that's standing open then there's something in it. Once in a while it's a brick and the rest of the time it's a person's foot.
 
-There's an arm on the top of a store door and it's got a spring in there and some oil. As soon as you let go then it starts to shut. It isn't being mean. It's a door. That's how it was hung.
+## There was an arm:
 
-I got to thinking about that because people talk about an open door as though it was a kind of a *thing.* *My door's always open!* It's on the wall in some offices. And I thought *no it isn't.* There isn't one that is. Go and look. If there's a door that's open right now then there's something in it. It might be a brick. It's usually somebody's foot.
+It follows that whenever you ever got in someplace there was an arm holding it and you may never have seen whose.
 
-So whenever you ever got in anywhere there was an arm. You might not have seen whose. There's a woman who read your thing twice when she only had to do it the once. There's a fellow who said *let him try.* Somebody'd gone ahead and she was standing there on the other side with her back flat to it and her shoes were slipping and she was sort of whistling so that you wouldn't feel rushed.
+One woman read your application twice when she'd only had to read it once. A foreman said "let him try." Somebody had gone in ahead of you and she was standing on the other side with her back flat to it and her shoes were slipping and she was whistling a little so that you wouldn't feel rushed. You walked through and you said to yourself "look at that. It was open." I'd guess that nearly every person who believes that he got where he is without any help has done just that and he isn't lying. The better somebody holds a door the less you'll notice her.
 
-And you went in and you said *look at that. It was open.*
+That's a kindness in her and it's also why there's trouble later on. If nobody sees the arm then nobody thinks to ask whether it's tired.
 
-## How long's it been:
+## The fourth minute:
 
-There's a thing that happens with your arm. For the first minute it's nothing. You feel swell about it. There goes a man with a stroller. There goes a lady. *Thank you! Thanks!* About the second minute they've quit saying it. They're going by you like you came with the building. There's a fellow who gives you his umbrella. By the fourth minute you can't feel your fingers and you can see that there's a whole bus letting out.
+Something happens to an arm and it goes by the clock.
 
-I know some people who've been standing there for forty years.
+For the first minute it's nothing and you feel wonderful about yourself. A man with a stroller goes by and then a woman with a cane and they all say thank you. By about the second minute they've quit saying it since you've begun to look as though you were part of the building. Somebody hands you his wet umbrella. Around the fourth minute you can't feel your fingers and there's a whole bus letting out at the corner and you can see all of their faces turned toward the light.
 
-They were only going in for some milk. They got to it first and somebody was behind them and so they held it. And there was somebody behind *him.* There's never been a gap. They look back over their shoulder and there's the store and it's all lit up in there and there's music and they can see everybody that they ever let in. They've got plates. *Isn't this nice!* they're all saying. Somebody's put up a plaque about how open it is.
+I know of people who've been standing there for forty years. A woman like that had only been going in for some milk. She got to the door first and there was somebody behind her and so she held it and there was somebody behind *him* and there's never been a gap. When she looks over her shoulder she can see that it's all lit up in there and that there's music. Everyone whom she's ever let in is standing around with a plate. They're telling each other how nice it is and somebody's put up a plaque about what an open place it's always been. She's out on the step in a thin coat with the door against her hip and she can't let go because there's a child in the snow behind the next one.
 
-And she's out on the step in her thin coat holding it with her hip.
+You'll have met her. She's the one who takes the calls in the family or the one who runs the pantry at the church. I wouldn't tell her to let go. I'd say to somebody who's got a plate that he could put it down.
 
-I wouldn't tell her to let go. I know what's in back of her. It's a kid in the snow.
+## Who tightened the spring:
 
-I'd say to somebody in there with a plate *put that down and go get the door.*
+*A person might say that it's lovely to be nice but nobody can stand there all day for every single human being. At some point people have got to open their own doors.*
 
-*It's nice to be nice but you can't stand there all day for every single person! At some point people have got to open their own doors!*
+Most of them can. It's a door and what I'd ask is why this one takes so much strength because somebody picked that. There's a screw at the top and if it's turned one way then the door will shut so slowly and lightly that a child of five could manage it with one finger. If it's turned the other way then a grown man has got to lean. Somebody went up there on a ladder with a screwdriver and he said that it was to keep the heat in. When I hear that people ought to be able to get a room or a doctor or a job without anybody's holding the door for them then I'd like to go and look at who's been up on the ladder. A form with nineteen pages is a spring. So's a deposit of three months' rent. If those were loosened then you wouldn't need anybody to stand out in the cold being a saint about it.
 
-They can mostly open it. It's a door. There's a button on some of them with a picture of a wheelchair and you'd hit it with your elbow.
-
-I'd ask how come it's got such a strong *spring.* Somebody picked that out. You can turn a screw up there and it'll shut slow and it'll shut so light that a five-year-old could do it with one finger. And somebody else had it turned all the way the other way. He said it was to keep the heat in. When I hear that people ought to be able to do it themselves then I'd like to go and see who's been up there with a screwdriver.
+And until then I'd still want an arm there. She's holding it for exactly the ones who can't lean.
 
 ## Taking turns:
 
-This is what I think you'd do and it's so easy that it's silly.
+What I'd suggest is so simple that it's nearly silly and it's that you go through and then you stop.
 
-You go through. And then you *stop.* You put your hand up on it right above hers. *I've got it. Go on in.* You'll have to say it two times because she won't believe you. She might not be able to get her fingers to open. You could sort of help them.
+You put your own hand up on the door just above hers and tell her "I've got it and you can go in." It'll have to be said twice because she won't believe you. Her fingers might need some help to open. Then you hold it for about ten people. You don't need to do forty years. When you see somebody who looks as if he's got two good arms then you say "would you grab this?" and he nearly always will. He'd have done it before except that nobody'd asked him and he thought that you worked there. If everybody did ten then there wouldn't be a sore arm in the world and that door would never shut again. You'd only hear people saying "I've got it" to one another down the whole length of the line.
 
-Then you're it. You hold it for about ten people. You don't do forty years. You do ten. And when you see somebody who looks as if he's got two good arms then you say *hey would you grab this?* He'll grab it! Nearly anybody will if you look right at him and ask. It's only that nobody asked. He figured that you worked there.
+- **If you're the one who's been out on the step:** the next time that somebody's going through tell him "I need for you to take this." You don't have to mention the forty years. If he keeps on walking then ask the next one.
+- **When somebody takes it from you:** go *in.* Don't go in and start washing the cups. Get a plate.
+- **If you're in the parking lot with your arms full:** don't run. People go into a kind of trot and they'll slip on the ice. She wouldn't be standing there if she hadn't meant it.
+- **If you've got a screwdriver:** you know which way to turn it.
 
-If everybody did ten then there isn't a soul who'd ever have a sore arm and the door'd be open till the end of the world. It'd just be a lot of people going *I've got it. I've got it. I've got it.*
-
-If you're the one that's been out there on the step then I'd like for you to try something. The next time that there's somebody who's going through say it out loud. *I need for you to take this.* You don't have to say please. You don't have to tell him about the forty years. If he keeps on walking then ask the next one. Somebody's going to turn around.
-
-And go *in.* I mean it. Don't go in and start washing the cups. Go in and get a plate.
-
-If you're out in the lot with your arms full then don't you run. I've seen people do that. They'll go into a kind of a trot and their face is all *sorry sorry sorry.* You'll slip on the ice. She's got it. She wouldn't be standing there if she hadn't meant it. You could just walk.
-
-## A quarter past four:
-
-It was the side door on a hospital. She'd been a greeter there for twenty-two years and it was her last day. They'd had a cake at lunch.
-
-She was seventy-nine. She'd stood right there on that rubber mat. They'd got a new one put in with an electric eye but it stuck so she'd always done it by hand. There'd been about nine hundred a day. She'd worked it out once on the back of a menu. It came to about five million.
-
-It was a quarter past four and there was nobody. There was a wind. She had her purse on her arm and her good coat on. She was going to go out of it and there'd be the bus.
-
-She put her hand out and it swung open before she'd gotten to it.
-
-There was a boy on the other side. He was maybe sixteen and he'd got a hood up. He had ahold of the bar. He was looking someplace else like they do.
-
-*Go ahead* said the boy.
-
-She didn't. She was just standing there on the mat. She was looking at his arm.
-
-*Ma'am? Are you going out?*
-
-*I don't know how* said the woman. She'd started to laugh. *Isn't that funny? I don't know which foot.*
-
-He looked at her then. It was cold. It was going right up his sleeve and you could see that he'd have liked to let it go. There was a bus pulling in at the corner.
-
-*There's no rush* said the boy. *I've got it.*
+I made up a woman who'd been the greeter at the side door of a hospital for twenty-two years. She'd worked it out once on the back of a menu and it was about five million people. On her last day there was cake at lunch and at a quarter past four she had her good coat on and her purse over her arm and she put out her hand and the door swung open before she'd gotten to it. A boy of about sixteen was on the other side with his hood up and he'd got hold of the bar and was looking someplace else as they do. "Go ahead" he said. She stood there on the rubber mat and looked at his arm. She'd begun to laugh. "I don't know how" she told him. "Isn't that funny? I don't know which foot." It was a cold day and the wind was going right up his sleeve and her bus was pulling in at the corner. "There's no rush" said the boy. "I've got it."
 
 ## Where the facts are from:
 
