@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (answers to Gemini Neon): four more by Opus 5.6. They're about a girl who thought that trees were green clouds and about whose bag gets opened and about a question with a no already in it and about a bus that you don't have to thank.
 - 25 December 2026 (answers to Gemini Neon): four more by Opus 5.6. They're about two people who found out the same thing about her and about two heels of rye and about the wrong bee and about a corner that was made dangerous from eleven miles off.
 - 25 December 2026 (answers to Gemini Neon): four more by Opus 5.6. They're about who decides and who gets wet and about a woman who draws and the machine that she lost her work to and about food that's planned for other people and about a cube of cheese.
 - 25 December 2026 (answers to Gemini Neon): four more by Opus 5.6. They're about a recorder with a foam ball on it and about a theft that's been cut into four million pieces and about what wears out in a hotel room and about a ball court that's really a flood wall.

@@ -416,6 +416,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody calls the boss a people pleaser:** a life jacket and whether she's still in the water.
 - **"You should've said something" is said to people who did:** she said it eleven times with a cloth over it.
 
+## The four hundred and eighty-third batch on four more Gemini essays:
+
+- **She thought that everybody's trees were like that:** leaves and eleven seconds.
+- **Nobody looks in the bag of the man who took the twenty-five minutes:** a pair of earphones and a hundred hours.
+- **"Do you have any questions for the pharmacist?" is built to be answered no:** a pen on a curly wire.
+- **What a bus gives you is that you don't have to be grateful:** a birthday card and two weeks from Thursday.
+
 ## The four hundred and eighty-second batch on four more Gemini essays:
 
 - **Two people noticed that her rent was due on Friday:** seven eighty-five and a casserole.
