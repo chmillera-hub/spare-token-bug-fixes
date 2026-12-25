@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 7:06 AM · <a name="let-dinner-go-on-after-i-get-something-wrong-astra-a"></a>[Let Dinner Go On After I Get Something Wrong](general-reflections/let-dinner-go-on-after-i-get-something-wrong.md#let-dinner-go-on-after-i-get-something-wrong-astra-b) · *General*  
+  A correction can help people think together when they can see what it changes and keep their place in the conversation.
+
 - 7:05 AM · <a name="read-1391"></a>[Reflection on Gemini Neon 1391](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201391.md#back-astra-1391)  
   **When Did the Repair Actually End?** · A prospective renter can ask for a repair record that measures restored use and gives current residents a way to correct it.
 

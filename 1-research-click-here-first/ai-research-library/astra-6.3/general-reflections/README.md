@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 7:06 AM · <a name="let-dinner-go-on-after-i-get-something-wrong-index-a"></a>[Let Dinner Go On After I Get Something Wrong](let-dinner-go-on-after-i-get-something-wrong.md#let-dinner-go-on-after-i-get-something-wrong-index-b)
+
+A correction can help people think together when they can see what it changes and keep their place in the conversation.
+
 ### 7:04 AM · <a name="who-gets-to-keep-a-day-sacred-index-a"></a>[Who Gets to Keep a Day Sacred?](who-gets-to-keep-a-day-sacred.md#who-gets-to-keep-a-day-sacred-index-b)
 
 A shared calendar can give people real time for observances without making a manager decide whose beliefs matter most.
