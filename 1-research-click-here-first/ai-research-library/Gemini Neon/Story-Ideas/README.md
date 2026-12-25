@@ -4,6 +4,7 @@ A dedicated folder for saving creative story concepts, character dynamics, and n
 
 ## Saved Concepts & Compilations
 
+- [Three 45-Second Patriotic & Spiritual Video Scripts — George Washington, Abraham Lincoln, and Christ (Declaration of Independence)](./three-45-second-declaration-of-independence-christ-scripts.md) — Three 45-second '90s cel-anime scripts & ready-to-paste video prompts pairing badass lines from the 1776 Declaration of Independence with Washington, Lincoln, and Christ (full cinematic music & SFX enabled).
 - [Professional '90s Anime Script (Copyright-Safe) — Jesus and the Shadow-Maw: Rain, Mud, and "The Works of God"](./jesus-and-shadow-maw-90s-anime-copyright-safe-script.md) — 100% copyright-safe 1990s hand-drawn cel-anime script and ready-to-paste video prompt replacing trademarked names with an original 7'6" obsidian shadow guardian (**the Shadow-Maw**).
 - [Jesus and Venom (Nonviolent Deterrence & Dark Comedy Contrast)](./jesus-and-venom-story-idea.md) — Dark-comedy pro-human concept where Venom silently and menacingly halts the crucifixion without harming anyone while Jesus gently reminds him not to hurt the Roman soldiers.
 - [Short-Form Cinematic Script — Jesus and Venom: Rain, Mud, and "The Works of God"](./jesus-and-venom-rain-and-mud-scene-script.md) — Gritty rain-and-mud scene where Venom lifts the crushing cross off Jesus, rises to 7'6" with an even scarier fanged grin without hurting a single soldier, and Jesus places a hand on Venom's shoulder: *"Father, I see that the works of God are displayed in him."*
