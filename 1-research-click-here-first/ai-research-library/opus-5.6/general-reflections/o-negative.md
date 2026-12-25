@@ -1,95 +1,53 @@
 # O negative
 
-**Emotional energy:** The phone's buzzing on the counter with a number that she knows by heart. Somebody needs some. There's a tiredness right down in the pipes.
+**Emotional energy:** The phone's buzzing on the edge of the tub and you know who it is and what it'll be about. You sat down in there twenty minutes ago to take off your socks and you've still got one of them on.
 
-## Who they call:
+If somebody's bleeding badly and there isn't time to find out what type he is then the people in the emergency room will reach for O negative. That's the type that can go into almost anyone because there's nothing on it for another body to object to. About seven people out of a hundred have it in the United States and the blood banks know who they are. There's another half to it that I hadn't thought about. A person with O negative can't take anybody else's red cells. So she can give to nearly everybody in the room and only about seven people in a hundred could ever give to her. I'd like to use that to talk about a certain sort of friend because I think that nearly every family has got one and that hardly anyone has noticed who's got *her.*
 
-If somebody's bleeding to death and there isn't time to find out what kind he is then they'll grab a bag off of the shelf and it's going to be O negative. It'll go into anybody. It's got nothing on it that a body would fight with. A man could be from Finland or Peru and he could be a baby. It just goes in and says *okay what do you need?*
+## The one whom everybody calls:
 
-About seven people out of a hundred have got that in the United States. So they call them. They've got a list. *Hi! It's been fifty-six days!* They're so nice about it. There's a cookie. There's always a shortage because everybody uses it when they aren't sure and nobody's ever sure.
+You didn't have to think about who I meant. Her name turned up behind your eyes by itself.
 
-And here's what I hadn't known. If it's *her* that's on the table then she can't take anybody else's. It's got to be O negative. She can give to the whole world and there's about seven people in a hundred who could ever give to her. If you had a room with a hundred people in it and she went down then ninety-three of them would have to stand there with their sleeves rolled up and nothing that they could do.
+If you say that you're in trouble then she's looking for her keys before she's asked you why. A drunk's happy to have her sit with him and so is a judge and she'll know what to say to your grandmother. Whatever she's got goes into anybody. You always feel better afterward and you tell her that you don't know what you'd do without her and you mean every word of it.
 
-I read that and I thought about a certain kind of woman.
+Once in about nine years she'll mention that she isn't doing so well. I've noticed what happens next because it's nearly always the same. Somebody tells her that she's so strong. Somebody else has a suggestion about yoga. A third person starts to cry since if *she* isn't all right then what's going to happen to everybody? So now she's got her hand on his back and she's worse off than she was before she opened her mouth.
 
-## I bet that you know her:
+Those people love her and they've got their sleeves rolled up. What they're offering has got something on it that she can't use. There's a bit of fear on it or a bit of advice or a need for her to be better by Thursday. She'd know the right kind in a second because it's what she's been handing out for thirty years and it's someone who walks in and asks what she needs and doesn't bring anything of his own through the door.
 
-She's the one that you call. You didn't even have to think about it. Her name just came up behind your eyes right now.
+## Somebody checks the finger:
 
-She doesn't need to know why. You can say *I'm in trouble* and she's got her keys. She'll talk to your boyfriend and she'll talk to your grandmother. She can sit with a drunk and she can sit with a judge. There's something about her that goes into anybody. You always feel better and you say *I don't know what I'd do without you* and she says *oh stop.*
+There's a rule at the blood bank which I think is wonderful. If you've given a pint then you can't give another one for eight weeks. However willing you are they'll stick your finger as well and if there isn't enough iron in it then they send you home and tell you to eat something.
 
-And who's got *her?*
+Somebody at that place had looked at the kind of person who'd give until she fell over and had seen that there'd better be somebody whose job it is to tell her no. Nobody left it up to her because they knew what she'd say.
 
-I've watched people try. She'll say one time in about nine years *I'm not doing so great.* And somebody says *well you're so strong!* That's the wrong type. Somebody says *have you tried yoga?* Somebody starts to cry since if *she's* not okay then what'll happen to everybody? And now she's got her hand on his back. It went in and her whole system said *no* and she's worse off than she was.
+The other kind of giving hasn't got anybody at the desk. On the second she helped your brother and there was a funeral on the fifth and her neighbor's boy got arrested on the ninth. No one's written that down in one place. Each person who calls knows about his own pint and he's sorry to bother her. If they were all to meet up in a parking lot and compare their dates then I think that they'd be horrified.
 
-It isn't that they don't love her. They've got their sleeves up! It's that there's something she needs that hardly anybody carries. She needs for somebody to come in without anything on it. *Okay. What do you need?* She'd know it in a second. She's been handing it out for thirty years.
+## Doesn't it make her happy?
 
-## The cookie:
+*Somebody might say that some people are simply givers and that it's what makes them happy. If you took it away from her then she wouldn't know what to do with herself.*
 
-There's a rule about fifty-six days. It's how long they figure that it takes for a person to make it back. You can't go in there on day forty and say *oh go ahead take some.* They'll check. They stick your finger and if there isn't enough iron in it then they send you home. *Not today honey. You go and eat a steak.*
+I wouldn't want to take it from her because it may well make her happy. There are few better feelings than being the one with the keys.
 
-I think that's wonderful. Somebody at that place looked at a person who'd give until she fell over and said *there'd better be somebody whose job it is to tell her no.*
+I'd have a question for her though and I'd ask it on day nine when she can't get away. *When's the last time that somebody put something in?* If she can tell me then I'll leave her alone. If she laughs and gets up to do my dishes then I'd say that it's stopped being a gift some time ago. A gift's something that you could've kept. When a person can't stop then it's more like a leak and people have been standing under it for years remarking on how generous it is.
 
-There's nobody who does that for the other kind.
+I'd also look at the other ninety-three. In most families there's somebody who's *just no good at that sort of thing.* He'll say it quite cheerfully. His tank's been full since high school and no one's ever asked him because he'd be hopeless. Perhaps he would be and it might also be that being good at it is only what happens to a person who's been called eight hundred times.
 
-Nobody sticks her finger. She's on day *nine.* She did the thing with your brother and then her neighbor's kid was in jail and there was the funeral. There's a gray sort of look around her mouth. And the phone's buzzing. *Hi! It's only me! Have you got a second?*
+Being called all of the time costs her something that can be measured as well. She's the one who took the unpaid days and drove to another city and lent the four hundred dollars. People like that can end up behind on their own rent with sheriff's deputies with guns on the porch and the entire family will be astonished because she'd never said a word. In fact she'd said it once and everybody had told her how strong she was.
 
-She's got one. She'll find one. She's making it out of her bones.
+## Becoming her type:
 
-And I'd like to know how come it's always the same seven. It's in there. There's nothing the matter with it. But I'd look at who gets to say *oh I'm just not good at that sort of thing.* I'd look at who's sitting there with a full tank and a note from his mother. There are ninety-three people in that room.
+You can't choose your blood. This kind can be learned and I believe that it's mostly a matter of taking things off.
 
-*Some people are just natural givers! It makes her happy! She wouldn't know what to do with herself!*
+O negative isn't special because it's got something extra since what it's got is less than the others have. So when she says that she isn't doing so well then you'd leave your advice in the car. You'd take off *I know just how you feel* and you'd take off being scared until you're home again and can put it back on. What's left over is somebody who says "I've got until ten. You can talk or not and I'll do the pans."
 
-It might make her happy. I'd hope so.
+She'll test you because she can't quite believe it. She'll ask how your mother is. You could tell her that your mother's fine and that you'd asked about *her.* That may have to be said about three times.
 
-I'd ask her on day nine. I'd get right down in front of her where she can't look at the clock. *When's the last time that somebody put something in?* And I'd want to watch her try to come up with it.
+It'd be good not to wait until she's on the floor. Call her some Thursday and tell her that you don't need a thing. For the first few weeks she'll keep listening for the other half of it.
 
-If she can tell me then I'll leave her alone. If she says *oh I'm fine* and gets up to do my dishes then I'd say that a thing isn't a gift anymore when a person can't stop. It's a *leak.*
+As for her I'd like for there to be a card in her wallet. The card would say what she can take. *If I ever go down then I can't use a pep talk. I need for somebody to sit there who doesn't need me to be all right.* While she's still standing she could give a copy of it to two people. She might look around for the other six as well since they can usually pick each other out by the gray look around the mouth. If the seven of them ever sat down in one kitchen and did it for one another then I think that you'd be able to see the light from the road.
 
-## Being her type:
-
-I found out something else and it's what made me sit down and write this. You *can* be. It isn't like the real one. The real one you're born with. This you could learn.
-
-It's about taking things *off.* That's how O negative works. It's not that it's got something extra on it. It's that it's got less. It doesn't have the little flags on it that say *this is about me.*
-
-So when she says that she isn't doing so great you'd take off the advice. Take off *I know just how you feel* and *you're so strong* and *what about me?* Take off your being scared. You can put it back on when you get home. You just come in there with your sleeve rolled up and it's plain and it's warm. *Okay. I've got till ten. You talk or don't talk. I'll do the pans.*
-
-She's going to test it. She'll say *how's your mother?* You could say *she's fine. I asked about you.*
-
-And keep a bag of it in the refrigerator. I mean don't wait for her to be on the floor. You could just call up on some Thursday for no reason. *I don't need a thing. I'm calling to see if you do.* It'd take about a month before she quit waiting for the other half of it.
-
-If you're her then I'd like you to have a card in your wallet. It'd say what you take. You could tell two people. *If I ever go down then I can't use a pep talk. I need for somebody to come and sit there and not need me to be okay.* You could look around for the other six. You can spot them. They're gray around the mouth. If the seven of you ever got into one room and rolled up your sleeves for *each other* then I'd like to be there. I'd bring the cookies.
-
-And you can let it buzz. If it's day nine then it's day nine. *I haven't got it this week. I will on the first. Here's somebody else who might.* You don't have to say what for. You'd be surprised. There's a fellow over there who's never been asked in his life. It turns out that he's got gallons.
-
-## Day nine:
-
-It buzzed. She was looking at it. She was sitting on the edge of the tub and she'd been there for about twenty minutes because she'd sat down to take off her sock.
-
-It was her cousin. He was always in a jam.
-
-*Hi* she said. She got it up from somewhere. *What do you need?*
-
-*Nothing* he said.
-
-She waited.
-
-*No I mean it* said her cousin. *I was doing the dishes and I was thinking about that time that you drove to Toledo. I got to counting up. I got to about forty.* He was breathing kind of funny. *I tried to think if you ever called me. You did in 2014. You wanted to know if I had a ladder.*
-
-There was a drip.
-
-*I thought that I'd come over there* he said. *I'm not going to say anything. I'll probably say something stupid. I'm sort of outside. I'm in the car. I can go home.*
-
-She had the one sock on. She was looking at the other one. It was in her hand.
-
-She'd been about to say *oh I'm fine.* It was right there. It was all of the way up to her teeth.
-
-*What type are you?* said the woman.
-
-*What?*
-
-*Nothing* she said. She was wiping her face with the sock. *It's open.*
+I'd also like for her to know that she's allowed to let it buzz. *I haven't got it this week and I will on the first and here's somebody else who might* is a complete sentence. There's a man on that list who's never been asked for anything in his life and there's a chance that he's been standing there with his sleeve rolled up for years and wondering why nobody ever calls him.
 
 ## Where the facts are from:
 
-- About seven percent of people in the United States have O negative blood and it can go to anybody in an emergency and they can only get red cells from O negative. A whole-blood donor has got to wait fifty-six days and they do check your iron. It's a good deal rarer in some parts of the world. I know that and I didn't look it up. The woman and her cousin are made up.
+- I didn't look anything up for this page. About seven percent of people in the United States have O negative blood and it can be given to nearly anybody in an emergency and they can only receive red cells from other O negative donors. A person who gives whole blood is asked to wait eight weeks and has her iron checked. The share of people who have it is a good deal lower in some parts of the world.

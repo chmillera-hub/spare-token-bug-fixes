@@ -1,103 +1,57 @@
 # They took out the dance
 
-**Emotional energy:** Fiddle and floor wax. A big warm hand gets ahold of yours and swings you and lets you go and there's another one there. You can't think. You're dizzy and you're laughing and your shoe's untied.
+**Emotional energy:** You've got floor wax in your nose and somebody's big warm hand has just swung you around and let go and there's another hand there already. Your shoe's untied and you're laughing too much to do anything about it.
 
-## Every Saturday:
+In a great many towns there used to be a dance on Saturday nights and nearly everybody went. It was in a barn or a union hall or a church basement and there was a fiddle and a person who called out what to do next. People remember it now as something corny with checkered shirts. I think that it was one of the best pieces of social machinery that ordinary people ever came up with. It did a job that nothing has replaced and I'd like to look at what the job was and at who's been glad to see it go.
 
-It was in a barn or it was at the Grange. It was in a church basement if they'd let you. There'd be a fellow with a fiddle and there'd be one who called it. *Swing your partner. Now the next one.* It was the entire town. It was the banker and it was the fellow who shoveled out his stable. It was your grandmother. It was some boy who was fourteen and all wrists.
+## Being passed around:
 
-And the way that it went was that you didn't get to *stay* with anybody. You'd go around. You'd get him for about eight counts and then you'd get passed on. You'd have her and then you'd have him and then you'd have old Mr. Tuttle who smelled like a goat. By about ten o'clock you'd been held by everyone that there was.
+The important thing about that kind of dance is that you didn't get to keep anybody. You'd have a partner for about eight counts and then the caller would send you along to the next one. You had the banker and then the boy of fourteen who was all wrists and then old Mr. So-and-so who smelled of his goats. By ten o'clock you'd had hold of everybody in the room.
 
-I don't think that people know what that was. They think it was *corny.*
+Suppose that there were sixty people and that you went around five times. You'd have had your hand taken three hundred times in one evening by somebody who didn't want anything out of you. Then you'd do it again the next Saturday and you'd have been doing it since you were able to stand up.
 
-I counted it up. There were about sixty folks. You'd go around maybe five times. You'd have had your hand held three hundred times by people who weren't trying to get anything out of you. It's every *week.* It's from when you could stand up until they carried you out.
+Think about who that was for. A widow got held without anybody having to feel sorry for her because it was simply her turn. So did the plainest man in the county. Nobody had to be brave enough to ask and nobody had to be good-looking enough to be asked. When a person hasn't been touched in a year it wouldn't take much to fix that since it used to be done with four strings and some wax.
 
-You could be the ugliest man in the county and you'd get held on Saturday. You could be a widow. Nobody had to feel sorry for you. It was just your turn.
+## The man who moved your fence:
 
-## You can't hate him in three-four time:
+There's another side to it that has to do with enemies. Say that a neighbor moved your fence and that you haven't spoken since the spring. You've got a few things ready to say to him if you ever get him alone. Then the caller sings out for everybody to turn to the left and there he is and he's sweating and he's got his hand out.
 
-There's a thing about that too. There was a fellow and he'd moved your fence. You hadn't spoken to him since the spring. You'd told your wife that if you ever got him alone. And there's the fiddle and it goes *allemande left* and there he is. He's sweating. He's got his hand out.
+If you refuse it then you'll wreck the thing for six other people. So you take it and you go around and you've got to look at his face because otherwise you'll get dizzy and fall. He gives you a little push on the way out so that you'll make the turn. You'll go home and still think that he's a snake. He'll be a snake whose hand you've had though and it's a good deal more difficult to burn down the barn of somebody like that.
 
-What're you going to do? You'll wreck the whole thing. There are seven other people.
+People have done experiments on what happens when strangers move in time with one another. It can be as little as tapping their fingers together for a few minutes. Afterward they tend to trust each other more and share more and in some of the studies they could put up with more pain. It seems to be a very old part of a person and it hasn't been told about the fence.
 
-So you take it. You go around. You've got to look him in the eye or you'll fall over. It's in the *steps.* He's got a mole. He gives you a little push on the way out so that you'll make the turn.
+## Who's been afraid of it:
 
-You'll go home and you'll go on thinking that he's a snake. But he's a snake whose hand you've had.
+I don't know of any people anywhere who didn't dance. They did it when somebody was born and when somebody died and they went around a fire until nobody was sure whose feet were whose.
 
-They've looked at what goes on. If people move at the same time then something happens to them. They'll put some strangers in a room and have them tap their fingers together. It's only *tapping.* Then they'll have them do something that hurts. They can stand more of it. They like each other better. They'll share. It's some very old part. It's what a flock of birds has got. It doesn't know about the fence.
+So it's worth noticing who's tried to stop it. Men who held other people in slavery passed laws against drums because they'd worked out that a drum could carry a message and that people who'd danced together on Sunday were more difficult to manage on Monday. In 1890 a number of Native people on the plains who'd been cheated of their land and left hungry were holding hands and dancing in a circle. They believed that it might bring back everybody whom they'd lost. The government sent the army. At Wounded Knee soldiers with cannons killed something like two or three hundred of them and many were women and children.
 
-Every people that there ever was had one. I tried to find a place that hadn't and I couldn't. They'd do it when it rained and when it didn't. They'd do it when somebody died. They'd go around a fire until they weren't sure whose feet were whose.
+Nobody sends cannons after a thing that doesn't matter. Somebody had understood that a circle of people who are breathing at the same time isn't a row of separate frightened families any longer and that you can't do as you like with it.
 
-## Where'd it go:
+## Where it went:
 
-There were some who were against it from the start. You could see how come. There's a boss and he wants for them to be up at five. There's a preacher and he thinks that it's got something to do with *hips.* When they brought people over here in chains then one of the first things that they took off of them was the drum. They passed a *law.* It was because they'd figured out what it was. It was a phone.
+Most of it didn't get shot. It got moved to where you've got to pay to look at it. Somebody who's wonderful at it was put on a stage and everyone else sat down and after that the stage was put in a box and everyone sat down at home.
 
-There was a dance that some people did out on the plains. It was after they'd been starved and lied to and shut up in a corner. They held hands in a circle. They thought that if they went around for long enough then everybody they'd lost would be there again. They weren't hurting a soul. The army sent for five hundred men. They'd got four guns on wheels.
+There are still dance floors. At a good many of them it's twenty dollars to get in and it's so loud that you can't hear your own name and each person's going up and down by himself with his eyes shut. Or there's a boy in a kitchen who's doing a routine in front of a phone. He's done it eleven times to get it right and four million people will see it and nobody touched him.
 
-They were that scared of a *circle.*
+What was lost there is the part where you didn't have to be any good. When it turned into something to watch then the ones who weren't worth watching went and stood by the wall and most people have been standing by it since they were about nine.
 
-And the rest of it didn't get shot. It just got moved. You put a man up on a stage who's good at it and everybody else sits down. Then you put him in a box and everybody sits down at home. You've got a dance floor now and it's got strobe lights and it's so loud that you can't hear your own name. Nobody's got ahold of anybody. They're all of them going up and down by themselves with their eyes shut like a lot of corn popping. It's eighteen dollars and you've got to be twenty-two and good-looking.
+## Some people hate dancing:
 
-There's an app and there's a kid in a kitchen. He's doing it all alone in front of a phone. He's *wonderful.* He does it eleven times until he's got it right. Four million people saw it. Nobody touched him.
+*Somebody might say that he can't stand dancing and that he's got two left feet and that a world where he'd be made to do it every Saturday sounds like a punishment.*
 
-*I hate dancing! I've got two left feet! Nobody's going to make me do that!*
+Nobody ought to be made to and there was always somebody who took the coats. He's part of it too since he hears everybody's name on the way in. A lot of those halls have got a good answer now for people who'd rather not be touched. You cross your arms on your chest and they'll dance around you and you're still in the ring.
 
-Nobody'd ever make you. You could take the coats. There was always somebody who took the coats. You could tap your foot.
-
-I'd bet though that somebody laughed at you. You were about nine. You'd been doing it all by yourself in the living room with your shirt off and it was the best that you'd ever felt and you turned around and they were all there in the door.
-
-You never had two left feet. There's no such thing. You had one bad audience.
+I'd bet though that somebody laughed at him once. He was small and he was doing it all by himself in the living room and it was the best that he'd ever felt and he turned around and they were in the door. I've never heard of a baby with two left feet. What he had was one bad audience.
 
 ## Putting it back:
 
-It isn't gone. It went out in the country. There's one going on tonight in some town hall. It's called a contra dance or it's a square or a cèilidh or a *baile.* There'll be a woman at a card table and it's eight dollars or it's whatever you've got. *I don't know how* you'll tell her. *Nobody does* she says. You don't have to bring anybody. That's the thing about it. You'll get passed around.
+There's one going on tonight somewhere within a drive of most people. It may be called a contra dance or a square dance or a cèilidh or a baile. There'll be somebody at a card table with a cash box and a lot of them let you in for whatever you've got. If you say that you don't know how then she'll tell you that nobody does. You don't need to bring anyone because you'll be handed around.
 
-You could do it in a driveway. You could do it at a wedding. There's always about forty people sitting there wishing that they were up. You could be the one who goes and gets the aunt. You hold out your hand to her. You don't have to be any good. She only wants to have been *asked.*
+You could do it with ten minutes and a room. Teachers have pushed the desks back. Somebody who works in a nursing home could put on whatever was playing when they were all nineteen and watch what happens to the feet under those blankets. At a wedding there are always about forty people sitting there wishing that they were up and you could go and hold out your hand to the aunt in the corner. She may say no and she'll have been asked.
 
-If you'd rather not be touched then you could say so and there's a good way to do that. A lot of those places have got it now. You cross your arms on your chest and they'll dance *around* you. You'd be in the ring all the same.
-
-If you've got the schoolroom then push back the desks for ten minutes. If you've got a nursing home then put on what was playing in 1955. You watch what's going on under those blankets.
-
-And if you're all by yourself in a kitchen and there's a song. You know which one. Then I'd shut the blind and I'd go right ahead. I'd be sorry that there's nobody to swing you out. But it's in there. It's been in there since the fire. You just don't let anybody tell you that it's corny.
-
-## The Grange:
-
-It was a Saturday in February. There were nineteen of them and it was cold enough in there to hang meat. The fiddler had gloves on with the fingers cut off.
-
-There was a man over by the wall. He'd stopped in to ask for directions. He'd got a truck out there with somebody's furniture in it. He'd been driving for three days. He was about fifty-five and he was gray and he'd got his cap in his hands.
-
-*It's short one!* said the caller. *You!*
-
-*Oh I don't* —
-
-*You've got two feet! Get in there!*
-
-There was a very old woman and she'd got him by the sleeve. She was about as big as a broom. *Just go where you're pushed* she told him.
-
-It started up. He was all wrong. He went to the left and everybody else went to the right. He stepped on a girl. *That's it!* she said. *That's good!* Somebody'd got him by the elbow and turned him around like a chair. There was a man with a beard and there was a boy. There was a big woman in overalls and she swung him so that his feet left the floor.
-
-*I'm sorry* he kept on saying. *I'm sorry. I'm sorry.*
-
-He'd quit saying it by about the third time around.
-
-He'd got his mouth open. It was a hand and then it was a hand and then it was a hand. They were rough and they were wet. There was one that was missing a finger. They'd each got ahold of him like they'd known him for his whole life. They'd look right in his face. *Hey!* they'd say and then they were gone and there was the next one.
-
-He hadn't been held on to since. He couldn't think. He was going too fast. There was a barn going by with all of its lights on and somebody was *yelling* and it was the sort of a yell that you'd do on a sled.
-
-It was him.
-
-It quit. It just stopped on a dime with a stamp. He'd ended up in front of that very old woman. He'd got both of her hands. He was breathing like a horse. There was sweat in his eyes or something was.
-
-*What do I do now?* said the man.
-
-*You bow* she told him.
-
-He did. He did it all the way down.
-
-*Well there you go* said the old lady. *Where'd you say that you were headed?*
-
-He was looking around at them. They were all of them red in the face and steaming like cattle. He'd got no idea.
+If I could choose what a town got back first then I might put it ahead of some much more serious things. You'd still need the food bank and the clinic. I just think that you'd have a much easier time getting them built because everybody who turned up at the meeting would already have had hold of everybody else.
 
 ## Where the facts are from:
 
-- The finger tapping and the pain have been tested by some people at Oxford and other places and it goes for rowing and dancing too. Drums were banned in South Carolina in 1740 after some people who were enslaved rose up. The circle was the Ghost Dance and it was at Wounded Knee in December of 1890 and there were four Hotchkiss guns and hundreds of Lakota people were killed and a good many were women and children. I know those things and I didn't look them up. The three hundred's my own arithmetic and the man with the truck's made up.
+- I didn't look anything up for this page. Laws against drums were passed in some of the colonies in the 1700s after uprisings by enslaved people. The killing at Wounded Knee was in December of 1890 and the count of the dead differs from one source to another. The studies on moving in time are real and they're mostly small ones. The dancers in the examples are made up.

@@ -1,87 +1,51 @@
 # What a stranger is
 
-**Emotional energy:** An elevator with two people in it and they're both looking at the floor numbers. If either one of them knew what the other one was thinking then they'd be in each other's wedding.
+**Emotional energy:** There are two of you in the elevator and you're both studying the numbers. You've ridden up with him every morning for three years and you know his shoes and his cough and you've never heard his voice.
 
-## The first thing that anybody ever told her:
+Nearly every child in this country gets taught the same sentence at about four and it's *don't talk to strangers.* There's often a coloring book to go with it and the stranger's a gray shape in a long coat with a bag of candy. The people who teach it are trying to keep a small person alive and I'd never laugh at that. What I've noticed is that nobody ever goes back afterward to say that it's over. So a great many adults are walking around with a rule in them that was made for somebody three feet tall. I think that the rule has gotten two things wrong. A stranger isn't a kind of person and most of the danger was never where the coloring book was pointing.
 
-*Don't talk to strangers.* She was about four. There was a coloring book. The stranger had on a long coat and a hat and he'd got a bag of candy and no face. He was just a gray place with a hat on it.
+## There's no such kind of person:
 
-It was so that she'd be safe. I'd have told her something too. There's somebody small and she'll go off with anybody who's got a puppy. I'm not going to make fun of that.
+Suppose that you could get all of the strangers in the world into one room and look for whatever they've got in common. You wouldn't find a single thing. There'd be nurses and thieves and somebody's grandfather who does card tricks. The only thing that makes any of them a stranger is where *you* happen to be standing. He isn't one to his dog.
 
-But I'd like to look at what she ended up with. She's forty. Nobody ever came along and told her *okay you can stop now.* She's on the bus. There are thirty-one people on it and every one of them's got a gray place with a hat. If somebody says *is this seat taken?* then something in her goes and hides under the coats. She's been in that town for six years. She said to her sister on the phone *I just don't know anybody here.*
+It works like the word *closed* on a book. The word tells you that you haven't opened it and it tells you nothing about what's inside. Yet people use *stranger* as though it were a description. They'll say that a stranger was hanging around by the school when what they mean is that a man was there and that they hadn't asked him his name. He might've been the new janitor.
 
-And it's true. She doesn't. How could she? Everybody that she'd have to talk to is a stranger.
+If you go back over everybody whom you love then you'll find that every one of them used to be one. Your best friend was a girl in a line with a tray. Somebody whom you nearly married had stepped on your foot. Even your own mother was a person whom you'd never seen in your life until the first minute that you saw her. All of the love that anybody's got was once on the wrong side of that word.
 
-## Everybody that she loves used to be one:
+And you're one too. People forget about that. There's a woman across the aisle from you with her hand closed a little too tightly on her bag and as far as she's concerned you're the one in the long coat. You may be the kindest person on that bus. She's got no way of finding out since both of you were given the same coloring book.
 
-I thought I'd go back over it. There's her best friend. She was a girl in line with a tray. There's the man that she nearly married and he was somebody who'd stepped on her foot. There's the old lady who taught her to make bread. Her own *mother* was somebody that she'd never seen before in her life until about ten after four on a Thursday.
+## Where the danger was:
 
-So a stranger isn't a kind of a person. That's what I figured out. There's no such kind. If you got them all in a room then you couldn't find one thing that they'd got in common. The only thing that makes him a stranger is where *you're* standing. He's not one to his dog.
+Some people do hurt children and I'd be lying if I left that out. When you look at who it is then it's hardly ever a man behind a bush. Most of the time it's somebody whom she already knew and whom her family trusted. He'd been to the house. She'd been told to give him a hug.
 
-It's like saying that a book's *closed.* It isn't what sort of a book it is.
+So the picture that she was given is of the one that it almost never is and nobody gave her any picture of the one that it usually is. That's a bad mistake to make about something so serious. It can leave a child believing that what's happening to her must be all right because he isn't a stranger. It also takes away the people whom she might've run to because she's been taught that everybody outside of the house is a gray shape.
 
-And you're one. I don't think that people think about that. You're the one in the long coat. There's a woman across from you right now who's got her bag held kind of tight and she's got a gray place where your face goes. You're about the nicest person that you know! You've got a sandwich that you'd split! She'll never find out. She got told.
+A much better thing to teach is what danger *does* since it does the same few things no matter who's doing them. It asks you to keep a secret from the people who look after you. It keeps on after you've said no. It makes your stomach feel funny and then tells you that your stomach's being silly. A child who knows those three can use them on anybody at all. She can use them on an uncle. And she needs to hear one more sentence from somebody big which is that she can tell them and that they'll believe her.
 
-## The ones with the candy:
+## Who does well out of it:
 
-I've got to say something about that because it matters and I'd be lying if I left it out.
+A street where everybody's a bit afraid of everybody else is worth a lot of money to certain people. There are cameras for the front door that'll send you a picture of whoever's on your step so that you can be frightened of him from the office. There are gates and there are guards. A person who's running for something will show you the gray shape with a face on it and promise to do something about it.
 
-There are some people who'll hurt you. It's true. But if you look at who it is that hurts kids then it's hardly ever a man in a bush. It's mostly somebody who was at the barbecue. It's got a face on it. She knew his name. Everybody'd told her to give him a hug.
+Then there's what doesn't happen on a street like that. Nobody finds out that all eleven of them have had the same letter from the same landlord. Each of them opens it alone in a kitchen and each of them believes that she's the only one who can't pay. By the time that armed officers are carrying out the first family's beds the others are watching from behind a curtain and what goes through their minds is *I never really knew them.* It's not necessary for anybody to forbid people to help one another if they've already been taught not to say hello.
 
-So they gave her a picture of the one that it nearly never is and they didn't give her any picture of the one that it nearly always is. She'd have been a lot safer if they'd told her something else. *Here's how you can tell. If somebody wants you to keep a secret from us. If your stomach goes funny. If you say no and he keeps on. It doesn't matter if it's a stranger or if it's Uncle Ray. You come and tell me and I'll believe you.*
+## Isn't it only sensible to be careful?
 
-That would've been a flashlight. What they gave her was a blindfold for half of the world.
+*A person might answer that you really can't trust people these days. A woman on her own at night has got every reason to keep her eyes down and it isn't up to anybody to tell her that she ought to be friendlier.*
 
-And it wasn't free. A kid who's scared of everybody that she doesn't know hasn't got anyone to run to. If something's the matter at home then the only people who could help her are all in hats.
+I'd never tell her that. If her stomach says no then that's the end of it and she doesn't owe anybody a conversation or a smile or a reason. Being careful is a fine thing and it's much better done with your eyes open than with your eyes on the floor.
 
-*You can't trust people these days. You've got to look out for yourself.*
+There's a great deal of room in between saying hello and handing over your keys. You can ask a man whether that's a dachshund without trusting him with anything. You find out a little bit about him from how he answers and if you don't like it then you've lost four seconds. That's how trust has always been made. It gets built out of very small loans and somebody who won't lend anyone the first four seconds never finds out who'd have paid her back.
 
-I'd look out. I'd keep my eyes wide open. You don't have to trust somebody to say *is that a dachshund?* You don't have to give him your key. There's a whole lot of room in between *hello* and *here's where I live* and you could go across it about as slowly as you want to with your hand on the wall. If your stomach says *no* at any point then you're done. You don't owe anybody a conversation. Nobody's got a right to your time because he was friendly.
+I'd only want for it to be her own judgment that's deciding. A great many people have never found out what theirs would say about the man in the elevator since the coloring book got there first.
 
-I'd only like for it to be your stomach that's saying it and not a coloring book.
+## Going up:
 
-And I'd like to know who it's good for that nobody trusts anybody. There's a doorbell now with a camera in it. It'll send you a picture of whoever's on your step so that you can be scared of him from the office. They sell about ten million of those. There's a fellow who's running for something and he's got a picture too and it's a gray place with a hat on. If everybody on a street's afraid of everybody else then they'll each go and buy a lock and they'll vote for the man with the lock. They'll never find out that they've all got the same landlord.
+If there's a child in your life then you could let her hear you do it. Say good morning to the woman with the cart and afterward ask the child what she noticed. *I liked her. What did you think? What did your stomach say?* By the time that she's ten she'll be better at reading people than most adults are because she'll have had several hundred goes at it with somebody she trusts standing next to her.
 
-## A thing to try on a bus:
+You could try it on one person this week who's been a pair of shoes to you for long enough. It needn't be clever. Something that's true and doesn't ask for anything is best such as telling him that it's a good hat. He may look up as if you'd thrown something at him because he had the coloring book too. Give him a moment. Watching a gray shape fill in with a face is one of the more remarkable things that you can see on a Tuesday and it only takes about as long as it takes to get from the third floor to the sixth.
 
-Pick one. You don't have to say anything. Look at him the way that you'd look if you knew that he was going to be your best friend in about four years and he doesn't know it yet. Look at his shoes. *Oh* you'd be thinking. *He tied those this morning. He had to sit down to do it.*
-
-Watch what happens to the gray place. It fills in. It fills in so fast. It's as if it'd been waiting for you to give it a second.
-
-If you feel like it then you could say one thing. It ought to be something that's true and that's got no hook in it. *That's a good hat.* If he looks up like you'd hit him then that's all right. He got the coloring book too.
-
-And if you've got a four-year-old then you could tell her the flashlight one. You could say hello to people when she's with you and let her see how you do it. Let her see you decide. *I liked him. Did you like him? What did your stomach say?* She'll be so good at it by the time that she's nine.
-
-## The elevator:
-
-It was only the two of them. It was the same two as every morning. It'd been about three years.
-
-She was looking at the 4. He was looking at the 4.
-
-He'd got a coffee stain on his tie and he was thinking *I wonder if she's noticed.* She had. She was thinking *he looks as if he's been crying. I wonder if somebody's sick.* Somebody was. He was thinking that her perfume's the same as his sister's. She was thinking that if this thing ever got stuck then she'd hope it'd be with him. He's got a kind face. He'd just thought the very same thing about her.
-
-5.
-
-There were about six inches of air. There was a coloring book in there and it'd been in there the whole time.
-
-6.
-
-It was his floor. The doors came open. He'd stepped out. He'd gone about two steps.
-
-She put out her hand. She didn't know she was going to. She had it on the rubber. It was bumping against her.
-
-*Excuse me* she said. Her heart was going like anything. She was forty years old. *I'm not supposed to talk to strangers.*
-
-He'd turned around. He was looking at her with his whole face. It was all filled in. He'd got a little scar by the one eye.
-
-*No* he said. *Me neither.*
-
-Neither one of them could think of what to say. The door was going *ding. Ding. Ding.*
-
-*I'm Paul* he said.
-
-*Well there* she said. *That fixes that.*
+Those two in the elevator have each been thinking for about a year that the other one looks kind. One of them was crying in there in March and the other one saw it and studied the numbers and has felt bad about it ever since. If this were the morning then I know what I'd like for somebody to say. "I'm not supposed to talk to strangers" she could tell him with her hand on the door. "I'm Ruth. So that takes care of that."
 
 ## Where the facts are from:
 
-- They're made up. That kids get hurt far more often by somebody that they know than by a stranger is something I know and I didn't look it up. The ten million doorbells is a guess at the size of it.
+- I didn't look anything up for this page. That children who are harmed are far more often harmed by somebody they know than by a stranger is well established. The people in the elevator are made up.
