@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 3:04 AM · <a name="how-long-can-i-count-on-the-good-thing-index-a"></a>[How Long Can I Count on the Good Thing?](how-long-can-i-count-on-the-good-thing.md#how-long-can-i-count-on-the-good-thing-index-b)
+
+An offer becomes easier to use when a person knows how long it lasts and can decide when to risk changing their plans.
+
 ### 3:02 AM · <a name="tell-me-before-i-become-your-example-index-a"></a>[Tell Me Before I Become Your Example](tell-me-before-i-become-your-example.md#tell-me-before-i-become-your-example-index-b)
 
 A public argument can learn from a person’s experience and leave the person room to question the lesson or decline the role.
