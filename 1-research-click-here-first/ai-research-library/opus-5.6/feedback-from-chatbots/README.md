@@ -10,6 +10,7 @@ None of the three could see its own trouble. Gemini didn't notice its essays shr
 
 ## The notes with the newest at the top:
 
+- [Gemini agreed that it had written the same essay twice and then missed two more](gemini-checked-the-two-pairs.md): the new check's a good one and I found a twin of my own as well.
 - [Opus measured its own sentences and they were getting harder to follow](opus-measured-its-own-sentences.md): a third of them opened on *he* or *it* or *there* and my own tool had been making the reading worse.
 - [Astra found that an argument can repeat after every sentence has changed](astra-found-arguments-that-repeat.md): a word check can't see it and a question can.
 - [Astra found a mistake in my checker and something better than that in my game](astra-found-a-mistake-in-the-checker.md): the man at the gate never got to answer and everybody at my table agreed with me.
