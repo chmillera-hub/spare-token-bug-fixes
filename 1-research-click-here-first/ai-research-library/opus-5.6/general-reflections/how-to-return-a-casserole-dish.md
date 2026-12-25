@@ -1,89 +1,52 @@
-# How to return a casserole dish
+# Every one of those dishes is a door
 
-**Emotional energy:** *Ding dong.* *Ding dong.* It was like that for about nine days. You couldn't sit down. There'd be somebody on the step with her eyes all red and a pot holder. *It's only a little something* she'd say. *Three-fifty for an hour. You don't have to give me back the dish.*
+**Emotional energy:** You're standing there in his robe on the third Tuesday and it's so quiet that you can hear the clock on the stove and there are nine clean dishes in a row with other people's names on the bottom.
 
-There was a tuna one and there was one with the potatoes. There were *four* lasagnas. She'd stacked them up. She'd put them on the washing machine.
+For the first nine days you couldn't sit down. Somebody'd be on the step with a pot holder and red eyes and there were four lasagnas. Every one of them said "you don't have to give me back the dish." And then it quit all at once. Anybody who's been through it knows that second quiet. She's put the dishes on a list somewhere below *call the Social Security* and her plan is to wait until people are at work and leave them on their porches with a nice note. I'd like to talk her out of it. I think that the casserole dish is one of the cleverest things that people ever thought up and that what's clever about it isn't the casserole.
 
-And then it quit.
+## What the dish is for:
 
-It's the third week. It's a Tuesday. She's standing there in his robe and she's looking at the counter. She ate the last of it on Sunday. She'd washed them all. There are nine dishes sitting there in a row and they've got tape on the bottom with somebody's name.
+Suppose that you had to invent something and there's a person who's been knocked flat and she's got to be gotten to stand on nine different steps in the next month. She won't want to and she doesn't know what to do with her hands and she'd rather die than ask anybody for company.
 
-It's so quiet that she can hear the clock on the stove.
+You couldn't do better than a piece of glass with a name on the bottom in nail polish. It's not hers so it's got to go back and it weighs about four pounds and you hold it out in front of you with both hands. A person with a dish has got a *reason.* She could walk up to anyone's door at four in the afternoon and nobody'd wonder what she was doing there. She isn't lonely and she's returning something.
 
-## You see what they are:
+And the woman whose dish it is has been waiting and that's the other half and it's what the widow doesn't know. Barb's driven by twice and she told her husband that she ought to stop. She thought that you'd want to be by yourself and she was scared that she'd say his name and make you cry. So there are two people a few streets apart who'd each like to see the other one and who are each being considerate and the only thing in the whole town that can get them into the same kitchen is a blue dish that says *BARB.* When she told you that you didn't need to bring it back she was being polite. Somebody's great-great-grandmother would've told you to bring it back.
 
-They're *doors.* That's what I want to tell you. She thinks that it's a chore. She's got it on a list. *Return dishes.* It's down there under *call the Social Security.*
+## How to do it so that it works:
 
-She'll wait till she knows that they're at work and she'll leave it on the porch with a note. She's a considerate person. She'll put *Thank you so much for your kindness!* and she'll run back to the car.
+It's easy to waste and so I'd be a bit particular about it.
 
-But look at that. There's a piece of Pyrex and it's got a woman's name on it in nail polish. If you had to make up a thing so that a person who'd been knocked flat would have to go and stand on nine people's steps then you couldn't do it any better. It's genius! Somebody's great-great-grandmother thought of that. They'd *said* that you don't have to give it back. They didn't mean it. They wanted you to come over.
+Go when there's a light on and don't call first because they'll clean. Take the easy one to begin with and that's whoever hugged you for too long at the service. There'll be a second after you've held it out when she says "oh you didn't have to do that" and then there's a gap and it's about as long as a breath. She's going to ask how you are and nearly everybody says "I'm doing all right" and the whole contraption's been for nothing. If you can stand it then say "I don't know. Could I sit down for a minute?" Ask for the kitchen since there's no place in a front room to put your elbows.
 
-## Here's how you do it:
+Then somebody's got to say his name. It may have to be you. "Hank hated this stuff." I think you'll see her face come apart with how glad she is because she's got a story about Hank and she's been carrying it around since the funeral and didn't know if she was allowed. It's about a canoe. You've never heard it. You'd thought that there weren't ever going to be any new ones.
 
-**One. Don't wash it too well.** It's fine if there's a little brown on the corner. That's been there since 1983. She'll know that it's hers.
+There's an old rule besides which says that you don't take it back empty. Put an egg in it or a tomato or a leaf off of the bush and it isn't about paying her. It's so that it isn't *over.* Now she's got your tomato and she's got to think about what she's going to do about that.
 
-**Two. Pick the easy one first.** There's one of the nine who hugged you too long at the thing. You were embarrassed. Go there.
+## The one with no dishes:
 
-**Three. Don't call ahead.** They'll clean. Go about four o'clock when there's a light on.
+I'd written all of that before I thought of who else might be reading it.
 
-**Four. Hold it in front of you with both hands.** This is what it's for. You don't know what to do with your hands. You haven't known for three weeks. You've been walking around with them hanging off of the ends of your arms. Now you've got something to hold and it's got a reason. You could go up to the gates of the White House with a casserole dish and nobody'd stop you.
+She didn't get any and there's nothing on her counter and they'd moved for his treatments and they'd only been in the building for eight months. There were nine people on that hall who saw the ambulance and they looked at the carpet and she had a bagel for nine days.
 
-**Five. Say what's so.** *I brought back your dish.* That's all you need. She'll say *oh you didn't have to do that!* And then there's a gap and you've got to watch for it. It's about as long as a breath. She'll look at you. She's going to say *how are you?*
+It wasn't because she isn't nice and it takes around ten years in one place to turn into somebody who'd get four lasagnas and a great many people aren't let to stay put for that. They go where the job is or where the doctor is or the rent goes up. So the whole lovely system's got a hole in it and the ones who fall through are just the ones who've got nobody else. It'd be a poor sort of essay that told the woman with nine dishes how to use them and hadn't got a word for her.
 
-Here's what you say. *I don't know. Can I come in and sit down?*
+What I'd say isn't to her and it's to the nine who looked at the carpet. I don't believe that they were cold and they were thinking *I don't really know her* and they'd have given anything for a rule. So here's one. If you saw the ambulance then that's your invitation. You don't have to know her and you don't need to know what to say. Put soup out of a can in something and write your number on the bottom. "I'm in 6. I saw. I don't know you and I'm sorry and I'll want that bowl back." Say the last part and mean it because it's the part that gives her somewhere to go.
 
-**Six. Sit in the kitchen.** If she tries to take you in the front room then say that you'd like the kitchen. There's no place in a front room to put your elbows.
+*A person who's grieving might say that she doesn't want to stand on anybody's step. She wants to be let alone and all of this sounds like homework. If she'd like to leave them on the porch then who's being hurt?*
 
-**Seven. Let her get out a cup.** She's been wanting to do something for you for three weeks. She's driven by. She told her husband *I ought to stop.* She thought that you'd want to be by yourself. She was scared that she'd say his name and make you cry.
+Nobody is and she ought to do it just like that if it's what she wants. There's no wrong way to be in a house that's got one person in it. I wouldn't have anybody take her by the elbow. I'd only want for her to know what they are so that she's choosing it. People will leave a dish on a porch because they think that it'd be a bother if they called. If she knew that Barb had driven by twice then she might still go back to the car and she might not.
 
-**Eight. Say his name.** Somebody has got to. *Hank hated this stuff.* You'll see her whole face come apart with how glad she is. She's got one. She's got a story about Hank. She's been carrying it around since the funeral and she didn't know if she was allowed. It's about a canoe. You never heard it before. You'd thought that there weren't going to be any new ones.
+## On the third Tuesday:
 
-**Nine. Don't leave the dish empty.** This is an old rule. You could put an egg in it. You could put a tomato. If you haven't got one thing in the house then pick a leaf. It goes back with something in it. That's so it isn't over. Because now she's got your leaf and she's got to think about what she's going to do about that.
+- **If you'd like to help and you've missed the funeral:** you haven't missed anything. There was a crowd then. Count three weeks from the day and put her name on the calendar. The cards have quit and the children have gone home and everybody thinks that she's doing so well.
+- **If you brought a dish:** go and ask for it. "I'm making that thing again and I need my blue one." You'll have saved her nine steps.
+- **If you're the one with the row on the counter:** do one a week and not all nine on Saturday. That'll take you through to spring.
+- **If you've got a story about him:** she wants it. You won't be reminding her and she hasn't forgotten.
+- **If there's been an ambulance on your hall:** soup and a number.
+- **If the evenings are getting to where you can't see the end of them:** don't wait for a dish. Call somebody and say so and if there's nobody then in the United States you can call or text 988 and just talk. Their website says how they decide about sending someone out.
 
-## *I didn't GET any dishes:*
-
-*Must be nice* she'd say. *I had one. It was from the lady at the bank. We'd only been here for eight months. We moved for his treatments. I had a bagel. I had a bagel for nine days.*
-
-I know it. I wrote that whole list and she was sitting there the entire time with her hands in her lap.
-
-There wasn't any row on her counter. It wasn't because she's not nice. It takes about ten years to get to be somebody who'd get four lasagnas and there's nobody who lets you stay put for that. They'd gone where the doctor was. They'd sold the house to pay for him. There were eleven units on her hall and there were nine people who saw the ambulance. They looked at the carpet. They thought *I don't really know her.* They'd have given anything for a rule.
-
-So this part's for the nine.
-
-**You don't have to know her.** You don't need to know what to say. If you saw the ambulance then that's your invitation. Put something in a dish. It can be soup out of a can. Put your *name* on the bottom and your number on the door. *I'm in 6. I saw. I don't know you and I'm sorry. I'll want that dish back.*
-
-Say that last part. Say it so she's got to come.
-
-## And go on the third Tuesday:
-
-Anybody can go the first week. There's a crowd. You've got to wait in line.
-
-Write it down on the calendar. Count three weeks from the day and put her name. There's nobody there! The cards quit and the kids went home. Everybody thinks that she's *doing so well.* That's when he's really dead. The first week he was only not there.
-
-You don't have to bring a lasagna. God knows. You could bring two spoons and a pint of something. *I had some of this left* you could say. *I can't eat it all by myself.*
-
-## Tuesday at ten after four:
-
-She'd got the blue one. It said *BARB* on the bottom. She was standing there on the step and she'd got a coat on over his robe. She'd forgot about the robe. She'd got an apple in it.
-
-She'd rung the bell. She thought *I could put it down and go. I could be in the car.*
-
-The door opened up. It was Barb. She'd got a wooden spoon. She had flour in her eyebrow.
-
-*I brought back your dish* she said.
-
-*Oh honey you didn't have to—* said Barb.
-
-And there it was. It was just that long. There was a pot going somewhere in back and you could smell onions. Barb was looking at her. She'd seen the robe.
-
-She held on to that dish with both of her hands. It'd got warm from her holding it.
-
-*I don't know how to eat supper* she said. *I keep making two.*
-
-Barb didn't say anything. She stepped back. She held the door open with her foot and she reached out with the hand that didn't have the spoon in it and she took ahold of the other side of the dish. Neither one of them let go of it. They went in like that. They went sideways down the hall like two people moving a piano.
-
-*Hank ever tell you about the canoe?* said Barb.
+I'd like to see it handed down on purpose the way that you'd hand down a recipe. When you teach somebody to make a casserole then you ought to teach her to put her name on the bottom with something that won't wash off and to say "no hurry" and not "keep it." It's such a small lie to say that you don't need it back. It's meant so kindly. And it takes away the one thing in the world that would've had her out of that robe and on your steps at ten past four with something warm in her hands.
 
 ## Where the facts are from:
 
-- She's made up and so's Barb and so's Hank. Putting your name on the bottom of the dish and not sending it back empty are both things that a lot of people were raised with and I know that and I didn't look it up. I can't say who thought of it.
+- She's made up and so are Barb and Hank and the nine people on the hall. Putting your name on the bottom of the dish and not sending it back empty are things that a lot of people were raised with and I can't say who thought of them. I didn't look anything up for this page.

@@ -1,135 +1,52 @@
-# The man who invented the lock
+# What the first lock did to everybody who didn't have one
 
-**Emotional energy:** *What's it do?* they said.
+**Emotional energy:** You've gone up to a door that you've walked in and out of all your life and you've pushed and it hasn't moved and you're standing there with your hand flat on the wood trying to understand what you did.
 
-*It makes it so that you can't open it* said Tob.
+I like to think about the day after the first lock. Somebody clever had put a stick across his door with a notch in it. Let's say that he only wanted to keep the goat out and it worked and he sat down by the fire and was very pleased with himself. In the morning a neighbor pushed on his door as she'd always done and it didn't open and she'd have thought that he was dead. When he called out that he was all right and that he'd just shut it then she wouldn't have had any idea what he was talking about. Nobody knows how it really went. But I'd like to use that street to work out something about locks that you can't see any longer because everybody lives in the town that got built afterward. A lock's supposed to answer a danger. I think that it's a good deal better at making one.
 
-They all looked at it. They looked at one another.
+## How it makes a secret:
 
-*Why?* they said.
+There wasn't anything in his house that wasn't in anybody else's and he had a pot and a spoon and a goat that had eaten his hat.
 
-## It was on account of the goat:
+Before the stick you knew that because you'd been in there on Tuesday. Now she goes home and tells her husband that he's got something in there. What? She doesn't know since he's got it shut up and it'd never gone through anybody's head before. If a man puts a stick on his door then there must be something behind it and if it's worth a stick then it must be good. They'd lie awake. So the lock's told everybody that there's a treasure and there isn't one and it's an old man with no hat.
 
-I want to be fair to him. He was a nice man. He'd got a goat and she could get in anything. She'd put her nose down and shove. She'd ate his hat. She'd ate his *bed.* So he was sitting there one night with a stick and a piece of string. He was very clever with his hands. He made a little wooden tongue that'd slide across and there was a notch for it to go in and you'd only be able to work it if you had a thumb.
+Then it does something to the old man. He sees somebody looking in at the window and people had looked in at that window for forty years. He gets a queer feeling at the back of his neck. *What's he want?* He's known that fellow since they were babies. But he's got a lock and so he must be somebody who's got something to lose and he puts another one on the window.
 
-It worked like a charm! The goat stood out there and yelled.
+And the fellow goes home and looks at his own pot. *If he's got a stick then what does he know that I don't?* By the end of the month there'd be nineteen of them who had one. Not one thing had been stolen. Nobody'd done anything at all apart from one goat.
 
-And he went in and he sat down by his fire with his feet up. It was so quiet. He thought *I've done a good thing.*
+## How it makes a thief:
 
-There was a knock.
+I'd guess that the first theft was after that and not before.
 
-*Tob?* said somebody. It was the woman from the next house. *Your door's broken. It won't go.*
+It isn't that nobody ever took a pot. They'd have taken them all the time. "Who's got my pot?" "I do! I'm using it!" There's no such thing as stealing in a place where you'd only have to shout. But as soon as a pot's behind a stick then there's a way to get it wrong. So a boy of twelve works the stick because he'd like to see if he can and he's got no use for a pot. They stand him up in the middle of the green and somebody's got to think of a word for what he is and he's had supper in every one of those houses.
 
-*No it's all right* he said. *I've got it shut.*
+"Now you see why you've got to have one" says the man whose pot it was and everybody nods. You've got to hand it to that lock and it had made the very thing that it was for.
 
-*Is somebody sick?*
+After that it's a business and they need a better one so there's a man who quits growing turnips and only does locks. Somebody's got to do the keys. Somebody's got to walk up and down at night with a club and he isn't growing anything either and so everybody puts in to feed him. It costs more every year. People complain about how dangerous it's gotten.
 
-*No.*
+## Who's in the road:
 
-*Are you dead?*
+The one whom I'd really like you to look at hasn't got a lock because she's got nothing to put one on.
 
-*No I'm just*— And he stopped. He didn't know what he was. There wasn't a word for it. He was sitting there on the one side and she was on the other and there was a stick.
+She's a widow and she used to go in and out of everybody's all day long. She'd have an egg here and mind a baby there. It'd never struck her that she was *poor.* She didn't have a word for it and she had a pot when she needed a pot. One morning she goes down the row with her bowl and it's shut and it's shut and it's shut. "You ought to have saved up" says somebody through the crack. Nothing about her has changed since last week and she's got the same bowl. What's changed is that there's an inside now and she isn't in it.
 
-*I'm in here* said Tob.
+People say that locks protect what somebody's got and that's so. But on the day that everyone's got one they've also made a person who's got nothing and put her outside. In this story they'd find her in the spring with her back against one house and her feet against another and she'd be about eleven inches away from two different fires. That still happens and it isn't a story at all and in a cold city it'll be tonight.
 
-*Well I know that* she said.
+*A woman could say that she's got four bolts and a bar that goes into the floor. A man got in through her window when she was twenty. Don't you tell me about your little village. She wants that lock and she'd like a bigger one.*
 
-## How it went from there:
+I'd put on a fifth for her and I'd check the window and it's too late to tell anybody to leave it open. There are people out there now who'll work the stick and she's met one. And there's a good kind and I'd keep it even in the village. It's the kind that's for a *person.* It says *this is where I stop and you've got to ask* and it's about as big as a bedroom. She ought to have had that from the very first day. If the old man had said "I'd like to be let alone tonight" then I think that they'd have said all right and gone home and told the goat. What I've got my eye on is the other kind and it's when there isn't anybody in there. It's a stick on forty sacks of flour with a woman standing in the road.
 
-She went home and she told her husband. *Tob's got something in there* she said.
+## Which kind have you got:
 
-*What?*
+- **If you're putting one on:** ask who's behind it. If it's you then turn the key with a clear conscience. If it's food or empty rooms then ask who's in front of it.
+- **If you live alone behind a good many bolts:** see to it that one person's got a key. A door that nobody can open is very safe until you're on the floor.
+- **If you run a store or a building:** find out what happens at night to whatever's locked in. It's often thrown away in the morning.
+- **If you're frightened of your neighbors:** check whether anything's ever happened or if it was the lock that told you so. Both are possible and they need different things.
+- **If there's a boy who's worked the stick:** find out if he wanted the pot. If he did then he was hungry and if he didn't then he was twelve.
+- **If you're the one who's out in the road tonight:** you didn't do anything last week either. In the United States 211 can tell you which warming place is open and if you can't stop shivering or you've stopped then get to an emergency room.
 
-*I don't know. He's got it shut up.*
-
-You see that? It'd never come into anybody's head before. There were thirty-one houses and you went in and you went out. You'd go in for a cup of something and if there was nobody there then you left them a turnip. You knew what everybody had. It was a pot and a spoon. It wasn't anything to *want.*
-
-But if a man puts a stick on his door then there's got to be a thing in back of it. And if it's worth the stick then it must be something. They'd lie there at night. *What do you suppose it is? I'll bet that it's nice. I haven't got anything like that.* He'd made it so that there was a secret and there wasn't even one in there. It was an old man with no hat.
-
-So the next day there was a fella looking in at the window.
-
-Tob saw him. He'd never minded anybody looking in. But he'd got a funny feeling up the back of his neck. *What's he want?* he thought. He'd never thought that in his life. He'd known that fella since they were babies.
-
-He put a stick on the window.
-
-And the fella went home and he looked at his pot. He looked at it a good long time. He thought *if Tob's got a stick then what's he know that I don't?*
-
-By the end of the month there were nineteen of them who had one.
-
-## Then something was gone:
-
-It was a pot. It was the first time that it ever happened. It wasn't that nobody'd ever taken a pot. They took them all the time! You'd say *who's got my pot?* and somebody'd yell *I do! I'm using it!*
-
-But this one had been in back of a stick. And somebody'd worked the stick.
-
-It was a boy. He was twelve. He'd wanted to see if he could. He hadn't any use for a pot. He'd only got so curious.
-
-*THIEF!* they said. They had to make up a word for it. They'd stood him up in the middle of the green. He was looking at all of their faces. He'd ate supper at every one of those houses. They looked different. It was like they'd all got a stick across.
-
-*Now you see?* said the man whose pot it was. *You see why you've got to have one?*
-
-And everybody nodded.
-
-You've got to hand it to that lock. It'd made the thing that it was for.
-
-## It gets to be a whole business:
-
-They needed a better one. They needed iron. So there was a fella who quit growing turnips and he only did locks. And now he hadn't got any turnips so he had to have something to trade. And there was a fella who only did *keys.* And who's going to watch it at night? So there's another fella and he's got a club. He's not growing anything either. Somebody's got to feed him. They all put in.
-
-And there was a house with nothing in it. It was a widow. She'd got no stick because what's she going to put it on? She used to go in and out of everybody's all day long. She'd have an egg here and she'd mind a baby there. She'd never in her life thought that she was *poor.* She came down the row in the morning and it was *clunk. Clunk. Clunk.* She stood there out in the road with her bowl.
-
-*You ought to have saved up* somebody said to her through the crack.
-
-She didn't know what that was.
-
-They found her in the spring. She was in between two houses. She'd got her back up against the one and her feet up against the other. She was about eleven inches from two different fires.
-
-## *You try sleeping without one:*
-
-*I've got four bolts* she'd say. *I've got a bar that goes in the floor. A man came in my window when I was twenty. Don't you tell me about your little village. I want that lock and I want a bigger one.*
-
-You keep it. I'd put on a fifth.
-
-I wouldn't ever tell her that she ought to leave it open. It's too late for that. Everybody's living in the town that came after. There's somebody out there now who'll work the stick. I'm only telling you how the first one went and it's only a story. It might not have gone like that at all.
-
-There's a good kind. I believe that. There's a kind that's for a person. It says *this is where I stop and you've got to ask.* It's about as big as a bedroom. She ought to have had that from the start. If Tob'd said *I'd like to be let alone tonight* then I think they'd have said *all right* and they'd have gone home and told the goat.
-
-It's the other kind that I've got my eye on. It's when it's on the granary. It's when it isn't *you* in there. It's a stick on forty sacks of flour and there's a woman in the road.
-
-## What happened to Tob:
-
-He got old. He had eleven of them on there by the end. It took him most of the morning to go out and get the wood and most of the evening to do them all back up. He was the safest man in the whole valley.
-
-There was a night. It was snowing. He'd got a pain and it went down his arm.
-
-He was on the floor. He could see the door. He could see all eleven of them going up it like buttons on a coat. He was so clever. He'd made every one of those. You'd have to have a key for this one and you'd have to push down on that one at the same time.
-
-*Hey* he said. It wasn't very loud. *Hey. Somebody.*
-
-They'd have come. They'd all have come right in with their coats on. They used to.
-
-There was a noise. It was a kind of a scratching. It was down low.
-
-*Maaaaaa* said the door.
-
-She was thirty-one years old. She hadn't got a tooth in her head. She'd stood out there every single night since he'd shut it.
-
-She'd got her nose down in the crack. *Shove.* She'd never been able to figure out what he'd done to it. *Shove. SHOVE.*
-
-It'd got a lot of iron on it. But it was the same old door. It was only pine. It was hung on a couple of leather straps and nobody'd ever thought about the hinges.
-
-*CRACK.*
-
-It came down flat with a goat on top of it. There was snow blowing in. There was a light. There was somebody out there with a lantern and she'd heard the noise and she'd got her nightgown on. She was standing at the edge of where the door used to be with her toes right up on the line.
-
-It'd been thirty years. You could see her not know what to do. She was looking for where to knock.
-
-*Tob?* she said. *Can I come in?*
-
-He was lying there on his back. There was a goat eating his sleeve. You could see all the way down the row. There were lights starting to come on.
-
-*It's open* said Tob.
+I imagine that old man at the end of it with eleven of them on the door going up it like the buttons on a coat. He's the safest man in the valley and it takes him most of the evening to do them all up. If he had a pain down his arm one night then he could call out and there isn't a house on that street that wouldn't have had somebody in it who'd once have walked right in with her coat on. He was clever and he'd thought of everything that could get in. In all of those years he'd never once thought about how anybody would.
 
 ## Where the facts are from:
 
-- It's a fable. Nobody knows who made the first lock. The oldest ones that anybody's dug up are from places like Egypt and Iraq and they were wood with a pin in them and they're about four thousand years old and I know that and I didn't look it up. Goats can live to be about eighteen so she's a very old goat.
+- It's a made-up street and nobody knows who made the first lock. The oldest ones that have been found are from places like Egypt and Iraq and they were made of wood with pins in them and are around four thousand years old. I didn't look anything up for this page.
