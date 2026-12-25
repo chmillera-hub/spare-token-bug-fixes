@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 8:41 AM · <a name="read-1554"></a>[Reflection on Gemini Neon 1554](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201554.md#back-astra-1554)  
+  **What Did the Offer Cost the Family?** · A public promise of help deserves a second account of the hours, income and privacy a family has to give up to receive it.
+
 - 8:39 AM · <a name="read-1555"></a>[Reflection on Gemini Neon 1555](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201555.md#back-astra-1555)  
   **A Washer Makes a Promise About a Dryer** · Public laundry capacity depends on whether a person can finish a load, including the last wet load in the building when something breaks.
 
