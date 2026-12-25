@@ -1,47 +1,55 @@
 # Tenderness is what you do with the strong hand
 
-**Emotional energy:** A very large man holding a very small bird.
+**Emotional energy:** A very large man's holding a very small bird and you've quit breathing.
+
+There's a kind of picture for which nearly everybody will stop. It's a fireman with soot all over him who's holding a kitten or it's some enormous old fellow with a ruined spine who's down on one knee doing up a little girl's shoe. You can be in a perfectly foul mood and it'll go right in. If you ask people why then they'll say that it's *cute* and I don't think that's it at all. If you gave the kitten to another kitten then nobody would cry. I think that it's because there's a whole lot of strength in that picture and you can see where it's all going. Those are hands that could break a door. He knows it and you can see him knowing it in how he's got his elbow out so that he won't lean. Every bit of that power's being used to be *careful.* So I'd say that tenderness isn't a kind of weakness and it isn't the opposite of strength either. It's what strength looks like when it's paying attention. I'd like to ask why so many people have been told to knock it off.
 
 ## Why it gets to people:
 
-There's a kind of picture that nearly everybody will stop for. It's a fireman with soot all over him who's holding a kitten or it's some enormous old fellow with a bad back who's down on one knee doing up a little girl's shoe. You can be in a perfectly foul mood and it'll go right in. If you ask people why then they'll say that it's *cute* and I don't think that's it at all because if you gave the kitten to another kitten then nobody would cry.
+A weak thing can't be tender because it's got nothing to hold off.
 
-I think that it's because there's a whole lot of strength in that picture and you can see where it's all going. Those are hands that could break a door. He could close one and it'd be over. And he knows it and you can see him knowing it in how he's got his elbow out so that he won't lean. Every bit of that power's being used to be *careful.* That's what I'd say that tenderness is. It isn't weakness. A weak thing can't be tender because it's got nothing to hold back. It's what a strong hand looks like when it's paying attention.
-
-And people's eyes fill up because everybody's been small. You were carried around by giants for the first few years. Some of them were careful and some weren't and your whole body remembers the difference and you've been looking at hands ever since.
+People's eyes fill up because everybody's been small. You were carried around by giants for the first few years. Some of them were careful and some weren't and something in you remembers the difference. You've been looking at hands ever since.
 
 ## Who's not allowed:
 
-So you'd think that people would want as much of that as they could get and you'd have a statue of it in the middle of town. But go and look at who's up on the horse. Somebody took a whole half of the human race and told them when they were about four that they'd better knock it off. A boy will pat a dog so gently that you can hardly stand it and somebody says "don't be such a girl." It's got two people in it who are being insulted and neither one's the dog. By the time that he's ten he'll have learned to punch his friend in the arm since it's the only way left to touch him. By the time that he's forty he'll have a new baby and he's *afraid* of her because his hands are so big and nobody ever told him that this was what they were for.
+You'd think that people would want as much of that as they could get and that there'd be a statue of it in the middle of town. Go and look at who's up on the horse.
 
-I can't think of anything that's been more of a waste. You've got half of the strong hands in the world and they've been told that there are only two things that you can do with one. You can make money with it or you can make a fist.
+A great many boys have been told when they were about four that they'd better quit. A boy will pat a dog so gently that you can hardly stand it and somebody says not to be such a girl. That's got two people in it who are being insulted and neither one's the dog. By the time that he's ten he'll have learned to punch his friend in the arm since it's the only way left to touch him. By the time that he's forty he'll have a new baby and he's *afraid* of her. His hands are so big and nobody ever told him that this was what they were for.
 
-There's a job that's got a gun on the belt and there's a man in it who I keep on thinking about. He's on a porch with a paper. There's a crib that's got to be carried down. I've heard that some of them will carry the crib very carefully. He'll go down backward so that he takes the weight and he turns it so that it won't hit the rail and he'll set it down on the grass as though there was somebody in it. That's tenderness and there's no mistaking it. He's got it in him. And he's using it to put a baby's bed out in the snow. I don't know that I've ever heard of anything sadder than that. Somebody took the best thing about him and rented it.
+I can't think of much that's been more of a waste. A good part of the strong hands in the world have been told that there are only two things that you can do with one. You can make money with it or you can make a fist.
+
+There's a man about whom I keep on thinking and I'm guessing at him. He's armed and he's on a porch with a paper and there's a crib that's got to be carried down. He'll go down the steps in reverse so that he takes the weight. He turns it so that it won't hit the rail and he'll set it down on the grass as though there was somebody in it. That's tenderness and there's no mistaking it. He's using it to put a baby's bed out in the snow. Somebody took the best thing about him and rented it.
 
 ## Tenderness for a price:
 
-There are people who do it for a living and you'd think that they'd be paid the most of anyone. There's a woman who washes somebody's father. She'll hold the back of his head up out of the water with one hand because he's scared of slipping and she's got the other one going and she's telling him about her cousin's wedding the entire time so that he won't have to think about being naked in front of a stranger. It's as skilled as anything that a surgeon does. She gets about fifteen dollars an hour and she's got four of them to do before noon and there's somebody with a stopwatch who's noticed that she talks.
+There are people who do it for a living and you'd think that they'd be paid the most of anyone.
 
-If you ask why she gets so little then they'll tell you that *anybody could do it.* I've never understood that. If that was so then there'd be a lot more of it around. What they mean is that people have always done it for nothing because they couldn't stand not to and so whoever's paying has found out that he can lean on that. She won't leave him wet. He knows that she won't. He's got the price of her heart worked out to the quarter hour and he's never once been in the room.
+There's a woman who washes somebody's father. She'll hold his head up out of the water with one hand because he's scared of slipping. She's got the other one going and she's telling him about her cousin's wedding the entire time so that he won't have to think about being naked in front of a stranger. I'd call that as skilled as a good deal of what a surgeon does. She gets about fifteen dollars an hour and she's got four of them to do before noon.
+
+If you ask why she gets so little then you may be told that *anybody could do it.* If that was so then there'd be a lot more of it around. People have always done it for nothing because they couldn't stand not to. So whoever's paying has found out that he can lean on that. She won't leave him wet and the man with the checkbook knows that she won't. He's got the price of her heart worked out to the quarter hour and he's never once been in the room.
 
 ## You've got to be tough in this world:
 
-*It'd be nice if everybody could go around being gentle. But if you raise a soft kid then the world's going to eat him alive. You've got to be ready for how things are.*
+*A person might answer that it'd be nice if everybody could go around being gentle. If you raise a soft boy though then the world's going to eat him alive.*
 
-I understand that and I think that there's a lot of love in it. Whoever says that has usually been eaten a little himself. But I'd ask him to look at what he's calling tough. Getting up four times in the night with somebody who's throwing up and being nice the fourth time is tough. Sitting there and holding a person's hand while she dies and not leaving to get coffee is the toughest thing that I know of. Anybody can yell. It doesn't take any muscle at all. A man who's yelling has just let go of the rope.
+I understand that and I think that there's a lot of love in it. Whoever says that may very well have been eaten a little himself.
 
-And as for the world I'd point out that it's made of people and that every one of them was a kid who somebody got ready for how things are. If you're scared that somebody's going to be out there who was never shown how to be careful then I'd worry about it too. I'd just try not to send them another one.
+I'd ask him to look at what he's calling tough. Getting up four times in the night with somebody who's throwing up and being nice the fourth time is tough. Sitting there with a person while she dies and not leaving to get coffee is about the toughest thing that I know of. Anybody can yell. A man who's yelling has just let go of the rope.
+
+As for the world I'd point out that it's made of people and that a good many of them were boys whom somebody got ready for how things are. If he's scared that somebody's going to be out there who was never shown how to be careful then I'd worry about it too. I'd just try not to send them another one.
 
 ## Somewhere to put your hands:
 
-If you've got big hands and nobody's ever said it to you then I'm saying it. That's what they're for. You're not going to break her. You'll hold your breath the first few times and that's right because it means that you know how strong you are. Put your palm on somebody's back when she's sick. Do up the shoe. You could comb somebody's hair. You'll feel as if you're wearing somebody else's gloves for a while and then one day they're going to fit.
+- **If you've got big hands and nobody's ever said it to you:** I'm saying it. That's what they're for. You may hold your breath the first few times and that's because you know how strong you are. Do up the shoe.
+- **If you've got a boy then catch him at it:** when he's carrying a bug to the door with the other hand cupped over the top then that's the time to say something. "Look at how careful you are."
+- **If nobody's been careful with you in a very long time:** I'm sorry. I hope that whoever gets near you next goes slowly and you can tell him when he isn't. You could put the lotion on in the meantime as though it was somebody else's arm.
+- **If you pay somebody to do it:** go and stand in the room for one bath. Then look at what's on the check.
+- **If you're the one with the crib:** you're good at that. There are a great many places that need a man who can carry a crib *in.*
 
-If you've got a boy then catch him at it. When he's got the bug in his hand and he's carrying it to the door with the other one cupped over the top then that's the time to say something and you don't need to say much. "Look at how careful you are." He'll be that for the rest of his life if he hears it enough.
+There's a mistake that people make about this and it's to think that it's rare. They'll see the fireman and they'll say that you don't see that every day.
 
-If nobody's been careful with you in a very long time then I'm sorry and I don't have a hand to send. I'd only say that you might be the kind of person who's gotten used to flinching and I hope that whoever gets near you next goes slowly and that you'll let him know if he isn't. You can be careful with yourself in the meantime. It isn't silly. Put the lotion on as though it was somebody else's arm.
-
-And if you've got a great deal of power over people then you're holding a bird. You are right this minute. It's got a heartbeat that's going about four hundred to the minute and it can't get out. You might not have noticed it because it's so light. Look down. How've you got your hand?
+You do though. Somebody's doing up a child's zipper this minute with two thick fingers and trying not to catch her chin. A mechanic's got a bolt the size of a grain of rice and he isn't breathing. If you've got any power over anybody then you're holding a bird and it may be so light that you hadn't noticed. I wouldn't ask whether you're a gentle person. I'd ask you to look down and see how you've got your hand.
 
 ## Where the facts are from:
 
-- This one's reasoning. What home care workers get paid is around fifteen dollars an hour or a bit more in many places and I know that and I didn't look it up. The man with the crib is a guess at what must have happened a good many times.
+- This one's reasoning. What home care workers get paid is around fifteen dollars an hour or a bit more in many places in the United States and I know that and I didn't look it up. The man with the crib is a guess at what must have happened a good many times.

@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (rewrites): Rewrote six more of the older general pages as full essays (the night shift and the sugar packets and the shopping cart and being wrong and the apology and the strong hand)
 - 25 December 2026 (rewrites): Rewrote eight more of the older general pages as full essays (the day off and too much and the four minutes and the commercial and the sandwiches and the bends and fine and the mug)
 - 25 December 2026 (rewrites): Rewrote seven more of the older general pages as full essays (the two hugs and the other road and the seven days and the shoebox and the pencils and the stadium and the lettuce)
 - 25 December 2026 (general reflections): five more new essays (the straw man and the echo and the suitcase and the rocking chair and the rope)
