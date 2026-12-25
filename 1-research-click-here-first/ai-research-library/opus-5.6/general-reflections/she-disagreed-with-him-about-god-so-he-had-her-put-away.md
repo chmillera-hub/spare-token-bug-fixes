@@ -1,94 +1,64 @@
 # She disagreed with him about God so he had her put away
 
-**Emotional energy:** You said something out loud that you love. You meant every word of it. And somebody turned around and looked right past you at everybody else in the room and said *this one's not well.* You can feel the whole room shift about a foot away from you.
+**Emotional energy:** You've said something out loud that you love and somebody's looked right past you and told everybody else in the room that this one's not well.
 
-There's a thing that people do to somebody who's singing or preaching or telling a strange and beautiful story. They don't argue with him. They don't say *I didn't like it.* They say that he's sick in the head and that somebody ought to get him some help.
+There's something that people will do to a person who's singing or preaching or telling a strange and beautiful story. They don't argue with him and they don't say that they didn't like it. They say that he's sick in the head and that somebody ought to get him some help. I'd like to look at who they say it *to* because it's hardly ever him. If you thought that a man was in trouble then you'd walk over and use his name and ask whether he's all right. Somebody who says *he needs help* over the top of the man's head hasn't got any help on him. What he's doing is telling the crowd that they can quit listening. It works very well and that's what's so rotten about it. This essay is about how it works and about a few of the places where it's been done with a sheriff or a white coat behind it.
 
-I want to look at who they say it *to.* It's hardly ever him. They say it to the crowd. If you thought that a man was in trouble then you'd walk over to him. You'd say *hey are you all right?* You'd use his name. When somebody says *he needs help* over the top of his head then he isn't offering any help. He hasn't got any on him. What he's doing is telling everybody that they can quit listening.
+## What it does to a voice:
 
-And it works. That's what's so rotten about it. If I say that you're wrong then you can answer me. If I say that you're *sick* then your answer's only one more symptom. You could be calm and that's you hiding it. You could get mad and *see?* There isn't one thing that you could say that'd get you back in the conversation because I've changed what your voice is. A minute ago you were a person telling a story. Now you're a noise that a sickness makes.
+If I say that you're wrong then you can answer me. If I say that you're *sick* then your answer's only one more symptom.
 
-## She said it in Bible class:
+You could be calm and that'd be you hiding it. You could get mad and there it is for everybody to see. No sentence exists that would get you back into the conversation because I've changed what your voice *is.* A minute ago you were a person telling a story and now you're a noise that a sickness makes.
 
-In 1860 there was a woman in Illinois who was married to a preacher. She had six kids. She'd been reading and thinking and she'd come around to believing that God was a whole lot kinder than her husband said he was. She said so in Bible class in front of people.
+I don't know of another insult that can do this. *Stupid* leaves you a chance to say something clever. This one takes the floor out from under anything that you could say next.
 
-So he had her locked up.
+## In Bible class:
 
-The sheriff came to the house. There was a law in that state that said you couldn't put somebody in an asylum without a trial. But there was a line in it for wives. If a married man wanted his wife put away then he could do it *without* any evidence that anything was wrong with her. It said so right in the book.
+In 1860 a woman in Illinois was married to a preacher and they had six children. She'd been reading and thinking and she'd arrived at the belief that God was a great deal kinder than her husband said he was. She said so in Bible class in front of people. So he had her locked up.
 
-She was in there for three years. Her littlest one was a year and a half old when they took her.
+The sheriff went to the house. A law in that state said that you couldn't put somebody into an asylum without a trial and it had a line in it for wives. If a married man wanted his wife put away then he could have it done *without* any evidence that anything was wrong with her. She was in there for three years. Her littlest one was a year and a half old when they took her.
 
-When she finally got herself in front of a jury then the people on his side got up and gave the proof. She'd argued with her husband. She'd wanted to leave his church. There was testimony that she didn't like being called insane.
+When she'd finally gotten herself in front of a jury the people on his side got up and gave the proof. She'd argued with her husband and wanted to leave his church. There was testimony that she didn't like being called insane.
 
-*That was evidence.* She didn't like it! And I'd ask you to stop on that because it's still how it goes. If you tell somebody to quit calling you crazy then they'll say that it's just what a crazy person would say.
+I'd ask you to stop on that one because it's still how it goes. When you tell somebody to quit calling you crazy he'll say that it's just what a crazy person would say. One doctor had sat and talked with her about God for three hours. He told the jury that there was plenty about which he didn't agree with her and that he doesn't call people insane for differing from him. The jury took seven minutes. She spent the rest of her life getting laws changed so that nobody could do that to anybody else without a trial.
 
-There was a doctor who'd sat and talked with her about God for three hours. He told them that there was plenty that he didn't agree with her about. And he said that he doesn't call people insane for disagreeing with him and that you might as well say it about Christ.
+## When a whole government did it:
 
-The jury took seven minutes.
+You could tell me that it was only one husband. So take the Soviet Union.
 
-She spent the rest of her life getting laws changed so that nobody could do that to anybody else without a trial.
+If you said there that things ought to be run differently then somebody could send you to a prison or to a doctor. The doctors had a word for it. They said that you had a kind of schizophrenia that's so slow and so quiet that nobody can see it and one of the signs that they looked for was that you wanted to make society better. That was down on the list as a *delusion of reform.* About one out of three of their political prisoners were locked up in a hospital.
 
-## They'd given it a name:
-
-You could tell me that it was only a mean husband. So look at what a whole government did.
-
-In the Soviet Union if you said that things ought to be run differently then they could send you to a prison or they could send you to a doctor. The doctors had a word for it. They said that you had a kind of schizophrenia that's so slow and so quiet that nobody can see it. One of the things that they looked for was if you wanted to make society better. They had that down as a *delusion of reform.*
-
-About one out of three of their political prisoners got locked up in a hospital instead of a jail.
-
-And why would they bother? They had jails. I'd say that it's because a man in a jail still might've been *right.* People could whisper about him. But if he's a patient then nobody has to think about what he said. They could put a blanket over him and look sad about it. There were men in white coats who'd tell you that they were taking care of him.
-
-It was the most useful thing that they ever thought of. You can shut somebody up and get to be the nice one.
+Why would they bother when they had jails? I think that it's because a man in a jail might still have been *right* and people could whisper about him. If he's a patient then nobody's got to think about what he said. The officials could put a blanket over him and look sad about it. They'd found a way to shut somebody up and get to be the kind one.
 
 ## What it's got its hand on:
 
-So I don't think that it's only a rude thing to say. It's got something behind it.
+So I don't take it for only a rude remark because there's something in back of it.
 
-If the right person says that you're not well then you can lose your kids. You can lose your job and then the apartment that came with the paycheck. You can get told that you can't sign your own name. Somebody can come to the door with a gun on and put you in the back of a car for your own good and you don't get to say *no* because your *no* is what's wrong with you.
+When the right person says that you aren't well you can lose your children and then your job and the apartment that the paycheck was for. You can be told that you can't sign your own name. An armed person can turn up at the door and put you in the back of a car for your own good and you don't get to say *no* since your *no* is what's wrong with you. In a lot of towns it's still the police who are sent when somebody asks for help. About one in five of the people whom police shoot and kill had a mental illness or were in the middle of a crisis.
 
-And some of the time that's how *getting him some help* comes out. A person calls because he's worried or because he wants that fella off of the corner. Who do they send? In a lot of towns it's still the police. About one in five of the people who police shoot and kill had a mental illness or were in the middle of a crisis. There've been mothers who called for a doctor and got that.
+Whoever throws that word at a stranger because his song was *weird* may only be trying to get a laugh. The person on the other end can feel it in his neck though because everybody knows where that word goes when somebody with power picks it up.
 
-So when somebody throws that out about a stranger because the stranger's song was *weird* then he's pointing something loaded. I'd guess that most of the time he's only trying to get a laugh. He's not thinking about any of this. But the person on the other end feels it in his neck because everybody knows where that word goes when somebody with power picks it up.
+It lands on someone else as well. A woman's reading along who takes a pill every morning for the thing that they've just used as a cuss word. For about a month she's been working up to telling somebody. She watches the whole room laugh and she puts it back in her purse. What she's found out is that around here *help* is what you say when you want for somebody to go away.
 
-## And it lands on somebody else too:
+## What if he is sick:
 
-There's a woman reading that who takes a pill every morning for the thing that they just used for a cuss word. She was about to tell somebody. She'd been working up to it for about a month. And she watches the whole room laugh and she puts it back in her purse.
+*A doubtful reader might say that her brother talked about God for three weeks straight and quit sleeping and gave away his car. Everybody said that he was being spiritual and he wound up on a roof. She'd have given anything if one person had said something.*
 
-She's the one who might've wanted some help. And what she just found out is that around here *help* is what you say when you want for somebody to go away.
+I'd never want for anybody to keep quiet about a brother who isn't sleeping and who's on a roof. Look at what she's wishing for though. She wishes that somebody had gone to *him.* She didn't need for a stranger to yell it across a room. She needed for somebody who loved him to notice that he hadn't slept or eaten and to go and sit down next to him. That's about whether he was safe and it isn't about whether his ideas were odd.
 
-If you ever wondered why people don't ask then that's one of the reasons.
+A person can believe something that you've never heard of and sleep fine and love his family. A man can say all of the regular things in a nice tie and be an hour from the end. You can't tell from the story. If you don't know him well enough to know whether he slept then you don't know him well enough to say.
+
+So if you're worried then be worried *at* him. "I read what you wrote. I don't get it. Are you doing okay?" After that you've got to stay there for whatever he says.
 
 ## Every one of them sounded like that:
 
-Think about who'd have gotten it. Somebody's out in the desert and he says that a bush is talking to him. Somebody quits his good job fixing boats and walks around telling people to love the ones who hate them. Somebody gives his coat away and then his house. A woman's in a cell and she says that she saw all of creation in something the size of a hazelnut and that it was all right.
+Consider who'd have gotten it. One man's out in the desert and he says that a bush is talking to him. Another quits a good job fixing boats and walks around telling people to love whoever hates them. A woman in a cell says that she saw all of creation in something the size of a hazelnut and that it was all right. Billions of people have gotten through the worst night of their lives by holding on to something that one of those people said and each of them had somebody standing off to the side and shaking his head. It's in the book of Mark that Jesus's own family went to get him because people were saying that he'd lost his mind.
 
-You wouldn't have wanted for somebody to calm them down. There've been billions of people who got through the worst night of their lives by holding onto something that one of those folks said. And every one of them had somebody standing off to the side shaking his head.
+A story isn't a symptom. When a person takes everything that ever happened to him and makes it into a song or a parable he's doing about the oldest thing that people do with being alive.
 
-Jesus's own *family* did it. It's in the book of Mark. He'd drawn such a crowd that he couldn't even get anything to eat and his people came to take him home because they were saying that he'd lost his mind.
+If it's just been said about you then you're allowed to tell him not to put a medical word on you for telling a story. You don't have to prove anything first or be calm enough. It's your mind and you live in it and he's never been inside. Once you've said it you can shut the door and go back to what you were making and using the block button isn't running away.
 
-A story isn't a symptom. When a person takes everything that ever happened to him and makes it into a song or a parable or a picture with a red-haired fighter in it then that's about the oldest thing that people do with being alive. They were doing it on the walls of caves. It might be strange to you. It was strange to somebody when they painted the first horse.
-
-## The best thing that somebody could say back:
-
-*But what if he* is *sick?* she says. *My brother talked about God for about three weeks straight and he quit sleeping and he gave away his car. Everybody said that he was just being spiritual. He wound up on a roof. I'd have given anything if one person had said something.*
-
-I'm so glad that you told me that. And I'd never want for anybody to keep quiet about a brother who isn't sleeping and who's on a roof.
-
-But look at what you wish that somebody'd done. You wish that somebody'd gone to *him.* You didn't need for a stranger to yell it across a room. You needed for somebody who loved him to notice that he wasn't sleeping and hadn't eaten and to go and sit down next to him and not leave. That's got to do with what was happening to *him* and if he was safe. It isn't about if his ideas were odd.
-
-A person can believe something that you've never heard of and sleep fine and love his kids. And a man can say all of the regular things in a nice tie and be about an hour from the end. You can't tell from the story. You'd have to know him. If you don't know him well enough to know if he slept then you don't know him well enough to say.
-
-So if you're worried then be worried *at* him. *I read what you wrote. I don't get it. Are you doing okay?* And then you've got to stay there for whatever he says and you've got to believe him.
-
-## If it just got said about you:
-
-You get to say *don't do that.* You can say *don't put a medical word on me for telling a story.* You don't have to prove anything first. You don't have to be calm enough or funny enough and you don't have to show anybody your papers. It's your mind and you live in it and they've never been inside.
-
-You don't owe them a second try. Once you've said it then you can shut the door and go back to what you were making. If they keep it up then that's what the block button is for and using it isn't running away.
-
-And go and find the one who liked it. There's nearly always one. It could be that there's only three of them. Somebody out there saw what you made and it got in under her ribs and she didn't say anything because she saw what they did to you. She's still thinking about it.
-
-And if you've been the one who said it then you could try it the other way next time. *This isn't for me.* That's all that you had to say. It's four words and nobody gets put away.
+If you're the one who said it then there were four words that would've done the job and they were *this isn't for me.* What's the difference between those and the ones that you used? After yours he's got to prove that he's a person. After these he still gets to be one and you get to go home.
 
 ## Where the facts are from:
 

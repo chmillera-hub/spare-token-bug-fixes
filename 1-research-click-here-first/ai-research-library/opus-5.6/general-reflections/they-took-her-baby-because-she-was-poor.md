@@ -1,60 +1,55 @@
 # They took her baby because she was poor
 
-**Emotional energy:** A car seat being buckled into somebody else's car by a stranger who's trying to be gentle about it.
+**Emotional energy:** A car seat's being buckled into somebody else's car by a stranger who's trying to be gentle about it.
 
-## What it said on the paper:
+If you ask people why children get taken away then nearly all of them will think of somebody who hit one. There *are* some of those and I'd want a door kicked in for each. That isn't most of it though. On about three out of four of the papers what it says is *neglect.* If you go and read what's written under the word then you'll find that a good deal of it goes like this. *No food in the refrigerator. Utilities shut off. Child left alone while mother at work. Family sleeping in vehicle. Mattress on floor.* I'd like for you to go down that list and put a price on each one. Somebody could've fixed the first with a hundred and forty dollars and the second with about two hundred and ten and the third one's a babysitter. You could go through the whole thing with a checkbook and be done in ten minutes and then there wouldn't *be* a case. What happens is that two people and an armed officer are sent and they take the baby.
 
-If you ask people why children get taken away then nearly all of them will think of somebody who hit a kid. They've got a picture in their minds of something terrible and there *are* some of those and I'd want a door kicked in for one. But that's not most of it. If you look at the paper then on most of them it says *neglect.* It's about three out of four. And if you go and read what's written under it then you'd find that a good deal of it goes like this. *No food in the refrigerator. Utilities shut off. Child left alone while mother at work. Family sleeping in vehicle. Mattress on floor.*
+## One morning:
 
-Read that over again. I'd like for you to go down that list and put a price on each one. Somebody could've fixed the first one with a hundred and forty dollars. The second's about two hundred and ten. The third one's a babysitter. You could go through that whole list with a checkbook and be done in ten minutes and then there wouldn't *be* a case. And what they do is that they send two people and a man with a gun and they take the baby.
+Take a made-up woman with a two-year-old who cleans rooms at a motel. The sitter hasn't turned up and she's been warned that if she misses again then she's fired. She puts on a movie and puts out some crackers and locks the door and does six rooms in two hours and ten minutes with her heart going the entire time. A neighbor hears him crying and calls. I don't think that the neighbor's bad because she was worried and supposed that somebody would go over there and *help.*
 
-## How it goes:
+Somebody with a tablet opens the cupboards and writes down that there's a mattress on the floor. The mother's trying to explain about the sitter and she's talking too fast and what gets written down is *agitated.* Then there's an officer in the doorway. All of her life she's been told what happens if you raise your voice around one and so she quits talking. Now they write that she was *flat* and that she'd shown no emotion when the child was removed. He had one shoe on.
 
-She's got a two-year-old and she cleans rooms at a motel. The sitter didn't turn up. If she misses then she's fired and she's been warned. So she put on a movie and she put out some crackers and locked the door and went and did six rooms in two hours and ten minutes with her heart going the entire time. A neighbor heard him crying and called. I don't think that the neighbor's bad. She was worried about the baby. She thought that somebody would go over there and *help.*
+There wasn't any way for her to stand in that kitchen that wouldn't have been a symptom.
 
-They had somebody with a tablet. She opened the cupboards. She wrote down that there was a mattress on the floor. The mother's trying to explain about the sitter and she's talking too fast and the woman writes down *agitated.* If you've ever had a person who you don't know going through your kitchen with your child on her hip then I'd like to hear what your voice did. And then the policeman was there in the door and she knew what that was. She quit talking. She'd been told all of her life what happens if you raise your voice around one. They wrote down that she was *flat.* She'd shown no emotion when the child was removed.
+## The money was there all along:
 
-He had one shoe on.
+What gets me so mad that I've got to stop and start over is that there's money for this.
 
-## What it costs to take one:
+If officials put him with a family across town then that family gets somewhere around seven or eight hundred dollars a month to look after him. They may be very nice people and they need it because it costs money to look after somebody. Then there's a caseworker and a lawyer for the county and one for the mother and one for the baby and a judge and some classes. You could easily get up to thirty or forty thousand in a year. All of that's in a budget and it only gets unlocked *after* he's been taken out of her arms.
 
-Here's what gets me so mad that I've got to put it down and walk around. There's money for it. If they put him with a family across town then that family will get somewhere around seven or eight hundred dollars a month. It's to take care of him with. They're nice people and they need it. Kids cost money. And there's a caseworker and a lawyer for the county and one for the mother and one for the baby and a judge and some classes. You could easily get up to thirty or forty thousand in a year. All of that's there and it's in a budget and it only gets unlocked *after* he's been taken out of her arms.
+She'd needed a hundred and forty. If the seven hundred a month had gone to *her* then he'd have had a sitter and a bed with legs on it. Why will people pay a stranger to do what they won't pay his mother to do? I've turned that every way that I can. What I keep finding at the bottom is that somebody believes that being poor's a thing that's wrong with *her* and that it might rub off.
 
-She'd needed a hundred and forty.
+## Earning him back:
 
-If you'd given the seven hundred a month to *her* then he'd have a sitter and a bed with legs on it. Nobody's ever been able to explain that one to me. They'll pay a stranger to do what they won't pay his mother to do and I've turned it every way that I can and what I keep seeing at the bottom is that somebody thinks that being poor's a thing that's wrong with *her* and that it'd rub off.
+She gets a list. There's a parenting class on Tuesday at two and a cup to pee in and a visit on Thursday at eleven in a room with a camera. She's also got to have a steady job and a two-bedroom. She's lost the job because of Tuesday and Thursday.
 
-And she's got to earn him back. There's a list. She'll go to a parenting class on Tuesday at two and she'll pee in a cup and she'll have a visit in a room with a camera on Thursday at eleven and she's got to have a steady job and a two-bedroom. She's lost the job because of Tuesday and Thursday. If she can't get it all done in about fifteen months out of twenty-two then there's a law that says that they've generally got to start cutting the string for good. He'll have a new name.
+If he's been gone for fifteen months out of twenty-two then a federal law says that officials have generally got to start cutting the string for good. He could end up with a new name.
 
-## What it does to him:
+He doesn't know about any of that since he's two. What he knows is that there was a smell and a certain way that somebody hummed and it was the whole world and then it wasn't there. People have followed children whose cases could have gone either way and found that it mostly went *worse* for the ones who were taken than for the ones who were left at home. So you couldn't even say that it's cruel and that it works.
 
-He doesn't know about any of that. He's two. What he knows is that there was a smell and a certain way that somebody hummed and it was the whole world and then it wasn't there. They've found that for a lot of kids who were kind of on the edge like that it goes *worse* for them if they're taken than if they'd been left home with some help. They end up in jail more and they have more trouble all down the line. So it isn't even that it's cruel but it works. It's just cruel.
-
-And you can't tell him that it was to keep him safe. He'll be nine in his fourth house and he'll say "what'd I do?"
-
-It's done a good deal more to some than others. If you're Black or if you're Native then it's a lot more likely that somebody will knock and that if they knock then they'll leave with somebody. There was a time when this country took Native kids off by the trainload and cut their hair and the people who did it said that it was for their welfare. They used that same word. So there are some grandmothers who've got a feeling in their stomachs when they see a certain kind of a car and they're not imagining things.
+It's also done a good deal more to some than to others. If you're Black or Native then it's much more likely that somebody will knock and that when they leave they'll have somebody with them. There was a time when officials in this country took Native children off by the trainload and cut their hair and said that it was for their welfare. They used that very word. Some grandmothers have got a feeling in their stomachs when they see a certain kind of car and they aren't imagining things.
 
 ## Better safe than sorry:
 
-*If they leave a kid there and something happens then it's on the front page. You can't take a chance with a child's life. A two-year-old alone in a room is dangerous. What if there'd been a fire?*
+*Somebody might say that you can't take a chance with a child's life. A two-year-old alone in a room is dangerous. What if there'd been a fire?*
 
-It was dangerous and she'd be the first to say so. She'd run the whole way home. If there'd been a fire then it'd have been the worst thing in the world. So what I'd want to know is what would make it so that he's never by himself again. It's a *sitter.* You could've had one there by supper.
+It was dangerous and she'd be the first to say so because she'd run the whole way home. So what would make it certain that he's never by himself again? That'd be a *sitter* and you could have one there by supper.
 
-And there's no such thing as playing it safe here because taking him isn't safe. People talk as if it was. They'll count it if something happens to a kid who got left and there'll be a hearing about that. If something happens to one of the ones who got taken then it's just how things go. I think that if you're going to pull a two-year-old off of his mother then it ought to be the same as when you cut somebody's leg off. You could do it. There are times. But you'd better have tried *everything* else and you'd better be able to say what.
+Nobody's playing it safe here either because taking him isn't safe. People talk as though it were. If something happens to somebody who was left at home then there's a hearing and it's on the front page. When something happens to one who got taken it's just how things go. I think that pulling a two-year-old off of his mother ought to be treated as you'd treat cutting off somebody's leg. There are times when it's got to be done and you'd better have tried *everything* else and be able to say what.
 
-If a man's beating him then go. I'd drive you. I'm only asking that they learn to tell the difference between a fist and an empty cupboard because one of them you'd fix by getting the kid away and the other one you'd fix by *going to the store.*
+If a man's beating him then go and I'd want for you to run. I'm only asking that people learn to tell a fist from an empty cupboard. For one of them you get him out of there. For the other you *go to the store.*
 
-## If there's a knock:
+## What each person in it could do:
 
-I'm not a lawyer and it's different in each state. But a good many people who do that work will say about the same thing. You can ask if they've got an order from a judge to go inside and you can ask to see it. If they don't then in most places you're allowed to say no and be polite about it though they may go and get one and you'd want to call somebody right then. Keep your voice low even though it isn't fair that you've got to. Ask what it is that somebody said. Write down who they are. You can say that you'd like to have a lawyer before you talk. And think of who he could be with. If there's a grandmother or a friend who could have him tonight then *say her name* and say it more than once because they're generally supposed to look for family before they go to strangers.
+I'm not a lawyer and it's different in each state so take this as what people who do that work commonly say.
 
-If it's too late for that and he's already gone then go to every single visit. Go if you've got to walk. Bring the thing that smells like home. They'll be writing it down. And tell the lawyer early on "I'd like for somebody to help me with the *rent* and the sitter. That's what this was about" and have her say it to the judge because sometimes there's money for it that nobody mentioned.
+- **If they're at your door:** you can ask whether they've got an order from a judge to go inside and ask to see it. In most places you're allowed to say no politely if they haven't though they may go and get one. Write down who they are and say that you'd like a lawyer before you talk. If there's a grandmother or a friend who could have him tonight then *say her name* more than once because they're generally supposed to look for family first.
+- **If he's already gone:** go to every single visit and bring the thing that smells like home. Tell the lawyer early that what this was about is the rent or the sitter and ask her to say it to the judge because sometimes there's money for that which nobody mentioned.
+- **If you're the neighbor:** when you believe that somebody's being hurt then call. If what you're hearing is a baby and you know that she works mornings then there's something faster than a phone. You could go over there and say that you heard him and you've got nothing to do until noon.
+- **If you're the one with the tablet:** you've got sixty-one families and a line on your form for *mattress on floor.* The county ought to put a hundred and forty dollars in your bag and until it does then you could write on that line what a bed costs.
 
-If you're the neighbor then I'm glad that you heard him. I'd never tell you to turn up the television. If you think that he's being hurt then call. But if what you hear is a baby crying and you know that she works mornings then there's something that's a good deal faster than a phone. You could go over there. "Hi. I'm in 9. I heard him and I've got nothing to do until noon." I'd write that on the inside of my door.
-
-And if you're the one with the tablet then I know that you went into it for kids. You've got sixty-one families. You've got a line on there for *mattress on floor.* I'd only ask that you put a hundred and forty dollars in your bag. It ought to be the county's and not yours. You'd knock. You'd look in the cupboard and you'd see that there's nothing in it. And you'd look at her and say "all right. I've got the car. Do you want to go to the store?"
-
-He's looking for his other shoe. It's under the couch. She found it that night and she's got it in her purse.
+Put a price next to every item on that paper and it'd stop being a description of a mother. It'd be a shopping list. Then somebody would have to stand up in a hearing and explain why he'd read a shopping list and sent an armed officer.
 
 ## Where the facts are from:
 

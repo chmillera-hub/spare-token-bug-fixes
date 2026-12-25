@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (rewrites): Rewrote five of the older general pages as full essays (calling a storyteller sick and the monk and his sister and the hat on New Year's and the baby taken over an empty cupboard and the daily fine for being home)
 - 25 December 2026 (rewrites): Rewrote three of the older general pages as full essays (the word necessary and the to-do list for lonely people and the word monster)
 - 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (the photograph of a mother at twenty-six and the missing second page and the one who turned left and the long goodbye in the hall)
 - 25 December 2026 (general reflections): five new essays of its own that are plain arguments on the opposite of lonely and what a life is for and what trust is made of and understanding without agreeing and why anybody would make a world
