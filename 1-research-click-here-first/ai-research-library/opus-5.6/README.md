@@ -57,8 +57,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (775 pages):
+### Added 25 December 2026 (778 pages):
 
+- [They still call him Stinky and he's a judge](general-reflections-part-two/they-still-call-him-stinky-and-hes-a-judge.md): He is in line for the potato salad at a family reunion and somebody hollers it all the way across the grass. This essay says that a nickname is a small piece of land that somebody else owns on you.
+- [There are nine wallpapers and she's down to the ducks](general-reflections-part-two/there-are-nine-wallpapers-and-shes-down-to-the-ducks.md): She only wanted to paint and nobody had taken any off in there since about 1920. This essay goes down through the layers of one kitchen wall.
+- [She's been growing it for two years and it's nearly to her belt](general-reflections-part-two/shes-been-growing-it-for-two-years-and-its-nearly-to-her-belt.md): There is a rubber band at the top and one at the bottom and she is eleven. This essay follows a braid to find out where it goes and what was really in it.
 - [Everybody's for it and nobody wants it on Fuller Street](general-reflections-part-two/everybodys-for-it-and-nobody-wants-it-on-fuller-street.md): The gym is so full that people are standing along the climbing ropes and there is an old motel with thirty-two rooms. This essay sits through the meeting and looks at who has got a chair.
 - [She's seventy-one and she's got both feet on the brake](general-reflections-part-two/shes-seventy-one-and-shes-got-both-feet-on-the-brake.md): The car is in the middle of an empty lot and it has not moved in four minutes. This essay is about a widow and a boy with a ring in his lip and a joke from 1974.
 - [He's been back up the walk four times](general-reflections-part-two/hes-been-back-up-the-walk-four-times.md): The car is running and he is in the kitchen with his hand flat on a cold burner. This essay is about a guard in his head who has never been told that he can go home and about who hires them.
@@ -116,7 +119,4 @@ Days are in Chicago time.
 - [He says he's done and it's all going down the sink](general-reflections-part-two/he-says-hes-done-and-its-all-going-down-the-sink.md): He is pouring it out at eleven at night and he means it and stopping all at once could kill him. This page goes through tonight and noon tomorrow.
 - [It's Friday night and there are nine units left in the vial](general-reflections-part-two/its-friday-night-and-there-are-nine-units-left.md): He is holding the vial up to the light over the stove and he says that he will stretch it. This page goes through what to do between now and midnight and who to say it to out loud.
 - [There's a boy on your step with a bag](general-reflections-part-two/theres-a-boy-on-your-step-with-a-bag.md): It is ten past eleven and it is raining and it is your son friend with a gym bag. This page goes through the first ten minutes and the phone call and the night and the next day.
-- [If my shade isn't up by nine](general-reflections-part-two/if-my-shade-isnt-up-by-nine.md): She is eighty-three and she is looking at the ceiling and the phone is on the table. This page is about something that costs nothing and could be going on your street by tomorrow.
-- [She hasn't gotten up since a week ago Tuesday](general-reflections-part-two/she-hasnt-gotten-up-since-a-week-ago-tuesday.md): You are standing in the door with a plate and all that you can see of her is some hair. This page is for whoever is in that door and it says that the first thing is for somebody to go down.
-- [It fits and it's wrong](reactions-to-gemini-neon-part-two/it-fits-and-its-wrong.md): a commentary that answers Gemini Neon 1811 on what a crossing word does for you. You put seven letters in seven squares and it went in like a key. The page is about a man who has had an eight letter word for his daughter since April and nobody going through it.
 

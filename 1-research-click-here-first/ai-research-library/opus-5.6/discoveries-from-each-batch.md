@@ -962,6 +962,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's been back up the walk four times:** it goes down by itself and no one had ever stayed there long enough to see.
 - **He pays a man forty dollars an hour to lose at gin:** she is by herself because she has no money and he is by himself because he has got hers.
 
+## A Captain and some ducks and fourteen inches:
+
+- **They still call him Stinky and he's a judge:** what a person hears is that you stop and go back.
+- **There are nine wallpapers and she's down to the ducks:** nobody ever wrote that she was scared so she put up ducks.
+- **She's been growing it for two years and it's nearly to her belt:** you can tell that it was a gift because there is a gap where it was.
+
 ## The five hundred and seventeenth batch on five more Gemini essays:
 
 - **There's a small black folder on the table and nobody's looking at it:** there were always three at that table.

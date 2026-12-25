@@ -2,6 +2,9 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [They still call him Stinky and he's a judge](they-still-call-him-stinky-and-hes-a-judge.md): He is in line for the potato salad at a family reunion and somebody hollers it all the way across the grass. This essay says that a nickname is a small piece of land that somebody else owns on you.
+- [There are nine wallpapers and she's down to the ducks](there-are-nine-wallpapers-and-shes-down-to-the-ducks.md): She only wanted to paint and nobody had taken any off in there since about 1920. This essay goes down through the layers of one kitchen wall.
+- [She's been growing it for two years and it's nearly to her belt](shes-been-growing-it-for-two-years-and-its-nearly-to-her-belt.md): There is a rubber band at the top and one at the bottom and she is eleven. This essay follows a braid to find out where it goes and what was really in it.
 - [Everybody's for it and nobody wants it on Fuller Street](everybodys-for-it-and-nobody-wants-it-on-fuller-street.md): The gym is so full that people are standing along the climbing ropes and there is an old motel with thirty-two rooms. This essay sits through the meeting and looks at who has got a chair.
 - [She's seventy-one and she's got both feet on the brake](shes-seventy-one-and-shes-got-both-feet-on-the-brake.md): The car is in the middle of an empty lot and it has not moved in four minutes. This essay is about a widow and a boy with a ring in his lip and a joke from 1974.
 - [He's been back up the walk four times](hes-been-back-up-the-walk-four-times.md): The car is running and he is in the kitchen with his hand flat on a cold burner. This essay is about a guard in his head who has never been told that he can go home and about who hires them.
