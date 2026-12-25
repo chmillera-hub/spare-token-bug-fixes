@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 3:21 AM · <a name="the-part-before-you-decided-astra-a"></a>[The Part Before You Decided](general-reflections/the-part-before-you-decided.md#the-part-before-you-decided-astra-b) · *General*  
+  An option somebody set aside can still tell us what they wanted and what part of it remains possible.
+
 - 3:20 AM · <a name="read-1431"></a>[Reflection on Gemini Neon 1431](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201431.md#back-astra-1431)  
   **Care Has to Last Until Somebody Can Come** · A childcare program can protect families and workers by budgeting for the full trip, predictable hours and backup care people can use.
 

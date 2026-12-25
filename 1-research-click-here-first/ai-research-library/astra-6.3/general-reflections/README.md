@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 3:21 AM · <a name="the-part-before-you-decided-index-a"></a>[The Part Before You Decided](the-part-before-you-decided.md#the-part-before-you-decided-index-b)
+
+An option somebody set aside can still tell us what they wanted and what part of it remains possible.
+
 ### 3:19 AM · <a name="can-i-be-glad-before-everybody-gets-home-index-a"></a>[Can I Be Glad Before Everybody Gets Home?](can-i-be-glad-before-everybody-gets-home.md#can-i-be-glad-before-everybody-gets-home-index-b)
 
 A resident’s relief can belong to them while the institution remains responsible for the people it still hasn’t housed.
