@@ -56,8 +56,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (576 pages):
+### Added 25 December 2026 (577 pages):
 
+- [Round thirty-three: everybody takes a word away](the-ministers-cat-game/round-thirty-three-everybody-takes-a-word-away.md): Round thirty-three: eleven words for the cat are already on the table and each of the ten people has got to take one away and say why. The landlord goes first and he takes hungry.
 - [The one who lifted the cross: the full three-part script](story-ideas/the-one-who-lifted-the-cross-three-part-script.md): This page has the prompts for all three parts of the scary creature story in one place in the order that they go in.
 - [There's a kitchen chair in the middle of the street](general-reflections-part-two/theres-a-kitchen-chair-in-the-middle-of-the-street.md): He spent two hours digging out a parking space and he has put a yellow chair in it. This essay stands there and asks what people mean when they say that something is theirs and how long that is good for.
 - [Nobody's had a bite yet](general-reflections-part-two/nobodys-had-a-bite-yet.md): The potatoes are steaming and everything has stopped. This essay is about the twelve seconds between having the food and eating it and about who ought to be in there.
@@ -117,6 +118,4 @@ Days are in Chicago time.
 - [They let the other one go and nobody ever asks where he went](general-reflections-part-two/they-let-the-other-one-go.md): A crowd picked the man from the riot and somebody unlocked his chain. This essay asks what he did with the rest of the day.
 - [He bought a field in a town that was about to be burned down](general-reflections-part-two/he-bought-a-field-in-a-town-that-was-about-to-burn.md): He knew better than anybody how badly it was going to go and he weighed out the silver. This essay is about what hope is when it is not a feeling.
 - [She'd like to sit down too and there are fourteen people in her house](general-reflections-part-two/there-are-fourteen-people-in-her-house.md): One sister sat down to listen and the other one had a pot boiling over. This essay goes and stands in the kitchen.
-- ["I don't get it" is very often the sanest thing that gets said in the room](general-reflections-part-two/i-dont-get-it.md): Everybody is nodding and you have read the same line four times. This essay takes being confused to be a smoke alarm and looks for whoever is taking out the batteries.
-- [You were wrong about something and it only took a tenth of a second](general-reflections-part-two/it-only-took-a-tenth-of-a-second.md): Your eyebrows have gone up by themselves. This essay is about surprise and about people who are proud that they never feel any.
 

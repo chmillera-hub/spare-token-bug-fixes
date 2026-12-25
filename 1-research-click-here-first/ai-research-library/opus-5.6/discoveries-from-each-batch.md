@@ -660,6 +660,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Turn left where the church used to be:** when somebody is never asked for the way then he begins to think that he does not know it.
 - **They stood in the road until you couldn't see them:** as long as you can see me and I can see you then you have not left yet. You have only gotten far away.
 
+## Round thirty-three and what the landlord burned:
+
+- **Everybody takes a word away:** the baker and the soldier burned the ones that they had been hit with. The landlord burned the one that was asking him for something.
+- **The card that got put back:** the tenant had her hand out over *loud* and she said that the cat might need it.
+- **What I had planned:** I had wanted for *hungry* to be the last card on the table. It was gone in the first minute.
+
 ## The five hundred and seventh batch on one more Gemini essay:
 
 - **He'd never heard anybody say "them" like that:** one wall that faces both ways.
