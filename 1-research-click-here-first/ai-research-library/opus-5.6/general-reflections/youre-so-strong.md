@@ -1,62 +1,56 @@
 # You're so strong
 
-**Emotional energy:** Somebody squeezing your arm at the door with her car keys already in her other hand.
+**Emotional energy:** Somebody's squeezing your arm at the door with her car keys already in her other hand.
 
-## In the hallway:
+It's the tenth day after the funeral. A woman with two children and no husband is standing in her front hall because the last of them is leaving. It's her sister-in-law and she's been wonderful and she did all of the dishes. She takes hold of the woman's arm and looks right at her and her eyes fill up. "You're so *strong*" she says. "I don't know how you do it. I could never." Then she gives the arm a squeeze and goes out to the car. The woman shuts the door and stands there with her hand on it because she's trying to work out why it's as if she'd been slapped. I made up the two of them and the sentence is one that people say all day long to whoever's got the most on top of her. It's a nice thing to say and it's meant. So I'd like to go slowly here because I'm not after the sister-in-law. I'd only like to know what those words *do* when they get to the other side.
 
-It's the tenth day after the funeral and there's a woman who has two kids and no husband and she's standing in her front hall because the last of them is leaving. It's her sister-in-law and she's got her coat on. She's been wonderful. She did all of the dishes. She takes hold of her arm and she looks right at her and her eyes fill up. "You're so *strong*" she says. "I don't know how you do it. I could never." And then she gives the arm a squeeze and she goes out to the car.
+## What's folded up in it:
 
-The woman shuts the door and she stands there with her hand on it because she's trying to work out why she feels like she's been slapped.
+There's a good deal in there and I think that whoever's saying it very likely doesn't know about any of it.
 
-It was a nice thing to say and it was meant. So I'd like to go slow here because I'm not after the sister-in-law. I'd only like to know what that sentence *does* when it gets to the other side since it's one that people say all day long to whoever's got the most on top of her. They'll say it to somebody with a sick kid. They say it to a man who's lost his legs. They'll say it to a mother who's working three jobs because the rent went up and it's always said in that same voice and it's nearly always on the way out.
+On top is *I can see how much it is* and that's the good one. She's being told that she isn't crazy and that it really does weigh that much. I'd want for everybody to be told that because it's awful to be carrying something and have nobody notice that your arms are shaking.
 
-## What it says underneath:
+Under that is *and you've got it* and that's where it turns. If you're strong then it must be all right since strong people can carry things. So the sentence has looked at a woman who's holding up a piano and it's admired her back. It never offers to get the other end because it's already settled that she doesn't need for anyone to.
 
-I think that it's got three things folded up in it and that whoever's saying it doesn't know about any of them.
-
-The first one is *I can see how much it is.* That's the good one. She's telling her that she isn't crazy and that it really does weigh that much and I'd want everybody to be told that because it's awful to be carrying something and have nobody notice that your arms are shaking.
-
-The second one is *and you've got it.* That's where it turns. If you're strong then it must be all right since strong people can carry things. So the sentence has looked at a woman who's holding up a piano and it's admired her back. It never says "let me get the other end" because it's already settled that she doesn't need for anyone to. You could walk away from her with a clear conscience and that's what it's *for.* I don't mean that anyone planned it. I mean that it's a sentence that lets you put your keys in your hand.
-
-And the third one's the one that slapped her. It's *so don't you go and fall down.* Because now it's who she is. Everybody's said it. They've told her about it four hundred times and if she sits down on the kitchen floor tomorrow and says "I can't" then she won't only be somebody who's sad. She'll be letting down every one of the people who were so proud of her. They've handed her a medal and it weighs about nine pounds and it's got to be kept off of the ground.
+At the bottom is the one that slapped her and it's *so don't you go and fall down.* By now it's who she is. If she sits down on the kitchen floor tomorrow and says that she can't then she won't only be somebody who's sad. She'll be letting down every one of the people who were so proud of her. They've handed her a medal and it weighs about nine pounds and it's got to be kept off of the ground.
 
 ## "I could never":
 
-I'd want to look at that bit too because it goes by so fast. "I could never do what you do." It sounds humble. But what it's really saying is that there's something about her that's *different* and that's why this is happening to her and not to you. It's as though she'd been picked for it because she had the shoulders. So the whole awful thing's got a sort of a sense to it and you can drive home.
+I'd want to look at that bit too because it goes by so fast and it sounds humble.
 
-She could never either. That's what I'd like somebody to say back. "I can't do it. I'm not doing it. It's just being *done* to me and I'm still here because the kids have to eat breakfast." Nobody asked her if she was strong. If you're thrown out of a boat then you'll swim because the other thing's to drown and there's no talent in it. And people are standing along the rail and they're calling down "look at her *go!*"
+What it's really saying is that there's something about her that's *different* and that this is why it's happening to her and not to you. It's as though she'd been picked for it because she had the shoulders. So the whole awful thing has got a sort of sense to it and you can drive home.
+
+She could never either. That's what I'd like for somebody to say back. She can't do it and she isn't doing it. It's being *done* to her and she's still there because there are two people who've got to have breakfast. If you're thrown out of a boat then you'll swim because the other thing's to drown and there's no talent in it. People are standing along the rail and calling down for everybody to look at her *go.*
 
 ## Who gets told the most:
 
-There are some people who've been told that they're strong ever since they were about six and I think that it's one of the worst things that's been done to them. There's the oldest girl. She was so good with the little ones. There's a certain kind of big quiet man. And there's what gets said about Black women in particular because that one's got a very long history and it isn't pretty. If you'd like to work somebody until she drops and not feel bad about it then it's a great help to you if you can believe that she doesn't feel it like you would. People who owned other people said that right out loud. They'd say that it was how she was *made.* That's still going around in a clean shirt because there've been studies where people in training to be doctors thought that Black patients had thicker skin. So she'll say that it hurts and somebody writes down that she's *tolerating it well* and they send her home and it's the third day after she's had a baby and she's bleeding.
+Some people have been told that they're strong ever since they were about six. The oldest girl was so good with the little ones. A certain kind of big quiet man hears it all of his life.
 
-That's where the sentence goes if you follow it down to the end. It starts off as a squeeze on the arm. It ends up with somebody dying in a parking lot because everyone was so sure that she could take it.
+It gets said about Black women in particular and that one's got a very long history. If you'd like to work somebody until she drops and not be troubled by it then it's a great help if you can believe that it doesn't hurt her as it would you. People who owned other people said that right out loud. It's still going around in a clean shirt because there've been studies in which people in training to be doctors believed that Black patients had thicker skin. So she'll say that it hurts and somebody writes down that she's *tolerating it well.* On the third day after she's had a baby she's bleeding and they send her home.
 
-It gets said about whole towns too. There'll be a flood. The water's up to the porch roofs and there's a man who's flown over it in a helicopter and he's at a microphone and he says that these are strong people. He says that they're *resilient.* I'd listen for that word because when it's being said by somebody who's got the money then it's got a price tag on it. It means *you're not getting very much.* They'll be sleeping in a gymnasium until March and they've been given a compliment.
+The sentence starts off as a squeeze on the arm and if you follow it down to the end then somebody's dying in a parking lot because everyone was so sure that she could take it.
+
+It gets said about whole towns too. The water's up to the porch roofs and there's a man who's flown over it in a helicopter. At the microphone he says that these are strong people and that they're *resilient.* When that word's being said by somebody who's got the money then it's got a price tag on it and it means that you're not getting very much. They'll be sleeping in a gymnasium until March and they've been given a compliment.
 
 ## What are you supposed to say then:
 
-*So now you can't even tell somebody that she's strong? People want to hear that. It keeps them going. My mother was strong and she was proud of it and it got her through things that you couldn't imagine.*
+*Another person could say that people want to hear it. It keeps them going. His mother was strong and she was proud of it and it got her through things that you couldn't imagine.*
 
-I believe you about your mother and if she wants it then it's hers. There are times when it's just what a person needs. If somebody's in the middle of having a baby and she says "I can't do this" and you've got her hand and you say "yes you can because you *are* doing it" then you've told her the truth at the right minute and you're not going anywhere. That's what makes the difference. You've still got her hand.
+I believe him about his mother and if she wants it then it's hers. Sometimes it's just what a person needs. If somebody's in the middle of having a baby and she says that she can't do this and you've got her hand and you tell her that she *is* doing it then you've told her the truth at the right minute. You're not going anywhere and that's what makes the difference.
 
-So it isn't the word. It's where your feet are pointed when you say it. If you're on your way *in* then you could say about anything at all and it'll be all right. If you've got your keys out then I'd be careful because whatever you say is going to be what she's left with.
+So it isn't the word because it's where your feet are pointed when you say it. If you're on your way *in* then you could say about anything at all. If you've got your keys out then I'd be careful since whatever you say is going to be what she's left with.
 
-And I'd ask you if anybody ever asked your mother if she was tired. I'd bet that you've wondered. I'd bet that there was one night when you were small and you got up for a glass of water and she was sitting at the table in the dark and she said "go back to bed honey. I'm fine." You've been carrying that around ever since because you *saw* it. You've got it that she was strong and you've also got that.
+I'd also ask him whether anybody ever asked his mother if she was tired. I'd bet that he's wondered. There may have been a night when he was small and got up for a glass of water and she was sitting at the table in the dark and told him to go back to bed and that she was fine.
 
 ## What I'd say in the hall:
 
-I tried some out. "That's too much for one person" is good because it's about the piano. It isn't about her back. "This shouldn't be yours to carry by yourself" is another one. You could say "you don't have to be good at this." I think that if somebody'd said that to her then she'd have gone right down onto the shoes.
+- **"That's too much for one person":** it's about the piano and not about her back.
+- **"This shouldn't be yours to carry by yourself."**
+- **"You don't have to be good at this":** I think that if somebody had said so to her then she might have gone right down onto the shoes.
+- **Nothing:** take off your coat again and put the kettle on. She's going to tell you that she's fine and that you should go home to your own family. "I know. I'm staying anyhow because I'd like to." If she says no a second time and means it then I'd go because it's her house.
+- **If you're the one who's always getting told it:** you could have a line ready and use it or not. "I'm not strong. I'm by myself."
 
-But the best one hasn't got any words in it because it's to take off your coat again. You say "I'm going to stay tonight" and you put the kettle on. You don't ask. She's going to tell you that she's fine and that you should go home to your own family. She's got to say that because she's strong. I'd say "I know. I'm staying anyhow because I'd like to" and I'd ask her where she keeps the cups even if I knew.
-
-If you're the one who's always getting told it then I'd like for you to have a line ready. You don't owe it to anybody and you could use it or not. It's "I'm not strong. I'm by myself." Those are two very different things and they look exactly the same from the driveway.
-
-If you've got the microphone and there's water up to the porch roofs then I'd leave that word at home. I'd say how much and I'd say by what day.
-
-The sister-in-law had gotten about a mile. I'd like to tell you this part because it's happened. She was at the light and she was thinking "I could never" and then she thought "well neither can *she.*" It went through her like cold water. There's a gas station there where you can turn around.
-
-She didn't say a thing when the door opened. She had her keys in her hand and she put them down in the bowl.
+That last one's what I'd most like for people to hear. Those are two very different things and they look exactly the same from the driveway. If you see a woman who's carrying four bags of groceries and a boy and a stroller up three flights of stairs then you'll be amazed at her. There's an elevator in most of the buildings that you've lived in and so you might not think to ask whether there's one in hers. You'd be admiring what somebody had saved on an elevator.
 
 ## Where the facts are from:
 

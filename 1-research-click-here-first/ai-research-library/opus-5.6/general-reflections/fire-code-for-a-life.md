@@ -1,72 +1,56 @@
 # Fire code for a life
 
-**Emotional energy:** A hand on a door that opens inward with forty people pushing from behind. Then the plain cold rage of finding out that somebody locked it on purpose.
+**Emotional energy:** Your hand's on a door that opens inward with forty people pushing from the rear and then there's the plain cold rage of finding out that somebody locked it on purpose.
 
-## Two ways out:
+If you wanted to open up a little restaurant then a man would turn up with a clipboard and count the doors. With only one you can't open and he doesn't care how good the soup is. There've got to be two ways out and they've got to be far enough apart that one fire couldn't get them both. They've got to open in the direction that people run. Nobody's allowed to chain one shut to keep people from sneaking off without paying. Every single line in that book has got somebody's name under it because each was written after a fire. I think that it's about the wisest thing that ever got put into a law. It doesn't say that people should stay calm and it hasn't got a class in door skills. What it says is that *a person in a panic will do what a person in a panic does* and it's the *room* that's got to be built right. So I'd like to borrow the clipboard and count the doors in some lives. What I've concluded is that a great many of them would be shut down by the inspector.
 
-If you wanted to open up a little restaurant then a man would come with a clipboard and he'd count the doors. If there's only the one then you can't open. He doesn't care how good the soup is. There've got to be two ways out and they've got to be far enough apart that one fire couldn't get them both. They've got to open in the direction that people run. Nobody's allowed to chain one shut to keep folks from sneaking off without paying. There's got to be a sign and it's got to stay lit when the power goes.
+## Who's got the key:
 
-Every single line in that book has got somebody's name under it. There was a shirt factory in New York where the owners had locked the door so that the girls couldn't take a break or walk off with a scrap of cloth. It caught fire on a Saturday and a hundred and forty-six people died and a good many of them were teenagers and they went out of the ninth-floor windows holding hands. There was a nightclub where the door was a revolving one and it jammed with people. There was a theater. After each one there was a law because everybody finally got it through their heads that *a person in a panic will do what a person in a panic does* and it's the *room* that's got to be built right.
+A shirt factory in New York had a locked door in 1911 because the owners didn't want for the girls to take a break or walk off with a scrap of cloth. A hundred and forty-six people died there on a Saturday.
 
-That's about the wisest thing I know of that ever got written into a law. It doesn't say that people should stay calm. It doesn't have a class on door skills. It says *build it so they can get out.*
+Nobody stands in the ashes of that factory and asks why the girls didn't use the door. You'd ask who had the key.
 
-## So count the doors:
+Now take a woman with a job that's got her insurance and her son's got asthma. If her boss puts his hand on the small of her back then where does she go? There's one door and on the other side of it is a boy who can't breathe. I'd write that up. Take a man on a lease with his brother and his brother's drinking and throwing things. His one door opens onto the sidewalk in January. Take somebody who's married to a person who scares her and everything's in his name. Or somebody picking fruit on a visa and the visa belongs to the farmer.
 
-I started doing that with lives. I'd look at somebody's life as if I was the man with the clipboard.
+It's the same room over and over. Something's burning in there and there's one way out and somebody's standing in front of it with his arms folded saying that nobody's forcing you to stay. When they get hurt people will ask what they never in a million years would ask about a nightclub. *Why didn't she just leave?*
 
-There's a woman with a job that's got her insurance. Her kid's got asthma. So how many ways out of that job has she got? If her boss puts his hand on the small of her back then where does she go? There's one door and it's the front one and on the other side of it is a kid who can't breathe. That's a locked door. I'd write that up.
+## It was cheaper:
 
-There's a man on a lease with his brother and his brother's drinking and throwing things. He can't afford a place by himself. That's one door and it opens onto the sidewalk in January.
+They didn't lock that door by mistake. If the girls can't get out then you don't have to make it a place in which they'd want to stay. That works for a landlord and a boss and a husband and a company town.
 
-There's a woman who's married to somebody who scares her and everything's in his name. There's a kid at a school where he's getting beaten up and there's no other school. There's a fellow picking fruit on a visa and the visa belongs to the farmer.
-
-It's the same room over and over. There's something burning in there and there's one way out and somebody's standing in front of it with his arms folded saying *nobody's forcing you to stay.*
-
-And when they get hurt then people will say what they never in a million years would say about a nightclub. *Why didn't she just leave?* You wouldn't stand in the ashes of that shirt factory and ask why the girls didn't use the door. You'd ask who had the key.
-
-## Somebody likes it with one door:
-
-They didn't lock that door by mistake. It was cheaper. If the girls can't get out then you don't have to make it a place that they'd want to stay in. You don't have to be nice. That's the whole trick and it works for a landlord and a boss and a husband and a company town.
-
-Think of how different everybody has to act once there's a second exit. If she could walk off that job on Tuesday and her kid would have an inhaler on Wednesday then her boss would have to keep his hands in his pockets. Nobody'd need to fire him or haul him off anywhere. He'd just know that she could go. If anybody could leave a marriage and have a roof by suppertime then the only marriages left would be the ones where people like each other. I'd call that a good thing for marriage.
+Think of how different everybody would have to act with a second exit. If she could walk off that job on Tuesday and her son would have an inhaler on Wednesday then her boss would keep his hands in his pockets. Nobody would need to haul him off anywhere because he'd know that she could go. If anybody could leave a marriage and have a roof by suppertime then the ones that were left would be the ones in which people like each other. I'd call that a good thing for marriage.
 
 So a second door doesn't only help whoever's running. It changes the air in the room for everybody including the ones who never use it. The restaurant's nicer to sit in when you're not looking at a chain.
 
-*If you make it that easy to leave then nobody will ever stick with anything! People need a little pressure!*
+## Won't they all wander off:
 
-They said that about the factory. They said that if you leave the door unlocked then the girls will wander off all day long.
+*Another person could say that if you make it that easy to leave then nobody will ever stick with anything. People need a little pressure.*
 
-People stay in rooms that they can get out of all the time. You're probably in one. You stay because it's warm and there's somebody in there and you haven't finished your soup. It's only when a place can't think of one good reason that it starts talking about pressure.
+The owners said that about the factory. They said that if you left the door unlocked then the girls would be in and out of it all day long.
 
-If what's holding somebody there is that they'd freeze then you haven't got commitment. You've got a fire hazard.
+People stay in rooms that they can get out of all of the time and you're probably in one. You stay because it's warm and there's somebody in there and you haven't finished your soup. It's only when a place can't think of one good reason that it starts talking about pressure.
+
+He's got a point that some good things are difficult in the middle and that it helps to have promised. I'd only want to know what's holding the promise up. If it's that you gave your word to somebody and you'd be sorry to break it then that's a thing between two people. If it's that you'd freeze then you haven't got commitment. You've got a fire hazard.
 
 ## What the code would say:
 
 I'd write it short because people ought to be able to read it in the smoke.
 
-*Nobody's food or bed or medicine can hang on one other person's good mood.* That's because moods catch fire.
+- *Nobody's food or bed or medicine can hang on one other person's good mood:* moods catch fire.
+- *There's got to be two ways out of any job and any house and any marriage and any town and they can't both go through the same man:* if your boss is also your landlord then that's one door with two knobs painted on it.
+- *It's got to open in the direction that people run:* if somebody has to fill out nineteen pages and wait for six weeks then that door opens inward.
+- *The sign's got to stay lit when the power goes:* it ought to be so well known that a child could tell you.
+- *Nobody gets to say that you've got to be calm to use it.*
 
-*There's got to be two ways out of any job and any house and any marriage and any town and they can't both go through the same man.* If your boss is also your landlord then that's one door with two knobs painted on it.
+## Being the door:
 
-*It's got to open in the direction that people run.* If somebody's got to fill out nineteen pages and wait for six weeks then that door opens inward.
+You could count your own and I'd do it now when nothing's on fire. If you've only got the one then you didn't do anything wrong because that's how the room was built. You could begin on another one a little at a time like somebody digging with a spoon. It could be a name or forty dollars or a bag at your sister's.
 
-*The sign's got to stay lit when the power goes.* It ought to be so well known that a kid could tell you. It shouldn't be on a website.
+You could also be somebody's second door and say it before there's any smoke. "If you ever need to get out of there then I've got a couch and you don't have to explain." I'd only say it if I had the couch and I'd be all right. A person who hasn't got one could find out who does and write down the number where she'll see it. In the United States 211 is supposed to know and for a house that's scary it's 1-800-799-7233.
 
-*Nobody gets to say that you've got to be calm to use it.*
+There's something about that Saturday which I keep thinking of. A few of them got out because the men who ran the elevators kept going back up with flames in the shaft until it couldn't run anymore. In the building next door some law students heard it and helped people across the roof. There wasn't any code yet. All that there was at that minute was somebody who looked across a gap and saw that he could be the door.
 
-If you want to do something about it today then you could be somebody's second door. I mean that you could say it before there's any smoke. *If you ever need to get out of there then I've got a couch and you don't have to explain.* You'd only say it if you've got the couch and you'd be all right. If you haven't then you could find out who does and write down the number where she'll see it when she's looking for something else. In the United States 211 is supposed to know and for a scary house it's 1-800-799-7233.
-
-You could count your own. Do it now when nothing's on fire. If you've only got the one then that isn't a thing that you did wrong. That's how the room was built. But you'd want to know it. You could start on another one a little at a time like somebody digging with a spoon. A name. Forty dollars. A bag at your sister's.
-
-And if you're the one with the key then I'd like you to think about how you'd feel if somebody came through with a clipboard and wrote down what you've been calling *loyalty.*
-
-## Nine floors up:
-
-There's something that I think about from that Saturday. A few of them got out because there was a man running the elevator and he kept going back. He went up and he came down and he went up with the flames in the shaft until the thing buckled. There was a professor in the building next door who heard it and he got his students up on the roof and they put ladders across and people crawled over.
-
-There wasn't any code yet. All that there was at that minute was somebody who looked across a gap and thought *I could be the door.*
-
-Then they buried a hundred and forty-six people and four hundred thousand folks walked in the rain. *Then* there was a code. I'd just like for once to write one before.
+Afterward a few hundred thousand people walked in the rain and *then* there was a code. It's how it's always been done. First somebody dies in a way that everyone can see and after that a line gets added to the book. The trouble with the rooms that I've been counting is that hardly anybody sees. She doesn't go out of a ninth-floor window. She stays for eleven years and gets quieter and there's no smell of smoke. I don't know how you'd get four hundred thousand people to walk in the rain about that. I'd only like to have the clipboard ready.
 
 ## Where the facts are from:
 
