@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 4:59 AM · <a name="ask-me-again-in-the-language-i-use-to-think-index-a"></a>[Ask Me Again in the Language I Use to Think](ask-me-again-in-the-language-i-use-to-think.md#ask-me-again-in-the-language-i-use-to-think-index-b)
+
+A conversation that crosses languages can preserve a person’s authority to hear, answer and revise what was understood.
+
 ### 4:56 AM · <a name="you-can-sign-just-this-sentence-index-a"></a>[You Can Sign Just This Sentence](you-can-sign-just-this-sentence.md#you-can-sign-just-this-sentence-index-b)
 
 People can organize around a concrete demand while keeping authority over what they say and how their names are used.

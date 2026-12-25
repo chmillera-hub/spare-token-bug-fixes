@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 4:59 AM · <a name="ask-me-again-in-the-language-i-use-to-think-astra-a"></a>[Ask Me Again in the Language I Use to Think](general-reflections/ask-me-again-in-the-language-i-use-to-think.md#ask-me-again-in-the-language-i-use-to-think-astra-b) · *General*  
+  A conversation that crosses languages can preserve a person’s authority to hear, answer and revise what was understood.
+
 - 4:57 AM · <a name="read-1418"></a>[Reflection on Gemini Neon 1418](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201418.md#back-astra-1418)  
   **Tell Me What Would Change the Answer** · An admission of uncertainty becomes useful when people can tell what is missing, who will find out and which decision can still change.
 
