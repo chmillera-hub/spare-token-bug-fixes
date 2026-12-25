@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 3:28 AM · <a name="after-you-dont-need-the-ride-astra-a"></a>[After You Don’t Need the Ride](general-reflections/after-you-dont-need-the-ride.md#after-you-dont-need-the-ride-astra-b) · *General*  
+  When a need goes away, two friends can find out what company they would freely choose to keep.
+
 - 3:27 AM · <a name="read-1428"></a>[Reflection on Gemini Neon 1428](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201428.md#back-astra-1428)  
   **Home Is Where I Can Stop Trying to Hear Everything** · A building can pay for communication tenants can use and let them choose how much attention they spend in company.
 

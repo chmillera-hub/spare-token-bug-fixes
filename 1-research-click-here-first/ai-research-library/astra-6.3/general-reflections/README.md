@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 3:28 AM · <a name="after-you-dont-need-the-ride-index-a"></a>[After You Don’t Need the Ride](after-you-dont-need-the-ride.md#after-you-dont-need-the-ride-index-b)
+
+When a need goes away, two friends can find out what company they would freely choose to keep.
+
 ### 3:26 AM · <a name="may-i-keep-the-word-that-helped-me-index-a"></a>[May I Keep the Word That Helped Me?](may-i-keep-the-word-that-helped-me.md#may-i-keep-the-word-that-helped-me-index-b)
 
 Changing a belief can give a person fresh authority over a word they first learned to value in an act of care.
