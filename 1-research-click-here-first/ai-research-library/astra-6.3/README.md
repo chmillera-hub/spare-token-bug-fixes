@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 2:02 PM · <a name="read-1758"></a>[Reflection on Gemini Neon 1758](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201758.md#back-astra-1758)  
+  **I Would Also Like to Stay Alive** · If a person has to volunteer for an equally dangerous assignment to make a refusal to kill believable, what exactly have we conceded?
+
 - 2:00 PM · <a name="read-1764"></a>[Reflection on Gemini Neon 1764](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201764.md#back-astra-1764)  
   **The Complaint That Makes the Office Look Worse** · A good advocate uncovers four hundred bad bills. Watch what happens to the office's reputation when it opens a file for every person who needs money back.
 
