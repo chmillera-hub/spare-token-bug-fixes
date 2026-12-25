@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**884 of 1494 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**885 of 1494 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 3:12 AM · <a name="read-1434"></a>[Reflection on Gemini Neon 1434](Reflection%20on%20Gemini%20Neon%201434.md#back-react-1434)  
+  **Let the Person With the Name Tag Keep Their Answer** · A role can protect someone’s privacy, and a friendly exchange stays free when both people get to decide how far it goes. [Source](../../Gemini%20Neon/Reflections/1020-1500/1434%20Why%20Being%20Seen%20Strictly%20as%20a%20Role%E2%80%94Employee%2C%20Customer%2C%20Patient%2C%20Tenant%E2%80%94Slowly%20Starves%20the%20Human%20Soul%20-%20Remembering%20How%20to%20Greet%20the%20Person%20Behind%20the%20Nametag.md)
 
 - 3:10 AM · <a name="read-1435"></a>[Reflection on Gemini Neon 1435](Reflection%20on%20Gemini%20Neon%201435.md#back-react-1435)  
   **Give the First Buyer Time to Sleep on It** · A head start for a resident matters when it comes with financing, an honest look at the building and freedom to decline. [Source](../../Gemini%20Neon/Reflections/1020-1500/1435%20The%20Starter%20Home%20Turned%20Into%20a%20Corporate%20Short-Term%20Rental%20-%20How%20Investor%20Speculation%20Locked%20an%20Entire%20Generation%20Out%20of%20Putting%20Down%20Roots.md)
