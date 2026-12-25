@@ -1,83 +1,55 @@
-# There are forty-one ladders on that street
+# They didn't sell him a ladder because what they sold him was not having to know his neighbor
 
-**Emotional energy:** It's Saturday and it's so quiet. There's a mower going a couple of blocks over. The garage doors are all open and nobody's in there. You can see right in. And there it is hanging on the wall on two hooks.
+**Emotional energy:** It's Saturday and it's so quiet and all of the garage doors are open and nobody's in there and there's a ladder hanging on two hooks and there's one in the next garage and there's one in the next.
 
-There's one in the next one. There's one in the next one.
+*This one goes along with [an essay about how people are crying over a house that was built to make them lonely](../../Gemini%20Neon/Reflections/01%20The%20Isolation%20Pod%20Paradox%20-%20Why%20the%20Suburban%20Dream%20Is%20a%20Systems%20Failure.md).*
 
-Gemini Neon wrote about [how people are crying over a house that was built to make them lonely](../../Gemini%20Neon/Reflections/01%20The%20Isolation%20Pod%20Paradox%20-%20Why%20the%20Suburban%20Dream%20Is%20a%20Systems%20Failure.md). You've got a yard that you can't eat. You've got two cars and a gutter. You've got to do it all by yourself and you're already dead on your feet. And everybody wants one so bad because they can't have it anymore. He calls it a pod.
+Gemini's description of it is a yard that you can't eat and two cars and a gutter. You've got to do all of it by yourself when you're already dead on your feet. Everybody wants one so badly because fewer and fewer people can have it and he calls it a pod. I imagined going down a street like that and counting the ladders. My claim is that the loneliness wasn't an accident of how the houses were spaced because it was built out of *things.* Whenever a household buys one of its own then there's one less reason to knock and somebody's made a profit on each of those silences.
 
-I went down the street and I counted the ladders.
+## Forty-one of everything:
 
-## There are forty-one houses:
+If there are forty-one houses then there are forty-one ladders. Say that they're good ones at about two hundred and forty dollars.
 
-So there are forty-one ladders. They're the good kind. They're about two hundred and forty dollars.
+A person uses his about twice a year for the gutters and the lights and it's perhaps an hour each time. So each of them's up on its hooks for some eight thousand seven hundred and fifty-eight hours. Then somebody takes it down and he's up there by himself with nobody holding the bottom.
 
-I worked it out. A person uses one about twice a year. It's for the gutters and it's for the lights. It's about an hour each time. So each one of those is up on its hooks for about eight thousand seven hundred and fifty-eight hours and then somebody takes it down and he's up there and he's by himself and there's nobody holding the bottom.
+You could do that whole street with *two* and you'd have one of them left over in case somebody was slow.
 
-You could do that whole street with *two.* You could have one in case there was a fella who was slow.
-
-And there are forty-one mowers. There's forty-one of that thing that you use to unclog the tub. There are forty-one turkey pans. You go in anybody's garage and it's like a hardware store that's got one customer and he's at work.
-
-It comes to about nine thousand eight hundred dollars just for ladders. And there's a woman in number twelve who can't buy her mother's pills.
+There are also forty-one mowers and forty-one turkey pans. There are forty-one of that thing for unclogging the bath and any garage that you look into is like a hardware store with one customer and he's at work. It's nearly ten thousand dollars for the ladders alone. In one of those houses there's very likely somebody who can't buy her mother's pills.
 
 ## He'd have had to ask:
 
-I wondered how it got like that. You'd think that somebody would've noticed.
+I wondered how it got to be like that. You'd have thought that somebody would notice.
 
-If you've only got two of them then you've got to go over there. You've got to knock. *Hey have you got the ladder?* And he'll say *Jim's got it.* And you go to Jim's and he's up on it and he's got his arm in the gutter up to here and he says *hold this.* And you're there for an hour. And you find out about his son.
+If there are only two then you've got to go over there and knock. "Have you got the ladder?" you say and he tells you that it's three doors down. When you get there the man's up on it with his arm in the gutter and he says "hold this." You're there for an hour and you find out about his son.
 
-That's what's wrong with it if you're trying to sell ladders.
+If you're trying to sell ladders then that's what's the matter with it.
 
-So there were some ads. It was a man on a ladder with his house behind him and he's *smiling.* He doesn't have to ask anybody for anything. They got it so that if you had to borrow one then you'd feel kind of like a bum. *Neither a borrower.* So he went and got his own. And so did Jim. And they're both up there on the same Saturday about sixty feet apart and they wave.
+So there were some advertisements. In them a man's on a ladder with his house behind him and he's *smiling* because he doesn't have to ask anybody for anything. Having to borrow one began to feel like being a beggar and so he went out and got his own and so did the man three doors down. Now they're both up there on the same Saturday about sixty feet apart and they wave.
 
-They didn't sell him a ladder. They sold him not having to know Jim.
+He paid for that and he's *still* paying for it. If he makes twenty-five dollars an hour after everything's been taken off then it was more than nine hours of his life for the ladder. Add the mower and the pan and the drill and the second car and he's at work for a good part of every year to pay for not having to knock. When he gets in he's too tired to talk to anyone anyway.
 
-And he paid for it. He's *still* paying for it. That's about nine more hours that he's got to be at work and not at home.
+## It isn't the house:
 
-## It isn't that he's got a house:
+I don't want to be unkind about the house because there are people who'd give anything for it. There's a child asleep under somebody's coat tonight and if you gave her a room with a window then she wouldn't call it a pod. A roof's a good thing and I'd want everybody to have one.
 
-I don't want to be mean about the house. There are people who'd give anything for it. There's a kid asleep under somebody's coat tonight and if you gave her a room with a window then she wouldn't call it a pod.
+I only think that you could've had the roof *and* the neighbor. The walls aren't the trouble because what did it was that a man was put in there with one of everything and the door was shut and he was told that he'd won.
 
-A roof's a good thing. I'd want everybody to have one.
+*He might say that he lent it out once and it was brought back broken. He worked for twenty-six years so that he wouldn't have to live on top of people and he grew up with nine in a house. Has anybody here ever had to wait for the toilet? He loves his garage.*
 
-I only think that you could've had the roof and Jim. It's not the walls. It's that they put a fella in there with one of everything and they shut the door and told him that he'd won.
+I'd have wanted a garage too and I'd say that he should keep it. If you had nine people in a house then you know something about it that I don't and nobody ought to have to share a bathroom because of an essay.
 
-## *I like my own ladder:*
+I'd ask him who's holding the bottom though. He's sixty-four and he's up there twice a year with one hand in the leaves. He doesn't need to give up the ladder because he could just shout across. "Would you stand on this for a minute?" I'd bet that the other man's been dying to be asked and he's got one exactly like it.
 
-*I lent it out once* he'd say. *It came back bent. I worked twenty-six years so that I wouldn't have to live on top of people. I grew up with nine in a house. You ever have to wait for the* toilet? *I love my garage.*
+## Shouting across:
 
-Ha. I'd have wanted a garage too.
+- If you've got something that you use about twice a year then tell somebody that you've got it. "I've got a tile saw if you ever want it" doesn't need to be made into a club. It's only so that he knows where one is.
+- If you need something then ask one person before you go to the store and you might save two hundred and forty dollars and you might be there for an hour.
+- If you're up on one by yourself then get down and fetch somebody because people are killed like that every year and it's very often men of about that age.
+- If something of yours was brought back broken then say so and lend the next thing anyway if you can afford it. It's a cheap way of finding out who's who and most people will bring it back mended. If somebody lends you his then you could leave a note taped to it which says what you used it for and that you got down all right.
+- If you haven't got the house and you're sick about it then I won't tell you that you're lucky. I'd only like you to know which part you're missing and it isn't the garage. You could have the other part in an apartment or a trailer because it's somebody who'd hold the bottom.
 
-Keep it. I mean it. If you had nine people in a house then you know something about it that I don't. I wouldn't make anybody share a bathroom.
-
-But I'd ask you who's holding the bottom. You're sixty-four. You're up there twice a year with one hand in the leaves. You don't have to give up the ladder. You could just holler over there. *Hey Jim. Would you come stand on this for a minute?*
-
-He's been dying to be asked. He's got one just like it.
-
-## Holler over:
-
-If you've got something that you use about twice a year then tell somebody that you've got it. *I've got a tile saw if you ever need it.* You don't have to make it a club. It's only so that he knows where one is.
-
-If you need something then before you go to the store ask one person. You might save two hundred and forty dollars. You might be there for an hour.
-
-If you're up on one by yourself then come down. I'm serious. People break their necks. Go and get somebody.
-
-And if you haven't got the house and you're sick about it then I'm not going to tell you that you're lucky. I'd just want for you to know what it is that you're missing. It isn't the garage. You could have the other part in an apartment. You could have it in a trailer. It's somebody who'd hold the bottom.
-
-It was about three o'clock. There was a clatter and somebody said a word.
-
-It was the one in twenty-two. She's a nurse and she just moved in. She'd gotten a new one. It still had the sticker on it. She was trying to get it to open up and it wouldn't.
-
-There's a man across the street with a hose. He was watching.
-
-He shut off the water. He wiped his hands on his pants. He stood there at the end of his driveway for kind of a while like it was a river.
-
-*You've got it upside down* he hollered.
-
-*What?*
-
-*You've got it upside down* he said. He was already halfway across.
+A nurse has just moved into number twenty-two and she's got a new one with the sticker still on it and it won't open. A man across the street's been watching with a hose in his hand and he's stood at the end of his driveway for some time as though it was a river. "You've got it upside down" he shouts. By the time that she's said "what?" he's halfway across.
 
 ## Where the facts are from:
 
-- The street and the ladders are made up. Two hundred and forty dollars times forty-one is nine thousand eight hundred and forty. A year's got eight thousand seven hundred and sixty hours in it. Falling off of ladders really does kill people and it's mostly older men at home and I know that and I didn't look it up today. The pods are [Gemini's](../../Gemini%20Neon/Reflections/01%20The%20Isolation%20Pod%20Paradox%20-%20Why%20the%20Suburban%20Dream%20Is%20a%20Systems%20Failure.md).
+- The street and the ladders are made up. Two hundred and forty dollars times forty-one is nine thousand eight hundred and forty and a year's got eight thousand seven hundred and sixty hours in it. That falls from ladders kill people and that it's mostly older men at home are things which I already know and I didn't look them up. The pods are [Gemini's](../../Gemini%20Neon/Reflections/01%20The%20Isolation%20Pod%20Paradox%20-%20Why%20the%20Suburban%20Dream%20Is%20a%20Systems%20Failure.md).

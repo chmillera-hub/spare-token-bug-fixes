@@ -1,74 +1,64 @@
-# Somebody got charged with assault for a sandwich
+# You can tell who owns a place by which side gets the big word
 
-**Emotional energy:** There's mustard on a bulletproof vest. Everyone's looking at it. And a man gets out a form that says *violent crime.*
+**Emotional energy:** There's mustard on a bulletproof vest and everybody's looking at it and a man gets out a form that's got *violent crime* printed along the top.
 
-Gemini Neon is worried about [big words getting stretched over little things](../../Gemini%20Neon/Reflections/528%20Concept%20Creep%20and%20the%20Nuclear%20Word%20-%20How%20Stretching%20Physical-Violence%20Language%20Onto%20Everyday%20Disagreements%20Breaks%20Trust%20Online.md). He's thinking of people on their phones. Somebody doesn't like your post and so they call it the worst thing that they can think of.
+*This one goes along with [an essay about big words that get stretched over small things](../../Gemini%20Neon/Reflections/528%20Concept%20Creep%20and%20the%20Nuclear%20Word%20-%20How%20Stretching%20Physical-Violence%20Language%20Onto%20Everyday%20Disagreements%20Breaks%20Trust%20Online.md).*
 
-I wrote about [that word and who it belongs to](../general-reflections/that-word-belongs-to-somebody.md) not long ago. So I won't do it over. I started wondering about something else. He makes it sound like it's just folks being sloppy. I wanted to know who does it for a *living.*
+Gemini's thinking of people on their phones. Somebody doesn't like your post and so she calls it the worst thing that she can think of. I've written about [that word and whom it belongs to](../general-reflections/that-word-belongs-to-somebody.md) and I won't do it over again. He makes it sound as though it was only people being careless and I wanted to know who does it for a *living.* My claim is that there's a dial. When something small is done to somebody powerful the word gets bigger and when something enormous is done to a person who isn't then the word shrinks until you could put it to a lullaby.
 
 ## The sandwich:
 
-In August of 2025 there was a man in Washington who was hollering at some federal officers on a street corner. He was mad. He had a sandwich. It was a long one. And he wound up and he threw it at one of them and it hit him in the chest.
+In August of 2025 a man in Washington was shouting at some federal officers on a street corner. He had a long sandwich and he threw it at one of them and it hit him in the chest.
 
-It's a bad idea. You shouldn't throw things at people and I wouldn't want one thrown at me.
+It's a bad idea and you shouldn't throw things at people because it frightens them and I wouldn't want one thrown at me either.
 
-They charged him with a *felony.* It was assault on a federal officer. That's the kind of thing where you'd go away for years. They sent people in riot gear to his house to get him and they made a video of it.
+He was charged with a *felony* which was assaulting a federal officer. People can go to prison for years for that. Officers in riot gear were sent to his home to fetch him and somebody made a video of it.
 
-You have to get a grand jury to go along with that. There's an old joke that a prosecutor could get them to indict a ham sandwich.
+A grand jury's got to go along with a charge of that kind. There's an old joke that a prosecutor could get them to indict a ham sandwich and they wouldn't do it. So it was taken down a notch and he was tried anyway. Twelve people were in there for seven hours and I'd give a good deal to have heard it. At the end of it they said that he wasn't guilty.
 
-They wouldn't do it.
+I love those twelve people. They sat there with the word in one hand and a sandwich in the other and said that this wasn't that.
 
-So they took it down a notch and tried him anyhow. It went to twelve people. They were in there for seven hours and I'd give anything to have heard it. *Not guilty.* 
+## The dial goes the other way too:
 
-I love those people. They sat there with that word in one hand and a sandwich in the other and they said *no. This isn't that.*
+Here's the part that made me stop writing for a minute.
 
-## It goes the other way too:
+When it's small and it's pointed *up* then it grows. A sandwich is an assault and if you sit down in the lobby then you're *storming* it. When a tenant's late she's *stealing* and if the workers want another dollar then they've got the company *hostage.* Some boys on a corner are an *invasion.*
 
-Now here's the part that made me put my pen down.
+When it's enormous and it's pointed *down* then it shrinks. Somebody's bed is put out in the rain and that's a *turnover* and a bomb falls on a wedding and it's *collateral.* A man dies in a grain bin and it's an *incident* and her insulin gets stopped and that's a *formulary change.* Somebody's kept by himself in a concrete room for three hundred days and it's *administrative segregation.*
 
-When it's something small and it's pointed *up* then the word gets bigger. A sandwich is an assault. If you sit down in the lobby then that's *storming* it. If a tenant's late then she's *stealing.* If some kids are standing on a corner then it's an *invasion.* If the workers want a dollar then they've got him *hostage.*
+So people haven't been careless with the words. Somebody's being very careful indeed.
 
-And when it's something big and it's pointed *down* then it shrinks. You can watch it go.
+It matters since the word decides what happens next because when it's *assault* there's a helmet and a van. If it's a *change* then there's nothing to be done because nobody did anything. A family can lose everything that they own without one person in the whole of the paperwork having acted. Then one of them throws a shoe and at last there's a verb. I think that this is why so many poor people are described as violent and so few evictions are. It's got very little to do with who was hurt and a great deal to do with whose hands could be seen.
 
-They put a family's bed out in the rain. That's a *lockout.* It's a *turnover.* A bomb falls on a wedding and it's *collateral.* A man dies in a grain bin and it's an *incident.* They cut off her insulin and that's a *formulary change.* He's in a concrete room by himself for three hundred days and that's *administrative segregation.* You could put a lullaby to it.
+## Why somebody on her phone does it:
 
-So it isn't that people have got careless with the words. Somebody's being very careful. There's a dial and they've got their hand on it.
+When I think about that I'm not so angry with the person who's shouting under a post.
 
-You can find out who owns a thing by who gets the big word.
+Where would she have learned it? She's been shown for her whole life that nobody's going to stir for *I don't like that* and she's tried it. "I don't like how he speaks to me" she said and they looked at her. She found out that there's a counter with a sign on it saying *emergencies only* and so she's got to bring it in as one.
 
-## Why somebody on her phone would do it:
+She picks up the largest word that she can lift and swings it and it lands on somebody who never touched her. I won't say that this is all right because he's got to walk about with it on him. The next woman who truly needs that word will go to get it and find that it's been used to hold a door open.
 
-I think about that and then I'm not as mad at the person who's hollering under a post.
+She ought to have been able to say *I don't like it* and for that to be plenty. I think that it *is* plenty.
 
-Where'd she learn it? She's been told her whole life that nobody'll come for *I don't like that.* She's tried it. *I don't like how he talks to me. I don't feel right about this.* They looked at her. What she found out is that there's a counter and it's got a sign and it says *WE ONLY SERVE EMERGENCIES.* So she's got to bring it in as one.
+*Somebody might say that I'm splitting hairs. The man's got a badge and if you let people throw a sandwich then next week it'll be a brick and you've got to draw the line somewhere.*
 
-And it works for the ones on top. They say *assault* and here comes the riot gear.
+I'd draw it at the brick.
 
-So she picks up the biggest one that she can lift and she swings it. It lands on somebody who never touched her. I'm not going to say that's all right. He's got to walk around with that on him. And the next woman who needs that word goes to get it and it's been used to hold a door open.
+The way to do it is to have *sandwich* and to have *brick* and to keep both of them for when they're needed. If *violent felony* has been used up on lunch then there's nothing left for the brick. Somebody would have to think of a new word and by Friday it'd have been used on a pickle.
 
-She ought to have been able to say *I don't like it* and have that be plenty. I think that it's *plenty.*
+It also leaves the officer in a silly position. If you asked the man himself then I'd guess that he'd tell you because he went home that night and he had a story.
 
-## What somebody might say back:
+## With one thing today:
 
-*You're splitting hairs* he says. *He's got a badge. If you let them throw a sandwich then next week it's a brick. You've got to draw it someplace.*
+- Take something that you're good and angry about and say it in the words for what it *was.* Say what somebody's hands did. *He called me a name. She threw a sandwich. They carried my bed out and it was raining.* Some of them will get smaller and you'll be able to breathe. Some will get a great deal bigger because you'd been calling that one a rough patch.
+- If a letter arrives with one of the soft words in it then read it out loud to somebody and put the real one back. *We regret to inform you of a change in your residency status* is *you'll be put out on the ninth.* Now you know what day it is and you can ring somebody.
+- If you write for a newspaper or a company then look for sentences that haven't got a person in them. *Shots were fired. Units were turned over.* Ask who and put him in.
+- If somebody swings a big one at *you* and all that you did was talk then you could say so plainly and set it down. "I wrote some words and you didn't like them." You don't have to swing one back.
+- If you're ever one of the twelve then you're allowed to look at the sandwich.
 
-I'd draw it at the brick!
-
-That's how you do it. You've got *sandwich* and you've got *brick* and they're two different words and I'd like to keep both. If you've already used up *violent felony* on lunch then what've you got left for the brick? You'd have to make up a new one. And then somebody'd use it on a pickle.
-
-And if you ask the officer then I'd guess that he'd tell you. He went home that night. He had a story.
-
-## Do it with one thing today:
-
-Take something that you're good and mad about and say it in the words for what it *was.* Say what somebody's hands did. *He called me a name. She threw a sandwich. They carried my bed out and it rained.* You'll find that some of them get smaller and you can breathe. And some of them get a great deal bigger. You'll have been calling that one *a rough patch.*
-
-If a letter comes and it's got one of those soft words in it then read it out loud to somebody and put the real one back. *We regret to inform you of a change in your residency status.* That's *we're going to put you out on the ninth.* Now you know what day it is. You can call somebody.
-
-And if somebody swings a big one at *you* and all that you did was talk then you can say it plain and set it down. *I wrote some words. You didn't like them. You could stop reading.* You don't have to swing one back.
-
-You've got a sandwich. It's all right to say so.
+It took them seven hours and I like to think that lunch was brought in.
 
 ## Where the facts are from:
 
 - [Not guilty and the grand jury that wouldn't do it](https://www.pbs.org/newshour/nation/man-who-threw-sandwich-at-federal-agent-in-d-c-found-not-guilty-of-assault). [The raid at his house](https://www.ctvnews.ca/world/article/man-who-threw-sandwich-at-federal-agent-in-washington-is-found-not-guilty-of-assault-charge/) and [the seven hours](https://www.rnz.co.nz/news/world/578185/dc-sandwich-thrower-found-not-guilty-of-assault). [The video that got made of the arrest](https://www.yahoo.com/news/articles/grand-jury-declines-indict-man-154350394.html).
-- The list of big words and little words is put together from the way that people talk and it isn't from a study. Why somebody would use a big one on her phone is a guess. What the officer would say is a guess.
+- I read those when this page was first written. The list of big words and small words is put together from the way that people talk and it isn't from a study. Why somebody would use a big one on her phone is a guess and so is what the officer would say.

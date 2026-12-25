@@ -1,69 +1,59 @@
-# A building can't be tired
+# A person can say that she's all used up and a company with four billion dollars can't
 
-**Emotional energy:** She's got her shoes off. She's got a wet washcloth on her eyes. The phone lights up and she looks at it with one eye and she types *I can't tonight. I'm all used up. I love you.* And she turns it over.
+**Emotional energy:** You've got your shoes off and a wet washcloth on your eyes and the phone lights up and you look at it with one eye and type that you can't tonight and that you love her and then you turn it over.
 
-Good. I hope that she sleeps till ten.
+*This one goes along with [an essay about words that were made for healing and how people use them to get out of things](../../Gemini%20Neon/Reflections/00-Boundary-Washing%20and%20Paywalled%20Empathy%20-%20How%20Modern%20Buzzwords%20Justify%20Abandoning%20Struggling%20People.md).*
 
-And there's another one on another phone. *At this time we do not have the capacity to assist with your request. We appreciate your understanding of our boundaries.*
+Good. I hope that you sleep until ten. Before I say one other thing about Gemini's page I'd like to go and stand next to whoever's got that washcloth. My claim has two halves and the first is the more important. When a person says what she can and can't do with her own evening then that's the end of it and nobody gets to ask whether it was a *real* reason. The second is that some very large organizations have noticed how well the words work and have started wearing them.
 
-That's from the gas company.
+## She's got one back and one head:
 
-Gemini Neon wrote about [how people have gotten hold of some words that were made for healing and they're using them to get out of things](../../Gemini%20Neon/Reflections/00-Boundary-Washing%20and%20Paywalled%20Empathy%20-%20How%20Modern%20Buzzwords%20Justify%20Abandoning%20Struggling%20People.md). I read it over a couple of times. And before I say one other thing I'd like to go and stand next to the woman with the washcloth.
+She doesn't owe anybody anything tonight. I'd like that to be in the largest letters on here.
 
-## She's got a body:
+She needn't say why and she doesn't have to be ill enough and if she says that she can't then she can't. She may have been on her feet since five. Somebody might have hurt her a long time ago and there's a certain sort of phone call which she doesn't take any more and she may only want to watch her program. It's hers because she's got one back and one head and she's the one who's got to sleep in them.
 
-She doesn't owe anybody anything tonight. I'd like that to be the first thing on here and I'd like for it to be in the biggest letters.
+If anybody's ever told you that you were being cold because you turned the phone over then I'd say that he was wrong and I'd say it to his face. I don't want anything on this page to be used against her. If somebody tries it then you can tell him that I said so.
 
-She doesn't have to say why. She doesn't have to be sick enough. If she says *I can't* then she can't. Nobody gets to hold it up to the light and say *well is that a REAL one?* She's been on her feet since five. It might be that somebody hurt her a long time ago and there's a certain kind of a phone call that she doesn't take anymore. It might be that she just wants to watch her program. It's hers. She's got one back and one head and about sixteen hours and then she's got to lie down or she'll die.
+## Then there's the gas company:
 
-If anybody ever told you that you were being cold because you turned the phone over then I'd say that they were wrong and I'd say it to their face.
-
-I don't want anything that's on this page to get used against her. If somebody tries it then you can tell them that I said so.
-
-## And then there's the gas company:
+*At this time there isn't the capacity to assist with your request* a letter says. *Thank you for respecting these boundaries.*
 
 It hasn't got a back.
 
-That's what I noticed. You take a word that belongs to a person with a washcloth on her eyes and you put it in the mouth of something that's eleven stories tall. *Capacity.* It's got four billion dollars! It can't be *all used up.* It never had a mother. There's nobody in there who's lying down.
+What struck me is that somebody took a word that belongs to a woman with a washcloth on her eyes and put it in the mouth of something that's eleven stories tall. It's got four billion dollars and so it can't be *all used up.* There's nobody in there who's lying down.
 
-Somebody in an office heard that word. I'd bet you that it was at a training. And he thought *huh. Nobody argues with that one.* You can't! If you say *no I need you to turn my heat on* then you sound like you're not respecting somebody. You feel bad. You're standing there in your coat in your own kitchen and you say *oh. Okay. I'm sorry to bother you.*
+I'd bet that somebody in an office heard the word at a training. *Nobody argues with that one* he thought. You can't because if you say "no I need my heat turned on" then you sound as if you weren't respecting somebody. You're standing there in your coat in your own kitchen and you say "oh all right and I'm sorry to have bothered you." So now you've apologized to a *building* and it didn't even notice.
 
-You apologized to a *building.*
+I think that it's a dirty thing to do to that word because she needs it. It's about the only door that she's got and it's been taken off its hinges and hung on a bank. The next time that she uses it herself somebody will roll his eyes because he heard it last from his insurance company.
 
-That's a dirty thing to do to that word. She needs it. It's about the only door that she's got and they went and took it off of the hinges and they hung it on a bank.
+## How you'd tell them apart:
 
-## How you'd tell:
+I worked on this for a while and I think that it goes like this.
 
-I worked on this one. I think it goes like this.
+If it's a person and she's saying what she can do with *herself* then it's hers and you leave it alone.
 
-If it's a person and she's saying what *she* can do with her own self then it's hers. You leave it alone.
+If somebody's got the only key to the food or the heat or the bed and he's paid to open it then it's another matter. When he says that he isn't *comfortable* with it then it isn't about him at all because nobody's asking for his evening. You're asking for the *heat* and somebody else could turn the knob while he has a rest.
 
-If it's somebody who's got the only key to the food or the heat or the bed and he's getting paid to open it and he says that he's *not comfortable* with that then it isn't about him at all. You're not asking him for his evening. You're asking for the *heat.* He could be as tired as he likes. Somebody else could turn the knob.
+The girl who answers the phones for them *is* a person. She was given the sentence and told to say it and she's saying it at the end of a ten-hour day. She could do with some of that boundary herself and she'd be fired for it. So the company hasn't only borrowed the word because it's made sure that the one human being in the conversation isn't allowed to use it.
 
-And if it's the girl who answers the phone for them then she *is* a person. She's all used up. They gave her the sentence and they told her to say it and she's saying it with a washcloth on her eyes. She could use some of that boundary herself. They'd fire her.
+*A woman who runs a clinic might say that there are still people in there and she's got four counselors and three hundred on the list. When she says that there's no capacity she isn't being cute because she's watching them burn out. If she doesn't say no then there won't be anybody left to say yes.*
 
-## *It's still people in there:*
+I hear her and that's a true one and I'd never put her in with the gas company.
 
-*I run a clinic* she'd say. *I've got four counselors and there are three hundred on the list. When I say that there's no capacity then I'm not being cute. I'm watching them burn up. If I don't say no then I won't have anybody left to say yes.*
+She's got four and there are three hundred and she didn't do that. I only wish that she could put the rest of it on there. *I've got four people and I need thirty and this is the office that won't pay for them. Here's the number.* Then whoever's reading it would know that it isn't about him and he'd know that somebody wanted to see him. He might even ring the number for her while he waits.
 
-I hear you. That's a true one. I'd never put you in with the gas company.
+That's another way of telling them apart. If it's a true shortage then the person who's short will generally be glad to tell you who caused it. A building won't because there's usually a shareholder at the end of that sentence.
 
-You've got four and there are three hundred. You didn't do that. I only wish that you could put the rest of it on there. *I've got four people and I need thirty and here's who won't pay for them. Here's his number.* Then whoever's reading it would know that it isn't him. He'd know that somebody wanted to see him. He might even call that number for you while he waits.
+## Turning it over:
 
-## Turn it over:
+- If you're worn out tonight then turn it over. You needn't finish this page since it'll be here.
+- If a friend tells you that she can't then "all right and I love you and go to sleep" is the best thing that you could write back. After that find somebody else who's up. If you've only got the one then that isn't her fault and it isn't yours either because there ought to be more people round the two of you.
+- If a *company* tells you about its boundaries then you could say it back plainly. "I'm not asking how anybody feels and I need to know who can turn it on. What's your supervisor's name?" You can be kind to the girl while you do it. "I know that it isn't you" takes a second.
+- A lot of states don't allow somebody's heat to be shut off in the winter or when a person in the house is ill. Ask about that by name and ring 211.
+- If you've got nobody tonight then 988 answers calls and texts at any hour in the United States. You could read about how they do things on their website beforehand so that you know what to expect.
 
-If you're worn out tonight then turn it over. You don't have to finish this page. It'll be here.
-
-If a friend tells you that she can't then the best thing that you could write back is *okay. I love you. Sleep.* Then find you somebody else who's up. If you've only got the one then that isn't her fault and it isn't yours either. There ought to be more of them.
-
-If a *company* tells you about its boundaries then you could just say it back plain. *I'm not asking how you feel. I'm asking who can turn it on. What's your supervisor's name?* You don't have to be ugly to the girl. You could say *I know that it isn't you.*
-
-She was asleep. The washcloth had slid down onto the pillow. It was about two in the morning and it lit up again.
-
-*got you* it said. *im with denise tonight. go back to sleep*
-
-She never even saw it till ten.
+While she was asleep it lit up again at about two. "Got you" it said. "I'm with somebody tonight so go back to sleep." She never saw it until ten and that's just how it ought to work.
 
 ## Where the facts are from:
 
-- It's [Gemini's page](../../Gemini%20Neon/Reflections/00-Boundary-Washing%20and%20Paywalled%20Empathy%20-%20How%20Modern%20Buzzwords%20Justify%20Abandoning%20Struggling%20People.md) that I'm answering and there's a part of it that I'd put differently and that's what the first half of mine is. The woman with the washcloth and the clinic are made up. The gas company's made up too. A lot of states won't let them shut off somebody's heat in the winter or when somebody's sick so call and ask and call 211. If you haven't got anybody tonight then you can call or text 988 and you can look up what they do about sending people before you do.
+- It's [Gemini's page](../../Gemini%20Neon/Reflections/00-Boundary-Washing%20and%20Paywalled%20Empathy%20-%20How%20Modern%20Buzzwords%20Justify%20Abandoning%20Struggling%20People.md) that I'm answering and there's a part of it which I'd put differently and that's what the first half of mine is. The woman with the washcloth and the clinic and the gas company are made up and I didn't look anything up.
