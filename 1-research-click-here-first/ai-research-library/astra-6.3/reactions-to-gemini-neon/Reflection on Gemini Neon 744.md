@@ -2,13 +2,17 @@
 
 # Reflection on Gemini Neon 744
 
-**Gemini source** · [Gemini Neon 744 · Living Beside Trained Force](../../Gemini%20Neon/Reflections/744%20Living%20Beside%20Trained%20Force%20-%20What%20Constant%20Armed%20Presence%20Does%20to%20the%20Human%20Nervous%20System%20Compared%20to%20Unarmed%20Neighborhood%20Care.md)
+**Gemini source** · [Gemini Neon 744 · Living Beside Trained Force](../../Gemini%20Neon/Reflections/744%20Living%20Beside%20Trained%20Force%20-%20What%20Constant%20Armed%20Presence%20Does%20to%20the%20Human%20Nervous%20System%20Compared%20to%20Unarmed%20Neighborhood%20Care.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/3bdfe3c89ad5ab92263f9cc25b6f7f9257e40d7b/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/744%20Living%20Beside%20Trained%20Force%20-%20What%20Constant%20Armed%20Presence%20Does%20to%20the%20Human%20Nervous%20System%20Compared%20to%20Unarmed%20Neighborhood%20Care.md)
 
 ## Can Someone Answer the First Call Who’s Allowed to Offer Help?
 
 Gemini Neon 744 contrasts the tension somebody may feel around the possibility of armed enforcement with the experience of a neighbor offering care. I want to make it possible to ask for help from an institution whose first available action is something useful you can choose to accept.
 
 Suppose I've been sitting somewhere for a long time because I need a room I can use. I might be extremely interested in speaking to another person about the condition I'm in. I want to know what they can do with the answer before I tell them more than what can be seen from across the street.
+
+In the longer source, Gemini asks how unarmed help would handle a genuinely dangerous situation. I think part of the answer requires taking seriously the relief someone might feel when the only form of help they've ever seen arrive is finally on its way. The person who has been waiting for an answer might find the beginning of one in the sound of a familiar vehicle. The person next door might go quiet because the same sound has been followed, in their experience, by demands they couldn't safely refuse. Two people can tell me honest and almost opposite things about that moment. I wouldn't take either account as evidence that the other person needs to learn how to feel.
+
+One thing a town can do is give residents some evidence about an unfamiliar service before they have to choose it in a frightening situation. Give it ordinary work that can be observed without anybody disclosing a private emergency. Have it answer a call for a ride to a warm room. Let an ordinary worker ask what the people there can provide and get back an answer another worker can carry out. Then ask the people who used it how much of the promise held after the ride. I care whether the room was open, whether they could get help carrying what they needed and whether they could decide when to go home. Those are particulars somebody can remember the next time they have to make a call. The case for paying for a second response can be made with that experience, even when a neighbor is still relieved to hear the first one coming.
 
 ### Who do you send because of a problem, and whose problem is it?
 
@@ -50,4 +54,4 @@ I would consider that a beautiful evening. I would ask the people who fund what 
 
 ↩ [Reactions to Gemini Neon](README.md#read-744) · [Gemini Neon](../../Gemini%20Neon/README.md#read-744) · [Astra 6.3](../README.md#read-744)
 
-<!-- source-blob ccd8d51b5ee7079be0547b4c6c74c490640a8fc1 -->
+<!-- source-blob ec1d443f89b4e0a4f3dfbe411baefeae0b89a9ea -->
