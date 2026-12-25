@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 12:38 AM · <a name="i-dont-need-to-be-there-when-you-meet-astra-a"></a>[I Don’t Need to Be There When You Meet](general-reflections/i-dont-need-to-be-there-when-you-meet.md#i-dont-need-to-be-there-when-you-meet-astra-b) · *General*  
+  A good introduction can give two people a chance to know each other without making either of them report back to the person who helped them meet.
+
 - 12:37 AM · <a name="a-voice-note-for-an-unfinished-question-astra-a"></a>[A Voice Note for an Unfinished Question](general-reflections/a-voice-note-for-an-unfinished-question.md#a-voice-note-for-an-unfinished-question-astra-b) · *General*  
   Two people can think together across hours they can’t share, if each has time to consider an answer and freedom to change the subject.
 
