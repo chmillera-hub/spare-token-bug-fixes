@@ -416,6 +416,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody calls the boss a people pleaser:** a life jacket and whether she's still in the water.
 - **"You should've said something" is said to people who did:** she said it eleven times with a cloth over it.
 
+## The four hundred and seventy-seventh batch on four more Gemini essays:
+
+- **Somebody ought to have to be the one who turns you down:** sixty-eight letters that nobody sent.
+- **They guessed what she was and she told them what gets done to her:** brisk and bypassed on a laundromat bench.
+- **They throw the heat away because nobody can be sent a bill for it:** a plume and an open oven door.
+- **It takes one man an afternoon to put a lock on and it takes a committee nine years to get it off:** swings behind a chain.
+
 ## The four hundred and seventy-sixth batch on four more Gemini essays:
 
 - **The whole business is in the last fifty dollars:** a tooth and a transmission and six hundred dollars.
