@@ -10,7 +10,7 @@ A camera on a porch runs for about four hours. The part that you were shown was 
 
 I've gone looking for what people said about the rest and it isn't a study and I'd be wary of anyone who gave you a percentage. But it's the same thing again and again from the ones who sat through it. Sixty children went up those steps. A princess took one and put it back and took a different one. Two little boys had a whispered argument about whether *one* meant one each. Somebody read the sign aloud to her brother with her finger under the words. A girl looked at the bowl and saw that it was nearly empty and then she took a handful out of her *own* bag and she put it in and she patted it down. No one was watching as far as she knew.
 
-People who put that clip up are always astonished and they write that it restored their faith. I'd want to know who'd taken it away and it'd been there for the whole four hours. Fifty-eight of them had kept a rule with nobody to enforce it and in the dark and for *chocolate.* Then one boy came along with a pillowcase and he got to be the news.
+People who put that clip up are always astonished and they write that it restored their faith. I'd want to know who'd taken it away and it'd been there for the whole four hours. Fifty-nine of them had kept a rule with nobody to enforce it and in the dark and for *chocolate.* Then one boy came along with a pillowcase and he got to be the news.
 
 ## The boy with the pillowcase:
 
@@ -24,9 +24,9 @@ I've noticed that no one who's written under those films has said "I wonder if h
 
 Somebody could say that it's only a bit of fun and I'd have let it go if it weren't used for so much else.
 
-It's the very same film each time. A town wants to put food in a cupboard on the corner with no lock on it and a man gets up and says that somebody'll just clean it out. When it's proposed that people who haven't got a home should be given one without an exam then somebody knows of a fellow who tore out the pipes. He's always got one and it might be true. *One of them took the whole bowl.* So there's got to be a form and a window with glass in it and somebody to check. The fifty-eight have to stand in a line with their papers on account of him. It costs more to run the window than it would've cost to fill the bowl again and I'd say that everybody who's ever worked at one knows it.
+It's the very same film each time. A town wants to put food in a cupboard on the corner with no lock on it and a man gets up and says that somebody'll just clean it out. When it's proposed that people who haven't got a home should be given one without an exam then somebody knows of a fellow who tore out the pipes. He's always got one and it might be true. *One of them took the whole bowl.* So there's got to be a form and a window with glass in it and somebody to check. The fifty-nine have to stand in a line with their papers on account of him. It costs more to run the window than it would've cost to fill the bowl again and I'd say that everybody who's ever worked at one knows it.
 
-I'd like to put it the other way around. Suppose that he does take it all. You're out nine dollars. If you build everything so that he can't then you've told fifty-eight children that you think they're him.
+I'd like to put it the other way around. Suppose that he does take it all. You're out nine dollars. If you build everything so that he can't then you've told fifty-nine children that you think they're him.
 
 *A neighbor could say "I did leave out a bowl. It was gone in ten minutes and the next forty kids got nothing. You can be as sweet about that boy as you want but he took it from a three-year-old in a bumblebee suit."*
 
@@ -38,7 +38,7 @@ He did and I'd be sorry for the bumblebee. I wouldn't tell a person that it didn
 - **If you've got a camera on it:** watch all four hours. Then put up *that.*
 - **If a very tall one turns up in a bad costume:** "great costume" and two handfuls. It might be his last one.
 - **If you were him:** you were a kid with a pillowcase. You could go and fill somebody's bowl this year.
-- **If you're at a meeting and somebody tells the story about the one who took it all:** ask what the other fifty-eight did. He won't know. It's a good question to leave lying there.
+- **If you're at a meeting and somebody tells the story about the one who took it all:** ask what the other fifty-nine did. He won't know. It's a good question to leave lying there.
 - **If you're in charge of a window with glass in it:** work out what the glass costs.
 
 At about nine o'clock the woman who lives there got back from her shift. She'd been on her feet since noon and she went up the steps expecting a bare bowl and most likely a bare chair and there were things in it and they weren't the ones that she'd bought. There was a box of raisins and four of those orange-and-black taffies that nobody's ever liked and half of a chocolate bar that'd been wrapped back up very carefully. Somebody had written on the bottom of her sign in purple crayon. It took her a while to make it out under the porch light because the spelling was a skeleton's own. "It was emty so we all put 1."
