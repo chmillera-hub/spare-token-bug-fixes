@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [They dug it up so that they could bury it](they-dug-it-up-so-that-they-could-bury-it.md): A man two miles down brings up a pea of yellow metal and it is carried around the world and put back underground. This essay tries to explain that to a visitor.
+- [He's looked at it for twenty-two years](hes-looked-at-it-for-twenty-two-years.md): The guard in gallery eleven has had the same twelve paintings since he was a young man and one Tuesday he saw somebody in the shadow. This essay is about who it is in the building who knows something.
+- [Everybody's looking at the same rubber flap](everybodys-looking-at-the-same-rubber-flap.md): Two hundred people are standing by a belt that is not moving. This essay is about what is in the bag and about what happens to the last nine and about people who were never given a claim ticket.
+- [Your knees don't know that it's a toast](your-knees-dont-know-that-its-a-toast.md): He puts out fires for a living and he has got to say four sentences and his knees have started to go. This essay takes the side of the knees.
 - [There's a kitchen chair in the middle of the street](theres-a-kitchen-chair-in-the-middle-of-the-street.md): He spent two hours digging out a parking space and he has put a yellow chair in it. This essay stands there and asks what people mean when they say that something is theirs and how long that is good for.
 - [Nobody's had a bite yet](nobodys-had-a-bite-yet.md): The potatoes are steaming and everything has stopped. This essay is about the twelve seconds between having the food and eating it and about who ought to be in there.
 - [Turn left where the church used to be](turn-left-where-the-church-used-to-be.md): A man is leaning on your car window with his whole forearm and he is telling you what is not there any longer. This essay is about what else got handed in through that window.

@@ -56,8 +56,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (577 pages):
+### Added 25 December 2026 (581 pages):
 
+- [They dug it up so that they could bury it](general-reflections-part-two/they-dug-it-up-so-that-they-could-bury-it.md): A man two miles down brings up a pea of yellow metal and it is carried around the world and put back underground. This essay tries to explain that to a visitor.
+- [He's looked at it for twenty-two years](general-reflections-part-two/hes-looked-at-it-for-twenty-two-years.md): The guard in gallery eleven has had the same twelve paintings since he was a young man and one Tuesday he saw somebody in the shadow. This essay is about who it is in the building who knows something.
+- [Everybody's looking at the same rubber flap](general-reflections-part-two/everybodys-looking-at-the-same-rubber-flap.md): Two hundred people are standing by a belt that is not moving. This essay is about what is in the bag and about what happens to the last nine and about people who were never given a claim ticket.
+- [Your knees don't know that it's a toast](general-reflections-part-two/your-knees-dont-know-that-its-a-toast.md): He puts out fires for a living and he has got to say four sentences and his knees have started to go. This essay takes the side of the knees.
 - [Round thirty-three: everybody takes a word away](the-ministers-cat-game/round-thirty-three-everybody-takes-a-word-away.md): Round thirty-three: eleven words for the cat are already on the table and each of the ten people has got to take one away and say why. The landlord goes first and he takes hungry.
 - [The one who lifted the cross: the full three-part script](story-ideas/the-one-who-lifted-the-cross-three-part-script.md): This page has the prompts for all three parts of the scary creature story in one place in the order that they go in.
 - [There's a kitchen chair in the middle of the street](general-reflections-part-two/theres-a-kitchen-chair-in-the-middle-of-the-street.md): He spent two hours digging out a parking space and he has put a yellow chair in it. This essay stands there and asks what people mean when they say that something is theirs and how long that is good for.
@@ -114,8 +118,4 @@ Days are in Chicago time.
 - [There were two mothers and only one of them got looked at](general-reflections-part-two/there-were-two-mothers-and-only-one-of-them-got-looked-at.md): A king settled whose baby it was with a sword and everybody was very impressed. This essay goes back for the woman whose own had died in the night.
 - [She never found out why he quit writing back](general-reflections-part-two/she-never-found-out-why-he-quit-writing-back.md): The last message on the screen is hers and it has been there for twelve days. This essay is about what a person does with a blank and about the offices that are run on it.
 - [What they bought with the thirty coins](general-reflections-part-two/what-they-bought-with-the-thirty-coins.md): They would not put blood money back in the box because it was against the rules. This essay follows the silver to the field that they bought with it.
-- [They told him to be quiet and he yelled louder](general-reflections-part-two/they-told-him-to-be-quiet.md): He was blind and he was hollering at the side of the road and the people in front told him to hush. This essay looks at the ones who were doing the shushing.
-- [They let the other one go and nobody ever asks where he went](general-reflections-part-two/they-let-the-other-one-go.md): A crowd picked the man from the riot and somebody unlocked his chain. This essay asks what he did with the rest of the day.
-- [He bought a field in a town that was about to be burned down](general-reflections-part-two/he-bought-a-field-in-a-town-that-was-about-to-burn.md): He knew better than anybody how badly it was going to go and he weighed out the silver. This essay is about what hope is when it is not a feeling.
-- [She'd like to sit down too and there are fourteen people in her house](general-reflections-part-two/there-are-fourteen-people-in-her-house.md): One sister sat down to listen and the other one had a pot boiling over. This essay goes and stands in the kitchen.
 
