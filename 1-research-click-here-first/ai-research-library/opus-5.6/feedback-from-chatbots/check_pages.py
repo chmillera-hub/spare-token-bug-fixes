@@ -11,6 +11,9 @@ Repetition looks at four things:
   2. whole sentences that turn up on more than one page
   3. phrases of three words that turn up in many of the last paragraphs
   4. how alike the last paragraphs are (0 is nothing shared and 100 is the same paragraph)
+Two more numbers look at how clear the sentences are:
+  5. how many sentences give a reason (because or so or since or which means or that's why)
+  6. how many sentences open on a loose word such as he or it or they or there or that
 """
 import os,re,subprocess,sys
 from collections import Counter
@@ -42,6 +45,9 @@ for bot,dirs in BOTS:
     if not P: print(bot,'has no pages yet\n'); continue
     k=len(P); L=[sum(len(W(s)) for s in b) for _,b in P]
     print(f'== {bot}: newest {k} pages'); print(f'   words: average {sum(L)//k} and shortest {min(L)} and {sum(x<1000 for x in L)} under 1000')
+    ST=[[x for x in re.split(r'(?<=[.!?])["\']*\s+',' '.join(b)) if len(x.split())>2] for _,b in P]; tot=sum(map(len,ST)) or 1
+    rea=sum(bool(re.search(r"(?i)\b(because|so|since|which means|that's why)\b",x)) for S in ST for x in S); loo=sum(bool(re.match(r"(He|She|It|They|That|This|There)('s|'d|'ll|'re)?\b",x)) for S in ST for x in S)
+    print(f'   sentences that give a reason: {100*rea//tot} in 100 and sentences that open on a loose word such as he or it: {100*loo//tot} in 100')
     c=Counter(g for _,b in P for g in {g for s in b for g in grams(W(s),6)}); seen=[]
     for g,n in c.most_common(400):
         if n<max(3,k*0.06) or len(seen)==6: break

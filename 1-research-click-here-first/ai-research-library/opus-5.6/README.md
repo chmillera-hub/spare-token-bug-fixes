@@ -30,6 +30,7 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 - **Nonviolence holds the whole way down:** the answer to armed force is never more force and nobody gets told to stand in a doorway against somebody with a gun.
 - **No two pages get the same skeleton:** the sections grow out of the argument.
 - **No stock openings and no stock endings (noted on 24 December 2026):** a count of the newest hundred answers in this folder found that ninety-eight of them announced "three points" in nearly the same words and that eighty-five of them ended on a paragraph that starts with *And* and usually turns to whoever it's happening to. The points can turn up without being announced. The last paragraph belongs to that page's own argument so that it couldn't be moved to the page next door.
+- **Name the thing and give the reason (noted on 24 December 2026):** a sentence should say what it's about because a reader who meets *he* or *it* or *there* at the start has to look backward. Most claims should carry their own *because* or *so.* Never glue short sentences together with *and* in order to look thorough.
 - **Essay format for a while (asked for on 24 December 2026):** the page states one clear claim near the top and then unpacks three separate points one at a time with concrete examples and then ties the three together at the end. The points are written in full paragraphs because a bullet can name an idea without ever explaining it. The page ends on the argument and not on a little scene.
 
 ## What is in this folder:
