@@ -26,7 +26,7 @@ Then somebody with a budget looks at the slide and he's never been there either.
 
 ## Everybody's got a story:
 
-*Somebody might say that you can't make policy from anecdotes. One lady with a dog isn't data. People who are in the middle of a crisis can't always see the big picture and that's why there are professionals.*
+*Someone who disagrees could say that you can't make policy from anecdotes. One lady with a dog isn't data. People who are in the middle of a crisis can't always see the big picture and that's why there are professionals.*
 
 One lady isn't data and I'd say so too. If you'd built the whole thing around her dog then there'd be somebody who's allergic. So you'd *ask.* You'd go and ask four hundred of them and then it's data. People finally did that in a number of places and pets were up near the top along with having to leave your husband and not being able to keep your things and being afraid in there. That fact had been sitting in the last row by the coffee the entire time.
 

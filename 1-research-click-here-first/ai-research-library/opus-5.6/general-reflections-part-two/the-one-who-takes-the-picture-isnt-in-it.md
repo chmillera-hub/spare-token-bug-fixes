@@ -30,7 +30,7 @@ So being left out of the picture isn't only a matter of feelings because it can 
 
 ## Didn't she choose it?
 
-*Somebody might say that plenty of people like to be behind the camera. They'd hate to be fussed over and it's a perfectly good way to take part.*
+*A neighbor might say that plenty of people like to be behind the camera. They'd hate to be fussed over and it's a perfectly good way to take part.*
 
 I'd believe that about many of them. For some people a camera is a blessed relief at a party since it gives them something to do with their hands and a reason to look at everyone. If she loved it then I'd never want for anybody to drag her in front of a hedge and tell her to say cheese.
 

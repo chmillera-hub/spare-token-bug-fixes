@@ -32,7 +32,7 @@ Everybody's got a few of those. You can find your own by noticing where you begi
 
 ## Isn't it more complicated than that?
 
-*Somebody might say that she's five. She doesn't understand property or taxes or building codes. If people could walk into any empty building that they liked then there'd be chaos.*
+*A neighbor might say that she's five. She doesn't understand property or taxes or building codes. If people could walk into any empty building that they liked then there'd be chaos.*
 
 A good deal in there really is complicated. The building might have a bad floor and somebody would have to pay for the heat. The owner may have put his life's savings into it and he may be frightened himself. If people wanted to change it then grown men and women would have to sit down for a long time and work out who does what.
 

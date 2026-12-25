@@ -26,7 +26,7 @@ Then there's what the owner of the company does. She's worked everybody half to 
 
 ## Isn't giving things how some people show love?
 
-*Somebody might say that his father could never say it but he'd fix your car or leave twenty dollars in your coat. You shouldn't look down on that because for some families a present is a huge sacrifice.*
+*Someone who disagrees could say that his father could never say it but he'd fix your car or leave twenty dollars in your coat. You shouldn't look down on that because for some families a present is a huge sacrifice.*
 
 I'd cry over the twenty dollars and it isn't what I'm complaining about. That father had looked at your coat. Somehow he knew that you were short and that you'd never say so and that you'd be embarrassed and so he waited until you were in the other room. He'd paid so much attention that he could've drawn you with his eyes shut. The words wouldn't go through the door and he found some other door and got all of it in there. When a parent goes without lunch for a month so that a child can have a bike then I think that the bike ought to be in a museum.
 

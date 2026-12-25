@@ -24,7 +24,7 @@ Everybody who signs off on it knows that there isn't anyplace else for him to go
 
 ## The same feet:
 
-*Somebody might say that there've got to be some rules about public places. People do get robbed in stairwells. If a person's passed out from the cold then you'd want for someone to shake him and find out whether he's alive.*
+*A friend might object that there've got to be some rules about public places. People do get robbed in stairwells. If a person's passed out from the cold then you'd want for someone to shake him and find out whether he's alive.*
 
 I'd want that too and I'd want it done every single night. That's what's so strange about it. You could send the very same man down the same stairs at the same hour and it might be the best thing that happens to anybody in there all week or the worst. The difference is about six words and which way he's pointing his light.
 

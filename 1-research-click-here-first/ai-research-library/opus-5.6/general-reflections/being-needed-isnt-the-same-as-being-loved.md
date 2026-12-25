@@ -32,7 +32,7 @@ She'll be told that it's her *gift.* I'd take a good long look at whoever says s
 
 ## Some people like helping:
 
-*Somebody might say that not everybody who helps out is damaged. Some people just like being useful. You're going to talk every decent person out of doing anything for anybody.*
+*A friend might object that not everybody who helps out is damaged. Some people just like being useful. You're going to talk every decent person out of doing anything for anybody.*
 
 There isn't one thing wrong with it and I'd say that it's about the best thing there is because people were made to be some use to each other. I'd only suggest a very small test. Think of the last person who asked you for something and picture yourself telling her that you're sorry and you can't. If you're a little sad because you'd have liked to then you're all right and you can go on back to your van. If it's as though the floor went then I'd sit down because that isn't about the printer.
 

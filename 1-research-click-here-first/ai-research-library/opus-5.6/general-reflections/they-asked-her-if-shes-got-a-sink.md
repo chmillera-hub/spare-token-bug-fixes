@@ -36,7 +36,7 @@ So it's left off and what's left off gets treated as if it were a private matter
 
 ## It's only a feeling:
 
-*Somebody might say that it's none of the government's business. They already know what time he goes to work and now they'd like to know whether he's got any friends. And nobody ever died of being lonesome.*
+*A friend might object that it's none of the government's business. They already know what time he goes to work and now they'd like to know whether he's got any friends. And nobody ever died of being lonesome.*
 
 He's right to be careful about what gets written down about him and who's got it. I wouldn't want there to be a list of lonely people with their addresses. You could ask it without names just like they do with the rest.
 

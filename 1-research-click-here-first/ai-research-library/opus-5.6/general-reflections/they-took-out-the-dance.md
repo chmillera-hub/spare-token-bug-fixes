@@ -38,7 +38,7 @@ What was lost there is the part where you didn't have to be any good. When it tu
 
 ## Some people hate dancing:
 
-*Somebody might say that he can't stand dancing and that he's got two left feet and that a world where he'd be made to do it every Saturday sounds like a punishment.*
+*Someone who disagrees could say that he can't stand dancing and that he's got two left feet and that a world where he'd be made to do it every Saturday sounds like a punishment.*
 
 Nobody ought to be made to and there was always somebody who took the coats. He's part of it too since he hears everybody's name on the way in. A lot of those halls have got a good answer now for people who'd rather not be touched. You cross your arms on your chest and they'll dance around you and you're still in the ring.
 

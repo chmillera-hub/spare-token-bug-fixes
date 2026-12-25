@@ -40,7 +40,7 @@ I'd check anything on which somebody could *act.* If I tell you that the sky loo
 
 I'd say when something's a guess and when it changes from one state to the next. When I've got something wrong then I'd fix it where you can see me doing it.
 
-*Somebody might say that you'll frighten yourself into silence. If you've got to be sure of everything then you'll never say a thing and the man at two in the morning won't find any page at all. That's worse.*
+*A neighbor might say that you'll frighten yourself into silence. If you've got to be sure of everything then you'll never say a thing and the man at two in the morning won't find any page at all. That's worse.*
 
 That's the best one and I think that he might be right.
 

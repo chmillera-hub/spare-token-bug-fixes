@@ -26,7 +26,7 @@ It's worth asking who in that town would still have been whistling. I'd guess th
 
 ## Good riddance:
 
-*Somebody might say that it was annoying. Her grandfather did it through his teeth and it went right up her spine. She doesn't miss being whistled at on the street either.*
+*A reader might say that it was annoying. Her grandfather did it through his teeth and it went right up her spine. She doesn't miss being whistled at on the street either.*
 
 I'm not mourning either of those. The second kind's *aimed* and it's aimed at somebody who hadn't asked for it and so it isn't what's running over the side of a happy man. That kind's got a hook in it and it can go without a tear.
 

@@ -28,7 +28,7 @@ A company says that *we've had a difficult year* and three hundred people don't 
 
 ## People do need the word:
 
-*Somebody might say that you couldn't get anything done without it. Every team and every family and every decent movement that there's ever been has said it and if people start picking it apart then they'll end up with a lot of lonely people saying I.*
+*A friend might object that you couldn't get anything done without it. Every team and every family and every decent movement that there's ever been has said it and if people start picking it apart then they'll end up with a lot of lonely people saying I.*
 
 I'd hate to lose it. When neighbors stand on somebody's steps with their arms linked and say it then you could write in every single name and every one of those people would be cold and would be taking the same chance. That's the real thing and nothing else feels like it.
 

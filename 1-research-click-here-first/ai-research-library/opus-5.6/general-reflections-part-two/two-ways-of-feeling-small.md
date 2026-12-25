@@ -32,7 +32,7 @@ A cathedral can turn into the other one without a stone being moved. I'm sure th
 
 ## Isn't awe a luxury?
 
-*Somebody might say that this is all very well for people who can drive to the mountains. Somebody who's working two jobs hasn't got time to stand around looking up and it won't pay the rent.*
+*A neighbor might say that this is all very well for people who can drive to the mountains. Somebody who's working two jobs hasn't got time to stand around looking up and it won't pay the rent.*
 
 I'm not offering it in place of the rent. If a politician ever tells you that the poor have got the sunset then keep a hand on your wallet.
 

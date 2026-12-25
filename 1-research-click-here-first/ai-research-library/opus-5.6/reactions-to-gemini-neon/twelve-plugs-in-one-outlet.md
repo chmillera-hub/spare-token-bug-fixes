@@ -30,7 +30,7 @@ A few really do run to the roof over her head and those have to stay for now. Us
 
 ## Don't good habits help?
 
-*Somebody might say that exercise and sleep really do reduce stress. A bit of structure can be exactly what an overwhelmed person needs and quitting everything can make her feel worse.*
+*A reader might say that exercise and sleep really do reduce stress. A bit of structure can be exactly what an overwhelmed person needs and quitting everything can make her feel worse.*
 
 They do help and I've got nothing to say against a walk. If a cord puts *in* more than it takes out then leave it where it is and pull something else to make room. A person who's very low can feel much worse if she drops everything and lies there. I'd be careful about cutting any cord that has a friend's face on the other end.
 

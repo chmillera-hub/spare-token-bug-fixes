@@ -28,7 +28,7 @@ At the end armed deputies are on her porch and they've got the last page and it'
 
 ## She could've said so:
 
-*Somebody might say that nobody can know if she doesn't tell them. She told the doctor that everything was fine. She can't blame people for not reading her mind.*
+*A neighbor might say that nobody can know if she doesn't tell them. She told the doctor that everything was fine. She can't blame people for not reading her mind.*
 
 She did say that and I'd like to look at why. A long time ago she'd worked out who gets which page and that was a safe one.
 

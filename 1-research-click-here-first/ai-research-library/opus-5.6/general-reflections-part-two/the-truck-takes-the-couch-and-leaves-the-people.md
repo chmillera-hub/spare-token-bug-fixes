@@ -28,7 +28,7 @@ If anybody had to list what was destroyed that day then it'd be a long list and 
 
 ## People have always moved:
 
-*Somebody might say that people have always moved and that it's good for them. You meet new people and you find out who you are and a real friendship will survive a bit of distance.*
+*A reader might say that people have always moved and that it's good for them. You meet new people and you find out who you are and a real friendship will survive a bit of distance.*
 
 Some do survive and I wouldn't tell anybody that hers can't. There are pairs of friends who've been a thousand miles apart for forty years and still know what the other one had for breakfast. Leaving can also be the best thing that somebody ever does and there are houses that nobody should have to stay near.
 

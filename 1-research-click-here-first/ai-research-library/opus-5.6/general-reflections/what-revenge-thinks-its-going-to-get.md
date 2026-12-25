@@ -24,7 +24,7 @@ The man never *said* it. In order to have the best chance he's got to stand ther
 
 ## So he just gets away with it:
 
-*Somebody might say that he can't be allowed to go around as though nothing had happened. Somebody's got to pay. If there's no consequence then he'll do it again to somebody else.*
+*Another person could say that he can't be allowed to go around as though nothing had happened. Somebody's got to pay. If there's no consequence then he'll do it again to somebody else.*
 
 Her safety's got to be first and that goes ahead of anything that anybody's got to say about him. If he's likely to do it again then he's got to be kept from it. I'd put as many people as it took between him and her and I mean people and not a cage.
 

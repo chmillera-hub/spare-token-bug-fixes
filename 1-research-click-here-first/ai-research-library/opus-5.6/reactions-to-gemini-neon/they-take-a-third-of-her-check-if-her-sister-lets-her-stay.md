@@ -46,7 +46,7 @@ You could imagine it as one building. On the fourth floor a man's buying robot d
 
 I don't think that either of those men's a villain. Each has got his own page of rules and neither page mentions the other. That's how a thing which nobody would ever defend out loud can be carried out every month by people who are quite kind.
 
-*Somebody might say that it's meant to go by need. If another person's paying her rent then she doesn't need as much. It's got to be fair to the one who's paying her own way since she's got the same check and no sister.*
+*Someone who disagrees could say that it's meant to go by need. If another person's paying her rent then she doesn't need as much. It's got to be fair to the one who's paying her own way since she's got the same check and no sister.*
 
 I can see how he'd get there if he was looking at a table of figures.
 

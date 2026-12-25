@@ -32,7 +32,7 @@ I'd like to say something about the shame because it does such a lot of the kill
 
 ## Doesn't it pay for the next one?
 
-*Somebody might say that it costs a fortune to find new medicines and that high prices are what pays for it. If you force them down then nobody's going to go looking for the next insulin.*
+*Another person could say that it costs a fortune to find new medicines and that high prices are what pays for it. If you force them down then nobody's going to go looking for the next insulin.*
 
 It's true that finding things costs money and I'd want for the people who do it to be paid well. I'd just go back and look at how this one was found. The work was done in a borrowed laboratory at a university in one hot summer and the people who did it asked for a dollar. A great deal of the early work on most medicines is still paid for by the public.
 

@@ -30,7 +30,7 @@ The biggest one that most people live inside of is when somebody says that he's 
 
 ## Isn't it natural to expect something?
 
-*Somebody might say that everybody hopes for a little something back. If she's always the one who's giving and her sister never lifts a finger then she's got a right to notice. It isn't a hook to want to be treated decently.*
+*A neighbor might say that everybody hopes for a little something back. If she's always the one who's giving and her sister never lifts a finger then she's got a right to notice. It isn't a hook to want to be treated decently.*
 
 I agree with her and I'd want to keep the two of them apart. If she tells her sister that she's worn out from being the only one who gives then she isn't pulling on a string because she's saying it out loud and to her face and her sister can say yes or no.
 

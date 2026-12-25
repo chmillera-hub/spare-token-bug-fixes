@@ -28,7 +28,7 @@ Somebody sat down and wrote the list of who counts. Somebody else thought that i
 
 ## Perhaps she'd rather not talk about it:
 
-*Somebody might say that it's private. If you mention it then you're only going to remind her and make her cry.*
+*A neighbor might say that it's private. If you mention it then you're only going to remind her and make her cry.*
 
 Some mothers would rather not and it's theirs to say.
 

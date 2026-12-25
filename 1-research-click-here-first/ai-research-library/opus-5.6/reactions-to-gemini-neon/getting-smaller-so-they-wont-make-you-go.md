@@ -34,7 +34,7 @@ Somebody who can put a person out of doors hardly ever has to raise his voice an
 
 ## Isn't going along part of getting along?
 
-*Somebody might say that you can't fight about every joke and every schedule. A person who objects to everything is a pain and ends up alone for a good reason.*
+*A reader might say that you can't fight about every joke and every schedule. A person who objects to everything is a pain and ends up alone for a good reason.*
 
 There's something in that and I wouldn't want to live with somebody who made a stand over the salt. Letting a thing go because it doesn't matter to you is a kindness.
 

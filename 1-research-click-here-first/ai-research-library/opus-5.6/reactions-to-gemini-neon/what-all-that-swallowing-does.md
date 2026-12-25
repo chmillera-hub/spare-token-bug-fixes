@@ -28,7 +28,7 @@ None of it stays down there for good either. A town like that can go along being
 
 ## Isn't some control what lets people function?
 
-*Somebody might say that a surgeon can't break down in the middle of an operation. Children shouldn't have to see their parents fall apart and you can't just let everything out whenever you feel it.*
+*A reader might say that a surgeon can't break down in the middle of an operation. Children shouldn't have to see their parents fall apart and you can't just let everything out whenever you feel it.*
 
 She'd better not break down until she's sewn him up. I'd want her to have that jaw and use it because it's a good tool. What makes it one is that she *puts it down* afterward. She's in the locker room with her back against the wall and she's shaking. Another surgeon's in there who knows and isn't saying anything. The skill is meant for holding on to something until you're somewhere that you can let go.
 

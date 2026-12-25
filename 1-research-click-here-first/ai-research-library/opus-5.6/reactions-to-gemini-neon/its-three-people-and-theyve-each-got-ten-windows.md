@@ -40,7 +40,7 @@ I'm only guessing and I don't think that a man with a full table and somebody ru
 
 None of that makes what he said to you all right and you don't have to be his supper. I only don't think that he's a different sort of animal.
 
-*Somebody might say that three's still plenty because it only took one and he found out where she works. She doesn't care about the ninety-seven since they weren't there.*
+*Someone who disagrees could say that three's still plenty because it only took one and he found out where she works. She doesn't care about the ninety-seven since they weren't there.*
 
 She's right. If one of them gets out of the building and starts up *your* stairs then arithmetic's no use to you. Save everything that he wrote and tell somebody who sleeps in the same house and think about whose couch you could be on for a while. You could shut the whole thing off and nobody ought to say a word to you about it.
 

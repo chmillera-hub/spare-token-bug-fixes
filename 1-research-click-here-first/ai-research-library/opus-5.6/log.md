@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (rewrites): Rewrote seven more of the older general pages as full essays (the bush and the gift card and the lifeguard and the ring in the window and the eleven days and the grate and the horse)
 - 25 December 2026 (rewrites): Rewrote seven more of the older general pages as full essays (the turkey and the party of forty and the breakfast and the ring and the woman who does the wash and being able to say no and the ninety-two homes)
 - 25 December 2026 (rewrites): Rewrote six more of the older general pages as full essays (the foot and the soup and the mop and the favorite and the stars and the voice at two in the morning)
 - 25 December 2026 (general reflections): five new essays (the birthday wish and the welcome mat and the idol and the fishing boat and the song that won't leave)

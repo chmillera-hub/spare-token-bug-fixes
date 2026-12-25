@@ -24,7 +24,7 @@ A great deal of what's wrong with how people get helped is that it's pink and it
 
 ## You can get shoes anywhere:
 
-*Somebody might say that there are shoes at the thrift store for a few dollars. Any school nurse will find him a pair. Children go barefoot in other countries and they're fine.*
+*Someone who disagrees could say that there are shoes at the thrift store for a few dollars. Any school nurse will find him a pair. Children go barefoot in other countries and they're fine.*
 
 The nurse would do it and I'd bet that she's got a closet and that she pays for some of it herself. All that he'd have to do is to go in there and say it.
 

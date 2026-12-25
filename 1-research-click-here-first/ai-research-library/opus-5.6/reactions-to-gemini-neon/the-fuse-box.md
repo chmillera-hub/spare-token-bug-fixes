@@ -26,7 +26,7 @@ It's convenient for some people too. A person who's not all there won't make muc
 
 ## Can't it be a serious condition?
 
-*Somebody might say that it sometimes needs real treatment and not a speech about society. If a person's losing time or doesn't know who she is then she needs a specialist right away.*
+*A neighbor might say that it sometimes needs real treatment and not a speech about society. If a person's losing time or doesn't know who she is then she needs a specialist right away.*
 
 She does and I'd want hers to be good and to go slowly. If whole hours are missing or if it happens at the wheel of a car or won't lift for days then please see a doctor. Some of the things that feel like this are in the brain or the heart or in something that you're taking and a good many can be fixed. When somebody did something terrible to you then there are people who are trained in just this. You could ask for someone who works with *trauma and dissociation* and tell her that you don't want to be rushed and leave if you are.
 

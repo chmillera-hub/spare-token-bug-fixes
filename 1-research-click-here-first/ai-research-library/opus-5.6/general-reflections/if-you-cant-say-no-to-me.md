@@ -24,7 +24,7 @@ You can hear it from the other end too if you're the one who's always agreeing. 
 
 ## Isn't everybody a little stuck?
 
-*Somebody might say that nobody's completely free. Every couple shares bills and children and a car. If you had to wait until neither one needed the other then nobody would ever get married.*
+*A friend might object that nobody's completely free. Every couple shares bills and children and a car. If you had to wait until neither one needed the other then nobody would ever get married.*
 
 I'd agree that needing somebody isn't the trouble. She can need him for his jokes and for how he's good in an emergency and because the bed's cold. If he went then she'd miss all of that and she'd still have a place to stand while she was missing it.
 

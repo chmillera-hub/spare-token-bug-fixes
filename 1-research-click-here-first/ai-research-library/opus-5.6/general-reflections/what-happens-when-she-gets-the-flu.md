@@ -32,7 +32,7 @@ Nobody could do that to the second street since you'd have to put out all forty.
 
 ## Somebody's got to be in charge:
 
-*Somebody might say that things don't organize themselves. If it's everybody's job then it's nobody's job. Without a person like that you'd never have had a street in the first place.*
+*A neighbor might say that things don't organize themselves. If it's everybody's job then it's nobody's job. Without a person like that you'd never have had a street in the first place.*
 
 You wouldn't have and I'd bet that nearly every one of the second kind began as the first kind. One person couldn't stand it any longer and went around and knocked. So I'm not saying that she shouldn't have done it.
 

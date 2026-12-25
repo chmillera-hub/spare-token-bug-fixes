@@ -30,7 +30,7 @@ There's something that I'd like for anybody who evicts people to be told. He thi
 
 ## Does it build character:
 
-*Somebody might say that everybody has to go through it. He was the new kid three times and he turned out fine. You've got to learn to put yourself out there.*
+*A friend might object that everybody has to go through it. He was the new kid three times and he turned out fine. You've got to learn to put yourself out there.*
 
 He did and he's probably very good with new people on account of it and I'm glad. I'd ask him what it is that he does when one of them walks in. I'd bet that he gets up.
 

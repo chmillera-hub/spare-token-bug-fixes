@@ -32,7 +32,7 @@ It's also done a good deal more to some than to others. If you're Black or Nativ
 
 ## Better safe than sorry:
 
-*Somebody might say that you can't take a chance with a child's life. A two-year-old alone in a room is dangerous. What if there'd been a fire?*
+*A friend might object that you can't take a chance with a child's life. A two-year-old alone in a room is dangerous. What if there'd been a fire?*
 
 It was dangerous and she'd be the first to say so because she'd run the whole way home. So what would make it certain that he's never by himself again? That'd be a *sitter* and you could have one there by supper.
 

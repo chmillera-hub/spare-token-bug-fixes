@@ -34,7 +34,7 @@ So a person who has no slack at all has been robbed of something that he can't e
 
 ## Isn't it easy to say that with a full refrigerator?
 
-*Somebody might say that money makes a real difference and that plenty of people's worst memories are about being broke.*
+*Another person could say that money makes a real difference and that plenty of people's worst memories are about being broke.*
 
 I'd back him all the way on that. If somebody went hungry as a child then that's in his three as well and it has teeth. There's a kind of talk about simple pleasures that's only a way of telling poor people to hush and look at the sunset and I wouldn't give you a nickel for it.
 

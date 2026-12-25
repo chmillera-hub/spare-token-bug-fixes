@@ -32,7 +32,7 @@ The next thing that you'll hear is that it's only natural and that this is how t
 
 ## You can't save everybody:
 
-*Somebody might say that if she'd stopped every time that a person fell then they'd all have been eaten. Sometimes you've got to keep going for the sake of the rest. He's got children of his own to get over the hill.*
+*Someone who disagrees could say that if she'd stopped every time that a person fell then they'd all have been eaten. Sometimes you've got to keep going for the sake of the rest. He's got children of his own to get over the hill.*
 
 There are nights when you can only carry whom you've got and I'd never tell a woman with a baby on each hip that she ought to have gone back. The voice that says *go* isn't wicked. It's how you got here.
 
