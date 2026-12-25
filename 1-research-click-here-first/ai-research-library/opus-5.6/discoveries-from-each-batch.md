@@ -402,6 +402,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - You can only see the lamp and half of a chair: how much gets decided from a slice
 - Is anybody there this is me: calling out when you haven't got a name to call
 
+## The four hundred and forty-sixth batch on four more Gemini essays:
+
+- **That awful feeling means that your eyes just got better:** why people quit at nine.
+- **He's what's holding up the discount:** who really pays the price on the tag.
+- **What did I miss?:** the half of switching chairs that gets left out.
+- **She's bought both armies:** Bev and Denise and the man with the hip.
+
 ## The four hundred and forty-fifth batch on four more Gemini essays:
 
 - **Ask which way the secret's facing:** one is kept by somebody with nothing else and one is kept by somebody with a lawyer.
