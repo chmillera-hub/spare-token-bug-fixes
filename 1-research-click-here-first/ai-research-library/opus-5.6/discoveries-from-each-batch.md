@@ -81,6 +81,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It'd give them back the use of their eyes:** what the cat looked like after the rent was paid.
 - **He asked whether he'd be *allowed*:** what the baker wanted to know about the morning.
 
+## The four hundred and twenty-sixth batch on eight more Gemini essays:
+
+- **A person who can feed herself a little without anyone's permission can bargain:** what a cow was worth.
+- **The apology tells the listeners not to pay attention:** *I'm no expert but.*
+- **The first one runs on hope and the second runs on having decided:** a second Sunday of chili.
+- **The shame was sent to the wrong address:** six dollars over at the register.
+- **People's sense of danger has been trained to look down the street and never up:** who really took the heat.
+- **The sting is the price of finding out who she is:** being glad when somebody swaps your present.
+- **It tells him which house to argue with:** a grown man and a car door.
+- **A word gives people permission:** what *keeping company* used to allow.
+
 ## The four hundred and twenty-fifth batch on eight more Gemini essays:
 
 - **Merit's a good answer to a small question and a dreadful answer to a large one:** choosing a surgeon and handing out supper.
