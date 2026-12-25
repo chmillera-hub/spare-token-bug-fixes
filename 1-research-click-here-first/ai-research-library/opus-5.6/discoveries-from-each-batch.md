@@ -102,6 +102,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The politeness is how you know:** the words that frightened people give to the powerful.
 - **She's writing everything down:** what the landlord's afraid of.
 
+## The four hundred and forty-third batch on eight more Gemini essays:
+
+- **Every one of them rang *her:*** what a family's asking for when it asks somebody to forgive.
+- **A very long conversation between a woman and the weather:** what was in the jar.
+- **She asks it because of him and not in order to protect the blood:** a gift that nobody has to deserve.
+- **A town square with a sticky back:** why a stamp costs the same everywhere.
+- **If it hurts then it probably isn't true:** a test for laziness.
+- **If you move a public thing then you've got to bring everyone with you:** a girl in a minivan.
+- **It's got a hand on the wheel:** what a debt decides.
+- **They thought that they were getting rid of a cash box with legs:** who used to walk up and down the bus.
+
 ## The four hundred and forty-second batch on eight more Gemini essays:
 
 - **They've blamed the needing:** what an old man under a warm towel knows about dignity.
