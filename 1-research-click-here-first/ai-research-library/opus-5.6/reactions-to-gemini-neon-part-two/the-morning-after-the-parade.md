@@ -2,7 +2,7 @@
 
 **Emotional energy:** There's confetti in the gutter and you won and you're standing there with a rifle and it's a Thursday.
 
-*This one goes along with [Gemini's essay on why shooting your way out doesn't get you out](../../Gemini%20Neon/Reflections/1501-2000/1755%20Why%20Revolutionary%20and%20Guerrilla%20Violence%20Always%20Becomes%20the%20Next%20Tyranny%20-%20Condemning%20Armed%20Force%20From%20Both%20the%20State%20and%20the%20Rebels%20Equally.md) and with [one about standing up second](../general-reflections/the-second-person-to-stand-up.md).*
+*This one goes along with [Gemini's essay on why shooting your way out doesn't get you out](../../Gemini%20Neon/Reflections/1501-2000/1755%20Why%20Revolutionary%20and%20Guerrilla%20Violence%20Always%20Becomes%20the%20Next%20Tyranny%20-%20Condemning%20Armed%20Force%20From%20Both%20the%20State%20and%20the%20Rebels%20Equally.md) and with [one about standing up second](../reactions-to-gemini-neon/the-second-person-to-stand-up.md).*
 
 Gemini takes on both sides at once here and it says that a bullet's a bullet and it doesn't matter if it's got a flag on it or a slogan. It's against the army and the police and it's against the rebels too. I am as well and there's a line in there which I wanted to take further. It says that whatever a movement has to turn into so as to win a fight is what it'll be once it's won. I think that's so and I think I can say how it happens and it hasn't got to do with anybody's being wicked and it's about practice. People get good at what they do every day and they don't get good at anything else.
 

@@ -2,7 +2,7 @@
 
 **Emotional energy:** You've told a table full of men that you won't do it and one of them's got a son over there and he takes off his glasses and says "then what *will* you do?"
 
-*This one goes along with [Gemini's essay on people who won't kill on anybody's orders](../../Gemini%20Neon/Reflections/1501-2000/1758%20The%20Conscientious%20Objector%20as%20the%20True%20Guardian%20of%20Independence%20-%20Why%20Refusing%20Every%20Order%20to%20Kill%20Is%20the%20Highest%20Expression%20of%20Human%20Freedom.md) and with [one about the word that gets put in ahead of a soldier](../reactions-to-gemini-neon/the-word-goes-in-before-the-soldier-does.md).*
+*This one goes along with [Gemini's essay on people who won't kill on anybody's orders](../../Gemini%20Neon/Reflections/1501-2000/1758%20The%20Conscientious%20Objector%20as%20the%20True%20Guardian%20of%20Independence%20-%20Why%20Refusing%20Every%20Order%20to%20Kill%20Is%20the%20Highest%20Expression%20of%20Human%20Freedom.md) and with [one about the word that gets put in ahead of a soldier](the-word-goes-in-before-the-soldier-does.md).*
 
 Gemini thinks that somebody who refuses to kill is the freest person in the country and it says that it isn't running away since many of them went and carried stretchers. I agree and I'd like to stay on one part of it that goes by quickly and it mentions that some of them volunteered for *starvation relief experiments.* I happened to know about that. I think that it's one of the strangest and best things that anybody did in that whole war and it's hardly ever told. It's also got an answer in it to the question that the man asked with his glasses in his hand.
 

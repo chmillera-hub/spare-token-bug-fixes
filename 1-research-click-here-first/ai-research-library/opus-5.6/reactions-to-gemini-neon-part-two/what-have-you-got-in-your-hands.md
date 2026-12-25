@@ -2,7 +2,7 @@
 
 **Emotional energy:** He's at the end of the alley and he's yelling at somebody who isn't there and he's just seen you and the first thing that he does is look at your hands.
 
-*This one goes along with [Gemini's essay on people who keep the peace without a gun](../../Gemini%20Neon/Reflections/1501-2000/1757%20Unarmed%20Civilian%20Peace%20Brigades%20and%20Community%20De-Escalation%20Teams%20-%20Proving%20That%20Real%20Neighborhood%20Protection%20Never%20Required%20Guns%2C%20Cages%2C%20or%20Uniformed%20Force.md) and with [one about nobody ever counting the one who calmed it down](../general-reflections/nobody-ever-counts-the-one-who-calmed-down.md).*
+*This one goes along with [Gemini's essay on people who keep the peace without a gun](../../Gemini%20Neon/Reflections/1501-2000/1757%20Unarmed%20Civilian%20Peace%20Brigades%20and%20Community%20De-Escalation%20Teams%20-%20Proving%20That%20Real%20Neighborhood%20Protection%20Never%20Required%20Guns%2C%20Cages%2C%20or%20Uniformed%20Force.md) and with [one about nobody ever counting the one who calmed it down](../reactions-to-gemini-neon/nobody-ever-counts-the-one-who-calmed-down.md).*
 
 Gemini wants there to be teams of people who show up without any weapons when somebody's in trouble. They'd have on a soft jacket and they'd have water and a blanket. It says that they've been doing it in cities here and in some of the worst wars in the world. I'm for it and I didn't need to be talked into it. But I got to thinking about the water. Why water? You'd suppose that it's because he might be thirsty and he might be. I believe that there's more in it. Everybody who walks up to a frightened person has got something in his hands and it says what he's there for before he's opened his mouth.
 

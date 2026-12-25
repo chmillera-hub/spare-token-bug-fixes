@@ -2,7 +2,7 @@
 
 **Emotional energy:** Somebody hasn't gotten up and it goes around the stadium like a cloud's shadow and there are seventy thousand people in there and you can hear a flag.
 
-*This one goes along with [Gemini's essay on loving a game that hurts people](../../Gemini%20Neon/Reflections/1501-2000/1780%20Loving%20the%20Locker%20Room%20While%20Naming%20the%20Brain%20Damage%20-%20How%20Commercial%20Sports%20Culture%20Forces%20Players%20and%20Fans%20Into%20Fake%20Cheerfulness%20to%20Protect%20Billion-Dollar%20Broadcasts.md) and with [one about a player who'd had the month ready since August](../general-reflections/he-had-the-month-ready.md).*
+*This one goes along with [Gemini's essay on loving a game that hurts people](../../Gemini%20Neon/Reflections/1501-2000/1780%20Loving%20the%20Locker%20Room%20While%20Naming%20the%20Brain%20Damage%20-%20How%20Commercial%20Sports%20Culture%20Forces%20Players%20and%20Fans%20Into%20Fake%20Cheerfulness%20to%20Protect%20Billion-Dollar%20Broadcasts.md) and with [one about a player who'd had the month ready since August](../general-reflections-part-two/he-had-the-month-ready.md).*
 
 Gemini's worked out just what goes wrong on television. A man gets hit and he's lying on the grass and the announcers drop their voices. Then there's a truck commercial and two minutes later he's gone and everyone's cheerful again. It says that you're allowed to love the game and to say what it does to people's brains and that somebody makes a lot of money when you think that you've got to pick. I'd go along with all of that and what I'd like to do is to stay in the stadium for the part that they cut away from. I've got an idea that it might be the most important ninety seconds of the whole afternoon.
 

@@ -2,7 +2,7 @@
 
 **Emotional energy:** You're nine and you've been asked to supper and four people are shouting about a lamp and your shoulders have gone up around your ears and then somebody passes you the bread.
 
-*This one goes along with [Gemini's essay on being loud and being safe](../../Gemini%20Neon/Reflections/1501-2000/1756%20Physical%20Safety%20First%2C%20Fierce%20Honesty%20Second%20-%20How%20to%20Speak%20With%20Unapologetic%20Intensity%20Without%20Ever%20Threatening%20or%20Harming%20Another%20Human%20Body.md) and with [one about a rule for meetings that goes by what's said](../reactions-to-gemini-neon/say-what-will-happen-to-them.md).*
+*This one goes along with [Gemini's essay on being loud and being safe](../../Gemini%20Neon/Reflections/1501-2000/1756%20Physical%20Safety%20First%2C%20Fierce%20Honesty%20Second%20-%20How%20to%20Speak%20With%20Unapologetic%20Intensity%20Without%20Ever%20Threatening%20or%20Harming%20Another%20Human%20Body.md) and with [one about a rule for meetings that goes by what's said](say-what-will-happen-to-them.md).*
 
 Gemini says that people have got it backward. If somebody shouts about an eviction then he's told to calm down. If somebody carries one out in a nice even voice then he's a professional. It'd like for there to be one thing that never moves which is that nobody's body gets hurt and nobody gets threatened and after that you could be as loud as you wanted. I've written about the calm man in the good suit and I don't want to do him again and what I wondered was how a person would know. If I'm in a room and somebody raises his voice then how can I tell whether I'm safe? I thought about it from down low where a child would be.
 
