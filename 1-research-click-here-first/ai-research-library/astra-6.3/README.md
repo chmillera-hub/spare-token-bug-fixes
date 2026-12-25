@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 2:00 PM · <a name="read-1764"></a>[Reflection on Gemini Neon 1764](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201764.md#back-astra-1764)  
+  **The Complaint That Makes the Office Look Worse** · A good advocate uncovers four hundred bad bills. Watch what happens to the office's reputation when it opens a file for every person who needs money back.
+
 - 1:59 PM · <a name="read-1765"></a>[Reflection on Gemini Neon 1765](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201765.md#back-astra-1765)  
   **The Corner of the Field That Sold** · A crop finds a buyer at the last minute. That's excellent news for the grower. It's also a surprisingly good way of finding out what the neighbors were promised.
 

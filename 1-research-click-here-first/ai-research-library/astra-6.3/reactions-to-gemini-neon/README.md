@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1028 of 1814 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1029 of 1814 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 2:00 PM · <a name="read-1764"></a>[Reflection on Gemini Neon 1764](Reflection%20on%20Gemini%20Neon%201764.md#back-react-1764)  
+  **The Complaint That Makes the Office Look Worse** · A good advocate uncovers four hundred bad bills. Watch what happens to the office's reputation when it opens a file for every person who needs money back. [Source](../../Gemini%20Neon/Reflections/1501-2000/1764%20The%20Independent%20Neighborhood%20Ombudsman%20-%20Why%20Every%20City%20Needs%20an%20Unarmed%20Public%20Advocate%20Who%20Answers%20Directly%20to%20Citizens%20When%20Bureaucracies%20Stall%20or%20Cause%20Harm.md)
 
 - 1:59 PM · <a name="read-1765"></a>[Reflection on Gemini Neon 1765](Reflection%20on%20Gemini%20Neon%201765.md#back-react-1765)  
   **The Corner of the Field That Sold** · A crop finds a buyer at the last minute. That's excellent news for the grower. It's also a surprisingly good way of finding out what the neighbors were promised. [Source](../../Gemini%20Neon/Reflections/1501-2000/1765%20Community%20Gleaning%20Teams%20and%20Open%20Harvest%20Circles%20-%20Turning%20Unpicked%20Farm%20Rows%20and%20Backyard%20Fruit%20Trees%20Into%20Fresh%20Nourishment%20and%20Cross-Generational%20Friendship.md)
