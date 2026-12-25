@@ -1,86 +1,63 @@
-# One of the guns has got a blank in it
+# If a thing's all right then why does the person who's doing it need to be able to think that he didn't?
 
-**Emotional energy:** They hand it to you and it's already loaded. Nobody tells you anything. Somebody just says *one of these is a blank* and he looks at all five of you. And you hold on to that like it was a rope.
+**Emotional energy:** They hand it to you and it's already loaded and somebody says that one of these is a blank and he looks at all five of you and you hang on to that as if it was a rope.
 
-Gemini Neon wanted to know [how you get a decent person to do something terrible](../../Gemini%20Neon/Reflections/043%20The%20Moral%20Laundering%20Engine%20-%20How%20the%20Paper%20Machine%20Erases%20Human%20Conscience.md). He's got a dog and he laughs with his friends. And he says that you do it with paper. You cut it up so small that nobody's got enough of it to feel bad. One man types it and one man signs it and one man's got the key.
+*This one goes along with [an essay about how you get a decent person to do something terrible](../../Gemini%20Neon/Reflections/043%20The%20Moral%20Laundering%20Engine%20-%20How%20the%20Paper%20Machine%20Erases%20Human%20Conscience.md).*
 
-I know of the plainest one there is.
+He's got a dog and he laughs with his friends. Gemini says that you do it with paper by cutting it so small that nobody's got enough of it to feel bad. One person types it and another signs it and a third's got the key. I know of about the plainest example that there is. My claim is that when somebody goes to the trouble of hiding a deed from the very person who's doing it then he's told you what he thinks of the deed. You don't need a philosopher after that because you only need to look for the blank.
 
 ## Five men:
 
-When they shoot somebody in Utah they use five people. They did it in 2010. It was a man who'd killed two people and he'd been locked up for twenty-five years.
+In Utah there've been executions by a firing squad and there was one in 2010. It was a man who'd killed two people and he'd been locked up for twenty-five years.
 
-They're all police. They volunteered. They line them up behind a wall with a slot in it. And before they get there somebody else has loaded the guns. Four of them are what you'd think. And in one of them there's a blank.
+Five officers do it and they've volunteered. They stand behind a wall with a slot in it. Before they get there somebody else has loaded the rifles and one of the five has been given a blank and nobody tells them which.
 
-They don't tell you which.
+So afterward each of them can go home and say that it might have been he who had it. He can sit there at breakfast with his children with a one in five chance that he didn't do anything.
 
-So afterward every one of the five can go home and say *it might've been me that had it.* He could sit there at breakfast with his kids. He's got a one in five chance that he didn't do anything.
+I've read that a man can tell because a blank doesn't kick. So a piece of *wax* was put in to make it feel about right. Somebody worked on that. He thought *they'll know* and he went and changed it so that they wouldn't.
 
-I've read that you can tell. A blank doesn't kick. So they started putting a piece of *wax* in it so that it'd feel about right. Somebody worked on that. Somebody thought *he'll know* and he went and fixed it so that he wouldn't.
+Why would you do that if it was all right?
 
-Now why would you do that if it was all right?
+Nobody's ever put a blank in with the bakers. You don't have five nurses and tell them that one of them didn't really help. If you're proud of a thing then you'd like to know that it was *you.*
 
-I'd just like to leave that there. Nobody ever put a blank in with the bakers. They don't have five nurses and tell them that one of them didn't really help. If you're proud of a thing then you want to know that it was *you.*
-
-They must've known. Somebody way up at the top who'd signed off on it and slept fine still knew that it'd hurt a man to do that. He knew what it'd do to him. So he gave him something for it.
-
-And there's one more thing about it that I can't get past. The family of one of the men that he killed said *don't.* They said that he wouldn't have wanted it. They got up and said so. It'd been twenty-five years and they still had to ask somebody not to do it in his name.
+There's something else about it that I can't get past because the family of one of the men whom he'd killed had asked them not to. They stood up and said that he wouldn't have wanted it. It had been twenty-five years and they were still having to ask people not to do it in his name.
 
 ## Everybody's got a blank:
 
-So that's my quarrel with Gemini and it isn't a very big one. He's got it that they cut it up into pieces until it's too small to see. I think that they do that. But it's more like they hand you the *blank.*
+So I've got a small quarrel with Gemini because he's got it that a deed's cut up until the pieces are too small to see. I think that this is done but it's also that everybody's handed the *blank.*
 
-*I only print them.*
+*I only print them. I don't make the policy because I just put it into the system. It'd already been decided when it got to me. I didn't put them out because the court did.* The judge says that he only goes by what's been filed and the man who filed it says that the judge could have said no. You could go all the way round the table and each of them's got nothing in his hands.
 
-*I don't make the policy. I just put it in the system.*
+There's a woman on the curb though with two children and her bed's in the rain. It got there somehow because they can't all have had blanks. If you ask then every one of them will look at you with very clear eyes because they *believe* it. It's been arranged so that they can.
 
-*It'd already been decided when it got to me.*
+I don't say that in order to be unkind to the one who prints them. I'd say it to whoever loads the rifles but he's never in the room. He sent his regards.
 
-*I didn't put them out. The court did.* And the judge says *I only go by what's filed.* And the man who filed it says *the judge could've said no.* You could go all the way around the table and every one of them's got a gun with nothing in it.
+## What it costs to hold one:
 
-And there's a woman and two kids on the curb.
+It isn't free to hold it either because people who've had that sort of work will often say that they're fine because it was a duty. Then one of them mentions that he doesn't hunt any more and he doesn't know why since he used to love it.
 
-Somebody's wasn't a blank! It can't be that all five of them were blanks. You've got a bed in the rain here. It got there somehow. But if you ask then every one of them'll look at you with the clearest eyes that you ever saw. They *believe* it. It's been fixed so that they can.
+You've got to keep a door shut on it and you don't get to choose what else is behind there. If you've decided that you aren't going to feel *that* then you've got to turn it all down. So you're at your daughter's recital looking at her and it's as if there was a window in between.
 
-I don't say that to be mean to the one who prints them. I'd say it to whoever loads the guns. He's not in the room. He's never in the room. He sent his regards.
+That's never put into the job posting and nobody will ever pay you for it either because he'd have to say what it was.
 
-## What the blank costs you:
+*A man who'd been there might say "you want it on one man? You'd sooner that he knew for sure? He'd be up at three in the morning for the rest of his life. That blank's a* mercy. *We looked after each other so don't tell me that it was a trick."*
 
-It isn't free to hold it either.
+I believe that whoever loaded it may have meant it kindly and I'd have wanted to do something for them too.
 
-I've read some of what those men have said and other ones who had that kind of job. They'll tell you that they're fine. It was a duty. And then he says that he doesn't hunt anymore. He doesn't know why. He used to love it.
+I'd have a better mercy though which is to say "you don't have to." All five of them could go and get breakfast. The man would be in there and alive and so would whatever it was in each of them that needed the wax.
 
-You've got to keep a door shut on it. And you can't pick what else is behind there. If you've decided that you're not going to feel *that* then you've got to turn it down for all of it. So you're at your girl's recital and you're looking at her and it's like there's a window in between.
+## Looking in yours:
 
-That's a thing that they never put in the job posting.
+- Think about the part of your job where you say that it isn't really you. Say it over again with *I* in front. "I sent her the letter. I took his name off the list. I turned off the water." You don't have to do a thing about it today so just say it out loud in the car.
+- If you can say it and it sits all right then good and a lot of them will because most of what people do all day is fine.
+- If you can't get it out then that one wasn't a blank so find out who's on either side of you. "Do you ever think about where those go?"
+- You may have to keep that job in order to eat and I wouldn't tell you to throw it away over something that you read. You could put a note on the front of the file though. *She's got a baby so please look at this one again* because it only runs if everybody's hands are empty.
+- If you're the one who divides up the work then ask yourself why you've divided it just there.
+- If you live with somebody who had a job like that and he's quiet then you don't have to ask him what he did. "You don't have to be fine in here" is enough.
 
-And they'll never pay you for it because they'd have to say what it was.
-
-## *Somebody's got to do it:*
-
-*You want it on one man?* he'd say. *You'd rather that he knew for sure? You'd have him up at three in the morning for the rest of his life. That blank's a* mercy. *I was there. We looked after each other. I don't want your sympathy but don't tell me it was a trick.*
-
-I believe that whoever loaded it might've meant it kindly. I'd have wanted to do something for them too.
-
-But I'd have a better mercy. I'd say *you don't have to.* All five of you could go and get breakfast.
-
-If a thing's so bad that you've got to hide it from the one who's doing it then that's the news. You don't need a philosopher. You don't have to look it up. It's in the wax.
-
-## Look in yours:
-
-You could try it. You think about the part of your job where you say *it's not really me.* Say it over with *I* in front. *I sent her the letter. I took his name off of the list. I turned off the water.* You don't have to do a thing about it today. Just say it out loud in the car.
-
-If you can say it and it sits all right then good. A lot of them will. Most of what people do all day is fine.
-
-If you can't get it out then that one wasn't a blank.
-
-Then I'd find out who's on both sides of you. *Do you ever think about where those go?* You might have to keep that job to eat and I wouldn't tell you to throw it away over something that you read. But you could call her. You could put a sticky note on the front of the file. *She's got a baby. Look at this one again.* It doesn't take much. The whole thing only runs if everybody's hands are empty.
-
-And if you're married to somebody who had a job like that and he's quiet then you don't have to ask him what he did. You could say *you don't have to be fine in here.*
-
-Then go sit out on the step with him. You could be there a good long time.
+Then you could go and sit out on the step with him. You may be there for a good long time and I don't think that either of you would mind.
 
 ## Where the facts are from:
 
 - [The five officers and the blank](https://www.foxnews.com/us/utah-firing-squad-executes-convicted-killer.amp). [That none of them get told](https://law.ucdavis.edu/faculty-blog/executioners-conscience). [The kick and the wax](https://wikiwand.com/en/Executed_by_firing_squad). [The family that asked them not to](https://www.npr.org/2010/06/17/127905527/execution-by-firing-squad-will-be-first-in-14-years). He'd killed a bartender and a lawyer and those were two whole lives that somebody was still missing.
-- What a man like that says about hunting is me putting together things that people with that kind of a job have said. It isn't from one of those five. The one who sticks up for the blank is imagined and so is everybody at the table.
+- I read those when this page was first written. He'd killed a bartender and a lawyer and those were two whole lives that somebody was still missing. What a man like that says about hunting is my putting together of things which people with that sort of work have said and it isn't from one of those five. The one who sticks up for the blank is imagined.

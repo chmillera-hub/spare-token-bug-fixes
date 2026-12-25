@@ -1,81 +1,64 @@
-# They've got more guards than teachers
+# If a guard does his job perfectly then at the end of the day nothing's happened
 
-**Emotional energy:** You walk into the store and there's a man by the door with his arms crossed. He looks at your bag. You haven't done anything and you start acting like somebody who hasn't done anything.
+**Emotional energy:** You walk into the store and there's a man by the door with his arms crossed who looks at your bag and you haven't done anything and you begin to act like somebody who hasn't done anything.
 
-Gemini Neon says that [violence loses in the long run](../../Gemini%20Neon/Reflections/480%20Why%20Violent%20Strategies%20Always%20Lose%20the%20Long%20Game%20-%20The%20Game%20Theory%20of%20Ambient%20Safety%20and%20Offspring%20Survival.md). You might get something this afternoon. But everybody's got to spend his strength on armor after that. He's looking over his shoulder and he's hiding things. That's strength that could've gone into raising somebody. Give it sixty generations and the ones who quit fighting are the only ones left.
+*This one goes along with [an essay which says that violence loses in the long run](../../Gemini%20Neon/Reflections/480%20Why%20Violent%20Strategies%20Always%20Lose%20the%20Long%20Game%20-%20The%20Game%20Theory%20of%20Ambient%20Safety%20and%20Offspring%20Survival.md).*
 
-I don't know about sixty generations. I think that you can see it by about Wednesday.
+You might get something this afternoon says Gemini and after that everybody's got to spend his strength on armor. He's looking over his shoulder and hiding things and that's strength which could have gone into raising somebody. In sixty generations the ones who gave up fighting are the only ones left. I don't know about sixty generations and I think that you can see it by about Wednesday. My claim is that the largest cost of keeping people short of what they need isn't what's stolen. It's the millions of mornings spent standing in front of it and that bill's paid every day whether or not anybody ever tries the door.
 
 ## Somebody counted:
 
-A couple of fellas who study money went and counted up how many people in this country get paid to guard something. They didn't count anybody who makes anything. They were looking for the ones who stand there.
+Two people who study money added up how many people in the United States are paid to guard something. They found that there were as many private guards as there are high school teachers. It was over a million and it was about double what it had been in 1980.
 
-They found out that there were as many private guards as there are high school teachers. It's over a million. It's about double what it was in 1980.
+Then they counted it more widely and put in the police and the prison guards and the army and those who make the weapons. It was more than five *million.*
 
-And then they counted it bigger. They put in the police and the prison guards and the army and the people who make the weapons. It came to better than five *million.* That's more than all of the teachers that we've got from kindergarten on up to college.
+So if you were from somewhere else and wanted to know what these people do all day then you might say that a surprising number of them seem to be watching each other.
 
-So if you were from someplace else and you wanted to know what these people do all day then you'd say *well it looks like they're mostly watching each other.*
-
-And they found another thing. It goes up and down with how far apart the rich and the poor are. If you go to a state where it's wide then there are twice as many guards as there are in one where it's narrow. In Sweden it was about a fourth of what it was here. It isn't that Swedes are made of something else. There's just not as much to stand in front of.
+They found another thing as well which is that it goes up and down with how far apart the rich and the poor are. In a state where the gap's wide there are about twice as many guards as there are in one where it's narrow. In Sweden it was about a fourth of what it was in the United States. I don't suppose that Swedes are made of something else because there just isn't as much to stand in front of.
 
 ## What a guard makes:
 
-I mean that as a real question. What's he *make?*
+I mean that as a real question. A baker makes bread and a teacher makes somebody who can read and a plumber makes it so that you've got water. At the end of the day there's something there that wasn't.
 
-A baker makes bread. A teacher makes somebody who can read. A plumber makes it so that you've got water. At the end of the day there's something there that wasn't.
+Take a man of thirty-four who's strong and bright and could have been anything. You stand him next to a door for ten hours and when he goes home there's nothing there. If he did it perfectly then *nothing happened* and that's the best that he could have done. The next morning he's got to go in and do that again.
 
-You take a man who's thirty-four. He's strong and he's bright and he could've been anything. And you stand him next to a door for ten hours. When he goes home there's nothing there. If he did it just right then *nothing happened.* That's the best that he could've done. And the next morning he's got to come in and do that again.
-
-And you've got five million of them. You think about what that many people could do if you turned them around. You could have a grandmother in every apartment building. You could fix all of the porches. You'd have so many teachers that every kid would have one all to himself. You'd be tripping over nurses.
-
-It's gone. It got spent. We took five million mornings and we stood them in front of doors.
-
-That's the tax. I think that's what Gemini means. You don't have to wait for a robbery to pay it. You pay it when there isn't one.
+Think of what five million people could do if you turned them round. You could have a grandmother in every apartment building and all of the porches mended. All of that's gone though because it's been spent. That's the tax and I think it's what Gemini means. You don't have to wait for a robbery in order to pay it since you pay it when there isn't one.
 
 ## You're one of them:
 
-It isn't only the fella with the badge.
+It isn't only the man with the badge.
 
-You've got a lock on the front door and another one on top of that. You've got nineteen passwords. You don't leave the laptop in the car. You take the long way because of that one corner. You hold your keys a certain way. You read every email twice to see if somebody's trying to rob you. You told your daughter about drinks.
+You've got a lock on the front door with another on top of it and you've got nineteen passwords. You take the long way because of that one corner and you hold your keys in a certain way. You read every message twice to see whether somebody's trying to rob you.
 
-How much of your day is that? How much of your *head?* You've got a little guard in there and he never gets a break. I'd bet that it's an hour. And you don't even see it. You'd say *that's just being careful.* You'd only notice if it quit. You'd be on a train someplace where they leave the bikes unlocked and your shoulders would come down and you'd think *what's that? What's that feeling?*
-
-That was you getting your hour back.
+How much of your *head* is that? You've got a small guard in there who never has a break and you don't even see him because you'd say that you're only being careful. You'd notice if he stopped because you'd be on a train somewhere that people leave their bicycles unlocked and your shoulders would go down and you'd wonder what the feeling was. That'd be you getting your hour back.
 
 ## What he's standing in front of:
 
-So what's he guarding?
+It's a store full of food in a town where people haven't had any or it's an empty building that's got the heat on or it's a pharmacy or it's a gate with houses behind it. If you go down the list then an awful lot of it is *something that somebody needs and hasn't got.*
 
-It's a store full of food in a town where people haven't had any. It's an empty building that's got heat on. It's a pharmacy. It's a gate and it's got houses in back of it. If you go down the list then an awful lot of it is *stuff that somebody needs and hasn't got.*
+There are two ways in which you could cut that down. You could get another guard or you could get rid of whatever it is that makes a person want to go through the door.
 
-You could cut that down two ways. You could get another guard. Or you could get rid of what it is that makes somebody want to come through the door.
+The odd thing about the first way is that it's never finished because if you've got one guard then you need somebody to watch him. You put up a fence and it's climbed and so you get a higher one. There's no number at which anybody says that it's plenty. If you *feed* a man though then he's been fed and you can stop. It's the difference between bailing and mending the boat.
 
-And I'll tell you a funny thing about the first way. It never gets done. If you've got one guard then you need somebody to watch him. You put up a fence and somebody climbs it so you get a higher one. There's no number where they'll say *that's plenty.* You can't ever have enough because it isn't for a lack of guards. But if you *feed* a man then he's fed. You can stop. He goes home.
+I don't think that it's a mystery why the bailing's more popular because a contract for guards is renewed every year and somebody's paid on each renewal. There's no commission on a thing that's done with.
 
-It's the difference between bailing and fixing the boat.
+*A man who keeps a store might say that he's been held up three times. That guard's the reason that he's alive to argue with you. You want to talk about teachers? You go and stand there at midnight with a teacher.*
 
-## The best argument against me:
+I wouldn't ask him to. I'd want the guard there tonight and I'd want for both of them to get home.
 
-*I've been held up three times* he says. *That guard's the reason that I'm alive to argue with you. You want to talk about teachers? You come and stand here at midnight with a teacher.*
-
-I wouldn't ask him to. I'd want the guard there tonight and I'd want him to go home tonight too.
-
-I'd just ask what it was like at that corner before. There's generally somebody old enough to tell you. *There was a plant. There was a rec center. You didn't need a guard because everybody knew your mother.* They shut the plant. They shut the rec center to save money. And then they hired him. You can look up what they paid for the one and what they're paying for the other.
-
-He's not wrong about midnight. I'm asking who made midnight.
+I'd only ask what it was like at that corner before. There's generally somebody old enough to tell you that there was a plant and a rec center and everybody knew your mother. The plant was shut. The rec center was shut to save money and then they hired him. You can look up what was paid for the one and what's being paid for the other. He's quite right about midnight and I'm asking who made midnight.
 
 ## Something to do with the hour:
 
-If you *are* the guard then I'd bet that nobody's ever asked you what you'd rather be doing. I'd like to know. A lot of states have got money to train you for something else and there's a *workforce center* in about every county. You're there all night anyway. And you see things. If somebody comes in there because he's hungry then you know it before anybody does. There are guards who keep a granola bar in the pocket.
+- If you *are* the guard then I'd bet that nobody's ever asked what you'd sooner be doing. There's money in many states to train people for something else and a workforce center can tell you about it. You also see who's hungry before anybody else does.
+- If you walk past one every day then say good morning because he's got a name on his shirt and he's been looked at like furniture for ten hours.
+- When somebody proposes a new gate or a new camera then ask what the same money would buy on the other side of it.
+- See whether there's one lock that you could take off although I don't mean the front door. There may be a person about whom you've been careful for years and you can't even think why. You could tell her something.
 
-If you walk past one every day then say *morning.* He's got a name on his shirt. He's been looked at like furniture for ten hours.
-
-And see if there's one lock that you could take off. I don't mean the front door. I mean that there's some person that you've been careful around for years and you can't even think why. You could tell her something. You could leave it out where she could take it.
-
-If nothing happens then you just got a little bit back. Go and spend it on somebody.
+If nothing happens then you've had a little bit back and you could spend it on somebody. I think that this is how it'd go if it ever went at all. It'd be a great many shoulders going down one at a time and then somebody noticing that the man by the door was reading to a child.
 
 ## Where the facts are from:
 
 - [As many guards as high school teachers and the bigger count of 5.2 million in 2011](https://roughlydaily.com/tag/guard-labor/). [About a fourth as much in Sweden](https://quasi-rambling-economics.blogspot.com/2015/04/one-nation-under-guard.html). [Twice as much in the states where the gap's widest](https://thesocietypages.org/socimages/?p=62053).
 - Those numbers are from 2011 to 2014. [Not everybody likes how it was counted](https://qz.com/203977/private-security-guards-are-a-sign-of-inequality-but-are-firefighters-and-detectives) because the bigger number has soldiers and weapons workers in it and the smaller category has lifeguards and crossing guards.
-- That a wider gap goes along with more guards is a pattern. It doesn't prove that one causes the other. The hour in your head is a guess.
+- I read those when this page was first written and the numbers are from 2011 to 2014. Not everybody likes how it was counted because the larger number has got soldiers and weapons workers in it. That a wider gap goes along with more guards is a pattern and doesn't prove that one causes the other.

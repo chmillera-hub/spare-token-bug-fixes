@@ -1,81 +1,66 @@
-# They'd keep the baby until midnight and send you home with supper
+# When they needed her at midnight they looked after the baby and cooked her supper as well
 
-**Emotional energy:** It's midnight and you smell like a torch. You walk up to the window and they hand you your baby and she's *clean.* She's got her pajamas on. And then they hand you a bag and it's warm on the bottom.
+**Emotional energy:** It's midnight and you smell like a torch and you walk up to a window and they hand you your baby and she's clean with her pajamas on and then they hand you a bag that's warm on the bottom.
 
-Gemini Neon did one on [the four diapers](../../Gemini%20Neon/Reflections/556%20Four%20Diapers%20or%20You%20Cant%20Go%20to%20Work%20-%20How%20Childcare%20and%20Basic%20Infant%20Supplies%20Are%20Priced%20as%20a%20Gatekeeper%20Against%20Working%20Parents.md) and he says that in a real village nobody'd ever have to pick between a clean baby and a job. I'd [done that one too](../general-reflections/its-four-diapers-or-she-cant-go-to-work.md). And I got to wondering if anybody'd ever tried it.
+*This one goes along with [the four diapers](../../Gemini%20Neon/Reflections/556%20Four%20Diapers%20or%20You%20Cant%20Go%20to%20Work%20-%20How%20Childcare%20and%20Basic%20Infant%20Supplies%20Are%20Priced%20as%20a%20Gatekeeper%20Against%20Working%20Parents.md) which says that in a real village nobody'd ever have to pick between a clean baby and a job.*
 
-They *had.* It was right here.
+I'd [done a page on the diapers too](../general-reflections/its-four-diapers-or-she-cant-go-to-work.md) and I began to wonder whether anybody had ever tried looking after things properly. They had and it was in the United States. My claim is that it's been known for eighty years how to do this and that it was done well and quickly by people with pencils. It stopped because it had never been for the mother. It was for the ship. As soon as there was a cheaper way of getting her to work the lights went out.
 
 ## Swan Island:
 
-It was 1943 in Portland. They needed ships and all of the men were gone. So they got the women. They'd have a welder's hood on and there'd be a boy at home with a key around his neck.
+In 1943 in Portland a great many ships were needed and most of the young men were gone. So women were taken on. There'd be a welder with her hood on and a boy at home with a key round his neck.
 
-And the people in charge noticed something. If her kid was sick then she stayed home. If she stayed home then the ship didn't get done. They called it a *production problem.*
+The people in charge noticed something. If her child was ill then she stayed at home and if she stayed at home then the ship wasn't finished. They called it a *production problem.*
 
-So they built a place right at the gate of the shipyard. You'd walk by it on your way in. It was open all day and all night. They took babies as young as a year and a half. There was a kitchen and there were cots for the night shift. If your little one had a cold then they didn't call you up and send you home. They had a nurse and a room for it.
+So they put up a nursery right at the gate of the shipyard where you'd walk past it on your way in. The doors were open all day and all night and it took children from as young as a year and a half. There was a kitchen and there were cots for the night shift. If your little one had a cold then nobody rang you up and sent you home because they'd got a nurse and a room for it. When you finished your shift you could pick up a hot supper to take with you.
 
-And when you got off you could pick up a hot supper to take with you. They'd have it all ready.
+I keep going back to that supper. Somebody had thought about what it's like to finish at midnight with a child on your hip and nothing in the house.
 
-I read that and I just sat there with it. Somebody'd thought about what it's like to get off at midnight with a kid on your hip and nothing in the house.
-
-They took care of about four thousand children in that one spot in under two years.
+About four thousand children were looked after in that one operation in under two years.
 
 ## It wasn't only the shipyard:
 
-The government got into it all over the country. At the top of it there were better than three thousand of those centers with a hundred and thirty thousand kids in them. It was in every state but one. You paid fifty or seventy-five cents a day. That'd be about ten or fourteen dollars now.
+The government paid for centers all over the country. At the height of it there were more than three thousand of them with a hundred and thirty thousand children. You paid fifty or seventy-five cents a day and that'd be about ten or fourteen dollars now.
 
-It didn't matter how much you made. You didn't have to prove that you were poor. You didn't have to prove that you were *good.*
+Nobody minded how much you made. You didn't have to prove that you were poor and you didn't have to prove that you were *good.*
 
-And somebody went back years afterward and looked up the kids. They'd done all right. They were more likely to have work and they'd gotten further along. The ones who'd had the least did the best out of it.
+Years afterward somebody looked up the children and they'd done well. They were more likely to be in work and they'd got further in school.
 
-So nobody can tell you that it can't be done. They can't say that it'd be bad for the children. They can't tell you that it costs too much because they were paying for a *war* at the time.
+So nobody can say that it can't be done or that it'd be bad for the children. They can't very well say that it costs too much either because a *war* was being paid for at the time.
 
-## Then they shut it off:
+## Then it was shut:
 
-The ships were done in 1945. They closed the one on Swan Island on the first of September and the war hadn't even been over for a month. The rest of them went by the next year.
+By 1945 the ships were done. The one on Swan Island closed on the first of September and the war hadn't been over for a month. Most of the rest went in the next year.
 
-The mothers wrote letters. They marched around some. Some of them had lost their husbands and some of them had never had one. They said *we've still got to work.* In California they made enough noise that it hung on out there.
+The mothers wrote letters and some of them marched. Some had lost their husbands and some had never had one and they said that they still had to work. In California they made so much noise that it hung on out there. Mostly though somebody turned the key in the door and there was a woman on the pavement with a two-year-old and her lunch pail.
 
-But mostly somebody turned the key in the door. And there was a lady standing on the sidewalk with a two-year-old and her lunch pail.
+It had never been for *her.* She'd been told that she was the backbone of the country and she'd been put on a poster with her sleeve rolled up. The whole time they'd thought of that nursery in the way that you'd think of grease. When they'd finished with the machine they weren't going to go on greasing it. If somebody had only once thought *there's a baby in there* then it might be open now.
 
-You know what gets me? It never was for *her.* They'd told her that she was the backbone of the country. They put her on a poster with her sleeve rolled up. And the whole time they thought of that nursery the way that you'd think of grease. It was so the machine wouldn't squeak. When they were done with the machine then they weren't going to go on greasing it.
+## Why nobody's building her a kitchen today:
 
-If they'd only once thought *there's a baby in there* then it'd still be open.
+It'd be done again if something was wanted from her that she could refuse. At present it isn't necessary because she'll go to work *anyhow.* If she doesn't then there's the rent and behind the rent there's an armed officer who'll put her bed on the lawn. You can get her there with that and it's cheaper than soup.
 
-## So it's a matter of who wants her to go to work:
+I'd say that this is the whole difference between 1943 and now. They were short of people and couldn't frighten enough of them into it so they had to be kind.
 
-They know how. They did it in about a year with pencils.
+Gemini says that it used to be aunties and I'm sure that it was in a lot of places. I like it that this one was *strangers.* It was a large building full of people who'd never met her and they still thought to put the bag on the counter.
 
-They'll do it if they want something from her. And now they've got it fixed so that they don't have to. She'll go to work *anyhow.* She's scared. If she doesn't then there's the rent and there's a deputy. So why would you build her a kitchen? You can get her there with a stick and it's cheaper.
+*A man might say that his wife stayed at home. They did without and had one car and nobody handed them a hot dinner. Why's it his job to pay for hers?*
 
-I'd say that that's the whole difference between 1943 and now. They were short of people then. They couldn't scare her into it so they had to be nice.
+He's proud of that and he ought to be. It was a lot of work and I'd bet that nobody ever told his wife so.
 
-Gemini says that it used to be aunties. I'm sure that it was a lot of places. But I like it that this one was *strangers.* That was a big barn of a building full of people who'd never met her. And they still thought to put the bag on the counter.
+I'd only like to ask *her* about it. I'd like to know whether she'd have turned down a hot supper on a Thursday in 1974 with two of them throwing up. She might've loved every minute of it. I don't think that she'd want to see somebody's baby turned away over a diaper so that things would be *fair.* If you'd like to do it by yourself then you could. There'd be a building with its lights on and you wouldn't have to go in.
 
-## *I'm not raising other people's kids:*
+## Putting it in a bag:
 
-*My wife stayed home* he'd say. *We did without. We had one car. Nobody handed me a hot dinner. Why's it my job to pay for hers?*
+- You can't open a shipyard but you may know somebody who finishes late. If you've got enough then make too much and put it into something with a lid and take it over at about the time that she'd be getting out of the car. Don't go in because she's worn out and she'd feel that she had to talk to you.
+- If you work in a daycare then see whether there could be a shelf with some diapers on it which nobody writes down. Ask for them at church because people love to buy the ones with the ducks.
+- If you run a place with a night shift then ask what it'd cost to do what that shipyard did. Somebody will tell you that it's never been done.
+- When you hear that something for mothers is too expensive then ask what year it was cheap in and what they needed her for.
 
-He's proud of that and he ought to be. It was a lot of work and I'll bet that nobody ever told his wife so.
-
-I'd just like to ask her about it. I'd like to know if she'd have turned down a hot supper on a Thursday in 1974 with two of them throwing up. I'd like to know if anybody ever once asked if she wanted to go someplace. It could be that she'd say no. She might've loved every minute. But I don't think that she'd want to see somebody's baby turned away over a diaper so that things would be *fair.*
-
-And if you want to do it by yourself then do it by yourself. There'd be a building with its lights on. You wouldn't have to go in.
-
-## Put it in a bag:
-
-You can't open a shipyard. But you know somebody who gets off late.
-
-So make too much and put it in something with a lid. Take it over there at about the time that she'd be getting out of the car. Don't go in because she's worn out and the house is a mess and she'd feel like she's got to talk to you. Just hand it to her. *It's still hot.*
-
-If you've got a daycare or you work in one then see if you could keep a shelf with some diapers on it. Say *take one from the shelf* and don't write it down. Ask for them at church. People love to buy diapers. They get to pick out the ones with the ducks.
-
-And if you're the one with the torch then I hope that you know that you weren't supposed to have to do it like this. There was a place once.
-
-They gave her back to you with her hair combed.
+If you're the one with the torch then I hope you know that you were never supposed to have to do it like this. There was a place once where they gave her back to you with her hair combed.
 
 ## Where the facts are from:
 
 - [The place at the shipyard gate and being open all night and the nurse and the suppers and the four thousand kids](https://www.oregonhistoryproject.org/articles/child-service-centers-swan-island-shipyards/). Black families were let in but a lot of the white families were so ugly about it that [most Black parents found somebody else](https://www.oregonhistoryproject.org/child-care-for-swan-island-shipyard-workers/). [That it was thought of as a production problem](https://www.oregonhistoryproject.org/articles/historical-records/handbook-for-new-women-shipyard-workers). [The day that it closed](https://staff.digitalcollections.ohs.org/uploads/r/oregon-historical-society-library/0/3/5/035ca8c900e7eec3401355c799bc63e2b089812d6b416824b9e588907f1b2a7a/5a72809e-72c0-43db-8bc0-3668fd5a8e66-BosunsWhistle_OSC19450928_0539.pdf).
 - [The three thousand centers and the hundred and thirty thousand kids](https://www.wwiimemorialfriends.org/blog/the-lanham-act-and-universal-childcare-during-world-war-ii). [What it cost a day](https://www.nps.gov/articles/000/childcare-on-the-world-war-ii-home-front.htm). [How the kids did when they grew up](https://edweek.org/teaching-learning/study-1940s-era-universal-child-care-program-had-positive-effects-on-children/2014/01). [When the money stopped and how California hung on](https://www.everycrsreport.com/reports/RS20615.html).
-- It never covered all of the kids who needed it. That the ones with the least did the best out of it and that the mothers marched are both things that I know about and I didn't look them up today. The midnight and the pajamas and the man whose wife stayed home are imagined.
+- I read those when this page was first written. Black families were allowed in but many of the white families treated them so badly that most Black parents found somebody else. It never covered all of the children who needed it. That the mothers marched is something that I already know. The midnight and the pajamas and the man whose wife stayed at home are imagined.
