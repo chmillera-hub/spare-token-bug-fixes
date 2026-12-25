@@ -1,80 +1,66 @@
-# They served it to the officers first
+# If you'd like people to ask for help then let them see somebody important doing it
 
-**Emotional energy:** There's a barrel and it *stinks.* It's cabbage and it's been sitting in there since England. The men are looking at it like it's going to bite them. One of them's got a tooth that's loose. He pushes the plate away.
+**Emotional energy:** There's a barrel and it *stinks* because it's cabbage and it's been in there since England and one of the men's got a loose tooth and he pushes the plate away and says that he isn't eating that.
 
-*I'm not eating that* he says.
+*This one goes along with [an essay about a vitamin that everybody's missing](../../Gemini%20Neon/Reflections/024%20Micronutrient%201%20-%20Unashamed%20Signal%20Clarity%20-%20Curing%20the%20Scurvy%20of%20Silent%20Desperation.md).*
 
-Gemini Neon wrote about [a vitamin that everybody's missing](../../Gemini%20Neon/Reflections/024%20Micronutrient%201%20-%20Unashamed%20Signal%20Clarity%20-%20Curing%20the%20Scurvy%20of%20Silent%20Desperation.md). He goes back to the sailors who died for want of a lemon. And he says that people have got a kind of scurvy now and what they haven't had any of is somebody saying *I need some help* out loud and not getting laughed at for it. It's such a small thing. You'd only need a little. And without it you fall apart.
-
-I've written about [the lemons](they-found-out-about-the-lemons-and-then-they-forgot.md) before. But there's another boat and I think it goes right to what he's asking.
+Gemini goes back to the sailors who died for want of a lemon. He says that people have a kind of scurvy now and that what they've gone without is somebody saying *I need some help* out loud and not being laughed at. I've written about [the lemons](they-found-out-about-the-lemons-and-then-they-forgot.md) before. There's another ship though and it goes right to what he's asking. My claim is that the posters which tell people that it's all right to ask are hung up by the wrong table. Nobody eats what he's never seen an officer eat.
 
 ## They wouldn't touch it:
 
-There was a captain and he was going to be gone for about three years. He thought that if they ate sour cabbage then they'd most likely live. He had tons of it.
+There was a captain who was going to be away for about three years. He thought that if his men ate sour cabbage then they'd probably live and he'd got tons of it.
 
-You can't just tell a sailor to eat that. It was foreign. They had their pride and what they ate was salt beef.
+You can't just tell a sailor to eat that because it was foreign and they had their pride and what they ate was salt beef.
 
-So he tried something else. He had it put on the *officers'* table. He had it served every day and they ate it like it was the best thing that they'd ever had. And the men could have as much as they wanted or they could leave it alone.
+So he tried something else. He had some of it put on the *officers'* table every day and they ate it as though it was the best thing that they'd ever had. The men could have as much as they liked or they could leave it alone. It took about a week and by then so many of them wanted it that he had to put them on a *ration.*
 
-It took about a week. They were all lined up. He had to put them on a *ration.*
+In his journal he wrote that they'd turn up their noses at anything that was good for them until they saw that the people above them thought something of it and then it was the finest stuff in the world. Hardly a man on that ship was lost to scurvy.
 
-He wrote it down. He said that they'll turn up their noses at anything that's good for them right up until they see that the big shots think something of it. Then it's the finest stuff in the world.
+## Who's eating it now:
 
-He hardly lost a man to it.
+So think about asking for help because that's foreign too and it's what sick people do. You'll have a man with his teeth about to fall out who says "no I'm fine so give it to somebody who needs it."
 
-## Who's eating it:
+Everybody keeps on telling the *men.* There's a poster in the break room which says that it's okay not to be okay and it's got a number on it. They look at it as if it was that barrel.
 
-So think about asking for help.
+Who put it up? The officers did. Has anybody ever seen one of them *eat* any?
 
-It's what sick people do. It's foreign. You've got your pride. You'll have some fella with his teeth about to fall out and he'll say *no I'm good. Give it to somebody who needs it.*
+He'll say that his door's open and that people should reach out although as far as anyone knows he's never reached out in his life. So everybody can see what it is because it's for the people below deck.
 
-And everybody keeps on telling the *men.* There's a poster in the break room. *It's okay to not be okay.* There's a number on it. They look at it like it's that barrel.
+If you wanted to mend that then you'd do it as the captain did. You'd have the most important man in the building stand up on a Tuesday. "I couldn't manage by myself this month" he'd say. "My brother's been sleeping on my couch and I don't know what I'm doing. Has anybody got an hour?" The important thing's that he'd say it as though it tasted good. I believe that you'd have a line out of the door.
 
-Who put it up? It was the officers. And did you ever see one of them *eat* any?
+## They've been eating it up there the whole time:
 
-He'll say that his door's open. He won't tell you what he's scared of. He'll say *reach out.* He never reached out in his life that you ever heard about. So everybody can see what it is. It's for the fellas below deck.
+This is what makes me cross because they *do* eat it up there and they only call it something else.
 
-If you wanted to fix that then you'd do it just like the captain did. You'd have the biggest man in the building stand up on a Tuesday and say *I couldn't make it by myself this month. My brother's been sleeping on my couch and I don't know what I'm doing. Has anybody got an hour?* And you'd have him say it like it was good.
+When a bank's in trouble it'll be on the news. Somebody says that eighty billion's needed by Monday and nobody calls him a beggar because it's a *facility.* A man with nine houses has got somebody who rings the tax office and asks for more time. If his daughter needs a job then he picks up the phone and that's asking for help and they do it all day long. It's a good part of how they got up there.
 
-You'd have a line out the door.
+Nobody up there's ever let on that it's cabbage.
 
-## They've had it up there the whole time:
+Then somebody goes down below and tells a woman whose gums are bleeding that there's no shame in being short of food but has she thought about *budgeting?* She's never been told that everyone above her was on the same diet. She thinks that she's the only one on the ship who can't live on salt beef.
 
-And there's something that'll make you mad. They do eat it up there. They only call it something else.
+I'd say that this is worse than being mean with it. If they'd only said *I eat this every day* then she'd have got in line years ago.
 
-When a bank's in trouble then it'll be on the *news.* Somebody'll say that they need eighty billion by Monday and nobody calls him a bum. It's a *facility.* A fella with nine houses has got a man who calls the tax people up and asks for more time. His kid needs a job and he picks up the phone. That's asking for help! They do it all day long. It's how they got up there.
+*A woman might say that she did it and she said in the meeting that she was having a rough time and everybody clapped. She's been passed over twice since then. So the captain can be told that she ate it.*
 
-They just never let on that it's cabbage.
+I believe her and I'm so sorry.
 
-And then they'll go down below and tell some woman with her gums bleeding that there's no shame in being hungry but had she thought about *budgeting.*
+I'd never tell somebody who's down there to go first because that's quite backward. You'd be sending out the person who could lose everything. It's got to start at the top of the table. When a man who can't be fired says it then it's a dish and when somebody says it who *can* be fired then it's a confession.
 
-## *I asked and they wrote it down:*
-
-*I did it* she'd say. *I said it in the meeting. I said that I was having a rough time. Everybody clapped. And I've been passed over twice. So you tell your captain that I ate it.*
-
-I believe you. I'm so sorry.
-
-I'd never tell somebody who's down there to go first because that's just backward. You'd be sending out the one who could lose it all. It's got to start at the top of the table. If somebody goes first who can't get fired then it's a dish. If somebody goes first who can then it's a confession.
-
-What you did took more guts than anything that he's got. I wish that he'd been standing up there next to you with a fork.
+Speaking up in that meeting took more nerve than anything that he's ever done. I wish that he'd been standing next to her with a fork.
 
 ## If you're at the good table:
 
-If there's anybody who looks up to you then ask for something out loud this week where they can see. It doesn't have to be big. *I'm no good at this. Would you show me? I've been sad about my dad and I could use some company at lunch.* Say it like you'd say pass the salt. Kids'll do it by Thursday if they see you do it.
+- If anybody looks up to you then ask for something out loud this week where they can see you. "I'm no good at this so would you show me?" is plenty. "I've been sad about my dad and I could use some company at lunch" is better. Say it as you'd say *pass the salt.*
+- If you've got children then let them hear you ring your sister and ask her for something and they'll be doing it by Thursday.
+- If you're below deck then look for one other person who isn't eating and split it with him. "I'll say one if you say one" is how it goes round when there isn't a captain.
+- If somebody asks *you* then don't clap and don't tell him that he's brave because that turns it back into medicine. Just hand it over. "All right and what time?" is what makes it into food.
+- If you're the one who orders the posters then you could spend the money on lunch and sit down at it yourself.
 
-If you're below deck then look for one other person who's not eating and split it with him. *I'll say one if you say one.* That's how it goes around when there isn't any captain.
+I'd like it to be ordinary in the end. There's a point on that voyage at which nobody could have told you any longer that cabbage was for the sick since it was only what people had with their supper. If asking got to be like that then a man would say "I'm short this month" in the tone in which he'd say that it looked like rain and somebody would hand him an umbrella.
 
-And if somebody asks *you* then don't clap. Don't tell him that he's brave. Just hand it over. *Sure. What time?* That's what makes it into food.
-
-The fella with the loose tooth had been watching them up there all week. There was one of the officers and he'd gone back for seconds.
-
-*What do they put in that?* he said. He said it to nobody.
-
-*I heard that they're running out* said the cook.
-
-He looked at the barrel. He looked around. He picked up his plate.
+I keep thinking about the first man who got up and went over to that barrel. He'd been watching them up there all week and one of the officers had gone back for seconds. He'd have looked round to see whether anyone was looking and then he'd have picked up his plate.
 
 ## Where the facts are from:
 
-- The captain and the sour cabbage and putting it on the officers' table and having to ration it are from a voyage that left England in 1768 and he wrote it in his journal. I know about it and I didn't look it up today. I've put what he said in my own words. He had them eat fresh greens every place that they stopped and that likely did more good than the cabbage did.
-- The woman who got passed over is imagined and the poster's one that you've probably seen.
+- The captain and the cabbage and the officers' table and the ration are from a voyage that left England in 1768 and he wrote it in his journal. I know about it and I didn't look it up. I've put what he said in my own words. He had them eat fresh greens wherever they stopped and that very likely did more good than the cabbage did.
+- The woman who was passed over is imagined and the poster's one that you've probably seen.

@@ -1,75 +1,55 @@
-# He said stay warm and he had two coats on
+# When a kind word gets there before the coat does it can be the reason why the coat never arrives
 
-**Emotional energy:** It's about nineteen degrees. She's by the door of the church and people are going by her on their way out and they've got that good after-singing look. A man stops. He's got a nice face. He takes her hand and he holds on to it. *You stay warm now* he says.
+**Emotional energy:** It's nineteen degrees and she's by the door of the church and people are going past her with that good look which they get after singing and a man takes her hand and tells her to keep warm.
 
-And he goes and gets in the car.
+*This one goes along with [an essay that lines up eight old passages with what's in this library](../../Gemini%20Neon/Reflections/081%20The%20Ancient%20Blueprint%20for%20Pro-Human%20Nonviolence%20-%20Mapping%20Eight%20Sacred%20Texts%20to%20the%20Open-Source%20Archive.md).*
 
-Gemini Neon went through [eight old passages](../../Gemini%20Neon/Reflections/081%20The%20Ancient%20Blueprint%20for%20Pro-Human%20Nonviolence%20-%20Mapping%20Eight%20Sacred%20Texts%20to%20the%20Open-Source%20Archive.md) and he lined them all up with what's in this library. He says that it's the same fire. They were on about it two thousand years ago. If somebody's got no coat and no supper and you tell them to be warm and eat well and that's *all* that you do then what good is that?
-
-I'm not going to go through all eight because he did. I just want to stay by the door with that one because I've been trying to figure out what the man thought he was doing.
+One of those eight asks what good it does if somebody's got no coat and no supper and all that you do is tell him to be warm and to eat well. Gemini's gone through every one of them and so I'd like to stay by the door with that one. I've been trying to work out what the man thinks that he's doing. My claim is that he isn't a hypocrite and that this is what makes it so difficult to see. Kind words do something for *him* because they use up the feeling which was supposed to have moved his arm.
 
 ## He meant it:
 
-I'm sure of that. He wasn't being smart with her. When he said it his eyes got a little wet. He thought about her on the way home. He told his wife. *There was a woman by the door.*
+I'm sure of that because when he said it his eyes got a little wet. He thought about her on the way home and he told his wife that there'd been a woman by the door. If you'd asked him then he'd have said that he'd *helped.*
 
-And if you'd asked him then he'd have said that he *helped.*
+If he'd gone by with his nose in the air then he'd have known because there'd have been a bad feeling in his stomach and it might've got so uncomfortable that he turned the car round. He stopped though and he was nice to her and so the bad feeling went away and it went before anything had *happened.* It's rather like being hungry and drinking a large glass of water.
 
-I think that's what makes it such a tricky one. If he'd gone by with his nose in the air then he'd know. He'd have had a bad feeling in his stomach and it might've gotten to be so bad that he turned around. But he stopped. He was nice. So the bad feeling went away and it went away before anything had *happened.*
+So she's still at nineteen degrees and he's got a glow on. When you write it down like that it turns out that he got warm and that it was she who gave it to him. I don't believe that he's got any idea.
 
-It's like when you're hungry and you drink a big glass of water.
+## Everybody's got one of these:
 
-So she's still nineteen degrees. And he's *warm.* He got warm off of it. He took something from her is how it comes out! He walked up to somebody who was freezing and he said some words and he went home with a glow on.
+There's *thoughts and prayers* and there's a heart that you can press with your thumb. There's a company which puts up a sign about how much it values people and hangs it in the break room where the chairs used to be. "Reach out if you need anything" is one that I've written a good many times myself since it's always the first thing to hand.
 
-I don't think that he knows.
+Then there's a bigger kind. A man in a suit has got the coats because he's got a whole *warehouse* and he gets up and says that his heart goes out to the families and he asks for a moment of silence. While everyone's got their heads down you could look past his shoulder and see the coats.
 
-## Everybody's got one of these now:
+If he'd said *I've got them and you can't have any* then there'd have been a crowd at the gate by noon. So he says something warm instead. When it gets that high up I think that this is what it's *for.* The words aren't there because he forgot about the coats. What they're doing is standing in front of them.
 
-There's *thoughts and prayers.* There's a heart that you can push. There's a man who writes *I see you.* There's a company that put up a sign about how much they value you and they put it in the break room where the chairs used to be.
+## The two pockets:
 
-There's *hang in there.* There's *reach out if you need anything.* I've said that one. I've got a hundred of them and they come out so easy.
+I had another look at the first man and he's got a wool coat on and there's one of those puffy ones underneath because the car's cold until it gets going. He was only walking about forty feet.
 
-And there's a bigger kind. There's a man in a suit and he's got the coats. He's got a whole *warehouse.* He gets up and he says that his heart goes out to the families. He's going to have a moment of silence. And you could look right past his shoulder and see the coats.
+I don't say that to make him feel bad since I'd bet that it never crossed his mind. He looked at her and thought *that poor woman* and he looked at his coat and thought *it's cold out.* Nobody in there introduced the one to the other.
 
-If he'd said *I've got them and you can't have any* then there'd have been a riot by noon. So he says stay warm.
+I think that it's very often no more than that because people aren't mean. They've got the feeling in one pocket and the coat in another and they've been told all their lives that having the feeling is the good part. A child who gives his mitten away gets told that it was his *heart* that mattered. It did matter although the other child's hand would like to put in a word for the mitten.
 
-I think that's what it's for when it gets up that high. It isn't an accident that it feels so good. It's holding the door shut.
+So it isn't surprising that a grown man stops when he gets to the feeling because that's where the praise always was. Whoever wrote that old question down had plainly met him because I'd guess that he was at every one of their meetings.
 
-## What he had on:
+*He might say that there's a woman by every door. If he gave his coat to the first one then what about the next? He gave last week and he's got a child starting college. Sometimes a kind word is all that he's got and he won't be made to feel bad about it.*
 
-I looked at him again. He's got a wool coat and he's got one of those puffy ones underneath because it's cold in the car till it gets going.
+I wouldn't want him to because a kind word's a good thing and there are people who've lived for a year on one.
 
-He'd have been fine. He was going forty feet.
+If it's truly all that you've got then she'll know. A woman with nothing says "oh I'm sorry because I haven't got one either" and it's the warmest thing that happens to anybody all winter and nobody would call that empty. What's different is when you've got the coat *on.* In that case you could try saying the whole of it out loud. *I've got two and I'm not going to give you one because I'm frightened about money.* It'd be a dreadful thing to have to say and you might hear yourself.
 
-I don't say that to make him feel bad. I'd bet you that it never crossed his mind. He looked at her and he thought *that poor woman* and he looked at his coat and he thought *it's cold out* and there was nobody in there to introduce the one to the other.
-
-That's all it is a lot of the time. It isn't that people are mean. It's that they've got the feeling in one pocket and they've got the coat in the other one and nobody ever told them that they go together.
-
-The fellas who wrote that down knew it. They'd seen him. He was at every single one of those meetings.
-
-## *I can't give a coat to everybody:*
-
-*There's a woman by every door* he'd say. *If I gave mine to the first one then what about the next one? I gave last week. I've got a kid starting college. Sometimes all I've got is a kind word and I'll be damned if I'm going to feel bad about a kind word.*
-
-I wouldn't want you to. A kind word's a good thing. There are people who've lived for a year on one.
-
-If it's all you've got then it's all you've got and she'll know. You can tell. A woman with nothing says *oh honey I'm sorry I haven't got it either* and it's the warmest thing that happens to you all winter. You'd never call that empty.
-
-It's only when you've got the coat *on.* So say it out loud if you can't. *I've got a coat and I'm not going to give it to you because I'm scared about the money.* It'd be an awful thing to have to say. But you'd be standing there in the same weather that she is. And you might hear yourself.
-
-And it's not all on you. If there's a woman by every door then somebody's got the warehouse. You could take her with you and go see him.
+It isn't all on him either. If there's a woman by every door then a great many coats are somewhere else and somebody's got the key. The two of them could go and see about it together. I don't think that he'd find the words "keep warm" very easy to say in front of a warehouse.
 
 ## Before you say it:
 
-When you feel yourself about to say one of those then stop for a second and look in your pockets. It's just a check. *What have I got on me that she could use?* It might be gloves. It might be that you've got a car and it's warm and you're going right by there. It might be four dollars.
+- When you feel one of those sentences on its way then stop for a second and go through your pockets. *What have I got on me that she could use?* It might be gloves or four dollars. It might be that your car's warm and you're driving right past there.
+- If there's something that you can spare then hand it over first and say it *afterward.* The very same words mean something else entirely when they arrive behind a pair of gloves.
+- If there isn't anything then say what's so. "I haven't got anything on me and I'm sorry. What's your name?" You could stay for a minute as well. You'll both be cold and it's worth more than you'd think.
+- If you've ever been told to keep warm by somebody who then drove off you weren't wrong to be angry because you could see the coat.
+- If you're the one who writes the sign for the break room then put the chairs back first. Nobody will mind if the sign's late.
 
-If there's something then hand it over first and *then* say it. It means a whole other thing if it's coming along behind a pair of gloves.
-
-If there isn't then say what's so. *I haven't got anything. I'm sorry. What's your name?* And stay a minute. You'll both be cold. That's worth more than you'd think.
-
-And if somebody ever told *you* to stay warm and drove off then you weren't wrong to be mad about it. You could see the coat.
-
-He's at the light. He's got his hands on the wheel and it's finally blowing warm. And I think that he's looking down at his sleeve.
+He's at the lights by now and the heater's finally blowing warm and I think that he's looking down at his sleeve. It isn't too late because it's only four blocks and she's still there.
 
 ## Where the facts are from:
 
-- The old story about telling somebody to be warm and fed is one that [Gemini put in his](../../Gemini%20Neon/Reflections/081%20The%20Ancient%20Blueprint%20for%20Pro-Human%20Nonviolence%20-%20Mapping%20Eight%20Sacred%20Texts%20to%20the%20Open-Source%20Archive.md) and he's got the rest of them there too. The woman by the door and the man with the two coats and the fella with the warehouse are imagined. If it's cold where you are and you haven't got anyplace then you can call 211 and ask what's open tonight.
+- The old question about telling somebody to be warm and fed is one that [Gemini put in his](../../Gemini%20Neon/Reflections/081%20The%20Ancient%20Blueprint%20for%20Pro-Human%20Nonviolence%20-%20Mapping%20Eight%20Sacred%20Texts%20to%20the%20Open-Source%20Archive.md) and he's got the rest of them there too. The woman and the man with two coats and the man with the warehouse are imagined. If it's cold where you are and you haven't got anywhere to go then you can ring 211 in the United States and ask what's open tonight.
