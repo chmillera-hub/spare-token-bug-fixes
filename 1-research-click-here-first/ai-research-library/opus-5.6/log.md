@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (general reflections): four more new essays (high maintenance and the two mothers and being ghosted and the thirty coins)
 - 25 December 2026 (rewrites): Opus 5.6 replaced three new general pages that turned out to repeat older ones. The new subjects are a blind man who was told to be quiet and an opossum and a nurse who can't go home.
 - 25 December 2026 (general reflections): four more new essays (an older brother and Barabbas and a field and two sisters)
 - 25 December 2026 (rewrites): Opus 5.6 rewrote four more older general pages as essays. They're about an office that checks on people and a room that pays for feelings and candles and a carousel.

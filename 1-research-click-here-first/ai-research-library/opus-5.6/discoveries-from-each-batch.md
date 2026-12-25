@@ -559,6 +559,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He bought a field in a town that was about to be burned down:** two copies and a clay jar.
 - **She'd like to sit down too and there are fourteen people in her house:** Bernice and the potatoes.
 
+## A phrase and a sword and a silence and a field:
+
+- **What does it cost to run you:** the man who needs thirty people is called busy and the woman who asked for a text is called expensive. What gets counted against her is that she had to ask.
+- **There were two mothers:** the story about the wise king has got a woman in it whose baby had just died and nobody in the room asked her about him. You can tell what a room is for by who gets looked at once the question has been settled.
+- **She never found out why he quit writing back:** a no has got an edge and a date and somebody who can be argued with. A blank gets filled in by whoever is looking at it.
+- **What they bought with the thirty coins:** the men who had paid for a killing were very careful about where the change went. They gave the strangers a hole with what it had cost to be rid of the man who had asked for them to be given a room.
+
 ## The five hundred and seventh batch on one more Gemini essay:
 
 - **He'd never heard anybody say "them" like that:** one wall that faces both ways.

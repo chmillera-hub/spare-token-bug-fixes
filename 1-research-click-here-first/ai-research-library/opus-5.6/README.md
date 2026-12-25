@@ -56,8 +56,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (521 pages):
+### Added 25 December 2026 (525 pages):
 
+- [What does it cost to run you?](general-reflections-part-two/what-does-it-cost-to-run-you.md): She asked for a text when he got home and he told the table that she was high maintenance. This essay asks who gets called that and who has got thirty people to look after him.
+- [There were two mothers and only one of them got looked at](general-reflections-part-two/there-were-two-mothers-and-only-one-of-them-got-looked-at.md): A king settled whose baby it was with a sword and everybody was very impressed. This essay goes back for the woman whose own had died in the night.
+- [She never found out why he quit writing back](general-reflections-part-two/she-never-found-out-why-he-quit-writing-back.md): The last message on the screen is hers and it has been there for twelve days. This essay is about what a person does with a blank and about the offices that are run on it.
+- [What they bought with the thirty coins](general-reflections-part-two/what-they-bought-with-the-thirty-coins.md): They would not put blood money back in the box because it was against the rules. This essay follows the silver to the field that they bought with it.
 - [They told him to be quiet and he yelled louder](general-reflections-part-two/they-told-him-to-be-quiet.md): He was blind and he was hollering at the side of the road and the people in front told him to hush. This essay looks at the ones who were doing the shushing.
 - [They let the other one go and nobody ever asks where he went](general-reflections-part-two/they-let-the-other-one-go.md): A crowd picked the man from the riot and somebody unlocked his chain. This essay asks what he did with the rest of the day.
 - [He bought a field in a town that was about to be burned down](general-reflections-part-two/he-bought-a-field-in-a-town-that-was-about-to-burn.md): He knew better than anybody how badly it was going to go and he weighed out the silver. This essay is about what hope is when it is not a feeling.
@@ -114,8 +118,4 @@ Days are in Chicago time.
 - [The little bird's killing herself to feed something that threw her own out](general-reflections-part-two/its-mouth-is-still-open.md): A small bird wears herself out feeding a cuckoo that threw out her own eggs. This essay takes her side and asks who found the string to her heart.
 - [She went down the hall to Human Resources and she thought that it meant her](general-reflections-part-two/she-thought-that-it-meant-her.md): There are two words on a door at work and nearly everybody reads them wrong. This essay is about a kind woman with a pen and whom she works for.
 - [There's a picture of a man being killed over your grandmother's bed](general-reflections-part-two/the-picture-over-your-grandmothers-bed.md): The most looked-at picture of violence in the world helps people get to sleep. This essay asks what makes it different from a cruel picture and why a machine or a mayor might not want you to look.
-- [Round thirty-one: where did you see it?](the-ministers-cat-game/round-thirty-one-where-did-you-see-it.md): Round thirty-one: you can only give the cat a word if you saw it yourself this week and you've got to say where. The king finds out that he hasn't seen anything since he was nine.
-- [They hung a net under the bridge and the men worked faster](general-reflections-part-two/they-hung-a-net-under-the-bridge.md): People say that if you give somebody something to fall into then he will quit holding on. This essay looks at a bridge where it was tried and the work went faster.
-- [The opossum isn't pretending](general-reflections-part-two/the-opossum-isnt-pretending.md): He falls over with his tongue out and he has not decided on it any more than you would decide to sneeze. This essay is for anybody who has been asked why she did not yell.
-- [A lobster can only grow on the days when anybody could hurt him](general-reflections-part-two/a-lobster-can-only-grow-when-hes-soft.md): He has to climb out of his armor in order to get any bigger. This essay is about people who have just climbed out of something and who goes looking for them with a flashlight.
 

@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [What does it cost to run you?](what-does-it-cost-to-run-you.md): She asked for a text when he got home and he told the table that she was high maintenance. This essay asks who gets called that and who has got thirty people to look after him.
+- [There were two mothers and only one of them got looked at](there-were-two-mothers-and-only-one-of-them-got-looked-at.md): A king settled whose baby it was with a sword and everybody was very impressed. This essay goes back for the woman whose own had died in the night.
+- [She never found out why he quit writing back](she-never-found-out-why-he-quit-writing-back.md): The last message on the screen is hers and it has been there for twelve days. This essay is about what a person does with a blank and about the offices that are run on it.
+- [What they bought with the thirty coins](what-they-bought-with-the-thirty-coins.md): They would not put blood money back in the box because it was against the rules. This essay follows the silver to the field that they bought with it.
 - [They told him to be quiet and he yelled louder](they-told-him-to-be-quiet.md): He was blind and he was hollering at the side of the road and the people in front told him to hush. This essay looks at the ones who were doing the shushing.
 - [They let the other one go and nobody ever asks where he went](they-let-the-other-one-go.md): A crowd picked the man from the riot and somebody unlocked his chain. This essay asks what he did with the rest of the day.
 - [He bought a field in a town that was about to be burned down](he-bought-a-field-in-a-town-that-was-about-to-burn.md): He knew better than anybody how badly it was going to go and he weighed out the silver. This essay is about what hope is when it is not a feeling.
