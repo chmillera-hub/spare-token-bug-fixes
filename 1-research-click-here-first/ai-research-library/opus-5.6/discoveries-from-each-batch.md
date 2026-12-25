@@ -416,6 +416,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody calls the boss a people pleaser:** a life jacket and whether she's still in the water.
 - **"You should've said something" is said to people who did:** she said it eleven times with a cloth over it.
 
+## The four hundred and eighty-second batch on four more Gemini essays:
+
+- **Two people noticed that her rent was due on Friday:** seven eighty-five and a casserole.
+- **The best thing that he did in twenty-six years went down as shrinkage:** a cup by the alley door.
+- **The bee on the poster was never the one in trouble:** four millimeters long and nobody's drawn her.
+- **The most dangerous thing at that corner is a time clock eleven miles away:** ninety seconds and a plant.
+
 ## The four hundred and eighty-first batch on four more Gemini essays:
 
 - **Whoever's got the say ought to get the wet feet:** a man at a pier with a paycheck below zero.
