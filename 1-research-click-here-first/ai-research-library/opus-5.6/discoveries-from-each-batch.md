@@ -843,6 +843,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He sleeps with the hall light on and he's fifty-three:** the fear was never about the closet and it was that there is nobody in the room.
 - **You can't keep all of them:** she is not looking at the drawing and she is looking at you.
 
+## Three pairs of socks and ten children and five pounds of lentils and one bag:
+
+- **The first minute with somebody who's sleeping outside:** you have asked him a question where *no* is one of the answers.
+- **Six families and one hot supper apiece:** you cook one big pot a week and he has got five doors that he could walk to in his socks.
+- **You've only ever cooked for four and there are forty on Thursday:** scrape the bottom and keep it hot and do not have a line.
+- **They've got to be out by Thursday at nine:** open your door and stand in it.
+
 ## The five hundred and twelfth batch on one more Gemini essay:
 
 - **I worked thirty-one Christmases and nobody ever gave me one:** a man who didn't care wouldn't have counted.

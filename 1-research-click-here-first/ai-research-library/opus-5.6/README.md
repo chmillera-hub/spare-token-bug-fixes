@@ -56,8 +56,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (688 pages):
+### Added 25 December 2026 (692 pages):
 
+- [The first minute with somebody who's sleeping outside](general-reflections-part-two/the-first-minute-with-somebody-whos-sleeping-outside.md): You are about nine feet off with a paper cup in your hand and you have not got any idea what to say. This one goes through sixty seconds slowly and gives the reason for each part.
+- [Six families and one hot supper apiece](general-reflections-part-two/six-families-and-one-hot-supper-apiece.md): It is ten past three and the woman who watches your two has just said that she cannot do it any longer. This is a plan for six families to trade afternoons that could be going in ten days.
+- [You've only ever cooked for four and there are forty on Thursday](general-reflections-part-two/youve-only-ever-cooked-for-four-and-there-are-forty-on-thursday.md): You put up your hand and now you are looking down into your biggest pot. This is exactly how to make supper for forty people for about sixty dollars and what sound the room will make.
+- [They've got to be out by Thursday at nine](general-reflections-part-two/theyve-got-to-be-out-by-thursday-at-nine.md): She is showing you the paper on the landing and it is Monday. This is a list for people with no money of what can be done between a Monday and a Thursday.
 - [What do you want to be when you grow up?](general-reflections-part-two/what-do-you-want-to-be-when-you-grow-up.md): There is a large kind face about a foot from yours and you had been having a good time with a stick. This essay argues that the question has got a mistake in it and that the mistake is in the word be.
 - [You've said goodbye and now you're both walking the same way](general-reflections-part-two/youve-said-goodbye-and-now-youre-both-walking-the-same-way.md): It was a lovely goodbye and you have turned to go and there he is about eighteen inches to your left at exactly your speed. This essay argues that a goodbye is a sort of a lid.
 - [He sleeps with the hall light on and he's fifty-three](general-reflections-part-two/he-sleeps-with-the-hall-light-on-and-hes-fifty-three.md): The door is open by about the width of a hand and he would be ashamed if you knew. This essay argues that being afraid of the dark is correct.
@@ -114,8 +118,4 @@ Days are in Chicago time.
 - [Don't look at the coin](general-reflections-part-two/dont-look-at-the-coin.md): Somebody has lost patience with you and thrown a quarter up toward the ceiling light. This essay is about the second and a half before it lands.
 - [There's a trumpet on the other side of the wall](general-reflections-part-two/theres-a-trumpet-on-the-other-side-of-the-wall.md): It is twenty past six and there is a noise like a goose being stepped on. This essay says that you are hearing something which hardly anybody ever gets to hear.
 - ["Is this Wendell?"](general-reflections-part-two/is-this-wendell.md): You do not know the number and there is an old voice on the other end that has said it all in one breath. This essay stays on the line.
-- [She puts somebody else's children to bed](general-reflections-part-two/she-puts-somebody-elses-children-to-bed.md): There is a small damp head on her shoulder and she is singing to it in a language that nobody else in that house can speak. This essay follows the song along the line that it has been traveling on.
-- [Whose garage was it?](general-reflections-part-two/whose-garage-was-it.md): There is a photograph of a door with peeling paint and a plaque and he is supposed to have started from nothing. This essay stands in the garage and notices that it is attached to a house.
-- [Who gave whom a job?](general-reflections-part-two/who-gave-whom-a-job.md): Somebody at the table has said that he gave you that job and there is something in the sentence that will not lie flat. This essay picks up one small word and looks underneath it.
-- [She's watching somebody else's kitchen](general-reflections-part-two/shes-watching-somebody-elses-kitchen.md): Her supper is on her knees and there is a woman on the screen opening a drawer that shuts by itself. This essay sits down on the other end of the couch to see what she is getting from it.
 
