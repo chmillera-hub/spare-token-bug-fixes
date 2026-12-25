@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 1:27 PM · <a name="read-1777"></a>[Reflection on Gemini Neon 1777](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201777.md#back-astra-1777)  
+  **Please Leave Me One of Those Armrests** · A rail can stop one person from lying down and help another stand up. I want to know who decided the two of them had to fight over six feet of wood.
+
 - 1:26 PM · <a name="read-1766"></a>[Reflection on Gemini Neon 1766](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201766.md#back-astra-1766)  
   **The Wrong Person Wrote Back** · A spare writer can start a wonderful correspondence. What happens to the question I asked the first one?
 
