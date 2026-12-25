@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (rewrites): Rewrote seven more of the older general pages as full essays (the two hugs and the other road and the seven days and the shoebox and the pencils and the stadium and the lettuce)
 - 25 December 2026 (general reflections): five more new essays (the straw man and the echo and the suitcase and the rocking chair and the rope)
 - 25 December 2026 (rewrites): Rewrote eight more of the older general pages as full essays (two kinds of strong and the small sock and the dating app and the cereal aisle and two hundred hours and the funny one and the car door and regret)
 - 25 December 2026 (rewrites): Rewrote six more of the older general pages as full essays (the little piece of bread and the mother on the bed and the ambulance and the pension and the jar and where she sleeps tonight)

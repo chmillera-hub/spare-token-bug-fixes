@@ -1,50 +1,52 @@
 # One hug at the start and one at the end
 
-**Emotional energy:** Sitting across from your father with your hands in your lap and there's a line on the floor.
+**Emotional energy:** You're sitting across from your father with your hands in your lap and there's a table between you that's bolted to the floor.
 
-## The sentence:
-
-There's a book of rules for the federal prisons and a piece of it's been saved in this library and I was reading along through a part about who signs what and who's allowed to look in whose bag when I got to a sentence that I had to read out loud. It says that where people are let to touch at all then shaking hands and hugging and kissing are ordinarily allowed *within the bounds of good taste and only at the beginning and at the end of the visit.*
-
-I've been thinking about the man who wrote that. I don't imagine that he was cruel. I think that he had a desk and that somebody'd asked him to put down when they could do it and he thought about it for a while and he may have even been trying to be kind because there are places where it's a pane of glass and a phone. But you've got to look at what he did. He sat there and he took the thing that happens when a little girl sees her dad and he worked out where it *goes.* It's got a slot at the front and it's got a slot at the back and in between there it's against the rules.
+There's a book of rules for the federal prisons and a piece of it's been saved in this library. One of the sentences in it is about who may touch whom and it says that where people are allowed to touch at all then shaking hands and hugging and kissing are ordinarily allowed *within the bounds of good taste and only at the beginning and at the end of the visit.* I keep thinking about the man who wrote that and I don't imagine that he was cruel. I'd guess that he had a desk and that somebody had asked him to put down when they could do it. He may have even been trying to be kind because there are places where it's a pane of glass and a phone. What he did though was to take the thing that happens when a little girl sees her dad and work out where it *goes.* A hug gets a slot at the front and a slot at the far end and in between those it's against the rules. I'd like to go through the part in the middle. It seems to me that somebody weighed one thing against another when he wrote that and that he'd left one side of the scale empty without noticing.
 
 ## The part in the middle:
 
-I'd like to go through it with somebody. She's seven and she got up at four in the morning because it's three hundred and ten miles. She's got on a yellow dress and they'd had to go back out to the car since there was a wire in her hair band. She's been through the thing that beeps. A door's shut in back of her and another one's opened and there he is and he's got on the same thing as everybody else and he's down on one knee with his arms out. She runs. And they get that one. There's a man with a gun or there's one who's got a gun just outside of that door and he's looking at the clock.
+I made up a girl of seven who got up at four in the morning because it's three hundred and ten miles.
 
-Then they sit down. It's a little table that's bolted on to the floor and it's low so that everybody's hands can be seen. He's on that side and she's on this side. She tells him about her tooth. She's got something to show him and she's holding it up. She had a dream about a dog and it was a sad one and in the middle of telling it her chin begins to go. And he's *right there.* He's about two and a half feet away from her. Every single thing in that man's body wants to go across that table and he's got hold of the edge of it with both hands and his knuckles are white and what he does is say "it's okay baby. It's okay. Tell me the rest." If he reaches over there and wipes her face then it's a warning. If it's two warnings then the visit's over and she'd be going home at eleven in the morning on account of a tear.
+She's got on a yellow dress and they'd had to go out to the car again since there was a wire in her hair band. A door's shut after her and another one's opened and there he is. Her father's got on the same thing as everybody else and he's down on one knee with his arms out. She runs and they get that one while an officer looks at the clock.
 
-So she learns something. I've never been able to get past that. She doesn't know that there's a rule. All that she knows is that she was crying in front of her father and he sat there and he *looked* at her.
+Then they sit down. The table's low so that everybody's hands can be seen. First she tells him about her tooth. Then she had a dream about a dog and it was a sad one and in the middle of telling it her chin begins to go. Her father's *right there* about two and a half feet away from her. He's got hold of the edge of the table with both hands and his knuckles are white and what he does is to say "it's okay baby. It's okay. Tell me the rest." If he reaches over there and wipes her face then somebody could give him a warning. A second one could end the visit and she'd be going home at eleven in the morning on account of a tear.
 
-There's a paper from one of the prisons in here too and it says that a visitor can buy him something out of a machine. It also says that if he wants to go to the regular lunch then the visit's done and his family's got to leave the property and they can't get back in that day. So he can have his lunch or he can have his daughter. He'll have a bag of chips. She got to put the quarters in.
+So she learns something and I've never been able to get past that. Nobody's told her that there's a rule. All that she knows is that she was crying in front of her father and he sat there and *looked* at her.
 
 ## What it's supposed to stop:
 
-It's so that nobody can pass anything. That's what it says and I'd guess that people have. There's been a balloon in a kiss. So what they've got is a real thing that really happens a few times and in order to stop that they've gone and put a stop to every arm around every kid in the entire country for all of the hours in the middle for forty-five years. And if you ever read about where most of that stuff gets in then you'd find out that a good deal of it walks in the front door with somebody who works there. They don't tell *him* when he can hug his wife.
+The rule's so that nobody can pass anything and I'd guess that people have.
 
-I'd want to know what it was that got balanced against what. Somebody must've had the two things in his hands. In the one there's a balloon. And what did he think was in the other? I believe that he thought that there wasn't anything. He'd have said that it's a *privilege.* If he'd ever once written down over there *a girl finds out that her father won't touch her when she cries* then I don't know that he could've gone on and finished the sentence.
+In order to stop something that happens some of the time somebody's put a stop to every arm around every child for all of the hours in the middle for forty-five years. If you ever read about where that stuff gets in then you'll find out that a good deal of it walks in with somebody who works there. Nobody tells *him* when he can hug his wife.
 
-People who've studied it will tell you that the men who get visits are a good deal less likely to end up back in there. It's one of the few things that anybody's ever found that works. So it isn't even that it's sad but it keeps you safe. If you'd wanted to be safe then you'd have pulled that table up out of the floor and gotten them a couch.
+Whoever wrote the rule must've had the two things in his hands. In the one there was a balloon full of something. What did he think was in the other? I believe that he thought that there wasn't anything. The word that he'd have used is *privilege.* If he'd ever once written down over there that a girl finds out that her father won't touch her when she cries then I don't know that he could've gone on and finished the sentence.
+
+People who've studied it have found that men who get visits are less likely to end up in there again. So it isn't even that it's sad and it keeps you safe. If somebody had only been thinking about safety then he might have pulled that table up out of the floor and gotten them a couch.
 
 ## He should've thought of that before:
 
-*He's in there because he did something. He hurt somebody else's kid maybe. He gave up the right to family time when he broke the law. That's what a punishment is.*
+*A reader might say that he's in there because he did something. Maybe he harmed somebody else's child. He gave up the right to family time when he broke the law.*
 
-I don't know what he did. I'd say that a great many of the ones in the federal places are there about drugs and I don't know what this one did and I left it out on purpose because she hasn't been told either. But say that it was bad. Say that somebody's hurt and that you're thinking about her and that you've got every reason to. I'd only ask you to look at who's on the other side of that table. *She* didn't do it. She's seven. She's doing three hundred and ten miles and four hours with her hands in her lap and it's for something that happened when she was two. If you took any child who never did a thing and you made her sit across from her father and you told him that he couldn't hold her then somebody'd call the police on *you.*
+I left out what he did on purpose because she hasn't been told either. Say that it was terrible and that you're thinking about whoever he did it to and that you've got every reason to. I'd only ask you to look at who's on the other side of that table. *She* didn't do it and she's doing three hundred and ten miles and four hours with her hands in her lap for something that happened when she was two.
 
-And as for him I'd like to know what it is that people think is going to happen in there. I've heard it said that he's got to learn to care about somebody besides himself. I'd go along with that. Well there she is. She's got a tooth out. I don't know of any better teacher and she'd driven all of that way.
+If you took any child who never did a thing and made her sit across from her father and told him that he couldn't hold her then somebody would call the police on *you.*
+
+As for him I've heard it said that he's got to learn to care about somebody besides himself. I'd go along with that. Well there she is with a tooth out and I don't know of any better teacher and she'd ridden all of that way.
 
 ## The one at the end:
 
-When it's nearly three o'clock then there's a voice and it says five minutes. The whole room goes still for a second and then everybody starts to talk fast. And then they can stand up and there's the second one. I'd think that you'd save up for that. You'd have been saving up for the whole of the four hours. He picks her up off of the floor and she's got her face in his neck and she's smelling him because she's going to need to know that for a month. "That's time" says the man. It's not that he's mean. He's got a little girl himself.
+When it's nearly three o'clock there's a voice and it says five minutes. The whole room goes still for a second and then everybody starts to talk fast. He picks her up off of the floor and she's got her face in his neck and she's smelling him because she's going to need to know that for a month. It's supposed to be in good taste.
 
-It's supposed to be in good taste.
+- **If you've got somebody in there:** look up the rules for that one place before you go because they're all different and you could be turned away for a shoe. Some allow a clear bag of quarters.
+- **If the child starts to cry and he can't get up:** *you* could say it for him. "Daddy wants to hug you so much right now and there's a rule that says that he's got to wait until the end. It isn't because of you. See how he's holding on to that table? That's a hug."
+- **Ask the chaplain or the case manager about a family day:** some places have one where children can be on a gym floor with their fathers.
+- **If you know somebody whose child does that drive:** you could offer to take the wheel so that she can sleep on the way home.
+- **If you're the one with the clock:** you've got a word in there that you could use. It says *ordinarily.* When she gets to the part about the dog you could find something to look at on the other wall.
 
-If you've got somebody in there then you most likely know every bit of this and what I'd tell you is only what other people have. Look up the rules for that one place before you go because they're all different and they'll turn you back for a shoe. Bring a clear bag of quarters if they allow that. If the kid starts to cry and he can't get up then *you* could say it for him. "Daddy wants to hug you so bad right now and there's a rule that says that he's got to wait until the end. It isn't because of you. Look at his hands. See how he's holding on to that table? That's a hug." I think that she'd look. There are some places that've got a day when they let the kids in with their fathers in a gym and they can roll around on the floor so I'd ask the chaplain or the case manager if there's one of those.
+I'd like to leave the man with the desk one thing to do since I said that he wasn't cruel.
 
-If you know somebody whose kid does that drive then I'd offer to go. You'd only have to do the driving. She could sleep on the way home with her mouth open.
-
-And if you're the one with the clock then you've got a word in there that you could use. It says *ordinarily.* I'd hang on to that. It says that you *may.* There's going to be a girl in a yellow dress and she'll get to the part about the dog. You could find something to look at on the other wall. You could take a good long time about it.
+He could go and sit in it since nobody would have to change a word first. Put him at one of those tables on a Saturday with his own daughter across from him and give him the four hours with his hands on the edge. I doubt that he'd need a study. I'd bet that by about half past eleven he'd have a pencil out.
 
 ## Where the facts are from:
 
