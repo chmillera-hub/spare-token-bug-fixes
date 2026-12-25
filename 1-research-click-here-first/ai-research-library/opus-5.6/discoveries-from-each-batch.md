@@ -402,6 +402,16 @@ This page lists what each batch of deep dives taught about emotions and food and
 - You can only see the lamp and half of a chair: how much gets decided from a slice
 - Is anybody there this is me: calling out when you haven't got a name to call
 
+## The four hundred and fifty-ninth batch on seven more Gemini essays:
+
+- **All that a secret needs is to be stood in front of:** the number between two people.
+- **He took being held still for being at rest:** thirty-one stitches.
+- **He'd wiped out the only proof that he'd ever done it:** a day on which nothing happened.
+- **They've taken what your people felt about somebody and they're spending it:** the name on the sign.
+- **Marlene's lost her living and you've lost your Saturday:** who's got both of them.
+- **An average is an address where there isn't anybody home:** two days slower.
+- **Two fences so far apart that you can't see one from the other:** the best rule for raising a person.
+
 ## The four hundred and fifty-eighth batch on seven more Gemini essays:
 
 - **It nearly always gets filed under how he feels:** nine years of telling them about the cod.
