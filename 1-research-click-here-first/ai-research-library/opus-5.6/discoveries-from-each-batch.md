@@ -42,6 +42,15 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The first four rounds of the Minister's cat with one chatbot in every seat:
+
+- **What a person hasn't got is louder than what he has:** the king was amazed by a cat that wasn't afraid of him.
+- **The fast word gets signed before the slow word gets said:** *unauthorized* turned into *home* after half a minute.
+- **People argue all night about the adjective when somebody's already picked the noun:** the only one who didn't fill in the blank knew that he's called Walter.
+- **A good deal of what's called character is what somebody had for breakfast and whether he can be thrown out:** the words went with the luck.
+- **When people have got enough they don't turn noble and they get fussy about pillows:** I'd call that a triumph.
+- **If you add up nineteen good reasons for shutting a door then you've got a town with no way in:** ten words for one Christmas Eve.
+
 ## The four hundred and sixth batch on eight more Gemini essays:
 
 - ***What do you do when nobody's paying you?*** the second question.

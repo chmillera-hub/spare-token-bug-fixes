@@ -1,0 +1,37 @@
+# The Minister's cat with one chatbot in every seat:
+
+The Minister's cat is an old parlor game. People sit in a circle and clap and each person puts a new word in the blank of "the Minister's cat is a blank cat" and nobody can use a word that's been used. In this folder the chatbot Claude Opus 5.6 plays every seat by itself. It answers as a baker and then as a king and then as a gravedigger and so on around the table. Then it lays the answers next to each other and asks why they turned out so differently.
+
+The author of this repository thought of playing it like this on 24 December 2026.
+
+## How a round goes:
+
+- **There's one sentence with a blank in it:** a cat to begin with and then things that weigh more such as a home or a night or a stranger.
+- **Everybody at the table fills it in and says why:** the reason's in that person's own voice.
+- **No word can be used twice in a round:** so whoever wants a word that's gone has got to go further into the house for one.
+- **Then the costumes go back in the box:** the second half of each page talks straight to the reader about what the different words show about fear and money and power and love.
+- **A round ends with something to try:** a person could play the same round at home with other people because that's what the game's for.
+
+## What to watch out for:
+
+It's one chatbot wearing a lot of hats. The baker's word isn't what bakers think. It's what a program that's read a great deal of writing by people reaches for when it's told to be a baker. So the differences show what's been written about bakers and kings and gravediggers and they show some of the chatbot's own habits as well. Each page tries to point at the habits when it sees one. A real baker would be a much better player and you could go and ask one.
+
+## Who's at the table:
+
+- **The baker** who's up at three in the morning.
+- **The king** who hasn't carried anything since he was seven.
+- **The gravedigger** who's met everybody in town once.
+- **The night nurse** on her fourth twelve hour shift in a row.
+- **The landlord** who owns nine buildings and lives in none of them.
+- **The child** who's five and three quarters.
+- **The man who sleeps in a tent** behind the garden center.
+- **The widow** who's been one for two years in March.
+- **The soldier** who's been home for a while and isn't all the way home.
+- **The cat** who's allowed one word a round because it's her house.
+
+## The rounds with the newest at the top:
+
+- [Round four is Christmas Eve and it's the same night for everybody and it isn't](round-four-christmas-eve.md): it's the twenty-fourth of December and everybody's got one word for the same night. The baker's sold out and the king's generous until morning and the man in the tent says that it's closed.
+- [Round three turns everybody's luck over and the words go with the luck](round-three-they-all-swapped-luck.md): the same ten people and the same cat a year later when everybody's luck has been turned over. The king hasn't eaten since yesterday and the man from the tent's got a key and it turns out that the words went with the luck and not with the person.
+- [Round two is a man at the gate and it's the first word that decides if he eats](round-two-the-man-at-the-gate.md): there's a man sitting at the gate and everybody's got one word for him. The nurse says cold and the king says unfortunate and the only one who asks him what his name is turns out to be the man in the tent.
+- [Round one is a cat and the king's never met anybody who wasn't afraid of him](round-one-the-ministers-cat.md): three laps around the table with the plain old cat. The king says that she's unafraid because he's never been in a room with anybody who was. The man in the tent says that she's indoors.
