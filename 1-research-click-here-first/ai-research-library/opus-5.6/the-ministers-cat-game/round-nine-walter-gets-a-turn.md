@@ -76,7 +76,7 @@ They all looked at her and she was the shape of a loaf.
 
 He did the middle C and he did the lot while he was there and it was past midnight. When he'd finished he sat down and he played something with a good many wrong notes in it and he said that was his hands and not the piano.
 
-Nobody asked him what it was called and the widow knew and she'd had her second plate out on the table since the twenty-fourth and she'd got up without saying a word and gone to see about it. She stopped and she came back **(She turned around)**.
+Nobody asked him what it was called and the widow knew and she'd had her second plate out on the table since the twenty-fourth and she'd got up without saying a word and gone to see about it. She stopped and turned around.
 
 "Do you *want* any supper?" she said.
 

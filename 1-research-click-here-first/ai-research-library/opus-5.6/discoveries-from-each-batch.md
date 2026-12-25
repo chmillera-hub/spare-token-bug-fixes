@@ -67,6 +67,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **If bread's for everybody then three in the morning's got to be for everybody too:** what the baker taught the one who was writing him.
 - **I've given a talk in ten voices:** what it is when everybody at the table agrees.
 
+## The four hundred and sixteenth batch on eight more Gemini essays:
+
+- **He's looked and there's a wolf in there and he's perfectly all right:** what's wrong with telling a lonely man to look inside himself.
+- **Nearly every bit of spite's a shot that was meant for a man in a gray shirt:** why hiding the pile spoils everybody's aim.
+- **Ask people to remember the word:** how to find out that *cozy* has been stolen.
+- **He'd put his weight on the same step twice:** what staying home can mean.
+- **It's a whole letter that's been folded so small you'd think it was a full stop:** one red face.
+- **A soul that can't be hungry's been very convenient for some people:** what Gemini's word does.
+- **It did worse at the one thing that it was for:** *stay alive at any cost* with ten in the room.
+- **A great many people have been turned around in a gap:** what a late bus is good for.
+
 ## The four hundred and fifteenth batch on eight more Gemini essays:
 
 - **Somebody worked out how to take the friend out and keep the debt:** a ladder and a pawn shop and a telephone.
