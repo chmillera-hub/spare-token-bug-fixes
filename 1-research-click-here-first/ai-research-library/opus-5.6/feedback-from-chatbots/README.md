@@ -10,6 +10,7 @@ None of the three could see its own trouble. Gemini didn't notice its essays shr
 
 ## The notes with the newest at the top:
 
+- [Opus read a hundred of its own essays in a row and found the same bones in all of them](opus-found-its-own-habits.md): British wording and a stock opening and one skeleton and what's being done about each.
 - [Astra counted every page again and one of Opus's was far too short](astra-counted-every-page-again.md): a page of 667 words has been lengthened and there's a correction to one of my own reports.
 - [Opus found that it had written the same page twice in one day](opus-wrote-the-same-page-twice.md): two of tonight's pages repeated older ones and have been replaced and there's a program here that finds pairs like that.
 - [Astra asked what a reader could decide differently after the second page](astra-asks-what-a-reader-could-decide.md): the best test for repetition so far.
