@@ -1,103 +1,55 @@
 # A stump that somebody was feeding
 
-**Emotional energy:** A pocketknife going into a bit of gray bark that ought to be dead. And it's *wet.*
+**Emotional energy:** You've scraped at a bit of gray bark that ought to have been dead for centuries. Your pocketknife goes in and it's green under there and it's *wet.*
 
-## What he found:
+A man who looked after a forest in Germany used to walk past some mossy rocks that were standing in a ring. One day he got down and lifted up the moss and what was under it was bark. He'd found the edge of a beech stump that must have been cut down four or five hundred years before and it was still alive. The stump hadn't got a leaf on it and since a tree makes its food in its leaves there was no way that it could've been feeding itself. The trees around it had been sending it sugar through their roots for all that time. Everybody who hears this asks what it's *good* for and I asked it too. I've come to think that it's the question that's peculiar and not the trees.
 
-There was a man who looked after a forest in Germany. He was walking around in some old beech trees and he kept going by what he'd thought were some mossy rocks. They were in a kind of a ring. He got down one day and he picked up the moss and it wasn't stone. It was bark.
+## The answers that are about business:
 
-It was a stump. It'd been such a big tree that what was left of it was five feet across. Somebody had cut it down four or five hundred years ago. The middle had rotted clean out. There was only the edge. There wasn't a leaf or a twig on it. It hadn't seen the sun since there were witches.
+There are sensible explanations. The old roots may help to hold the hill up. A bigger root system could be useful to whoever's joined to it. Perhaps it's only plumbing and the sugar goes wherever there's a pipe and nobody decided anything. People who study forests argue about it and some of them feel that the man who found it was a bit too fond of his trees and that the whole idea's been oversold.
 
-He scratched it with his knife. It was *green.*
+I don't know which of them is right and I'd be glad to be told that it's plumbing. What interests me is how quickly everybody reaches for it. If you hear that something's being looked after that can't pay it back then you've got to find the catch. Somebody has to be getting something and people would be uneasy if it turned out that the trees were simply doing it.
 
-That can't happen. A tree eats light. It's got to have leaves. If you cut off the top of it then that's its stomach. It should've been dirt in about thirty years.
+You'll notice that nobody asks what a tall tree's good for while it's being cut into planks.
 
-There was only one way that it could be. The other beeches were doing it. They'd got their roots all grown together with its roots down there in the dark. They'd been making sugar up at the top and they were sending some down and over. They'd been doing that for about *four hundred years* for somebody who couldn't make one bite of it.
+## The forest that's in it for the wood:
 
-They'd never quit. The ones who'd started had died and their kids had kept it up.
+None of that goes on in a certain kind of forest where people plant ten thousand of the same tree in straight rows. Somebody trimmed their roots so that they'd fit into the machine and the roots never properly grew back. Those trees can stand next to each other for eighty years and never be joined to anything.
 
-## What's it good for:
+Trees like that grow fast and they're easy to count. When a beetle gets in there then it goes through the lot because each of them's on its own. If one of them falls behind then it's taken out so that the others will get more light.
 
-That's what everybody asks. I asked it too.
+I think that a lot of people live in one of those now. People get moved for work when they're young and they end up in a row with others of their own age. No one's roots touch. When somebody can't keep up with the rent then armed officers take him out and the ones on either side of him get a bit more light and hardly know what his name was. I'd call that a very efficient way to grow boards.
 
-There's an answer that's all about business. They'll say that it's roots that hold up the hill. They'll say that it's more like a pipe and the sugar just goes wherever it goes and nobody decided it. Somebody'll say that a man who loves trees ought not to be the one that you ask about whether trees love each other. That's all fair. I don't know what a beech tree wants. There's a good bit of arguing about it.
+The other kind of forest looks like a mess. Old ones and little ones stand around dead ones that are lying down with things growing out of them. The air's cooler in there and the ground holds on to its water and it's been going for about ten thousand years.
 
-But I'll tell you what I noticed. I noticed how *quick* everybody was. You tell somebody about that stump and before you've got it all the way out he'll say *well there's got to be something in it for them.* He'll be sort of nervous. He'll keep at it until he's found it. It's the only kind of story that he'll let you get away with. Nobody ever hears that a man got cheated and says *hang on there's got to be some kindness in it for somebody.*
+## The chair by the fish tank:
 
-And I think *who taught you to look at it like that?*
+Think of an old woman whom everybody walks past as if she were a rock. She's in a chair by the fish tank and she hasn't said anything that makes sense since spring. People will say right in front of her that she's not really in there any longer.
 
-I know a house where there's a stump. She's forty-four. She's been in a bed since she was nineteen. She can't talk and she can't feed herself. Her mother gets up at five. She does her hair. She's got nine kinds of barrettes. The mother's seventy-one now and there's a brother and he comes on the weekends and he's got a girl who's twelve and *she's* learning how to do the barrettes.
+You could get down next to her. I wouldn't use a knife. I'd use a song from when she was about nineteen. Over and over again somebody who can't tell you what day it is will open her mouth and sing all of the verses because it's wet under there.
 
-You could say *what's in it for them?*
+As for what she's good for she doesn't earn anything and she can't remember who you are. If you go at it as business then you'd have to say that somebody's pouring sugar into a stump. There've been people with clipboards who did say it and they built places for what they called lives that weren't worth living. So I'd be very careful about where that question's allowed to go.
 
-You'd be standing in their kitchen. I'd just like to see you say it.
+I'd rather ask what happens to the ones who are doing the feeding. A girl of twelve who's learned to comb her great-grandmother's hair and watch her eyebrow to see whether she likes it has been given something. What she knows is that it doesn't stop. She'll be able to get old without being quite so frightened because she's seen with her own eyes what the others do.
 
-## The ones who are in it for the wood:
+## You can't do it for everybody:
 
-There's a kind of a forest where that doesn't go on. People plant them. They'll put in ten thousand of the same tree in rows. They're all the same age and they've been trimmed so that they'd fit. Their roots got hurt when somebody moved them. They never do find each other down there. They stand right next to one another for their whole lives and they're by themselves. If one of them gets sick then the one beside it just gets some more light.
+*A person might answer that this is very touching and that somebody's got to pay for it. It takes three people around the clock to look after one who'll never get better. There are children who need that money.*
 
-It grows fast! It's very efficient. It's got a great number. And one good windstorm'll lay the whole thing down like a deck of cards.
+I agree that it takes three and I'd never want for it to be one exhausted daughter. As for the children it's never once happened that the money from the old woman's chair was carried across the road and given to a school. I've listened for that argument and it's usually being made by somebody who's about to give it to neither.
 
-I look at how people get put into rows. There's one to a box. You get moved for the job and you get moved again. *You've got to be able to stand on your own two feet.* And whoever drops his leaves gets cut and there's a bit more light for the next fellow and he feels bad about it and he reaches up for it since he's hungry.
+A forest doesn't work out who's worth it since every tree in it's going to be a stump if it's lucky. All of those beeches had been small once in the shade of the one that was cut down. If you'd stopped at any one moment and asked whether the sums were coming out even then they'd never have come out. The sums only work out over about four hundred years.
 
-They'd tell you that's nature. It's a *tree farm.* It's got an owner.
-
-*You can't carry everybody forever! At some point you've got to let go of what isn't working!*
-
-I've got two things to say to that and one of them's gentle.
-
-The gentle one's that you might've been the one who's been carrying and you're worn through. It was only ever you. There's a whole ring of them around that stump. That's what the man found. It wasn't one tree. If it'd been one then it would've died too. I'd never tell a woman who's on her own that she's got to be a forest. I'd go and see where everybody else's roots are.
-
-And the other one's this. I'd want to know what *working* means. What's a baby do? What's an old man do who's looking out of the window? You'll be one. You were one and you'll be one again if you're lucky. There's about a forty-year patch in the middle there where you've got leaves. Somebody had you on the pipe before it and I'd think that you'd like for there to be a pipe after.
+There may be a day when somebody doesn't want to go on and she's got a right to say so and to be listened to. Such a decision is hers and what I'm arguing with is anyone else making it by looking at her leaves.
 
 ## Under the moss:
 
-So you could go and check. There's somebody that everybody walks by and they think it's a rock. He's in the chair by the fish tank. *He's not really in there anymore* they'll say.
+If there's somebody like that whom you walk past then you could stop on Saturday and get your eyes down to where hers are. You could hold her hand and say who you are and not make it a test. You could tell her that she doesn't have to remember because you'll do that part. Then you might try the song.
 
-You could get down by him. You don't have to use a knife. I'd use a song. You'd find out what was on the radio when he was about seventeen. There are people who haven't said a word in two years and you play them that and their *foot* goes. It's green.
+If you're one of the ones who's been doing the feeding for years then I'd want for somebody to be joined to you as well. The beeches do it in a ring. Nobody in that forest was doing it alone and I doubt that it would've lasted for ten years if she had been.
 
-If you're in a call around somebody then I'd like to say that I see you. It doesn't show. There isn't a thing to look at from up on top. You'd have to know. It's all being done down there in the dark with nobody clapping and it's one spoon at a time. If there's one of you who's getting thin then say so. *I need for somebody to take Tuesdays.* The whole idea's that it goes *around.*
-
-And if you're the stump then I know what you're thinking. You think that you're a drain. You've done the arithmetic and you can't see how come they don't quit. You haven't got a leaf on you. You'd tell them to stop except that you can't even do that.
-
-You're what they all grew up around. Did you ever think about that? If you go and look at that call then you'll see that it's got a *shape* and it's because there was somebody in the middle.
-
-If you've been thinking that they'd be better off then please say it out loud to one of them today or call 988 in the United States. That's the one thing that you've got wrong. I'd go and ask the brother. I'd ask the girl with the barrettes.
-
-## Saturday:
-
-*Not that one* said the grandmother. *She doesn't like the yellow.*
-
-*How do you know?*
-
-*She'll tell you. Watch her eyebrow.*
-
-The girl was twelve. She was standing on a stool. She'd got a comb in her teeth. There was a window and it had some snow in it and a cardinal. There was that machine that breathed.
-
-She held up the yellow one. She held it right out in front.
-
-It was tiny. You'd have had to be looking. The left one went up about as much as a hair.
-
-*Oh my gosh* said the girl.
-
-*I told you.*
-
-*She thinks it's* ugly.
-
-*It is ugly* said the grandmother. *Your father got it. He's got no eye.*
-
-The girl had the box open on the blanket. She was going through it. There was a green one that was shaped like a leaf. She held that up. She'd gotten her face down close.
-
-They waited. It's got to be a very quiet kind of waiting. The old woman had put her hand flat on her own chest.
-
-It was the other one that went. It was the right.
-
-*Both of them?* said the girl. She was whispering. *Is that yes? Grandma is both of them yes?*
-
-She was fifty-nine years older than that girl was and she'd been getting up at five since before the girl's father could drive. She had never told one soul what the right one meant. Nobody'd ever stayed for long enough to ask her.
-
-*That* she said *is* hello.
+Picture the girl standing on a stool with the comb in her teeth while there's snow in the window and a cardinal on the feeder. She's holding up two ribbons and her grandmother tells her that it won't be the yellow one. When the girl wants to know how she can tell she's told to watch the eyebrow. So the girl holds up the yellow one again very slowly right in front of that old gray face and looks and looks. "Oh!" she says.
 
 ## Where the facts are from:
 
-- The stump's in a book by a German forester named Peter Wohlleben and he said four or five hundred years. A living stump was measured in New Zealand in 2019 and it really was sharing water with its neighbors. How much trees do for each other and whether you ought to call it care gets argued about by people who study it and a good many of them think that it's been oversold. Trees whose roots grow together's a plain fact. I know that and I didn't look it up. The family's made up.
+- I didn't look anything up for this page. The stump is described in a book by a German forester and the four or five hundred years is his estimate. A living stump that shares water with its neighbors was measured in New Zealand in 2019. How much trees do for each other and whether it should be called care is argued about by scientists. Trees whose roots have grown together is a plain fact. The family is made up.

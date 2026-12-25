@@ -1,93 +1,55 @@
 # The price of a good school is on the house
 
-**Emotional energy:** Two kids on opposite sides of a street waiting for two different buses. They wave. They've always waved.
+**Emotional energy:** There are two of you on opposite sides of the same street and you're waiting for two different buses. You wave to him and he waves back the way that he has every morning since you were four.
 
-## Holly Street:
+There's a line down the middle of the street and it isn't painted. If you live in number 412 then your child goes to one school and if you live in number 411 then he goes to another. The two of them could throw a ball back and forth and they do. One of those schools has a room full of instruments and a garden. In the other there's a bucket in the hall for when it rains. Everybody has been told that school's free in this country and that every child gets the same start. I'd like to show how it's bought and where the price tag's hidden because once you've seen it you won't be able to walk past a house for sale without reading it.
 
-There's a line that goes right down the middle of it. You can't see it. There isn't any paint. But if you live in 412 then your kid goes to Lakeview and if you live in 411 then your kid goes to Garfield. They could throw a ball back and forth. They do.
+## How it works:
 
-Lakeview's got a cello. It's got about nineteen of them. It's got a nurse and a garden and a lady who does nothing but help you with your *r's.* There's a swimming pool. At Garfield there's a bucket in the library and it's for the ceiling. They've got thirty-four in a room. The nurse comes on Wednesdays so you want to be careful about when you get hurt.
+I had to go over this several times because I kept on thinking that I'd misunderstood. A large part of the money for a school is raised from taxes on the houses around it. So where the houses cost a lot there's a lot of money for the school. That makes it a good school. Since it's a good school then people will pay more to live near it and so the houses go up and there's more money.
 
-412 costs two hundred and ten thousand dollars more than 411. It's the same house. It's got the same *porch.* The same fellow built them in 1962.
+It's a wheel and it goes around by itself in both directions. Across the street the houses aren't worth much and there's less for the school and anybody who's able to leave does. After that the houses are worth less than they were.
 
-So what's that money for? It isn't for the bricks.
+People who've done well out of the first wheel will often tell you that they paid for that school. In a way they did because it was in the mortgage. If you ask someone straight out whether she'd charge a nine-year-old four hundred thousand dollars to learn the violin then she'd be shocked. It's right there on the sign in the yard though next to the words *great schools.*
 
-## How they did it:
+## What happens if you step over the line:
 
-I had to have it explained to me about four times because I kept thinking that I'd gotten it wrong.
+You could just send him across the street and people have tried it.
 
-The money for a school comes out of what the houses around it are worth. If you've got a neighborhood where the houses cost a lot then there's a whole lot of money in the pot and so there's a cello. Because there's a cello then people want to live there so the houses go up. So there's more in the pot. On the other side there's not much in it to start with and so there's a bucket. Nobody'd move next to a bucket if they could help it. So the houses go down.
+In 2011 a mother in Ohio was locked up for using her father's address so that her two girls could go to a better school. The district said that she'd stolen about thirty thousand dollars' worth of education. Think about that phrase for a moment. There are investigators who follow children home from the bus stop to see which house they go into. Somebody's paid to sit in a car and photograph a boy with a lunch box.
 
-It's a wheel. It goes up on the one side and down on the other and all you've got to do is to draw the line once and go home.
+So the line's got what every line like that has got at the bottom of it. If you walk over it then somebody with a badge will turn up. Rents go up near the good school as well and a family that moved there for it and can't keep up will be carried out by armed officers in the middle of the term. A child can lose a desk and a bed on the same day.
 
-And then somebody'll stand up at a meeting and say *well at Lakeview the parents CARE.*
+## What he works out:
 
-They care at 411. She's up at five. She asked. She went down there with a folder and she said *I live forty feet away.* They were so nice about it. They showed her on the map.
+I think about the boy on the 411 side. He's nine and he's as quick as a fish and he takes things apart to see how they go. Nobody's ever told him about the wheel. What he's got is what he can see.
 
-There's a woman someplace who used her father's address so that her girls could go to a school with books in it and they put her in *jail.* It was for stealing. She'd stolen *an education.* They figured it up and it was thirty thousand dollars. I'd like for somebody to sit with that. They knew precisely what it was worth and they knew that her girls weren't getting it. They'd got a *number.*
+He can see that his friend's school has got a garden and that his has a bucket. No one says to him that some people in an office arranged it so. If he asked then a kind teacher would change the subject because she'd be too sad to explain. So he does what children do and looks for a reason and the only one that's near at hand is himself. *It must be because of what we're like.*
 
-## What the kid finds out:
+I'd call that the most expensive thing in the entire arrangement. You can fix a roof. It's a great deal more difficult to get something like that back out of a boy after he's had it in there since he was nine. His friend across the street is learning something as well. He's been told that he's getting a good education because his parents care about it.
 
-I think about the one on the 411 side. His name's Terrell and he's nine and he's as quick as a fish. He takes things apart.
+## Don't parents have a right to do their best?
 
-He doesn't know about the wheel. Nobody's told him. What he's got is what he can see. His friend across the street's got a garden and he's got a bucket. So what does he make out of that? He's a smart boy. He'll work it out. *I guess that's what they think I'm for.*
+*A person might answer that she worked two jobs to get into that neighborhood so that her son would have a chance. She isn't going to feel guilty about it. Money doesn't fix schools anyhow because it's all about the families.*
 
-Nobody ever has to say it to him. The ceiling says it. It goes *plip* all day long while he's trying to do his fractions.
+I wouldn't want for her to feel guilty. She looked at a bad arrangement and did what she could for her boy and I'd have done the same thing if I'd had one. What she did proves something though. She worked two jobs to get *him* near the money. If the money didn't matter then she'd have bought the cheaper house and kept her evenings.
 
-And the one on the other side's named Owen and he's learning something too. He looks across there and he sees the bucket and he goes home to his cello and he thinks *I must have done something.* He'll go on thinking so for about sixty years. He'll be on the school board.
+And when researchers have followed children for years whose schools were given more over a long stretch they've generally found that it did matter. They stayed in school longer and earned more and fewer of them were poor. No one who's got the money has ever offered to swap to show that it makes no difference.
 
-So that's the main thing that they teach at either one. It isn't on the test.
+Nobody's asking her to give up the violins. I'd like for there to be violins on both sides.
 
-*I worked like a dog for that house! I moved there for the schools! I'm not going to apologize for wanting the best for my kids!*
+## One pot:
 
-I wouldn't want you to. If you're lying awake because you love your kid then you and the lady at 411 have got the same ceiling. I'd never take a cello out of his hands.
+Describing it isn't complicated because you'd put all of it into one pot and count the children. You might give a bit more to the ones with the bucket because they've got farther to go. A number of states have moved some of the way toward that and a good many countries do it as a matter of course and they can't understand why it's done in any other way here.
 
-I'd only ask what you paid for. You paid two hundred and ten thousand dollars so that he'd be on the right side of a line. If there wasn't a line then you could've kept it. You're working till seven every night to make the payment on *forty feet.* You don't get to hear him play the thing. There's somebody who sold you a fence and it's a fence around something that ought to have been there on both sides of the road. I'd be mad about that. I'd want my money back.
+What stands in the way isn't arithmetic because the trouble is that everybody on the good side of the line has got a house and that some of what they paid for it was for the line. If the line went then a bit of that would go as well. So people who'd never say a word against the boy across the street will turn up at a meeting by the hundreds to talk about *local control.*
 
-And I don't believe that it's good for Owen. I think somewhere in there he knows. He's got a friend that he waves at.
+At one of those meetings you could ask for both of the numbers to be read out loud with the names of the schools. You'd want to hear how much there is for each child at this one and how much at that one and how far apart the two buildings are. Asking is a bit like asking a man how much the violin was.
 
-## Putting one pot in the middle:
+If you've got the time then there are smaller things. Parents' groups on the two sides of a street have joined up into one group with one bake sale. You could find out whether the good side's old instruments get thrown away and who's got a truck.
 
-It isn't complicated. You'd put all of it in the one pot and you'd count the kids. That's all. There are places that do it. There are places that'll give a bit *more* to the one with the bucket because she's got farther to go. It turns out that when you give a school more money and you do it for long enough then the kids do better and they make more when they're grown and fewer of them get sick. I know that sounds like a thing that you wouldn't have to study.
-
-If you're at 412 then you've got a voice that carries. They'll pick up when you call. You could go to that meeting and say *I'd like for Garfield to have a cello.* You'd scare them half to death. You could go across the street and ask her when the next one is and drive her.
-
-If you're at 411 then there's nothing the matter with your boy. I want for you to tell him about the wheel. Tell him with a pencil. Kids can take it. What they can't take is thinking that it's them. *Somebody drew a line* you could say. *It was before you were born. It's a dumb line. You're going to be somebody who knows that it's a line.*
-
-And if you're the one who's got the map then there's an eraser on the other end of that thing.
-
-## 3:15:
-
-The Lakeview bus gets in first. It's got air conditioning.
-
-Owen got off. He'd got that big black case and it was taller than he was. He was dragging it. He got as far as the curb and he sat down on it. He was waiting. He always waits.
-
-The Garfield bus came around the corner about ten minutes after. It's got a window that's plywood.
-
-*Hey!* yelled Terrell.
-
-*Hey!*
-
-They met in the middle. There aren't many cars at that time of the day. They sat down right there on the yellow stripe with their backs up against that case.
-
-*What'd you do?* said Owen.
-
-*Nothing. It rained.* He'd got a wet sleeve. *What'd you do?*
-
-*I hate this thing* said Owen. *I can't get it to do the low one. It just goes* errrrrk.
-
-Terrell looked at it. He'd never seen one up close. He'd got his hands in his armpits like you do when you'd really like to touch something.
-
-*Can I see it?* he said. *I bet it's just the peg.*
-
-It was open. It was lying there on the road in all of that red velvet. He'd put his ear right down on the wood. He was turning something about as slowly as you'd turn the dial on a safe. He was listening.
-
-There was somebody on the porch of 412 with a phone in her hand. There was somebody on the porch of 411 and she'd just got her shoes off. They'd both come out to say *get out of the road.*
-
-*Mmmmmmmmmmmmm* it went. It was so low that you could feel it come up through the street.
-
-Neither one of them said it.
+At a quarter past three the first bus stops and a boy gets off with a big black case that's taller than he is and drags it as far as the curb. Then he sits down on it and waits because he always waits. The other bus is late. When it gets there the other boy's out of the door before it's stopped and he's across the line without looking. "Did you bring it?" he says. They've got the case open right there on the grass and the one who takes things apart has got his ear against the wood.
 
 ## Where the facts are from:
 
-- Holly Street and both of the schools and the boys are made up. That a lot of school money in the United States comes from local property taxes and that houses cost more near schools that are thought of as good are things I know. A mother in Ohio was jailed in 2011 for using her father's address and the district said that it came to about thirty thousand dollars. That more money over time helps kids do better later on is what a good many studies have found. I didn't look any of it up.
+- I didn't look anything up for this page. In the United States a little under half of school money comes from local sources and most of that's property tax and the rest is from the state and a smaller part from the federal government so the gap differs a lot from state to state. The mother in Ohio was jailed for several days in 2011 and the governor later reduced her convictions. Several large studies have found that children do better later on after long lasting increases in school money. The street and the boys are made up.

@@ -1,93 +1,59 @@
 # How you'd find out who he is before he has a key
 
-**Emotional energy:** Her whole chest is saying *yes yes yes.* There's a quiet one in the back of the room with a pencil who'd like to ask him just a few more things.
+**Emotional energy:** Your entire chest is saying *yes yes yes.* There's a quiet one sitting in the back of the room with a pencil and she'd like to ask him just a few more things.
 
-## It's about the highest stakes thing that a person does:
-
-People will read forty reviews before they buy a blender. They'll take a car around the block. And then somebody's got a nice laugh and he remembered that she likes lemons and it's been eleven weeks and she's giving him a key.
-
-I'd like to say why that ought to make a person slow down and it isn't because love's bad. It's about where he's going to *be.* He'll be standing next to her when she's asleep. He's going to know where she keeps the money and he's going to be the biggest thing in the room when she's got the flu. If it's good then there's nothing better on this earth. You'll have somebody whose back is warm. If it's bad then there's no place that you can go to get away from it because it *lives* there and it's got a drawer.
-
-So the closeness that makes it so wonderful is the very same thing that'd make it so dangerous. It's the one arrangement in the world where somebody gets to stand right inside of your fence. You'd want to know who.
+People will read forty reviews before they buy a blender and they'll drive a car around the block and listen to it. Then somebody's got a nice laugh and he remembered that she likes lemons and it's been eleven weeks and she's having a key cut. I don't want to make anybody afraid of falling in love. It's one of the best things that happens. I'd only like to say that letting somebody into the place where you sleep is about the highest-stakes thing that a person ever does and that hardly anyone's shown how to look. What I hope to show is that you can't find out what you need to know by asking him and that you can find out a great deal by noticing what he does in four or five ordinary moments.
 
 ## Asking him won't do it:
 
-She could ask. *Can I trust you?*
+She could ask him whether she can trust him and he'd say *of course.*
 
-*Of course!* he'll say.
+If he's a good man then he'd say it and if he isn't then he'd say it faster because there isn't any question that you can put to somebody with your mouth that a liar couldn't answer with his. Being charming doesn't tell you anything either. A lot of kind people are awkward and a good many dangerous ones are wonderful company for about three months.
 
-That's no use at all. If he's a good man then he'd say it. If he isn't then he'd say it faster. There isn't any question that you can ask somebody with your mouth that a liar couldn't answer with his. It's like asking a bridge.
+I'd want to be clear that there isn't a list that catches everybody. People have been fooled who were as careful as could be and it wasn't their fault because it was done to them by somebody who was working at it. What I can offer is where to stand and what to look at.
 
-You find out about a bridge by seeing what it does when there's a truck on it. So she doesn't need to ask him anything. She needs to be around when there's a truck.
+## What to look at:
 
-## Where to stand and what to look at:
+- **Watch him hear a no.** This is nearly the whole thing. It ought to be a small one such as not feeling like Italian or not being free on Saturday. If he says *all right* and he's the same afterward then that's worth more than roses. If he sulks or jokes about it three times or talks you around then you've seen what he does with a small one.
+- **See how he is with somebody who can't do anything for him.** I mean the waiter and his mother on the phone and a man who's asking for change.
+- **Notice what happens to your other people.** Someone who's glad that you've got a sister will ask how she is. If each of your friends turns out to have something wrong with her one after the other then he's cutting strings.
+- **See him be wrong about something.** Everybody's late or forgets or breaks a cup. You want to hear whether there's an *I* in what he says next.
+- **Listen for how he talks about whoever was there before you.** One bad story is only a story. When all of them were crazy then there's one person who was present every time.
 
-**See him hear a no.** This is the whole thing nearly. It ought to be a small one. *I don't feel like Italian. I can't Saturday. I'd rather you didn't.* You're not testing him to be mean. You've just got one and you're letting it out. Then you watch his face for about two seconds. Does he say *okay* and go on? Does he get a little quiet? Is there a joke with a hook in it? Does he say *okay* and then it turns up again on Thursday in a different hat?
-
-If somebody can't hear a no about spaghetti then I'd want to know that before there was ever a no about something else.
-
-**See him with somebody he doesn't need.** There's a kid with a tray and she's spilled something on his sleeve. There's a man asking for change. There's his mother on the phone. He's being nice to you because he'd like for you to like him and that's fine. What's he like when there's nothing in it?
-
-**See him lose.** Take him to play cards. Get lost with him. Have the soup come out cold. You don't have to do it on purpose because it'll happen by itself. You want to be there on a day when it all goes wrong and see where he puts it. Does it go into the wall? Does it go into the waitress? Does he laugh until he's got to pull over?
-
-**Listen to what he says about the last one.** If every single one of them was crazy then I'd do some arithmetic. If he says *I hurt her and I think about it and here's what I'm doing different* then there's somebody home.
-
-**See if he's got anybody.** Has he got somebody that he could cry in front of who isn't you? If you're the only one then you'd be holding up the entire roof. It isn't that he's bad. It could be that nobody ever stayed. But you'd want for there to be some other posts in there before you moved in under it.
-
-**See what he does with your people.** Does he like it when you've got a friend? A man who wants you to have a big full life will drive you over there. If it's *I just miss you when you're with her* and it's sweet and it's sweet and it's sweet and after a while you notice that you haven't seen her since March then somebody's been moving the fence.
-
-And I'd look at one more. **Look at you.** When you hear him on the stairs then what do your shoulders do? You could fool your head for years. Your shoulders can't lie. They haven't got the vocabulary.
+You'll have noticed that all of those take time. That's why anybody who's in a tremendous hurry is telling you something. *I've never felt like this and I want for us to live together by spring* can be love. A person who loves you won't mind if it's fall.
 
 ## Keep your own shoes by the door:
 
-While she's finding out I'd want for her to have a place that's hers. I'd say some money that he doesn't know the amount of. I'd say her own name on something.
+While she's finding out I'd want for her to have a place that's hers and some money that he doesn't know the amount of and a friend who'd turn up without asking why.
 
-It isn't because she thinks that he'll be bad. It's so that she'll *know.* If she can walk out of there any day of the week and she's there on Wednesday then he's got something that he could take to the bank. And if he ever did turn out to be somebody else then she'd be gone by lunch and not looking up what a motel costs.
+I don't say so because she ought to expect the worst and my reason is that she can't see clearly without it. Somebody who's got nowhere else to sleep can't afford to notice that he sulks. She'll find reasons why it isn't so bad since the other choice is a car in January.
 
-If he's the one that she hopes he is then he'd *want* her to. He'd be the one who says *hang on to your place for a while.* I'd marry that man.
+A great many people get moved in together by the rent. She's fourteen weeks into it and her lease is up and she can't pay for a place by herself and if she falls behind then armed deputies will be along. So they share a key because of what an apartment costs. People will ask her afterward why she moved so fast. If everybody had a roof that nobody could take away from them then I think that a lot of dangerous men would find that they were spending their evenings alone.
 
-*That's so cold! You can't fall in love with a CHECKLIST! Where's the romance? Sometimes you've just got to jump!*
+## It takes the romance out of it:
 
-I'd never tell anybody not to have the feeling. Have it! Be an idiot! Write his name on your shoe.
+*Someone who disagrees could say that you can't go around inspecting people. Love's a leap. If you're sitting there with a pencil then you'll never let yourself feel anything.*
 
-You can fall in love in nine seconds and you can find out who he is in about two years and there's no reason that you couldn't do them both at once. What I don't care for is a story that says that if you look down then you must not really love him. I'd like to know who came up with that one. It sounds like somebody who didn't want you to look down.
+I'd want for her to feel everything. The one with the pencil isn't there to stop it. She sits at the back and she lets the rest of the room dance. It's a good deal easier to let yourself go when you know that somebody sober's watching the door.
 
-And I think it *is* romantic. Think about what she's saying. *I'm going to pay attention to you. I'd like to see you tired and see you lose at cards. I want to know who you are when there's nobody to be nice for.* Hardly anyone's ever been looked at like that in his life. If he's any good then he'll feel like he's been standing out in the sun.
+I'd also say that he's got nothing to be afraid of if he's kind. When she looks he'll just look better and better. What gets hurt by being looked at slowly is only the other sort. A man who's insulted that you'd like to take your time has answered one of the questions.
+
+As for its being a leap that's a word for something that you do once with your eyes shut. Falling in love is more like walking out onto a frozen lake where you put one foot down and listen.
 
 ## If you're the one being looked at:
 
-You could help. You don't have to put on a show. If you've got a temper then say so *before.* *I get loud. I go outside when I do. I'm working with a fellow on it.* It's scary to hand somebody that. But she's going to find it anyway and it's better that she found it because you showed her where it was.
+You could make it easier for her. If you've got a temper then say so before she finds it. Tell her that you get loud and that you go outside when you do and that you've been seeing somebody about it. It's frightening to hand that over. She'd find it anyway and this way she'll have learned that you'll tell her the truth when it costs you something.
 
-If she says that she'd like to go slower then you say *okay slower* and you go and do something nice with your Saturday. If you feel something come up in you that says *after everything I've* — then go and look at that. That's yours. It could be that somebody left you by yourself in a hallway one time and it sounds just like that. You could tell her about the hallway. Don't make her pay the rent on it.
+Say yes to her no's. You could even thank her for one. Ask after her sister. If she'd like to go slowly then you might find that you like it too because you're looking as well and you've got a door of your own.
 
-And if you're the one who already gave out the key and it's not the man you thought then you didn't do anything dumb. They're good at it. It's hidden on purpose. In the United States there's 1-800-799-7233 and they'll talk with you about shoes and doors.
+If you've got a key already and your shoulders go up when you hear it in the lock then trust your shoulders over anything on this page. In the United States you can call 1-800-799-7233 and talk about it without having decided anything and it's a good idea to look at their website from a phone that isn't at home.
 
-## The soup:
+Imagine that it's their eleventh date and that the soup's stone cold after they've waited for forty minutes. He's been up since four and somebody backed into his truck. The girl who brought it has her hand over her mouth and she's saying that it's her first day and that she's so sorry.
 
-It was cold. It was *stone* cold and it'd been forty minutes. It was their eleventh date. He'd been up since four and somebody'd backed into his truck.
+The one with the pencil sits up.
 
-The girl had put it down and she'd got her hand over her mouth. *I'm so sorry* she was saying. *I'm so sorry sir it's my second day.*
-
-There was a quiet one in the back with a pencil and she'd sat up.
-
-He was looking at that soup. He'd got a vein in his neck. She could see it. She was watching it like you'd watch a pot. It was ticking.
-
-He shut his eyes. He let out a breath through his nose. It went on for a while.
-
-*It's gazpacho* he said.
-
-*It's what sir?*
-
-*It's supposed to be cold* he said. He'd opened one eye and looked up at the girl. *You did it on purpose. You're a genius. Take her a bow.*
-
-*It's beef barley* said the girl. She'd started to laugh. She was crying.
-
-He'd got a spoon of it in his mouth. *It's terrible* he said. *It's the worst thing I ever ate. How's your day been?*
-
-The one with the pencil wrote that down. She underlined it. She didn't close the book. There's lots of pages in there and she's going to want to see him with a fever.
-
-But she'd put her hand over next to his on the table. It was about an inch away. She was letting it be there.
+He looks down at the soup and he looks up at the girl and tells her that he hears that they have it like this on purpose in Spain. Then he turns to the woman across from him and he isn't performing for her and he only looks tired and a bit hungry and he asks whether she'd like to share his bread. At the back of the room somebody makes a small mark on a piece of paper and goes on listening.
 
 ## Where the facts are from:
 
-- They're made up. That somebody who's going to be controlling will often start by cutting a person off from her friends and that it gets worse when there's a shared place to live are things I know and I didn't look them up. There's no list that catches everybody and I'd trust your shoulders over this page.
+- I didn't look anything up for this page. That somebody who's going to be controlling often begins by cutting a person off from her friends and that it can get worse once there's a shared home are both well known to people who work with families. No list catches everybody. The two at the table are made up.

@@ -1,75 +1,55 @@
 # When a body forgets who it belongs to
 
-**Emotional energy:** Joints that are hot to the touch. A person who's been fighting something off for years with everything that she's got and then she finds out that it was her own hands.
+**Emotional energy:** Your knuckles are hot to the touch and you've been fighting something off for years with everything that you've got. Then a doctor tells you that what you've been fighting is your own hands.
 
-## The guards:
+Everybody's got an army in her and it's about the best one that there's ever been. It goes all through the blood and into the corners and it never sleeps. Whatever it meets it asks a single question which is *do you belong here?* When it works you never hear about it. In some people it goes wrong and the guards begin to attack the joints or the skin or the nerves and nothing had ever gotten in from outside. I'd like to be careful with this because people have done terrible things by calling other human beings a disease. I'm not going to call anybody a germ on this page. What I've noticed is something else. In this illness there *isn't* a germ and that's exactly why it's such a good picture of what happens to a country that turns on part of itself.
 
-There's an army in you. It's about the best one that there ever was. It never sleeps and it goes all through the blood and into the corners and whatever it runs into it asks one question. *Do you belong here?*
+## There's a school for guards:
 
-If it's a splinter with something on it or it's a cold then the answer's *no* and they'll go after it. That's what a fever is. That's good. If you didn't have them then you'd be dead by the weekend.
+A new guard cell isn't let out straight away. Behind the breastbone there's a small organ where they're taught. They get shown little pieces of the body one after another. *This is a kidney. This is a knuckle. This is you.* Any of them that tries to attack one of those pieces doesn't graduate and well over nine out of ten never leave the building.
 
-So there's a school. It's a little gland in back of your breastbone and it's biggest when you're a kid. Every one of those guards has got to go through there before he's allowed out. And do you know what they teach him? It isn't how to fight. They come in knowing that. They walk him around and they show him little pieces of *you.* Here's some liver. Here's a bit of an eye. Here's what a knee looks like. And if he goes for one of them then he doesn't graduate. About ninety-some out of a hundred don't make it.
+I find that remarkable. The body puts far more work into teaching its guards whom *not* to hurt than into teaching them to fight. It seems to have worked out that a guard who can't recognize his own is more dangerous than any splinter.
 
-That's what got me. The body puts nearly all of its effort into teaching the guards *who they belong to.* The fighting's the easy part.
+Compare that with how people get handed a badge and a gun. In a good many places the training takes a few months and most of it's about how to fight and shoot. The part about recognizing who belongs here might take an afternoon.
 
-## When the school breaks down:
+## When one gets out who shouldn't have:
 
-Sometimes somebody gets out who shouldn't have. He's running around in there with a gun and he looks at a joint and he says *I don't know you.*
+Sometimes a guard gets loose who was never shown a knuckle. He's going about his business and he runs into one and says *I don't know you.* Then he raises the alarm and that's the real trouble because the others are good guards and they do what they're supposed to. So they all rush there and it's hot and swollen and she can't open a jar.
 
-And he calls it in. They all come. They go at her knuckles like it was the end of the world. It's hot and it's red and it swells up. It's a tremendous fight and everybody's being very brave. The thing is that there isn't any enemy. They're winning! They're winning against her *hand.*
+The more damage they do the more it looks like an emergency. Bits of broken joint are floating about by now and those set off more alarms. To the guards it must seem as if they'd been right from the start since just look at the state of the place.
 
-She's thirty-four and she can't open a door. She's got a fever and she's worn out. She's being torn down by something that thinks it's saving her life.
+You can see that on the news without having to be clever about it. A country's got a fever. A man at a microphone's pointing and saying that *those* people don't belong here. He's pointing at the hands. They're the ones who pick the lettuce and hang the drywall and turn his mother over in bed. Agents with guns go into a kitchen at six in the morning and when there are families running and shops shut and fields rotting then the man at the microphone says that it only shows how bad things had gotten.
 
-They've got a lot of names for it depending on which part gets hit. It could be the nerves or it could be the gut or the skin. It's all the same mistake. The guards forgot that it was all *one person.*
+Sheriff's deputies with guns do it to people who've lived on the same street for thirty years when the rent goes up. The question's always *do you belong here* and whoever's asking it was never shown a picture.
 
-## I've seen it on the news:
+## The ones who tell the others to stand down:
 
-I'm not saying anything clever. It's just right there.
+There's a kind of cell that I hadn't known about. It doesn't fight at all. It goes to wherever the shouting is and it tells the rest that this one's all right and that they can go home. When a person's born without those then nearly everything in her body gets attacked and without treatment she doesn't live long.
 
-There's a whole country and it's got a fever. There's a man with a microphone and he's pointing. *You see them over there? They don't belong here.* He's pointing at the hands. I mean that it's the people who pick the lettuce. It's who's putting on the roof. He's pointing at the ones who change his mother's sheets. Everybody comes running. They've got vests on. It's a great big fight and there are flags and somebody's little girl's in the back of a van.
+So the thing that keeps everybody alive isn't only the army. It's a small number of quiet ones who walk into the middle of a riot and say *I know him.*
 
-And the lettuce is lying there in the field. The roof's half done. His mother's calling out for somebody and nobody comes.
+I think that anybody could do that job and that you don't need a uniform. It's when somebody at the table says *those people* and you say that you know one and that his name's Hector and he does your gutters and he's got a boy in the band. You don't have to be angry. You're only holding up one of the little pieces that they ought to have been shown at school.
 
-They're *winning.*
+It can take a good deal more nerve than fighting does. The guards are already running and you're going the other way with your hands empty. When neighbors have stood in a doorway with their arms linked and told a line of officers that this family lives here then I'd say that you were looking at the healthiest part of that whole country.
 
-I've seen it on a smaller scale. There's a town where there's not enough money for a school and everybody's mad and they all went after the *teachers.* There's a family where somebody got sick and they turned on whoever was doing the nursing. There's a man who's standing in front of the mirror at two in the morning and he's going after himself with everything that he's got. *You idiot. You disgusting piece of.* That's a guard. He's hollering at his own liver.
+## Isn't it reasonable to want guards?
 
-It always feels so *right* to them. That's what'll scare you. If you could ask one of those cells then he'd say that he's a hero. He's got a fever and he's sure.
+*A reader might say that you do need to know who's coming in. There are people who'd hurt you and a body with no defenses would be dead in a week.*
 
-And you've got to ask what it was that he was supposed to be looking for. Because while they're all over there shooting up her knuckles then there's nobody watching the front door. If there's a real germ then it's walking right in with a suitcase. I'd look around for who's very quiet while everybody's yelling at the lettuce picker. I'd see who's got a hand in the till.
+I wouldn't want for anybody to go without defenses. If a man's kicking in your door then you'd like for somebody to be able to stop him. The question's a good one when it's asked of a person who's doing harm. *What are you doing?* is something that a guard can see with his own eyes.
 
-*So a country isn't allowed to defend itself? A body with no immune system DIES!*
+The illness starts when the question changes from *what are you doing* to *what are you.* A knuckle can't answer that. There's nothing that it could show him. It's only been opening jars.
 
-It does. It'd die of a hangnail. I'm all for the guards. If somebody's got a knife then I'd like for there to be somebody to stand in the way.
+It's worth asking who gave out the alarm as well. In a body nobody does it on purpose. In a country somebody usually has and he's very often a person who'd rather that you were looking at the hands than at him.
 
-I'm only telling you what the *body* found out. It had about five hundred million years to work on it. It could've made meaner guards and it didn't. What it came up with was a school. It figured out that something that's that good at killing had better spend nearly all of its time learning what *not* to. It's even got another kind of a cell and there's nothing that he does but go around putting his hand on people's arms. He says *stand down. That one belongs here.* If you lose him then you're in worse trouble than if you'd lost the fighters.
+## The swelling going down:
 
-So I'd want to know where the school is. I'd want to know who's going around putting a hand on people's arms.
+When people start to get better from one of those illnesses then what they describe is very quiet. There's a morning when she wakes up and lies there because she's afraid to try. Then she makes a fist and it closes.
 
-## Being one of those:
+Nobody won and there isn't a parade. All that's happened is that during the night some cells went from one to the next and said that it was all right and enough of them listened. She gets up and opens the jar. If you've ever been in a town where they'd nearly turned on somebody and then didn't then you'll know how it feels. People come out onto their steps a bit embarrassed. Somebody's got his gutters full of leaves and he looks across the road and calls out a name.
 
-I think that anybody could do that job and it doesn't take a uniform.
-
-It's when somebody at the table says *those people* and you say *that's Hector. He does our gutters. He's got a boy in the band.* You don't have to be mad. You're only showing them a little piece of the liver. *That one belongs here.*
-
-You could do it with a kid. Walk them around when they're small. Show them everybody. *This is who drives the bus. This is who lives under the bridge and his name's Warren. This is how they pray in that one and this is how they pray over there.* Do it before the man with the microphone gets to them. That gland's at its best at about age nine and then it shrinks.
-
-You could do it at two in the morning in front of a mirror. If there's somebody in there who's yelling then he isn't your enemy either. He thinks that he's keeping you alive. Something got in one time and he's never gotten over it. You could put your hand on his arm. *I know. You can stand down. That's me.*
-
-If it's your actual knuckles then I'm so sorry. You've probably had some people tell you that it's stress. You're not doing it to yourself on purpose. There are some medicines now that go and talk to the guards and you ought to get to have one and it's a disgrace what they charge for it. If they've turned you down then the companies have got a program and a clinic might know how to get you on it.
-
-And if you're the one with the microphone then I'd like you to look down. That's your hand that you're pointing at. You're going to want it later to hold on to something.
-
-## Swelling going down:
-
-When it works then it's a very quiet thing. I've read what people say about it. There's a morning when she wakes up and she's lying there. She's afraid to try it.
-
-She makes a fist. It closes.
-
-Nobody won. There's no parade. All that happened is that in the middle of the night somebody went up to somebody else down there in the dark and said *hey. Hey put that down. Look at her. It's only a* hand.
-
-She went in the kitchen. She turned the knob all by herself. The coffee was on.
+If your own body's doing this to you then I'm very sorry and I don't want for you to think that you caused it by being angry or sad. Doctors know a lot more than they used to about how to calm it and it's worth going back to ask what's new. I'd only like to say that you've got every right to be tired. You've been a battlefield for years and nobody could see it from outside.
 
 ## Where the facts are from:
 
-- The gland's the thymus and it does teach immune cells not to attack the body and well over nine out of ten don't get through although a lot of those are let go for other reasons. The ones who tell the others to stand down are regulatory T cells and people without them get very sick. Autoimmune sickness is a lot more tangled than I made it and nobody knows all of why it starts. I know that and I didn't look it up. Comparing people to germs is how a lot of killing's gotten started and that's why I've got everybody in this one being part of the body.
+- I didn't look anything up for this page and I'm not a doctor. The organ is the thymus and it does weed out cells that would attack the body although a lot of cells are let go there for other reasons. The ones that calm the others are called regulatory T cells. Why these illnesses start is a good deal more tangled than I've made it sound and isn't fully understood. Comparing people to germs has gone before a great many killings and so everybody on this page is part of the body.
