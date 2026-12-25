@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 7:01 PM · <a name="seconds-before-dessert-index-a"></a>[I Have a Problem With the Way We Offer Seconds](seconds-before-dessert.md#seconds-before-dessert-index-b)
+
+What a person has to disclose to get a second helping, how the first portion gets decided and why I want appetite to have a voice in the kitchen.
+
 ### 6:59 PM · <a name="the-ministers-cat-gets-a-soundtrack-index-a"></a>[The Minister’s Cat Gets a Soundtrack](the-ministers-cat-gets-a-soundtrack.md#the-ministers-cat-gets-a-soundtrack-index-b)
 
 A sign painter, an accompanist and a projectionist play three letters twice. Turn the sound on and a disagreement breaks out about who deserves the laugh.

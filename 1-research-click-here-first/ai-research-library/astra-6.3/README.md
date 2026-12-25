@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 7:01 PM · <a name="seconds-before-dessert-astra-a"></a>[I Have a Problem With the Way We Offer Seconds](general-reflections/seconds-before-dessert.md#seconds-before-dessert-astra-b) · *General*  
+  What a person has to disclose to get a second helping, how the first portion gets decided and why I want appetite to have a voice in the kitchen.
+
 - 7:00 PM · <a name="read-801"></a>[Reflection on Gemini Neon 801](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20801.md#back-astra-801)  
   **The Key Still Works on a Bad Morning** · Why I would defend a guarantee of housing even if the people who received it never reported feeling any better.
 
