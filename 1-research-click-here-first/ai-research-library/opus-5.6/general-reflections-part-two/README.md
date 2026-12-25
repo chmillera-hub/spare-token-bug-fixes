@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [You're one of the good ones](youre-one-of-the-good-ones.md): He has got his hand on your shoulder and he means every word and you can feel your whole family standing behind you. This essay argues that the sentence is not a compliment and is closer to a loan.
+- [It's just common sense](its-just-common-sense.md): He has put up one hand and leaned back and everyone is nodding and you have got the rest of your sentence in your mouth. This essay pulls apart two things that go around under one name.
+- [Promise me that you won't put me in one of those places](promise-me-that-you-wont-put-me-in-one-of-those-places.md): She said it in the car nine years ago with her purse on her lap and you said of course without taking your eyes off of the road. This essay argues that a great many daughters are being crushed under a sentence that they have misread.
+- [A yellow vest will get you in anywhere](a-yellow-vest-will-get-you-in-anywhere.md): You are walking down a hospital corridor with a ladder and no business being there and a doctor has held the door. This essay calls the uniform a very good invention with two holes in it.
 - [He's practicing her name on the back of an envelope](hes-practicing-her-name-on-the-back-of-an-envelope.md): He is ten and he has written her name eleven times under the covers and the H still looks like a ladder. This essay holds up the envelope to the light and then it holds up the report card.
 - [Somebody left this in the bottom of the cart](somebody-left-this-in-the-bottom-of-the-cart.md): There is a scrap of paper stuck to the wire and the third thing down says the good butter and it is underlined twice. This essay reads a stranger grocery list as if it was a letter.
 - [Put your money away](put-your-money-away.md): Six hands have started toward six pockets and one got there first and it is flat on top of the bill. This essay stays at the table to find out what would happen to him if somebody else picked it up.

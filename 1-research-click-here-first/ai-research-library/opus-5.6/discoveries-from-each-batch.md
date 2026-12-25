@@ -815,6 +815,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Put your money away:** he has been buying a ticket every time and nobody was charging.
 - **That's my bicycle:** he had been all ready for a thief and what he has got in front of him is a boy who has just learned how to do the curb.
 
+## A shelf and a pot handle and a purse on her lap and a ladder:
+
+- **You're one of the good ones:** the kind words are what keep the wall standing on the day when somebody walks through it.
+- **It's just common sense:** ask whose hands made it. One kind is a well and the other is a painting of one.
+- **Promise me that you won't put me in one of those places:** try it with the address left out.
+- **A yellow vest will get you in anywhere:** the same thing which lets a liar in with a ladder keeps a truthful man out in the hall.
+
 ## The five hundred and twelfth batch on one more Gemini essay:
 
 - **I worked thirty-one Christmases and nobody ever gave me one:** a man who didn't care wouldn't have counted.
