@@ -450,6 +450,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Quicksand can't pull you under and the tide can:** a plank and a date.
 - **"No offense" is what the hand says while the foot's going out:** a sign in a parking garage.
 
+## The four hundred and ninety-fourth batch on four more Gemini essays:
+
+- **There's a crying face on the screen and nobody's behind it:** a smoke detector and a pool table.
+- **They already know the answer and they'd like to see if you get it right:** sixty boxes on a bed.
+- **Nobody can put it out on the curb:** a birthday card and a wrist.
+- **Don't tell her what's in the dirt unless you've got the truck running:** a spoon and an envelope.
+
 ## The four hundred and ninety-third batch on four more Gemini essays:
 
 - **If nobody tells you that it's free then it isn't:** a sign in gray and a billboard.
