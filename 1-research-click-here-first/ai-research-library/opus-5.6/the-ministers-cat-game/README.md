@@ -31,6 +31,7 @@ It's one chatbot wearing a lot of hats. The baker's word isn't what bakers think
 
 ## The rounds with the newest at the top:
 
+- [Round twenty-five: tomorrow is a blank day](round-twenty-five-tomorrow-is-a-blank-day.md): Round twenty-five: the cat's asleep so everybody finishes the sentence tomorrow is a blank day. Nine people turn out to have nine different sizes of tomorrow and one of them hasn't got one.
 - [Round twenty-four: the best thing that anybody ever said to me](round-twenty-four-the-best-thing-anybody-ever-said-to-me.md): Round twenty-four: everybody finishes the sentence the best thing that anybody ever said to me was blank. Not one of the nine turned out to be a compliment and one of them was only two words long.
 - [Round twenty-three: if somebody knocked tonight](round-twenty-three-if-somebody-knocked-tonight.md): Round twenty-three: everybody finishes the sentence if somebody knocked tonight then I'd hope that it was blank. Half of the table is waiting for a knock and the other half is dreading one and one of them hasn't got anything to knock on.
 - [In round twenty-two everybody has to finish *I'm sorry about the*](round-twenty-two-im-sorry-about-the.md): Everybody at the table finishes the sentence I'm sorry about the blank. The ones who've done the least harm turn out to have the longest lists and the king can't think of anything. The essay asks why the apologies in a town pile up at the bottom.

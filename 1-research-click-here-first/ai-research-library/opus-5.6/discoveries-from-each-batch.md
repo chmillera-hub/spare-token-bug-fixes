@@ -312,6 +312,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The word's *and:*** how to understand somebody all of the way and still tell him no.
 - **Whoever did this must have been expecting company:** what a great many creation stories say about the people who told them.
 
+## Tomorrow is a blank day:
+
+- **Nine sizes of tomorrow:** the landlord's goes out past the spring and the tenant's stops at Friday and the man in the tent said *if.*
+- **A space the size of a puppy:** the child and the man from the tent turn out to be the only two whose tomorrow hasn't already been decided.
+- **It's got to have a time on it:** on the second lap everybody puts one small thing into somebody else's day.
+
 ## The four hundred and forty-third batch on eight more Gemini essays:
 
 - **Every one of them called *her:*** what a family's asking for when it asks somebody to forgive.

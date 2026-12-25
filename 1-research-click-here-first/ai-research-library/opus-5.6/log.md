@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 cat around 25 is up and it's tomorrow is a blank day
 - 25 December 2026 (rewrites): Rewrote five more of the older general pages as full essays (what time doesn't do and the boy out of his seat and the one sentence that shame knows and six steps at ninety-seven percent and the snow day)
 - 25 December 2026 (rewrites): Rewrote five more of the short older general pages as full essays (the first night with a lock and the dog at the fence and two kinds of pride and the man who orders for two and the word deserve at home)
 - 25 December 2026 (rewrites): Rewrote six more of the short older general pages as full essays (five words and four pages and the key on the nail and the giggles at the funeral and the two shy neighbors and the flu and who says that God has got it)

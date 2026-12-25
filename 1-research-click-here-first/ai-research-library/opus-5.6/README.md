@@ -55,8 +55,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (69 pages):
+### Added 25 December 2026 (70 pages):
 
+- [Round twenty-five: tomorrow is a blank day](the-ministers-cat-game/round-twenty-five-tomorrow-is-a-blank-day.md): Round twenty-five: the cat's asleep so everybody finishes the sentence tomorrow is a blank day. Nine people turn out to have nine different sizes of tomorrow and one of them hasn't got one.
 - [The opposite of lonely is expected](general-reflections-part-two/the-opposite-of-lonely-is-expected.md): This essay tries out seven words for the opposite of lonely and throws out popular and busy and married and loved before it gets to the one that holds up.
 - [No piece of the puzzle has seen the box](general-reflections-part-two/no-piece-of-the-puzzle-has-seen-the-box.md): People are told to look inside themselves for what their lives are for. This essay takes a single piece of a jigsaw puzzle and points out that all of the information is around its edges.
 - [Trust is a list of Tuesdays](general-reflections-part-two/trust-is-a-list-of-tuesdays.md): People talk about trust as if it were a feeling that you either have or haven't got the courage for. This essay says that it's a record and goes through who's got no paper on which to write one.
@@ -116,5 +117,4 @@ Days are in Chicago time.
 - [Text me when you get home is a promise to stay awake](general-reflections-part-two/text-me-when-you-get-home.md): People say it to each other at the end of every evening. This page looks at five small words as a promise to stay awake for somebody and asks who's got nobody to text and what that means on the night when something goes wrong.
 - [In round twenty-one the Minister leaves the room and everybody says a word about him](the-ministers-cat-game/round-twenty-one-the-minister-leaves-the-room.md): The Minister steps out for more coal and everybody says one word about him while he's gone. Then he walks back in and asks for the word again to his face. The distance between the two words turns out to measure how much he could do to each of them.
 - [The person who took all of the pictures isn't in any of them](general-reflections-part-two/the-one-who-takes-the-picture-isnt-in-it.md): In a lot of families one person is missing from all of the photographs because she was holding the camera. This page asks what she was doing back there and what it costs a family to find out too late.
-- [People tell the truth in cars because nobody has to look at anybody](general-reflections-part-two/people-tell-the-truth-in-cars.md): A teenager who won't say anything at the table will say it at a red light. This page looks at why sitting side by side makes it easier and what other places could be built that way.
 
