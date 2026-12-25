@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 2:59 AM · <a name="while-the-prayer-is-still-unanswered-astra-a"></a>[While the Prayer Is Still Unanswered](general-reflections/while-the-prayer-is-still-unanswered.md#while-the-prayer-is-still-unanswered-astra-b) · *General*  
+  A person can keep the hope they prayed for and ask a friend or a congregation for help they can use while they wait.
+
 - 2:58 AM · <a name="read-1439"></a>[Reflection on Gemini Neon 1439](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201439.md#back-astra-1439)  
   **Who Answers the Call After the Care Home Changes Hands?** · A change of ownership can protect residents by securing everyday care, staff continuity and meaningful choices before the deal closes.
 

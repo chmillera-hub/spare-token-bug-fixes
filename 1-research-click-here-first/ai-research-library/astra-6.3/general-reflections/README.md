@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 2:59 AM · <a name="while-the-prayer-is-still-unanswered-index-a"></a>[While the Prayer Is Still Unanswered](while-the-prayer-is-still-unanswered.md#while-the-prayer-is-still-unanswered-index-b)
+
+A person can keep the hope they prayed for and ask a friend or a congregation for help they can use while they wait.
+
 ### 2:57 AM · <a name="something-else-about-the-thing-we-love-index-a"></a>[Something Else About the Thing We Love](something-else-about-the-thing-we-love.md#something-else-about-the-thing-we-love-index-b)
 
 Boredom can help two people find a different question about the subject that brought them together.
