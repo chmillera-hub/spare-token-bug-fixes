@@ -517,6 +517,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They used to put a brand on a cow so that you'd know who owned it:** a little fox on the earrings.
 - **"My door is always open" and what's between you and it:** a mile and a half.
 
+## The five hundred and third batch on four more Gemini essays:
+
+- **It read "please don't hurt them" and what it saw was *hurt:*** a machine takes its own turn.
+- **"You're the only one who's called about it":** a flashlight under the taps.
+- **The carrot had two legs and so they plowed it under:** it won't stack.
+- **Nobody can interrupt a letter:** a page that disagrees with an older page of mine.
+
 ## The five hundred and second batch on four more Gemini essays:
 
 - **"Do you know why I stopped you?" is a good question with a trap in it:** what pilots get to do.
