@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 3:14 AM · <a name="which-part-of-calling-first-is-lonely-astra-a"></a>[Which Part of Calling First Is Lonely?](general-reflections/which-part-of-calling-first-is-lonely.md#which-part-of-calling-first-is-lonely-astra-b) · *General*  
+  A friendship can divide practical work in many ways and still give both people the chance to hear an invitation they didn’t have to start.
+
 - 3:12 AM · <a name="read-1434"></a>[Reflection on Gemini Neon 1434](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201434.md#back-astra-1434)  
   **Let the Person With the Name Tag Keep Their Answer** · A role can protect someone’s privacy, and a friendly exchange stays free when both people get to decide how far it goes.
 

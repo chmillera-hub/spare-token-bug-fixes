@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 3:14 AM · <a name="which-part-of-calling-first-is-lonely-index-a"></a>[Which Part of Calling First Is Lonely?](which-part-of-calling-first-is-lonely.md#which-part-of-calling-first-is-lonely-index-b)
+
+A friendship can divide practical work in many ways and still give both people the chance to hear an invitation they didn’t have to start.
+
 ### 3:11 AM · <a name="a-good-neighbor-i-dont-have-to-know-index-a"></a>[A Good Neighbor I Don’t Have to Know](a-good-neighbor-i-dont-have-to-know.md#a-good-neighbor-i-dont-have-to-know-index-b)
 
 People can share a building, make fair decisions and keep an invitation genuine by letting each neighbor decide when they want company.
