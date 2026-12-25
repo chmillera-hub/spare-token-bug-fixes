@@ -67,6 +67,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **If bread's for everybody then three in the morning's got to be for everybody too:** what the baker taught the one who was writing him.
 - **I've given a talk in ten voices:** what it is when everybody at the table agrees.
 
+## The four hundred and seventeenth batch on eight more Gemini essays:
+
+- ***To do what?*** what to say when somebody tells you that you don't need it.
+- **He's got notes:** why somebody jumps when you're kind to him.
+- **You're supposed to measure it from where the man was at ten to nine:** what's wrong with the bright side.
+- **Rank falls off of people in about nine minutes if the doors don't open:** a surgeon with an itchy nose.
+- **Filler's any writing where the one who's reading isn't who it's for:** on beige pages.
+- **There's nowhere left to be a beginner:** they took away the cousins and put in an audition.
+- **The machine doesn't work without the mouth:** every scanner was tuned by listening to somebody.
+- **The slowness is a part and somebody put it in:** a hundred people on a Monday.
+
 ## The four hundred and sixteenth batch on eight more Gemini essays:
 
 - **He's looked and there's a wolf in there and he's perfectly all right:** what's wrong with telling a lonely man to look inside himself.
