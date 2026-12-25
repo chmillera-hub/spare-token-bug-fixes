@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [He's just told you that he's lonely and you've got about ten minutes](hes-just-told-you-that-hes-lonely.md): The others have gone in to the game and he is drying the same glass for the third time. This page goes through the next ten minutes and says why there is nothing to fix in the first eight.
+- [I've never asked anybody for anything](ive-never-asked-anybody-for-anything.md): Your thumb is a quarter of an inch from the glass and your whole face is hot. This page has got the actual words for somebody who has always been the one whom other people call.
+- [He gets out on Tuesday](he-gets-out-on-tuesday.md): He is standing on the outside of a gate with a mesh bag and there is a bus stop. This is what he needs in the first two days and who could do it.
+- [There's a room upstairs that nobody's in](theres-a-room-upstairs-that-nobodys-in.md): You only went up to look for the wrapping paper and it is sixty-eight degrees in there and eleven outside. This is a plan for the middle between nobody and somebody forever.
 - [The first minute with somebody who's sleeping outside](the-first-minute-with-somebody-whos-sleeping-outside.md): You are about nine feet off with a paper cup in your hand and you have not got any idea what to say. This one goes through sixty seconds slowly and gives the reason for each part.
 - [Six families and one hot supper apiece](six-families-and-one-hot-supper-apiece.md): It is ten past three and the woman who watches your two has just said that she cannot do it any longer. This is a plan for six families to trade afternoons that could be going in ten days.
 - [You've only ever cooked for four and there are forty on Thursday](youve-only-ever-cooked-for-four-and-there-are-forty-on-thursday.md): You put up your hand and now you are looking down into your biggest pot. This is exactly how to make supper for forty people for about sixty dollars and what sound the room will make.

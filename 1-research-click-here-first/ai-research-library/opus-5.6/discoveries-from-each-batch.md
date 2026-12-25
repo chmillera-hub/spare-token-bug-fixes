@@ -850,6 +850,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You've only ever cooked for four and there are forty on Thursday:** scrape the bottom and keep it hot and do not have a line.
 - **They've got to be out by Thursday at nine:** open your door and stand in it.
 
+## A very dry glass and a quarter of an inch and an egg sandwich and a room at sixty-eight degrees:
+
+- **He's just told you that he's lonely and you've got about ten minutes:** what he has not had is a second Wednesday.
+- **I've never asked anybody for anything:** the only thing that you are going to find out is whether Denise has got thirty-five dollars.
+- **He gets out on Tuesday:** it is a distance that kills them and somebody with a car could close it.
+- **There's a room upstairs that nobody's in:** there is a very great distance between nobody and somebody forever.
+
 ## The five hundred and twelfth batch on one more Gemini essay:
 
 - **I worked thirty-one Christmases and nobody ever gave me one:** a man who didn't care wouldn't have counted.

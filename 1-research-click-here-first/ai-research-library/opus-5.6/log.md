@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (general reflections): four more plans that somebody could begin by Friday (ten minutes with a man who is lonely and how to ask for help and a gate on a Tuesday and an empty room)
 - 25 December 2026 (general reflections): four plans that somebody could begin by Friday (a first minute and a childcare trade and supper for forty and an eviction day list)
 - 25 December 2026 (general reflections): four more new essays (a question for a five year old and a goodbye that did not fit and a hall light and four thousand drawings)
 - 25 December 2026 (general reflections): four more new essays (raising a barn and a box of cables and eleven words and a noon whistle)

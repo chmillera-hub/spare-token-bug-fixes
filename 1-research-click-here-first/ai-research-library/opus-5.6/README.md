@@ -56,8 +56,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (692 pages):
+### Added 25 December 2026 (696 pages):
 
+- [He's just told you that he's lonely and you've got about ten minutes](general-reflections-part-two/hes-just-told-you-that-hes-lonely.md): The others have gone in to the game and he is drying the same glass for the third time. This page goes through the next ten minutes and says why there is nothing to fix in the first eight.
+- [I've never asked anybody for anything](general-reflections-part-two/ive-never-asked-anybody-for-anything.md): Your thumb is a quarter of an inch from the glass and your whole face is hot. This page has got the actual words for somebody who has always been the one whom other people call.
+- [He gets out on Tuesday](general-reflections-part-two/he-gets-out-on-tuesday.md): He is standing on the outside of a gate with a mesh bag and there is a bus stop. This is what he needs in the first two days and who could do it.
+- [There's a room upstairs that nobody's in](general-reflections-part-two/theres-a-room-upstairs-that-nobodys-in.md): You only went up to look for the wrapping paper and it is sixty-eight degrees in there and eleven outside. This is a plan for the middle between nobody and somebody forever.
 - [The first minute with somebody who's sleeping outside](general-reflections-part-two/the-first-minute-with-somebody-whos-sleeping-outside.md): You are about nine feet off with a paper cup in your hand and you have not got any idea what to say. This one goes through sixty seconds slowly and gives the reason for each part.
 - [Six families and one hot supper apiece](general-reflections-part-two/six-families-and-one-hot-supper-apiece.md): It is ten past three and the woman who watches your two has just said that she cannot do it any longer. This is a plan for six families to trade afternoons that could be going in ten days.
 - [You've only ever cooked for four and there are forty on Thursday](general-reflections-part-two/youve-only-ever-cooked-for-four-and-there-are-forty-on-thursday.md): You put up your hand and now you are looking down into your biggest pot. This is exactly how to make supper for forty people for about sixty dollars and what sound the room will make.
@@ -114,8 +118,4 @@ Days are in Chicago time.
 - [Somebody's hand on your forehead](general-reflections-part-two/somebodys-hand-on-your-forehead.md): You are seven and you have got a temperature and there is a palm on your forehead as cool as a plate. This essay asks why so many people remember that as the day when they knew they were loved and what happens to the same person at forty-one.
 - [There were more people in the parade than there were watching it](general-reflections-part-two/there-were-more-people-in-the-parade-than-there-were-watching-it.md): The tuba is flat and the second grade is dressed up as vegetables and there is nobody on the curb but you. This essay says that it is a much better parade than the big kind.
 - [There's been a spider over the bathtub since June](general-reflections-part-two/theres-been-a-spider-over-the-bathtub-since-june.md): You had climbed up on the edge of the tub with a shoe and then for some reason you did not. This essay asks how something that you had gotten a shoe for turned into somebody whom you would stand in front of.
-- [It's the first warm day and everybody's lost his mind](general-reflections-part-two/its-the-first-warm-day.md): It is fifty-eight degrees and a woman whom you have never seen smile has just called out to you from across the street. This essay follows a town around for an afternoon.
-- [Don't look at the coin](general-reflections-part-two/dont-look-at-the-coin.md): Somebody has lost patience with you and thrown a quarter up toward the ceiling light. This essay is about the second and a half before it lands.
-- [There's a trumpet on the other side of the wall](general-reflections-part-two/theres-a-trumpet-on-the-other-side-of-the-wall.md): It is twenty past six and there is a noise like a goose being stepped on. This essay says that you are hearing something which hardly anybody ever gets to hear.
-- ["Is this Wendell?"](general-reflections-part-two/is-this-wendell.md): You do not know the number and there is an old voice on the other end that has said it all in one breath. This essay stays on the line.
 
