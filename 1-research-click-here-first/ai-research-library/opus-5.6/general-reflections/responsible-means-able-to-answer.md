@@ -1,48 +1,48 @@
 # Responsible only means able to answer
 
-**Emotional energy:** Somebody saying "well it's your responsibility" and walking off and you can hear the door.
+**Emotional energy:** Somebody tells you that it's your responsibility and walks off and you can hear the door.
 
-## What's inside of it:
-
-If you open up the word then there are two pieces in it. There's *response* and there's *able.* So all that it ever said was that a person's able to answer. Somebody calls out and you're able to turn around and say "yes? I'm right here. What do you need?" That's a lovely thing for a word to have in it. It'd be a good thing to put on somebody's stone. *She was able to answer.*
-
-I'd like to know how it got from there to where it is now because I can't think of a word that's been used to hit more people. *Take some personal responsibility. You need to be responsible. Who's responsible for this?* It's got a finger on the end of it. Nobody ever says it to you in order to find out what you need. It's what gets said right before somebody hangs up.
+If you open up the word then there are two pieces in it and they're *response* and *able.* All that it ever said was that a person's able to answer. Somebody calls out and you can turn around and say "yes? I'm right here. What do you need?" It'd be a good thing to put on a gravestone. I'd like to know how it got from there to where it is now because I can't think of a word that's been used to hit more people. *Take some personal responsibility* has got a finger on the end of it. Nobody ever says that to you in order to find out what you need and as a rule it's what gets said just before somebody hangs up. I think that half of the word's been taken out and that it's possible to say who took it.
 
 ## Taking away the able:
 
-Here's what I think happened to it. They kept the *response* and quietly took the other half out. If you're going to tell somebody that she's responsible for a thing then it'd only be fair to look and see if she's able. So look at who gets told. *You're responsible for getting to work on time* and there's one bus. *You're responsible for your own health* and there's no doctor who'll take what she's got and the only store has got a rack of chips in it. *You're responsible for those kids* and she's one person and it's a job that thirty people used to do and she's got to be at the plant by six. They've looked right at a person with both of her arms tied and told her to catch.
+If you're going to tell somebody that she's responsible for a thing then it'd only be fair to look and see whether she's able.
 
-And then when she drops it everybody's got a word for her.
+So look at who gets told. She's responsible for getting to work on time and there's one bus. She's responsible for her own health and no doctor nearby will take what she's got. Those children are her responsibility and she's one person doing what used to be shared among a good many and she's got to be at the plant by six. People have looked straight at somebody with both of her arms tied and told her to catch. When she drops it there's a word for her.
 
-I've noticed that it's nearly always said by whoever did the tying. There's a man who voted to cut the bus. He voted to let the clinic close. He'll stand up at a lunch and talk for forty minutes about how people have lost their sense of responsibility and he'll get a plaque. He's *able.* My God is he able. He's got a phone and he could have the bus back by the first of the month. If ability had anything to do with it then you'd have to say that he's about the most responsible person in the county and he was the one person in that room who nobody was looking at.
+I've noticed that the word's often used by whoever did the tying. A man who voted to cut the bus and to let the clinic close will stand up at a lunch and talk for forty minutes about how people have lost their sense of responsibility and he'll be given a plaque. He's *able.* With a phone call or two he could have the bus running again by the first of the month. If ability had anything to do with it then you'd have to call him about the most responsible person in the county. In that room he was the only one whom nobody was looking at.
 
-## How it goes when you follow it down:
+## Following it down:
 
-There's a thing that happens at the end of nearly every one of these and I'd like you to listen for where the word goes. A woman's behind on her rent. Whose responsibility is that? Hers. She signed. The deputy's at the door with a gun. Is he responsible? Oh no. He's only carrying out an order. Is it the judge? He's bound by the statute. What about whoever wrote that? Well they were *elected.* The owner's a company. You ask who the company is and it's got a duty to the shareholders and the shareholders have got no idea that they own it because it's in a retirement fund for some teachers in Ohio.
+Listen to where the word goes when a family's put out.
 
-So there's a whole chain of people with offices and cars and pensions and every one of them's able to answer and not one of them's responsible. And at the very end there's a lady with a laundry basket who can't do a thing about any of it and *she's* got the whole load. It rolled all the way down hill and stopped at the only person who hadn't got anybody to hand it to. I'd call that the exact opposite of what the word says.
+The mother's behind on her rent and that's her responsibility since she signed. Sheriff's deputies with guns are at the door and they'll tell you that they're only carrying out an order. You could ask the judge and he's bound by the statute. Whoever wrote the statute was *elected.* The owner turns out to be a company. When you ask who the company is you're told that it's got a duty to its shareholders and some of those are schoolteachers in Ohio who've got no idea that they own it because it's in a retirement fund.
 
-If you wanted to put it back the way that it goes then you'd have a very simple rule. *How much you've got to answer for depends on how much you're able to do.* If you can do a little then you've got a little to answer for. If you're a man who could feed a city by making a phone call then you've got a city on you and it doesn't matter whether you asked for it. I don't think that anyone could stand to say out loud that it ought to go the other way around. That's just how it's been set up.
+So there's a long chain of people with offices and cars and pensions. Every one of them's able to answer and not one of them's responsible. At the very end there's a woman with a laundry basket who can't do a thing about any of it and she's got the whole load. It rolled all of the way downhill and stopped at the only person who hadn't got anybody to hand it to. I'd call that the exact opposite of what the word says.
+
+Putting it back the right way around gives you a very simple rule. How much you've got to answer for depends on how much you're able to do. If you can do a little then you've got a little to answer for. If you could feed a city by making a phone call then you've got a city on you whether or not you ever asked for it. I doubt that anybody could stand up and argue out loud that it ought to go the other way. It's only that it's been set up like that.
 
 ## People do have choices:
 
-*You're taking away people's dignity when you say that nothing's up to them. I grew up poor and I made it because my mother taught me to own my mistakes. You're telling folks that they're helpless.*
+*A person might answer that you take away a person's self-respect when you tell her that nothing's up to her. He grew up poor and he made it because his mother taught him to own his mistakes.*
 
-I'd have liked your mother. And I think that there's something true in that which I don't want to lose since a person who's got told that nothing that he does matters will quit doing things and it's a terrible way to live. When she taught you to own it she was handing you back your *able.* She was saying "you can do something about that part." It's one of the best things that anybody ever did for a kid. She was probably sitting at the table with you when she said it and she'd have helped.
+I think that I'd have liked his mother. There's something true in it that I don't want to lose since a person who's told that nothing that he does matters will stop doing things.
 
-That's not what's being done at that lunch. When you say it to somebody who you're standing next to then it means *I think that you can and I'm right here.* When you say it to somebody who you've just shut the door on then all that it means is *this isn't my problem.* They're the same five syllables. You can tell which it is by looking at where his feet are.
+When she taught him to own it she was handing him back his *able.* She was telling him that he could do something about that part. She was very likely sitting at the table with him when she said it and she'd have helped.
 
-And nobody's helpless. That's true. A woman who gets three kids up and fed and onto a bus with no car and a sprained wrist is the ablest person who you'll see all week. She answers about four hundred times a day. She's never once *not* answered. If there was any sense in it then people would be asking her to give the talk.
+At the lunch it's another matter. If you say it to somebody whom you're standing next to then it means *I think that you can and I'm right here.* If you say it to somebody on whom you've just shut the door then it means *this isn't my problem.* The word hasn't changed and so you've got to look at where his feet are.
 
-## Getting asked and answering:
+I'd also agree that nobody's helpless. A woman who gets three children up and fed and onto a bus with no car and a sprained wrist is the ablest person whom you'll see all week. She answers about four hundred times a day. If there were any sense in it then she'd be the one who's asked to give the talk.
 
-I'd like to have it back. So the next time that you hear it with a finger on it then you could put the missing half in yourself and say it out loud. "She's responsible for getting there? All right. Is she *able?* What would she need?" It turns a stick into a question. It's amazing how often nobody had thought to look.
+## Putting the other half in:
 
-If you've been carrying one around that says that something's your fault then hold it up to the light and check for both of the halves. Did somebody call out and could you have answered? If you could've and you didn't then all right. That one's yours and I'd go and answer now even if it's late because that's all it ever wanted. If you *couldn't* have then it isn't a responsibility. It's only something terrible that you were standing next to. People will mix those two up for forty years.
+The next time that you hear the word with a finger on it you could add what's missing. "She's responsible for getting there? All right. Is she *able?* What would she need?" That turns a stick into a question and it's remarkable how often nobody had thought to look.
 
-And if somebody's calling out right now and you're able then I don't think that it matters very much whose fault it was. I'd worry about that part tomorrow. There's a kid on the ice and there's a man with a rope. Nobody on that bank's going to ask him if he pushed her.
+You may be carrying one around that says that something was your fault. I'd hold it up to the light and check for both of the halves. Did somebody call out and could you have answered? If you could've and you didn't then that one's yours and I'd go and answer now even if it's late since that's all that it ever wanted. If you *couldn't* have then it isn't a responsibility and never was. It's only something terrible that you were standing next to. People mix those two up for forty years.
 
-I'd put it to the ones at the lunch like that too. I don't want to know whose fault it is. You've got the rope. You've got about nine ropes. She's been hollering since October. Are you able to answer?
+When somebody's calling out right now I don't think that it matters very much whose fault it was. A child's gone through the ice and there's a man on the bank with a rope. Nobody's going to ask him whether he'd pushed her.
+
+I'd put it to the people at the lunch in just that way. They've got about nine ropes in that room and there's somebody who's been calling since October. After the plaque's been handed over there'll be a moment for questions. I'd only want to know whether everyone's heard her because the windows are shut and the ice water's rather loud.
 
 ## Where the facts are from:
 
