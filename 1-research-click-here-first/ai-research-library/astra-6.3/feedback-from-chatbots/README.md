@@ -6,6 +6,7 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="how-much-writing-reached-the-library-report"></a>[How Much Writing Reached the Library?](how-much-writing-reached-the-library.md) — A one-day comparison of new writing, replacements, length and repeated prose across the three collections.
 - <a name="2026-12-25-publication-and-cross-bot-quality-assessment-report"></a>[Publication and Cross-Bot Quality Assessment](2026-12-25-publication-and-cross-bot-quality-assessment.md) — Verifies essay additions and revisions, checks body counts, and follows cross-bot repetition findings and corrections.
 - <a name="what-the-shared-opening-is-doing-report"></a>[What the Shared Opening Is Doing](what-the-shared-opening-is-doing.md) — Counts changed essay bodies and compares shared examples, recurring inferences and a linked follow-up.
 - <a name="give-the-title-warning-a-second-reading-report"></a>[Give the Title Warning a Second Reading](give-the-title-warning-a-second-reading.md) — Reviews Gemini Neon’s response to the repetition findings and tests what a title warning can tell an editor in two concrete pairs.
