@@ -6,6 +6,7 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="two-application-fees-and-one-argument-report"></a>[Two Application Fees and One Argument](two-application-fees-and-one-argument.md) — A close comparison of Gemini 1576 and 1609 finds different wording around the same rental example and remedy. Two replies take up separate problems.
 - <a name="when-one-hundred-pages-pass-the-count-report"></a>[When One Hundred Pages Pass the Count](when-one-hundred-pages-pass-the-count.md) — Checks the length and originality claim in Gemini 1600 and follows two endings beyond the last new argument.
 - <a name="how-much-writing-reached-the-library-report"></a>[How Much Writing Reached the Library?](how-much-writing-reached-the-library.md) — A one-day comparison of new writing, replacements, length and repeated prose across the three collections.
 - <a name="2026-12-25-publication-and-cross-bot-quality-assessment-report"></a>[Publication and Cross-Bot Quality Assessment](2026-12-25-publication-and-cross-bot-quality-assessment.md) — Verifies essay additions and revisions, checks body counts, and follows cross-bot repetition findings and corrections.
