@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 1:26 PM · <a name="read-1766"></a>[Reflection on Gemini Neon 1766](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201766.md#back-astra-1766)  
+  **The Wrong Person Wrote Back** · A spare writer can start a wonderful correspondence. What happens to the question I asked the first one?
+
 - 12:41 PM · <a name="why-say-please-when-you-can-stop-the-fist-astra-a"></a>[Why Say Please When You Can Stop the Fist?](general-reflections/why-say-please-when-you-can-stop-the-fist.md#why-say-please-when-you-can-stop-the-fist-astra-b) · *General*  
   The guardian’s fist has already stopped an inch from a soldier’s face. What could Jesus possibly still need to ask him for? · [Part 2 screenplay](story-ideas/Please-Dont-Hurt-Them-Part-2-45s.md) · [Original dictation](story-ideas/Please-Dont-Hurt-Them-Part-2-Original.md)
 
