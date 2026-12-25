@@ -1,66 +1,54 @@
 # Thank you for your patience
 
-**Emotional energy:** The same eleven bars of piano for the ninth time and your shoulder's holding up the phone.
+**Emotional energy:** It's the same eleven bars of piano for the ninth time and your shoulder's holding up the phone.
 
-## The recording:
-
-*Your call is very important to us. Thank you for your patience.*
-
-She's been on for fifty-three minutes. She's in the stock room on an upside-down bucket and she's got the phone in her neck and she's eating crackers because it's her lunch. She's calling about her food card. There was something the matter with a form and it's shut off. There's that same bit of piano and then there's a click and her heart jumps because she thinks that it's a person. *Thank you for your patience.*
-
-I'd like to look at that sentence. I think it's one of the oddest things that anybody ever says. You'll thank somebody for something that she gave you. If I hand you a sweater then you'd thank me for the sweater. She hasn't given anybody her patience. She hasn't *got* any. She's about to scream into a box of paper towels. What she's got is no choice. Somebody took fifty-three minutes from her and then thanked her for it as though it had been a present.
-
-You try that with a wallet. "Thank you for your wallet" you'd say and walk off with it.
+*Your call is very important to us. Thank you for your patience.* She's in the stock room on an upside-down bucket with the phone in her neck and she's eating crackers because this is her lunch. She's calling about her food card since something was the matter with a form and it's been shut off. For fifty-three minutes there's been that bit of piano. Now and then there's a click and her heart jumps because she thinks that it's a person. I'd like to look at that sentence because I think that it's one of the oddest things that anybody ever says. You thank somebody for something that she gave you. If I hand you a sweater then you'd thank me for the sweater. She hasn't given anybody her patience since she hasn't *got* any and she's about to scream into a box of paper towels. What she's got is no choice because somebody took fifty-three minutes from her and then thanked her for them as though they'd been a present. You try that with a wallet and see how far down the block you get.
 
 ## What waiting's made of:
 
-I used to think about waiting as if it was a kind of nothing. It's a gap. It's what's in between of two things that happen. But I think that if you've ever really done it then you'd know that it isn't. It's work. There's a part of you that has to stay standing up the whole time. You can't start anything. You can't lie down and you can't get mad because if you get mad then you'll be rude when they pick up. You're holding your whole self ready like somebody who's about to catch a ball. You could do that for a minute with no trouble at all. She does it for an hour and at the end of it there's a click and it's a dial tone. *It hung up on her.* Her lunch is over.
+It's usually thought of as a kind of nothing that's in between of two things that happen. Anyone who's really done it knows that it's work.
 
-She's got to go back out and smile at people.
+Part of you has to stay standing up the whole time so that you can't start anything or lie down or get mad because then you'd be rude when they pick up. You're holding your whole self ready like somebody who's about to catch a ball. For a minute that's no trouble at all and she does it for an hour. At the end of it there's a click and a dial tone because it hung up on her. Then she's got to go back out and smile at people.
 
-And it goes on in the body. If you're waiting for something that matters and you don't know how long it's going to be and there's nothing that you can do then that's just about the exact recipe for wearing a person out. It's worse than *bad* news. There've been people who studied that. If you know that you're going to get a shock then you're calmer than somebody who's got a fifty-fifty chance of one. It's the maybe.
+If what you're waiting for matters and you don't know how long it's going to be and there's nothing that you can do then you've got just about the exact recipe for wearing a person out. Not knowing can be worse than *bad* news. In one study people who knew that they were going to get a small shock were calmer than those who had an even chance of one. What wears you out is the maybe.
 
-So I'd say that somebody who's poor is doing a second job. It's in the clinic from eight until two for a thing that takes nine minutes. It's the bus that's every hour and it didn't show up. It's the line at the food place that starts at six in the morning for ten o'clock. It's a year and a half for a room. You'd never see it on her taxes. If you added it all up then I'd bet that it's twenty hours in a week and there isn't one dime in it and at the end of that somebody'll tell her that she ought to use her *time* better.
+So somebody who's poor is very often doing a second job. It's at the clinic from eight until two for a thing that takes nine minutes. It's at the food place where the line begins at six for ten o'clock. For a room it's a year and a half. None of that shows up on her taxes and there isn't one dime in it. At the end of it somebody tells her that she ought to use her *time* better.
 
-## Who doesn't:
+## Two rings:
 
-I'd like you to notice who's never in one of those lines. There's a separate line at the airport and it's got a carpet. If you've got enough in the bank then the bank'll give you a different number to call and a person picks up on the second ring and she says your *name.* There's a kind of a doctor now that you pay a couple of thousand a year and he'll call you back in ten minutes. There's somebody whose whole job is to stand in lines for other people.
+I'd like for you to notice who's never in one of those lines.
 
-So it isn't that they don't know how to pick up the phone. They know how. They've got it down to two rings. It's that somebody sat in a room and worked out how many people to hire for *her* number and he had a chart. He'd put in how long a person would wait before she gave up. They've got a word for the ones who hang up. They call it *abandonment.* That's the actual word and they've got it backward about who did it.
+At the airport there's a separate one with a carpet. If you've got enough in the bank then they'll give you a different number to call and on the second ring a person picks up and says your *name.* So it isn't that nobody over there knows how to answer a phone. Somebody sat in a room and worked out how many people to hire for *her* number and he had a chart. On it he'd put how long a person would wait before she gave up. When she does hang up it's called *abandonment* and they've got that backward about who did it.
 
-And I don't think that it's always an accident that it's fifty-three. If she gives up then that's a food card that they don't have to pay on. Nobody had to tell her no. It'd be against the law to tell her no because she's got a right to it. But there's no law against piano.
+I don't think that it's always an accident either that it's fifty-three. If she gives up then that's a food card on which they don't have to pay. It'd be against the law to tell her no because she's got a right to it. There's no law against piano.
 
-I want to go slowly on the next part. Her kids eat off of that card. It's the nineteenth and it's off until somebody picks up. So she's going to water down the milk and she'll say that she already ate. That's at the bottom of it. If you follow the piano all of the way down then there's a six-year-old at a table who's asking if there's any more.
+I want to go slowly over the next part. Her children eat off of that card and it's the nineteenth and until somebody picks up it's off. So tonight she'll water down the milk and say that she's already eaten. If you follow the piano all of the way down then at the bottom of it there's a child of six at a table who's asking whether there's any more.
 
-## Everybody's got to wait sometimes:
+## They're understaffed:
 
-*They're understaffed. The people answering those phones are doing the best that they can. Patience is a virtue. You're not the only one with a problem.*
+*A person might answer that the people answering those phones are doing the best that they can. Patience is a virtue. She's not the only one with a problem.*
 
-The ones who are answering are doing a heroic thing and I'd never say one word against them. There's a woman with a headset and she's got four hundred in the line and they're all of them furious by the time that she gets to them. She's got a timer on *her.* When they finally do get to each other it's two people who've been getting squeezed by the same hand and they'll be yelling at each other about it. I'd want both of them to look up.
+The ones who answer are doing a heroic thing and I'd never say one word against them. There's a woman with a headset and four hundred people in the line and by the time that she gets to them they're all furious. There's a timer on *her.* When those two finally do get to each other they've both been squeezed by the same hand and they'll be yelling at each other about it.
 
-But "understaffed" is one of those words that hasn't got a person in it. Who understaffed it? Somebody did. There was a number and he crossed it out and put a smaller one. He could do it the other way tomorrow. They did it for the airport.
+*Understaffed* is one of those words that hasn't got a person in it though. There was a number and somebody crossed it out and put a smaller one and tomorrow he could do it the other way.
 
-And patience *is* a fine thing. I've seen it. I've seen somebody sit with an old man while he looked for a word for four minutes and she didn't help. That's what it is. It's something that you *give* to somebody because you love him and it's got to be from the one who has the power to hurry. If it's you who's got hold of the clock and you say "take all of the time that you want" then you're patient. If you're the one on the bucket then you're only stuck. I'd quit calling it a virtue when it's got a lock on it.
+Patience *is* a fine thing too. I'd call it patience when somebody sits with an old man while he looks for a word for four minutes and doesn't help. It's something that you *give* and it's got to be given by the one who has the power to hurry. Whoever's got hold of the clock and says that you can take all of the time that you want is being patient. Whoever's on the bucket is only stuck.
 
-## What it'd sound like:
+## Another recording:
 
-I thought about what I'd put on the recording if they let me have it.
+I've thought about what I'd put on there if they let me have it.
 
-*"There are four hundred and eleven people ahead of you and it's going to be about an hour and ten minutes. That's because the state hired nineteen people for this and it needed sixty. It isn't anything that you did. If you'd like to go and eat your lunch then push one and somebody'll call* you *back and it'll be a person and you won't lose your spot. She'll keep trying until she gets you. Your card's back on until then."*
+*"There are four hundred and eleven people ahead of you and it's going to be about an hour and ten minutes. That's because nineteen people were hired for this and it needed sixty. You didn't do anything wrong. If you'd like to go and eat your lunch then push one and a person will call* you *back and you won't lose your spot. Until then your card's back on."*
 
-That's not a hundred words and there's nothing in it that can't be done by Tuesday. There are pizza places that'll do half of it. The last line's the one that I'd fight for. *It's back on until then.* As long as it's them who are late then it ought to be them who's out something. I'd bet you that if every minute that she waited cost *them* a dollar then there'd be a person on there by the second ring.
+That's well under a hundred words and there are pizza places that'll do half of it. The last line's the one for which I'd fight. As long as it's *them* who are late then it ought to be them who are out something. If every minute that she waited cost somebody over there a dollar then I'd bet that a person would be on by the second ring.
 
-## Tonight:
+## The other bucket:
 
-If you know somebody who's going to have to make one of those calls then I'd go over there and I'd sit on the other bucket. You could hold the phone. You put it on the speaker and you play cards. She could go and lie down and you'd holler when there's a click. It's still an hour but it turns into something else when there are two of you in it. I think it might be the best date that anybody ever took me on if I went on those.
+If you know somebody who's going to have to make one of those calls then you could go over there and sit on the other bucket. Put it on the speaker and play cards. She might lie down and you'd holler when there's a click. It's still an hour and it turns into something else when there are two of you in it.
 
-If there's somebody waiting on *you* then I'd tell her the number. It doesn't matter much if it's a bad one. "It's going to be Thursday" is a kindness. "Soon" is a maybe and she's going to stand there with her hands out for all of it.
+When it's *you* for whom somebody's waiting tell her the number even if it's a bad one. "It's going to be Thursday" is a kindness. "Soon" is a maybe and she's going to stand there with her hands out for all of it.
 
-If you're the one with the chart then I'd ask you to call it. I mean your own number. Do it at noon on a bucket and don't tell them who you are. I'd have your supper sitting there on the other side of it where you can see it. You can eat when somebody picks up.
-
-There goes the piano.
-
-I'd thank you for your patience but you haven't given it to me yet.
+Whoever's got the chart might call his own line at noon on a bucket without saying who he is. I'd have his supper sitting there where he can see it and he could eat when somebody picks up. Along about the ninth time through he'll have noticed that the piano piece never gets to its end. It goes up and it nearly gets there and then somebody's voice cuts in to tell him how important he is. I've wondered whether anybody who chose that tune has ever heard how it finishes.
 
 ## Where the facts are from:
 
