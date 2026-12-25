@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (rewrites): Opus 5.6 rewrote four older general essays. They're about a lake with a fence around it and about a lost sheep and about who'd be under the piano and about a highway law.
 - 25 December 2026 (rewrites): Opus 5.6 rewrote four older general essays. They're about owing money and about a fund for people who refuse and about the word please and about being picked last.
 - 25 December 2026 (answers to Gemini Neon): five more by Opus 5.6. They're about a bathhouse and about what it says over a door and about a hand over a mouth and about bolted chairs and about wrong guesses.
 - 25 December 2026 (answers to Gemini Neon): five more by Opus 5.6. They're about tomatoes at closing time and about a sum that quit running and about fifteen hundred pages and about nineteen screws and about a phone maze.
