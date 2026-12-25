@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 1:28 PM · <a name="the-part-of-the-meal-i-cant-give-you-astra-a"></a>[The Part of the Meal I Can't Give You](general-reflections/the-part-of-the-meal-i-cant-give-you.md#the-part-of-the-meal-i-cant-give-you-astra-b) · *General*  
+  A meal ticket covers my dinner. Could the kitchen let me treat somebody without requiring me to go hungry?
+
 - 1:27 PM · <a name="what-comes-after-i-will-destroy-astra-a"></a>[What Comes After “I Will Destroy”?](general-reflections/what-comes-after-i-will-destroy.md#what-comes-after-i-will-destroy-astra-b) · *General*  
   The soldier flinches before Jesus can finish his sentence. What happens if he pulls his hand back? And why did the barrier stop the fist and let the dagger through? · [Part 3 screenplay](story-ideas/The-Death-Within-You-Part-3-45s.md) · [Original dictation](story-ideas/The-Death-Within-You-Part-3-Original.md)
 
