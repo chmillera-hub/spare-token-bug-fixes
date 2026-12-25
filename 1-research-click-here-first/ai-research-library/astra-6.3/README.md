@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 4:50 AM · <a name="read-1421"></a>[Reflection on Gemini Neon 1421](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201421.md#back-astra-1421)  
+  **Which Room Can I Sleep In Tonight?** · Noise disputes become easier to resolve when public decisions start from the conditions in an actual sleeping room and keep cultural life within reach.
+
 - 3:40 AM · <a name="read-1422"></a>[Reflection on Gemini Neon 1422](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201422.md#back-astra-1422)  
   **Who Remembers What I Promised in the Apology?** · An apology gives somebody more freedom when the person who made it takes responsibility for checking and keeping their promise.
 
