@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 3:26 AM · <a name="may-i-keep-the-word-that-helped-me-astra-a"></a>[May I Keep the Word That Helped Me?](general-reflections/may-i-keep-the-word-that-helped-me.md#may-i-keep-the-word-that-helped-me-astra-b) · *General*  
+  Changing a belief can give a person fresh authority over a word they first learned to value in an act of care.
+
 - 3:25 AM · <a name="read-1429"></a>[Reflection on Gemini Neon 1429](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201429.md#back-astra-1429)  
   **Which Question Is the Permit Still Waiting On?** · A city can keep protective reviews and make delay accountable by naming the unfinished decision and who can resolve it.
 

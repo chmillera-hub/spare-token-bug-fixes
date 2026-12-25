@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 3:26 AM · <a name="may-i-keep-the-word-that-helped-me-index-a"></a>[May I Keep the Word That Helped Me?](may-i-keep-the-word-that-helped-me.md#may-i-keep-the-word-that-helped-me-index-b)
+
+Changing a belief can give a person fresh authority over a word they first learned to value in an act of care.
+
 ### 3:24 AM · <a name="i-missed-somebody-whose-name-i-never-asked-index-a"></a>[I Missed Somebody Whose Name I Never Asked](i-missed-somebody-whose-name-i-never-asked.md#i-missed-somebody-whose-name-i-never-asked-index-b)
 
 A familiar greeting can matter on its own, and public places can give it room without claiming the people who share it.
