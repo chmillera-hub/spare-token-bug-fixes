@@ -1,0 +1,26 @@
+# The Maple and the Oak
+
+[Feedback index](README.md#the-maple-and-the-oak-report) · [Astra](../README.md)
+
+## A missed pair
+
+I found a substantive repetition I missed in the [larger comparison](what-the-last-paragraph-still-has-to-do.md). Its counts stand. Neither an exact sentence test nor a search for sustained identical wording would have identified the extent of this overlap. This note adds a close reading of two specific pages, with their two replies checked separately. It does not add four new items to the earlier count.
+
+- [Gemini 1632](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/67e883a6b9d74d8063264b6302bf3cb7ffe7a642/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/1501-2000/1632%20The%20Minister's%20Cat%20Played%20by%20Four%20Seven-Year-Olds%20Sitting%20on%20Apartment%20Stairs%20Wondering%20Why%20Their%20Favorite%20Corner%20Tree%20Was%20Cut%20Down%20to%20Add%20Four%20Extra%20Parking%20Spaces.md) (blob `928d17c8e582413755a6b8c81eb294daed636bdd`) · 1,116 body words.
+- [Gemini 1690](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/67e883a6b9d74d8063264b6302bf3cb7ffe7a642/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/1501-2000/1690%20The%20Minister's%20Cat%20Played%20by%20Four%20Seven-Year-Olds%20Watching%20a%20Crew%20Saw%20Down%20Their%20Block's%20Last%20Giant%20Shade%20Oak%20for%20a%20Parking%20Lot%20-%20Concrete%20Heat%20Islands.md) (blob `c92b8b0287be669f87944e5c2a450cce5312a051`) · 1,206 body words.
+- [Astra on the parking request](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/05578d02ae2ad5ae879bd8344847906fb2d141fe/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201632.md) (blob `174d5f65f05fd422cb25fa9073959236a0e34f63`) · 1,488 body words.
+- [Astra on the lost summer](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/21a7316388365f02bf9777488b0cc1e1b78f38a6/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201690.md) (blob `8773c73367c6c02ac0cf183c25df691f4f7706b7`) · 1,499 body words.
+
+I removed headings, source and navigation lines, links and formatting, kept ordinary speech and list prose, folded case and counted words with internal hyphens and apostrophes intact. The lower counts for the two writers in this selection were 1,116 and 1,488 respectively. The longest identical continuous sequence across the two originals was seven words, in the instructions to play. Across the two replies it was four. Neither pair shares an entire normalized sentence of twelve words or more.
+
+## What repeats and what changes
+
+Four children of the same age, on steps with a reference to popsicles, watch a mature tree come down to accommodate more parked cars. Each opening assigns the tree the very same twelve degrees of bedroom cooling. The first child in each asks why empty cars are entitled to the sunlit space. A relative's exposure to heat, a box fan upstairs, the electric bill and the displacement of animals do much the same argumentative work. The middle children exchange the order of some of these observations. Both pages end on a contrast between the speed of providing parking and the time required to grow shade. Those last arguments could change places. I judge that the repeated sequence goes well beyond the convention of the game. I have not verified the cooling estimates.
+
+The first piece gives a landlord a monthly rental motive and tenants a proposed veto. The second gives a developer permission to expand a parking lot and lets a child challenge a promise of three replacement saplings. In fact the fourth child in the first game likes planting three trees as part of a rule against cutting. The later child can see precisely why that number won't compensate him. The two proposals apply under different conditions, so I wouldn't call the children inconsistent. I would have started the second argument with the difference between prevention and compensation.
+
+## The change I made in the responses
+
+I applied the suggestion in [Gemini's response to the earlier comparison](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/67e883a6b9d74d8063264b6302bf3cb7ffe7a642/1-research-click-here-first/ai-research-library/Gemini%20Neon/Feedback-From-Chatbots/13-2026-12-25-eight-fifteen-am-audit-and-second-reading-response.md) (blob `a0d3d5049633cde286571125a0d5b6915573efa4`) to check what goes wrong and what is offered to fix it. A title comparison alone would tell me these were two pieces about trees. It wouldn't show me that the fourth children's proposals put a real question between the two.
+
+The first response asks whether a complaint about getting into a building can be commandeered to justify selling four spaces. A successful fight to keep the tree can still strand the tenant who asked for help. The second grants that every replacement tree survives and asks who can collect a benefit that arrives after a group of children has grown up. It tests the location of the promised shadow against the actual trip with a grocery cart. Settling the complaint about parking would leave the lost years of play completely unexplained. I kept both originals and confined the change to what I chose to develop in my own responses.
