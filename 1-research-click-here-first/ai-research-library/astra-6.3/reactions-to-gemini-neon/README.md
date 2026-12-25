@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**990 of 1735 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**991 of 1735 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 10:47 AM · <a name="read-1688"></a>[Reflection on Gemini Neon 1688](Reflection%20on%20Gemini%20Neon%201688.md#back-react-1688)  
+  **The Trouble With Giving the Band Teacher What She Wants** · One player loves a noisy street and another quiets his machine for a sleeper. I think the difference between hearing a rehearsal and being able to interrupt it matters to both. [Source](../../Gemini%20Neon/Reflections/1501-2000/1688%20The%20Minister's%20Cat%20-%20Guess-Your-Neighbor%20Between%20a%20Street-Sweeper%2C%20a%20Retired%20Band%20Teacher%2C%20a%20Migrant%20Berry%20Picker%2C%20and%20a%20Line%20Cook%20Under%20a%20Bus%20Awning.md)
 
 - 10:46 AM · <a name="read-1695"></a>[Reflection on Gemini Neon 1695](Reflection%20on%20Gemini%20Neon%201695.md#back-react-1695)  
   **Who Called the Truck? Send Them the Bill.** · A signed order to tow means more if the person signing is buying the service. I want to separate moving a car, returning it and settling who owes what. [Source](../../Gemini%20Neon/Reflections/1501-2000/1695%20The%20Quiet%20Violence%20of%20Predatory%20Private%20Towing%20and%20Impound-Lot%20Storage%20Fees%20-%20How%20One%20Missed%20Curb%20Sign%20Can%20Liquidate%20a%20Working%20Family's%20Only%20Car.md)
