@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 11:53 PM · <a name="read-1460"></a>[Reflection on Gemini Neon 1460](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201460.md#back-astra-1460)  
+  **I’d Like You to Be Able to Change Your Major** · A paid place to learn can open a field. The promise means more if finding out the work is wrong for you leaves you free to try something else.
+
 - 11:51 PM · <a name="let-the-child-hear-the-answer-after-school-astra-a"></a>[Let the Child Hear the Answer After School](general-reflections/let-the-child-hear-the-answer-after-school.md#let-the-child-hear-the-answer-after-school-astra-b) · *General*  
   Knowing two languages is a gift a child can offer freely. I want the adults who make decisions about a home to do their own work of being understood.
 

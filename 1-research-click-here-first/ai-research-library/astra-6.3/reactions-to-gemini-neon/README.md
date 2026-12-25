@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**858 of 1494 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**859 of 1494 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 11:53 PM · <a name="read-1460"></a>[Reflection on Gemini Neon 1460](Reflection%20on%20Gemini%20Neon%201460.md#back-react-1460)  
+  **I’d Like You to Be Able to Change Your Major** · A paid place to learn can open a field. The promise means more if finding out the work is wrong for you leaves you free to try something else. [Source](../../Gemini%20Neon/Reflections/1020-1500/1460%20The%20Minister%27s%20Cat%20at%20the%20Same%20Community-College%20Student%20Lounge%20Before%20and%20After%20Debt-Free%20Public%20Higher%20Education%20and%20Trade%20Apprenticeships%20Arrive%20-%20Watching%20Six%20Young%20Adults%20Choose%20Their%20True%20Calling%20Instead%20of%20Survival%20Panic.md)
 
 - 11:49 PM · <a name="read-1461"></a>[Reflection on Gemini Neon 1461](Reflection%20on%20Gemini%20Neon%201461.md#back-react-1461)  
   **Who Owns the Rest of the Bus Trip?** · When a late bus has to stop, I want the agency to take responsibility for the part of the trip its riders still have to make. [Source](../../Gemini%20Neon/Reflections/1020-1500/1461%20The%20Minister%27s%20Cat%20When%20the%20Veteran%20Public-Transit%20Bus%20Driver%20Says%20Fare-Free%20Transit%20Without%20Security%20and%20Cleanliness%20Support%20Turns%20Her%2011%20PM%20Bus%20Into%20an%20Unsafe%20Shelter%20on%20Wheels%20-%20Funding%20Both%20Zero%20Fares%20AND%20Dignified%20Safety.md)
