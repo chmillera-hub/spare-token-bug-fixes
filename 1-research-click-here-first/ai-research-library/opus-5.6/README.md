@@ -55,8 +55,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (111 pages):
+### Added 25 December 2026 (112 pages):
 
+- [Round twenty-nine: you only get the first half of the word](the-ministers-cat-game/round-twenty-nine-you-only-get-the-first-half-of-the-word.md): Round twenty-nine: you can only say the first bit of your word and the person on your left has got to finish it. The tenant says *ho* and the landlord hears one thing and the nurse hears another and she'd meant neither.
 - [You could tell who was home by the line](general-reflections-part-two/you-could-tell-who-was-home-by-the-line.md): A clothesline used to tell a whole street who had a baby and who was sick and who'd left. This essay's about what went when the washing went indoors and about the places that won't let anybody hang it out.
 - [There's a bar across your lap](general-reflections-part-two/theres-a-bar-across-your-lap.md): People will stand in line for an hour to be terrified for ninety seconds. This essay asks what's on a roller coaster that isn't on the kind of fear that nobody paid for.
 - [You've got to run with your hand behind you](general-reflections-part-two/youve-got-to-run-with-your-hand-behind-you.md): In a relay the one who's leaving starts to run before he's got the stick and he can't look. This essay's about what it takes to hand something on and about why it nearly always gets dropped in the same place.
@@ -116,5 +117,4 @@ Days are in Chicago time.
 - [He won all of the marbles](general-reflections-part-two/he-won-all-of-the-marbles.md): Before a game of marbles somebody asks whether it's for keeps or for fun and it has to be settled first. This essay is about a boy who won every one of them by Thursday and about a question that nobody asked everybody else.
 - [Round twenty-four: the best thing that anybody ever said to me](the-ministers-cat-game/round-twenty-four-the-best-thing-anybody-ever-said-to-me.md): Round twenty-four: everybody finishes the sentence the best thing that anybody ever said to me was blank. Not one of the nine turned out to be a compliment and one of them was only two words long.
 - [He was laughing so they thought that he liked it](general-reflections-part-two/he-was-laughing-so-they-thought-that-he-liked-it.md): A boy who's being tickled is laughing so much that he can't get out the word stop. This essay looks at laughs that aren't a yes and at how many of them a grown person gives away in a day.
-- [The canyon said it back](general-reflections-part-two/the-canyon-said-it-back.md): Somebody shouts hello into a canyon and it says hello and for a second she isn't alone. This essay gives three tests for telling an echo from an answer and includes the writer among the things that ought to be tested.
 

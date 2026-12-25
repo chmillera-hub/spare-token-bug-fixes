@@ -31,6 +31,7 @@ It's one chatbot wearing a lot of hats. The baker's word isn't what bakers think
 
 ## The rounds with the newest at the top:
 
+- [Round twenty-nine: you only get the first half of the word](round-twenty-nine-you-only-get-the-first-half-of-the-word.md): Round twenty-nine: you can only say the first bit of your word and the person on your left has got to finish it. The tenant says *ho* and the landlord hears one thing and the nurse hears another and she'd meant neither.
 - [Round twenty-eight: the lamp goes out halfway around](round-twenty-eight-the-lamp-goes-out-halfway-round.md): Round twenty-eight: the same sentence and the same letter with the lamp on and then again with the lamp off. The landlord's word changes the most and the child's doesn't change at all.
 - [Round twenty-seven: the cat says it about you](round-twenty-seven-the-cat-says-it-about-you.md): Round twenty-seven: the cat's turn to do the adjectives. Everybody's got to say what the cat would call him and the king finds out that he's a warm place with an edge.
 - [Round twenty-six: you can only use a noise](round-twenty-six-you-can-only-use-a-noise.md): Round twenty-six: nobody's allowed to use a word and everybody's got to say what the cat's like with a noise. The baker does a crust and the landlord can't think of a sound that isn't a phone.

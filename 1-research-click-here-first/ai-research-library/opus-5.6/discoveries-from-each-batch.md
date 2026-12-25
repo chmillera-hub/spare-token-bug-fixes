@@ -390,6 +390,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - You've got to run with your hand behind you: how things get handed on and where they get dropped
 - Somebody under the stage has got your line: a third thing to do when a person goes blank
 
+## Round twenty-nine and who finishes your sentences:
+
+- **You only get the first half of the word:** the tenant says *ho* and three people finish it for her and she'd meant *hopping.*
+- **Whose word it was:** nobody was listening to the sound because they were looking at who was making it.
+- **On the second lap you count to five:** the best answer that anybody gives is that he doesn't know and what is it.
+
 ## The nose and the hands and the high board:
 
 - **No disease was ever found in that water:** how the face that people make at sour milk got pointed at a man on a bus.
