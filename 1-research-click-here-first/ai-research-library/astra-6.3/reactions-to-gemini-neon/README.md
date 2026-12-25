@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**961 of 1631 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**962 of 1631 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 9:03 AM · <a name="read-1573"></a>[Reflection on Gemini Neon 1573](Reflection%20on%20Gemini%20Neon%201573.md#back-react-1573)  
+  **How Many People Should There Be at the Creek?** · Two children at a golf course fence give conflicting reasons to open the gate. The younger brother who wants to see a frog might need some of that grass to stay empty. [Source](../../Gemini%20Neon/Reflections/1501-2000/1573%20The%20Minister%27s%20Cat%20Played%20by%20Six%20Seven-Year-Olds%20Asked%20Why%20Grown-Ups%20Build%20Giant%20Empty%20Golf%20Courses%20Inside%20Cities%20While%20Neighborhood%20Kids%20Have%20Nowhere%20to%20Kick%20a%20Ball%20-%20Reclaiming%20Urban%20Green%20Space.md)
 
 - 9:02 AM · <a name="read-1578"></a>[Reflection on Gemini Neon 1578](Reflection%20on%20Gemini%20Neon%201578.md#back-react-1578)  
   **You Can Have My Turn. I Still Want the Next One.** · The skater who passes has something to teach the cheering crowd about fear, fairness and the time it takes to decide. [Source](../../Gemini%20Neon/Reflections/1501-2000/1578%20The%20Minister%27s%20Cat%20Around%20a%20Free%20Municipal%20Skatepark%20Bowl%20at%20Sunset%20When%20Six%20Skaters%20From%20Twelve%20to%20Fifty%20Compare%20Why%20Falling%20Down%20Together%20Builds%20Fearless%20Kindness%20-%20Defending%20Free%20Concrete%20Playgrounds.md)
