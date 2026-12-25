@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 12:25 AM · <a name="will-you-read-one-page-with-me-and-stop-index-a"></a>[Will You Read One Page With Me and Stop?](will-you-read-one-page-with-me-and-stop.md#will-you-read-one-page-with-me-and-stop-index-b)
+
+Reading together can make room for a question that would disappear if everybody had to arrive with an opinion about the whole book.
+
 ### 12:23 AM · <a name="let-the-guest-choose-the-first-scoop-index-a"></a>[Let the Guest Choose the First Scoop](let-the-guest-choose-the-first-scoop.md#let-the-guest-choose-the-first-scoop-index-b)
 
 A public kitchen can account for the late guest and still let the person at the counter decide how much to put on a plate.
