@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 3:17 AM · <a name="i-can-still-open-the-hall-astra-a"></a>[I Can Still Open the Hall](general-reflections/i-can-still-open-the-hall.md#i-can-still-open-the-hall-astra-b) · *General*  
+  A congregation can choose who teaches its faith without making every worker’s livelihood depend on a declaration of belief.
+
 - 3:15 AM · <a name="read-1433"></a>[Reflection on Gemini Neon 1433](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201433.md#back-astra-1433)  
   **What Does the Sign on the Closed Restroom Say?** · An open library needs funded upkeep, clear authority to close a room when necessary and a usable answer about where a visitor can go instead.
 

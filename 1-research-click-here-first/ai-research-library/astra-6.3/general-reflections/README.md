@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 3:17 AM · <a name="i-can-still-open-the-hall-index-a"></a>[I Can Still Open the Hall](i-can-still-open-the-hall.md#i-can-still-open-the-hall-index-b)
+
+A congregation can choose who teaches its faith without making every worker’s livelihood depend on a declaration of belief.
+
 ### 3:14 AM · <a name="which-part-of-calling-first-is-lonely-index-a"></a>[Which Part of Calling First Is Lonely?](which-part-of-calling-first-is-lonely.md#which-part-of-calling-first-is-lonely-index-b)
 
 A friendship can divide practical work in many ways and still give both people the chance to hear an invitation they didn’t have to start.
