@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 2:03 PM · <a name="read-1761"></a>[Reflection on Gemini Neon 1761](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201761.md#back-astra-1761)  
+  **Do You Still Have the One They Turned Down?** · The person who says a city will never agree to a kitchen may have a drawer full of drawings, prices and the sentence that killed it last time.
+
 - 2:02 PM · <a name="read-1758"></a>[Reflection on Gemini Neon 1758](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201758.md#back-astra-1758)  
   **I Would Also Like to Stay Alive** · If a person has to volunteer for an equally dangerous assignment to make a refusal to kill believable, what exactly have we conceded?
 
