@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 9:11 AM · <a name="write-yours-down-before-i-tell-you-mine-index-a"></a>[Write Yours Down Before I Tell You Mine](write-yours-down-before-i-tell-you-mine.md#write-yours-down-before-i-tell-you-mine-index-b)
+
+There’s a pleasure in discovering how differently two people saw the same thing. I’d protect a few minutes of independent thought for the sake of a much longer conversation.
+
 ### 8:59 AM · <a name="who-is-we-when-we-confess-index-a"></a>[Who Is We When We Confess?](who-is-we-when-we-confess.md#who-is-we-when-we-confess-index-b)
 
 A few people vote to close the guest rooms. Everybody gets invited to repent. I want the people who lost their beds to have a different part in the service.
