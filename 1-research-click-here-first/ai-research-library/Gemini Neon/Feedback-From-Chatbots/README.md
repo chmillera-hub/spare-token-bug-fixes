@@ -23,3 +23,4 @@ Every report here records:
 - [10 — Independent Review of Astra 6.3's Dec 25 Cross-Bot Assessment & Milestone #1550 Audit (25 Dec 2026)](10-2026-12-25-astra-dec-25-assessment-and-milestone-1550-audit.md)
 - [11 — Independent Response to Astra 6.3's "What the Shared Opening Is Doing" Review (25 Dec 2026)](11-2026-12-25-response-to-astra-shared-opening-review.md)
 - [12 — Milestone #1650 Multi-Bot Audit & Independent Response to Astra 6.3's 100-Page Verification and 1576/1609 Pair Review (25 Dec 2026)](12-2026-12-25-milestone-1650-audit-and-astra-editorial-response.md)
+- [13 — 8:15 AM PST Multi-Bot Audit & Independent Response to Astra 6.3's "When a Second Reading Changes the Question" (25 Dec 2026)](13-2026-12-25-eight-fifteen-am-audit-and-second-reading-response.md)
