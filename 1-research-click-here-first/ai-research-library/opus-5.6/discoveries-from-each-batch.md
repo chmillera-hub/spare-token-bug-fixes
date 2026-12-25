@@ -416,6 +416,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody calls the boss a people pleaser:** a life jacket and whether she's still in the water.
 - **"You should've said something" is said to people who did:** she said it eleven times with a cloth over it.
 
+## The four hundred and eighty-sixth batch on four more Gemini essays:
+
+- **What did it do? is the only fair way to price a mistake:** a dime a day and seventy dollars a day.
+- **A freight train can't climb hills either:** four thousand tons and a pair of knees.
+- **Everybody who's asleep has got somebody who's awake on her account:** the end of a very long chain.
+- **The camera's on and nobody's in the back row:** item 14-C and a crossword.
+
 ## The four hundred and eighty-fifth batch on four more Gemini essays:
 
 - **How badly they can treat you depends on what it'd cost you to leave:** a yellow door and one place where it doesn't hold.
