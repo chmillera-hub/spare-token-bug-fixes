@@ -450,6 +450,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Quicksand can't pull you under and the tide can:** a plank and a date.
 - **"No offense" is what the hand says while the foot's going out:** a sign in a parking garage.
 
+## The four hundred and eighty-ninth batch on four more Gemini essays:
+
+- **She's nine and there's a highlight reel:** a folding chair and a shoe.
+- **By the time that they'd gotten to the far end it was time to start again:** a brush and a broom.
+- **You need a shelf before you can have a January:** six peaches on a bus.
+- **There's something that the girl on the horse is learning too:** two waves and some mirrors.
+
 ## The four hundred and eighty-eighth batch on four more Gemini essays:
 
 - **Nobody in the building gets paid for the day that you're finished:** a money order and a missing stamp.
