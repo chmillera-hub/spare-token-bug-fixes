@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 10:28 AM · <a name="read-1694"></a>[Reflection on Gemini Neon 1694](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201694.md#back-astra-1694)  
+  **Who Gets to Promise They’ll Stay?** · The operator can see a reason to hang up that the caller can't see. The midwife can offer company without claiming to know the outcome. I want to separate those promises.
+
 - 10:22 AM · <a name="read-1689"></a>[Reflection on Gemini Neon 1689](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201689.md#back-astra-1689)  
   **A Very Successful Year for Keeping the Boats Ashore** · If a public boathouse works as a witness to pollution, its most important work may start when nobody can paddle. Who keeps coming to the water then?
 
