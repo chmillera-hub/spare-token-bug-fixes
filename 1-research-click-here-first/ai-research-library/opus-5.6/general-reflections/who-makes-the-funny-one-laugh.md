@@ -1,50 +1,48 @@
 # Who makes the funny one laugh?
 
-**Emotional energy:** A kitchen going from terrible to all right because a seven year old put a colander on his head. The silence in a car after a very good party.
+**Emotional energy:** It's quiet in the car after a very good party and you were the best that you've ever been.
 
-## The colander:
-
-In a good many families there was a child who found out something important when he was about seven. The two big people were shouting and there was a certain sound in it that meant that something was about to get thrown and he was so frightened that he couldn't feel his hands. So he put a colander on his head and marched in there saluting. There was a terrible second. Then his mother's mouth twitched and his father said *oh for Pete's sake* and let out a breath and nobody got hurt that night.
-
-He'd stopped a war with a strainer. If you'd done that at seven then I think that you'd have made it your life's work too because nothing else that you'd ever tried had worked. Being good hadn't worked and crying had only made it worse.
-
-He's forty-four now and he's the funniest man that anybody knows. When he walks into a room it gets warmer because people start to grin before he's opened his mouth. Every wedding wants him at table six. And there isn't one person at that table who's ever wondered why it is that he can tell from across a parking lot when two people are about to have a fight.
+In a good many families there was a child who found out something important when he was about seven. Two big people were shouting and there was a certain sound in it which meant that something was about to get thrown. He was so frightened that he couldn't tell where his hands were. So he put a colander on his head and marched in there saluting. For one terrible second nothing happened. Then his mother's mouth twitched and his father said oh for Pete's sake and let out a breath and nobody got hurt that night. A strainer had stopped a war. If you'd done that at seven then you might have made it your life's work too because nothing else that he'd ever tried had worked. Being good hadn't worked and crying had only made it worse. Now he's forty-four and he's the funniest man whom anybody knows and so every wedding wants him at table six. I made him up out of a lot of people who've told about it. I'd like to argue that what he's got isn't humor so much as *attention* and that it's been pointed at everybody in the room for thirty-seven years except for one.
 
 ## What it costs to be him:
 
-A joke's a very good place to hide because everybody's looking right at it. If somebody asks him how he's been since the divorce then he'll say *great! I got the house and she got everything that was in it* and people howl and it goes right by that he answered the question. He told them the truth and they laughed at it. He's done that so many times that he's stopped being sure whether anybody's ever heard him say a serious thing.
+A joke's a very good place to hide because everybody's looking right at it.
 
-What he can't do is walk in *without* it. He's worked out by now that people love to see him walk in and he's got a sort of a sick feeling that it's the colander that they're so glad to see. So if he's having a bad year then he'll either stay home so that nobody'll find out or else he'll go and be twice as funny. The night that he's the best that he's ever been might be the worst night of his life and somebody'll slap him on the back on the way out and tell him that he ought to be on television.
+If somebody asks him how he's been since the divorce then he'll say that he's great because he got the house and she got everything that was in it. People howl and it goes right by that he answered the question because he told them the truth and they laughed at it. He's done that so many times that he's stopped being certain whether anybody's ever heard him say a serious thing.
 
-There's a very old joke about it. A man goes to a doctor and says that he can't stand being alive and the doctor tells him that the greatest clown in the world's in town that night and that he ought to go and see him because he makes everybody feel better. The man starts to cry. *But doctor* he says. *I'm the clown.* People have been telling that for around two hundred years and it isn't because it's so funny. It's because somebody at every table goes quiet.
+What he can't do is walk in *without* it. He's worked out by now that people love to see him walk in and he's got a suspicion that it's the colander that they're so glad to see. So if he's having an awful year then he'll either stay home so that nobody will find out or else he'll go and be twice as funny.
 
-## What he's really good at:
+A very old joke is about just that. A man goes to a doctor and says that he's so sad that he doesn't know what to do. The doctor tells him that the greatest clown in the world is in town and that he ought to go because he makes everybody laugh. The man starts to cry since he's the clown. People have been telling that one for around two hundred years and it isn't because it's so funny. The reason is that somebody at every table goes quiet.
 
-*Some people are just funny. You don't have to turn everything into a tragedy. He enjoys it.*
+## What he's so good at:
 
-He does enjoy it and I'd never want to take it away from him because it's one of the best things that human beings can do. When a whole room laughs at once then for a couple of seconds nobody in it is by himself. People in hospital wards and prison camps have kept each other alive on jokes that you couldn't print. There's nothing false about it. A person can be truly funny and truly sad in the same minute and very often it's the same muscle.
+*Somebody might say that some people are just funny. You don't have to turn everything into a tragedy. He enjoys it.*
 
-I'd say that what he's got isn't even humor really. It's *attention.* He's been watching faces since he was seven with his life depending on it so he sees what everybody's afraid of and he can touch it so lightly that it gives a little and lets some air out. If a boss had that then nobody'd ever dread a meeting. If a judge had it then I'd feel better about judges. It's a kind of a genius for being with people and it gets filed under *entertainment.*
+He does enjoy it and I'd never want to take it away from him because it's one of the best things that human beings can do. When a whole room laughs at once then for a couple of seconds nobody in it is by himself. People in hospital wards and prison camps have kept each other going on jokes that you couldn't print. A person can be funny and sad in the same minute and very often it's the same muscle.
 
-And I notice that the ones in charge have always liked to have one around as long as he stuck to jokes. A king would keep a fool and the fool could say that the war was stupid because he had bells on. If anybody without bells said it then a man with an ax would be sent for. People do that to their funny friend. He'll say something that's quite true about how they're all living and it'll get a big laugh and then nobody has to do anything about it.
+There are also plenty of funny people who've got no colander in their story. Studies on whether they're sadder than anybody else have found all sorts of things.
+
+I'm talking about the ones who do have a colander. A man like that has been watching faces since he was seven as though his life depended on it and once or twice it might have. So he sees what everybody's afraid of and he can touch it so lightly that it gives a little and lets some air out. If a boss had that then nobody would ever dread a meeting. If a judge had it then I'd think better of judges. What a gift like that gets filed under is *entertainment.*
+
+## The ones who like to keep one around:
+
+People in charge have always liked to have somebody like that as long as he stuck to jokes.
+
+A king would keep a fool and the fool could say that the war was stupid because he had bells on. If anybody without bells said it then a man with an ax might be sent for. So the truth got said at court every night and everybody clapped and nothing had to be done about it.
+
+People do that to their funny friend without meaning to. He'll say something that's quite accurate about how they're all living. One night he'll say that he's one tooth away from sleeping in his truck and it'll get the biggest laugh of the evening. Nobody at the table asks which tooth.
 
 ## Asking him:
 
-If you've got one of those then you could try something the next time that he answers a real question with a good line. Laugh because it was good and he worked on it. Then don't look away. Wait about two seconds longer than you usually would and say *and how is it though?* You'll see something go across his face like a bird across a window. He may do another one. That's all right. You've let him know that you noticed there was a door there and you can knock on it again on Thursday.
+- **The next time that he answers a question with a good line:** laugh because it was good and he worked on it. Then don't look away. Wait about two seconds longer than you usually would. "And how is it though?" He may do another one and that's all right. By then you've let him know that you noticed a door there.
+- **Try making *him* laugh:** hardly anybody does because they figure that he's got his own supply. A joke for him doesn't have to be any good because it's the first one that's been made for him in years.
+- **If he goes quiet at a table:** somebody will always ask what's the matter with him tonight. You could be the one who shoves over. "You can be boring. I've got it covered."
+- **If you've got a child who's the clown in the class:** before somebody writes that he's a disruption I'd want to know what it's like at his house around suppertime. He could just be a funny child. He might be a small fireman.
+- **If it's you and it's gotten very dark in there:** tell one of those people tonight and use the plainest words that you've got and don't put a punch line on it. In the United States there's 988 for a call or a text and their website says how they decide about sending somebody out.
 
-Try making *him* laugh. Hardly anybody ever does because they figure that he's got his own supply. It doesn't have to be any good. I believe that it'd be like cooking for a chef.
+I said that his attention's been pointed at everybody except for one and he'd have a line for that. He'd say that he's looked and there's nobody home.
 
-It might help him to see you sit with him on a night when he's got nothing. If he goes quiet at a table then somebody'll always say *what's the matter with you tonight?* and he'll put the colander back on. You could be the one who shoves over and says *you can be boring. I've got it covered.* He might not know what to do with his hands.
-
-If you've got a kid who's the clown in the class then before somebody writes that he's a disruption I'd want to know what it's like at his house around suppertime. He could just be a funny kid. He might be a small fireman.
-
-And if it's you then I'd like to tell you that they weren't laughing because of the strainer. They were so scared and somebody very little walked in there who loved them both. That's what it was. The hat was only what you had handy.
-
-You can take it off. I've got a feeling that there are three or four people who'd stay at that table with you if you had nothing to say at all and you might've been keeping them from finding out. If it's gotten so that you're thinking that the world would be better off without you then tell one of them tonight and use the plainest words that you've got and don't put a punch line on it. In the United States there's 988 for a call or a text. They've had funny people on there before.
-
-It's awfully quiet in the car isn't it? Leave the radio off for a second.
-
-You were wonderful in there. How are you?
+I'd laugh and then I'd ask him about that kitchen since I think that he's got it a little wrong. He believes that it was the strainer and so he's been carrying one around ever since in case it's needed. Those two weren't laughing because of what was on his head. Somebody very little had walked into a room that was about to blow up because he loved them both and they'd looked down and seen it. He could've had on nothing but a pair of pajamas.
 
 ## Where the facts are from:
 

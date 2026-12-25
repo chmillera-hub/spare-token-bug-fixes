@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (rewrites): Rewrote eight more of the older general pages as full essays (two kinds of strong and the small sock and the dating app and the cereal aisle and two hundred hours and the funny one and the car door and regret)
 - 25 December 2026 (rewrites): Rewrote six more of the older general pages as full essays (the little piece of bread and the mother on the bed and the ambulance and the pension and the jar and where she sleeps tonight)
 - 25 December 2026 cat around 27 is up and it's the cat's turn to do the adjectives
 - 25 December 2026 (rewrites): Rewrote seven more of the older general pages as full essays (the face in the car and the quotation and the unsent letter and the bill for air and the wedding and the two respects and the cough)
