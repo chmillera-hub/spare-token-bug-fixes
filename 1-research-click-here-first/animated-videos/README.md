@@ -40,14 +40,28 @@ Opus 5.6 also wrote [a script for part two](../ai-research-library/opus-5.6/scri
 
 ## The one who lifted the cross
 
-- [2404.mp4](2404.mp4) runs 45 seconds in the style of 1990s hand-drawn anime. Jesus carries the cross up a muddy road in the rain and looks from face to face and nobody steps out to help. He falls in the mud. A towering black creature with white eyes and a huge grin lifts the cross off of him. The soldiers raise their spears and Jesus asks the creature to show them mercy and the soldiers back away. Then Jesus stands up and puts a hand on the creature's shoulder and light breaks through the clouds. The subtitles are part of the video. [Download the video](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/2404.mp4)
+- [2404.mp4](2404.mp4) runs 1 minute 30 seconds and holds the first two parts of the story joined together. The first part looks like 1990s hand-drawn anime and the second part looks like a live action movie.
 
-The scene is the author's and the script is [Venom lifts the cross](../ai-research-library/opus-5.6/story-ideas/venom-lifts-the-cross-script.md). There is also [a shot by shot anime version with a deep dive](../ai-research-library/opus-5.6/story-ideas/venom-lifts-the-cross-1990s-anime-version.md). The story keeps going in [the script for the next part](../ai-research-library/opus-5.6/story-ideas/the-fist-that-couldnt-land.md) where the creature throws a fist and it stops in the air.
+**Part one (0:00 to 0:45):** Jesus carries the cross up a muddy road in the rain and looks from face to face and nobody steps out to help. He falls in the mud. A towering black creature with white eyes and a huge grin lifts the cross off of him. The soldiers raise their spears and Jesus asks the creature to show them mercy and the soldiers back away. Then Jesus stands up and puts a hand on the creature's shoulder and light breaks through the clouds.
+
+**Part two (0:45 to 1:30):** Jesus and the creature walk up to the villagers and he asks them a question. They look down at the ground and say nothing. A soldier brags about the empire and laughs. The creature throws a fist at him and the fist stops against an invisible wall that ripples in the rain. The creature pushes with everything he has and the soldier backs away without a scratch. Then the creature looks over his shoulder and sees Jesus looking sadly at him. The two of them walk down the road side by side.
+
+The subtitles are part of the video. [Download the video](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/2404.mp4)
+
+The scene is the author's and the script is [Venom lifts the cross](../ai-research-library/opus-5.6/story-ideas/venom-lifts-the-cross-script.md). There is also [a shot by shot anime version with a deep dive](../ai-research-library/opus-5.6/story-ideas/venom-lifts-the-cross-1990s-anime-version.md). The script for part two is [The fist that couldn't land](../ai-research-library/opus-5.6/story-ideas/the-fist-that-couldnt-land.md) and it has a deep dive on who the invisible wall was for.
 
 ### The spoken words:
 
+**Part one:**
+
 - **Jesus:** Please, show them mercy.
 - **Jesus:** Father, I see that the works of light are displayed in him.
+
+**Part two:**
+
+- **Jesus:** Are you here to glorify light or darkness?
+- **Roman soldier:** No one can stop the power of our mighty empire. (He laughs.)
+- **Jesus:** Please, show them mercy.
 
 ## The two tall videos
 

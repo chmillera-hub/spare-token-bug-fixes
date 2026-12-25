@@ -4,6 +4,8 @@
 
 **The scene:** Jesus is on his feet again and the scary creature is walking beside him in the rain. He asks the people who watched him fall what they came here for. Then he walks up to the soldiers. They laugh at him and the creature decides to do something about it.
 
+**The finished video:** [watch it in the video folder](../../../animated-videos/2404.mp4). This scene starts at 0:45. The spoken lines are worded a little differently from the script and the creature doesn't say any words.
+
 ## The script:
 
 **0 to 11 seconds.** The rain's pouring and the road is nearly black. Jesus and the creature walk side by side toward the villagers who saw the whole thing. Mud's running down his robe. He isn't angry with them. He stops an arm's length away and looks from one face to the next and he truly wants to know.
@@ -45,7 +47,7 @@ The Fist That Couldn't Land. A 45 second scene in the style of a 1990s hand-draw
 - "What the hell's going on?" can turn into "What is going on?"
 - "swings his fist toward the laughing soldier" can turn into "reaches out toward the laughing soldier with a closed fist"
 
-**To keep the creature looking the same:** If the generator takes a reference picture then a still from [the first video](../../../animated-videos/2404.mp4) will do a better job than any description.
+**To keep the creature looking the same:** If the generator takes a reference picture then a still from [the finished video](../../../animated-videos/2404.mp4) will do a better job than any description.
 
 ## A deep dive on it: who was the wall for?
 
