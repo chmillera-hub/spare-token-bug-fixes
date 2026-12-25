@@ -1,74 +1,58 @@
 # Close the door and sit close
 
-**Emotional energy:** The click of a latch and your shoulders go down. It's only the two of you in here. You can say it now.
+**Emotional energy:** There's the click of a latch and your shoulders go down. It's only the two of you in here and you can say it now.
 
-These two are spelled exactly the same. *Close* the door. Sit *close.* If you look at them on a page then there isn't one letter of difference and they mean about as far from the same thing as two words can get. One of them shuts somebody out. The other one's what you say when you want somebody nearer.
-
-Most of the words that get mixed up are strangers. They bumped into each other by accident. *Tier* and *tear* never met until they'd worn down to the same sound. So I went to look this one up and I expected the same.
-
-They're the same word! They grew up in the same house.
+*Close* the door. Sit *close.* On a page there isn't one letter of difference between those two and they mean about as far from the same thing as two words can get. One of them shuts somebody out and the other's what you say when you'd like for him to be nearer. Most of the words that get mixed up are strangers that bumped into each other by accident and so I went to look this pair up and expected the same. They turned out to be the same word. Both are from an old Latin one for shutting and if you go back past that there's a word for a hook or a peg because that's what people had for a lock. I've been turning it over ever since and I've begun to think that the word knew something. You can't have the second kind of close without the first and a great many people have lost theirs without anybody's having written it down.
 
 ## How shutting turned into near:
 
-It's all from an old Latin word for shutting. If you go back past that then there's a word for a *hook* or a *peg* and that's because it's what people had for a lock. They stuck a peg in it.
+It started out meaning *shut.* A thing that was shut in was then called close as well and so it began to mean private or secret. If you were close about something then you didn't tell. From there it slid over to *near* and those who study words believe that it's from closing up a gap. You'd shut the space between two things and then they were close.
 
-So first there's *close* and it means shut. Then a thing that was shut in was *close* too and it meant private or secret. If you were *close* about something then you didn't tell. And then it slid over and began to mean *near.* What the word people think is that it's from closing up a gap. You shut the space between two things and then they were close.
+So you can close a door *on* somebody and you can close the distance *to* somebody and it's the same motion. Something had been open and now it isn't. All of the difference lies in which side of it you're standing on.
 
-I keep turning that over. You can close a door *on* somebody or you can close the distance *to* somebody and it's the same motion. Something was open and now it's not. All of the difference is in which side of it you're standing on.
+## What people do before they say it:
 
-## You can't have the one without the other:
+I thought about when people get close and I noticed how it begins. Somebody asks whether she can talk to you for a minute and then she gets up and *closes the door.*
 
-And here's what I noticed when I thought about when people really get close.
+They do that nearly every time. No one mentions the test results with the door open. Nobody says that she doesn't think that he loves her in a room where people are walking through for coffee. When two people lie there at night and say what they've never told anyone they're doing it behind something that shuts. If you take that away then what you get is *I'm good! How are you?*
 
-Somebody says *can I talk to you for a minute?* And what do they do? They get up and *close the door.*
+So *shut in together* and *private* and *near* are all one thing and it's got a latch on it.
 
-They do it every time. Nobody says the thing about the test results with the door open. Nobody says *I don't think that he loves me* in a room where people are walking through for coffee. Two people who are lying there at night saying what they've never told anyone are doing that behind a door that shuts. The close door is what lets them be close. If you take out the first one then you don't get the second one. You get *I'm good! How are you?*
+## People who haven't got one:
 
-So it was right the whole time. The old word knew. *Shut in together* and *private* and *near* are all one thing and it's got a latch on it.
+In a shelter there might be forty cots in one room and the lights go off when somebody else says. If you're on your sister's couch then you live in her front room and everybody's got to walk by you to get to the kitchen. A car's got four doors and all of them are made of glass. In a cell there's a door all right.
 
-## People who haven't got a door:
+When somebody loses her place people will count up what she's lost and they'll mention the bed and the stove and the address. I hardly ever hear anyone count *that.* She hasn't got anywhere to cry. Her sister has something to tell her and there's nowhere to go and hear it. She and her husband haven't had one conversation in four months that wasn't in front of people. They're right next to each other all of the time and they can't get *close.*
 
-Then I thought about who hasn't got one.
+It's often said that people need a roof first and that the rest can be worked on later. I don't think that they're separate since the door's a piece of both. When sheriff's deputies with guns put a family out they aren't only putting them out in the cold. They're putting them out where they can't talk.
 
-If you're sleeping in a shelter then there might be forty cots in the room. The lights go off when somebody else says. There's a man with a clipboard who walks through. If you're on your sister's couch then you live in her front room and everybody's got to go by you to get to the kitchen. If you're in a car then you've got four doors and they're all made of glass. If you're in a cell then there's a door all right.
+There's a third use of the word as well. When you've signed a stack of papers and somebody hands you the key it's called *closing* and you've got to have a great deal of money to do it.
 
-Folks count what a person loses when she loses her place. They count the bed and the stove and the address. I hardly ever hear anybody count *that.* She hasn't got anywhere to cry. She's got a sister who's got something to tell her and there's nowhere to go and hear it. She and her husband haven't had one conversation in four months that wasn't in front of people. They're right next to each other all of the time and they've never been so far apart. They're close and they can't get *close.*
+## Which side the handle's on:
 
-So it isn't that there's shelter over here and there's deep connection over there and somebody can work on the second one while they're waiting for the first. The door's a piece of both of them. When a deputy with a gun puts a family out then he's not only putting them out in the cold. He's putting them out where they can't talk.
+That word's got a mean side too. A door that shuts can be the safest thing in the world or the worst and it depends on who can open it. If I close it and you can get up and leave whenever you like then it's a room. If you *can't* then it makes no difference how soft the chair is or how close I tell you that you and I are.
 
-And you know what they call it when you *buy* a house? You sign a stack of papers and somebody hands you the key. They call it *closing.* You've got to have a whole lot of money to close.
+Some people use the near one to get you to put up with the shut one. They'll say that the two of you are so close and why would you need to see anybody else? One at a time all of the other doors get closed and it's called love. When somebody has to hold the handle from the outside then that isn't close and it's only *closed.*
 
-## Who's got the handle:
+So I'd put the latch on the inside where both people can reach it. That goes for a bedroom and for a marriage and for a country. If yours is on the wrong side then the number for the domestic violence hotline in the United States is 1-800-799-7233. Somebody may be able to see what you've called from your own phone and so a friend's could be safer. You could ask them right at the start what they do with what you tell them.
 
-There's a mean side to that word and I'd better go and look at it.
+## Whole families used to sleep in one room:
 
-A door that shuts can be the safest thing in the world and it can be the worst. It depends on who can open it. If I close the door and you can get up and leave any time that you want to then it's a room. If I close the door and you *can't* then it doesn't matter how soft the chair is or how close I say that we are.
+*A reader might say that people got along without doors for thousands of years and were closer than anybody is now. It's all of these doors that made them lonely.*
 
-There are people who use the near one to get you to put up with the shut one. *We're so close. Why would you need to go out? Why do you want to see them?* And one at a time all of the other doors get closed and it's called love. If somebody has to hold the handle from the outside then I'd say that isn't close. That's only closed. It's got one more letter in it.
+There's a lot in that and I had to think about it. In some houses now there's a door for each person and a screen behind every door and nobody's seen anyone since Thursday. You can have so much of the first *close* that you never get any of the second.
 
-So I'd put the latch on the *inside* and I'd put it where both people can reach it. That goes for a marriage and it goes for a bedroom and it goes for a country.
+They did have a door in those days though and it was only a different kind. They'd got the woods and the walk to the well and the barn and the dark. Two people could always go *somewhere* and nobody had put a sign up. Now somebody owns the woods. The park closes at ten and there's a bar down the middle of the bench. If you haven't got money for a room or a table then there's hardly a spot left where two people can shut out the world for an hour without a guard's walking over.
 
-If that's where you are and the handle's on the wrong side then there are people whose whole job is thinking about how to get a person out quietly. There's a national hotline for domestic violence in the United States and the number's 1-800-799-7233. Somebody else might be able to see what you've called or looked up on your own phone so a friend's phone or one at a library could be safer. You could ask them right at the start what they do with what you tell them and then you'd know before you told them anything.
+So I'm not saying that everybody needs a mansion. What a person needs is one door that she can close and one person whom she'd like to have on the same side of it.
 
-## *People got close without doors for thousands of years:*
+## If you've got one:
 
-*Whole families slept in one room* somebody could say. *They were closer than anybody is now. It's all of these doors that made people lonely.*
+Then it's something that you could *give.* You could lend somebody whom you feel safe with your porch or your parked car with the heater on. You needn't be in there yourself and might be the one who takes everybody else to the store so that she can call her sister and bawl.
 
-That's a good one and I had to think about it. I believe there's a lot in it. There are houses now with a door for every person and a screen behind every door and nobody's seen anybody since Thursday. You can have so much of the first *close* that you never get any of the second.
+For whoever hasn't got one I can't make a door out of a page. The nearest thing may be the far end of a parking lot or the back of a church on a weekday. Many libraries have a study room that's free and you don't have to say what it's for.
 
-But they had a door then too. It was only a different kind. They had the woods. They had the walk to the well. They had the field and the barn and the dark. There was *somewhere* that two people could go and nobody'd put a sign up. Now somebody owns the woods. There's a sign at the park that says it closes at ten. The bench has got a bar down the middle. If you haven't got money for a room or a table then there's hardly a place left where two people can sit down together and shut out the world for an hour without a guard walking over.
-
-So I'm not saying that everybody needs a mansion. A person needs one door that she can close and one person who she'd like to have on the same side of it.
-
-## Tonight:
-
-If you've got a door then you've got something that you could *give.* You could say to somebody *would you like to sit in here for a while? You can shut it if you want to.* You could lend them your porch or your parked car with the heater on. I'm only talking about somebody who you'd feel safe with and only if you've got the room. You don't even have to be in there. You might be the one who takes everybody else to the store so that somebody can call her sister and bawl.
-
-If you're the one with no door then I can't make one out of a page. That's what's owed to you and there are people with the keys to a lot of empty rooms who could hand you one tomorrow. But if there's something that you've got to say to somebody then I'd try for the nearest thing. It could be the far end of a parking lot or the back of a church on a weekday or a study room at a library because some of them have got rooms with a door and it's free. You'd ask at the desk. You don't have to say what it's for.
-
-And then when somebody gets up in the middle of what you're saying and you think *oh no they're leaving* then wait a second and watch where they go.
-
-They might only be going to close the door.
+There's also something that I'd like for you to know if you're in the middle of telling somebody and he suddenly gets up. You'll think that you've said too much and that he's leaving. Wait a second and watch which way he goes. He's got his hand out in front of him and he's looking at the latch.
 
 ## Where the facts are from:
 

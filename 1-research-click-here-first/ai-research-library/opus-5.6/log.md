@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (hope as a loan and a prayer that didn't work and the car keys and two ways of being close)
 - 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (the word tired and awe and who gets to be in a hurry and what never happened)
 - 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (a baby who didn't live and grief for the living and two boys on a roof and an apology that can't be delivered)
 - 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (the old elephants and going second and what got said at a funeral and a man who can't read)

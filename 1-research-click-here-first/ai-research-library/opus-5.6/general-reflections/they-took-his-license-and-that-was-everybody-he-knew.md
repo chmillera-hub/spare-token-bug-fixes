@@ -1,56 +1,50 @@
 # They took his license and that was everybody he knew
 
-**Emotional energy:** A set of keys gone from a hook by the door. A man standing in a driveway in his good jacket with nowhere that he can get to.
+**Emotional energy:** A set of keys is gone from a hook by the door. A man's standing in the driveway in his good jacket with nowhere that he can get to.
 
-## The hook:
+He'd been hitting the curb. A scrape had turned up on the fender that he said wasn't his and one afternoon he went straight through a stop sign with his granddaughter in the back. So his daughter took the keys. Of course she was right to and she cried the whole way home because he'd called her a name that he'd never in his life said in front of her. Everybody supposed that it was about the car and that he was being proud and that he'd get used to it. Within about four months he'd lost twenty pounds and stopped shaving and the doctor used the word *decline.* I'd like to look at what had been hanging on that hook because I don't believe that it was a car.
 
-He'd been hitting the curb. There was a scrape on the fender that he said wasn't his and one afternoon he went straight through a stop sign with his granddaughter in the back. So his daughter took the keys. She was right to and she cried the whole way home. He called her a name that he'd never in his life said in front of her.
+## His week:
 
-Everybody thought that it was about the car and that he was being proud. They said that he'd get used to it. Then in about four months he'd lost twenty pounds and quit shaving and the doctor used the word *decline.*
+On Mondays he'd gone to the hardware store without needing anything because there was a man there with whom he'd talk about a pump. Tuesdays and Thursdays were the diner at six in the morning where five of them had had the same table since 1988. On Wednesday he drove a woman from church to her dialysis. Fridays he'd go out to the cemetery and on Sundays he picked up two others on the way since they couldn't see at night.
 
-I'd like to look at what was on that hook since I don't believe that it was a car.
+None of that looked like much. If you'd asked whether he had a lot of friends then he'd have said that he didn't really. It had never struck him that all of it was strung on one string and that the string was a twelve-year-old Buick.
 
-## Where he went:
+When the keys were taken down the whole thing went with them. Now the man at the hardware store was gone and so was the table. The woman from church had to find somebody else. For a while they'd call him up and he'd say that he was all right and after that it was every other week and then a card at Christmas. So a man who'd known about forty people in February knew his daughter's voice on the phone by June.
 
-On Mondays he'd gone to the hardware store and he hadn't needed anything. There's a man there named something like Walt and they'd talk about a pump. On Tuesdays and Thursdays it was the diner at six in the morning and there were five of them and they'd had the same table since 1988. On Wednesday he drove a woman from church to her dialysis. He'd go out to the cemetery on Fridays. Sundays he'd pick up two others on the way because they couldn't see at night.
-
-It never looked like much. If you'd asked him whether he had a lot of friends then he'd have said *not really.* It'd never crossed his mind that all of it was strung on one string and that the string was a twelve-year-old Buick. When she took the keys down off of the hook the whole thing went with it. He lost Walt. He lost the table. The woman from church had to find somebody else. They called him up for a while and he'd say *oh I'm all right.* It got to be every other week and then it was a card at Christmas.
-
-So a man who'd known about forty people in February knew his daughter's voice on the phone by June. If you did that to a person of thirty then he'd be in the hospital too. People who've followed older folks after they quit driving have found that they're about twice as likely to go downhill in their health and that in just over a year a good half of their circle's gone.
+People who've followed older folks after they stopped driving have found that they're about twice as likely to become depressed and that in a little over a year about half of their circle's gone. Some of them had to stop because they were already sick and so it isn't all on account of the car. If you did that to somebody of thirty though I'd expect that you'd see him in the hospital too.
 
 ## Somebody drew it like that:
 
-It'd be sad enough if it were only what getting old is. It isn't though because there are plenty of places in the world where a man who can't see well puts on his hat and walks down the stairs and there's the diner.
+If this were only what getting old is then it'd be sad enough. In plenty of places a man who can't see well puts on his hat and walks down the stairs and there's the diner.
 
-He lives nine miles from anything. Somebody decided that. In the 1940s and 50s men with maps laid it out with the houses over here and the stores over there and a road in between that you can't walk along. There'd been a trolley and it got bought up and torn out. In a lot of towns it's against the law to put a little store or a coffee shop on a street where people live. So every single thing that a human being needs got put on the far side of a machine that weighs two tons and costs eleven thousand dollars a year and you've got to be between sixteen and about seventy-seven with good eyes to work it.
+This one lives nine miles from anything and somebody decided that. In the middle of the last century planners laid it out with the houses over here and the stores over there and a road in between that you can't walk along. The trolley was bought up and torn out. In a lot of towns it's against the law to put a small shop on a street where people live. So everything that a human being needs was put on the far side of a machine which weighs two tons and costs thousands of dollars a year. To work it you've got to be between about sixteen and some age in your seventies and have good eyes.
 
-That leaves out all of the children and the blind and anybody who takes a pill for seizures and whoever can't afford one. If you add those up then it's about a third of the people in the country. Nobody ever told them that they'd been left out. They just thought that they weren't getting around much.
+That leaves out the children and the blind and whoever takes a pill for seizures and anybody who can't afford one. By some counts it's about a third of the country. Nobody ever told them that they'd been left out and they only thought that they weren't getting around much.
 
-And it's got teeth in it for whoever's poor. A person who can't pay a ticket will have his license taken in a good many states and then he's got to drive to work without one because there isn't any other way to get there. The next time that he's stopped there's an officer with a gun at the window and it's a crime. So somebody's in jail for having gone to work. It started as a map.
+For the poor the map's got teeth in it. In a good many states somebody who can't pay a ticket will have his license taken. Then he's got to drive to work without one because there's no other way to get there. The next time that he's stopped there's an armed officer at the window and it's a crime. So a person's in jail for having gone to work.
 
-## What was she supposed to do?
+## What was she supposed to do:
 
-*I took my dad's keys and it was the worst day of my life. I live nine hundred miles away. I got him a thing on his phone that calls a car and he won't use it. What was I supposed to do? Wait until he hit a kid?*
+*His daughter might say that it was the worst day of her life. She lives nine hundred miles away. She got him a thing on his phone that calls a car and he won't use it. Should she have waited until he hit a child?*
 
-No. You did right and you did it by yourself and it was awful. Somebody might be walking around because of you.
+His daughter did right and she did it by herself and it was awful. Somebody may be walking around because of her.
 
-I'd only say that taking the keys was half of a job and that nobody ever told you about the other half. It was on your list as *Dad: car.* It ought to have said *Dad: Walt. Dad: Tuesdays and Thursdays at six. Dad: the woman with the dialysis.* I don't think that it's your fault that it wasn't on there. He'd never have said so. He might not have known himself.
+I'd only say that taking the keys was half of a job and that no one ever told her about the other half. On her list it was *Dad: car* and it ought to have said Dad and the hardware store and Dad at six on Tuesdays and Dad and the woman with the dialysis. I don't call that her fault because he'd never have mentioned it and may not have known himself.
 
-And he won't use the thing on the phone because it's fourteen dollars and it takes him to a *place.* He never was going to the diner for the eggs.
+As it is he won't use the thing on the phone since it's fourteen dollars and it'd take him to a *place.* The eggs were never why he'd gone to the diner.
 
 ## Before the hook's empty:
 
-If there's somebody whose keys are going to go one of these days then ride along with him for a week while he's got them. Don't say what it's for. Write down where he stops and who looks up when he walks in. That's the thing that you've got to save. Then go and see those people yourself. *He's going to have to quit driving. Could one of you swing by on Thursdays? He's on your way.* You'll be amazed because they'll nearly fall over themselves. Nobody'd told them.
+If there's somebody whose keys are going to go one of these days then ride along with him for a week while he's still got them. Write down where he stops and who looks up when he walks in because that's what you've got to save. Then go and see those people yourself. "He's going to have to stop driving. Could one of you swing by on Thursdays?" They'll very likely fall over themselves since nobody had told them.
 
-Let him be the one who hands them over if there's any way to. A doctor can say it or there's a driving test that an occupational therapist gives and it's easier to be mad at her. Then put something else on the hook the same day. Put the schedule on it.
+Let him be the one who hands the keys over if there's any way of doing that. A doctor can say it or there's a driving test which an occupational therapist gives and it's easier to be angry with her. Then hang something else on the hook the same day and I'd make it the schedule.
 
-There's a number in the United States for older people and it's 1-800-677-1116 and you can ask for *volunteer drivers* and for *senior transportation* and some counties have a van. It might be no good. A good many places haven't got one.
+For older people in the United States there's a number and it's 1-800-677-1116. You can ask them about *volunteer drivers* and some counties have a van. A good many places haven't got one.
 
-If you go past an old man's house every morning at twenty to six then you've got a seat. He's up. He's been up since four. He's got his jacket on.
+You could also find out whose window you drive by at twenty to six every morning. Behind it somebody's been up since four with his jacket on and you've got an empty seat.
 
-And if you ever get to vote on whether somebody can open a coffee shop at the end of a street with houses on it then I hope that you'll think of him. It'd only take one. It'd have a bench and a bell on the door and it'd be about two hundred feet away. He could do that with a cane.
-
-He'd be there at six. In about a week there'd be five of them.
+If your town ever votes on whether somebody may open a coffee shop at the end of a street with houses on it then I hope that you'll think of him. All that it'd need is a bench and a bell on the door and to be about two hundred feet away since he can do that with a cane. He'd be the first one in and he'd take the table by the window. I'd give it a week before there were five of them and a sixth who only wanted to know what they were laughing about.
 
 ## Where the facts are from:
 
