@@ -718,6 +718,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Don't be mean:** it is a rule about manners and it only points up.
 - **What a day off would cost him:** a paid Christmas for thirty-six thousand people would be about 3.7 million dollars and he would still have more than four million left.
 
+## Some eggs and a big toe and a yoke and a dozen donuts:
+
+- **The food's not bad:** each of them was writing to the other one about breakfast and each one knew.
+- **There's a line of tape down the middle of the bedroom:** it has never once been taken down by the person who won.
+- **He still irons a shirt every morning:** either a man is worth something sitting in the library in the next town or else somebody has been cutting the worth out of people whenever the figures were down.
+- **The first day is for the mothers:** if you do the job right then you will be let go from it one inch at a time.
+
 ## The five hundred and eleventh batch on four more Gemini essays:
 
 - **The judge turned it over:** the front is what she wanted you to see and the back is what happened.

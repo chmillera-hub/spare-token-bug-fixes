@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- ["The food's not bad"](the-foods-not-bad.md): He has seen something that afternoon which he will still be seeing when he is eighty and he has sat down on a box and told his mother about the eggs. This essay asks what became of the part that he left out.
+- [There's a line of tape down the middle of the bedroom](theres-a-line-of-tape-down-the-middle-of-the-bedroom.md): Your sister has got the window and you have got the door. This essay watches a border being invented on a rug and then goes and looks at some that were drawn with a ruler.
+- [He still irons a shirt every morning](he-still-irons-a-shirt-every-morning.md): It has been four months since anybody was going to check. This essay finds something in that shirt to salute and something to be very angry about and they are folded up together.
+- [The first day is for the mothers](the-first-day-is-for-the-mothers.md): There is a row of cars in that parking lot and there is somebody sitting in each of them with both of her hands on the wheel. This essay is about being let go from a job one inch at a time.
 - [She's on her ninth hour and she's sticking up for the man with the yacht](shes-sticking-up-for-the-man-with-the-yacht.md): She makes thirteen dollars an hour and she has been on her feet for nine of them and somebody has said that it would be nice to have the holiday. This deep dive asks why people who can barely buy groceries run to stand in front of a billionaire and who gets hurt when they do.
 - [Is it all right to be happy with all of that going on?](is-it-all-right-to-be-happy-with-all-of-that-going-on.md): You are laughing so much that you are holding on to the counter and then you think about the picture that you saw this morning. This essay asks who paid for it and what the small cold voice is good for.
 - [The shirts that say they won](the-shirts-that-say-they-won.md): There are two boxes under the stadium and only one of them is going to be true. This essay follows the other one to a red dirt road.

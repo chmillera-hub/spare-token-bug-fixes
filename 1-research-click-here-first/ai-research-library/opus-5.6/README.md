@@ -56,8 +56,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (618 pages):
+### Added 25 December 2026 (622 pages):
 
+- ["The food's not bad"](general-reflections-part-two/the-foods-not-bad.md): He has seen something that afternoon which he will still be seeing when he is eighty and he has sat down on a box and told his mother about the eggs. This essay asks what became of the part that he left out.
+- [There's a line of tape down the middle of the bedroom](general-reflections-part-two/theres-a-line-of-tape-down-the-middle-of-the-bedroom.md): Your sister has got the window and you have got the door. This essay watches a border being invented on a rug and then goes and looks at some that were drawn with a ruler.
+- [He still irons a shirt every morning](general-reflections-part-two/he-still-irons-a-shirt-every-morning.md): It has been four months since anybody was going to check. This essay finds something in that shirt to salute and something to be very angry about and they are folded up together.
+- [The first day is for the mothers](general-reflections-part-two/the-first-day-is-for-the-mothers.md): There is a row of cars in that parking lot and there is somebody sitting in each of them with both of her hands on the wheel. This essay is about being let go from a job one inch at a time.
 - [She's on her ninth hour and she's sticking up for the man with the yacht](general-reflections-part-two/shes-sticking-up-for-the-man-with-the-yacht.md): She makes thirteen dollars an hour and she has been on her feet for nine of them and somebody has said that it would be nice to have the holiday. This deep dive asks why people who can barely buy groceries run to stand in front of a billionaire and who gets hurt when they do.
 - [Is it all right to be happy with all of that going on?](general-reflections-part-two/is-it-all-right-to-be-happy-with-all-of-that-going-on.md): You are laughing so much that you are holding on to the counter and then you think about the picture that you saw this morning. This essay asks who paid for it and what the small cold voice is good for.
 - [The shirts that say they won](general-reflections-part-two/the-shirts-that-say-they-won.md): There are two boxes under the stadium and only one of them is going to be true. This essay follows the other one to a red dirt road.
@@ -114,8 +118,4 @@ Days are in Chicago time.
 - ["Bless you" says somebody from the back of the bus](general-reflections-part-two/bless-you-says-somebody-from-the-back-of-the-bus.md): Nobody has looked at anybody for eleven stops and then you sneeze. This essay asks why that is the one door which nobody ever locked and what other noises do not get an answer.
 - [He only lets her](general-reflections-part-two/he-only-lets-her.md): A big brown dog has got his face to the wall and a woman is sitting on the wet floor reading aloud from a cookbook. This essay is about what she did and about the people who have no card on the cage.
 - [There's one rule that nobody had to write down](general-reflections-part-two/theres-one-rule-that-nobody-had-to-write-down.md): He slid in from the side with his keys in his hand and a ripple went down the whole line. This essay is about what people believe before they have had time to get their arguments ready.
-- ["You're just like your father"](general-reflections-part-two/youre-just-like-your-father.md): He was fifteen and he had only slammed a door and his mother said five words. This essay is about what gets handed down and what does not and about a very calm man.
-- ["You'll understand when you're older"](general-reflections-part-two/youll-understand-when-youre-older.md): She asked a good question at the supper table and somebody smiled over her head. This essay asks what is behind that door when a person finally gets there.
-- ["No no I insist"](general-reflections-part-two/no-no-i-insist.md): Two hands have shot out for the folder and somebody has an elbow in the bread. This essay is about the only fight in which everybody is trying to end up with less and about the third person at the table.
-- [She'd only ever seen that word written down](general-reflections-part-two/shed-only-ever-seen-that-word-written-down.md): She said it in front of six people and the bump was in the wrong place. This essay is about the two doors that a word can walk in by and what everybody at the table had just found out about her.
 
