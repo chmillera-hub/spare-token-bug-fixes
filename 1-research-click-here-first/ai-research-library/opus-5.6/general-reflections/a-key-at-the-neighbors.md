@@ -1,50 +1,48 @@
 # A key at the neighbor's
 
-**Emotional energy:** Handing somebody a key across a fence and saying *just in case* and neither of you saying of what.
+**Emotional energy:** You're handing somebody a key across a fence and saying *just in case* and neither of you is saying of what.
 
-## The nail:
+In a good many kitchens there used to be a nail inside of the door with some keys on it that belonged to other people. One would have some red yarn on it and another a bit of tape that said UPSTAIRS. Whoever's nail it was had hardly ever been asked to do anything with them. She'd water a plant sometimes. There'd be a boy who forgot his and he'd be out on her step with his books at half past three about every other week and she'd reach around the door without even looking. It could take thirty years to get five of those on there. If you ask people now who's got a key to their house then you'll see a good many of them go kind of blank. There's the super. There's an app with a code that you can change from your phone. It's a good deal safer and I'd believe that. I've been trying to think what the difference is because I don't think that a key at the neighbor's was ever really about getting in.
 
-There was a nail inside of her kitchen door and it had five keys on it and none of them were hers. One had some red yarn on it and that was the Kowalskis'. One had a bit of tape that said UPSTAIRS. She'd never been asked to do anything with most of them. She'd water a plant sometimes. There was a boy who'd forget his and he'd be out on her step with his books at half past three about every other week and she'd reach around behind the door without even looking and she'd say "there's cake." It was only a nail. It'd taken about thirty years to get all of those on there.
+## What you've said when you hand one over:
 
-If you asked people now who's got a key to their house then you'd see them go kind of blank. There's the super. There's an app and it's got a code that you can change from your phone and you could let in a fellow who's got a package and see his face from Cleveland. It's a good deal safer. I'd believe that. And I've been trying to think what the difference is because I don't think that it's about getting in.
+If I gave you a key to where I sleep then I'd have told you a number of things without saying any of them.
 
-## What you're saying when you hand one over:
+I'd have told you that you could walk in on me when I look terrible. I'd have told you that I don't think you'll go through my drawers and that if you did then I could stand it. I'd have said that there might be a day when I can't get to the door. That's the big one and it's what's folded up inside of *just in case.* I could be on the floor in there. When I thought about who I'd want to be the one who finds me I'd looked around at everybody and it was your face.
 
-If I give you a key to where I sleep then I've told you about six things and I haven't said any of them. I've told you that you could walk in on me when I look terrible. I've told you that I don't think you'll go through my drawers and that if you did then I could stand it. I've said that there might be a day when I can't get to the door. That's the big one. That's what's folded up inside of *just in case.* I could be on the floor in there. I might be dead. And when I thought about who I'd want to be the one who finds me then I looked around at everybody and it was your face.
+You can't put that in an app. A person who gives a machine her code hasn't trusted anybody with one thing. That's what's so nice about it and that's what's the matter with it.
 
-You can't put that in an app. If I give a machine my code then I haven't trusted anybody with one thing. That's what's so nice about it and that's what's the matter with it.
+What happens to *you* is that you've got it on your nail. You'd see it every time that you go to get a spoon. So you'd look over there now and then and notice that their light's on late. You'd know that she goes out for the paper at seven. If it's ten and it's lying there on the walk then you've got something in your stomach and you've got a *key.* It's as though somebody had tied a string to your wrist and gone home with the other end.
 
-And what happens to *you* is that you've got it on your nail. You'd see it every time that you go to get a spoon. You didn't ask for it but there it is and it's got a piece of red yarn. So you'd look over there now and then. You'd say "their light's on late." You'd know that she goes out for the paper at seven and if it's ten and it's lying there on the walk then you've got something in your stomach and you've got a *key.* It's as though somebody'd tied a string to your wrist and gone home with the other end.
+## Who had the key:
 
-## What there is instead:
+Every so often there's a story in the paper about somebody who'd been dead in his apartment for a year or two with the television on. The rent had been getting paid by the bank and so there wasn't any reason for anybody to go up there. He was found because the account ran out.
 
-They find people. It's in the paper every so often and it'll be a man who'd been in his apartment for a couple of years with the television on. The rent had been getting paid by the bank and so there wasn't any reason for anybody to go up there. Somebody only found him because the account ran out. And then you know who it was who had the key. It was a man with a gun. He'd gone there to put him out.
+You know who it was who had the key then. It was somebody who'd gone there to put him out.
 
-I can't get past that. I've known about it for a long time and it hits me just the same every time I think of it. He'd been dead for two years and there wasn't one human being on this earth who was holding the other end of anything and the first person who walked through that door was somebody who'd been sent to evict him. He had a neighbor on each side. If you'd asked them then they'd have said that he was very quiet.
+I can't get past that. There wasn't one human being on this earth who was holding the other end of anything. The first person who walked through that door had been sent to evict him. He had a neighbor on each side and if you'd asked them then they'd have said that he was very quiet.
 
-I don't think that they were cold. I'd say that nobody'd ever told them that they were *it.* Everybody figures that there's a daughter. There's this idea going around that people have got somebody and it's just that you haven't seen them. If he'd ever handed one of those two a key and said "just in case" then he'd most likely have died just the same but there'd have been somebody in there on about the second day and she'd have turned off the set.
+I don't think that they were cold. I'd say that nobody had ever told them that they were *it.* Everybody supposes that there's a daughter. If he'd ever handed one of those two a key then he'd most likely have died just the same. There'd have been somebody in there on about the second day though and she'd have turned off the set.
 
 ## People will rob you:
 
-*You can't just hand out keys. You don't know who anybody is anymore. My cousin gave one to the lady downstairs and her son cleaned the place out. It's not 1955.*
+*Someone who disagrees could say that you can't just hand out keys. You don't know who anybody is anymore. His cousin gave one to the lady downstairs and her son cleaned the place out.*
 
-That happens and I'm sorry about your cousin. I wouldn't hand it to somebody who you'd met on Tuesday. The woman with the nail had known those people for years before there was any yarn. You'd start with something smaller. You'd have her sign for a package. You'd see what she's like about returning a pie plate.
+That happens and I'm sorry about his cousin. I wouldn't hand it to somebody whom I'd met on Tuesday. The woman with the nail had known those people for years before there was any yarn. You'd start with something smaller such as having her sign for a package and you'd see what she's like about returning a pie plate.
 
-And I'd say that somebody's going to have the key. That's what I'd want you to look at. It's not that you've got it down to where nobody does. The company that owns the building's got one and they've got it on a ring with four hundred others and they could go in there tomorrow. The one who made the lock could. The sheriff's got a man with a tool. So it's only that there are a good many people who could walk in there and not one of them's who you'd *pick.*
+Somebody's going to have the key though and that's what I'd want for him to look at. He hasn't gotten it down to where nobody does. The company that owns the building's got one on a ring with four hundred others and whoever made the lock could get in and so could the sheriff. So there are a good many people who could walk in there and not one of them is who he'd *pick.*
 
-It wasn't so wonderful in 1955 either. If you'd got the wrong name or the wrong color then there wasn't a nail on that street that'd have had you on it. I'm not trying to go back there. I'd just like to have the nail.
+I also don't want to make it sound as though it used to be wonderful. In 1955 if you'd had the wrong name or the wrong color then there were a great many streets on which no nail would have had you on it. I'm not trying to go back there. I'd just like to have the nail.
 
 ## Getting one on there:
 
-If you live by yourself then I'd like for you to do this and I'd like for it to be this week. You don't need to have somebody be your best friend. You'd need for her to have eyes and to be about sixty feet away. I'd bake something or I'd buy something and I'd go over there and I'd say it right out loud because it's nothing to be ashamed of. "I live by myself and I was thinking that if I ever fell then nobody'd know. Would you hang on to this for me? And I'll look out for *your* paper." You see that there's another half to it. She's been thinking about the very same thing in the bathtub.
+- **If you live by yourself:** you don't need for somebody to be your closest friend. She's got to have eyes and be about sixty feet away. "I live by myself and I was thinking that if I ever fell then nobody would know. Would you hang on to this for me? And I'll look out for *your* paper."
+- **Have some sort of a sign:** two people could do it with a window shade. If it's up by nine then she's all right and if it isn't then the other one goes over.
+- **If somebody hands you one:** don't make a joke. You've just been told that you're who she'd want. Say that you'll put it by the door and then really put in the nail.
+- **If you've gone down the whole street in your mind and there wasn't one:** some places will call you up every day for free to see whether you answer and it's called a *reassurance call.* You could ask 211 who does that near you and ask what they do if you don't pick up because some send an officer.
+- **If you own the building:** go down the row and ask yourself for each one whether there's anybody who'd know. Somebody in there has had his rent in right on time for two years without a word. I'd go up and *knock.*
 
-You could make it easy. You'd have some sort of a sign. There's a pair of sisters who did it with a shade. If it's up by nine then she's all right. If it isn't up then the other one goes over. They did that for twenty-two years and it never once took more than a second and a half and I'd say that they loved each other through a window shade as well as anyone ever did with a poem.
-
-If somebody hands you one then don't make a joke. Take it and look at it. You've just been told that you're who she'd want. Say "I'll put it by the door" and then really put in the nail.
-
-If you can't think of anybody and you've gone down the whole street in your mind and there wasn't one then I know what that feels like at two in the morning. There are some places that'll call you up every day to see if you answer and it's free and it's called a reassurance call and a lot of sheriffs' offices and senior centers and post offices do it and you could ask 211 who does it near you. It'd be all right to ask them what they do if you don't pick up because some will send an officer with a gun and you might like for it to be somebody else first. It isn't a nail. But it's a string.
-
-And if you own the building and you've got four hundred of them on a ring then I'd like for you to go down the row and ask yourself for each one if there's anybody who'd know. You've got that on your computer. There's a man in 6C and his rent's been right on time for two years. It's a very good record. I'd go up there. I'd *knock.*
+People nowadays spend a good deal of money on locks. They'll have two bolts and a chain and a camera and they'll sleep a bit better for it. I don't blame them. All of it's to answer one question which is *who could get in?* I've never seen anything for sale that answers the other one. If you were lying on the kitchen floor with your hip broken and you'd bought the very best that there is then you'd be looking at a door which nobody on this earth could get through.
 
 ## Where the facts are from:
 
