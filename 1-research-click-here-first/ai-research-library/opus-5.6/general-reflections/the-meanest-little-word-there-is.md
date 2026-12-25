@@ -1,56 +1,58 @@
 # The meanest little word that there is
 
-**Emotional energy:** Reaching for a second helping and hearing somebody clear his throat inside of your own head. Anger at a word for having such clean hands.
+**Emotional energy:** You're reaching for a second helping and somebody's cleared his throat inside of your own head.
 
-## Going through its pockets:
+A woman who's worked for eleven days straight looks at half of a doughnut and thinks that she'd better not since she hasn't been good. Nobody else is in the room. Nobody would mind. There was only a little cough in the back of her mind and now she's got to go over what she's done today and see whether it adds up. The word that coughed is *deserve.* I've got [another page](../general-reflections-part-two/who-says-that-she-deserves-it.md) about what that word does when somebody with a clipboard uses it on a stranger. This one's about what it does when it's been installed at home. I believe by now that it's the meanest little word there is and that it does its worst work on people who'd never dream of saying it about anybody else. So I tried going without it for a while to see whether I'd miss it and I'd like to report on that.
 
-There's a word that'll fit on a cookie and you could hold up a whole prison with it. It's *deserve.*
+## It always asks for a list:
 
-It turns up everywhere once a person's listening for it. A man's strapped into a chair and the witnesses say that he got what he deserved. A lawmaker says that some people don't deserve a school lunch. A girl in a hospital bed wants to know what she did to deserve this. There's a commercial for a face cream that says that *you deserve it.* A woman who's worked for eleven days straight looks at half of a doughnut and thinks that she'd better not since she hasn't been good.
+What I noticed first is that it's got its hand out. If somebody deserves a thing then she must have done something to earn it and there must be a page somewhere that says how much of what gets you which.
 
-So the same little word's been used for killing and for feeding and for lotion and I got curious about what was in it. What I found is that it's always got its hand out for a list. If somebody deserves a thing then he must've done something to earn it and there must be a page somewhere that says how much of what gets you which.
+I've looked for that page and nobody's got it. There's no place where it says that it's four hundred good deeds for a coat or how many lies for a stroke. A woman of eighty who's raised six children and buried a husband will be sitting on her own porch. She'll jump up when a car goes by because she doesn't want for somebody to think that she's just *sitting* there. How many more would she have to raise?
 
-I've looked for that page. Nobody's got it. There's no place where it says that it's four hundred good deeds for a coat or how many lies for a stroke. And yet people talk as though they'd just been reading it.
+It never does add up because there's no number to get to. She'll think that it's after she's lost ten pounds or when the kitchen's done. If anybody ever had told her how much it was then she'd have paid it off in about 1983.
 
-## How it works:
+## What it does with the bad things:
 
-Since nobody's ever seen the page then whoever's talking can say whatever he likes about what's on it. That's the beauty of it for him. If he said *I don't want to give that kid a lunch* then he'd have to stand there and be a person who doesn't want to give a kid a lunch. If he says *they don't deserve it* then he's only reporting. It's out of his hands. It isn't him who's being mean since it's the *universe.*
+It works in the other direction too and that's where it's really cruel.
 
-In the 1870s there were societies in London and in New York that sent well-dressed visitors around to poor people's rooms to sort them into the deserving and the undeserving. They'd look in the cupboard. They'd check to see if there was a bottle. A widow who'd kept her floor scrubbed got a bag of coal and one who talked back didn't and it was the same January in both of the rooms. They wrote it all down in books and people can go and read them. It goes on now. There's a form now and it's got a box about whether she's *cooperating.*
+A girl in a hospital bed wants to know what she did to deserve this. People who were hit when they were small will very often say that they must have had it coming. If you ask them why they think so then they can't tell you what they'd done. I think that they hold on to it because the other possibility's worse. If there's a list then at least there was a reason and if there was a reason then she could've done something about it. A world in which a grown man hit somebody of five for nothing at all is a terrible place to have to live in.
 
-And it needs a gun sooner or later. If somebody decides that a family doesn't deserve to stay in an apartment then the word can't get them out by itself. A deputy does that. But I doubt that he could do it without the word. He's got a badge on one hip and a gun on the other and in between he's got *well they had it coming* and that's what lets him sleep.
+So the word offers her a kind of deal. She can have a world that makes sense and all that it'll cost her is to be guilty. A lot of people have taken that deal at an age when they couldn't read the contract and they've been paying on it ever since.
 
-## You've got it at home:
+## Who starts out with it:
 
-It's not only out there. A lot of people have gotten it installed.
+A baby can't deserve anything because it hasn't had time. It gets picked up and fed and kept warm for months before it's ever done one useful thing. If somebody asked its mother whether it had earned that then she'd think that he'd gone out of his mind.
 
-It wakes up when there's something nice. Somebody'll offer to help her with the groceries or say that she's lovely or there'll be a free afternoon and there's a little cough in the back of her mind. *Ahem.* So she's got to go over what she's done today to see if it adds up. A woman who's raised six children and buried a husband will be sitting on her own porch at eighty and she'll jump up when a car goes by because she doesn't want somebody to think that she's just *sitting* there.
+Everyone who's alive got here on that arrangement. I don't know how I'd missed how strange this is. The very first thing that anybody ever finds out about the world is that you *don't* have to deserve it. It takes years to talk somebody out of that and people work at it with stickers and allowances and looks.
 
-It never does add up. It can't because there's no number to get to. She'll think *after I've lost ten pounds* or *when the kitchen's done.* If anybody ever did tell her how much it was then she'd have paid it off in about 1983.
+I'm not against stickers. I'd only point out that there's a day somewhere in there when a person crosses over from being fed because she's there to being fed because she's been good. Nobody marks it on the calendar. I'd bet that a great many people could tell you roughly how old they were.
 
-It does something even worse when somebody's been hurt. People who were hit as kids will very often say that they must've deserved it. If there's a list then at least there was a reason.
+## Shouldn't people get what they've earned:
 
-## *But people should get what they've earned:*
+*Somebody could answer that if she works all day then she deserves her pay. If somebody hurts people then he deserves to be stopped. You can't run a world without that.*
 
-*If somebody works all day then she deserves her pay. If somebody hurts people then he deserves to be stopped.*
+She ought to be paid and he ought to be stopped and I don't need the word for either of those. She ought to be paid because she did the work and it was agreed and she's got to eat. He ought to be stopped because there's somebody on the other end of his fist. Those are *reasons* and you can look at them. If anybody disagrees then the two of you have got something to talk about.
 
-She ought to be paid and he ought to be stopped and I don't need the word for either one of those. She ought to be paid because she did the work and she's got to eat. He ought to be stopped because there's somebody on the other end of his fist. Those are *reasons.* You can look at them. If anybody disagrees then the two of you have got something to talk about.
+What the word does is to shut the door on that. Once it's been said there's nothing left to ask. Why's she sleeping in a car? She must've deserved it. I'd like it better if whoever says so had to go on and say that she's sleeping in a car because he voted against the thing that would've helped and the man who owns the building's a friend of his.
 
-What the word does is shut the door on that. Once it's been said there's nothing left to ask. *Why's she sleeping in a car? She deserved it.* I'd like it better if he had to say the rest. *She's sleeping in a car because I voted against it and because the man who owns the building's a friend of mine.*
+## What was right behind it:
 
-A baby can't deserve anything. It hasn't had time. It gets picked up and fed and kept warm for months before it's ever done one useful thing and if somebody asked its mother whether it had earned that then she'd think that you'd gone out of your mind. Every single person who's alive got here on that arrangement. So the very first thing that anybody ever finds out about the world is that you don't have to deserve it. It takes years to talk somebody out of that.
+When I tried doing without it I found that there's nearly always a better word standing in back of it and that it's been waiting there for some time.
 
-## Taking it off of the shelf:
+- *You deserve a rest:* you're tired. That's enough of a reason.
+- *She deserves better than him:* he's cruel to her.
+- *What did I do to deserve you?* I'm so glad that it's you.
+- *I don't deserve this:* I didn't expect it and I'm scared that it'll be taken back.
+- *He got what he deserved:* he was hurt and I'm not sorry. That one's difficult to say and you'd at least find out what you think.
 
-I tried going without it to see if I'd miss it. It turns out that there's nearly always a better word right behind it. In place of *you deserve a rest* there's *you're tired.* That's enough. In place of *she deserves better than him* there's *he's cruel to her.* In place of *what did I do to deserve you?* you could say *I'm so glad that it's you.*
+In each case what's behind it is something about a person and what was in front of it was something about a ledger. I didn't miss it. I'd reach for it and there'd be a gap and then I'd have to say what I meant.
 
-If somebody says it about a person who's got nothing then you could ask him very pleasantly *what's he need?* It's a completely different question and it's got an answer.
+## If it's coughing at you:
 
-If it's in the back of your own head and it's clearing its throat over half of a doughnut then I'd tell it that nobody's checking. You're allowed to have it because you're hungry or because it's a doughnut. Food isn't pay. If it's gotten so that you can't eat without going over the books first then that's a rough way to live and it isn't about doughnuts and there are people who are very good at helping with it. In the United States there's a line at 1-866-662-1235.
+I'd tell it that nobody's checking. You're allowed to have the doughnut because you're hungry or because it's a doughnut. Food isn't pay. If it's gotten so that you can't eat without going over the books first then that's a rough way to live and it isn't about doughnuts and there are people who are very good at helping with it. In the United States there's a line at 1-866-662-1235.
 
-And if there's something good on its way toward you such as a kind person or a warm afternoon then see if you can let it land without asking what it's for. It's going to feel like you're getting away with something.
-
-You aren't. There was never anybody at the register.
+Something good may also be on its way toward you such as a kind person or a warm afternoon. You could try to let it land without asking what it's for. You'll most likely think that you're getting away with something and that you'll keep looking over your shoulder for whoever's going to ask to see the receipt. I went back there to look for him. There's a counter and a stool and a little bell. As far as I could tell nobody's ever worked there.
 
 ## Where the facts are from:
 
