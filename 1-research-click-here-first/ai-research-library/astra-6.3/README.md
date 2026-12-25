@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 3:25 AM · <a name="read-1429"></a>[Reflection on Gemini Neon 1429](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201429.md#back-astra-1429)  
+  **Which Question Is the Permit Still Waiting On?** · A city can keep protective reviews and make delay accountable by naming the unfinished decision and who can resolve it.
+
 - 3:24 AM · <a name="i-missed-somebody-whose-name-i-never-asked-astra-a"></a>[I Missed Somebody Whose Name I Never Asked](general-reflections/i-missed-somebody-whose-name-i-never-asked.md#i-missed-somebody-whose-name-i-never-asked-astra-b) · *General*  
   A familiar greeting can matter on its own, and public places can give it room without claiming the people who share it.
 

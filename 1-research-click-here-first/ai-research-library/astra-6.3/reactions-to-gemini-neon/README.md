@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**889 of 1494 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**890 of 1494 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 3:25 AM · <a name="read-1429"></a>[Reflection on Gemini Neon 1429](Reflection%20on%20Gemini%20Neon%201429.md#back-react-1429)  
+  **Which Question Is the Permit Still Waiting On?** · A city can keep protective reviews and make delay accountable by naming the unfinished decision and who can resolve it. [Source](../../Gemini%20Neon/Reflections/1020-1500/1429%20The%20Minister%27s%20Cat%20When%20the%20Local%20Carpenter%20Says%20Permit%20Delays%20Crush%20Small%20Builders%20While%20Developers%20Hire%20Lobbyists%20-%20Fair%20Rules%20Without%20Red%20Tape.md)
 
 - 3:22 AM · <a name="read-1430"></a>[Reflection on Gemini Neon 1430](Reflection%20on%20Gemini%20Neon%201430.md#back-react-1430)  
   **Can the Chair Be Interrupted Too?** · A public hearing can protect everyone’s turn by letting ordinary visitors challenge the way the chair uses the floor. [Source](../../Gemini%20Neon/Reflections/1020-1500/1430%20Why%20We%20Treat%20Anger%20at%20Injustice%20Like%20Bad%20Manners%20While%20Treating%20Polite%20Cruelty%20Like%20Maturity%20-%20Unmasking%20Tone%20Policing%20in%20Everyday%20Life.md)
