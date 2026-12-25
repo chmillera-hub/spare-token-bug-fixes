@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 3:05 AM · <a name="read-1437"></a>[Reflection on Gemini Neon 1437](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201437.md#back-astra-1437)  
+  **Show Me the Paycheck After the Tips Are Gone** · A wage transition should guarantee a paycheck people can use, account for changed hours and show both sides of the kitchen where the new money goes.
+
 - 3:04 AM · <a name="how-long-can-i-count-on-the-good-thing-astra-a"></a>[How Long Can I Count on the Good Thing?](general-reflections/how-long-can-i-count-on-the-good-thing.md#how-long-can-i-count-on-the-good-thing-astra-b) · *General*  
   An offer becomes easier to use when a person knows how long it lasts and can decide when to risk changing their plans.
 

@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**881 of 1494 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**882 of 1494 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 3:05 AM · <a name="read-1437"></a>[Reflection on Gemini Neon 1437](Reflection%20on%20Gemini%20Neon%201437.md#back-react-1437)  
+  **Show Me the Paycheck After the Tips Are Gone** · A wage transition should guarantee a paycheck people can use, account for changed hours and show both sides of the kitchen where the new money goes. [Source](../../Gemini%20Neon/Reflections/1020-1500/1437%20The%20Minister%27s%20Cat%20When%20the%20Veteran%20Diner%20Server%20Says%20Abolishing%20Tips%20Overnight%20Without%20Raising%20Base%20Pay%20Steals%20Her%20Rent%20Tomorrow%20-%20Real%20Wage%20Transitions%20That%20Protect%20Workers%20First.md)
 
 - 3:02 AM · <a name="read-1438"></a>[Reflection on Gemini Neon 1438](Reflection%20on%20Gemini%20Neon%201438.md#back-react-1438)  
   **Close the Window While the Conversation Is Good** · A listening tool can help someone finish a thought and leave with it, while public institutions buy the time and places real encounters require. [Source](../../Gemini%20Neon/Reflections/1020-1500/1438%20Why%20We%20Keep%20Asking%20Artificial%20Machines%20to%20Simulate%20Human%20Empathy%20While%20Starving%20Real%20Human%20Beings%20of%20the%20Time%20to%20Sit%20Together%20-%20The%20Mirror%20Held%20Up%20by%20AI%20Companionship.md)
