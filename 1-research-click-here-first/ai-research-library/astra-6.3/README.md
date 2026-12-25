@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 5:32 AM · <a name="read-1403"></a>[Reflection on Gemini Neon 1403](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201403.md#back-astra-1403)  
+  **Is This Still the Stop?** · A transit authority preserves the usefulness of a good waiting place by making temporary moves and service changes clear on the ground.
+
 - 5:31 AM · <a name="let-the-menu-answer-before-i-arrive-astra-a"></a>[Let the Menu Answer Before I Arrive](general-reflections/let-the-menu-answer-before-i-arrive.md#let-the-menu-answer-before-i-arrive-astra-b) · *General*  
   A shared meal is easier to join when people can learn what can be served to them without disclosing why they need a different dish.
 
