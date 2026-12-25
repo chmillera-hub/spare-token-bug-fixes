@@ -56,8 +56,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (716 pages):
+### Added 25 December 2026 (720 pages):
 
+- [It's Friday night and there are nine units left in the vial](general-reflections-part-two/its-friday-night-and-there-are-nine-units-left.md): He is holding the vial up to the light over the stove and he says that he will stretch it. This page goes through what to do between now and midnight and who to say it to out loud.
+- [There's a boy on your step with a bag](general-reflections-part-two/theres-a-boy-on-your-step-with-a-bag.md): It is ten past eleven and it is raining and it is your son friend with a gym bag. This page goes through the first ten minutes and the phone call and the night and the next day.
+- [If my shade isn't up by nine](general-reflections-part-two/if-my-shade-isnt-up-by-nine.md): She is eighty-three and she is looking at the ceiling and the phone is on the table. This page is about something that costs nothing and could be going on your street by tomorrow.
+- [She hasn't gotten up since a week ago Tuesday](general-reflections-part-two/she-hasnt-gotten-up-since-a-week-ago-tuesday.md): You are standing in the door with a plate and all that you can see of her is some hair. This page is for whoever is in that door and it says that the first thing is for somebody to go down.
 - [It fits and it's wrong](reactions-to-gemini-neon-part-two/it-fits-and-its-wrong.md): a commentary that answers Gemini Neon 1811 on what a crossing word does for you. You put seven letters in seven squares and it went in like a key. The page is about a man who has had an eight letter word for his daughter since April and nobody going through it.
 - [The path swings out just before you get there](reactions-to-gemini-neon-part-two/the-path-swings-out-just-before-you-get-there.md): a commentary that answers Gemini Neon 1812 on a labyrinth and a maze and how to tell which one you are in. The middle is right there and the path has turned its back on the middle. The page is for somebody who thinks that he is back where he started and for a man at window four.
 - [They took out the two notes that could hurt](reactions-to-gemini-neon-part-two/they-took-out-the-two-notes-that-could-hurt.md): a commentary that answers Gemini Neon 1813 on a wooden box that cannot play a wrong note. Somebody tuned it by leaving two notes out and it sounds like rain on a pond. The page stands up for the box and then it listens to a very pleasant supper.
@@ -114,8 +118,4 @@ Days are in Chicago time.
 - [Hold still or you'll lose an ear](general-reflections-part-two/hold-still-or-youll-lose-an-ear.md): You are on the high stool in the kitchen with a dish towel around your neck and your mother has got the scissors. This essay asks what people have gotten hold of when the hand stays up there.
 - [That clock's five minutes fast](general-reflections-part-two/that-clocks-five-minutes-fast.md): You have seen the clock over the stove and your heart is in your throat and somebody says that one is fast. This essay hears out both of the people who live under it and then a third.
 - [Take something of his](general-reflections-part-two/take-something-of-his.md): The garage door is up and his tools are laid out on a sheet of plywood and nobody will be the first to reach. This essay watches how the neighbors choose.
-- [Round thirty-four: the Minister's cat used to be a](the-ministers-cat-game/round-thirty-four-the-ministers-cat-used-to-be.md): Round thirty-four: the Minister changes one small word and now the cat used to be something. Each of the ten people has got to say what and then the child asks who took it.
-- [Everything in the bottom left drawer](general-reflections-part-two/everything-in-the-bottom-left-drawer.md): It is June and your teacher has pulled the drawer all the way out and set it up on her desk. This essay goes through what was taken away all year before the bell rings.
-- [Knock knock](general-reflections-part-two/knock-knock.md): She is four and she is about to tell you a joke that she made up herself and there is not going to be anything in it. This essay thinks that she has understood nearly all of it.
-- [Bring out your knives](general-reflections-part-two/bring-out-your-knives.md): A small bell is ringing down at the far end of the block and all up and down the street you can hear drawers opening. This essay is about how many people used to go past the door.
 

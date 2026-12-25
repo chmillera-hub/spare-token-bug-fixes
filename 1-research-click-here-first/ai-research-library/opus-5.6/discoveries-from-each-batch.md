@@ -864,6 +864,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They let you go at two o'clock and supper's at six:** there are two pieces of news in that box.
 - **What to do with your hands when somebody's dying:** take your coat off because that is about half of it.
 
+## Nine units and a gym bag and a blue pot and a washcloth:
+
+- **It's Friday night and there are nine units left in the vial:** what he has run out of is people to say it to out loud.
+- **There's a boy on your step with a bag:** you do not have to decide anything about his life tonight.
+- **If my shade isn't up by nine:** there is not any button for later than usual.
+- **She hasn't gotten up since a week ago Tuesday:** a shower is about nineteen things and a warm washcloth is one.
+
 ## The five hundred and sixteenth batch on four more Gemini essays:
 
 - **It fits and it's wrong:** as far as you can feel from inside a mistake and a fact are wearing the very same coat.
