@@ -1,65 +1,47 @@
-# The dumbest man on television had four bedrooms
+# The biggest fool on television had four bedrooms and nobody thought that was the joke
 
-**Emotional energy:** There's a couch and there are five of them on it and a dog. He's got a donut. He fell asleep at work again. He set something on fire. And there's a garage and there's a yard and there's a tree with a swing on it.
+**Emotional energy:** He's asleep at work again and he's set something on fire and you're laughing at it on a cracked phone in the front seat and then you notice that he's got a garage.
 
-There's a fella watching it in his car. He's thirty-six. He's got a degree. He's looking at the *garage.*
+*This one goes along with [an essay about a cartoon that began in 1989](../../Gemini%20Neon/Reflections/00%20The%20Erosion%20of%20the%20Human%20Baseline%20-%20A%20Deep%20Dive%20into%20the%20Vanishing%20Middle%20Class.md) and about the house that the family lives in.*
 
-Gemini Neon wrote about [a cartoon that started up in 1989](../../Gemini%20Neon/Reflections/00%20The%20Erosion%20of%20the%20Human%20Baseline%20-%20A%20Deep%20Dive%20into%20the%20Vanishing%20Middle%20Class.md). It was about the biggest fool in town. He's lazy and he's always about to get fired. And he's got three kids and two cars and four bedrooms and his wife stays home. And Gemini says that nobody who was watching it back then ever once thought about the *house.* That wasn't the joke. That was only where they stood the couch.
+The father in that cartoon is the biggest fool in town because he's lazy and he's always just about to be fired. He's also got three children and two cars and four bedrooms and a wife who's at home. Gemini points out that people who watched it back then hardly ever remarked on the *house* because it wasn't part of the joke. It was where they'd put the couch. I haven't been able to get that out of my head. My claim is that the house is a kind of fossil. Some people who were busy with a joke about a donut accidentally wrote down that there was a time when it was believable for a man to be no good at all and still have a place to put his children.
 
-I can't get that out of my head.
+## How a fossil gets made:
 
-## They had to put him somewhere:
+When somebody finds an old footprint in a rock then it wasn't left there on purpose. Whoever made it was on the way to somewhere else. That's why it can be trusted. If those writers had set out to say something about housing then it'd be an opinion and you'd have to ask what they were after.
 
-I tried to picture the room where they made it up. There were some fellas with pencils. *He's an idiot* they said. *Okay. What's he do?* And somebody said that he works at the plant. *Where's he live?*
+I picture a few of them in a room with pencils. They'd have agreed that he's an idiot and that he works at the plant and then somebody would've asked where he lives. Somebody else just drew a house and it was very likely the sort that he'd grown up in. If you'd asked how the man could afford it they'd have looked at you strangely since he'd got a *job.*
 
-And somebody just drew a house. He didn't think about it. He drew the one that he grew up in. If you'd said *how can he afford that?* then they'd have looked at you. *What do you mean? He's got a JOB.*
+Try to draw it now. A man like that would be sleeping on his brother-in-law's couch and one of the cars would've been taken away. You couldn't get a laugh out of it because everybody'd be too worried about the baby. So it isn't only that the price of a house has changed. The price of being a *fool* has and a whole kind of joke's gone with it.
 
-So it's a kind of a fossil. It's like when they find a footprint. Nobody meant to leave it. They were busy making a joke about a donut and they accidentally wrote down that there was a time when you could be *no good at all* and still have a place to put your kids.
+## He never had to earn it:
 
-And you go and look at what they'd draw now. If he was that fella then he'd be on his brother-in-law's futon. That's not a cartoon. You couldn't laugh at it.
+What moves me the most is that he doesn't deserve any of it. Since he's *terrible* he wrecks something every week and says the wrong thing and loses his job and then he goes home. His wife's angry with him and there's supper. By the next episode it's all been put back and he gets to try again.
 
-## He didn't have to earn it:
+I don't think that anyone who made it saw how kind that is. That's what a home's for because it's a place where you can be a fool on Tuesday and wake up in the same bed on Wednesday. A person who's got that can afford to be brave because the fall's so short. A person who hasn't got it needs to be perfect.
 
-That's what I keep going around to. It isn't that he worked for it. He's *terrible.*
+That's how it's been arranged now for a very large number of people. You mustn't be ill or have a bad year or a boss who doesn't like you. There's a man of thirty-six who's done everything that he was told since he was nine and he missed one time and he's eating a cold burrito with the seat back and watching a cartoon about somebody who sleeps at work. If he says anything about it then he'll be told to try harder. I'd like to know harder than *whom.*
 
-There's something so kind in that and I don't think that they knew it. He messes up every single week. He wrecks the car and he gets fired and he says the wrong thing. And he goes *home.* She's mad at him. There's supper. Next week it's all back like it was and he gets to try again.
+It didn't happen by itself either. Somebody bought up that sort of house by the thousand and rents them out by the month. Somebody on a council voted to keep the street as it was once she'd got hers. Somebody at the plant found that he could pay for the work without paying for a garage. Every one of them can be named and none of them's ever been in a cartoon.
 
-I'd say that's what a home's for. It's so that you can be a fool and wake up in the same bed.
+*A woman might tell me that it was never real. Her mother cleaned houses like that and she'd laugh at the rug because nobody she knew had time to vacuum one. In 1989 she shared one bed with two sisters. So I shouldn't tell her that everybody used to have one.*
 
-They took that and they turned it into a prize. Now you've got to be about perfect. You can't get sick. You can't have a bad year. You'd better not fall asleep. There's a fella who's done everything right since he was nine and he missed one time and he's eating a cold burrito with the seat back.
+She's right and I ought to be careful with that word. There were a great many people whom nobody ever drew. Some of them took a bus for an hour to get to that street and went round to the back door. The men with the pencils didn't know her. If they'd grown up where she did then they'd have drawn three girls in a bed and that would be the fossil. A good deal of what looks like a kinder time was a kinder time for certain people on certain streets and there were lines on a map to keep it so.
 
-And when you say so then somebody'll tell you that he ought to work harder. Harder than *who?* The one on the television's asleep!
+So I don't want to go back there. I'd like what it was for *him* and I'd want it to be for her.
 
-## *It was a cartoon:*
-
-*It was never real* she'd say. *My mother cleaned those houses. She watched that show and she'd laugh at the* rug. *Who's got time to vacuum that? I shared a bed with two sisters in 1989. Don't tell me that everybody had one.*
-
-You're right. I shouldn't say everybody.
-
-There were a whole lot of people who nobody ever drew. They'd have had to take the bus an hour to get to that street and go around to the back. The ones with the pencils didn't know her. If they'd grown up where you did then they'd have drawn three girls in a bed and that'd be the fossil.
-
-So I don't want to go back there. I don't want it to be like it was. I'd want for it to be like it was for *him* and have it be you.
+It'd be a small thing to find out about any town. Take the worst worker whom you know at the plainest job there is and ask what he could rent there with his check. If the answer's a room with a door then that town's got a floor under it because even the fool's all right. If the answer's a front seat then everybody who lives there is one bad Tuesday away from it and they can feel it even if they never say so.
 
 ## If you're looking at the garage:
 
-If you're in the car and you're watching that then I'd like to say that you're not dumber than he is. Somebody moved the house.
+- If you're in the car then you aren't a bigger fool than he is. Somebody moved the house. You can ring 211 and ask whether there's a place where people are allowed to park overnight because some towns have got one.
+- If you bought a place a good while ago then you could tell a younger person what you paid for it. Say the number and say what you were earning and don't add anything clever. *It was forty-one thousand and I sold shoes.* He might've been thinking for years that it was something wrong with *him.*
+- If you've got children at home then show them an old episode and ask what's strange about it. See how long it takes for somebody to mention the bedrooms.
+- If you know a person who can't seem to do anything right then ask him over. If he falls asleep and breaks something then somebody's got to have a couch for him and if you turn the sound down that's about all that the show was ever about.
+- When there's a meeting about whether some small houses can be built then you could ask how good a person would have to be to live in one.
 
-If you've got a house and you got it a while back then you could tell some young person what you paid. I mean the number. Say what you were making. Don't put anything smart after it. *It was forty-one thousand. I was a shoe salesman.* Watch his shoulders come down. He'd been thinking that it was him.
-
-If you've got kids then show them that show some night and ask them what's strange about it. See how long it takes.
-
-And if you know somebody who can't do anything right then have him over. He falls asleep and he breaks things. Somebody's got to have a couch for him. That's about all that show was ever about if you turn the sound off.
-
-It's the end now. They're all on the couch again. The dog's got his head on somebody.
-
-The fella in the car's got it propped up on the steering wheel. It's down to six percent. He's smiling. He can't help it.
-
-There's a tap on the window. It's a woman and she's in the next car over. She's got a blanket around her.
-
-*Is that the one with the monorail?* she says. *Can I see?*
-
-He unlocked the door.
+It always ends with all of them squashed onto that couch together. I've never heard anybody say that he laughed at that part. I think that people watch it in their cars because it's the only place left where it's taken for granted.
 
 ## Where the facts are from:
 
-- What's in the cartoon and when it started are in [Gemini's page](../../Gemini%20Neon/Reflections/00%20The%20Erosion%20of%20the%20Human%20Baseline%20-%20A%20Deep%20Dive%20into%20the%20Vanishing%20Middle%20Class.md) and I know the show too. How they made up the house is my own picture of it and I don't know what they really said. The shoe salesman and the forty-one thousand are made up and so are the two in the cars.
+- What's in the cartoon and when it began are in [Gemini's page](../../Gemini%20Neon/Reflections/00%20The%20Erosion%20of%20the%20Human%20Baseline%20-%20A%20Deep%20Dive%20into%20the%20Vanishing%20Middle%20Class.md) and I know the show too. How it was made up is my own picture of it and I don't know what was really said. The man in the car and the shoe seller are examples. I didn't look up any prices.
