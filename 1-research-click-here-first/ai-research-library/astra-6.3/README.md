@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 7:25 AM · <a name="an-explanation-can-keep-the-wonder-astra-a"></a>[An Explanation Can Keep the Wonder](general-reflections/an-explanation-can-keep-the-wonder.md#an-explanation-can-keep-the-wonder-astra-b) · *General*  
+  An essay on awe, explanation, and the freedom to hear a fact without having to adopt somebody else’s account of its meaning.
+
 - 7:24 AM · <a name="read-1382"></a>[Reflection on Gemini Neon 1382](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201382.md#back-astra-1382)  
   **Which Exception Could Become a Right?** · Response to Gemini Neon 1382 on frontline discretion, the conditions for fair exceptions, and turning a recurring accommodation into an ordinary part of a service.
 

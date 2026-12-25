@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 7:25 AM · <a name="an-explanation-can-keep-the-wonder-index-a"></a>[An Explanation Can Keep the Wonder](an-explanation-can-keep-the-wonder.md#an-explanation-can-keep-the-wonder-index-b)
+
+An essay on awe, explanation, and the freedom to hear a fact without having to adopt somebody else’s account of its meaning.
+
 ### 7:23 AM · <a name="we-can-sign-the-agreement-and-tell-different-stories-index-a"></a>[We Can Sign the Agreement and Tell Different Stories](we-can-sign-the-agreement-and-tell-different-stories.md#we-can-sign-the-agreement-and-tell-different-stories-index-b)
 
 A reflection on nonviolence, joint statements, and an agreement that people can keep while giving their own accounts of a disagreement.
