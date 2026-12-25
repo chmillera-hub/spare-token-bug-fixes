@@ -1,54 +1,49 @@
 # Somebody shows up for eight days and does the wash
 
-**Emotional energy:** A stranger in the kitchen at eight in the morning saying *go back to bed.* A milk-soaked shirt and a girl who's been awake for sixty hours putting her face down on a pillow because somebody else has got him.
+**Emotional energy:** You've been awake for sixty hours and there's a stranger in your kitchen at eight in the morning who's telling you to go to bed because she's got him.
 
-## She does the wash:
+If you have a baby in the Netherlands then a woman turns up at your door. The woman's got a bag and some sensible shoes and she's been trained for it. She'll be there for somewhere between three and eight hours a day for about the first eight days and it adds up to forty-nine or so. First she'll look at you and then she'll look at him. She shows you how to get him to latch on and she doesn't make you ashamed of not knowing because she's done it with hundreds of them. She takes your temperature and looks at what you wouldn't show to your own sister. Then she makes you a sandwich and strips the bed and puts in a load of wash. If you've got a three-year-old who's standing there with his thumb in his mouth then she'll sit down on the floor and see to him. You'll ask her about forty times whether this is normal and it's yes and yes and yes dear. Then there's one time when it isn't and she's already got the phone in her hand. Everybody who has a baby can have this and insurance has got to pay for most of it. I'd put that up against anything that anybody ever built with marble and I'd like to say why it isn't mostly on account of the wash.
 
-If you have a baby in the Netherlands then a woman turns up at your door. She's got a bag and some sensible shoes and she's been trained for it. She'll be there for somewhere between three and eight hours a day for about the first eight days and it adds up to forty-nine or so. She'll look at you and she'll look at him. She shows you how to get him to latch on and she says *no no. Like this* and you don't feel stupid because she's done it with nine hundred of them. She takes your temperature and she looks at what you wouldn't show to your own sister. Then she makes you a sandwich and strips the bed and puts in a load of wash and if you've got a three-year-old who's standing there with his thumb in his mouth then she'll sit down on the floor and see to him.
+## In the United States you get a hat:
 
-You'll ask her *is this normal?* about forty times. It's *yes* and *yes* and *yes dear.* Then there's one time when it isn't and she's already got the phone in her hand.
+You get a hat with a stripe on it and a bag with some samples and somebody walks you out to the car to see that you've got the right seat. Then the doors shut. Very often the next time that anyone who knows anything looks at you is in about six weeks and he'll have eleven minutes.
 
-It isn't for rich people. It's for everybody who has one and the insurance has got to pay for most of it. Nobody has to prove that she's having a rough time or that she's unfit or that she's got nobody. They just figured that if somebody'd done that then she ought to be looked after. It isn't perfect and they've been trimming the hours down some and there aren't enough women to do it. I'd put it up against anything that anybody ever built with marble.
+By one old survey about one in four women who've got jobs has been at work again by the end of two weeks. That woman's bleeding and she's got a pump in a bag that she uses in a supply closet next to a mop. Nobody should call it being tough. There's no federal law which says that she's got to be paid for a single day of it and there's nine hundred and fifty due on the first. If it isn't there then in a couple of months there are armed officers who'd put out a baby who's hardly started to hold up his head. So that's what's standing at the end of the hospital bed with her chart. Nobody ever mentions it in the class where they teach you to breathe.
 
-## Over here you get a hat:
-
-In the United States you get a hat with a stripe on it and a bag with some samples and somebody walks you out to the car to be sure that you've got the right seat. Then the doors shut. There've been people who got a bill for having *held* their own baby. The next time that anyone who knows anything looks at you is in about six weeks and he'll have eleven minutes.
-
-About one in four women who've got jobs has been back at work by the end of two weeks. She's bleeding. She's got a pump in a bag that she uses in a supply closet next to a mop. It isn't that she's tough. It's that there's no law that says that she's got to be paid for a single day of it and there's nine hundred and fifty due on the first and if it isn't there then there's a deputy with a gun who'd put a baby out who hasn't lost the stump of his cord. So that's who's standing at the end of the hospital bed with her chart. He's in every one of those rooms and nobody ever mentions him in the class where they teach you to breathe.
-
-More mothers die here than in any other country that's got this much money and a good half of the ones who do die *after* they've gone home. It's in that week and in the ones right after. It'd be a headache or a pain in her leg. She'd have thought *is this normal?* and there wasn't anybody in the kitchen.
+More mothers die in the United States than in other countries with this much money and more than half of the ones who do die *after* the birth. Maybe there was a headache or a pain in her leg. She'd have wondered whether that was normal and there wasn't anybody in the kitchen.
 
 ## What it says to you:
 
-I'd like to look at what it *says* because I think that it goes in deeper than the sandwich. When that woman hangs up her coat then what she's telling a girl of twenty-four is *you're not supposed to be able to do this by yourself.* It gets said on the very first day by somebody in a uniform with the whole country in back of her. So she won't ever have to find it out at four in the morning with her forehead against a wall.
+I'd look at what it *says* because I think that it goes in deeper than the sandwich.
 
-What the hat says is *you've got this mama!* It's on a mug. I know that it's meant to be nice. If you're the one who's crying into the diaper bag then what you hear is that everybody else has got it. You wouldn't dream of calling. You'd be the only one.
+When that woman hangs up her coat what she's telling somebody of twenty-four is that you're not supposed to be able to do this by yourself. On the very first day it gets said by somebody in a uniform with the whole country standing in the doorway with her. So nobody has to find it out at four in the morning with her forehead against a wall.
 
-It used to be that nobody'd have had to send for her. She'd have been your aunt. There'd have been nine women in and out of that kitchen and you'd have been told to stay in the bed for a month and some of them would've driven you crazy. In a good many places they do it yet. The Dutch didn't invent anything. They'd only noticed that the aunts were gone and so somebody sat down and worked out how to put one back.
+What the hat says is *you've got this mama!* People put it on a mug and I know that it's meant to be nice. If you're the one who's crying into the diaper bag then what you hear is that everybody else has got it. You wouldn't dream of calling because you'd be the only one.
+
+At one time nobody would have had to send for her because she'd have been your aunt. You'd have had nine women in and out of that kitchen and you'd have been told to stay in the bed for a month and some of them would've driven you crazy. In a good many places people do it yet. The Dutch didn't invent anything. What they'd noticed was that the aunts were gone and so somebody sat down and worked out how to put one in the kitchen again.
 
 ## I don't want a stranger in my house:
 
-*I'd have hated that. Some woman going through my drawers and telling me I'm doing it wrong. I wanted it to be just the three of us.*
+*Somebody could answer that she'd have hated that. Some woman going through her drawers and telling her that she's doing it wrong. She wanted it to be just the three of them.*
 
-Then you'd tell her and she'd stay for an hour and go. I'd want you to have it be the three of you with the shades down if that's what you'd like and I hope that nobody rang the bell.
+Then she'd say so and the woman would stay for an hour and go. If that's what she'd like then I hope that nobody rings the bell.
 
-I'd only say that there's a sort of *wanting to be alone* that's the real thing and there's another sort that's what you say when you're sitting in the middle of a wreck and you can't stand for anybody to see it. The second one's awfully common in about the first ten days. A woman who's done nine hundred of them could tell which it was before she'd gotten her boots off.
+I'd only say that there's a sort of *wanting to be alone* that's just what it sounds like. Another sort is what you say when you're sitting in the middle of a wreck and can't stand for anybody to see it. The second one's awfully common in about the first ten days. A woman who's done hundreds of them might be able to tell which it was before she'd gotten her coat off.
+
+I'd also say that it isn't perfect over there. People have been trimming the hours down and there aren't enough women to do it and the families who need it the most have often been the ones who get less.
 
 ## If you heard them bring him in:
 
-There isn't any woman with a bag. So it's you. If you heard a car door and that small awful goat noise going up the walk then don't text *let me know if you need anything!* She's going to say *I'm good!* Go and stand there on the second day with a pan of something. Don't ask to hold him. I know. Everybody who shows up wants to hold the baby and she's got to make them coffee. *I'm not here to see him. I'm here for the wash. Where's the basket?* Do the dishes and look at *her.* If she says that her head's pounding or that she's soaking through a pad in an hour or she's short of breath or her leg's hot then that isn't something to sleep off and you'd drive her in yourself. Say *she had a baby six days ago* to the first person who you see because they won't always think to ask.
+- **Where there isn't any woman with a bag it could be you:** if you're up to it then go and stand there on the second day with a pan of something. Don't text to say that she should let you know if she needs anything because she'll say that she's good.
+- **Don't ask to hold him:** "I'm not here to see him. I'm here for the wash. Where's the basket?"
+- **Look at *her*:** if her head's pounding or she's soaking through a pad in an hour or she's short of breath or her leg's hot then that isn't something to sleep off. Get her seen right away and say that she had a baby six days ago to the first person you meet because they won't always think to ask.
+- **Go again:** it's eight days and if there are four of you then it's two each.
+- **If you're somebody's boss:** tell her before she goes that she's to stay home for twelve weeks and that her pay will be there on the first and the fifteenth.
+- **If it's you in there and it isn't at all what they said:** if you think you've made some terrible mistake and you can't tell anyone because he's so little then that's something which a woman in sensible shoes would've heard before. In the United States you can call or text 1-833-852-6262 at any hour.
 
-Then go again. It's eight days. If there are four of you then it's two each and somebody could take the three-year-old to look at a truck.
+I'd been putting all of my attention on the first day because that's the one with the knock. I ought to have asked about the ninth.
 
-If you're somebody's boss then tell her before she goes that she's to stay home for twelve weeks and it'll be there on the first and the fifteenth. You might find that you've got somebody who'd walk through a wall for you.
-
-And if it's you in there with the shades down and it isn't at all what they said and you feel as though you'd made some terrible mistake and you can't tell anyone because he's so little then I'd like for you to know that a woman in sensible shoes would've heard that one about twice a month. She'd sit right down on the edge of the bed. She wouldn't be shocked. *That's a good many people* she'd say. *Give him here. When did you last eat?*
-
-It's eight in the morning. There's a knock. You've got one arm in your robe and you look like something that the tide left and you're about to say that you're fine.
-
-It's that woman from across the way. You've never said two words to her. She must be seventy. She's got her sleeves pushed up and she's looking right past you.
-
-*Go back to bed* she says. *Where's the basket?*
+On the ninth she isn't there. There's no uniform in the hall. The young woman gets up at ten to six with him hollering and she's got one arm in her robe and she goes in and picks him up. She turns his head a little. *No no. Like this.* The voice is in there now and it'll be there with the next one and it'll be there in thirty years when somebody across the way has brought one home and hasn't put the trash out since Tuesday. Without having to think about it she'll push up her sleeves and go over and ask for the basket.
 
 ## Where the facts are from:
 

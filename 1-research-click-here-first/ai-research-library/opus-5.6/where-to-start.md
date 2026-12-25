@@ -161,7 +161,7 @@ These are about how. There are things to say in them and they've been written so
 - [Say the boundary back](general-reflections/say-the-boundary-back.md)
 - [The Second Question](novels/the-second-question/README.md)
 - [But What About](novels/but-what-about/README.md)
-- [Six of them wanted to really talk](general-reflections/six-of-them-wanted-to-really-talk.md)
+- [Six of them wanted to talk about something that mattered](general-reflections/six-of-them-wanted-to-really-talk.md)
 - [How to sit next to him at Christmas dinner](general-reflections/how-to-sit-next-to-him-at-christmas-dinner.md)
 
 ## If you'd like to know why people get put out of their homes:

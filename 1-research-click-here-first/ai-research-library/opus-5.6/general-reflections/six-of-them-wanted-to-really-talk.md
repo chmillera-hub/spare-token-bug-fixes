@@ -1,46 +1,49 @@
-# Six of them wanted to really talk
+# Six of them wanted to talk about something that mattered
 
-**Emotional energy:** Standing by somebody's bookcase with a cup in your hand and nodding at a story about a boat.
+**Emotional energy:** You're standing by somebody's bookcase with a cup in your hand and nodding at a story about a boat.
 
-## Who's in the room:
-
-I made a party with forty people in it and I put six in there who'd give nearly anything to have somebody say one true thing to them. The rest are perfectly happy with the boat. I didn't mark them in any way because nobody's ever marked. They've all got the same cup and the same face on and each of the six has looked around that room and decided that he's the only one. So he does what a person does who's the only one and he asks somebody how the parking was.
-
-Everybody gets around to about seven people in a night. So I ran that party twenty thousand times and I counted how often any two of the six found each other and if nobody said anything then it was *never.* It wasn't that they didn't meet. On two nights out of three any one of them had been standing right next to one of the others. They'd talked to each other! They'd done the parking and what's good on television and each of them had gone home afterward and thought *it was nice but there wasn't anybody there.*
-
-I think that this might be the saddest number that I've gotten out of one of these because it's so easy to see how it would feel from inside. You'd have gone to eleven parties like that and you'd have the evidence. Nobody wants to talk about anything real. You've checked.
+I made a party out of a small program with forty people in it and I put six in there who'd give nearly anything to have somebody say one true thing to them. The rest are perfectly happy with the boat. I didn't mark them in any way because nobody's ever marked. All of them have got the same cup and the same face on and each of the six has looked around that room and decided that he's the only one. So he does what a person does who's the only one and he asks somebody how the parking was. Everybody gets around to about seven people in a night. I ran that party twenty thousand times and counted how often any two of the six found each other and if nobody said anything then it was *never.* The trouble wasn't that they didn't meet. On two nights out of three any one of them had been standing right next to one of the others. The two of them had talked to each other and each had gone home and thought that there wasn't anybody there. I'd like to say what changed that number because it's a good deal less than people suppose.
 
 ## Then somebody says so:
 
-I let them say it. It didn't have to be much and I didn't make anyone get up on a chair. When one of them was standing there with a person he'd say it about one time in twenty. *I'm no good at this part. I'd rather hear what's been on your mind.* That was enough so that on one night out of four somebody found somebody. If they each did it half of the time then it was ninety-two nights in a hundred. If they always did then on a usual night four of the six went home with a person.
+I let them say it and it didn't have to be much.
 
-But here's the one that I liked. I left five of them hiding and I had only *one* say it and he said it to everybody who he got to. He got to seven people. Most of them had no idea what to do with it and they looked for the chips. And on sixty-five nights out of a hundred he found one because she'd been standing there nodding at the boat. She didn't have to be brave at all. She only had to hear it and say "oh thank *God.*"
+When one of them was standing there with a person he'd say it about one time in twenty. "I'm no good at this part. I'd rather hear what's been on your mind." That was enough so that on one night out of four somebody found somebody. If each of them did it half of the time then it was ninety-two nights in a hundred.
 
-So you don't need for the room to change. It takes one who'll go first and it's worth more than he'd ever guess since he's not only looking for somebody. He's a light that somebody else could find.
+The one that I liked was another. I left five of them hiding and I had only *one* say it and he said it to everybody he got to. Most of the seven people he got to had no idea what to do with it and they looked for the chips. On sixty-five nights out of a hundred he found one all the same because she'd been standing there nodding at the boat. That one didn't have to be brave at all because she only had to hear it and say "oh thank *God.*"
 
-## Why everybody's been told the opposite:
+So you don't need for the room to change. It takes one who'll go first and he's worth more than he'd ever guess since he's not only looking for somebody. He's a light that somebody else could find.
 
-If you ask people how you're supposed to do it then they'll all tell you to start small. Talk about the weather and work your way up. Don't scare anybody. Let it happen by itself. And I can see why they'd say that because if you say something true right off then about six out of seven people are going to look for the chips and it stings each time. But think about what the advice *does.* It makes every one of those six put on the same face as the thirty-four. It tells the only people in the room who could recognize each other to dress up as somebody else. You couldn't think of a better way to be sure that nobody ever found anyone if you worked on it all night.
+## The usual advice:
 
-And the small talk doesn't work its way up. That's what I'd like to say to whoever's giving that advice. You've had nine years of it with the man in the next office and you know about his gutters. It isn't a staircase. It's a *floor.*
+If you ask how you're supposed to do it then nearly everybody will tell you to start small. Talk about the weather and work your way up and don't scare anybody.
 
-There's something that you'd lose by saying it. I don't want to pretend that there isn't. You could get a look. Somebody might tell somebody that you were intense. If it's at work then it's a bit more than a look because the wrong person could decide that you're strange and he might have something to do with whether you've got a job and then it's your rent. A great many people learned to talk about parking because it wasn't safe not to. If nobody could ever put you out of your home over being thought odd then I believe that about half of the masks in the country would be on the floor by the weekend.
+I can see why they'd say that because if you say something true right off then a good many people are going to look for the chips and it stings each time. Think about what the advice *does* though. Every one of those six puts on the same face as the thirty-four. The advice tells the only people in the room who could recognize each other to dress up as somebody else. If you'd worked on it all night you couldn't think of a better way to be certain that nobody ever found anyone.
+
+The small talk doesn't necessarily work its way up either. You may have had nine years of it with the man in the next office and you know about his gutters. For some people it's a staircase. For a good many it turns out to be a *floor.*
+
+You'd lose something by saying it and I don't want to pretend otherwise. You could get a look. If it's at work then it's more than a look because the wrong person could decide that you're strange and he might have something to do with whether you've got a job and then it's your rent. A great many people learned to talk about parking because it wasn't safe not to. If nobody could ever be put out of his home over being thought odd then I believe that a lot of the masks in the country would be on the floor by the weekend.
 
 ## You can't just dump on people:
 
-*There's nothing worse than a stranger who tells you his whole life story in the first five minutes. It's too much. People need time to warm up.*
+*Someone who disagrees could say that there's nothing worse than a stranger who tells you his whole life story in the first five minutes. People need time to warm up.*
 
-That fellow's real and I've got some sympathy for whoever's stuck by the bookcase with him. But he's not doing what I'm talking about. He isn't looking to see who you are. He's got a load on and you've got ears. What the one in my party says is *short* and then he stops and it's got a door in it that you can walk through or not. "I'd rather hear what's been on your mind." You could say "oh nothing much" and he'd nod and ask you where the bathroom is and there's no harm done. It cost the both of you about four seconds. I'd call that a good deal more polite than forty minutes of boat.
+That man exists and I've got some sympathy for whoever's stuck by the bookcase with him. He's not doing what I'm talking about though. That man isn't looking to see who you are because he's got a load on and you've got ears.
 
-And he's not trying to get anything out of the thirty-four. They're having a fine time and nobody ought to drag them out of it. He's only putting up a sign so that the one who's looking for it can read it.
+What the one in my party says is *short* and then he stops. That sentence has got a door in it that you can walk through or not. You could tell him "oh nothing much" and he'd nod and ask you where the bathroom is and there's no harm done. It cost both of you about four seconds and I'd call that a good deal more polite than forty minutes of boat.
+
+He's not trying to get anything out of the thirty-four either. They're having a fine time and nobody ought to drag them out of it. He's only putting up a sign so that the one who's looking for it can read it.
 
 ## One sentence:
 
-If you're one of the six then you might work out what yours is before you go. It ought to be so short that you could say it to the back of somebody's head at a coat rack. Say what you like and not what's wrong with everything else. *I like it when people tell me what they're really thinking about. I'm looking for somebody who'd rather sit on the back steps and talk. Ask me something that you'd actually like to know.* Then say it to all seven. Don't try to guess which one she is because you can't and you've been guessing wrong. She's got the same cup.
+- **Work out what yours is before you go:** it ought to be so short that you could say it at a coat rack. Say what you like and not what's wrong with everything else. "I'm looking for somebody who'd rather sit on the steps and talk." "Ask me something that you'd like to know."
+- **Then say it to all seven:** don't try to guess which one she is because you can't. She's got the same cup.
+- **It might not be any of them on that night:** in my program it was nobody on thirty-five nights in a hundred and I'd made that party up with *six* in it. There might be rooms with none. I wouldn't tell somebody who's tried it forty times that he's doing it wrong.
+- **You can also be the one who *answers*:** somebody's going to say an odd true thing to you by a bookcase someday. For half of a second you could go either way and everything in you will want to ask him about the parking.
 
-It might not be any of them on that night. In my program it was nobody on thirty-five nights in a hundred and I made that party up with *six* in it. I don't know how many there are in yours. There might be a good many rooms with none and I wouldn't tell somebody who's tried it forty times that he's doing it wrong. I'd only say that the odds with a sign up are something and that the odds without one were zero in twenty thousand.
+I'd built that program in order to find out about the six and I'd been treating the rest of them as furniture. I wrote *thirty-four who like the boat* and never gave it another thought.
 
-And if you're not ready to be the one with the sign then you could be the one who *answers.* It's a good job too. Somebody's going to say an odd true thing to you by a bookcase someday and there'll be that half of a second where you could go either way and everything in you will want to ask him about the parking. He doesn't know that you're one. You could just tell him.
+How would I know though? I made those people up and so I get to say. At a party that somebody's giving on Saturday the only evidence is that they're talking about a boat. That's the very same evidence that there is about the six. So the count in the program's really a count of how many I'd *decided* on. I put it at six because it seemed about right. I'd gotten that idea from what people have written about rooms in which nobody had said anything.
 
 ## Where the facts are from:
 
