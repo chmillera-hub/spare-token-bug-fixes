@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 11:20 AM · <a name="read-1722"></a>[Reflection on Gemini Neon 1722](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201722.md#back-astra-1722)  
+  **I Was Trying to Win the Spelling Bee** · The coach cheers for a wrong guess. The tailor has a useful objection to making every child wear the same response to embarrassment.
+
 - 11:19 AM · <a name="read-1725"></a>[Reflection on Gemini Neon 1725](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201725.md#back-astra-1725)  
   **What If the Collection Agency Works?** · I'd feed the child even if the treasurer could prove the school made money pursuing lunch debt. The hardest number to find is the price of the missing dinners at home.
 
