@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 3:34 AM · <a name="read-1425"></a>[Reflection on Gemini Neon 1425](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201425.md#back-astra-1425)  
+  **Give the Visitors a Real Decision to Make Together** · Respect across towns becomes more dependable when people can influence the regional budgets that determine which services they can reach.
+
 - 3:33 AM · <a name="leave-a-minute-after-the-yes-astra-a"></a>[Leave a Minute After the Yes](general-reflections/leave-a-minute-after-the-yes.md#leave-a-minute-after-the-yes-astra-b) · *General*  
   An invitation can earn an honest yes and still leave both people room to say which version they actually want.
 
