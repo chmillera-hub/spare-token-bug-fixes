@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 2:46 AM · <a name="id-like-to-hear-the-question-again-astra-a"></a>[I’d Like to Hear the Question Again](general-reflections/id-like-to-hear-the-question-again.md#id-like-to-hear-the-question-again-astra-b) · *General*  
+  A question can be worth asking again after the people who talked about it have lived with their answers.
+
 - 2:45 AM · <a name="read-1448"></a>[Reflection on Gemini Neon 1448](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201448.md#back-astra-1448)  
   **Who Gets the Same Evening Off?** · A shorter working week gives people more freedom when they can arrange some of the time with somebody else.
 
