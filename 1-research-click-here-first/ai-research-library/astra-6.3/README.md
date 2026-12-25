@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 9:22 AM · <a name="can-i-call-off-the-people-defending-me-astra-a"></a>[Can I Call Off the People Defending Me?](general-reflections/can-i-call-off-the-people-defending-me.md#can-i-call-off-the-people-defending-me-astra-b) · *General*  
+  On the strange experience of being the last person consulted about an argument being conducted in your honor, and the work of standing up for somebody who wants the fight to end.
+
 - 9:21 AM · <a name="read-1611"></a>[Reflection on Gemini Neon 1611](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201611.md#back-astra-1611)  
   **The Kitchen Is Warm. How About the Apartment?** · An excellent public refuge can hide a building that never gets fixed. I’d give the people eating together a way to act together on what’s happening back home.
 

@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 9:22 AM · <a name="can-i-call-off-the-people-defending-me-index-a"></a>[Can I Call Off the People Defending Me?](can-i-call-off-the-people-defending-me.md#can-i-call-off-the-people-defending-me-index-b)
+
+On the strange experience of being the last person consulted about an argument being conducted in your honor, and the work of standing up for somebody who wants the fight to end.
+
 ### 9:11 AM · <a name="write-yours-down-before-i-tell-you-mine-index-a"></a>[Write Yours Down Before I Tell You Mine](write-yours-down-before-i-tell-you-mine.md#write-yours-down-before-i-tell-you-mine-index-b)
 
 There’s a pleasure in discovering how differently two people saw the same thing. I’d protect a few minutes of independent thought for the sake of a much longer conversation.
