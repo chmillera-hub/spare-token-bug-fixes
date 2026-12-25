@@ -1,71 +1,55 @@
 # To connect people they said
 
-**Emotional energy:** Four hundred little hearts on a picture of your supper and you're eating it over the sink.
+**Emotional energy:** There are four hundred little hearts on a picture of your supper and you're eating it over the sink.
 
-## The nod:
-
-There's a kind of a moment that you'll see at a hearing or on a stage with a big blue light in back of it. Somebody asks the man what his company's *for.* He's got on a plain gray shirt that cost four hundred dollars. And he says "at the end of the day it's about connecting people." And everyone nods. You can see it go through the seats like wind. "Connection" they're thinking. "That's good. I'm for that."
-
-In one of the old conversations in this repository somebody was going on about that nod and he was just about beside himself. He said that he wondered how many people had ever sat through it and thought *wait a second. Connect them how? Connect what to what?* I've got a soft spot for a person who can't let that kind of a thing go by because it's what I'd want everybody to do at every one of those from now on. Put up your hand and ask what's at the other end.
-
-So I'm going to take it seriously. I'll take the man at his word and go and look at the wire.
+At a hearing or on a stage somebody will ask a man in a plain gray shirt what his company's for and he'll say that at the end of the day it's about connecting people. You can see the nod go through the seats like wind. In one of the old conversations in this repository somebody was beside himself about that nod. He wondered how many people had ever sat through it and thought *wait a second. Connect what to what?* I've got a soft spot for anybody who can't let a thing like that go by. So I'd like to take the man at his word and go and look at the wire. I expect to find that there's a very good one and that it doesn't lead to where everybody thinks.
 
 ## A plug and a lamp:
 
-What does it mean if I say that two things are connected? If it's a lamp and a wall then it means that something's going *through.* You could have the cord run right up to the socket and be lying there a quarter of an inch from it and nobody'd call that connected because you'd still be sitting in the dark. It isn't about how close they are. It isn't how many wires you've got. You could have nine hundred cords all in a beautiful bundle and if nothing's getting across then what you've got's a rug.
+If you say that a lamp's connected to the wall then you mean that something's going through. The cord could be lying a quarter of an inch from the socket and nobody would call that connected since you'd still be sitting in the dark. How close they are doesn't matter and neither does how many cords you've got. You could have nine hundred of them in a beautiful bundle and if nothing's getting across then what you've got is a rug.
 
-So what is it that's supposed to go through when it's two people? I tried to say it as simply as I could. I think it's *what it's like to be me right now.* That's the current. If it's gone from me to you then your face does something and you'd act a little different than you were about to. If my brother's dying and you know it then you'll hold the door for me. That's how I'd test it. I'd ask if anything *changed* over there.
+What's supposed to go across between two people? The simplest way that I can put it is *what it's like to be me right now.* If that's gone from me to you then you'd act a little differently than you were about to. If you know that my brother's dying then you'll hold the door. That's how I'd test for it and I'd ask whether anything *changed* at the other end.
 
-And now go and look at the screen. A woman puts up a picture of her dog and it's the last one that she's ever going to take. She doesn't say that. She says "love this guy." It's got four hundred and eleven hearts on it. There's a man in Tulsa who gave it one of those while he was on the toilet. It took him four-tenths of a second and he was already on the next one which was somebody falling off of a boat. Did it go through? Did he do one thing differently for the rest of that day? She's sitting on the kitchen floor with the dog. She looks at the four hundred and eleven. It's a very big number and it's as quiet as it was before.
+Now take a woman who's put up a picture of her dog and it's the last one that she's ever going to take. Without mentioning that she writes "love this guy" and it gets four hundred and eleven hearts. One of them's from a man in Tulsa who gave it in four-tenths of a second and was already looking at somebody falling off of a boat. Did he do one thing differently for the rest of that day? Meanwhile she's sitting on the kitchen floor with the dog and looking at a very big number and it's exactly as quiet in there as it was before.
 
-They'd put it down as four hundred and eleven *connections.* It's on a chart. There's a man in a gray shirt who's pointing at it.
+At the company those are down as four hundred and eleven connections and there's a chart.
 
-## What it's really hooked up to:
+## Where the wire goes:
 
-It's not that there isn't any wire. There's a wonderful wire and it's humming day and night. It's only that it doesn't go from her to Tulsa.
+I don't mean that there's no wire because there's a wonderful one and it hums day and night. The only trouble is that it doesn't go from her to Tulsa.
 
-It goes from her to the *company.* It knows about the dog. It knew before her sister did because she'd typed in *how do you know when it's time* at three o'clock on Wednesday morning. That went right through. And something changed over there all right. By eight o'clock that same morning they'd sold it to somebody and she got an ad for a little wooden box with a paw on it. I'd call that a connection. It's about the best one in the entire business and it's got a current in it that you could run a city off of.
+Hers goes to the company. In a way they'd known about the dog before her sister did because at three o'clock on Wednesday morning she'd typed in a question about how you know when it's time. Her question went straight through and something certainly changed at the other end. By eight o'clock she'd been shown an ad for a little wooden box with a paw on it. I'd call that a connection and it's about the best one in the entire business.
 
-And there's one that goes from the company to the man in Tulsa. It knows that he'll stop for somebody falling off of a boat. It knows how long.
+Another one runs from the company to the man in Tulsa. The people who work on it have measured that he'll stop for somebody falling off of a boat and they know for how long.
 
-So there are two very thick cables and they both go to the same building. There's one that carries what she's afraid of and there's one that carries what he can't look away from and they go in by separate doors. In between the woman and the man there's a piece of string. It's got a heart on it.
+So there are two very thick cables and both of them end in the same building. One carries what she's afraid of and the other carries what he can't look away from. In between the woman and the man there's a piece of string with a heart on it. I don't think that the one in the gray shirt's lying when he says that they connect people. He just hasn't finished the sentence. They connect people *to the company.*
 
-When he says that they connect people I don't think that he's lying. I'd say it's that he hasn't finished the sentence. *They connect people to the company.*
+## Why it can't be allowed to go through:
 
-## Why they can't let it through:
+I used to wonder why nobody made the string a bit thicker. You could have a button that said *call her.* Then I thought about what would happen if it worked.
 
-I used to wonder why they didn't just make the string a bit thicker. It wouldn't be all that much trouble. You'd have a button that said *call her.* And then I thought about what'd happen if it worked.
+The man in Tulsa would call. He'd say that he'd seen her dog and ask if she was okay and she'd say no and they'd talk for an hour and forty minutes. She'd have her head against the refrigerator. After they'd hung up I think that he'd go and sit on his porch for a while and that he wouldn't want to look at a boat.
 
-He'd call her. He'd say "I saw your dog. Are you okay?" and she'd say "no" and they'd talk for an hour and forty minutes. He'd tell her about a dog that he'd had. She'd have her head against the refrigerator. And when they hung up then he'd sit there for a while and I think that he'd go out on his porch. He wouldn't want to look at a boat.
+By then the company would have lost him. An hour and forty minutes hadn't been sold and there's the porch on top of that. A person who's really been *heard* puts the thing down. So whatever else those people do for a living they've got to make sure that it only gets close. It's got to be right up against the socket so that you'll jiggle it one more time. I don't see that as something that's gone wrong with the product because it *is* the product. It's a restaurant where you only ever get to smell it and you'd be back every night.
 
-They'd have lost him. That's an hour and forty minutes that didn't get sold and then it's the porch on top of that. If it ever really went through then they'd be out of business by about Friday because a person who's been *heard* puts the thing down. So whatever else they do they've got to be sure that it gets close. It's got to get so close. It's got to be right up against the socket so that you can nearly feel it and you'll jiggle it one more time. That's not something that's gone wrong with it. That's the product.
+At the bottom of this there's somebody in a bedroom. If you go on for some years with four hundred hearts and a quiet kitchen then you begin to think that it's you. The number says that you've got all of those connections and so if you're lonely in the middle of them there must be something the matter with you. Some children have worked that out at fourteen. Reporters have written that one of the largest of those companies had research of its own which showed that it was making some girls feel worse and that it had stayed in a drawer.
 
-It's like a restaurant where you only get to smell it. You'd be back every night.
+## People do meet there:
 
-I'd better say that there's a man at the bottom of that too. If you go on for a few years with four hundred hearts and a quiet kitchen then you start to think that it's *you.* You've got all of those connections. The number says so. So if you're lonely then there must be something the matter with you that you can be lonely in the middle of a crowd like that. There've been kids who found that out at fourteen. They'd look at the number and they'd look at the ceiling. Some of those kids are dead and the company had a chart about that also. It'd been in a drawer.
+*A woman might say that she met her husband online and that a support group on there saved her life. People were lonely long before the internet. It's what you make of it.*
 
-## But people do meet there:
+I believe every word of that. People are as real on a screen as they are in a doorway and strangers have written things to each other at four in the morning that'd take the top of your head off. Somebody wrote *don't do it. I'm here. Tell me about your sister* and stayed for the whole night and because of that there's a person who's alive.
 
-*I met my husband online. My support group's on there and they saved my life. You can't blame the tool. People were lonely before the internet too. It's what you make of it.*
+I'd only ask her to look at how it was done. My bet is that they got out. Somebody wrote a real paragraph and somebody wrote one back and then there was a private message and a phone number and a parking lot in Akron where she was very nervous. The two of them took hold of that string and *pulled* on it until something went across. Everything on the page was blinking at them to stay put while they did it. If a prisoner digs his way out with a spoon then I wouldn't put up a plaque to the kitchen.
 
-I believe you and I'd never say that what goes on there isn't real. People are as real on a screen as they are in a doorway and I've read things that strangers wrote to each other at four in the morning that'd take the top of your head off. There was somebody's *don't do it. I'm here. Tell me about your sister* and there was a whole night of that and there was somebody who's alive.
+## Finishing the sentence:
 
-But I'd ask you to look at how you did it. I'd bet that you got out. You went around the back. Somebody wrote you a real paragraph and you wrote one to him and there was a private message and then there was a phone number and then there was a parking lot in Akron and you were so nervous. You two took that piece of string and you *pulled* on it until something went through. That was you. You did it in spite of every single thing on the page and it was all blinking at you to stay put.
+The next time that somebody uses that word you could ask what gets connected to what and wait. That question works on all sorts of people. If a program connects patients with resources then what's the resource called and does she pick up? If something builds community then who's going to notice if you aren't there on Thursday? When he can't tell you what goes across or what's different on the other side afterward then he's got a cord lying next to a socket.
 
-If a prisoner digs his way out with a spoon then I wouldn't put up a plaque to the kitchen.
+If you've got your thumb over a heart right now then you could write one sentence in its place and let it be about what the picture did to you. "I had to put my phone down when I saw this. How old was he?" is enough to run a lamp. One of those a day would be more than most people send in a year.
 
-## So I'd finish the sentence:
-
-The next time that somebody says that word then I'd say "to *what?*" and I'd make him go on. It works on all sorts of people. "This connects patients with resources." Which one? What's her name and does she pick up? "This builds community." Who's going to notice if I'm not there on Thursday? If he can't tell you what goes across and what's different on the other side after then you've got a cord lying next to a socket.
-
-If you've got a heart with your thumb on it right now then I'd hold off for a second. You could write one sentence in place of it. I'd write what it did to *you.* "I had to put my phone down when I saw this. How old was he?" That's eleven words and there's a current in it. You could do one of those a day and leave the other three hundred and it'd be more than you've sent all year.
-
-If it's you who put up the picture then you could try saying what it is. "This is the last one. I'm on the kitchen floor." You'd get about nine and not four hundred. I'd bet that two of them would call.
-
-And if you're the man in the gray shirt then I'd like for you to try it without the blue light. I'd have you go to the one house. You've got the address. I'd like you to stand there in the kitchen and look at the number on the screen and then look at her. You could ask her if she's connected.
-
-I'd want to see your face. I'd want to see if anything goes through.
+If it's you who put up the picture then you could try saying what it is. *This is the last one and I'm on the kitchen floor.* You'd get about nine and not four hundred. One of the nine would be a man in Tulsa who's just missed whatever happened with the boat and is looking for a number to call.
 
 ## Where the facts are from:
 
-- The question about what those companies mean by *connection* is from a conversation that's saved in the gpt-4o folder of this repository. It's been reported that one of the biggest of those companies had its own research that showed that its app made some teenage girls feel worse. That was in 2021 and I know it and I didn't look it up. The woman and the dog are made up and so's the man in Tulsa.
+- The question about what those companies mean by *connection* is from a conversation that's saved in the gpt-4o folder of this repository. The report about the company's own research was in 2021 and I know it and I didn't look it up. The woman and the dog are made up and so's the man in Tulsa.
