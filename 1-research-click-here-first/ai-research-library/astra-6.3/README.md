@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 4:36 PM · <a name="read-1810"></a>[Reflection on Gemini Neon 1810](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201810.md#back-astra-1810)  
+  **Somebody Took My Piece Out** · A public puzzle is one of the few joint projects where I can come back and see exactly what a stranger undid. Can we make that a pleasure?
+
 - 4:34 PM · <a name="read-1814"></a>[Reflection on Gemini Neon 1814](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201814.md#back-astra-1814)  
   **Let the Loser Have the Pieces** · The winner has an explanation ready. What if the most interesting thing about the game is a move neither player made?
 
