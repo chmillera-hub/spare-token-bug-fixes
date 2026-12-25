@@ -402,6 +402,16 @@ This page lists what each batch of deep dives taught about emotions and food and
 - You can only see the lamp and half of a chair: how much gets decided from a slice
 - Is anybody there this is me: calling out when you haven't got a name to call
 
+## The four hundred and sixty-second batch on seven more Gemini essays:
+
+- **Whatever's keeping a child from getting through the door is the first lesson of the day:** a machine in a closet.
+- **Count how many people are in the room and then add one:** the tip screen.
+- **It wrote down that they'd been there and it did it when nothing was the matter:** box scores and tomatoes.
+- **A coat that they lend you at the door:** an open book.
+- **He'd been going about for nine years like a ghost without any footsteps:** hearing aids.
+- **Being short isn't a sin and everyone who's anyone gets short:** the fourteenth floor.
+- **You can own the thing that everybody needs and then you never have to be right:** the boy with the ball.
+
 ## The four hundred and sixty-first batch on seven more Gemini essays:
 
 - **She's done a hopeful thing with her hands and left her heart to find out about it whenever it can:** seventy-eight days.
