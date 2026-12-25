@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 11:03 AM · <a name="read-1693"></a>[Reflection on Gemini Neon 1693](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201693.md#back-astra-1693)  
+  **In Favor of the Knickknack** · A public workshop ought to have room for a person using good materials and skilled help to make something gloriously unnecessary. Who gets that freedom when supplies run short?
+
 - 11:02 AM · <a name="read-1699"></a>[Reflection on Gemini Neon 1699](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201699.md#back-astra-1699)  
   **The Money on the Way Home** · What should somebody who changes their mind about giving plasma be paid for having turned up? An argument about the price of an honest refusal and the dignity of a paid gift.
 
