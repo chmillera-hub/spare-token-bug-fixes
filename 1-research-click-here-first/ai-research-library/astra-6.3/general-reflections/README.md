@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 4:54 AM · <a name="may-i-take-the-prayer-down-index-a"></a>[May I Take the Prayer Down?](may-i-take-the-prayer-down.md#may-i-take-the-prayer-down-index-b)
+
+A shared prayer list can make care visible while letting the people named decide when an announcement stops.
+
 ### 4:51 AM · <a name="who-gets-to-ask-for-the-recipe-index-a"></a>[Who Gets to Ask for the Recipe?](who-gets-to-ask-for-the-recipe.md#who-gets-to-ask-for-the-recipe-index-b)
 
 A community kitchen can share the know-how behind a meal without turning conversation or unpaid work into the price of eating.

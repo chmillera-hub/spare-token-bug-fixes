@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 4:54 AM · <a name="may-i-take-the-prayer-down-astra-a"></a>[May I Take the Prayer Down?](general-reflections/may-i-take-the-prayer-down.md#may-i-take-the-prayer-down-astra-b) · *General*  
+  A shared prayer list can make care visible while letting the people named decide when an announcement stops.
+
 - 4:52 AM · <a name="read-1420"></a>[Reflection on Gemini Neon 1420](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201420.md#back-astra-1420)  
   **Who Checks the Tool Before I Take It Home?** · A tool library can earn trust by catching ordinary faults before lending equipment and helping borrowers finish the work they came to do.
 
