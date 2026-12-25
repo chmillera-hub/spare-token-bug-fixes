@@ -1,91 +1,51 @@
 # The statues walked
 
-**Emotional energy:** A rope in both hands and somebody's shoulder on either side. *Heave.* A stone face as big as a house tips to the left. *Heave.* It tips to the right. It's *moving.*
+**Emotional energy:** You've got a rope in both hands and somebody's shoulder on either side of you. Everybody pulls and a stone face as big as a house tips to the left and then it tips to the right and you realize that it's *moving.*
 
-## How did they do it:
+On an island far out in the Pacific there are nearly a thousand great stone figures. Some of them are as tall as a three-story building and they'd been carved in one quarry and had ended up miles away. When visitors from Europe and America arrived they wanted to know how anybody could've done it. The people who lived there told them. They said that the statues had walked. The visitors thought that this was charming and they wrote it down under *legends* and then they spent about a hundred years working out theories with logs and sledges and rafts. I'd like to use that notebook as an example because I think that there's one like it in nearly every office and family. The answer's in there and it's been filed as something else.
 
-There's an island way out in the Pacific. It's about the farthest that you could get from anybody. And there are nearly a thousand great big stone heads on it. Some of them are as tall as a three-story house. They were carved in the one place and they're standing all over the island miles from there.
+## They'd been told exactly how it was done:
 
-People went crazy trying to figure out how. There weren't any horses. They didn't have wheels. There were some very smart men who came with notebooks. One of them thought it was a lost race of giants. There was a man who got rich saying that it was *spacemen.* They came up with logs and sleds and there's a whole story that goes around about how the people there were so foolish that they cut down every tree to roll them on and they starved.
+In time somebody looked more closely at the figures that had fallen over beside the old roads. The ones along the road aren't quite the same shape as the ones that are standing at the end of it. They lean forward and they're heavy and around at the bottom and the base is curved like the bottom of a rocking chair. You couldn't stand one of those on a platform without fixing it first. They'd been carved that way for the journey.
 
-And every single one of those men had asked. They'd say to somebody who lived there *how did your grandfathers move them?*
+In 2012 some archaeologists made a copy that weighed about five tons. They tied one rope on each side of the head and one at the back. Eighteen people who'd never done it before pulled first on one side and then on the other and it rocked and twisted a little each time and waddled forward down the track. It went about a hundred yards in forty minutes and somebody was chanting to keep them together. If you've ever moved a refrigerator then you've done it yourself.
 
-*They walked* they'd say.
+It *walked.* There isn't a better verb in English for what it did. The people whom nobody had believed hadn't been telling a story. They'd given a short and accurate engineering report and the engineer who was listening had written it down as poetry.
 
-The man would write that down in his notebook under *legends.*
-
-They told him over and over for about two hundred years. *They walked.* They had a word for it. They had a *song.* He'd nod. He'd be so polite and he'd go off to measure something.
-
-## They walked:
-
-Somebody finally tried it. They looked at the ones that had fallen over along the road and noticed that they're shaped funny. They've got a big round belly and they lean forward. The bottom's curved like the bottom of an egg.
-
-So they made one and they stood it up. They tied three ropes around the head. There was a bunch of people on the left and a bunch on the right and some in back to keep it from going over on its face. And the ones on the left pulled. It tipped. It rocked up on its edge and since it leans and since it's got that belly it swung around a little and came down about a foot in front of where it'd been. *Thud.* Then the ones on the right pulled. *Thud.*
-
-It walked. It went waddling along like somebody's fat uncle. It took eighteen people and some rope. They got it to go the length of a football field in under an hour. They were *singing* because that's how you'd keep together. It was the song.
-
-So the people there hadn't been telling a legend. They'd been giving *directions.*
+I ought to say that not everybody's satisfied that all of them were moved like that. The very largest would've been a different matter. It's still the only method that anybody who lived there ever described.
 
 ## Who gets put under legends:
 
-I can't quit thinking about that notebook.
+I've wondered what would've had to be different for the visitor to say *walked? Show me.* If a man in a suit with a degree had told him so then I believe that he'd have asked for a rope.
 
-He'd come for eleven thousand miles to find out how it was done and somebody told him on the first day. It cost him nothing. She was probably hanging up her wash. And he couldn't *hear* it. He'd got a picture in his head already of what somebody who knows something looks like and she wasn't it.
+So the filing had nothing to do with the statement. It was done on the basis of who'd said it. Somebody had decided before he got off of the boat that these were the sort of people who have beliefs and that he himself was from the sort who've got explanations. After that they could've handed him a drawing with measurements on it.
 
-It happens every day of the week.
+It gets worse than embarrassing when you look at what else went under that heading. In the 1860s slave ships from Peru took a large part of the population away and most of them died. The few who were sent back brought smallpox. By 1877 there were about a hundred and eleven people left on the entire island. A tradition of how to move an eighty-ton stone had been in somebody's head and she'd been put on a ship. For a long time afterward schoolchildren in other countries were taught that the islanders had ruined themselves by cutting down all of their trees to roll statues on. A good many researchers now think that this isn't what happened. The people who'd been robbed had been put down as the ones who did it.
 
-There's a mother in an emergency room who says *something's wrong with him.* *What are his symptoms?* they say. *I don't know. He's not himself.* They write down *mother anxious.*
+## Other notebooks:
 
-There's a janitor who told them that the boiler was making a noise.
+Native people in California told the men who'd taken over their land that you've got to light small fires on purpose. They'd been doing it for thousands of years and it was made a crime. The forest grew thick and dry for about a century. Now there are fires that can be seen from space and some of the same agencies have begun to ask the grandchildren of those people to teach them how.
 
-There's a man on a corner who could tell you just exactly how somebody winds up on a corner. He's got it down to the day. There's a conference about it going on right behind him in the hotel. It's four hundred dollars. They've got a panel. Nobody's asked him except to move.
+A nurse writes that the mother says that he *isn't himself.* A tenant tells the inspector that the wall's breathing. Your grandmother said that it was going to rain because of her knee. *They're making everybody sick in there* say the workers from the paint shop and somebody makes a note about morale.
 
-There are people who've lived in the same valley since the ice melted and they said *you've got to burn it a little every year or it'll all go at once.* That was put down under *superstition.* You've seen the smoke.
+What all of those have in common is that a person who was right next to the thing had described it in her own words. If you'd like to find out something that nobody knows then I'd go through the page at the back where people have written down what they didn't believe.
 
-If somebody's poor or they've got an accent or they're nine or they're crying then whatever they say goes in the back of the notebook. It isn't that people don't ask. They'll *ask.* They've got a clipboard. It's that the answer comes in and there's nobody at that desk.
+## Doesn't that make every story true?
 
-*Well you can't believe every old story! Some of it IS just legends!*
+*A reader might say that you can't take everything that anybody tells you as a fact. People have also said that the moon's made of cheese and that thunder's somebody bowling.*
 
-That's so. I don't know that everything in the notebook would walk.
+I wouldn't take it as a fact. What I'd do is to take it as a *report* and that only means that I'd ask one more question before I put it in a drawer. How do you mean? What did it look like when it walked? If there's nothing there then you'll know within a minute or two. The man with the notebook didn't believe too little. He'd stopped being curious one question too early and he'd put it down to being careful.
 
-I'd only say to *try* it. It took them two hundred years to get around to some rope. If a person tells you how something works and they live there then you could do worse than to go out in the yard and see. If it falls on its face then you've lost an afternoon.
+## How it goes:
 
-And I'd look out for one thing. When somebody says that the people who lived there were too dumb to take care of themselves then I'd go and see who's saying it and who'd just come in on a boat. There was a whole lot that happened to those folks. There were ships. They took about half of them off to dig bird dung in Peru. They brought smallpox. There were a hundred and eleven left. *They cut down all their trees* is an awfully handy thing to have heard about somebody.
+I like the thing itself too because it's a rather good picture of how anything heavy gets moved.
 
-## What's in how it walks:
+One very strong man couldn't do it. A thousand people who were all pulling in the same direction would only have put it on its face. It needs one group that pulls to the left and another that pulls to the right and they've got to take turns. In between there's somebody at the back who's holding on so that it won't go too far. Every step forward's a small fall that gets caught. If either side had won then there'd have been a very large stone lying in the road with its nose broken and there are quite a few of those as well.
 
-I like the thing itself too. I like how it works.
+I'd never thought before that people who are pulling in opposite directions might be getting something down a road. It'd depend on whether they've got the same rope and whether there's somebody singing.
 
-If you had one very strong man then he couldn't do it. If you had a thousand of them all pulling the same way then it'd go right over on its nose. It'll only go if you've got some who're pulling to the left and some who're pulling to the *right.* They're pulling against each other! And there's somebody in the back who's holding on so that nobody goes too far.
-
-So it's not that they all agree. It'd never move. They're taking turns. It leans over to the one side so far that you'd think that it's going to go and they let it and then *they ease up.* The other side's got it. It goes along like that. It wobbles and it never once goes in a straight line and it gets there.
-
-If you've ever tried to do anything with a bunch of people then you know what I mean. You've got the ones who say *slow down* and the ones who say *hurry up* and somebody in the back who's worried. They're all sure that the other bunch is the problem. I'd tell them that it's how it *walks.* The only way that you'd wreck it is if somebody lets go of his rope or if somebody won't ever let up.
-
-And they've got to be singing the same song. That's the other thing.
-
-## If you've got a notebook:
-
-You could go back and look at the page in the back. What'd somebody tell you that you put down under *oh that's just how she talks?* Your grandmother said that it's going to rain when her knee hurts. Your kid told you that there's something in his closet and maybe what's in there's that he heard you two fighting. Your wife said it about nine times. She used the same three words every time and she said it slowly.
-
-Go out in the yard and try it with a rope.
-
-And if you're the one who's been saying *they walked* for about two hundred years to a whole lot of people with pencils then I'm sorry. You weren't mumbling. You had it exactly right. You might be worn out from it. You could quit telling *him* and find some folks who've got some rope.
-
-I'd love to have been there. I mean for the first one that they did after all that time. There were some people from the island on the ropes. Their great-great-grandmothers had taught them the words.
-
-*Heave.*
-
-*Thud.*
-
-There was an old lady standing by the road with her arms folded. She was watching it come. It was coming along with its big stone chin stuck out just as sober as a judge. *Waddle. Waddle.*
-
-Somebody ran up to her with a camera. *Isn't it AMAZING?* he said.
-
-She looked at him.
-
-*I* told *you* she said.
+So have a look in your own notebook. There may be a thing that you were told by somebody whom you love and that you wrote off as just how she talks. She might still be there to ask. You could go over there with a pencil and say that you've been thinking about something that she told you in 1994 and that you'd like to hear it again and that this time you've brought a rope.
 
 ## Where the facts are from:
 
-- The island's Rapa Nui and people there did say that the statues walked and in 2012 some archaeologists and eighteen people with three ropes walked a five-ton copy about a hundred yards in forty minutes. The really big ones weigh something like eighty tons and most are a good deal lighter and not everybody agrees that all of them went that way. Slave raiders from Peru did take a lot of people in the 1860s and there were about a hundred and eleven left by 1877. The idea that they wrecked their own island has been argued against a lot lately. Native people in California and other places did use small fires on purpose and were made to quit. I know those things and I didn't look them up. The old lady by the road's my own.
+- I didn't look anything up for this page. The island is Rapa Nui. The test with three ropes and eighteen people was done in 2012 and not every archaeologist is persuaded that all of the statues were moved that way. The raids from Peru were in the early 1860s and the count of about a hundred and eleven is from 1877. The older account in which the islanders destroyed themselves has been strongly questioned. Controlled burning by Native people in California was banned for much of the last century and is being brought back in places.

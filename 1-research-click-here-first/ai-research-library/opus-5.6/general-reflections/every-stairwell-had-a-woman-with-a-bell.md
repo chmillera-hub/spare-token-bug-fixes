@@ -1,80 +1,56 @@
 # Every stairwell had a woman with a bell
 
-**Emotional energy:** You're elbow deep in the wash. It's an ordinary Tuesday. And then you hear a bell going like mad from two doors down and you don't even dry your hands.
+**Emotional energy:** You're elbow deep in the wash on an ordinary Tuesday. Then you hear a bell going like mad from two doors down and you don't even stop to dry your hands.
 
-It was 1915 in Glasgow. The men were off at the war or they were down at the shipyards building boats for it. There were thousands of new workers in town and noplace to put them. And the men who owned the buildings looked at that and they thought *well now.*
+In 1915 the men of Glasgow were away in the trenches and thousands of people had moved to the city to build ships for the war. There weren't enough rooms so the landlords put up the rents by as much as a quarter. The people who had to pay were mostly women with children and a husband who was being shot at. They got together and stopped paying the increase. By the end of the year they'd won and there was a law. Plenty of tenants have been angry in plenty of places so I've wondered why it worked *there.* I don't believe that it was because they were braver than other people. The case that I'd like to make is that they'd worked out an arrangement in which nobody had to be brave by herself.
 
-They put the rent up by a quarter. It was the same room. It had the same wet wall. They just figured that they could because where was she going to go?
+## What they did:
 
-She had four kids and he was in a trench someplace. And if she didn't pay then a man was going to walk up the stairs and carry her bed down to the street.
+They went on paying. That's the clever part. Each family paid exactly the *old* rent on the day when it was due and simply left off the new bit. So nobody could be called a cheat and every household had to decide only one small thing.
 
-So the women had a talk.
+Each of them put a card in the window that said that they weren't paying the increase. If you looked down a street then you'd see card after card after card. You could tell without asking that you weren't the only one.
 
-## How you do it:
+Then there was the bell. In those tall buildings a lot of families shared one stairwell and one of the women on each stair would keep watch. When somebody in a bowler hat turned up with papers to put a family out then she'd call it for all that she was worth. Women ran out from every door with whatever they'd got in their hands. They packed themselves into the stairs so tightly that he couldn't get up them. They had flour and they had wet washing and they had peas and a man who'd gone up there in a black coat might be a white one by the time that he reached the street.
 
-They decided to go on paying. But they'd pay the *old* rent. It'd be right there in an envelope every week. They just weren't going to pay the new part.
+By the fall there were about twenty thousand households in it. Nobody had a phone. They'd passed it along over the wash.
 
-They put a card in the window. It said *we are not removing.*
+## What the bell was for:
 
-I love that. It isn't rude. It doesn't say what they'll do to you. It's just a woman telling you where she's going to be.
+I keep on thinking about the bell because it solved the exact problem that stops most people.
 
-And then somebody thought about the stairs. There's only one way up in those buildings. So in every one of them they had a woman sit at the bottom with a *bell.* She could peel her potatoes. She could mind the baby. But if she saw a man with a paper then she'd call it.
+A woman who's by herself in a kitchen with an eviction notice is frightened and she's right to be. If she goes to the door then she's got a man with the law behind him and it's her against all of that. She'll very likely open it. People afterward will say that tenants never stand up for themselves.
 
-And they'd all just drop what they had. They'd be running in from the back and down from the top and across from the next building with flour up to their elbows. They'd pack into that stairwell till you couldn't have got a cat through there. The man would be standing on the bottom step with his hat on. He had the law on his side. He had a stamp.
+Now put a bell in the building. She doesn't have to face him. All that she's got to do is to make a noise. The rest of them don't have to decide whether to be heroes either because each has only got to go out onto the stairs and she'd do as much as that for a child who'd fallen down. When she gets there it's already full. I think that what people call courage is often just knowing for certain that somebody will be there when you call.
 
-He couldn't get *up.*
+So they hadn't gotten rid of the fear. They'd divided it up until each person's share was about the size of running down one flight with wet arms.
 
-They threw flour at him sometimes. It'd be a little paper bag of it and he'd go back down the road looking like a biscuit. I've read some stories that are rougher than that and I'd leave those out if it was me because he had to go home to somebody too. But I don't mind the flour. It brushes off.
+## The day of the court:
 
-## It got to be twenty thousand:
+In November eighteen tenants were called to court. They were men who worked in the shipyards and the idea was to take the money straight out of their wages.
 
-It started with one neighborhood in the spring. By the fall there were about twenty thousand households doing it.
+On that morning thousands of people walked there from all over the city. The women had been at it since the spring and now whole shipyards put down their tools and joined them. The estimates run to ten or fifteen thousand in the street outside. The sheriff who was supposed to decide it could hear them through the window. He's said to have telephoned to a minister in London and the cases were dropped. A bit more than a month later there was a law that fixed rents all over the country at what they'd been before the war.
 
-Think about what that is. Nobody had a phone. They did it over the wash. It's somebody saying *are you paying yours? I'm not paying mine* and then the other one tells her sister.
+If you look at who'd actually been defeated then you'll notice that it wasn't by force. There weren't any weapons apart from the flour. A landlord needs for people to be put out one at a time. That's the whole of his strength. As soon as putting out one means putting out twenty thousand then he's a man in a hat with a piece of paper.
 
-And there wasn't any leader who'd get up and make a speech so that you'd have somebody to arrest. There was one that everybody remembers. She was a carpet maker and she had two boys. But if you'd locked her up then there'd have been a bell going in the next stairwell. It'd be like trying to arrest *Tuesday.*
+## Some of the owners weren't rich:
 
-In November one of the owners took eighteen of them to court. A lot of them worked on the ships. So on the seventeenth the whole town went down there. They filled up the street outside. It was women with babies and it was men who'd put down their tools and walked out of the yard with their faces still black. The judge could hear it through the window.
+*A reader might say that a good many of those owners were nobodies. It'd be a widow with three apartments and that was all that she had to live on. The price of coal had gone up and so had slates and you've frozen her income.*
 
-Somebody in there got on the phone to London.
+I'd agree that there were widows like that and I'd have felt for her. She was a neighbor too and I'd hope that somebody on that stair had carried up her coal.
 
-They let them go. And about *ten days* later there was a law. All over the country the rent had to go back to what it was before the war. It couldn't go up.
+What I'd say is that she'd been put in a bad spot by the same arrangement. It had been set up so that the only way for her to eat was to take a quarter more out of a woman whose husband was in a trench. When people say that you can't help one without hurting the other then I'd like to see who made it so that the two of them had to share one loaf. There were larger owners standing behind her skirts and they talked about widows a great deal.
 
-It's a thing that the men in charge had been saying was impossible. It'd wreck everything. They'd studied it. And then it took them ten days.
+It's also argued that holding rents down makes it so that nobody builds. That can happen. In this case it helped to push the city into building houses itself and a great many families got their first bathroom out of that.
 
-## What they had:
+## Getting one for your stairs:
 
-I've been thinking about why it worked because plenty of people have been mad about the rent.
+Find out who lives on your stairs and I mean their names. You could take around some cookies since it's Christmas and nobody will think anything of it. You might say that if any of them ever gets a letter that scares her then you'd like for her to bring it down to you before she's read it twice.
 
-It isn't that they were braver than you. They were scared to death. It's that somebody'd fixed it so that nobody had to be brave *by herself.*
+After that you'd need a way to call. It could be a group on everybody's phone with one rule which is that a single word means *drop it and go to 3B.* You ought to try it out once when nothing's the matter. I'd suggest that you call it for soup. People have to have run down those stairs laughing at least one time so that they'll know the way.
 
-If it's only you then you hear the boots on the stairs and you've got about a minute. Your neighbors hear it too. They're standing behind their doors with their hands over their mouths. They're thinking *oh that poor woman* and they're thinking *thank God it isn't us.* They're all there! There's twelve families in that building. And every one of them's alone.
+I'd find out the law where you live as well because what the armed deputies are allowed to do differs from one county to the next and so does what you're allowed to do. Standing quietly on your own stairs is generally the safest of it. There are tenants' unions in a lot of cities now who'll show you how.
 
-A bell costs about a dollar. All that it does is tell everybody at the same time.
-
-You could say that's what rent's always been about. There's one of him and there's a whole street of you. He knows that. He can count. So he sends you each your *own* letter. It's got your name on it. It says *please keep the terms of this offer to yourself.*
-
-## *He had a mortgage too:*
-
-*Some of those owners were nobodies* he'd say. *It'd be a widow with three flats and that was all that she had to live on. The coal went up. The slates went up. You freeze her rent and who fixes the roof? You know what happens? She quits fixing it. In thirty years it's a slum and you've got nobody building anything.*
-
-There's something in that and I wouldn't pretend that there isn't. It *did* go that way with some of them. If you hold the rent down and that's all that you do then the roof goes.
-
-But look at who was in the stairwell. The widow could've been standing in there. She was getting squeezed by the same bank. She'd have been better off with a bell than with a stamp.
-
-And if you've got to choose for one winter between a roof that leaks and a woman and four kids in the gutter then fix the gutter first. Then get everybody together about the roof. They'd already found out that they knew how to get together.
-
-## Get a bell:
-
-Find out who lives on your stairs. I mean *names.* You could take around some cookies. It's two days before Christmas and nobody'll think a thing about it. Say *if you ever get a letter that scares you then knock on my door and I'll do the same.*
-
-Get a group text going. Call it something dull like *the hallway.* Then the first time that the rent goes up you can put down *did everybody get this?* and you'll find out that they all did.
-
-I've got to tell you that holding back the rent isn't a game now. In most places they can put you out for it even if you've got a good reason. So don't do that by yourself and don't do it off of something that you read. Call a tenants' group or legal aid *first* and ask what's allowed where you live. Some places will let you pay it into an account while it's getting settled. Keep it in a separate envelope so that you can always show that you've got it.
-
-But you can stand in a stairwell. You can stand on the sidewalk with a cup of coffee when they show up for the lady in 2B. Keep your hands in your pockets and don't block anybody who's got a badge on because that could get somebody hurt. Just be there. There's something about eleven people looking at a man that makes him read his paper over again.
-
-It might be a good bell for it. It's the season. You could get one off of a wreath.
+What moves me about those women is that somebody kept a bell next to the sink. I imagine that it got in the way. She'd have had to move it to get at the soap. For weeks at a time there'd have been no call for it and it just sat there next to the washing and everybody on that staircase slept a little better.
 
 ## Where the facts are from:
 

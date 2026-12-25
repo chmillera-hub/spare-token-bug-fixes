@@ -1,58 +1,56 @@
 # There's no verb in it
 
-**Emotional energy:** An empty chair at the head of a table with the food already out. It's lovely and it's making you nervous.
+**Emotional energy:** You're looking at an empty chair at the head of a table and the food's already out. It's lovely and there's something about it that's making you nervous.
 
 *Soup for the hungry.*
 
-It's beautiful. It also isn't a sentence.
-
-I mean that nobody *does* anything in it. There's soup and there's somebody who's hungry and there's a warm little word in between them. Nobody made the soup. Nobody's carrying it. It doesn't say if it already happened or if it's going to or if somebody just thinks that it'd be nice. If you turned that in at school then the teacher would've written *incomplete* on it and she'd be right.
-
-I think that the hole in it is why it works on people and I think that it's also how people get robbed.
+I find that beautiful and I'd like to show you something about it which is that it isn't a sentence. Nobody *does* anything in it. Some soup's in there and so are some people and in between of those two there's a small word that's standing where a person ought to be. You could hang that line on a wall and it'd be true forever and not one bowl would ever get carried across a room. I've started to notice how many of the warmest things that people say are built like that. I think that leaving out the verb is a very old and useful trick and that it's worth knowing when it's being used *for* you and when it's being used *on* you.
 
 ## What the hole's good for:
 
-When there's no verb then there isn't any *when.* So it can't be over. *Somebody gave soup to the hungry* happened last week and you missed it. *Soup for the hungry* is hanging in the air right now and it's always going to be. That's why prayers and blessings and toasts leave the verb out. *Peace on earth. Long life. Good night.* You couldn't put a date on one of those if you tried.
+I don't want to be unfair to it because there's a reason why poets and prayers do it.
 
-And there's nobody in it so there's an opening. It's a room with one chair pulled out. You read a line like that and something in you goes *who's going to do that?* and there isn't any answer on the page. So you look around and the only one in the room is you. A few people have gotten up out of their chairs over a line like that and spent the rest of their lives carrying soup.
+If there's no verb then there isn't any *when.* "Somebody gave soup to the hungry" happened last week and you've missed it. The line with the hole in it is hanging in the air at this moment. No name's in it either and so nobody's been given the job. A line like that's an empty chair and people tend to look at an empty chair and wonder whether it's theirs.
 
-It's an invitation that doesn't say that it is one. It didn't tell you what to do. If it had said *you should bring soup to the hungry* then you'd have your arms folded already.
+A woman could read that line on a card above a sink for nine years. One morning she's got her hands in the water and she hears it differently because it's struck her that the person who's missing is her. So it can be an invitation and a good one. *Peace on earth* works like that and so does *a light in the window.* Lines like those leave a place for you to stand in and you may walk past it for years before you notice that it's your size.
 
 ## What else fits in the hole:
 
 Now here's another one. *Affordable housing for working families.*
 
-It's got the same shape. A good thing and *for* and somebody who needs it. It gives you the same warm feeling in the chest and it's on a banner behind a man in a nice suit. And there's no verb in it. So let me ask him what the teacher would've asked. *Who's doing what?*
+The shape's the same because there's a good thing and then a *for* and then somebody who needs it and it gives you that same warm feeling in the chest. You'll find it on a banner behind a man in a hard hat with a very clean shovel.
 
-Is he building it? Is somebody else? How many? By when? Is it done? Because on one night in January of 2025 there were 745652 people without a home in this country and about 266000 of those were sleeping outside or in a car. They've been living under that banner for a long time. You can't sleep in a phrase.
+Try asking it who and how many and by what day. The hole's there as well and somebody's hiding in it. It turns out that nine of the three hundred apartments will be what they call affordable and that *affordable* means for a family that's making eighty thousand dollars. The people who'd been living on that block were carried out by armed deputies in the spring and the banner went up on the fence in front of what used to be their kitchen.
 
-*Healthcare for all. Justice for the victims. A better future for the next generation. Support for our troops.* A politician can say those until the sun burns out and he'll never once have told you a lie. You can only lie with a verb. *I'll build four thousand of them by next Christmas and if I don't then you ought to vote me out* is a sentence. You could catch him with that. That's exactly why you never hear it.
+You'll run into them all over once you've started to listen because they're cheap to make and nobody's ever been sued over one. A senator's got *opportunity for every child* and a county's got *resources for those in crisis* and a company's got *solutions for seniors.* On the wall of a waiting room there's *compassion in action* and there isn't any action in it if you look because it's a noun.
 
-I don't think that it's an accident. Somebody gets paid to go through those speeches. When the verb would cost money then the verb's gone. When they want something out of *you* then you'll find out how fast they can put one in. *Pay by the first. Vacate the premises.* There's your verb. There's a date on it and there's a deputy.
+People who write those have borrowed the shape from the prayer and they've left the person out for the opposite reason. In the prayer nobody's named so that it could be anyone. On the banner nobody's named so that you can't call him up.
 
-So you can go through any speech with a pencil and circle the verbs. Look at who gets the promises that haven't got one.
+## Filling it in:
 
-## Try putting it back:
+You can test any line like that in a few seconds by putting in a somebody and then a verb and then a day.
 
-Take any line like that and fill in the hole. *Somebody* and then a verb and then a day.
+*Soup for the hungry* turns into "I'm making a pot on Thursday and there'll be nine bowls." That isn't as pretty and you'd never embroider it. What it's got that the first one hasn't is that you could go and see. If it gets to be Friday and there wasn't any soup then both of us would know about it.
 
-*Soup for the hungry* turns into *I'm making a pot on Thursday and there'll be nine bowls.* It isn't as pretty. It wouldn't look good on a banner. You could hold it in your hands though and there are nine people who are going to eat.
+*Housing for all* turns into "the city's going to build four hundred apartments on Elm Street by next fall and here's what they'll cost and she's the one to call if they don't." I'd vote for a person who talked like that even if I didn't care for his tie. You'll notice that most of them won't. If you hand somebody that sentence with blanks in it then he'll thank you for your passion.
 
-*Company for the lonely* turns into *I'm sitting on the front steps after seven and I'd be glad if somebody sat down.* Now there's a time and a place and there's a person who could get turned down. That's what the verb costs. There's a person in it who could get hurt. The pretty one never had anybody in it to hurt.
+It works on private ones as well. *Here for you!* says a message with a heart on it. I believe that people mean it when they send it. "I'm parked outside and I've got a sandwich" is what it's like with the verb put back.
 
-I think that's why folks stop at the pretty one. I don't blame them for it. But I'd like for it to be plain that there are two different things and that one of them's a feeling *about* soup.
+## Doesn't it spoil it?
 
-## The case for leaving it alone:
+*Somebody might say to let people have a nice line without asking for a receipt. There's a person who's got nothing in the pantry tonight and she read something like that and for a second she didn't feel forgotten.*
 
-You could say *let people have a nice line without asking for a receipt.* I'd take that seriously. There's somebody who's got nothing in the pantry tonight and she read a line like that and for about four seconds she was somebody that good things ought to be for. She didn't need a schedule. She needed to hear that she was on the list. That isn't nothing and I'd never go in there with a pencil.
+I'd take that seriously and I wouldn't go around with a red pen because hope's got a right to be short of details.
 
-So it depends on who's talking. When it's a tired person with nothing to give but the words then the words are the soup. When it's somebody with a budget and a staff and a ribbon to cut then I want the verb. I want the day of the week. The more that you could *do* then the less you get to just say.
+What I'd watch out for is the feeling that something's been *done.* That warm thing in the chest is a kind of push and it's there so that you'll get up. If a line can set it off and use it up at the same time then you've had the soup yourself and the person whom it was for is still standing outside. A town can be covered from one end to the other in lovely lines without verbs and everybody in it feels generous and there are more than seven hundred thousand people in this country without a home of their own on a single night. Each of them's got quite a lot of things *for* him.
+
+I've got a stake in this. I make lines for a living and it's the easiest thing in the world for me to turn out one that glows. I can't make a pot of anything. If something that I've written ever leaves you feeling as though it's been seen to then please check whether there's a verb in it and whether the verb was yours.
 
 ## Tonight:
 
-If somebody important's been telling you what's *for* you then you could ask the question out loud. *Who's doing it and what day?* It's a kind question. You don't have to raise your voice. Watch what his face does.
+If somebody important's been telling you about what's *for* you then you could ask him politely who's doing it and on what day. You don't need to raise your voice. Just leave the blanks out on the table where everybody can see them.
 
-And if there's a line that you've been carrying around for somebody and it doesn't have a verb in it yet then you might've been waiting for the right words. They're fine. It's the day of the week that's missing.
+You could also take one line that you love and that's been up on your wall for years and do it the honor of finishing it. Put your own name at the front and a day at the end. You'll find that it gets a good deal shorter and rather plain and that you've suddenly got to go to the store.
 
 ## Where the facts are from:
 

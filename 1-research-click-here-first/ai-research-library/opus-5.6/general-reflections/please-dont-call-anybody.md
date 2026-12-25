@@ -1,82 +1,54 @@
 # Please don't call anybody
 
-**Emotional energy:** There's blood on the linoleum and it's yours. A neighbor's in the doorway with her phone out. And you use what breath you've got to say *don't.*
+**Emotional energy:** There's blood on the linoleum and it's yours. A neighbor's in the doorway with her phone out and you use what breath you've got to say *don't.*
 
-That happened. It was in a town in Pennsylvania in 2012. A man had stabbed a woman in the neck in her own apartment. She was lying there and she begged the people next door not to call 911.
+That happened in a town in Pennsylvania in 2012. A man whom she'd been seeing had already hit her with a brick on an earlier night and this time he'd hurt her so badly that she needed to be flown to a hospital in a helicopter. She'd begged people not to call. Nobody could say that she was confused or that she was protecting him because she'd done a very clear piece of arithmetic on the kitchen floor and it had turned out that she could live or she could keep her home. I'd like to go through that sum because somebody had written it for her and it's been written for a great many other women in a great many other towns.
 
-You'd think *she's protecting him.* People always think that. They've got a whole speech about it.
+## She'd used up her strikes:
 
-She wasn't protecting him. She was protecting the *apartment.*
+The town had an ordinance. If police officers had to go out to the same address three times in four months for what it called disorderly behavior then the landlord could lose his license to rent. So he'd have to get rid of whoever was causing the trouble. Being beaten counted.
 
-## She'd already used up her strikes:
+Officers had been to her place before. One of them had told her that she'd got strikes. When a different man hit her then somebody wrote down that there'd been a disturbance and the disturbance had her address on it.
 
-The town had a rule. If the police had to come out to the same address three times in four months for something disorderly then the landlord could lose his license to rent it. So he'd have to put the tenant out. It didn't say who was being disorderly. It didn't matter whose neck it was.
+So the rule had turned the phone around. Everywhere else you pick it up and somebody helps you. In her kitchen if you picked it up then you were calling the sheriff's deputies with guns to your own door. She'd understood it perfectly. It was the neighbors who hadn't because they still thought that it was a phone.
 
-She'd called before. He'd beaten her up and she did what you're supposed to do. She picked up the phone and she said *help me.* The police came and they took him off. And one of them turned around and told her that she was on three strikes now and they'd be getting her landlord to evict her.
+After the helicopter the town went ahead and told the landlord to evict her.
 
-I want to go slow on that. She'd said *stop* and she'd said it to the people whose whole job it is to make somebody stop. And they wrote it down against *her.*
+## It wasn't one mean town:
 
-So the next time that he came around he had a brick. She didn't call. And the time after that it was the glass. Somebody finally did call and they put her in a helicopter. She lived. And then the town went back to her landlord and leaned on him to get her out. A judge wouldn't do it. So they said that they'd condemn the place and take her out themselves.
+If you go looking for the bad man at the center of it then you'll be disappointed. There was a council and people had complained about noise.
 
-She had a little girl.
+Rules like it are generally called nuisance laws and hundreds of towns and cities have got one. A study in Milwaukee found that nearly a third of the warnings that were sent out over two years had to do with domestic violence. When landlords got one of those then in more than eight cases out of ten they either evicted the tenant or threatened to if there were any more calls. It fell most heavily on neighborhoods where Black families lived. No one on that council had written down that a battered woman ought to be put out on the street. What they'd written down was *properties* and *calls for service* and they'd never pictured the kitchen.
 
-She sued. I like this part. They paid her 495 thousand dollars and they threw that law out.
-
-## It wasn't just the one mean town:
-
-You could go look for the bad man at the center of it and there isn't one. There was a whole council. They'd had complaints about noise.
-
-It's called a nuisance law and there were a great many of them all over the country. In Milwaukee somebody went through two years' worth of the letters that went out to landlords. About a third of them were about somebody getting beaten up at home. And when a landlord got one of those then about eighty-three times out of a hundred he put her out or told her that he would if she called again.
-
-So picture the man who owns the building. He's got a letter. It says that he's going to get fined. He's not a monster and he's got a mortgage. He goes up there and he knocks and he looks at her eye and he says *I can't have the police here anymore. You've got to understand my position.*
-
-And she does. She understands it perfectly. If she's quiet then she gets hit. If she's loud then she and her daughter are sleeping in the car.
-
-Somebody at a long table with a pitcher of water on it built that. They'd be horrified if you told them. They were only trying to bring down the number of calls.
-
-And it *worked!* I'd bet that the calls went way down.
+I think that this is how the worst things often get done by people who'd stop their car for a hurt dog. You make a rule about a number and the number can't tell you that it was screaming.
 
 ## A quiet street:
 
-That's the thing that I can't stop looking at. If you punish somebody for saying *help* then it gets quiet. And if it's quiet then everybody says how nice it is.
+What I can't stop looking at is how well it works. If you punish somebody for saying *help* then it gets quiet. When it's quiet then everybody says how nice it is and calls are down by a third and there's a chart.
 
-You can do that with nearly anything. If a nurse says that there aren't enough people on the floor and she gets written up then there aren't any more complaints from that floor. If a kid tells the teacher and the teacher says *don't be a tattletale* then there's no more bullying. You can look at the chart. If a man goes to his boss about the ladder and the next week he's got no hours then that's a very safe shop. Nobody's reported a thing.
+The method can be used on nearly anything. If workers who report an injury get their hours cut then there'll be hardly any injuries. A nursing home where families who complain are asked to find somewhere else has got wonderful reviews. Children who are told that they'll be taken away if they talk about home will tell the teacher that everything's fine. In every one of those the quiet's been bought and the one who's paying for it is lying on a floor somewhere with her hand up.
 
-They've turned the fire alarm into the thing that burns your house down. And they sit there and they say *hear that? No alarms.*
+So when somebody tells me that there've been no complaints then I'd like to know what a complaint costs. If it costs you your home then I can tell you without visiting what that building's like.
 
-There's a kind of peace that's just everybody holding their breath.
+## The landlord's side:
 
-## What she needed was three things:
+*Somebody could answer that you've never lived over one. He had a place where officers were there every night for drugs with people running up and down the stairs until four. There was an old man on the second floor who was afraid to go out for his mail. Something had to be done.*
 
-She needed for him to not be able to get at her. She needed for the roof to stay on. And she needed somebody in that kitchen with her who wasn't being paid to be there.
+I believe him about the old man. He'd got every right to his mail and to a night's sleep and I wouldn't tell him to put up with it.
 
-What the town had was a car with two armed men in it. It's all that they had. If you've only got the one thing then you'll send it for everything and then you'll get sick of sending it. And then you'll send her the bill.
+A rule that counts calls can't tell the difference between him and her. If he'd phoned three times because he was frightened then he'd have been the nuisance. I'd want for somebody to go and knock on the door that's making the trouble and find out what the trouble is and it takes longer than counting. What he needed was for someone to deal with the stairs. He got a law that'd have put *him* out for mentioning them.
 
-It's cheap to do it the other way around. You could have a lock put on by six o'clock. You could say *your rent's not going anywhere no matter how many times you call.* You could have a woman from upstairs who's got a chair in there and who's going to sit in it. In that whole story there were neighbors in the doorway. They'd have done it. They got asked for a phone. Nobody ever asked them for a *night.*
+## What she'd needed:
 
-And he needed something before he ever picked up the glass. I don't know what it was. I know that nobody was looking for it. There wasn't a law about that.
+She needed three things. That man had to be kept from getting at her and the roof had to stay on and somebody had to be with her in that kitchen who hadn't been sent there to write it up.
 
-## What the landlord might say:
+The neighbors were all ready to be the third because they were standing there. If any one of them had been able to say "it's all right because if they put you out then you're in with us" then she could've stopped doing sums and let them call. I don't say so to blame them because I'd only like for other people to have that sentence with them ahead of time.
 
-*You've never lived over one* he says. *I had one where the cops were there every night for a drug thing. There were people running up and down the stairs till four. I had an old man on the second floor who was afraid to go get his mail. He'd call and he'd call. Now you're telling me that there's nothing I can do?*
+She sued and she won. The town repealed its law and paid nearly half a million dollars and the state changed its own law too so that no town there could do it again. It took about two years and she did it with a scar on her neck. Since October of 2022 there's been a federal law as well which says that you've got a right to call for help from your own home and mustn't be punished for it if you're the one who's been hurt. It covers any city or county that gets certain federal money and that's a great many of them.
 
-No. I wouldn't say that to that old man. He was saying *help* too and he ought to get it.
+I'd make sure that somebody's sister knows about it. There are women tonight who are lying very still because of what they were told before then and nobody's been around to tell them that it's changed. You could say it over a fence. If you're the one who's lying still then there's a line at 1-800-799-7233 where you can ask what the rule is in your town before anything happens. It's a good idea to look at their website first on a phone that he doesn't see.
 
-But go back and look at the rule. It doesn't know the difference between them. It counts how many times the phone rang and it throws out whoever's nearest to it. It could just as easily have been *him.* He's the one who kept calling.
-
-If you want to stop what's hurting somebody then you've got to go and find out what's hurting somebody. You can't do that by counting.
-
-## If you're scared to call:
-
-It's different now and nobody told her sister or yours. Since October of 2022 there's a federal law that says you've got a right to call for help from your own home. It covers any city or county or state that takes a certain kind of federal housing money and that's a lot of them. They aren't allowed to fine you or put you out for it. They aren't allowed to do it to the landlord either.
-
-If somebody gives you a letter about how many times the police have been out then don't move. Take that letter to a legal aid office. It's free. You could say *this is about the right to report. It's in the Violence Against Women Act of 2022.* They might not have heard of it at the desk so say it twice. You can file a complaint with HUD at 1-800-669-9777 and that's free too.
-
-If you'd like to talk to somebody and not have a police car show up then the domestic violence hotline's at 1-800-799-7233. You could look at their privacy page first if you're worried about it. You can go over it with them. What you'd take and where you'd go and who's got a key.
-
-And if you live next door then you could say something to her in the laundry room. You don't have to know a thing. *I'm in 2B. I'm up late. You could knock on my door and you wouldn't have to tell me why.* That doesn't go on anybody's list.
-
-It isn't a strike. It's just a door.
+You could call up your own town hall as well because it's an ordinary question and you can ask it in an ordinary voice. Find out whether there's an ordinance that gets a landlord in trouble if the police are called too often and what happens to the person who called. I'd write down what they tell you. The clerk may never have had to say it out loud before.
 
 ## Where the facts are from:
 
