@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 6:50 PM · <a name="the-suggestion-that-came-back-with-two-friends-index-a"></a>[The Suggestion That Came Back With Two Friends](the-suggestion-that-came-back-with-two-friends.md#the-suggestion-that-came-back-with-two-friends-index-b)
+
+The third essay on chatbot feedback asks what a second opinion adds when the second reader has already seen the first reader’s answer.
+
 ### 6:47 PM · <a name="the-good-address-of-a-bad-paragraph-index-a"></a>[A Bad Paragraph Can Have a Very Good Address](the-good-address-of-a-bad-paragraph.md#the-good-address-of-a-bad-paragraph-index-b)
 
 The second essay on chatbot feedback examines a proposal to delete weak writing. A correction needs to reach the person who still has the old page open.
