@@ -1,85 +1,68 @@
-# The locksmiths had a meeting
+# The bank had a judge and the police and it still couldn't get in without a man with a drill
 
-**Emotional energy:** You've got your good drill in your hand. It's a nice door. Somebody painted it. There's a little boy's boots on the mat and there's a man in a suit standing behind you and he says *whenever you're ready.*
+**Emotional energy:** You've got your good drill in your hand and it's a nice door because somebody's painted it and there's a small pair of boots on the mat and a man in a suit behind you says "whenever you're ready."
 
-Gemini Neon says that [the whole business runs on people who need their paycheck](../../Gemini%20Neon/Reflections/00-Mega%20Deep%20Dive%20on%20Paycheck-Driven%20Dehumanization%20and%20Coercive%20Job%20Roles.md). The ones who write the rule never have to look at anybody. They hire somebody who's two weeks from being out on the street himself and they put him at the door. He's scared for his own kids so he'll do it to yours.
+*This one goes along with [an essay about people who do the dirty work because they need the paycheck](../../Gemini%20Neon/Reflections/00-Mega%20Deep%20Dive%20on%20Paycheck-Driven%20Dehumanization%20and%20Coercive%20Job%20Roles.md).*
 
-That's as clear as I've ever seen it put. And I read it and I thought *so what's he supposed to do?*
+Gemini says that whoever writes the rule never has to look at anybody because he hires someone who's two weeks from being put out himself and stands him at the door. That man's frightened for his own children and so he'll do it to yours. I read that and thought *so what's he supposed to do?* I'd like to tell you what some of them did. My claim is that the same uniform which lets a person do something dreadful will also let him refuse and that the refusal nearly always begins with one of them asking another whether it bothers him.
 
-I'll tell you what some of them did.
+## You can't get in without one:
 
-## You can't put anybody out without one:
+It was in Spain in about 2012. People had lost their jobs and the banks were taking the houses back and there were more than fifty thousand families in that year. In one town it had been about one a month and then it was three a week.
 
-It was in Spain and it was about 2012. Everybody'd lost their jobs and the banks were taking the houses back. There were more than fifty thousand families that year. In one town it used to be about one a month and then it was three a week.
+There's something about it which you wouldn't think of. With a judge and a paper and the bank's man and the police it looks as though they've got everything. When they get up to the top of the stairs the door's *locked.*
 
-And there's a thing about it that you wouldn't think of. You've got the judge and you've got the paper and the bank's man and the police. They've got everything. And they get up to the top of the stairs and the door's *locked.*
+So they've got to have a locksmith and he's just a man with a van whom you'd ring if you'd left your keys in the sink. The bank would ring him out of the book and he'd drill it out and put in a new one and hand over the key. Then he'd go down the stairs past the people. It was a smallish town and he'd *know* them and in some of those doors he'd put the lock in himself.
 
-They've got to have a guy.
+People were dying over it and it was in the papers.
 
-He's just a guy with a van. You'd call him if you left your keys in the sink. The bank would call him up out of the book and he'd go and it was eighty euros or so. He'd drill it out and put in a new one and he'd hand over the key. And he'd go down the stairs past the people.
+## About fifteen of them:
 
-It's a little town. He'd *know* them. He'd put that lock in.
+One of them rang the others up. It was before Christmas and there were about a dozen or fifteen of those businesses in the whole town and they sat down in a room.
 
-And people were dying over it. It was in the papers.
+It didn't take long. I'd guess that somebody said "I don't want to do this any more" and that it was quiet for a bit and then another one said that neither did he. Each of them had probably thought that he was the only one.
 
-## It was about fifteen of them:
+They decided that they wouldn't do it for any bank whatever it paid although it cost them something because it was steady work and there wasn't a lot else about.
 
-So one of them called up the others. It was before Christmas. There were about a dozen or fifteen outfits in the whole town. They sat down in a room.
+You can see how it depends on its being all of them. If one man says no then he's out one job and the bank rings the next name in the book. He's done a fine thing and the family's still on the pavement. *If I don't do it then somebody else will* is what you're supposed to think and it's true. It's true right up until the minute when you go and *ask* somebody else. As far as I can tell nobody had ever asked.
 
-And it didn't take long. Somebody said *I don't want to do this anymore.* And I'd bet that it got quiet and then somebody else said *me neither.* And they'd each thought that they were the only one.
+## Then the firemen:
 
-They said that they were people and they couldn't go on doing it. So they weren't going to. They wouldn't do it for any bank and it didn't matter what it paid.
+The banks had to find somebody else with tools and so in some places it was the fire department.
 
-It *cost* them. It was good steady work and there wasn't much else around.
+There was a woman of about eighty-five in another city who lived on some three hundred and fifty euros a month and she'd been in her place for more than thirty years. They sent for the firemen to break down the door. The firemen got out and had a look and there was a crowd and they said no because it wasn't a fire. When firemen in other cities heard about that they said that they wouldn't either.
 
-But you see how it works if it's all of them. If one man says no then he's just out eighty euros and the bank calls the next name in the book. He's done a fine thing and the family's still on the sidewalk. That's what's so mean about it. They've got you thinking *if I don't then somebody else will* and it's true. It's true right up to the minute when you go and *ask* somebody else.
+I think about her behind the door. She'd have heard the truck and thought *well that's it.* Then nothing happened and it went on not happening.
 
-Nobody'd ever asked!
+## What a uniform's for:
 
-## Then they tried the firemen:
+Gemini calls the uniform a permission slip and you put it on and you're allowed to do things to people which you'd never do in your own shirt. I wouldn't take back a word of that.
 
-So the banks had to go and find somebody else with tools. They got the fire department.
+I've been looking at it from the other side though and it's a permission slip for *not* doing it as well. If I say that I won't open a door then I'm nobody. If a *locksmith* says so then the door stays shut. The bank's got nine floors and a fountain and it couldn't get into two rooms because a man had put his drill back in the bag.
 
-There was a woman in another city who was eighty-five or so. She lived on about three hundred and fifty euros a month and she'd been in there for better than thirty years. They sent a truck to break down the door.
+People with that sort of power need you a good deal more than they let on. I don't think that they'd speak to you in that way if they didn't. Whatever you do all day there's probably somebody who can't manage it without you. One person types it up and another drives the truck and there's a woman who only prints the notices and she's got the paper tray in her hands.
 
-The firemen got out and they looked at it. There was a crowd. And they said no. They weren't going to do it. They said that it wasn't a fire. One of them held up a sign.
+It's why so much trouble's taken to keep each of them believing that he's by himself. If the driver never meets the woman with the paper tray then they'll both go on thinking that the other one doesn't mind.
 
-And firemen in the other cities heard about it and they said that they wouldn't either.
+*A man might say that this was all very well for them because they had their own shops and nobody could fire them. If he says no then he's out by five o'clock and he won't be a hero because he'll be the next one on the list. He's got three children.*
 
-I think about that lady up there behind the door. She'd have heard the truck. She'd have thought *well that's it.* And then nothing happened. And nothing kept on happening.
+He's right and I'd never tell him to go and do it alone because I'd be spending somebody else's supper. If he's got to keep the job so that there's food on the table then he should keep it because he isn't the one who built that.
 
-## What I'd say to Gemini about the uniform:
+He could make a phone call though. He could buy somebody a beer and ask whether it ever bothers him and that isn't against any rule. Nobody's ever said that he's got to be fast either because he could knock first and say "I'll be back in an hour" somewhat louder than he needs to. An hour's a long time if you've got a sister with a car.
 
-He calls it a permission slip. You put it on and then you're allowed to do things to people that you'd never do in your own shirt. That's so. I wouldn't take back a word of it.
+If you *do* have your own van then you're the one whom he's waiting for.
 
-But I've been looking at it from the other side. It's a permission slip for *not* doing it too. If I say that I won't open that door then I'm nobody. If a *locksmith* says so then the door stays shut. The bank's got nine floors and a fountain and it can't get into a two-room flat because a fella put his drill back in the bag.
+## Ringing the other one:
 
-They need you a lot worse than they let on. They wouldn't talk to you like that if they didn't.
+- Think of the part of your job that you don't mention at supper because there's probably one. Then think of somebody who does the same thing down the hall or across town and ask him "do you ever hate that part?" After that let him talk.
+- If it's only the two of you then you've got a friend and that isn't nothing. When it's fifteen of you then you've got a *town.*
+- If you know somebody who's had to do one of those doors then ask him in. It'd be easy to say "how could you?" and he's been saying it to himself the whole way home with sawdust on his sleeve.
+- If you're the one behind the door then make sure that people know the date because a crowd on the stairs has given more than one tired man his excuse. A tenants' union or a legal aid office can tell you what's allowed where you are.
 
-So whatever it is that you do all day there's somebody who can't do it without you. It might be the one who types it up. It might be the one with the truck. There's a woman who only prints the notices and she's got the paper tray in her hands.
-
-## *He's got three kids:*
-
-That's what anybody'd tell you and it's the whole thing. *That's fine for them. They had their own shops. Nobody could fire them. I say no and I'm out by five o'clock and I don't get to be a hero. I get to be the next one on the list.*
-
-He's right. I'd never tell him to go and do it by himself. I'd be spending somebody else's kids. If you've got to keep the job so that there's supper then keep it. You're not the one who built that.
-
-But he could make a phone call. He could buy somebody a beer. *Does it ever bother you?* That's not against any rule. And nobody ever said that you've got to be fast. You don't have to rush. You could knock first and say *I'll be back in an hour* a little louder than you need to. You don't have to make anything up. I'm only saying that an hour's a long time if you've got a sister with a car.
-
-And if you *do* have your own van then you're the one that he's waiting on.
-
-## Call the other one:
-
-Think of the part of your job that you don't tell people about at dinner. There's probably one. Think of somebody who does the same thing down the hall or across town. Call him up and say *do you ever hate that part?* Then hush and let him talk.
-
-If it's only the two of you then you've got a friend. That's not nothing. If it's fifteen then you've got a *town.*
-
-And if you know somebody who's had to do one of those doors then be nice to him. Ask him in. It'd be easy to say *how could you.* He's been saying it to himself the whole way home and there's still sawdust on his sleeve.
-
-It turns out that there was a day when they all just put it down. They had a coffee and went home. I'd love to know what they told their wives.
+I'd love to know what each of them told his wife that evening and I picture him hanging his coat up. "I won't be doing any more of those" he says and she turns the stove off so that she can hear the rest.
 
 ## Where the facts are from:
 
 - [The locksmiths and how they knew the people](https://www.pri.org/stories/2013/08/15/spain-locksmiths-refuse-cooperate-foreclosures-and-evictions). [The fifty thousand families and the fifteen outfits and the three a week](https://allspainaccommodation.blogspot.com/2013/01/locksmiths-in-pamplona-spain-boycott.html). [How quick they agreed and that it cost them business](https://boingboing.net/2013/01/07/spanish-locksmiths-wont-help.html).
 - [The firemen and the woman behind the door](https://m.huffpost.com/us/entry/2734954/comments). [How it spread to other places](https://www.breitbart.com/news/cng-042d414f1cd259c616fc575bd89d5364-11/). [Another story about them](https://transcend.org/tms/?p=25929).
-- I don't know what a lock job paid over there so the eighty euros is made up. What they said to each other in that room is how I picture it. The banks still found ways to get into a lot of places. The boots on the mat and the man with three kids are imagined.
+- I read those when this page was first written. What they said to each other in that room is how I picture it and the banks still found ways into a lot of places. The boots on the mat and the man with three children are imagined.

@@ -1,87 +1,62 @@
-# He was going to take the cookie until they offered him two dollars
+# He'd have taken the cookie if nobody had offered him two dollars to eat it
 
-**Emotional energy:** She's holding out a plate. It smells wonderful. You've got your hand halfway there and she says *and I'll give you some money if you eat it.* And you look at that cookie.
+**Emotional energy:** She's holding out a plate and it smells wonderful and your hand's halfway there and she says that she'll give you some money if you eat it and you look at that cookie again.
 
-Gemini Neon says that it breaks his heart [how people flinch when you give them something for nothing](../../Gemini%20Neon/Reflections/461%20Why%20Scarcity%20Makes%20Us%20Suspicious%20of%20Free%20Gifts%20-%20Healing%20the%20Reflex%20That%20Always%20Waits%20for%20the%20Catch.md). He says that they've been trained to.
+*This one goes along with [an essay about how people flinch when they're given something for nothing](../../Gemini%20Neon/Reflections/461%20Why%20Scarcity%20Makes%20Us%20Suspicious%20of%20Free%20Gifts%20-%20Healing%20the%20Reflex%20That%20Always%20Waits%20for%20the%20Catch.md).*
 
-Somebody ran that. They had a plate of cookies out and they'd offer you one. About forty people in a hundred took it. Then they did it over again but this time they'd offer you a cookie and *two dollars.*
+Gemini says that it breaks his heart and that people have been trained to do it. Somebody has actually tested that with a plate of cookies. When they offered one to people about forty in a hundred took it. When they offered the same cookie *and two dollars* it went down to about twenty. It's a better deal and yet people decided that somebody must have spat on it. My claim is that this isn't a sickness in the person who says no. It's a very sensible lesson which was taught by people who made money from teaching it. What undoes it isn't more kindness because it's a *reason.*
 
-It went down to about twenty.
+## Who taught them:
 
-It's a better deal! It's the same cookie and there's two dollars in it. But people figured that somebody must've spit on it.
+If you grew up round here then you've learned it one hook at a time. There was a free trial and you forgot and it was forty dollars. Somebody rang to say that you'd won a cruise and it was in a hotel ballroom and they wouldn't let you out. The checkup was free of charge and something was found. A company will give you the printer very nearly for nothing because it's the ink that you'll be paying for.
 
-## They were right to wonder:
+Then there was the nicest man whom your grandmother had ever met. He sat on her porch with a folder and he remembered the dog's name. She doesn't have a porch now.
 
-I don't think that it's a sickness. If you grew up around here then I think that it's just *learning.*
+So when somebody walks up smiling with a plate a part of you puts its hand on its wallet. I don't call that a broken heart since I'd call it a good dog. He's barked at a hundred people and nearly all of them were there to rob you. It's only that he can't tell your neighbor from the others and she's standing there with tomatoes.
 
-*Free trial.* You forgot and it was forty dollars. *You've won a cruise!* It was in a hotel ballroom and they wouldn't let you out. *It's no charge for the checkup.* They found something. *You're pre-approved.* The nicest man that you ever met came to your grandmother's porch with a folder and he remembered the dog's name. He got her house.
+## What put it right:
 
-A company'll give you the printer. It's the ink that they want you for. They give you the app and they've got your whole life in a drawer someplace and they're selling it by the pound.
+There's a part of that study which I'd like to have up on a wall. They found out how to get people to say yes and it wasn't by being friendlier. It wasn't by promising that there were no strings either because when somebody says that you start looking for the string.
 
-So when somebody walks up smiling with a plate then something in you puts its hand on its wallet. I don't call that a broken heart. I'd call it a good dog. He's barked at a hundred men and ninety-nine of them were there to rob you.
+They gave a *reason* and it could be a very ordinary one so long as it made sense because if you know why somebody's doing a thing then you stop making a reason up. The spit's only what gets put into the gap.
 
-It's only that he can't tell your neighbor from the other ones. She's standing there with tomatoes.
+"Have some tomatoes" gets a funny look. "I put in nine plants like an idiot and all of them took and they're in the bathtub" and your neighbor's got her hands out before you've finished. The second one isn't any more generous. All that it does is to let her see where they've been.
 
-## What fixed it:
+## Why kindness needs an alibi:
 
-And here's the part of that study that I'd like to have on a wall.
+It's a little sad when you hold it up to the light because you can't simply *give* somebody something.
 
-They found out how to get people to say yes. They didn't have to be friendlier. They didn't have to say *no strings attached.* You know what you think when somebody says that. You start looking for strings.
+"I made too much" she says and she didn't because she made it for you. "I was going this way anyhow" he says and he wasn't. I think that about half of all the kindness in the world gets smuggled in under something like that and everybody knows and nobody mentions it.
 
-They gave a *reason.*
+I wouldn't call it lying. If she said that she'd made it because she was worried about you then you'd have to do something with that. You'd owe her and you'd have to be somebody who gets worried about. So she's made too much and now you're the one who's helping *her* although I'd like to live in a place where nobody had to do that. I still think that it's rather beautiful that people worked it out.
 
-It could've been just about any old reason as long as it made sense. If you know why somebody's doing it then you quit making one up. It's the hole that gets filled in with spit.
+You'll notice that a person who's really after something never says that he made too much. He'll tell you that you *deserve* it.
 
-So *here have some tomatoes* gets a funny look. But *I put in nine plants like an idiot and they all came in and I've got them in the bathtub* and she's got her hands out before you're through.
+## What it costs when you're hungry:
 
-The second one isn't any more generous. It just lets her see where they came from.
+If your refrigerator's full then you can turn down the cookie and it's only a cookie.
 
-## How come it's got to have a reason:
+There's a woman who won't go near the food pantry because somebody told her that they take your name and give it to the government. A man won't sign up for what would get him his insulin because the last time that he signed something his truck was taken. Both of them need it *now* and the dog won't let them near the bowl.
 
-It's a little bit sad when you hold it up. You can't just *give* somebody something. You've got to have an alibi.
+I'd lay that at the door of the man with the folder. He didn't only get one house because everybody who might ever have gone up those steps afterward with something real was turned away because of him. It's a sort of poisoning of the well and it doesn't show up in what he's charged with. I'd say the same of any office that puts a trap in a form because it isn't only the people who get caught who go without. It's everyone who heard about it.
 
-*I made too much.* She didn't. She made it for you. *I was going this way anyhow.* He wasn't. *We were only going to throw it out.* I think that half of what's kind in the world gets smuggled in under something like that. Everybody knows and nobody says it.
+*Somebody might say that there's generally a catch. If you go telling people to trust everybody then the first person whom they meet will be him. He sold time-shares for nine years and you wouldn't believe what he could do with a free ham.*
 
-It isn't lying exactly. It's that if she says *I made this for you because I was worried about you* then you've got to do something with it. You owe her. You've got to be somebody who gets worried about. So she says *I made too much* and she sets it down and now you're the one who's helping *her.*
+I do believe it and I'd listen to him before I'd listen to a good many others.
 
-I'd like to live where you didn't have to do that. But I think it's beautiful that they figured it out.
-
-And you'll notice that nobody who's really after you ever says that he made too much. He says that you *deserve* it.
-
-## It costs more to say no when you're hungry:
-
-If you've got a full refrigerator then you can turn down the cookie and it's only a cookie. You go home and have your own.
-
-But there's a woman who won't go to the food pantry because somebody told her that they take your name and it goes to the government. There's a man who won't sign up for the thing that'd get him his insulin because the last time he signed something they came and got the truck. They need it *now.* The dog won't let them near the bowl.
-
-And that's on the fellow with the folder. He didn't only get the house. He got everybody who'd ever have come up on that porch after him.
-
-The pantry could do what the cookie people did. It could say it right on the door. *We've got more than we can use and it spoils on Friday. We don't ask for papers. Nobody's going to call you. Here's who pays for it.* It's three lines. I don't know why they'd put up a picture of hands instead.
-
-## Somebody says *you ought to be careful:*
-
-*There's generally a catch* he says. *You tell people to go around trusting everybody and the first one that they'll meet is me. I sold time-shares for nine years. You wouldn't believe what I could do with a free ham.*
-
-I believe it. And I'd listen to him before I'd listen to a lot of people.
-
-I wouldn't tell anybody to put the dog down. You could just teach him one trick. Ask *how come?* You could say it nice. *That's so kind. How come?* Somebody with too many tomatoes has got an answer and it's boring. She'll go on about the bathtub. The other one gets very smooth. Or he needs for you to decide by five o'clock.
-
-And you can always take the ham and not go to the talk.
+I wouldn't tell anyone to get rid of the dog. You could only teach him one trick which is to ask *how so?* "That's very kind and what's the occasion?" would do. Somebody with too many tomatoes has got an answer and it's boring because she'll go on about the bathtub. The other sort gets very smooth or he needs you to decide by five o'clock. If it's truly a ham then you could always take it and not go to the talk.
 
 ## If you've got a plate:
 
-Say why. Say it before they've got to wonder. *I'm baking because my kid's off at school and I don't know what to do with my hands.* You'll be amazed. They might take two.
+- Say why before anybody's got to wonder. "I'm baking because my son's away at school and I don't know what to do with my hands" is an excellent reason and people might take two.
+- If somebody still won't then don't follow him down the corridor. Leave it on the railing and do it again in a couple of weeks. He's been right to say no a great many times and he can take as long as he likes about you.
+- If you run a pantry then put the three things that people are frightened of on the door. *It's more than there's room for and it goes off on Friday and nobody asks for papers and nobody will ring you.* It'd only be true if it's true so check first and it'll do more than a picture of hands.
+- If *you're* the one who can't take things then you could begin with something little. Somebody will offer to hold the door or to carry the bag and you could let her and say thank you and not go looking for a dollar.
 
-If they still won't then don't chase them down the hall. Leave it on the railing. Do it again in two weeks. He's been wrong ninety-nine times and he's got a right to take his time about you.
-
-And if it's you who can't take it then you could try a little one. Somebody'll say *here let me get that.* It's a door. It's a bag. You could let her. You could say *thanks.* You don't have to find a dollar.
-
-See if anything happens. Stand there and wait for it.
-
-It might just be a cookie.
+Then stand there for a minute and see whether anything happens. It might only have been a cookie.
 
 ## Where the facts are from:
 
 - [The cookie and the two dollars and close to 40 against about 20](https://www.scientificamerican.com/article/phantom-costs-explain-why-some-deals-seem-too-good-to-be-true/). [More than four thousand people were in the whole set of experiments and some of them thought it might be poisoned or spat on](https://www.rnz.co.nz/news/top/530110/too-good-to-be-true-new-study-shows-why-people-reject-freebies).
 - [Giving people an explanation made them likelier to say yes](https://www.bps.org.uk/research-digest/overly-good-deals-put-us).
-- The ninety-nine out of a hundred isn't a count. The porch and the bathtub and the time-share man are imagined. A lot of food pantries don't ask for papers and some do so call first or ask 211.
+- I read those when this page was first written and the porch and the bathtub and the time-share man are imagined. A lot of food pantries don't ask for papers and some do so ring first or ask 211.

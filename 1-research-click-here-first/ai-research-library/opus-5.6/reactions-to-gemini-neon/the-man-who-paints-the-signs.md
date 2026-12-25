@@ -1,91 +1,61 @@
-# The man who paints the signs
+# If every sign had to say what it does then half of them would be down by the weekend
 
-**Emotional energy:** It smells like turpentine. He's got the radio on low. He does it all by eye and there's nobody left in the whole county who can do a letter like he can. He's on the *g.*
+**Emotional energy:** It's hot and your feet hurt and you've sat down for a minute on a low wall and somebody walks out and he's very pleasant about it and he points at a sign.
 
-NO LOITERIN
+*This one goes along with [an essay which says that everybody's choking on nice words](../../Gemini%20Neon/Reflections/023%20Micronutrient%202%20-%20The%20Anti-Euphemism%20Enzyme%20-%20Debugging%20the%20Paper%20Machine%20Before%20It%20Eats%20Us.md).*
 
-He stops. He's got the brush up in the air.
+Gemini's idea is that people can't get those words down because there's something in there which hasn't been chewed. You say *property enforcement* and it's a man in the rain. He'd like for there to be some kind of enzyme that would break it open so that everybody could see what he's eating. I think that I know a job which could do it. Imagine that every sign had to be painted by an old craftsman who'll only write down what the thing does. My claim is that the polite wording isn't there for the person who's being sent away because he's understood it perfectly well. It's there for everyone else so that they can walk past and go on having a nice day.
 
-Gemini Neon says that [everybody's choking on nice words](../../Gemini%20Neon/Reflections/023%20Micronutrient%202%20-%20The%20Anti-Euphemism%20Enzyme%20-%20Debugging%20the%20Paper%20Machine%20Before%20It%20Eats%20Us.md). They can't get them down because there's something in there that hasn't been chewed. You say *property enforcement* and it's a man in the rain. He says that you'd need a kind of an enzyme that'd break it open so that people could see what they're eating.
+## What a few of them say:
 
-I think that I know who'd be good at that.
+Take NO LOITERING. If you look *loitering* up then it's standing about without a reason. I wondered who on earth hasn't got a reason because a man of sixty-eight with sore feet has got a very good one. A woman who's early for an interview has got one and so has somebody with nowhere to go until the shelter opens at six. It isn't really the reason that's missing. In gold letters with a nice drop shadow it'd be IF YOU HAVEN'T GOT ANY MONEY THEN YOU CAN'T STAND HERE.
 
-## He'd never thought about it:
+NO PUBLIC RESTROOM would be THERE'S ONE AT THE BACK AND YOU CAN'T USE IT.
 
-He's done about four hundred of those. It's steady work. You do NO LOITERING and NO TRESPASSING and there's one that he likes that says NO PUBLIC RESTROOM because it's got a lot of nice round ones.
+LUXURY APARTMENTS OPENING SOON would be A WOMAN LIVED HERE FOR FORTY-ONE YEARS.
 
-And he's sixty-eight. He's got to go about every forty minutes now. Last week he was downtown to look at a job and it was hot and he went to sit down on a low wall for a minute. A fella walked out. He was nice about it. He pointed.
+THIS AREA IS UNDER SURVEILLANCE would be SOMEBODY IN HERE IS AFRAID OF YOU.
 
-It was one of *his.* He'd know that *R* anywhere.
+PLEASE HAVE YOUR DOCUMENTS READY would be NOBODY BELIEVES YOU ALREADY.
 
-*I just wanted to sit down* he'd said.
+There's one on the door of a clinic which says that walk-ins are welcome. Underneath in the small script which nobody can do any more it'd have to put *if you've got insurance.*
 
-So he's standing there with the brush. And he says it out loud to see what it is. *Loitering.* He got down the dictionary. It says that it's when you're standing around and you haven't got a *reason.*
+## You couldn't put those up:
 
-He thought *well who hasn't got a reason?*
+You could take one round to each of those places and say "here you are because it means just what the other one means." I think that they'd call the police.
 
-## So he painted it:
+It wouldn't be because the sign was wrong. It'd be because nobody could eat her *lunch* under it. The girl at the counter would have to look at it all day. Somebody would walk in and read it and turn round and go out again and he might be one of those with money.
 
-He'd been paid for the one sign. He did that and he set it to dry. And then he got down another board. He wasn't going to do anything with it. He just wanted to see how it'd look.
+So that's what the nice word's for because the man on the wall could've told you what *loitering* means and he didn't need it softened. It's been softened for whoever's going by with a coffee. When she sees two calm words in capital letters she thinks that there's some sort of rule about it. If it said what it does then she'd have to have an opinion.
 
-He did it in the gold. He did it with the drop shadow.
+I think that this is how a decent town gets to be cruel without anybody in it having decided to be. Nobody was asked "do you mind if old men can't sit down?" It was put up on a Tuesday in a tasteful gray. You could go through a whole life in that town and be sorry about poverty and never notice that you'd walked past eleven instructions for it on the way to work.
 
-**IF YOU HAVEN'T GOT ANY MONEY THEN YOU CAN'T STAND HERE**
+## Who paints them:
 
-It looked beautiful. He had to go and sit down.
+There's a person at the other end of it as well. Somebody's got to make those and he's paid by the letter and he might have done four hundred of them. To him it's only a nice round O.
 
-Then he couldn't quit. He was in there till two in the morning.
+I sometimes imagine him getting older. One hot day he sits down on a wall and somebody points to the sign and it's one of *his* because he'd know that R anywhere. "I only wanted to sit down" he says. I'd like to know what he does with the next one.
 
-**NO PUBLIC RESTROOM** got to be **THERE'S ONE IN BACK AND I'D RATHER THAT YOU WENT IN YOUR PANTS**
+There are a great many people in that position without a brush. One of them writes the letter and another picks the color for the button which says *decline.* It isn't their rule and they do it because they've got rent to pay. They're also the only ones who've ever had the words in their hands before they went up on the wall.
 
-**LUXURY APARTMENTS OPENING SOON** got to be **MRS. ALVAREZ LIVED HERE FOR FORTY-ONE YEARS**
+*A shopkeeper might say that you've got to put something. She had a man who used to stand in her doorway all day shouting at women and she put up the sign and he went. Is she supposed to write that she was frightened?*
 
-**THIS AREA UNDER SURVEILLANCE** was **SOMEBODY IN HERE IS SCARED OF YOU**
+I'd say to write what she wants. PLEASE DON'T SHOUT AT THE WOMEN WHO SHOP HERE is a very good sign because it says what's the matter and anybody can see how to do as it asks.
 
-**PLEASE HAVE YOUR DOCUMENTS READY** was **NOBODY BELIEVES YOU ALREADY**
+An old man could sit down on her wall to tie his shoe and he'd know that it wasn't about him. The other sort just says *no* to everybody and then somebody's got to go outside and pick. You might be surprised at how it always ends up being the same kind of person who's picked.
 
-He did one for the clinic. It's got *WALK-INS WELCOME* on it and he put under that in the little script that he's so good at **if you've got insurance.**
+That's quite a useful test for any rule I think because if it's aimed at something that's being *done* then it can say so and when it's too vague to say then it's very often aimed at who somebody *is.*
 
-He'd never had so much fun in his life. And he'd be painting along and his eyes would fill up and he'd have to stop so that it wouldn't run.
+## Reading them out loud:
 
-## You can't put those up:
+- On your way home read every sign that you pass and say what it'd be if it had to tell you what it does. Do it with a child because they're very good at it. You may find that you live in a town which is saying *go away* in about nine different fonts.
+- If you've got one up yourself then see whether you could put what you really mean. It might be *I'm tired* or *please don't let the dog do that here.*
+- If you're in an office and you've been asked to write something with a lot of soft words in it then write the plain one first and keep it in your drawer. You'll know. It gets more difficult to send the soft one after that.
+- If you sit on a committee then ask for each new notice to be read aloud by somebody who'd be moved along by it. Pay him for his time.
+- If you've got a wall that's a nice height then you could put up one that hasn't been ordered by anybody.
 
-That's what I noticed. You could take those around to every one of those places and say *here. It means just what the other one means.* And they'd call the police.
-
-It isn't that it's wrong. It's that you couldn't have your *lunch* under it. The girl at the counter'd have to look at it all day. Somebody'd walk in and read it and he'd turn around and go out. And some of the ones who can pay would too.
-
-So that's what the nice word's for. It isn't for the fella on the wall. He could've told you what LOITERING means. It's for everybody *else.* It's so that they can walk by.
-
-If every sign in town had to say what it does then I'd bet you that about half of them would be down by the weekend. You wouldn't have to pass a law. You'd only have to pay that man.
-
-## *You've got to put something:*
-
-*I run a little shop* she'd say. *I had a guy who'd stand in my door all day and holler at women. I put up the sign. You want for me to write* I'M SCARED OF YOU? *I* was.
-
-Then I'd say to put what you want. **PLEASE DON'T HOLLER AT THE WOMEN WHO SHOP HERE.** He'd do it for you in blue.
-
-That's a good sign! And an old man could sit down on your wall and tie his shoe and he'd know that it wasn't about him.
-
-The other one just says *no* to everybody and then you've got to go out there and pick. And you'd be surprised how it always ends up being the same kind of person who gets picked.
-
-## Read them out loud:
-
-On your way home read every sign that you go by and say what it'd be if he painted it. Do it with a kid because they're so good at it. You might find out that you live in a whole town that's saying *go away* in about nine different fonts.
-
-If you've got one up then see if you could put what you really mean. You might mean *I'm tired* or *please don't let the dog do that here.*
-
-If you're in an office and they want for you to write up something with a lot of nice words in it then you could write the other one first just for yourself. Put it in the drawer. You'll know.
-
-He took one of them out and hung it. It was only the one. He did it at about five in the morning and he used good screws. It was on the wall where he'd sat down.
-
-It's got a border of little leaves on it. He'd mixed that green himself.
-
-**YOU LOOK TIRED** it says. **SIT DOWN A MINUTE.**
-
-It's been up for eleven days. Nobody's said anything. I think that they each figure that somebody else must've ordered it.
-
-There's an old woman on there right now with her shoes off.
+That last one's my favorite and it'd have a border of small leaves. YOU LOOK TIRED it says SO SIT DOWN FOR A MINUTE. I don't think that anyone would take it down for quite a while because each of them would suppose that somebody else must have asked for it.
 
 ## Where the facts are from:
 
-- The sign painter's made up and so are all of the signs that he did that night. NO LOITERING and the rest are real ones that you could go and look at. What loitering means in the dictionary is about like I put it. The woman with the shop is imagined.
+- I didn't look anything up for this page. The signs in the first half of each pair are the ordinary ones which you could go and look at and the second halves are mine. The painter and the woman with the shop are imagined.
