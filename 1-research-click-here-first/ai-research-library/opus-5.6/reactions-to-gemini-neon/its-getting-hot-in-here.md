@@ -1,78 +1,60 @@
-# It's getting hot in here
+# A hint is a way of asking that leaves him room not to have heard
 
-**Emotional energy:** You're lying there on your side of the bed looking at the wall. He's on the other side and he's asleep. You're so mad that you can hear your teeth. He hasn't got the faintest idea.
+**Emotional energy:** You're lying on your side of the bed looking at the wall and he's asleep on the other and you're so angry that you can hear your teeth and he hasn't got the faintest idea.
 
-Gemini Neon wrote about [how people wait for somebody to read their mind](../../Gemini%20Neon/Reflections/460%20The%20Emotional%20Weight%20of%20Unspoken%20Expectations%20-%20How%20Silence%20and%20Mind-Reading%20Break%20Good%20Relationships.md). He says that it's a trap.
+*This one goes along with [an essay about how people wait for somebody to read their mind](../../Gemini%20Neon/Reflections/460%20The%20Emotional%20Weight%20of%20Unspoken%20Expectations%20-%20How%20Silence%20and%20Mind-Reading%20Break%20Good%20Relationships.md).*
 
-Some people in Chicago and Massachusetts tested it. They sat married couples down in chairs with their backs to each other. One of them would say something that could go a couple of ways. The other one had to guess what she meant. And there were strangers in there too and they had to guess the same thing.
+Gemini says that it's a trap and it is. The advice that's always given is to simply ask. It's good advice and it takes about nine words and people have been given it for as long as there've been magazines. My claim is that they don't hint because they've never thought of asking. They hint because a plain request can be plainly refused and at some time or other they've found out what that's like. If you want people to say what they need then you've got to look at what's happened to them when they did.
 
-The husbands didn't do any better than the strangers. They'd been married to her!
+## They sat them back to back:
 
-And what gets me is that she was *sure.* She thought that he'd get it. She didn't expect it out of the stranger.
+Some researchers sat married couples down in chairs with their backs to each other. One of them would say something that could be taken in a couple of ways and the other had to guess what was meant. There were strangers there too who had to guess the same thing.
 
-They had an example. A woman says *it's getting hot in here.* She'd like for him to turn on the air conditioning. And he looks up with a big smile on his face.
+The husbands and wives didn't do any better than the strangers. What gets me is that the one who'd spoken was *sure* because she thought that he'd understand it and she hadn't expected it of the stranger.
 
-## He's got the inside of your head on:
+In their example a woman says that it's getting hot in here and she'd like for him to turn on the air conditioning and he looks up with a large smile on his face.
 
-You know how if you've got a song going and you tap it on the table then you can't believe that nobody can tell what it is? You're hearing the horns.
+You know how if you've got a song in your head and tap it on the table you can't believe that nobody can tell what it is? You're hearing the horns and she's lying there with what he said on Sunday and the way that he put down that cup and it's a whole orchestra. What he got was *tap tap.*
 
-It's like that. You're lying there and you've got the whole thing. You've got what he said on Sunday and you've got your mother and you've got the way that he set down that cup. It's an orchestra. And what he got was *tap tap.*
+When a stranger hears that you're fine he looks at you and wonders whether you are but your husband hears it and he's relieved. He isn't stupid but he thinks that he knows you and so he's stopped looking. It's a dreadful thing to have happen to you only because somebody's fond of you.
 
-*I'm fine.*
+## Most people did ask once:
 
-A stranger hears you say that and he looks at you and he thinks *I wonder if she is.* Your husband hears it and he thinks *oh good.* He's not stupid. He thinks that he knows you. So he quit looking.
+I'd guess that nearly everybody who hints has got something like this behind her.
 
-It's a terrible thing to have happen to you just because somebody's crazy about you.
+You were four and you said "hold me" and you were told that you were too big for that. You were eleven and you mentioned that you needed shoes and it went quiet and later on you heard them in the kitchen. You asked for a raise and you asked for some help and were handed a clipboard. You asked somebody to stay.
 
-## I don't think that it's only pride:
+So you stopped asking straight because you'd found out that if you *hint* and he doesn't do it then he only missed it. If you say it outright and he doesn't then that's a *no* and you'd have to know it.
 
-People will tell you *just ask!* It's good advice. Gemini gives it and I'd give it too. But I want to know why anybody ever wouldn't. It's so *easy.* It's nine words. Somebody would have to have a pretty good reason to lie there all night instead.
+It isn't that you want him to read your mind because you're giving him a way of not having heard you and I'd call that kind. You're holding the door for him so that he can leave without slamming it. You do that for years and then you're lying there hating him for having gone through the door.
 
-I think a lot of folks asked once.
+## Who's allowed to be plain:
 
-You were four and you said *hold me* and somebody said *you're too big for that.* You were eleven and you said that you needed shoes and it got quiet and you heard them in the kitchen. You asked for a raise. You asked for some help and you got a clipboard. You asked somebody to stay.
+I began to think about who gets to ask straight and never worries about it.
 
-So you quit asking straight. You found out that if you *hint* and he doesn't do it then he only missed it. If you say it right out and he doesn't then that's a *no.* You'd have to know it.
+A landlord doesn't hint and he doesn't sigh and run the water loudly. It says *$1450 by the first.* The telephone company doesn't leave you a trail of crumbs either. If somebody's got armed men behind his request then he's able to be wonderfully clear about his needs.
 
-It isn't that you want him to read your mind. You're giving him a way to not have heard you. You're being *kind.* You're holding the door for him so that he can leave without slamming it.
+It's the woman who's short at the register who says that it's nothing and she's only a bit tired and do those have a smaller size. She's got to put it so that the lady at the counter can *guess.* If she says "I can't feed my children tonight" then the whole line turns round but if she doesn't say it then nobody does and the lady goes home and says that she wishes she'd known.
 
-And you do that for years. And you're lying there hating him for going out the door.
+So I wouldn't call it a communication problem. When you can lose your job or your roof or your standing for saying a thing then you'll get very good at saying something else. Whole books have been sold to people about how to express their needs but I'd sooner that somebody wrote one for the people who are being asked.
 
-## The big ones do it too:
+*A man might say "well how was I supposed to know?" He asked her. He said what's wrong and she said nothing. He isn't a mind reader and if she'd only told him then he'd have done it.*
 
-I was thinking about who gets to ask straight and never worries about it.
+I believe him and I'd bet that he would have.
 
-The landlord doesn't hint. He doesn't sigh and run the water loud. It says *$1450 by the first.* The phone company doesn't leave you a little trail of crumbs. If somebody's got a sheriff behind him then he can be wonderfully clear about his needs.
-
-It's the woman who's short at the register who's got to say *oh it's nothing. I'm just a little tired. Do those come in a smaller size?* She's got to put it so that the lady at the counter can *guess.* If she says *I can't feed my kids tonight* then the whole line turns and looks. If she doesn't say it then nobody does. And the lady goes home and says *I wish I'd known.*
-
-So I wouldn't call it a communication problem. If you can lose your job or your roof or your dignity for saying it then you'll get very good at saying something else.
-
-## What he might say:
-
-*Well how was I supposed to know?* he says. *I asked her! I said what's wrong and she said nothing. I'm not a mind reader. If she'd only told me then I'd have done it.*
-
-I believe him. I'd bet you he would've.
-
-He could've turned around in his chair though. That's what was the matter with that experiment. They made them sit *back to back.* If she'd said *it's getting hot in here* and he'd been looking at her then he'd have seen her fanning herself with the mail.
-
-And if you say *what's wrong* on your way to the kitchen then she can hear your feet.
+He could've turned round in his chair though. That was the trouble with the experiment as well because they'd made them sit *back to back.* If she'd said that it was getting hot and he'd been looking at her then he'd have seen her fanning herself with the mail. When you ask what's wrong on your way to the kitchen she can hear your feet. A question that's asked over a shoulder has already told her how long the answer's allowed to be.
 
 ## You could do it tonight:
 
-Say the thing and then say what it'd look like. *I'm mad and I don't want to be. I'd like for you to do the dishes and I'd like it if you did it without me asking on Tuesdays.* If you can only get out the first half then that's all right.
+- Say the thing and then say what it'd look like. "I'm angry and I don't want to be and I'd like for you to do the dishes on Tuesdays and I'd like it if I didn't have to ask." If you can only get the first half out then that's all right.
+- Make it so that he can say no without anybody dying of it. "You can say no to this and I'd just like to know." If he does say it then don't make him pay.
+- If you're the one who asks what's wrong then sit down first. If she says that it's nothing you could say "all right I'm going to guess and you tell me if I'm cold." People will tell you remarkably fast once you've got it wrong.
+- When somebody small says "hold me" then you're being asked a much larger question than it sounds.
+- If you've got a counter then say what you've got before anybody has to hint. "There's bread for anyone who'd like some and nobody has to say why."
 
-You could make it so that he can say *no* and it won't kill anybody. *You can say no to this. I'd just rather know.* And then if he says it you don't make him pay.
-
-If you're the one who says *what's wrong* then sit down first. And if she says *nothing* you could say *okay. I'm going to guess and you tell me if I'm cold.* It's a dumb game. You'd be surprised how quick somebody'll tell you once you've got it wrong.
-
-And you could go first. There's somebody that you've been tapping on the table at for about nine years. You could sing it to him.
-
-*It's hot* she says. *Would you turn on the fan?*
-
-*Oh!* he says. *Sure.*
+You could go first as well because there's somebody at whom you've been tapping on the table for about nine years and you could sing it to him. "It's hot" you could say. "Would you turn on the fan?" I think that he'd say "oh!" and get up and that you'd both feel rather foolish and a good deal cooler.
 
 ## Where the facts are from:
 
 - [Couples sitting back to back and doing no better than strangers and being surer of it](https://news.uchicago.edu/story/couples-sometimes-communicate-no-better-strangers-study-finds). It was 24 couples and it's the researchers who came up with the woman who's hot. [They got the same kind of thing with friends](https://faculty.wharton.upenn.edu/wp-content/uploads/2015/02/2.-Savitsky-Comm-Bias.pdf).
-- Why somebody would rather hint is a guess. The bed and the shoes and the woman at the register are imagined.
+- I read those when this page was first written. It was 24 couples and the researchers are the ones who thought of the woman who's hot. Why somebody would sooner hint is a guess and the bed and the shoes and the woman at the register are imagined.

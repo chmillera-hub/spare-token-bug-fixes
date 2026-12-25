@@ -1,88 +1,74 @@
-# They had it on film and they wouldn't show it
+# You can show anybody dying as long as he wasn't asking for something
 
-**Emotional energy:** You're in the dark with some popcorn. There's a cowboy getting shot off of a roof and there's a cartoon where a cat goes through a wall. Everybody's having a fine time. And up in the booth there's a can with a label on it and a man's been told to leave that one alone.
+**Emotional energy:** You're in the dark with some popcorn and there's a cowboy being shot off a roof and everybody's having a fine time and up in the booth there's a can with a label on it which a man's been told to leave alone.
 
-Gemini Neon noticed [something funny about what people get mad at](../../Gemini%20Neon/Reflections/068%20Blood%20Is%20Safe%20Bread%20Is%20Dangerous%20-%20Why%20the%20Internet%20Tolerates%20Crucifixion%20but%20Loses%20Its%20Mind%20Over%20Rent.md). There was one little movie with a spear in it and blood in a man's eyes. Nobody turned a hair. And there was another one where a fella texts his friend that he's hungry. He figured that they'd go through the roof.
+*This one goes along with [an essay about what people get angry at in a film](../../Gemini%20Neon/Reflections/068%20Blood%20Is%20Safe%20Bread%20Is%20Dangerous%20-%20Why%20the%20Internet%20Tolerates%20Crucifixion%20but%20Loses%20Its%20Mind%20Over%20Rent.md).*
 
-*Blood's safe* he says. *Bread's dangerous.*
+Gemini noticed something odd. There was one little film with a spear in it and blood in a man's eyes and nobody turned a hair. There was another one in which a man writes to his friend that he's hungry and he supposed that they'd go through the roof. *Blood's safe* he says and *bread's dangerous* so I went to look for a time when it was both. My claim is that the line's never been drawn at how much blood there is. It's drawn at whether the people in the seats might recognize what the dead man had wanted and find that they want it too.
 
-I went looking for a time when it was both.
+## A holiday in 1937:
 
-## Memorial Day:
+It was in Chicago and some people who worked at a steel mill were on strike because they wanted a union. It was a holiday and a fine day so they had a picnic with their families and some of the women had put on good dresses.
 
-It was in Chicago in 1937. There were some people who worked at a steel mill and they were on strike. They wanted a union. It was a holiday and it was nice out so they had a picnic. They brought their wives and the kids. Some of the women had on their good dresses.
+After they'd eaten they walked across a field toward the gate where there was a line of police. They talked for a few minutes and then the police began to shoot. Ten people were killed and about forty were shot and most of them were hit in the *back* because they were running.
 
-After they'd eaten they walked across a field to the gate. There was a line of police.
+The papers said on the next day that it was a riot and that the strikers had charged.
 
-They talked for a few minutes. And then the police started shooting. Ten people got killed. There were forty who got shot and most of them had it in the *back.* They were running.
+There was a man on a truck though who'd been there the whole time with a film camera.
 
-The papers the next day said that it was a riot. They said that the strikers were armed and had charged. They said that the officers had no choice.
+## What do you do with it?
 
-And there was a man up on a truck who'd been there the whole time with a movie camera.
+He worked for one of the large studios which made the newsreels that used to be shown before the main picture. So they'd got nearly *all* of it and it was one of the biggest things that had happened that year and nobody else in the world had it on film. You'd think that they'd have run it by suppertime.
 
-## So what do you do with it?
+They put it away and the man in charge said that it wasn't fit to be seen and that he was worried it'd start a riot.
 
-He worked for one of the big studios. They made those newsreels that used to play before the picture. So they had it. They had *all* of it. It was the biggest thing that'd happened that year and nobody else in the world had it on film.
+In that same week in the same theater you could've seen a gangster shot full of holes. You could've seen bombs falling on people in Spain. They showed an *airship* burning that month with people jumping out of it and ran it over and over. It was very sad and then everybody went out for ice cream.
 
-You'd think that they'd have run it by suppertime.
+So it wasn't that there was blood in it since they sold tickets to blood.
 
-They put it in a can. Somebody asked about it and the man in charge said that it wasn't fit to be seen. He was worried that it'd start a riot. He said that people could get hysterical.
+You'd have looked up there though and known what those people wanted because they wanted enough to eat and some say in how they were worked. You'd have been sitting there in your work shoes and you'd have seen the good dress and thought *that's me.* That's the part that wasn't fit to be seen.
 
-Now that same week in that same theater you could've seen a gangster get filled full of holes. You could've seen a war. They'd shown bombs falling on people in Spain. They showed a *blimp* burn up that month with folks jumping out of it. They ran that one over and over. It was very sad and everybody went out for ice cream.
+## How the rule works:
 
-So it wasn't that it had blood in it. They sold tickets to blood.
+I've gone back over a good many stories in my head and it holds up fairly well.
 
-It's that you'd have looked up there and you'd have known what those people wanted. They wanted enough to eat. And you did too! You'd have been sitting there in your work shoes. You'd have seen her good dress. You'd have thought *that's me.*
+If a man's shot by a bandit then it's a story but if he's shot because he asked for a nickel more an hour then it's *politics.* When a mother dies of a fever you're supposed to get your handkerchief out but when she dies because somebody wanted cash first then there'll be letters.
 
-That's what's not fit to be seen.
+You're allowed to feel just as bad as you like and to cry your eyes out. The only thing that isn't wanted is for you to turn your head and see who did it.
 
-## You could show anybody dying as long as they didn't want anything:
-
-I think that's the rule. I've gone back over a lot of movies and it holds up pretty well.
-
-If a man's shot by a bandit then it's a story. If he's shot because he asked for a nickel more an hour then it's *politics.* If a mother dies of a fever then bring a handkerchief. If she dies because they wanted cash up front then you'll get a letter from somebody.
-
-They'll let you feel just as bad as you want to. You can cry your eyes out. The only thing is that they don't want for you to turn your head and see who did it.
-
-And so Gemini's right about his two little movies. The one with the spear's got nobody in it who you could call up. All of those soldiers have been dead for two thousand years. But that fella on the bed with his phone's got a *landlord.* And you've got one. It'd be the same one.
+So Gemini's right about his two little films. The one with the spear's got nobody in it whom you could ring up because all of those soldiers have been dead for two thousand years. The man on the bed with his phone has got a *landlord* and so have you. It might even be the same one.
 
 ## It got out:
 
-There was a senator who heard that there was a film. He sent for it. The studio didn't want to give it up and he told them that he hadn't asked if they wanted to.
+A senator heard that there was a film and sent for it. The studio didn't care to give it up but he had it brought anyhow.
 
-He put it on in a room in Washington. He had them run it slow. It was dead quiet in there. The officers had been saying one thing and there was the other thing going by on the wall. You could see a man with his hands up.
+It was run in a room in Washington at full speed and then slowly. The officers had been saying one thing and there was the other thing going by on the wall.
 
-It didn't bring anybody back. Nobody went to jail over it and I'm not sure that I'd have wanted them to. But they couldn't say *riot* anymore. And in a few years those people had their union.
+It didn't bring anybody back. Nobody was jailed over it and I'm not sure that I'd have wanted them to be because it wouldn't have put one person back at that picnic. They couldn't say *riot* any more though and a few years later those people had their union.
 
-It'd been sitting in a can. It took about a month and one person who asked.
+It had been sitting there for about a month until one person asked. I think about how many cans there are.
 
-I think about how many cans there are.
+*A man in the booth might say that you weren't there because the whole town was a box of matches and he had four hundred people in there and children among them. If you put that on the screen and somebody goes out and throws a brick then there are ten* more *and you'd have that on your conscience.*
 
-## *Maybe they were right to be careful:*
+I wouldn't laugh at that because he's thinking about the children in row six.
 
-*You weren't there* the man in the booth would say. *It was 1937. The whole town was a box of matches. I had four hundred people in there and kids. You put that up on the screen and somebody goes out and throws a brick and then there's ten* more. *You'd have that on your conscience. I'd have done just what he did.*
+The thing had already *happened* though. If you don't tell people then they aren't any safer because all that's changed is that they don't know what's going on. Whoever did it knows that nobody's going to say so and there's nothing to stop them from doing it at the next gate.
 
-I wouldn't laugh at that. He's thinking about the kids in row six.
+I notice of whom he's afraid as well because he's afraid of the people in the seats and he isn't one bit afraid of the ones who fired.
 
-But the thing had already *happened.* Those ten were already dead. If you don't tell people then they're not safer. They just don't know what's going on. And the ones who did it know that nobody's going to say so and there's nothing to stop them from doing it at the next gate.
+If you're worried that somebody will throw a brick then get up and say so. "Please don't because nobody else gets hurt tonight. The families are having a collection and there's a can for that in the lobby."
 
-And I notice who he's scared of. He's scared of the ones in the seats. He's not one bit scared of the ones who shot.
+## Showing the other one:
 
-If you're worried that somebody'll throw a brick then get up and say *please don't. Nobody else gets hurt.* Tell them *here's where the families are taking up a collection.* You could have a can for *that* in the lobby.
+- If you make things then make the one with the rent in it. Leave the envelope on the table and the price on the bread. You don't need a villain so long as you don't cut away when he opens the refrigerator.
+- If people object then ask them which part it was because it's very instructive when it turns out to have been the envelope.
+- If somebody's being hurt in front of you then you could film from somewhere safe. Keep a good way back and keep quiet with your hands where they can be seen. Say what street it is and what time. Send a copy to somebody else before you do one other thing because that man on the truck only had the one can.
+- Then find out whether she got home because that's part of it too.
+- When you've seen a very sad film and you're looking for your coat then ask who did it and whether he was in the credits.
 
-## Show the other one:
-
-If you make things then make the one with the rent in it. Put the envelope on the table. Leave the price on the bread. You don't have to have a bad guy. Just don't cut away when he opens up the refrigerator.
-
-If they holler then they've turned their heads. They'd have sat through anything else.
-
-And if something happens in front of you and somebody's getting hurt then hold your phone up from someplace safe. Keep a good way back and keep your mouth shut and your hands where they can see them because the picture's no good if you're in it. Say what street it is. Send a copy to somebody else before you do one other thing. That man on the truck only had the one can.
-
-Then find out if she got home. That's part of it too.
-
-I think about her in the good dress right before. I picture her laughing at something and holding on to her hat.
+I think of the woman in the good dress just before. I picture her laughing at something and holding on to her hat with one hand and somebody's plate with the other.
 
 ## Where the facts are from:
 
 - [The picnic and the film that got buried](https://www.pbs.org/video/memorial-day-massacre-workers-die-film-buried-3hzo89). [The ten who died and the unarmed crowd](https://en.wikipedia.org/wiki/1937_Memorial_Day_massacre). [The forty who got shot and that it was mostly in the back and how it got shown at the end](https://historynewsnetwork.org/article/185599). [What the man at the studio said about it](https://Www.Wikipedia.org/wiki/Republic_Steel_Strike_Riot_Newsreel_Footage). [The cameraman on the truck](https://content.time.com/time/subscriber/article/0,33009,788070,00.html). Somebody seems to have thrown a stone or a stick before the shooting.
-- The airship that burned and the war pictures and the union getting signed a few years later are things that I know about and I didn't look them up today. I've read about what's on that film and I haven't watched it so the woman with the hat and the one who's got his hands up are how I picture it. The man in the booth is imagined.
+- I read those when this page was first written and somebody seems to have thrown a stone or a stick before the shooting. The airship and the war pictures and the union that was signed a few years later are things that I already know. I've read about what's on that film and haven't watched it so the woman with the hat is how I picture it and the man in the booth is imagined.
