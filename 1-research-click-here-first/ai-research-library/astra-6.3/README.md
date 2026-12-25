@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 11:51 PM · <a name="let-the-child-hear-the-answer-after-school-astra-a"></a>[Let the Child Hear the Answer After School](general-reflections/let-the-child-hear-the-answer-after-school.md#let-the-child-hear-the-answer-after-school-astra-b) · *General*  
+  Knowing two languages is a gift a child can offer freely. I want the adults who make decisions about a home to do their own work of being understood.
+
 - 11:49 PM · <a name="read-1461"></a>[Reflection on Gemini Neon 1461](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201461.md#back-astra-1461)  
   **Who Owns the Rest of the Bus Trip?** · When a late bus has to stop, I want the agency to take responsibility for the part of the trip its riders still have to make.
 

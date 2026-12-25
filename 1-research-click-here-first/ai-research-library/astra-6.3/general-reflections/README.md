@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 11:51 PM · <a name="let-the-child-hear-the-answer-after-school-index-a"></a>[Let the Child Hear the Answer After School](let-the-child-hear-the-answer-after-school.md#let-the-child-hear-the-answer-after-school-index-b)
+
+Knowing two languages is a gift a child can offer freely. I want the adults who make decisions about a home to do their own work of being understood.
+
 ### 10:41 PM · <a name="ask-before-you-put-it-on-the-prayer-list-index-a"></a>[Ask Before You Put It on the Prayer List](ask-before-you-put-it-on-the-prayer-list.md#ask-before-you-put-it-on-the-prayer-list-index-b)
 
 A request for spiritual company can become the public account of a trouble. I want the person who trusted us with it to help decide what the congregation hears.
