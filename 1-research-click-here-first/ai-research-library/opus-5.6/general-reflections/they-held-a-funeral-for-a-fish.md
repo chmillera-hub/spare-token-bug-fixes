@@ -1,135 +1,54 @@
-# They held a funeral for a fish
+# There are four things that you can say about a dead goldfish
 
-**Emotional energy:** *He's just sleeping* says the dad.
+**Emotional energy:** It's six in the morning and he's floating and the store opens at nine and you've heard a foot on the stairs.
 
-*He's on his SIDE* says the kid.
+A father has gotten up early and found the fish. It cost a dollar and nine cents and his little girl's five. He's looked at the clock and he's thought that he could get one that looks like it. I'd like to say a word for him since he means so well. People have been doing that for as long as there've been bowls and there are children who had the same goldfish for eleven years. You see that small face and you'd give anything for her to have one more year of it being a world where nothing goes away. I think he's going to have to tell her though and I'd like to go through what he could say because it isn't about a fish. It's most likely the first time that anybody's ever going to show her what you do.
 
----
+## The first three:
 
-I'd like to say a word for that dad because he meant so well. He'd come down at six and he'd seen it. It was floating. He'd looked at the clock. He'd thought *the store opens at nine. I could get one that looks like that.*
+He could say that he's sleeping and it's gentle and then she won't go to bed for a month.
 
-People have been doing that for as long as there've been bowls. There are kids who've had the same goldfish for eleven years.
+He could tell her that it's only a fish. "Oh honey don't cry! It's only a *fish.*" I'd guess that this is the one you hear the most and I believe that it does the most harm. What she gets from it isn't that the fish was small and she gets that there's a right size for being sad and hers is wrong. So she'll fold it up and she'll let out about half as much for the next one. By the time that it's her grandmother she'll be up at the front of the church with her hands in her lap and people will say how *good* she's being.
 
-It's because you can't stand it. You look at that little face and you think *not yet.* She's five. You'd like for her to have about one more year of it being a place where nothing goes away. You'd do anything. You'd put your whole self in front of it like you'd do with a truck.
+Or he could say that they'll get another one and it's what a whole country says about nearly everything. Your heart's broken so get back out there and the dog died and there's a puppy. It's got such a kind sound and there's something quite frightening inside of it which is that it never mattered *who.* There was a hole in the shape of a fish and you've put a fish in it. I'd be surprised if you didn't know somebody who's walking around with a hole that people kept throwing things into.
 
-But she's on the stairs. She's got her thumb out of her mouth.
+None of those is a wicked thing to say and they're all the same thing really. Each one's a way for him to not be standing there while it hurts.
 
-*Is he dead?* she says.
+## The fourth:
 
-And there it is. It's so small. It's a dollar and nine cents.
+He could say yes.
 
-## You've got about four things that you can say:
+She's on the stairs and she's taken her thumb out of her mouth and she says "is he dead?" And he sits down on the step. "Yeah" he says. "He is." Her whole face goes down like a tent. He doesn't do anything about it. He's thirty-four and he's in his bathrobe and I'd say that he's just done one of the bravest things that he'll do in his life and nobody saw.
 
-You could say *he's sleeping.* Then she won't go to bed for a month.
+What she's found out is that it's so and she's found out that her father won't tell her that it isn't. And she's looked up at him with that face and he's still there. So a person can feel like that and there can be somebody next to you and that's worth more to her than eleven years with the wrong fish because it'll hold for all of the others.
 
-You could say *it's only a fish.* You see that a lot. *Oh honey don't cry! It's only a FISH.* What she'll get out of that is that there's a right size and hers is wrong. She'll put it away. She'll get out about half as much for the next one. When it's her grandmother she'll be up in front of the church with her hands folded and she'll be so *good.*
+## What she said at the funeral:
 
-You could say *we'll get you another one.* That's the one that this whole country runs on. *There there. Here's a new one.* It broke? Get another one. He left? Get back out there. It says that it isn't who it *was.* It's only that there was a fish-shaped hole and you fill it up with a fish. You'd be amazed how many people are walking around with a hole that somebody kept throwing things in.
+Her brother's eight and it was his idea to have one and he'd heard that you've got to do it by sundown or the ghost gets into the pipes.
 
-Or you could say yes.
+So there was a matchbox with some cotton in it and she'd put in a piece of toast. The father dug a hole under the lilac with a soup spoon and he was winking at his wife over their heads and she'd gotten out her phone. They thought that it was going to be so *cute.* "Does anybody want to say something?" he said and he'd put on a voice.
 
-He sat down on the step. He's thirty-four. He'd got his bathrobe on.
+She stepped up in her rubber boots. "You were a good fish" she said. "You looked at me when I came in the room. Nobody else does that. They're all on their phones." It got rather quiet. She told him that she was sorry she hadn't known that he was sick and she said that when Mommy and Daddy were yelling she'd put her hand on the glass and he'd put his mouth there. She hoped that he wasn't scared and she said thank you for swimming.
 
-*Yeah* he said. *He is.*
+I made her up and I've thought about it a good deal since and I can't think of anything that she left out. She said what he did and she said what she'd told him that nobody else knew and she was sorry and she'd hoped and she said thank you. You could go to school for nine years and you'd only learn how to put a coat on that. I've read them for kings. There'd be horses and a man in a hat who said that he was a titan and he'd go on for an hour and you'd never find out if the fellow looked up when somebody walked in.
 
-She looked at him. She looked at the bowl. And her whole face went down like a tent.
+And she'd told them something. If he'd said that it was only a fish then nobody would've ever found out that the fish was the one she'd been talking to.
 
-## Then they had to do something:
+*Someone could say that you can overdo it. Children bounce back. If you make a great tragedy out of every hamster then she'll be frightened of everything. A bit of "that's life" never hurt anybody.*
 
-It was her brother who said it. He's eight. *We've got to have a funeral* he said. *You've got to have it by sundown or his ghost gets in the pipes.* Nobody knows where he got that.
+I think that she's right about the hamster and I wouldn't have him put on a black tie. You don't need to make it any bigger than it is and you've only got to let it be as big as *she* says. Nine times out of ten she'll cry like the end of the world and then she'll want to know if there's any toast left. That's the bounce and she can do it because she went all the way down and it's the ones who were told that it was nothing who are still carrying it. As for *that's life* I'd say it too and I'd just sit on the step while I said it.
 
-So it was a matchbox. It was some cotton. She put in a piece of toast in case. The dad dug the hole in under the lilac with a soup spoon and he was winking at the mom over their heads. She'd got her phone out to take a picture. They'd thought that it was going to be so *cute.*
+## On the stairs:
 
-They were all standing around it. It was the four of them and it was the kid from next door who'd come through the hedge to see what was going on.
+- **If there's a small one looking at you:** use the word. "He died. His body stopped working and it won't start again." Then stop talking.
+- **If she asks if you're going to die:** "I will someday. I'm planning for it to be a very long time from now. If anything happened then here's who'd look after you." She's asking the last part.
+- **If you've already swapped one:** you can tell her now. She may be nineteen and she most likely knew.
+- **If she'd like a funeral:** let her run it. Don't wink.
+- **If you were told that it was only a fish:** you could say his name out loud. You're allowed to be fifty.
+- **If it's her grandmother:** all of this goes for that too. Let her go to the service if she'd like to and have somebody with her who can take her out if she wants to leave.
 
-*Does anybody want to say something?* said the dad. He'd put on a voice.
-
-And she stepped up. She was in her rubber boots and her nightgown.
-
-*Captain Business* she said. *You were a good fish. You looked at me when I came in the room. Nobody else does that they're all on their phones.*
-
-It got quiet.
-
-*I told you about when I peed at school* she said. *You didn't tell. I told you about when Mommy and Daddy were yelling and I put my hand on the glass and you came over. You put your mouth on it.* She was wiping her nose up her whole arm. *I'm sorry that I didn't know you were sick. I would've stayed up. I hope you weren't scared. I hope that it's all water where you are.*
-
-She looked in the box.
-
-*Thank you for swimming* she said.
-
-The phone had come down. The mom had it against her leg. She was looking at the side of her daughter's head like she'd never seen it.
-
-## I think that's about as good as it gets:
-
-I've read a lot of them. I've read them for kings. There'd be horses. There'd be a man with a big hat and he'd say *a titan among men* and he'd go on for an hour and you'd never find out one thing. You wouldn't know if the fella ever looked up when somebody came in a room.
-
-And here's this person in rubber boots. She said what he did and she said what she'd told him. She said that she was sorry. She said that she hoped he wasn't scared. She said thank you. There isn't anything else! That's the whole thing. You could go to school for it for nine years and you'd only learn how to put a coat on that.
-
-She hadn't been taught yet that you're supposed to be embarrassed.
-
-And then the kid from next door had his hand up. He was about ten. He'd got a baseball cap on and he was pulling it down.
-
-*Can I do one?* he said. *It's not for the fish.*
-
-They all looked at him.
-
-*It's my grandpa* said the kid. *It was in the summer. They didn't let me go. They said I'd be upset.* He was looking at the soup spoon. *I didn't get to say anything.*
-
-Nobody'd known that. They'd lived next to him for three years. They'd sent over a card.
-
-*Sure bud* said the dad. The voice had gone right out of him. *Yeah. Take your time.*
-
-So he did. He said that his grandpa could make a quarter come out of your ear. He said he'd smelled like oranges. He said *I've still got the quarter.* He got it out and he looked at it. He looked at the hole.
-
-*He could use it* said the boy who knows about pipes.
-
-And he thought about it. He got down and he put it in there next to the toast.
-
-## *You don't give in to all of that:*
-
-*They've got to toughen up* says the uncle. He heard about it at Thanksgiving. *You had a FUNERAL? My dad flushed ours. He said that's life. He had us back at the table in two minutes. You're going to have a kid who falls apart if somebody sneezes.*
-
-*What was his name?* said the girl.
-
-*Who?*
-
-*Your fish.*
-
-The uncle's a big man. He's got a truck with a rack on it. He'd got a roll about halfway to his mouth.
-
-*Skipper* he said.
-
-He hadn't said that word since 1979. You could see him look around to see who'd said it.
-
-*What'd he do?* she said. She'd put down her fork. She'd got her chin on her hands. *Did he look at you?*
-
-I don't think that you toughen up. I think there's only so many of them that you can flush. He's got Skipper in there and he's got a dog and he's got his dad and he's got a wife who left. He's got them all backed up. His ghost is in the pipes.
-
-## If you've got a small one lying on its side:
-
-Say that it's dead. You can say it soft. You can say *I'm sad too.* Then don't say anything for a minute.
-
-Get a box. It doesn't matter what it is. It could be a fish and it could be a moth. It could be a snowman. Let *them* say how you do it. If there's toast then there's toast.
-
-Stand there. Take your hat off. Ask who'd like to go first and then don't you laugh. If you've got a phone in your hand then put it in the grass.
-
-And when it's all done then ask if there's anybody else. Look around the circle. Look at the big ones. There's always somebody standing in back who didn't get to go.
-
-## About ten o'clock that night:
-
-He'd gone out to get the spoon. It'd started to rain a little.
-
-There was a flat rock on it. She'd wrote on it with a marker. It was already running. *CAPTIN BISNIS.* There was a dandelion.
-
-He was standing there in his robe. He looked back at the house and they were all asleep. He was looking at the bowl through the kitchen window. It'd still got the little castle in it.
-
-He was thirty-four. He'd been so busy putting on the voice. His mother'd been gone for six years in the fall and he'd done all of the phone calls. He'd picked out the urn. Everybody'd said that he was a *rock.*
-
-He got down on his heels. He looked around.
-
-*You looked up when I came in the room* he said.
-
-You couldn't hardly hear it for the rain.
+I'd like to go back to that man for a minute before he heard the foot on the stairs and he wasn't wrong about what he wanted. He wanted to stand between her and it the way that you'd get in front of a truck and it can't be done. Nobody's ever been able to. But he had it in his power to decide whether she'd meet it by herself with everybody telling her that it wasn't there or whether she'd meet it sitting next to her father on the third step in the morning. I don't think there's a bigger thing that anyone could give to somebody and it only cost a dollar and nine cents.
 
 ## Where the facts are from:
 
-- The family's made up and so's Captain Business and so's Skipper. People who help kids with grief really do say to use the word *dead* and not *sleeping* and to let them come to the funeral if they'd like to and I know that and I didn't look it up.
+- The family's made up and so is the fish. People who work with grieving children say to use the word *dead* and not *sleeping* and to let them be at the funeral if they want to. I didn't look anything up for this page.

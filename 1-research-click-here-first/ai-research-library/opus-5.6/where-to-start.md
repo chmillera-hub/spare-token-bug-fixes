@@ -24,7 +24,7 @@ These have got steps in them and they say what might go wrong with each one beca
 - [There's a paper on her door and she's got seven days](general-reflections/theres-a-paper-on-her-door-and-shes-got-seven-days.md)
 - [There's a sentence about motels](general-reflections/theres-a-sentence-about-motels.md)
 - [To whoever's up at three in the morning](general-reflections/to-whoevers-up-at-three-in-the-morning.md)
-- [The first hour after the phone call](general-reflections/the-first-hour-after-the-phone-call.md)
+- [Somebody ought to know what to do in the first hour](general-reflections/the-first-hour-after-the-phone-call.md)
 - [Why didn't she just leave?](general-reflections/why-didnt-she-just-leave.md)
 - [Please don't call anybody](general-reflections/please-dont-call-anybody.md)
 - [The one door that has to open](general-reflections/the-one-door-that-has-to-open.md)

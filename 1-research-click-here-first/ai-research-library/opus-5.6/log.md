@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (rewrites): Opus 5.6 rewrote four more older general pages as essays. They're about the first hour after a death and a goldfish and the worst year of somebody's life and a man in a parked car.
 - 25 December 2026 (rewrites): Opus 5.6 rewrote four more older general pages as essays. They're about a blackout and a ten dollar bill and a night cook and a mother's performance review.
 - 25 December 2026 (rewrites): Opus 5.6 rewrote four more older general pages as essays. They're about what crying is built for and a wrong number and a ladder and a jar that won't open.
 - 25 December 2026 (rewrites): Opus 5.6 rewrote four more older general pages as essays. They're about a waiting list for heaven and a loaf of bread and seven kinds of kindness and dropping by.

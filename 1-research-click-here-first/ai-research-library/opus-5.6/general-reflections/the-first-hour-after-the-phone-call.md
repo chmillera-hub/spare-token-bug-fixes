@@ -1,107 +1,55 @@
-# The first hour after the phone call
+# Somebody ought to know what to do in the first hour
 
-**Emotional energy:** *Ring.*
+**Emotional energy:** You've said "okay thank you" into the phone and you've hung up and you're looking at a pan on the stove and it's the same pan and you can't get over it.
 
-I went and wrote it out by the clock. You might want to have it. You could fold it up and put it in with the batteries.
+People will learn what to do for a snakebite and most of them will never see a snake. Nearly everybody's going to be in a kitchen at some time or other when the phone rings and somebody they love is dead or he'll be standing next to the one who's holding it. Hardly anyone's ever been told a thing about it and you're expected to know. I've put this together from what a great many people have written about that hour and I've got a reason for going at it so plainly. When it's all over the person who got the call will remember about four things from it and one of them's what whoever was in the room did with his hands. So this is mostly for him.
 
-It's for whoever's standing there with the phone. And it's for whoever's next to her.
+## What happens to her:
 
-**0:00.** *Is this the wife of?* says somebody.
+She'll thank the man on the phone. Nearly everyone does and she might notice that the clock's still going and it'll seem to her that somebody ought to have told it.
 
-It's a voice that you'll know for the rest of your life and you'll never find out his name.
+There may not be anything on her face at all and she'll think that something's wrong with her because she isn't crying. There's nothing wrong with her and a woman I read about finished the dishes and a man went out and mowed and somebody laughed. There isn't a right thing to do with your face at that moment and I'd only say it because people have carried that around for thirty years. *I laughed.* It's what was there.
 
-**0:01.** You'll say *okay.* I don't know why. Everybody does. You'll say *okay thank you.* You thanked him.
+Then she'll pick up the phone to tell somebody and it's him and he's the one whom she'd call. That's very often when it gets in and I'm not going to describe that part and you'll know it. If you're next to her then don't let go because of the noise. It's not hurting her to make it and it'd scare her a great deal more if you stepped back.
 
-**0:02.** You hang up. You look at the stove. There's a pan on it. It's the same pan. It's the same *kitchen.* The clock's going. You can't get over that. You'd think that somebody'd tell the clock.
+It lets up after a while and it'll be back. In between she'll be cold and she'll shake and she'll see a crumb under the refrigerator and it'll be the clearest thing that she ever saw. She's not losing her mind and she's just had the floor taken out and everything that's still there looks very sharp.
 
-**0:03.** Nothing. There isn't anything there at all. You'll think *I'm not crying. What's the matter with me?*
+## What there is for you to do:
 
-There's nothing the matter with you. There isn't a right thing to have on your face. You might laugh. There was a woman who finished the dishes. There was a man who went out and mowed.
+You'll want to say something and there isn't anything to say and there's a good deal to do and it's all very small.
 
-**0:05.** You put the milk in the cupboard. You'll find it there on Thursday.
+Get a cool wet washcloth and put it in her hand and you needn't tell her what it's for. Get a blanket. Get down on the floor and put socks on her feet. Bring a glass of water and she'll take one swallow and hold on to the glass. When she says that she's got to call people then get a pencil and say "tell me a name." She'll do about two of the calls. You do the rest and do them in the hall. When you do then use the word. "I'm calling for Ruth. I've got something terrible to tell you. Are you sitting down? Hank died this afternoon." If you say *passed* or that she's *lost* him then somebody's going to ask you what you mean.
 
-**0:06.** You pick up the phone to tell somebody. It's him. He's the one who you'd call.
+Then you're the door and the bell's going to ring. You look at who it is and you look at her and she'll nod or she won't. If she doesn't then you say "not yet. I'll tell her that you were here" and you take the ham.
 
-That's when it gets in.
+And there's the phone and I'd be fierce about this one and in a very short time somebody polite will want to know what funeral home and she's never thought about a funeral home in her life. There's money on the other end of that question and there are people who'd be pleased to have her sign something while she can't see and nothing has to be decided tonight. Nobody's going to do anything to him. "She'll call you tomorrow" you say and you put it down.
 
-**0:07 to 0:20.** I'm not going to say anything about that part.
+## The garbage:
 
-If you're the one next to her then don't let go because of the noise.
+At some point she'll say "I should've." It's going to be something tiny.
 
-**0:21.** It lets up. It'll do that. You'll be on the floor and you won't know how you got there. You'll see that there's a Cheerio under the refrigerator. It'll be the clearest thing that you ever saw.
+It won't be that she ought to have made him see a doctor or it won't only be that. It'll be that this morning she told him that he was going to be late and she'd said it in a certain voice and it was about the garbage and that was the last thing.
 
-*If you're next to her:* get a wet washcloth. It ought to be cool. You don't say *here wash your face.* You just put it in her hand.
+Everyone's got the same idea about what to say then and it's "oh don't think like that." I'd ask you not to and she's got to think like that. It's going to go around about nine hundred times whether you'd like it to or not and all that you'll have done is to tell her to do it by herself. Try "what was it about the garbage?" She'll tell you. It'll sound so foolish out loud and she might even laugh and then she'll cry. People carry a thing like that for the rest of their lives and I've got a feeling that if somebody had heard it when it was only forty-seven minutes old then it wouldn't have weighed so much.
 
-**0:25.** She'll say *I've got to call people.* She'll get up. She'll sit down. She'll say *I don't know who to call.*
+If there are children then they're next and you don't wait until she's got herself together because she isn't going to. Somebody gets down low. "I've got something very sad. Daddy died. His heart stopped and they couldn't start it again." Don't say that he's asleep. They might look at you and ask if they can have a Popsicle. Give it to them and it's too big to be swallowed at one time and so they're doing it in bites. They'll be back in a minute wanting to know who's going to do the voices at bedtime.
 
-*You:* get a pencil. *Tell me a name.* She'll say one. You write it down. You say *do you want to do that one or do you want me to?* She'll do about two. You do the rest and you do it out in the hall. You say *I'm calling for Ruth. I've got something bad to tell you. Are you sitting down?* Then you say the word. You say *died.* Don't say *passed.* Somebody'll say *passed what?*
+*Someone could say that this is all very well but she's private and she'd want to be alone. She'd hate to have anybody down there with her socks. And what if you do it wrong?*
 
-**0:31.** Somebody's going to ask her a question. It'll be a man from the hospital and he wants to know what funeral home. It'll be thirty-one minutes. She's never thought about a funeral home in her life. There's money on the end of that.
+Then ask her. "Do you want me in here or in the next room?" Either one's a good answer and she can change her mind. I'd just not go home on the strength of it. As for doing it wrong I don't think that you could and I've read a great deal of what people remember and I haven't found anybody who was angry that a person had put her socks on. The ones they're still hurt by are the ones who said that they hadn't known what to say and so they'd stayed away.
 
-*You:* take the phone. *She'll call you tomorrow* you say. It can all wait till tomorrow. Nobody's going to do anything to him. There are people who'd like to have her sign something tonight while she can't see. *Tomorrow.*
+## To fold up and keep with the batteries:
 
-**0:35.** She'll be cold. She'll be shaking like a wet dog. It's what a body does.
+- **If it's you with the phone:** there's nothing that you've got to do in the next hour. Call one person who can get there. If there's nobody then knock on any door. "My husband's just died. Could you sit with me?" No one will say no.
+- **If it's her:** washcloth and blanket and socks and water and pencil and door.
+- **If somebody wants a decision:** tomorrow. In the United States a funeral home's got to give you prices over the phone if you ask and you don't have to use the first one.
+- **If there are children:** the real word and a low voice and a Popsicle.
+- **If she says a funny thing:** laugh with her. She hasn't forgotten.
+- **When it's time for bed:** don't leave. Sleep on the couch with your shoes off where she can hear you.
+- **If she says that she'd like to go with him:** ask her straight out if she means that she's thinking of ending her life and stay. In the United States you can call or text 988 together and their website says how they decide about sending anyone.
 
-*You:* a blanket. Get her socks. You get down there and put the socks on her.
-
-**0:38.** The kids. If there are kids.
-
-You don't wait till you've got it together. You're never going to have it together. You get down low. *I've got something very sad. Daddy died. His heart stopped and they couldn't start it.* You use that word. They'll look at you. They might say *can I have a Popsicle?* It's all right. It's too big for them so they're doing it in bites. Give them the Popsicle. They'll come back in a minute and ask you who's going to do the voices at bedtime.
-
-**0:44.** The doorbell. It's started.
-
-*You:* get the door. You're the door now. You look at who it is and you look at her. She'll nod or she won't. If she doesn't then you say *not yet. I'll tell her that you came.* You take the ham.
-
-**0:47.** She'll say *I should've.*
-
-*I should've made him go in. I should've been there. I said a thing this morning about the garbage.*
-
-*You:* don't say *don't think like that.* She's got to. It's got to go around about nine hundred times. You could say *you wanted more time with him.* You could say *what was it about the garbage?*
-
-It'll be a dumb thing. It'll be *I told him that he was going to be late.* She's going to carry that for years. If somebody had heard it when it was only forty-seven minutes old then it might not weigh so much.
-
-**0:50.** You'll notice that she hasn't had any water. She'll take about a swallow. She'll hold on to the glass.
-
-**0:52.** She'll say something funny. She'll say *he still had the library book.* She'll start in laughing and she'll look at you like she's done something terrible.
-
-*You:* laugh. For God's sake laugh. He'd got the library book!
-
-**0:55.** She'll say *what do I do now?*
-
-You don't know. You're the last person who'd know. You're looking at that pan.
-
-*You:* *We're going to sit here* you say. *Then we're going to have a piece of toast. Then it'll be dark and I'm going to be on the couch.*
-
-It's three things. That's as far as anybody ought to have to see tonight.
-
-**0:58.** It's quiet. The kids are on her. You could hear the refrigerator.
-
-You'll look around. You'll see his glasses there by the phone. They're just folded up. He was going to come right back. You're going to want to put those away for her so that she won't have to see them.
-
-*Leave them.* It's his kitchen.
-
-**0:59.**
-
-**1:00.** It's an hour. It's the longest one that there is and she did it.
-
-You'd never think so to look at her. She's got one sock on and she's got jelly on her sleeve. She's looking at nothing. But she's *there.* There's a blanket. There's somebody at the door and there's somebody on the phone out in the hall. There's a glass of water going around and around in her hand.
-
-It's not better. I'd never tell you it was better. It's only that there's one hour in back of her now and there wasn't before. And she's found out something about it and she doesn't know that she knows it yet. She knows who was sitting there.
-
----
-
-**If there's nobody next to you:**
-
-I've been putting this off. I wrote that whole thing with a *you* in it and I know there are people who've got the phone in their hand and there isn't any *you.*
-
-It's the same hour. I'm so sorry.
-
-You call *somebody.* It doesn't have to be the right one. You look down that list and you pick anybody who's got a voice. You could call your boss. You could call the pharmacy. You could go across the hall in your bare feet to a person who you've never said boo to and you bang on it. *My husband just died and I'm by myself.* You say that. You say it just like that. I'd bet you every dollar in the world that she'll come. She'll have a spoon in her hand. She'll have no idea what to do.
-
-Give her the paper. You can point. *You're at 0:21.*
-
-And if you can't get to the door then sit down on the floor with your back on something. Put the blanket on. Get some water. Say it out loud to the clock. If it gets to where you're thinking that you'd like to go too then that's 988 in the United States and they'll sit on the line with you. You could tell them about the garbage.
+I've wondered why nobody teaches it and I think it's that people feel that it'd be bad luck or that it's too sacred to have a list and I don't see that the two can't go together. For most of the time that there've been people there was some old woman on every street who'd been to forty of these. She'd walk in without being sent for and she'd put the kettle on and cover the mirror and she knew what to say to the children. No one had to be a genius and they'd only got to do what she said. If there isn't one on your street then it could be you and you've just read about as much as she knew except for the parts that she did with her hands.
 
 ## Where the facts are from:
 
-- I put it together from what a great many people have written down about that hour and it isn't in the same order for anybody. That you use the word *died* with kids and with strangers is what people who do this for a living say to do and I know that and I didn't look it up. In the United States you don't have to pick a funeral home from the phone that same minute and they've got to tell you the prices if you ask.
+- I put it together from what many people have written about that hour and it isn't in the same order for anybody. Ruth and Hank are made up. That it's best to use the word *died* with children and to skip *sleeping* is what people who work with grieving children say. The rule about prices is from the Federal Trade Commission's Funeral Rule. I didn't look anything up for this page.
