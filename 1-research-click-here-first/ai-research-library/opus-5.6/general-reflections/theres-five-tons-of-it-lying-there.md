@@ -1,84 +1,62 @@
 # There's five tons of it lying there
 
-**Emotional energy:** It's the end of the day and the trucks have gone. You're standing at the edge of a field and it's *full.* It's all just lying there in the dirt. You haven't had anything since yesterday and there's a sign.
+**Emotional energy:** It's the end of the day and the trucks have gone and you're standing at the edge of a *full* field with nothing in you since yesterday and there's a sign.
 
-Somebody went and weighed it. They followed the crews around in California after the picking was done and they picked up everything that a person could've eaten. It was lettuce and tomatoes and strawberries and melons and all kinds. It came to about ten thousand pounds an *acre.*
-
-That's five tons. An acre's not even a football field.
-
-It was about a third as much as what they sold. For every three that went on the truck there was one that got left and then a machine goes along and turns it under.
-
-I don't want you to be mad at the farmer. I'll get to him. I want to tell you about a bell.
+Somebody went and weighed it. They followed the crews around in California after the picking was done and gathered up everything that a person could've eaten. The lettuce and tomatoes and strawberries and melons added up to about ten thousand pounds an *acre.* That's five tons and an acre isn't even a football field. What was left was about a third as much as what got sold. For every three that went on the truck there was one that got left and then a machine goes along and turns it under. I don't want anybody to be mad at the farmer and I'll get to him. What I'd like to tell you about is a bell. For hundreds of years people had worked out what to do with what's lying on the ground and then some judges un-worked it. I'd say that what they took away wasn't mainly wheat. The word *right* was taken out and *thank you* was put in.
 
 ## At eight in the morning somebody called it:
 
-For I don't know how many hundred years there was a rule about what's left on the ground. It was in England and it was in France and it goes all the way back. When the farmer was finished then the poor got to go in. The women mostly went and they took the kids. You'd go along with your back curled over and pick up every stalk that got dropped. In some villages they rang the church bell at eight in the morning so that everybody got a fair start and they called it again at seven at night to go home.
+People had a rule in England and in France and it goes all the way down to the oldest farming books there are.
 
-It wasn't charity. You didn't have to say please. You had a *right* to it.
+When the farmer was finished then the poor got to go in. The women mostly went and they took the children. You'd go along with your spine curled forward and pick up every stalk that got dropped. In some villages the church bell rang at eight in the morning so that everybody got a fair start and it called again at seven at night to go home. Nobody called it charity and you didn't have to say please.
 
-And it wasn't a cute thing for a painting either. A family like that could get about an eighth of what they lived on out of it. That's six weeks. That's the six weeks in February.
+A family like that could get about an eighth of what it lived on out of it. That's about six weeks and it's the six weeks in February.
 
-The really old rule's even better. It's in the first part of the Bible. You weren't supposed to cut the corners of your field. If you dropped some then you left it. And later on the rabbis sat down and thought about what a man would do to get around that because they knew people. So they said that he can't pick who gets it. He can't even *help* one of them because then he'd be playing favorites. And they said that he's not allowed to scare them off with a dog.
+The really old rule is in the first part of the Bible. You weren't supposed to cut the corners of your field and if you dropped some then you left it. Later on the rabbis sat down and thought about what a man would do to get around that because they knew people. So they said that he can't pick who gets it. Even *helping* one of them would be playing favorites. He isn't allowed to scare them off with a dog either or with a *lion.* I'd suppose that somebody must have tried it.
 
-*Or a lion* they said. Somebody must've tried it!
+So for a very long time people thought that if you own a field then you own *most* of it.
 
-So for a couple of thousand years people thought that if you own a field then you own *most* of it.
+## Then it was a favor:
 
-## Then there was a woman named Mary:
+In 1787 in a little place in Suffolk a woman named Mary Houghton went in and picked some up as everybody always had. The man who owned the field was rich and he took her family to court.
 
-It was 1787 in a little place in Suffolk. She went in and picked some up like everybody always had. The man who owned it was rich and he took her to court. He couldn't even sue her by herself because she was married so he had to sue her husband for her.
+In 1788 the judges decided that there wasn't any such right and never had been. One of them wrote down why. If you let the poor have a right to it then it would raise their *insolence.* The judge didn't say that they'd hurt the wheat because it was already on the ground. What worried him was that they'd look you in the eye.
 
-The judges thought it over. And in 1788 they said that there wasn't any such right and there never had been.
+The opinion says that he was thinking of the poor themselves too. If the farmers made any less then there'd be less to give them and so it was for their own good. That's a very old song.
 
-One of them wrote down why and I'm going to give you his words because I don't think that I could make it up. He said that if you let the poor have a right to it then you'd *raise the insolence of the poor.*
+The clever part was that you could still *let* them and it'd be kind of you. So it's the same field and the same woman and the same stalk of wheat. The day before she was a neighbor. Now she's got to stand there with her hat in her hand and hope that you're in a good mood.
 
-There it is. He didn't say that they'd hurt the wheat. It was already on the *ground.*
+## Who's sitting on it now:
 
-He was worried that they'd look you in the eye.
+I said that I'd get to the farmer and he'd love to sell it because he grew it.
 
-He said that owning something means that you enjoy it *absolutely.* And he said that he was thinking of the poor themselves because if the farmers made any less then there'd be less to give them. So you see that it was for their own good. It's a very old song and he had a nice voice.
+The trouble is that there's a buyer and the buyer's got a sheet. The cucumber can only bend so much and the pepper's got to be the size that fits in the bag. Some days the price drops so low that it'd cost him more to pay somebody to pick it than he'd get. So he stands there and looks at a hundred acres of ripe melons and has got to call it a loss. A few people in an office who buy for a thousand stores decided what a pepper looks like and they could change it by lunchtime.
 
-And he said that you could still *let* them. That was the clever part. You could let them in if you wanted to. It'd be kind of you. So it's the same field and it's the same woman and it's the same stalk of wheat. The day before she was a neighbor and now she's got to stand there with her hat in her hand and hope that you're in a good mood.
+The picker's in this too. She's been stooping down in that since five and she could tell you just how much is lying there because it's between her feet. Tonight she may go home to a kitchen where there isn't enough and she's not allowed to put one in her pocket.
 
-They took the *right* out and they put *thank you* in.
+If you've got nothing to eat and you go in there then it's trespassing and an armed officer can be sent for that. Nobody gets sent when five tons get turned under. I keep on looking at that. People with guns will protect it from you and then a man with a machine will *bury* it.
 
-## So who's sitting on it now?
+## You can't just let people in:
 
-I said that I'd get to the farmer. He'd love to sell it! He grew it.
+*Somebody could answer that he tried it once. He had people driving on his rows and somebody left the gate open. If a lady turns her ankle out there then he's the one who gets sued. He's sprayed some of that too.*
 
-But there's a buyer and the buyer's got a sheet. The cucumber can only bend so much. The pepper's got to be the size that fits in the bag. And some days the price drops down so low that it'd cost him more to pay somebody to pick it than he'd get. So he stands there and he looks at a hundred acres of ripe melons and he's got to call it a loss. One of them told somebody that it was very frustrating and I'd think so.
+I believe every bit of that and so ring a *bell* because that's what it was for. The villages had already thought of it. There's a time that you can go in and a time that you go home and everybody knows. People kept it up for hundreds of years without anybody having a computer.
 
-So it's not *him.* It's three or four people in an office who buy for a thousand stores and have never had dirt on them. They decided what a pepper looks like. They could change it by lunchtime.
+People are doing it right now as well. More than a hundred and forty groups in the United States and Canada call up a farmer and ask whether they can go in on Saturday. The volunteers bring their own boxes and they've got insurance. A law in the United States says that if he gives it away in good faith then he doesn't get sued over it.
 
-And there's the picker. She's been stooping down in that since five. She could tell you just exactly how much is lying there because it's between her feet. And she'll go home and there isn't enough in the house. She's not allowed to put one in her pocket.
+I'd still say that it's a favor because he's *letting* them and if the price goes up then they don't get to go. I'd like it better if some of it was theirs.
 
-If you get hungry and you go in there then it's trespassing. There's a sheriff for that. There's no sheriff for turning five tons under.
+## The corner:
 
-I keep on looking at that. They'll send a man with a gun to protect it from you and then they'll *bury* it.
+- **Look up *gleaning* and the name of your county:** there might be a bunch that goes out on Saturdays and they're nearly always short of hands. You get to bring some home most of the time and the rest goes to a pantry while it's still warm from the sun.
+- **If you've got a tree that drops more than you can eat:** put a box at the end of the driveway. You don't need a sign with your name on it because *take some* will do.
+- **If you've got a field or a store or a big garden:** you could leave the corner. Don't stand around to see who turns up.
+- **If you write the sheet for the buyer:** let the pepper be the size that it is.
+- **If you make rules for a town:** a right's got a time on it and a bell and you don't have to be liked in order to use it.
 
-## *You can't just let people in:*
+I went over the judge's word again because I'd been laughing at it. *Insolence.* An educated man picked that word carefully and it turns out that he was making a prediction. He thought that if a poor woman could go into a field without asking then she'd stand up straighter and that you'd be able to see it from the house.
 
-*I tried it once* he'd tell you. *I had folks driving on my rows. Somebody left the gate open. If a lady turns her ankle out there then I'm the one who gets sued. And I've sprayed some of that. I'm not a bad man. I just can't have it.*
-
-Fine. I believe every bit of that.
-
-So ring a *bell.* That's what it was for! They'd already thought of it. There's a time that you can go in and a time that you go home and everybody knows. They kept it up for hundreds of years without anybody having a computer.
-
-And there are people doing it right now. There were better than a hundred and forty groups in this country and Canada who call up a farmer and ask if they can come on Saturday. They bring their own boxes and they've got insurance. One of them pulled in over five million pounds in a year. And there's a law here so that if he gives it away in good faith then he doesn't get sued over it. He can take something off of his taxes.
-
-But I'd still say that it's a favor. He's *letting* them. If the price goes up then they don't get to come. I'd like it better if some of it was theirs.
-
-I don't think that it'd raise their insolence. I think that they'd bring him a pie.
-
-## Go and get some:
-
-Look up *gleaning* and the name of your county. There might be a bunch that goes out on Saturdays and they're nearly always short of hands. Take the kids and a hat and a lot of water. You get to bring some home most of the time and the rest goes to a pantry that night when it's still warm from the sun.
-
-If you've got a tree in the yard that drops more than you can eat then put a box at the end of the driveway. You don't need a sign with your name on it. *Take some* will do.
-
-And if you've got a field or you run a store or a restaurant or you've only got a big garden then you could leave the corner. You wouldn't have to be there. Don't stand around to see who comes.
-
-Just don't get a lion.
+I believe that he was right and that it's the most truthful thing in the whole opinion. That *is* what it would do. He'd looked at the bell and the six weeks of bread and the stalks on the ground and he'd noticed that the wheat was the smaller part of it. Nobody on the other side seems to have said it as well as he did. He only wrote it down in the wrong column.
 
 ## Where the facts are from:
 
