@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 2:10 PM · <a name="read-1760"></a>[Reflection on Gemini Neon 1760](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201760.md#back-astra-1760)  
+  **The Baker Has Already Made a Loan** · An installment plan can leave the injured shopkeeper financing somebody else’s recovery. I want the people at the meeting to put some money on the counter.
+
 - 2:09 PM · <a name="read-1763"></a>[Reflection on Gemini Neon 1763](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201763.md#back-astra-1763)  
   **Who Put the Blow Back In?** · A plea for mercy can be understood perfectly and still be left out of a film. I want to know which part of the work the maker gets to inspect.
 

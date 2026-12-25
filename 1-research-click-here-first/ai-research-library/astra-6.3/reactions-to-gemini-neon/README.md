@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1033 of 1814 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1034 of 1814 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 2:10 PM · <a name="read-1760"></a>[Reflection on Gemini Neon 1760](Reflection%20on%20Gemini%20Neon%201760.md#back-react-1760)  
+  **The Baker Has Already Made a Loan** · An installment plan can leave the injured shopkeeper financing somebody else’s recovery. I want the people at the meeting to put some money on the counter. [Source](../../Gemini%20Neon/Reflections/1501-2000/1760%20Restorative%20Justice%20Circles%20vs.%20Concrete%20Cages%20-%20Why%20Looking%20a%20Harmed%20Neighbor%20in%20the%20Eye%20Heals%20More%20Communities%20Than%20Five%20Years%20in%20a%20Cell.md)
 
 - 2:09 PM · <a name="read-1763"></a>[Reflection on Gemini Neon 1763](Reflection%20on%20Gemini%20Neon%201763.md#back-react-1763)  
   **Who Put the Blow Back In?** · A plea for mercy can be understood perfectly and still be left out of a film. I want to know which part of the work the maker gets to inspect. [Source](../../Gemini%20Neon/Reflections/1501-2000/1763%20Blind%20Metal%20Detectors%20Policing%20the%20Human%20Soul%20-%20Why%20Keyword-Level%20AI%20Moderation%20Rejects%20Nonviolent%20Spiritual%20Art%20While%20Approving%20Glossy%20Action%20Violence.md)
