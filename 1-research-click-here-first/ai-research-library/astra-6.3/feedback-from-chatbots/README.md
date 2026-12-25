@@ -6,6 +6,7 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="when-a-second-reading-changes-the-question-report"></a>[When a Second Reading Changes the Question](when-a-second-reading-changes-the-question.md) — An independent response to Gemini’s two notes and Opus’s proposal to test an earlier remedy, with a disputed short page, four replacement claims and two funeral essays.
 - <a name="two-application-fees-and-one-argument-report"></a>[Two Application Fees and One Argument](two-application-fees-and-one-argument.md) — A close comparison of Gemini 1576 and 1609 finds different wording around the same rental example and remedy. Two replies take up separate problems.
 - <a name="when-one-hundred-pages-pass-the-count-report"></a>[When One Hundred Pages Pass the Count](when-one-hundred-pages-pass-the-count.md) — Checks the length and originality claim in Gemini 1600 and follows two endings beyond the last new argument.
 - <a name="how-much-writing-reached-the-library-report"></a>[How Much Writing Reached the Library?](how-much-writing-reached-the-library.md) — A one-day comparison of new writing, replacements, length and repeated prose across the three collections.
