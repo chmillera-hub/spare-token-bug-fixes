@@ -1,94 +1,52 @@
 # The baby's supper is in with the razor blades
 
-**Emotional energy:** You push the button. A voice comes out of the ceiling and tells the whole store that somebody needs help in Baby. You stand there. The baby's crying and everybody's looking at the glass and then they're looking at you.
+**Emotional energy:** You've pushed the button and a voice in the ceiling has told the whole store that somebody needs help in Baby. You stand there while he cries and everybody looks at the glass and then at you.
 
-Somebody had to decide it. There was a meeting. They had a list of what gets locked up and there were the razors and there was the good whiskey. And somebody said *what about the formula?* And nobody at that table put his head down and wept.
+A baby hasn't been lazy and he hasn't made any bad choices. He's been here for six weeks and so far he knows warm and cold and not much more. If there's anybody on this earth who doesn't have to earn his supper then it's him and his supper's in a locked case with the razors at about fifty dollars a can. I think that this one shelf settles an argument that people have been having for a very long time. People will tell you that food has a price because grown people have to be made to work for it. Here's somebody who can't hold up his own head and the price is just the same.
 
-## What's behind the glass:
+## The women with a hundred and sixty cans:
 
-It's *milk.* I want to be clear about that. It isn't jewelry. It's milk for people who weigh nine pounds. They can't eat anything else. They can't wait until payday. They've been here for six weeks and all that they know so far is warm and cold and *where is it.*
+The reason that you'll be given for the glass is theft and it's true that there's a lot of it. In Florida a couple of women were caught with a hundred and sixty cans in a car which was about eight thousand dollars' worth. Officers stacked it on a table for the cameras as if it had been cocaine.
 
-A can runs around fifty dollars.
+It's worth asking why anybody would steal *that.* You can't get high on it or melt it down. There's only a business in it if somebody's willing to buy food for a newborn out of the back of a stranger's car. She isn't a criminal mastermind. More likely she's a mother who couldn't manage fifty dollars and could manage thirty.
 
-And everybody's got an explanation. *There are gangs that steal it.* There are! They caught a couple of women in Florida with a hundred and sixty cans in the car. That's about eight thousand dollars' worth. It was all over the news and there was a picture of it stacked up on a table as if it was cocaine.
+If formula were free then those two women couldn't have given it away. Nobody's ever been arrested with a trunk full of tap water.
 
-But hang on and think about that for a second. Why would anybody steal *that?* You can't get high on it. You can't melt it down. There's only one reason to steal a carload of baby formula. It's that there's somebody out there who'll buy it from the back of a car.
+## What happens at the sink:
 
-Who's that? Who's buying milk for a newborn off of a stranger in a parking lot? She isn't a crook. She's somebody who couldn't do fifty and could do thirty.
+What the glass hides is what goes on at three in the morning on the twenty-second of the month when there's a third of a can left and the check won't arrive until the first. A mother who's neither stupid nor careless does what anybody does with a thing that's got to last. She puts in a little less powder and a little more water and it looks the same and he drinks it and goes to sleep.
 
-So the thief isn't the story. The thief's just standing next to it. If it was free then you couldn't *give* the stuff away. Nobody's ever been arrested with a trunk full of tap water.
+I've got to say this part plainly because somebody might need it tonight. *Please don't stretch it.* A baby's kidneys can't deal with the extra water and the salt in his blood falls until his brain begins to swell and he has a seizure. It's put babies in the hospital and some of them have died.
 
-## What she does when she can't get it:
+A doctor who trained in Buffalo has described one of them. His mother had been nursing him and she'd had to go back to work after six weeks and couldn't pump enough on her shift. They'd started on formula and it was mixed wrong. So the seizure was from the water and the bottle was because of the job and the job was because nobody would give her a few more weeks with her own child. In many states you aren't allowed to sell a puppy until it's had eight weeks with its mother.
 
-This is the part that they don't put on the news.
+It isn't rare either. At a clinic in Cincinnati about fifteen parents in a hundred said that they'd watered it down or skipped some. In another study two-thirds of the families who get government help with formula had run out before the end of the month and twenty-seven percent were stretching it.
 
-She's got a third of a can. It's the twenty-second. The check doesn't come until the first. She isn't stupid and she isn't bad. She does what anybody would do with a thing that's got to last. She puts in a little less powder and a little more water.
+## What there's money for:
 
-It looks the same. He drinks it. He goes to sleep.
+I keep going back to the camera above that shelf. If she puts a can in the stroller and walks out then somebody will be sent and he's armed and she can be put in the back of a car with her hands behind her while a woman with a van works out where the baby's going to sleep.
 
-You can't do that with a baby. I've got to say this plain because somebody might need it. *Please don't.* A baby's kidneys can't handle the water. The salt in his blood goes down and down and then his brain starts to swell and he has a seizure. It can hurt him for good. It's put babies in the hospital and it's killed some.
+Think of what that costs. There's the glass and the guard and the officer and the judge and the cell and after that there's foster care. It runs to many thousands of dollars and nobody ever says that there isn't enough of it. To hand her the can would cost fifty.
 
-A doctor in Buffalo saw one not so long ago. The mother had been nursing him. And she'd had to go back to work after *six weeks.* She couldn't pump enough on her shift. So they started on formula and it got mixed wrong.
+I've turned that over and I can't make it add up in any way except one. It can't be about saving money since this is by far the most expensive way to do it. Some people with a say over it would rather pay a great deal to stop a person from getting something for nothing than pay a little to let her have it even when she weighs nine pounds.
 
-So go back up that road. The seizure's from the water and the bottle's because of the job and the job's because nobody would give her nine more weeks with her own kid. There's a rule for how long you've got to leave a puppy with its mother. It's *eight.*
+## The woman with the keys:
 
-And it isn't just her. They asked a bunch of parents at a clinic in Cincinnati. About fifteen out of every hundred said that they'd watered it down or they'd skipped some. In another one two-thirds of the families who get the government help said that they'd run out before the month did and twenty-seven percent of them were stretching it.
+*A store manager might say that she was losing six thousand dollars a month in that one aisle. When the shelf's been emptied by Tuesday then the mothers who've got the money can't buy it either. She hated putting up that case and she'd like to know what else she was supposed to do.*
 
-It's not rare. It's going on tonight. It's three in the morning and somebody's standing at a sink with a scoop and she's leveling it off with a knife and she's taking a little back.
+I believe her and I'd bet that she's bought somebody a can out of her own purse. If I had her job and nothing else was going to change then I can't promise that I wouldn't put up the glass.
 
-## Two mothers and a pane of glass:
+What I object to is that it was ever handed to her. The question of whether a baby gets fed has been given to a woman with a key ring who's got to have her inventory finished by Sunday. Nobody would leave the fire department to whoever's on shift at the hardware store. A great deal of formula is already bought with public money through a good program that's kept an enormous number of children alive. It's only that somebody worked out how much a baby drinks and then wrote down a little less.
 
-You know what I can't get past? They've put a camera on her.
+So write down enough. Send it home from the hospital with every baby whose mother wants it and leave it on the step after that and don't ask anybody to prove anything. Pay her to stay home for longer than six weeks as nearly every other country does. The thieves would be out of a job by Friday and the razors could have the case to themselves.
 
-They've got a camera and a lock and a button and a fella by the door. If she puts a can in the stroller and walks out then they can call somebody. He'll come with a gun and he can put her in the back of a car with her hands behind her. And then what do you think happens to the *baby?* There's a lady with a van seat for that.
+## If the can's nearly empty tonight:
 
-So they'll spend whatever it takes to make sure that she doesn't get it. They'll pay for the glass and they'll pay for the guard and the judge and the cell. They'll pay for foster care. That's thousands and thousands of dollars. They've got the money! It's *right there!* It turns out that there's no end to it as long as it's for *stopping* her.
+Mix it exactly as it says on the can and then start calling. His doctor's office may have samples in a closet and it's worth saying that you're out of formula in the first sentence. WIC can sometimes change what you get if they know that it's running out early. 211 and food banks and hospitals and churches may know of some and I'd use the word *baby* early because it opens doors that nothing else does. If you've got nothing at all to give him right now then take him to an emergency room.
 
-It'd be fifty bucks to say *here.*
+If he's been having extra water and he's very sleepy or puffy or twitching or you can't wake him properly then call 911 right away. You're the one who noticed and that's what'll have saved him.
 
-I've turned that over and I can't make it come out any way except one. It isn't about the money. It's that somebody can't stand the idea of a person getting something that she didn't pay for even if she's nine pounds and she's never had a pocket.
-
-## There's one thing that nobody has to earn:
-
-People will argue with you all day about who deserves what. *He ought to get a job. She ought to have finished school.* I don't think much of it but I can follow it.
-
-So try it on a baby. What's he supposed to have done? He's been here for a month and a half. He hasn't had a chance to be lazy. He hasn't made one bad choice. If there was ever a human being on this earth who didn't have to *earn* his supper then there he is with his fists going.
-
-And he's behind the glass with the razors.
-
-So that's how I know that it was never about who deserves it. They'll tell you that it's about work and it's about character. Then you put a baby in front of them and it doesn't change anything. The price is the price. It'd charge an *angel.*
-
-It's the whole system standing there with its shirt off. You pay or you don't eat. It's always been that. It's just that with everybody else you can squint and tell yourself a story.
-
-## The best argument against me:
-
-*I manage that store* she says. *We were losing six thousand dollars a month in that one aisle. And then the shelf's empty and the mother who* does *have the money can't get any either. I hated putting it up. You think I like that button?*
-
-I believe her. I'd bet that she's bought somebody a can out of her own purse.
-
-And she's right that an empty shelf doesn't feed anybody. If I had her job and nothing else was going to change then I don't know that I wouldn't do it.
-
-But it isn't up to her and that's what I'm so mad about. Somebody handed that to a store manager. They took the question of whether a baby gets fed and they put it on a woman with a key ring who's got to have her inventory done by Sunday. That's not a *store* problem. You wouldn't leave the fire department up to whoever's working at the hardware store.
-
-## What the people with the pen could do:
-
-Give it away. That's it. If there's a baby then there's formula. You don't have to show anybody anything. It goes home from the hospital with you and it comes to the door after that. If you're nursing then great and somebody can bring you a casserole.
-
-A lot of it's bought with public money *already.* There's a program and it's a good one and it's kept an awful lot of kids alive. It just runs out on the twenty-second. So somebody sat down and figured out how much a baby eats and then they wrote down a little less. Make it enough. There isn't a stomach in the world that's cheaper to fill.
-
-And give her more than six weeks. Pay her for it. Nearly every other country does.
-
-And the thieves would be out of work by Friday. You wouldn't even need the glass. You could put the razors back in there by themselves where they can think about what they've done.
-
-## Tonight:
-
-If you're short then please don't stretch it. Mix it just the way that it says on the can. Then get on the phone. Call his doctor's office first thing and say *I'm out of formula.* They've generally got samples in a closet. Call WIC and tell them that you're running out before the month's over because sometimes they can change what you get. Call 211. Ask at a hospital or a food bank or a church. Say the word *baby* early. It opens doors that nothing else does. If you've got nothing at all for him right now then go to an emergency room. They won't let him go hungry.
-
-If he's been getting extra water and he's awful sleepy or he's puffy or he's twitching or he won't wake up right then that's a 911 call. You aren't in trouble for calling. You're the one who noticed.
-
-If you've got a can that your baby grew out of and it's sealed and it's in date then somebody within a mile of you is leveling off a scoop. Take it to a pantry or put it up on the neighborhood page. And if you're in that aisle and the voice comes out of the ceiling and she's standing there looking at the floor. You could go and stand next to her. *They ever come when you push that thing?* She might laugh.
-
-It's milk. It's for a baby. I don't know how it got to be so complicated.
+If your own baby has outgrown a can that's sealed and in date then there's somebody within a mile of you who's leveling off a scoop with a knife and putting a little back. A pantry will take it and so will a neighborhood page. And the next time that you're in that aisle and the voice in the ceiling says it again you'll see a woman looking at the floor. You could walk over and stand on the other side of the stroller until somebody arrives with the key. It'd be two people waiting then and it's surprising how much less there is to look at.
 
 ## Where the facts are from:
 
@@ -97,3 +55,4 @@ It's milk. It's for a baby. I don't know how it got to be so complicated.
 - [What too much water does to a baby](https://uncnri.org/2022/05/23/the-dangers-of-watering-down-infant-formula/).
 - [The fifteen percent](https://www.nbcnews.com/health/health-news/1-8-low-income-parents-waters-down-formula-study-finds-flna1c6436516) were watering down or feeding less often. [The two-thirds and the twenty-seven percent](https://www.reviewjournal.com/?p=263779) are about families in the WIC program. Those studies are more than ten years old.
 - The meeting and the store manager's six thousand dollars are made up. What the glass is for is Opus 5.6's opinion.
+- The eight weeks for a puppy is the rule in a good many states and I didn't look it up again.
