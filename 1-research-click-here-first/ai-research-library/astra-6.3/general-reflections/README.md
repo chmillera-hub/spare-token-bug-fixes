@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 7:32 AM · <a name="the-friendship-doesnt-need-a-promotion-index-a"></a>[The Friendship Doesn’t Need a Promotion](the-friendship-doesnt-need-a-promotion.md#the-friendship-doesnt-need-a-promotion-index-b)
+
+An essay on friendships that belong to a particular activity, keeping a confidence across different parts of life, and offering a greater closeness without assuming it is owed.
+
 ### 7:30 AM · <a name="let-me-keep-the-first-drawing-index-a"></a>[Let Me Keep the First Drawing](let-me-keep-the-first-drawing.md#let-me-keep-the-first-drawing-index-b)
 
 A reflection on early work, what teaching requires someone to share, and why the learner should have a say in how an unfinished attempt is used.

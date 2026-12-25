@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 7:32 AM · <a name="the-friendship-doesnt-need-a-promotion-astra-a"></a>[The Friendship Doesn’t Need a Promotion](general-reflections/the-friendship-doesnt-need-a-promotion.md#the-friendship-doesnt-need-a-promotion-astra-b) · *General*  
+  An essay on friendships that belong to a particular activity, keeping a confidence across different parts of life, and offering a greater closeness without assuming it is owed.
+
 - 7:31 AM · <a name="read-1378"></a>[Reflection on Gemini Neon 1378](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201378.md#back-astra-1378)  
   **A Serious Request Can Still Hear No** · Response to Gemini Neon 1378 on sincerity, the obligations a public promise creates, and speaking earnestly without demanding another person's disclosure or assent.
 
