@@ -1,58 +1,51 @@
 # It's right there and you can't pick it up
 
-**Emotional energy:** Walking past the same envelope for the fortieth time and looking at the wall so that you won't see it.
+**Emotional energy:** You're walking past the same envelope for the fortieth time and looking at the wall so that you won't see it.
 
-## Four minutes:
-
-It's on the corner of the table. It's a form and it's got to have his name on it and a check mark in two places and then it goes in the mail. He's timed it in his head and it'd be about four minutes. It's been there since the ninth of March. It's got a ring on it from a cup. He's done a great many other things since then. He cleaned out the whole garage and he learned about the Punic Wars. He'll be going by with some laundry and he sees it and there's something that happens in his stomach and his feet just sort of carry him on around it.
-
-He's not lazy. I'd like to get rid of that word right at the start because a lazy man'd be *enjoying* it. He'd be on the couch with a sandwich. This fellow hasn't had one minute off since the ninth of March because that envelope's going all of the time in the back of his head like a smoke alarm with a low battery. He's working harder at not doing it than it'd take to do it four hundred times. If you walked in and said to him "why don't you just *do* it?" then I think that he'd cry because he'd like to know that more than anybody.
+It's on the corner of the table. It's a form that's got to have his name on it and a check mark in two places and then it goes in the mail and by his own reckoning that's about four minutes. It's been there since the ninth of March with a ring on it from a cup. A great many other things have gotten done since then. He cleaned out the whole garage and learned about the Punic Wars. He'll be going by with some laundry and he sees it and something happens in his stomach and his feet carry him on around. I'd like to get rid of the word *lazy* right at the start because a lazy man would be *enjoying* it on the couch with a sandwich. This one hasn't had a minute off since the ninth of March. In the back of his head that envelope's going like a smoke alarm with a low battery. By now he's worked a good deal more at not doing it than it'd take to do it four hundred times. If you asked why he doesn't just *do* it then I think that he might cry because he'd like to know that more than anybody.
 
 ## What's in the envelope:
 
-I don't think that it's the form. If you got it in a corner and opened it up then I believe you'd find that there's something else in there and it's very often one of about four things.
+I don't think that it's the form. If you got it into a corner and opened it up then I believe that you'd find something else in there and very often it's one of these.
 
-**It might be that it's got a verdict in it.** As long as he hasn't sent it then nobody can tell him no. It's sitting there on the table and it's *maybe* yet. A person who's been told no a good many times will hang on to a maybe like it was a rope.
+- **There's a verdict in it:** as long as he hasn't sent it nobody can tell him no. A person who's been told no a good many times will hang on to a *maybe* as if it were a rope.
+- **It's gotten old:** on the tenth it would've only been a form. Now it's a form and all of the days when he didn't. When he picks it up he's picking up every one of those as well and by this time it weighs about as much as a car.
+- **He can't see the front of it:** you'd say that it's one thing and to him it's nineteen. There's the pen and a number that he hasn't got and somebody to call who'll ask for another number and whatever's meant by line six. It's like being told to pick up a pile of water. Some people have got a brain in which the part that hands you the first step is asleep on the job and it hasn't got one thing to do with how smart they are.
+- **He's got nothing left:** it takes a good deal more to get a car going than to keep it going. Somebody who's worried and isn't sleeping has got enough in there to get his shoes on. He can do what's hollering at him. What's only sitting there he can't.
 
-**It might be that it's gotten old.** If he'd done it on the tenth then it'd only have been a form. Now it's a form and it's all of the days that he didn't. When he picks it up then he's picking up every one of those as well and he's got to be a man who let that sit for nine months. It got heavier each time that he went by. It's not a four minute thing anymore. It weighs about as much as a car.
+## The cinder block:
 
-**It might be that he can't see the front of it.** You'd say that it's one thing. He looks at that and it's nineteen things because he's got to find the pen and there's a number that he doesn't have and he'd have to call somebody and they'll ask him for another number and he doesn't know what's meant by line six. It's like being told to pick up a pile of water. There are some people who've got a brain where the part that hands you the first step's asleep on the job and they'll have that with everything and it hasn't got one thing to do with how smart they are.
+People holler and that's nearly always the first thing that they try. "It's *four minutes!* What's *wrong* with you?" You can see why because it looks so silly from the outside.
 
-**And it might be that he's just got nothing left.** There's a tank and it's what you start things with. It takes a lot more to get a car going than it does to keep it going. If somebody's worried and he's not sleeping and nobody's touched him since the fall then he's got enough in there to get his shoes on. He can do what's hollering at him. He can't do what's only sitting there.
+Think about what that did though. Now there's a form in there and nine months and somebody's face. You've put another cinder block on it and you're standing there telling him to go on and lift it.
 
-## What people do about it:
+A whole world's been set up by people who do that to him. There's a late fee and a letter with red on it and then another envelope that goes on top of that one. He may lose his food help or his license or it was the thing about the rent. If he's put out over a check mark that he had right there on the corner of the table then somebody's going to ask how in the world it could've happened. He'll have to say that he doesn't know and that he couldn't pick it up. In the file it'll say that he was *given every opportunity.*
 
-They'll holler. That's nearly always the first thing. "It's *four minutes!* What's *wrong* with you?" And you can see why because it looks so silly from the outside. But think about what that did. Now it's got that in there too. It's a form and nine months and somebody's face. You've gone and put another cinder block on it and you're standing there saying "well? Go on. Lift it."
+That's a very odd way to run things. Somebody arranged it so that a person can lose his house over a check mark. Then the check mark's *guarded* by being scared of losing the house.
 
-And there's a whole world that's set up to do that to him. There's a late fee. There's a letter and it's got red on it and then there's another envelope that goes on top of that one. He'll lose his food help or his license or it was the thing about the rent. He's about to be put out by a man with a gun over something that he had right there on the corner of the table and when somebody asks him how in the world that could've happened then he's going to have to say "I don't know. I couldn't pick it up." They'll write down that he was *given every opportunity.*
+## Everybody hates paperwork:
 
-It's a very odd way to run things. You make it so that a person can lose his house over a check mark and then you've got the check mark *guarded* by being scared of losing the house.
+*Another person could say that you just do it. That's called being an adult. Set a timer and stop feeling sorry for yourself.*
 
-## Everybody has things that they don't want to do:
+I've got nothing against the timer and I'd put it on the list. If you're somebody who can hate a thing and do it anyhow then something in there's working and I'm glad for you. I'd only point out that you didn't build that. It's a little like telling somebody with asthma that you get out of breath too.
 
-*I hate paperwork too. You just do it. That's called being an adult. If you make excuses for people then they'll never learn. Set a timer and stop feeling sorry for yourself.*
+I've also never read of anybody who learned it from being made to feel like dirt. You'd think that somebody would have by now. He's been doing that to himself since the ninth of March and he's better at it than you are. If it worked then the thing would've been in the mail by supper.
 
-I've got nothing against the timer. It works for some and I'd put it on the list. If you're somebody who can hate a thing and do it anyhow then you've got something in there that's working and I'm glad for you. I'd only point out that you didn't build that. It's like telling somebody with asthma "I get out of breath too. You just *breathe.*"
+## Moving it to the couch:
 
-And I've never known anybody who learned it from being made to feel like dirt. You'd think that they would've by now because he's been doing that to himself since the ninth of March and he's better at it than you are. If that worked then it'd have been in the mail by supper.
+If it's you then I'd begin by not trying to do it. Pick it up and put it down on the *couch* and let that be all that you're going to do today. You touched it and it didn't go off.
 
-## How to pick it up:
+After that I'd cut the first step down until it's so small that it's funny. It isn't *do the form* because it's *find a pen* and then you're allowed to quit. Quite often you won't want to since the car's going now. If you do then you do and you've got a pen.
 
-Don't. That's what I'd say first if it's you. Don't try to do the thing. I'd see if I could get it off of the table. You could go and pick it up and put it down on the *couch.* That's all that you're going to do today. You touched it. It didn't go off.
+What works better than all of the rest put together is to have somebody in the *room.* She doesn't have to help and could be reading a magazine. I couldn't tell you why but a great many people who've got this will say the same thing which is that with another person sitting there the table shrinks. You'd call her up and say that you've got something dumb that you can't do and ask whether she'd sit there while you do it. I'd bet that she's got one of her own that she'd like to bring.
 
-Then I'd find out what the first step is and I'd cut it down until it's so small that it's funny. It isn't "do the form." It's "find a pen." You found a pen and you're allowed to quit. A lot of the time you won't want to because the car's going now. If you do then you do. You've got a pen.
+If you live with him then you're the one with the magazine. I wouldn't mention the envelope. I'd sit down at the other end of that table with something that I've been putting off and say that I hate this and start. In a week if he's still walking around it then you could offer to read him line six.
 
-I'd take the nine months off of it. You could say that right out loud to it. "You're a form and you got here this morning." Nobody at the other end's going to look at the ring. She's got four hundred of them and hers has been on *her* desk since June.
+When it's been everything and for your whole life there may be a name for it and there are people who can help with that. If you used to be able to and now you can't lift a spoon then I'd tell a doctor just that because it could be that you're a good deal sadder than you've let on.
 
-And the thing that works better than all of the rest put together's to have somebody in the *room.* She doesn't have to help. She could be reading a magazine. I don't know why it does it but nearly everybody who's got this will tell you the same thing and it's that if there's another person sitting there then the table shrinks. You'd call somebody up and you'd say "I've got something dumb that I can't do. Would you sit here while I do it?" You don't have to say what. She'll say "oh thank *God.* Can I bring mine?"
+Whoever sends out those envelopes could've saved him nine months with a postcard. *This is what's on file. If it's right then you don't have to do anything.* It can be done since there are places that do it that way and nearly everybody's form is in on time because nobody has to send one.
 
-If you live with him then you're the one with the magazine. Don't say anything about the envelope. I'd go and sit down at the other end of that table with something of my own that I've been putting off and I'd say "I hate this" and I'd start. If he's still walking around it in a week then you could say "do you want me to read you line six?" You'd be amazed by how often it was line six.
-
-If it's been everything and it's been your whole life then it might be that there's a name for it and there are people who can help with that and some of it's a pill and some of it's only finding out that it wasn't your character. And if it's that you used to be able to and now you can't lift a spoon then I'd tell a doctor just that because it could be that you're a good deal sadder than you've let on.
-
-And if you're the one who sends out those envelopes then you could have saved him nine months. I'd put it on a postcard. I'd have it already filled in. *This is what's on file. If it's right then you don't have to do anything.*
-
-He's going by with the laundry. There it is. He's stopped. He's put down the basket. He isn't going to do it so don't get excited. He only moved the cup.
+He's going by with the laundry again. For the first time since the spring he's stopped and set down the basket. Please don't get excited because he isn't going to do it. He only moved the cup.
 
 ## Where the facts are from:
 

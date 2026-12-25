@@ -1,55 +1,53 @@
 # They fired the one who was holding it
 
-**Emotional energy:** Walking out to your car with a cardboard box and everyone very busy with something on their desks.
+**Emotional energy:** You're walking out to your car with a cardboard box and everyone's very busy with something on their desks.
 
-## Whose hand:
+Two bottles had the same shape and the same white cap and labels that are nearly the same blue. One of them's for nausea and the other will stop somebody from breathing. Both were next to each other in a drawer because whoever loaded it had been told to do it by alphabet. The nurse had nine patients and was supposed to have five and it was her third twelve hours in a row. Since Monday the machine that's meant to beep if you've got the wrong one had been beeping at everything and so everybody hit the button to make it quit. So the nurse reached in and took one and a man died. She knew it before anybody and she's the one who told them. By Friday she'd been let go. Somebody from the hospital said on the news that it was an isolated incident and that the person responsible was no longer with the organization. On Saturday there was another nurse with nine patients and she opened that same drawer. I'd like to count how many people had a hand on that bottle before it got to hers.
 
-There were two bottles. They've got the same shape and the same white cap and the labels are nearly the same blue and one of them's for nausea and the other one will stop somebody from breathing. They were next to each other in a drawer because whoever loaded the drawer had been told to do it by alphabet. The nurse had nine patients and she was supposed to have five. It was her third twelve hours in a row and the machine that's meant to beep if you've got the wrong one had been beeping at everything since Monday and so everybody hit the button to make it quit. She reached in and she took one.
+## About forty:
 
-A man died. She knew it before anybody. She's the one who told them.
+Somebody at the drug company chose the blue and a nurse had written to them about it in 2016. Somebody decides how the drawer's laid out. An executive worked out that going from five patients to seven would save four million a year and that nobody would notice and that from seven to nine it's six more. Somebody bought that machine because it was the cheaper one. A bill about how many patients a nurse can have got as far as a committee and then a man took some people to dinner.
 
-By Friday she'd been let go and there was a letter about *individual accountability* and somebody from the hospital said on the news that it was an isolated incident and that the person responsible was no longer with the organization. So that's that. They found where it went wrong. It was *Denise.* And on Saturday there was another nurse with nine patients and she opened that same drawer.
+If any *one* of those had done something a little bit differently then that man would be at home right now complaining about the food.
 
-## How far back it goes:
+So how did it get to be her? She's only the last one and had the misfortune to be standing where it finally touched somebody. Nobody can see the forty because they're in nine buildings and four of them have moved on to other jobs. Everybody could see her hand.
 
-I'd like to count how many people had a hand on that bottle before it got to hers. There's somebody at the drug company who picked the blue. A nurse had written to them about it in 2016. There's a person who decides about how the drawer's laid out. There's an executive who worked out that if you go from five patients to seven then you'd save four million a year and nobody'll notice and that if you go from seven to nine it's six more. Somebody bought that machine since it was the cheaper one. There was a state law about how many patients that a nurse can have and it got to a committee and a man from the hospital association took some people to dinner.
+It's also convenient. If it's her then it's *fixed.* Nobody has to be hired and nobody has to buy a different machine. I think that a good many places aren't looking for what happened and are looking for who's at the end.
 
-That's about forty people. If any *one* of them had done something a little bit differently then that fellow would be at home right now complaining about the food. So how'd it get to be Denise? It's just because she's the last one. She's got the misfortune to be standing where it finally touched somebody. Nobody can see the forty. They're in nine buildings and four of them have moved on to other jobs. But everybody could see her hand.
+## A bolt in a hangar:
 
-And isn't it convenient? If it's her then it's *fixed.* You don't need to hire anybody. Nobody's got to buy a different machine. I think that a good many places aren't looking for what happened. They're looking for who's at the end.
+There's a business that figured this out a long time ago. An airplane may be about the safest place that you'll be all week and it didn't use to be like that at all.
 
-## What they did about airplanes:
+What changed it wasn't that they found better pilots. People quit asking *who* and began to ask *how come.* When one goes down investigators go out there who've got no power to punish a soul and lay out every piece on the floor of a hangar. Perhaps it was a bolt. Then the next question's who put the bolt in and he'd been up all night and so why was he up all night? People will go on asking like that until they're in somebody's office.
 
-Now here's what gets me. There's a business that figured this out and it was a long time ago. If you get on an airplane then it's about the safest that you're going to be all week and it didn't used to be like that at all. They used to fall down constantly. What changed it wasn't that they found better pilots. It's that they quit asking *who* and began to ask *how come.* When one goes down then a bunch of people go out there who've got no power to punish a soul and they'll lay out every piece on the floor of a hangar. They'll find out that it was a bolt. Then they ask who put the bolt in and he'd been up all night. So why was he up all night? They'll go on like that until they're in somebody's office.
+Airlines have also got a program in which a pilot who's made a mistake can write in and *say* so without getting into trouble. He tells them that he nearly landed on the wrong runway because the two signs look alike. About a hundred thousand of those get sent in a year. Then somebody goes out there and changes the sign. If he'd been fired for it then the next one would've kept it to himself and so would the one after that until there was one who couldn't.
 
-And they've got a thing where a pilot who's made a mistake can write in and *say* so and he won't get in trouble for it. He tells them "I nearly landed on the wrong runway because the two signs look alike." They get about a hundred thousand of those a year. And then somebody goes out there and changes the sign. You're alive because of that. There's some fellow in Denver who was scared to death and wrote it down and now you've got no idea that you were ever going to hit anything.
+## A boy of nineteen:
 
-If they'd fired him then nobody'd have written in. The next one would have kept it to himself and so would the one after that until there was one who couldn't.
+I'd like to try that on people who aren't in airplanes.
 
-## Now try it on people who aren't in airplanes:
+He's robbed a store and he's nineteen. The trial takes two days and they'll find out whose hand it was and lock him up for eleven years. That's one way.
 
-I'd like to do that with everything. A kid's robbed a store. He's nineteen. You can have the trial and it'll take two days and they'll find out whose hand it was and he'll go away for eleven years. *Isolated incident.* Or you could get a hangar. Lay it all out on the floor. There's the eviction when he was nine and there's the school where he was asleep in class because they were in a car. There's the uncle who used to pick him up and he got sent away over some weed. There's a program that he liked that was cut. Somebody'd had him down for a summer job and it was one shift short of paying for his bus. You'd have about forty pieces out there and you'd be standing in somebody's *office.* I don't mean that he didn't do it. He did it. The lady behind the counter's going to be scared for the rest of her life and I'd want him to know that and to hear it from her. But you'd find out how to have there not be another one.
+The other's a hangar. Lay it all out on the floor. You'd see the eviction when he was nine and the school where he was asleep in class because they were living in a car. An uncle who used to pick him up got sent away over some weed. There was a program that he liked and it was cut. He'd been down for a summer job and it was one shift short of paying for his bus. You'd have about forty pieces out there and before long you'd be standing in somebody's *office.*
 
-They don't get a hangar. The man with the gun goes and gets whoever's at the end. He puts him in a room. And then everybody looks so surprised on Saturday.
+I don't mean that he didn't do it. For the rest of her life the woman behind the counter's going to be scared and I'd want for him to know that and to hear it from her. I'd only like for there not to be another one on Saturday.
 
-It goes for the deputy on the porch as well and he's gotten it worse in here than anybody. I'd put him on the floor of that hangar with the rest. He's a bolt. If he won't go then he's gone and they'll send another. If you hollered at him until you were blue then there'd be a new one by Monday and you'd be nowhere near the office.
+## Somebody's got to be accountable:
 
-## Somebody has to be accountable:
+*Somebody might say that if you never blame anybody then nobody will take the job seriously. She gave him the wrong drug and a man's dead. You can't just say that it's the system's fault and go home.*
 
-*If you never blame anybody then nobody will ever take their job seriously. She gave him the wrong drug. A man's dead. You can't just say that it's the system's fault and go home.*
+I'd never say that it was the *system* because there isn't any such person and that's a way of blaming nobody. What I'm asking for is a good deal *more* than what was done and I'd like for it to go to forty people in place of one. I'd want the man who thought up the nine patients to sit in a room with the dead man's wife. It'd be a lot more work and he's the one who could change the number.
 
-I'd never say that it was the *system* because there isn't any such person. That's a way of blaming nobody. What I'm asking for's a good deal *more* blame than that and I'd like it to go to forty people in place of one. I want the man who did the thing with the nine patients to have to sit in a room with that fellow's wife. It'd be a lot more work. But he's the one who could fix it.
+As for taking it seriously nobody has to worry about her. She'll never be done. In Seattle there was a nurse who'd made one mistake like that after more than twenty years and they let her go and within the year she'd died by suicide. What she'd wanted was to help teach other people about it since she was the only one in that building who knew exactly how it happens.
 
-And Denise is taking it seriously. You don't have to worry about that. She'll never be done. There was a nurse in Seattle who made one like that after twenty-some years with a baby and they let her go and she died by suicide within the year. She'd wanted to help teach people about it. She's the only one in the building who knew exactly how it happened and they walked her out to her car.
+## Forty names on a piece of paper:
 
-## If you're the one with the box:
+If you were the last hand on something then get a piece of paper and put yourself at the bottom. Then write who was above you and who was above her and who set how many and who'd been told. It isn't for getting out from under. You did what you did and I expect that you'll carry that. It's so that you can see that you're one of forty and that you've been carrying it for all of them. If it's gotten to be so heavy that you don't want to be here any longer then please tell somebody tonight. There's 988 and you could read on their website first about what they do.
 
-If you were the last hand on something then I'd like you to do something for me and get a piece of paper. Put yourself at the bottom. Now write who was above you and who was above her. *Who set how many? Who picked the blue? Who'd been told?* You won't use it to get out from under. You did what you did and I expect that you'll carry that. It's only so that you can see that you're one of forty. You've been carrying it for all of them.
+A boss for whom something's gone wrong could get everybody together and say that nobody in this room's going to get in trouble and ask how it happened. Then he'd have to keep his mouth shut and *mean* it because they'll be watching him like cats. After a while some very quiet person is going to mention that the two bottles look alike. She's known for four years.
 
-If you're a boss and something's gone wrong then try this and see what happens. Get everybody together and say "nobody in this room's going to get in trouble. How'd it happen?" And then keep your mouth shut and *mean* it because they'll be watching you like a cat. It'll take a while. Then some very quiet person's going to say "well the two bottles look alike." She's known for four years.
-
-And if it's you who's on the news and you're about to say *the person responsible is no longer with the organization* then just turn around for a second before you do. Look at who's standing behind you. I think that you'll find that most of them are.
+There's also whoever's about to go in front of a camera and say that the person responsible is no longer with the organization. I'd ask him to turn around for a second before he does. In back of him are the man who chose the blue and the one with the four million and whoever took those people to dinner. Every one of them's still got a badge on.
 
 ## Where the facts are from:
 
-- The idea about the last link in a chain and about how airplanes got safe is from [a page in the social media vibes folder](../../../social-media-vibes/deep-dives/the-last-link-takes-the-blame-meeting-the-village-and-two-internet-waves.md) and I've added to it. The reports that pilots can send in go to a program that NASA runs and it gets about a hundred thousand in a year. The nurse in Seattle was in 2011 and it was in the newspapers. I know those things and I didn't look them up. Denise and the two bottles are made up out of a good many real ones.
+- The idea about the last link in a chain and about how airplanes got safe is from [a page in the social media vibes folder](../../../social-media-vibes/deep-dives/the-last-link-takes-the-blame-meeting-the-village-and-two-internet-waves.md) and I've added to it. The reports that pilots can send in go to a program that NASA runs and it gets about a hundred thousand in a year. The nurse in Seattle was in 2011 and it was in the newspapers. I know those things and I didn't look them up. The nurse on this page and the two bottles are made up out of a good many real ones.
