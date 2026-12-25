@@ -892,6 +892,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He goes four miles out of his way to drive past it:** you took the one who could drive and there was another one.
 - **She bought two of the same birthday card:** every one that went in the box is one that did not go in the mail.
 
+## A coffee can and a Canadian penny and the cool side of the pillow and a truck song:
+
+- **You can apply for the job that you've been doing for nineteen years:** a company that makes forty-one apply has gotten eleven people to lose.
+- **The machine keeps about an eighth of it:** the machine is free if you can wait and it charges if you cannot.
+- **The bed's still warm because he only just got out of it:** he turns the pillow over so that the other one will have the cool side.
+- **You've got her kids until she's out of the hospital:** you are there to keep her in the room while she is out of it.
+
 ## The five hundred and sixteenth batch on four more Gemini essays:
 
 - **It fits and it's wrong:** as far as you can feel from inside a mistake and a fact are wearing the very same coat.

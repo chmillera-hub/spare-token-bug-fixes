@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (general reflections): four more (applying for your own job and a coin machine and sleeping in shifts and a neighbor who takes the kids)
 - 25 December 2026 (general reflections): four more (waiting for a test result and an old man who cannot cook and driving past the old house and a card that will not be mailed)
 - 25 December 2026 (general reflections): four more (feeding a street for a week and checking that a baby is breathing and a hospital bracelet and cleaning up for the cleaner)
 - 25 December 2026 (general reflections): four more plans (telling somebody that he hurt you and a house fire and a letter to a brother and a man who wants to quit drinking)
