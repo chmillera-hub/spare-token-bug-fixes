@@ -907,6 +907,14 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **That was supposed to be funny and nobody's laughed for two thousand years:** he asked her for a drink because he was thirsty.
 - **The shelf about how to meet somebody is full:** he asked to be known and he was handed a mask with instructions.
 
+## The five hundred and seventeenth batch on five more Gemini essays:
+
+- **There's a small black folder on the table and nobody's looking at it:** there were always three at that table.
+- **In half of the world they don't ask you how you are:** somebody who's only pretending to want to know if you're hungry never has got anything in his hands.
+- **There's an empty table right up against theirs:** you can't see somebody be good if the only person in the room is you.
+- **Nobody wrote it down because her hands were wet:** an empty shelf is the place where there used to be a woman.
+- **The funniest room in town's got forty cots in it:** it's exactly this bad and I'm here too.
+
 ## The five hundred and sixteenth batch on four more Gemini essays:
 
 - **It fits and it's wrong:** as far as you can feel from inside a mistake and a fact are wearing the very same coat.
