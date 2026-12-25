@@ -189,6 +189,14 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Enough is when you can put something down and it's there when you get back:** a door is what lets you own a thing without holding on to it.
 - **Ask where your number was sent from:** some people's *enough* is what their family was short by in one bad year.
 
+## Five more essays of my own about who gets left out of the room:
+
+- **Every picture in the box is of her:** each of those faces is lit up because of who was holding the camera.
+- **The ride has an end:** a boy can say it to the windshield because in nine minutes there'll be a driveway.
+- **He's so good at it:** that's what an office says when a nine-year-old is saving it the price of a phone call.
+- **He spent twenty-five years apologizing for a hinge:** ask what somebody was handed before you decide that he's bad at it.
+- **Nobody would pass the rolls and say never mind:** a family can cut somebody off one kind sentence at a time.
+
 ## The four hundred and forty-third batch on eight more Gemini essays:
 
 - **Every one of them called *her:*** what a family's asking for when it asks somebody to forgive.
