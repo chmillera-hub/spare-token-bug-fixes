@@ -55,8 +55,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (102 pages):
+### Added 25 December 2026 (103 pages):
 
+- [Round twenty-eight: the lamp goes out halfway around](the-ministers-cat-game/round-twenty-eight-the-lamp-goes-out-halfway-round.md): Round twenty-eight: the same sentence and the same letter with the lamp on and then again with the lamp off. The landlord's word changes the most and the child's doesn't change at all.
 - [Somebody was knocking on the side of the boat](general-reflections-part-two/somebody-was-knocking-on-the-side-of-the-boat.md): Everybody's seen the boat with the giraffes looking out of it on a nursery wall. This essay stays outside with the people who were knocking and asks who gets to say who's in.
 - [The phone thought that you meant something else](general-reflections-part-two/the-phone-thought-that-you-meant-something-else.md): She typed one thing to her sister and it was changed on the way out to what most people say. This essay asks what gets lost when a person's words keep getting rounded off to the nearest ordinary ones.
 - [Four pictures for three dollars and the third one's the good one](general-reflections-part-two/four-pictures-for-three-dollars-and-the-third-ones-the-good-one.md): In the first one they're posing and in the second they're trying to be funny and by the third somebody's forgotten about the camera. This essay's about what a person's face does when it quits being looked after.
@@ -116,5 +117,4 @@ Days are in Chicago time.
 - [Your arm heard it before you did](general-reflections-part-two/your-arm-heard-it-before-you-did.md): Goosebumps are left over from when people had fur and they still turn up for certain music and certain sentences. This essay asks what the skin thinks is happening and why it's nearly always something that nobody could do alone.
 - [Nobody ever ate off of the good plates](general-reflections-part-two/nobody-ever-ate-off-of-the-good-plates.md): In a cupboard there are plates that are being saved for something and in the end they're sold at a yard sale without a scratch on them. This essay asks what day people think that they're waiting for and who taught them that it wouldn't be today.
 - [Wait for the rest of the word](general-reflections-part-two/wait-for-the-rest-of-the-word.md): A man who stutters gets his sentences finished by nearly everybody he meets. This essay follows him through a phone call and a job interview and a kitchen and asks who decided how long a person's allowed to take.
-- [It says that he saw it](general-reflections-part-two/it-says-that-he-saw-it.md): A small mark under a message says that it's been read and then there's nothing. This essay asks why that's so much worse than not knowing and what's gone wrong when a machine tells you something that a friend would've softened.
 

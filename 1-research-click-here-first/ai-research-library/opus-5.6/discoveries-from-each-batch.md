@@ -370,6 +370,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - They rang a bell for one letter and he went and sat with his mother: what gets settled in the next chair
 - Sign the book by the door and say where you're from: a flat place and a pen on a string
 
+## Round twenty-eight and the same letter in the light and in the dark:
+
+- **The lamp goes out halfway around:** everybody answers the very same question twice in ten minutes and *delightful* turns into *dreading* when nobody can see who's looking.
+- **What the dark did:** the first row of words was for the others and the second row was only about what it's like in there.
+- **When the match got lit:** the landlord finds out that the tenant's place is cold because she knows what to do about a draft.
+
 ## The nose and the hands and the high board:
 
 - **No disease was ever found in that water:** how the face that people make at sour milk got pointed at a man on a bus.
