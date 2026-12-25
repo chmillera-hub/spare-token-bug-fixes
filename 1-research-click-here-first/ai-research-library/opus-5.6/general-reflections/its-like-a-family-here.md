@@ -1,75 +1,55 @@
 # It's like a family here
 
-**Emotional energy:** The warm thing that goes through the chest when somebody says the word *family* to a person who hasn't got one. Then the cardboard box on the desk fourteen months later.
+**Emotional energy:** You've read the word *family* in a job posting and something warm has gone through your chest because you haven't got one. Fourteen months later you're holding a cardboard box.
 
-## Why the word works:
+There's a photograph on the page and some people are laughing at a laptop. *We're like a family here!* Those who've been around for a while make jokes about it and tell each other to run. I don't find it all that funny because I know whom it catches and it's somebody who read that sentence by himself in a kitchen and thought *finally.* I'd like to take the people who wrote it at their word and go through what a family does. What I found is that the sentence is about half true because they'd like for you to be a family to *them.*
 
-It's in the posting. *We're like a family here!* There's a picture and there are some folks and they're all laughing at a laptop.
+## Going down the list:
 
-People make jokes about it. They'll say *run.* I don't think it's all that funny because I know who it catches. It catches somebody who read that and something in his chest leaned over to get a better look. He's been in that city for two years and he eats over the sink. The money's not even good. But it said *family* and there's a picture. He put on a tie.
+If somebody in a family's sick then he's put on the good couch and nobody tells him that he's used up his days. When a boy's slow at something his aunt sits down next to him and shows him again. Nobody in a decent family gets ranked against his cousins every spring with the bottom tenth being asked to leave.
 
-I'd call that about as low as fishing with somebody's own heart for bait. There's loneliness out there now as big as a continent and somebody in an office worked out that you could get a person for four dollars an hour less if you put the word on it.
+If there's less to go around one winter then everybody has soup. You don't look down the table and work out which of the children costs the most. When your mother's dying they'd say *go* and somebody would drive you to the airport and your chair would be where it was when you got back.
 
-## Things that a family does:
+And in a family you'd know what everybody's got. If your uncle had taken three hundred times as much of the pie as you had then somebody would've said something.
 
-I thought that I'd take them up on it. Let's say that it's so and see how it goes.
+I'm not listing those to be clever since they're what the word means to the man in the kitchen. Although he'd never had most of them he recognized all of them at once.
 
-If somebody in a family gets sick then what happens? They come home and they get the good couch. Nobody says that they've used up their days. If a boy's slow at something then the family doesn't rank him against his sister every spring and let the bottom one go. If a family has a bad year then the father eats less. He doesn't give himself a bonus and put two of the kids out by the curb with a folder.
+## Which half they wanted:
 
-You can't get laid off from being somebody's aunt.
+A family's got two halves. There's what you'll do for them and there's what they'll do for you.
 
-So it isn't like a family. I'd like to know what it *is* like. When somebody expects you to stay late without being asked and never talk about money and to feel guilty if you go and to be so grateful for the pizza and they'll drop you the first minute that you cost more than you bring in then I think there's a word for that kind of a family. People go to a lot of trouble to get out of those.
+You'd get up at three in the morning for your sister and you wouldn't send her a bill. You'd miss your own supper. You'd do things for your brother that aren't your job and you'd forgive him for how he asked. Getting that out of a person is extraordinary and you can't buy it because it stops being that as soon as there's a price on it.
 
-## What they want it for:
+What you *can* do is to say the word. When the phone rings on a Sunday he'll answer it since you'd do that for family. He won't mention the overtime because it'd be ugly to talk about money at the table. If he finds out that he's paid four dollars an hour less than the new man then he'll feel hurt and he won't feel cheated and hurt people don't join unions. I'd put the value of that one word at about four dollars an hour per person.
 
-They want the *one* half of it. That's what I figured out.
+So nobody up there had to be lying exactly. The people upstairs had felt something warm at the holiday party too. It's just that when the numbers went the wrong way one of the halves turned out to be a figure of speech.
 
-A family's got two halves. There's what you'll do for them and there's what they'll do for you. You'd get up at three in the morning for your sister and you wouldn't send her a bill. You'd do it because you know in your bones that she'd do it for you. It isn't free. It's paid for so far in advance and in so many directions that nobody can find the receipt.
+## Isn't it better than being cold?
 
-So somebody looked at that and he saw people who'd get up at three in the morning and never send a bill. *How do I get some of that?* he said. And he went and got the word. He left the other half in the box.
+*Somebody could answer that she's worked at places where nobody knew your name and that this is a good deal better. People at her job do look after each other. When her husband was sick they brought food for a month.*
 
-That's how you wind up with a woman at her kid's birthday party who's out in the yard with her finger in her other ear going *no it's fine. No I can do that tonight.* She'd do that for family. They *said.* She can see the candles through the window.
+I believe her and I'd never want for her to think that the food wasn't real. The people whom you work with can turn into some of the best friends that you'll ever have because you've been through things together. What the two of them have got is *theirs* and they made it out of lunches and rides.
 
-*Some places really ARE like that! I love the people that I work with! My boss came to the hospital!*
+I'd only ask her to notice who brought the food. The woman at the next desk brought it and so did the man from shipping. A company couldn't have brought it because a company's a folder in a drawer and it can't carry a dish. The word belongs to the ones with the casserole and somebody upstairs has borrowed it to put on a poster.
 
-I believe it and I'm so glad. When eleven people are on their feet together for ten hours then they'll get to loving each other because people can't help it. It'll come up through a crack in anything. She saw you cry in the walk-in and he covered your tables. That's as real as rain. I'd never take it away from anybody.
-
-But I'd say that *you* made that. You made it with each other on your own time out of spare parts. It wasn't in the posting. And you can check. If the numbers came out bad this quarter then would that boss who came to the hospital be allowed to keep you? She might cry over it. She might lie awake. They'd have her carry the box to your car.
-
-So the love's real and the *family* isn't and they're using the one to sell you the other.
+And when she's let go it'll be the poster that did it and it'll be the woman at the next desk who cries.
 
 ## If they meant it:
 
-I'm not saying nobody could. I went and thought about what it'd take and it isn't magic.
+Nothing about it is magic and there are places that have done it. The people who work there own a piece of it and they've got a vote on who's in charge. When times are thin then everybody loses a few hours so that nobody loses a chair. There's a limit on how many times more the person at the top can make. Somebody whose mother's dying goes and her work's shared out and her pay's still there.
 
-Everybody who works there would own a piece of the place. There are some like that. When times are thin then everybody takes a little less and nobody goes. When somebody's mother is dying then she goes home and there's a check on Friday anyhow. The person at the top doesn't make three hundred times what the one with the mop makes. And you'd know the name of the one with the mop. If you ever wanted to leave then you could and there'd be a cake and you'd get to come back at Christmas.
+Nobody in those places has to say that it's like a family. You could tell by watching what happens in a bad year.
 
-I notice that a place like that wouldn't ever need to put it in the ad.
-
-If you're a boss and you love the people that you've got then you don't have to call it a family. You could say *here's how much there is and here's where it goes.* You could say *when it's six o'clock then go home because there's somebody there or there ought to be.* You could go to the hospital and bring the flowers *and* bring something in writing that says that the job'll be there.
-
-And if you're looking at that picture right now and something in your chest just leaned over then I wouldn't make fun of it. There's nothing the matter with that. It's the best thing about you and it smelled something that it needs. It only got sent to the wrong address. You could take the job because you've got to eat. You might just keep the word in your pocket. Save it for somebody who'd come and get you.
+A boss who's reading this and who really does feel that way about people could try the other half of the word. You don't need to say it at all. Tell somebody what you'd do for him and put it in writing with a number. *If it gets bad then you'll have six months and I'll go first.* I'm fairly sure that he'd take that over a photograph.
 
 ## The box:
 
-It was a Friday. They always do it on a Friday. There was a lady from upstairs that he'd never met and she had her hand on his shoulder. *You'll always be part of the family* she said.
+It's generally a Friday and in his case a woman from upstairs whom he'd never met had her hand on his shoulder. While she was steering him toward the elevator she told him that he'd always be part of the family. A guard was standing there with a badge and a gun on his belt so that nothing would go missing. The box had a mug in it and a plant and a picture of some people at a picnic. He was three weeks away from the rent and he knew as he went down in the elevator that armed deputies don't ask you whether you were part of the family.
 
-He'd got the box in his arms. It had a mug in it and it had a plant. He was thinking about whether he'd paid the light bill.
+If that's you then I'd like for you to know that what you gave them wasn't stupid. You'd been carrying around everything that a person needs for a family and you brought it to the first place that asked. That says something about them and it says something very good about you. You've still got all of it because they only ever used the one half.
 
-*Where's Sunday dinner?* he said.
-
-*I'm sorry?*
-
-He wasn't being smart. He was so tired. He was really trying to figure it out. *Well if I'm in the family* he said. *I don't know anybody out here. I came for the job. I just wondered where everybody goes on Sunday.*
-
-She'd got her mouth open. She'd said that line forty times. There were forty of them who'd said *thank you.* She had on a nice gray suit and there wasn't anybody at her place either except for a fish.
-
-There was somebody in back of them. It was Yolanda from receiving. She'd got her coat on and she'd got a box too. Hers had a sweater in it.
-
-*It's at my house* said Yolanda. *It's at two. It's pork.* She looked at the lady from upstairs up and down. She thought about it. You could see that she had a few things that she'd have liked to say.
-
-*Bring the fish* she said.
+I'd keep the names out of the picture. Call the man from shipping on Sunday. You could tell him that you don't need for him to do anything about it and that you'd like to have him over. I'd expect him to be glad because he's been standing by your desk for two days and somebody's already taken the chair. That friendship's allowed to turn into the real thing now since nobody's getting anything out of it.
 
 ## Where the facts are from:
 
-- They're all made up. Some companies really are owned by the people who work there and some of them do cut everybody's hours a little in place of letting anybody go and I know that and I didn't look it up. The four dollars an hour is only a guess at what the word's worth to them.
+- I didn't look anything up for this page. Some companies are owned by the people who work in them and some cut everybody's hours a little rather than letting anyone go. The four dollars an hour is only a guess at what the word is worth to an employer. The man with the box is made up.

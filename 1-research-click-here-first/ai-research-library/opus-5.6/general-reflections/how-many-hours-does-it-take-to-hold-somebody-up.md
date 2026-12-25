@@ -1,89 +1,51 @@
 # How many hours does it take to hold somebody up
 
-**Emotional energy:** The back of an envelope at a kitchen table at four in the morning. Somebody keeps doing the subtraction over because it can't be right. It's right.
+**Emotional energy:** It's four in the morning and you're at the kitchen table with the back of an envelope. You keep on doing the subtraction over again because it can't be right and it's right.
 
-People say *it takes a village* so often that it's turned into a throw pillow. I thought that I'd find out how many. I got out a pencil.
+People say *it takes a village* so often that you can buy it on a pillow. It's usually said with a smile when somebody's handing over a baby. I'd like to treat it as a sum because I believe that it is one. There's a certain number of hours that it takes to keep somebody alive who can't do it alone and there's a certain number that one person has got. If you write both of those down then you'll find that the saying isn't a sentiment at all. It's closer to an engineering report. A great many mothers who think that they're failing are looking at a bridge that was never long enough to reach the other side.
 
 ## One baby:
 
-There are a hundred and sixty-eight hours in a week. A baby needs for somebody to be *on* for every single one of them. They don't have to be holding him. But somebody's got to be the one who'd hear it. So that's a hundred and sixty-eight.
+There are a hundred and sixty-eight hours in a week. A baby needs for somebody to be *on* for every single one of them. Even when she's asleep and nobody's holding her there's still got to be a person who'd hear it. So the baby's number is a hundred and sixty-eight and it can't be talked down.
 
-Let's say that there are two grown-ups and they both love him to pieces.
+Now take a grown person who needs fifty-six hours of sleep if she's going to stay sane. Work and getting there takes about forty-five. Then there's washing and shopping and cooking and standing in line at the pharmacy and I'll put down three hours a day and call that twenty-one. When you take all of those away from a hundred and sixty-eight then she's got forty-six hours left.
 
-Each of them's got a hundred and sixty-eight hours too. They ought to sleep eight a night so that's fifty-six. They each work forty and there's half an hour on each end so that's forty-five. That leaves sixty-seven apiece. They've got to eat and wash and buy the food and cook it and pay the bill and do the laundry and there's three times as much laundry. I'll say three hours a day and that's being stingy. That's twenty-one. So they've each got forty-six hours.
+If there are two of them then it's ninety-two. The baby needs a hundred and sixty-eight. So two healthy people who love each other and never argue and never see a friend and never sit down are still seventy-six hours short every week. I'd like for that to be printed on the card that they give you at the hospital.
 
-That's ninety-two between them.
+## If there's only one of her:
 
-The baby needs a hundred and sixty-eight.
+By herself she's got her forty-six and the baby's still got a hundred and sixty-eight. That leaves her a hundred and twenty-two hours short and it's the same as three full-time jobs.
 
-They're **seventy-six hours short** every week. They haven't sat down yet. They haven't said one word to each other. Nobody's gone for a walk. If they did every single thing right and never got a cold and never had a fight then they'd be seventy-six hours short.
+Where's it supposed to be found? She could take it out of her sleep and everybody does and that's why she's putting the milk in the cupboard. She could pay for it and at fifteen dollars an hour that's eighteen hundred dollars a week and she doesn't make that. She could take it out of work and then the rent isn't there. If the rent isn't there then deputies with guns on their belts will be along to put the crib on the sidewalk and it'll be written up as her having failed to plan.
 
-## Where it comes out of:
-
-It's got to come out of something. A baby won't take an IOU.
-
-It could come out of money. You could pay somebody. If it was fifteen dollars an hour then seventy-six hours is eleven hundred and forty dollars a week and that's about what one of them's bringing home. So one of them's working forty hours to hand it to somebody else so that they can work.
-
-It could come out of sleep. That's where it mostly comes from. If they each give up three hours a night then that's forty-two. So now there are two people in that house who haven't slept in a year and one of them just put the car keys in the freezer. They're snapping at each other over a sponge. They're going to think that it's their *marriage.*
-
-It could come out of one of them. She quits. Now there's one paycheck and the rent didn't get the message.
-
-Or it comes out of the baby. He's in a swing in front of a screen at six at night. Nobody's bad. Somebody had to make the spaghetti.
-
-I'd like for everybody who ever lay there at four in the morning and thought *what's wrong with me? Other people do this* to look at that number. There isn't anything wrong with you. It's seventy-six. You could be a saint and you could be twins.
-
-## If there was only one of her:
-
-I ought to do it for one because there are so many.
-
-She's got forty-six hours after work and sleep and laundry. The baby needs a hundred and sixty-eight. She's a hundred and twenty-two hours short.
-
-A hundred and twenty-two! That's three full-time jobs. She's supposed to find three people's worth of time in a week every week and then there's somebody on the radio who'd like to talk about her choices.
+What usually happens is that it's taken out of the one place where nobody's counting. She stops seeing anyone and she stops singing and then she's short with the baby and then she lies awake over having been short. If you were to ask her what's wrong then she'd say that other people seem to manage. In fact those people have got a mother nearby or they've got money or they're not telling her the truth at the playground.
 
 ## Now put them on a street:
 
-Here's where I got to like the pencil.
+This is where I began to enjoy the envelope. Say that there are twenty adults who can all see one another's porches. I won't ask any of them to be a hero. Give each of them five hours in a week which is one evening and a bit of a Saturday.
 
-Let's say that there are twenty grown-ups who can see each other's porches. I'm not going to have them do anything heroic. I'll say that each one of them's got five hours a week. That's one evening and a bit of a Saturday. It's about what a person spends on looking at couches.
+Twenty people times five is a hundred hours. The two parents who were seventy-six short are covered with twenty-four left over and that'd go a good way with the old man on the corner who needs somebody to look in on him. Even the one who's alone gets down to being twenty-two short and if the street's got a grandmother on it who doesn't sleep much then she's home.
 
-That's a hundred hours.
+So five hours from each person turns something impossible into something ordinary. Nobody was a saint and no one gave up his job. That's what the pillow's been trying to say. The sum doesn't come out for one house and it does come out for twenty and it's never going to change however much advice you give her.
 
-It covers the two of them with twenty-four left over. It covers most of the one by herself. It's *five hours.* Somebody'd have him on Tuesday while she took a nap. Somebody'd be making a lasagna anyhow. There's an old fellow who can't lift anything but he could sit in a chair and be the one who'd hear it.
+## Where the five hours went:
 
-And the thing about five hours is that it doesn't feel like work when it's only five. If you've been with a baby for sixty-one hours then you could throw him out of the window. If you've been waiting since Thursday to get your hands on him then he's the best thing that ever happened. It's the same baby! He's a different weight depending on how many people are carrying him. I don't know of anything else in the world that's like that.
+*A person might answer that this is lovely on an envelope. Nobody's got five hours. People are flat out themselves and they've got their own children and you can't make them do it.*
 
-So that's how many it takes. It isn't a mystery. If there's one kid then it's about fifteen people with five hours. If there's an old lady who fell and can't get up on her own then it's about the same. If somebody's just out of the hospital or he's just out of prison or she's just buried somebody then it's a few less and it's only for a while.
+I went looking for the hours and I think that he's right that they're gone. Somebody's had them.
 
-## So where'd the five hours go:
+She'd have five if it weren't for the forty-five minutes each way on a bus because she can't afford to live near work. He'd have them if he didn't have a second job to pay a rent that's doubled since he moved in. Another man's got the time and he lives eleven miles from anybody whom he'd do it for. When people pay a third or a half of what they earn to be allowed to sleep indoors then you could think of it as hours. A landlord with forty apartments is collecting hundreds of hours a week from people who'd otherwise be on each other's porches. I doubt that he's ever thought of it as somebody's grandmother's Saturday.
 
-I went looking for them. There ought to be plenty.
-
-She'd have them if it wasn't for the forty-five minutes on the bus. He'd have them if there wasn't a second job. That one would but he lives eleven miles from anybody that he'd do it for. The old fellow's got *forty* and there's nobody who knows that he's in there.
-
-So they didn't go away. They got bought up or they got spread out so thin that they don't touch.
-
-I figured out something else and it's been bothering me. If you pay a third of your check for the place that you sleep then a third of your forty-five hours is for that. That's fifteen. If your folks had bought the place or if it was already paid off as most buildings are then that's **fifteen hours a week.** That's three people's five. Every single person on that street's giving fifteen hours a week to somebody for having got there first. If they kept just half of it then there'd be so many hands that the baby'd never touch the floor.
-
-So I'd say that's where the village went. It's in the rent.
-
-*My mother raised six kids by herself and never complained!*
-
-I'll bet that she didn't. I'd like to ask who was next door.
-
-I bet that there was an aunt. I bet that the nine-year-old was raising the four-year-old. I'd bet that there was a street where a kid could go out after breakfast and there'd be eleven women who'd holler at him by name. And I'd ask her how she slept. I'd ask her if there was ever a night that she went and stood out in the yard. *She never complained* might only mean that nobody asked.
-
-She did a thing that couldn't be done. I'd take my hat off to her. I wouldn't use her for a yardstick to hit somebody with.
+So when somebody says that young people don't want to have babies any longer or that nobody helps their neighbors then I'd hand him the envelope. I don't believe that people's hearts got smaller because it looks to me as if the hours were bought.
 
 ## Get a pencil:
 
-It's a good thing to do with somebody. You write down who needs holding up and how many hours. Then you write down who's around and what they've got. Do it on a big piece of paper. Don't leave out the kid who's eleven. Don't leave out the one in the wheelchair. She might be the only one on the whole street who's home at two in the afternoon.
+Doing this with other people is even better and I'd use a big sheet of paper. On one side you write down who needs holding up and for how many hours. On the other you put who's around and what he's got. Don't leave out the girl of eleven because she's got nine hours and she'd love to be asked. Don't leave out the man in the wheelchair either since he can be the one who'd hear it as well as anybody can.
 
-You might find out that you've got it. You could be sitting on it.
+Someone will be embarrassed to say how many she needs and she'll put down four. Ask her to do the subtraction out loud. Everybody goes very quiet at that point and then somebody says *well I'm up at five anyway.*
 
-You might find out that you're short and by how much. That's worth knowing too because then you've got a number to walk into a meeting with. *We're short by fifty hours a week and here's where they are.* It's a whole lot better than *I'm just so tired.* I'd believe you either way. But they've got a very long table and they like a number.
-
-And if you've got five hours then I know of somebody. I don't know her name. She's within about a hundred and fifty feet of where you're sitting. She's doing the subtraction over because it can't be right.
+If you're at the table by yourself at four in the morning then I hope that you'll look at the number for a different reason. You've been doing three jobs' worth of holding with what's left over from your own. Nobody could call that weak because you've been carrying a hundred and twenty-two hours a week and wondering why your arms hurt. Take the envelope next door. You don't need to explain or to say that you're sorry. You could just show them the bottom line and point to it.
 
 ## Where the facts are from:
 
-- The arithmetic's all here so that anybody can check it. A hundred and sixty-eight take away fifty-six take away forty-five take away twenty-one is forty-six. I picked the forty-five and the twenty-one and the fifteen dollars and the five hours and real people's are different and childcare often costs a good deal more or less depending on where it is. A baby sleeps a lot and that helps and somebody's got to be there anyhow. That many people pay a third of what they make or more for rent is something I know and I didn't look it up.
+- The arithmetic's all here so that anybody can check it. A hundred and sixty-eight take away fifty-six and forty-five and twenty-one is forty-six. I chose the forty-five and the twenty-one and the fifteen dollars and the five hours and yours will be different and paid child care can cost a good deal more or less depending on where you live. That a very large number of renters pay a third of their income or more is something that I know about from before and I didn't look it up today.

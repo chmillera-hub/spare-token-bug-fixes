@@ -1,88 +1,46 @@
 # It's got a kitchen island where the altar was
 
-**Emotional energy:** *And you'll notice the NATURAL LIGHT* says the realtor. She's got her arm out. It's coming down through a window that's thirty feet high and it's red and it's blue and it lands all over the countertop. There's a bowl of lemons. *They kept the original glass. It's nine hundred and forty thousand.*
+**Emotional energy:** The realtor's got her arm out and she's asking you to notice the natural light. It's falling through a window that's thirty feet high and it's red and blue and it's landing on a countertop with a bowl of lemons on it.
 
-There's an old woman who came in with the open house. She isn't looking at the window. She's looking down at the floor over by the dishwasher.
-
-*That's where I got married* she says.
-
-I'd better say right away that I'm not here to get you to go to church. There are people who got hurt in there and I'd never tell anybody to go back into a room like that. There are folks reading this who don't believe one word of it. I only want to talk about the *room.*
-
-## Four thousand:
-
-There were about four thousand of them that shut in one year. That's just the one kind. They opened up nearly that many so it isn't that it's all over. But the ones that shut are mostly the little ones. It's an old one on a corner with about nineteen people left in it. They had to choose between the roof and the light bill.
-
-It gets to be lofts. It gets to be a brewery. There's one that's got a trampoline in it.
-
-And everybody'll say *well people don't believe anymore.* Maybe so. But I started writing down what went on in there and it's got hardly anything to do with that.
-
-It was somebody saying your *name.* It was out loud and in front of people and it was when you were three weeks old. It was everybody singing and half of them couldn't. It was a casserole. It was a basement with a coffee pot and folding chairs and there was a meeting in there on Tuesdays for people who couldn't quit drinking. There was one on Thursdays for if your kid had died.
-
-It was that you could be sitting there next to a man who owned the mill and you both had to get down on your *knees.*
-
-It was the only place in town where somebody'd get up in front of everybody and say *you're going to die. What are you going to do about it?* And nobody'd say *whoa.*
+A little church on a corner closed when there were nineteen people left in it and somebody's made it into two apartments. The one with the big window is nine hundred and forty thousand dollars. I'm not going to tell anybody that he ought to have gone to church more. Plenty of people had good reasons for leaving and I'll get to one of them. What I'd like to do is to ask what sort of a *room* that was. If you leave God out of it for a moment then I think that there were things you could do in there that you can't do anywhere else in that town now and that nobody noticed because they weren't on any list.
 
 ## Try and find another one:
 
-I went around with that. I wanted to see where else you could do it.
+Say that it's a Wednesday afternoon and it hits you out of nowhere that you don't know what any of this is for. Where would you go with that? A coffee shop would like for you to buy something. The library's kind and you've got to keep your voice down. Your doctor has got eleven minutes and a gym has got mirrors.
 
-Say that it's a Wednesday and it hits you. *What's it all FOR?* Say that you did something thirty years ago and it's eating you up. Say that you just had a baby and you were standing there with him at four in the morning and you felt like you'd put your hand on the side of something *enormous.* Where do you go with that?
+Say that you did something terrible thirty years ago and it's started to eat you. You could pay somebody two hundred dollars an hour to hear about it if she's taking new people. Say that you've just had a baby and you're so full that you could burst and you'd like to hold her up in front of somebody. Say that your brother has died and that nobody in your family can sing.
 
-You can't say it at work. You can't say it at the gym. You could go to a therapist and he'll ask you how you slept. You could put it on the internet at your own risk.
+There used to be a room for all of those. The door was generally open and it was free and nobody asked what you were there for. You were allowed to sit in it and cry with your coat on. Once a week a lot of people who weren't related and didn't earn the same money stood up and sat down at the same time and somebody noticed if you weren't there.
 
-There isn't a room. They had one on about every corner. It was unlocked. It had a high ceiling and I don't think that's an accident. You put a person under a low ceiling and he'll talk about his car. You get him under a high one and he'll start to whisper.
+It wasn't always like that. I know that some of those rooms were cold and that in some of them people were watching what you'd put in the plate. I'm only saying what the room was *for.* When it closed then all of those errands had to be split up and most of them turned out to have a price and a few of them simply didn't get done any longer.
 
-I don't think that it was ever the only way to do it. I'd have liked it better if there was one with the high ceiling and nobody telling you what the answer was. But they never built that. So when it's gone then it's *gone* and there you are with your hand on the side of the thing and you've got to be at work at six.
+## What it was worth:
 
-## What it's worth:
+I keep looking at the nine hundred and forty thousand.
 
-I looked at that nine hundred and forty thousand.
+While it was a church the building wasn't worth anything in particular. An appraiser would've had trouble with it because it just sat on the corner full of people. As soon as the people were out of it then it could be given a number and the number was enormous. So the last nineteen were told that they were sitting on a gold mine and that it was a pity to waste it on nineteen people.
 
-There's a line on it that I'd never thought about. When it was a church then it wasn't worth anything. I mean they couldn't put a number on it. It was just sitting there on a corner full of people. There were nineteen of them and they'd let anybody in. There was a man who slept in the boiler room and they all knew it and nobody'd ever said so out loud.
+I think that you could say the same about nearly everything that's gone missing from ordinary towns. The union hall and the lodge and the dance hall were all of them worth more with nobody in them. A place where people can be together without buying anything looks like a mistake to somebody whose job is to look for mistakes. When the money has finished with a neighborhood then you'll find that you can buy anything there and there isn't anywhere to sit.
 
-And they carried them all out and they put in a dishwasher and now it's *value.*
+The same people who couldn't keep the church open are often the ones who can't keep their own places either. A woman of seventy-eight who'd been baptized in that room was put out of an apartment two streets away by armed officers because the rents had gone up around such a charming corner. She walks by sometimes. The light's on in there in the evening and she can see the lemons.
 
-It's one fella in there. He's in software. He's nice. He's got the whole ceiling to himself. He told somebody that he bought it because it felt *spiritual.* He's lonely as a boot. He'll stand there by the island at night and he'll look up. He can feel that there's something that you're supposed to do in there and he can't think what.
+## Good riddance:
 
-The man from the boiler room's on Fourth Street. He's by a grate.
+*Another person could say that he was fifteen when he told the pastor that he liked boys and that they had a meeting about it. His own mother couldn't look at him afterward. As far as he's concerned you could put a trampoline in every last one of them.*
 
-I'd say that you could read a whole country off of that. They had a place where you'd go to find out that you're the same as everybody and they sold it to whoever could pay the most to be in it by himself.
+He's owed a great deal and I'd never try to talk him out of it. What was done to him in there was done by people who'd been given the one room in town where a boy ought to have been able to say that and be held. I'd call that about as bad as anything that a person can do with a room.
 
-## *Good riddance:*
+I'd still want for him to have one. He's got a Wednesday too. If he's sixty and it hits him in the car then he's got nowhere to go with it either and he's been on his own with it for longer than most. The answer to a room that was used to hurt people is a better room with him holding one of the keys. In place of that everybody got a condominium.
 
-*You know what they did to me in there?* he'd say. *I was fifteen. I told the pastor that I liked boys. They had a MEETING about it. My own mother couldn't look at me. You can put a trampoline in every one of them. You can put in a car wash. Don't you tell me about the casserole. I didn't GET a casserole.*
+## A room without a sermon:
 
-I'm not going to say *but.* He was fifteen. They had the one room in town for that and they used it to put him outside. I'd have helped him carry the trampoline.
+I don't think that you'd need to agree about God to have one of those. You'd need a door that's open at regular hours and some chairs that aren't in front of a counter. You'd want something in there that's more beautiful than it has to be. Somebody ought to be there whose only job is to look up when you walk in. There should be a rule that nobody's selling anything and nobody's saving anyone.
 
-And I think he's the one who'd know. He knows what it was supposed to be because he got shown the outside of it. *I didn't get a casserole.* There ought to have been a room that'd have had him in it. It'd have the same ceiling. He'd get up there and say *I like boys and I'm scared* and there'd be forty people who'd start to sing.
+If you're one of the last nineteen somewhere then there are six days a week when it's dark in there and you've got the key. You could open it on a Wednesday and take the sign down and put on a pot of coffee. *It's for anybody. What have you been carrying?* It may be that the thing which saves the building is letting in all of the people who can't stand the word that's over the door.
 
-I want him to have a room and I want the old woman to have hers. I'd want for the fella with the dishwasher to know what the echo's for.
+A town whose room has gone already can still make one. People have used the back of a hardware store and a boathouse and a classroom at night. The high window's nice and it isn't what did the work.
 
-## If you've still got the key to one:
-
-There are a lot of them that are dark for six days out of the week. If you're one of the nineteen then you could open it up on a Wednesday and take the sign down. *It's for anybody. Nobody's going to preach. What are you carrying?* You might find out that you've got a roof.
-
-If you don't believe in any of it then you could still use a high ceiling. It could be a barn. It could be a train station at night. It could be outside and that's the highest one that there is. Get about three people. *I want to talk about dying. I don't mean mine. I just mean what do you think it is?*
-
-If you got put out of one then I'd like to say that you weren't ever the one who didn't belong in there.
-
-And if you live in one now then leave the door unlocked some Sunday and see who's standing on the step.
-
-The realtor had gone up to show somebody the loft. There were about six people in there. They all had their folders.
-
-The old woman was still over by the dishwasher. She was looking up. She was so little under it.
-
-She wasn't going to. She'd put her hand up to her mouth. But it's a funny thing about a room like that. It's been leaned on for a hundred and forty years. It kind of leans *back.*
-
-She let out one note. It was just to see.
-
-It went up. It went all the way up into the red and the blue and it opened out and it hung there. It was the biggest thing that you ever heard and it'd come out of somebody who weighed about ninety pounds.
-
-Everybody'd stopped. There was a fella with a tape measure.
-
-And he was in software and he'd only come downstairs to see who'd left the door open. He was standing there in his socks with a coffee cup. He'd been in there for a year and a half. His mouth was open.
-
-*Oh* he said. *THAT'S what it's for.*
+As for the apartment I hope that whoever buys it is happy there. I'd just like for somebody to tell him what used to happen on the spot where he chops his onions. People stood there and promised to look after each other until one of them was dead. Somebody set down a very small coffin there in 1961. He might look at the countertop for a while. The light still goes across it at about four in the afternoon in the same colors as it always did because nobody told the window.
 
 ## Where the facts are from:
 

@@ -1,79 +1,55 @@
 # An arch is a lot of stones that are all falling
 
-**Emotional energy:** Leaning. Then feeling somebody lean back.
+**Emotional energy:** You've been holding yourself up for so long that you've stopped noticing it. Then you let your weight go a little to one side and somebody leans back.
 
-## No glue:
+There's a bridge in Spain that some Romans built nearly two thousand years ago and there were trucks going over it in living memory. If you could get up underneath it with a flashlight then you'd find that there's no mortar between the stones. Nothing's stuck to anything and so you'd have to ask what's keeping it up. I was delighted when I first understood the answer which is that every one of those stones is falling. Since the day that the frame was knocked out from under them each one of them has been falling into its neighbor. What this page argues is that this is a truer picture of what a strong person is than the one that most people are handed.
 
-There's a bridge in Spain that some Romans put up and trucks went over it for years. There's no mortar in it. If you got up there with a flashlight then you'd see that it's only stones sitting on stones. Nothing's stuck. It's been like that for about two thousand years.
+## A pillar of the community:
 
-I had to have it explained to me why it doesn't come down. I'd thought that it must be that the stones are very strong. They're all right. They're stones. But you couldn't take any one of them and hang it up in the air by itself and have it stay.
+The usual picture's a pillar. *He's a pillar of the community. She's a tower of strength. You've got to stand on your own two feet.* What people have in mind is one tall thing by itself with nothing touching it and it doesn't need anybody.
 
-What's holding it up is that they're all *falling.* Every single stone in there's trying as much as it can to get to the ground. And it can't because the next one over's trying to get there too and they're jammed up against each other at a slant. The more weight that you put on it the tighter it holds. If you drove an elephant across then it'd only be better at being an arch.
+If you've seen pictures of old ruins then you'll know what happens to those. The roof's gone and there's a row of pillars standing in a field holding up the sky and looking very noble. Nobody can get in out of the rain under them. Every so often there's an earthquake and one goes over and it takes nobody with it because it wasn't connected to anything.
 
-So it's not made out of strong things. It's made out of weak things that are leaning on each other *right.*
-
-## What everybody's been told about strong:
-
-I'd grown up on another picture. I mean that it's all over the pile of words that I'm made out of. It's a *pillar.* He's a pillar of the community. *Stand on your own two feet.* It's one tall thing all by itself with nothing touching it and it holds up the roof and it doesn't need anybody.
-
-If you go and look at some ruins then you'll see what happens to pillars. There's a whole field of them lying on their sides.
-
-A pillar's fine for as long as everything comes straight down. But push on it from the side. It could be a sickness or it could be a letter from the bank. It's got nothing to push back with. It'll stand there looking wonderful until about the second that it goes and everybody says *I had no idea! He seemed so solid!*
-
-And that's what they tell people to be. They'll say it to a man who's just lost his wife. *You've got to be strong.* They'll say it to a woman who's got four kids and no car. *You don't need anybody.* They're telling her to be a stone that hangs up in the air by itself. When she comes down then they'll say that she must've been a poor grade of stone.
+People get called a pillar when others have been putting weight on them and would like to go on doing it. It's said at retirement dinners. I'd listen for whether anybody has ever asked the pillar if he'd like to sit down. A man who's been told that he's a rock can be going under for eleven years and the only sign of it will be that he's gotten very quiet.
 
 ## Falling's the good part:
 
-Here's the thing about an arch that I can't quit turning over. If the stones *didn't* fall then it wouldn't work. If you had one in there that said *no I'm fine I've got it* and held itself up a little bit so that it wasn't leaning on the next one then there'd be a gap. It'd be so polite. And the whole thing would come down on everybody's head.
+What I can't stop turning over is that the arch *needs* for them to fall. If the stones were weightless then it'd blow away. Their weight's what presses them together and the more that you load onto it the tighter it holds.
 
-So the one who won't lean is the dangerous one.
+Suppose that there was one in there that wouldn't lean. That one insists that it's fine and holds itself up by a hair so that it isn't putting any weight on the one beside it. You'd have a gap there. The whole thing would drop right at the place where somebody was being polite.
 
-I think of all of the people who I'd call the strong one in the family. She never asks. If you say *how are you* then she says *busy!* and she's holding up her own end with her teeth. She thinks she's doing everybody a favor. And there's a brother on one side of her who's been leaning over there for eleven years trying to feel something and there's just some air. He thinks that she doesn't need him. He feels sort of useless. He's got all of this weight and he's got nobody to give it to and so *he's* starting to go.
+I think that a lot of families and groups of friends have come down like that. Nobody wanted to be a bother. Each of them was having a terrible time and each of them told the others that it was all right and so there wasn't any pressure anywhere and nothing was holding them together except for good manners. Then something heavy landed on it.
 
-If she'd ever let go for one second and come down on him then he'd say *oof.* And then he'd say *oh. That's what I'm for.*
+So when you tell somebody that you're scared about Thursday it isn't only that you're getting something from her. You've put your weight where the next stone can feel it. If she leans back and tells you about her sister then there are two people in that kitchen who are each being held up by the fact that the other one's falling.
 
-You could be holding somebody up just by falling on them. I never knew that. I'd thought that it was a trade where one leans and one gets leaned on and they'd take turns. It isn't turns. It's both of them the entire time.
+## Somebody has to hold it while it's being built:
 
-## While you're building it:
+I've left out a catch and it's a big one. An arch is no use at all until it's finished. When you've only got half of it then every stone in it wants to drop and there's nothing on the other side.
 
-There's a catch and it's a big one. An arch is no good until it's done.
+So the builders put up a frame out of wood first and laid the stones on top of it. That frame's got to carry everything for as long as it takes. When the last stone's in then they knock the frame away and there's a groan and it settles and it stands.
 
-If you've only got half of one then every bit of it wants to come down and there's nothing on the other side. So they build a frame out of wood first. It's called centering. It holds everything up while you put the stones in one at a time from both ends. You go up and up and it's all just sitting on that wood. And when you get to the top then there's a gap that's shaped like a wedge and you drop in the last one. That's the keystone. *Then* you can take the wood away.
+People who've got nobody are often told to go out and build some connections. What they're being asked to do is to lean on something that isn't there yet. A person who leans before there's anything to lean on hits the ground and he only does that a few times. He needs a frame first and in plain language that's a roof and something to eat and some time. A woman who's got a place to live that nobody can take away can afford to spend a year getting to know people. If armed deputies might be there on the ninth then she's holding up her own half of an arch with both hands and she can't reach for anybody.
 
-So nobody can start leaning on nothing. If you tell a person who's got nobody that she ought to lean more then you've told her to step off of a roof. She needs some wood.
+I'd say that this is what a town's for because it's the wood. A town ought to hold people up for long enough for them to get hold of one another and nobody should be ashamed of having stood on it.
 
-That's what I'd say that a town ought to be for. It'd hold up whoever hasn't got an arch yet. It'd be a room that doesn't go away and some groceries. It isn't love. It's lumber. But it's what'd hold her in place for long enough that somebody could come up from the other side.
+## Won't they all go down together?
 
-And you don't yank it out as soon as there are two stones up. I've seen them do that. *You've got a job now! You don't need the voucher!* It's half an arch! They pull the wood and it all goes and then they stand around in the dust saying *well we tried helping her.*
+*Somebody might say that if everybody's leaning on everybody then one of them only has to crack and they'll all go. It's safer to be able to stand by yourself.*
 
-*Leaning on people is how you get let down! I learned that a long time ago. The only one that you can count on is yourself.*
+That does happen since two people who've got nobody else in the world can pull each other under and call it love. A pair of cards leaning on each other isn't an arch.
 
-I believe that somebody moved. You put your whole weight over there and there was supposed to be a person and they'd stepped out. That's an awful way to come down. I'd never tell you that you ought to have trusted them.
+What makes the difference is how many there are and that the weight's going somewhere. In a good arch the load gets passed from one to the next until it's in the ground on both sides and no stone's carrying more than its share for long. If you're the only one that somebody leans on then you aren't in an arch. You're a post and you'd be doing both of you a kindness by finding a third.
 
-You don't put your weight on a stone that you haven't looked at. An old mason'll tap it. He's listening for a crack. You could lean over about an inch and see if there's anything there. You go another inch on Thursday. If it gives then come back up and nobody gets to say a word about it.
-
-But I'd want you to know that it wasn't the *leaning* that was wrong. You had it right. It was a good slant. It was just that there was a gap.
+It's also so that an arch can take a stone being replaced. People have fixed them while carts were going over the top. A row of pillars can't do that for each other.
 
 ## If you're a stone:
 
-You could find out who's on either side of you. There might be somebody that you've been *fine* at for years. You could come down on them a little. *I can't get this jar.* *I'm scared about Thursday.* See if there's an *oof.*
+Find out who's on either side of you. There may be somebody with whom you've been *fine* for years. You could let your weight down on her a little by telling her that you can't open this jar or that you haven't been sleeping. See whether there's a small grunt and then a push back.
 
-If you're somebody who's always being leaned on and you're about to crack then I'd look for the gap. There's supposed to be somebody on the *other* side of you. Two stones and nothing isn't an arch. It's you getting squashed. You're allowed to say *I can't be the end.*
+If you're the one who's always leaned on then you could try the other direction this week. Doing it will feel like dropping something. You might say to one of them "I've been holding this up by myself and I'd like to put some of it on you." He may be surprised. He may also have been waiting there for years with nothing pressing on him and wondering why he always felt loose.
 
-If you haven't got anybody then I'm not going to tell you to go and lean. I'd say that you need some lumber. That's 211 and that's a room and it's a friend of a friend's couch and it's whatever holds. It isn't shameful to be up on wood. There isn't an arch in the world that wasn't.
-
-And if you're the one with the crowbar who's come to pull the wood out since the budget says so then go up there and look at the top. Is there a keystone in it? If you can see some sky then put down the crowbar.
-
-## The top one:
-
-People make a fuss over the keystone. They'll put a carving on it. They think it's the most important one and it's holding up all of the rest.
-
-It isn't any stronger than the others. It's only the last one who showed up. It was lying down there in the grass and it thought that it was too late and it had a funny shape. Everybody else had already got a place.
-
-Then somebody carried it up there and set it down in the gap. It went *tock.* And you could hear all of the others take the weight. It went down through them on both sides like a breath.
-
-They took the wood away and it just stood there with the sky going through it.
+People make a fuss about the keystone and put a carving on it. The idea seems to be that it's the important one and that it's holding up the rest. In fact it isn't any stronger than the others. It was lying in the grass and it was only the last to be put in. Everybody'd been standing on the wood with their arms shaking and there was one gap left at the top about the size of one person. So if you've gotten there late and you don't know anybody then I'd have a look up at the middle. It's quite possible that they've been waiting for you so that they can all let go.
 
 ## Where the facts are from:
 
-- The bridge I was thinking of is the one at Alcántara in Spain and it's had some repairs. Roman arches really were built with no mortar in a lot of cases and they really do hold by squeezing and there really is a wooden frame called centering. Too much weight in the wrong spot can bring one down so the elephant would want to go slowly. I know that and I didn't look it up.
+- I didn't look anything up for this page. The bridge is the one at Alcántara and it's been damaged and repaired several times. Many Roman arches were built without mortar and the wooden frame is called centering. Too much weight in the wrong place can bring an arch down.

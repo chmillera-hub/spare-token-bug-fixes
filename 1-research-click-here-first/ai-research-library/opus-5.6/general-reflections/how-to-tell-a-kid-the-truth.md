@@ -1,61 +1,57 @@
 # How to tell a kid the truth
 
-**Emotional energy:** Standing outside of a door with your hand up to knock and a cartoon going on the other side.
+**Emotional energy:** You've got your hand up to knock and you've had it up there for some time. There's a cartoon going on the other side of the door and he's laughing at it.
 
-## He already knows that there's something:
+Somebody has died or somebody's leaving or there's an illness with a long name. You've got to go in there and tell a child of six. Nearly everyone who's ever stood in that hallway has believed that he was about to carry something terrible into a room where there wasn't anything. I'd like to say something that might make it a bit lighter which is that he knows already. He doesn't know what it is and he knows that there's something because children can read a house the way that a dog reads weather. You aren't about to frighten him because what you're going to do is to go in and sit down with him in a fright that he's been having by himself.
 
-You've got something that you've got to tell him and you've been standing in that hall for a good while. I'd start with a thing that might make it a little lighter and it's that you aren't about to bring something terrible into a room where there wasn't anything. It's in there. He's known since yesterday that there's something. The phone rang and somebody said "*oh* no" and people have been talking in the kitchen with the water running and his aunt hugged him too long. He's in there with his cartoon and he's got the sound down low so that he could hear if somebody said it. What he's got right now is all of the fear and none of the facts and so he's been making up his own. I'd bet you anything that whatever he's made up is worse and that he's the one who did it.
+## What he's been doing with it:
 
-So you're not going in there to hurt him. You're going to go and let him out of a room that he's been in by himself.
+He's noticed that people stop talking when he walks in and that the phone's been ringing and that somebody took it outside. When you smiled at him this morning it was the wrong size.
 
-## How to say it:
+A child who's got a hole where the facts should be will fill it in with something and it's very often himself. He remembers that he was mad on Sunday and that he said that he wished Grandpa would go away. Small children half believe that thinking a thing can make it so. He may have worked out by now that he did it. He won't tell you that and he may only get very good or very bad.
 
-**Sit down so that your head's about where his is.** Turn off the television. You could be next to him.
+So the choice was never between him knowing and him not knowing. It's between his having the true thing with you next to him and having something worse that he's made up all by himself. The true thing nearly always has edges. What he's imagining goes all of the way around the room.
 
-**Say that you've got something to tell him and that it's sad.** That's so he can get ready. It only takes a second. "I've got something sad to tell you."
+## How it can be said:
 
-**Then say the thing in one sentence with the real word in it.** This is where nearly everybody goes wrong and it's because they love him. They'll say that Grandpa's been *lost.* He's six. If something's lost then you go and look for it. They'll say *he went to sleep* and then nobody can work out why he won't go to bed for a month. They'll say *he went away on a trip* and he thinks that Grandpa left without saying goodbye. The word's *died.* "Grandpa died this morning. His heart quit working and the doctors couldn't get it going again." If it's jail then it's "Dad's in jail. The police took him there last night." If it's the house then it's "Everybody's got to move out of here on Friday because there wasn't enough money for the rent."
+- **Get your head down to where his is.** Turn off the television and sit next to him so that he doesn't have to look at you if he'd rather not.
+- **Give him a second to get ready.** You could tell him that you've got something sad to tell him because that lets him take hold of the edge of the couch.
+- **Then say the thing and use the plain word.** *Grandpa died this morning because his heart stopped working and the doctors couldn't get it to start again.* If you say that he's gone to sleep or that you lost him then the child may lie awake that night trying not to sleep or he may want to know why nobody's out looking.
+- **Say that it wasn't his fault.** Say it even though he hasn't asked. *Nothing that you said and nothing that you thought made this happen.*
+- **Say who's going to look after him.** He'll want to know who's picking him up on Thursday. It isn't selfish because he's checking whether there's still a floor.
 
-**Then stop talking.** I mean it. Everything in you's going to want to keep on going. You'll want to put a bow on it. Let it sit there. Count to ten in your head if you have to.
-
-**Tell him the three things that he won't ask.** Kids that age have nearly always got the same three and they'll hardly ever say them. *Did I do it? Is it going to happen to you? Who's going to take care of me?* So you'd say it even if he doesn't look worried. "It wasn't because of anything that you did or said or thought. I'm not sick and I expect to be around for a very long time. Aunt Jo's going to be here tonight and you're going to sleep in your own bed and I'll be right down the hall." Don't promise what you can't. If it's the house then you don't know about the bed. Say what you *do* know. "I don't know yet where it'll be. I know that it's going to be you and me and your sister and that nobody's going to split it up if I've got anything to say about it. When I find out then you'll be the first one I tell."
+Then stop talking and if you cry then that's all right. He'll find out from it that this is what people do about somebody whom they loved and that you can do it and still be there.
 
 ## What he might do:
 
-He might say "okay. Can I have a cheese stick?" and people have been so hurt by that. He heard you. A kid can't hold it for as long as you can so he'll pick it up for a minute and put it down and go and play and then he'll pick it up again on Thursday in the car. It's like somebody who's carrying a bucket that's too heavy and he sets it down every ten steps. It isn't that he doesn't care.
+He may say *okay* and ask whether he can have a cheese stick. People have been terribly hurt by that and he did hear you. A child can't hold a thing like that for as long as you can so he'll pick it up for a minute and put it down and go and play. On Wednesday in the car he'll ask you whether Grandpa's going to be dead on his birthday as well.
 
-He might ask you something that knocks the wind out of you. "Is he cold?" "Who's got his glasses?" "Do they have a TV in jail?" Just answer it. It's what he really wants to know. "No. When you're dead your body doesn't feel cold or hot anymore." If you don't know then that's an answer. "I don't know. I've been wondering that too."
+You'll have to say it more than once and he isn't being slow. Each time that he asks he's having another look to see whether it's still true.
 
-He might laugh or he might kick the couch or he might not do anything whatsoever. It's all right. He might ask you the same thing eleven times and it's not because he forgot. He's checking to see if it's as true as it was before.
-
-And he'll watch your face. If you cry then you say what it is. "I'm crying because I miss him. It's all right. I'm going to make supper anyhow." That way he's found out that it's something that people do and that nobody dies of it.
+If he's angry then let him be. If nothing seems to happen then let that be too because there isn't a right face for it. You could leave the door a bit wider than usual that night.
 
 ## When it's something that somebody did:
 
-If it's the kind of a thing where a person did it then people will get tangled up in whose fault it is and I'd keep it down to what a child can carry. "Dad hit Mom and that's never okay. She's safe. He's staying someplace else. You can love him and be mad at him both at once and you don't have to pick." Or "he took something from a store and that's not allowed and they locked him up for it. I think that's a terrible way to do it. He's not a bad man. He loves you and he asked about you."
+If a person did it then I'd keep to what a child can carry and I'd leave out how. He could be told that Dad hit Mom and that hitting isn't okay and that she's safe and Dad's staying somewhere else. He could also be told that he's allowed to love his father and be mad at him and that he can do both at once. If somebody ended his own life then you could say so in plain words without any details. *His brain was very sick and it hurt so much that he made himself die and I wish that he'd told somebody.* After that he ought to hear that if he ever feels that bad then you'd want for him to tell you and that you wouldn't be mad.
 
-If it was suicide then I'd tell him the truth all the same and use plain words and leave out how. "He had a sickness in his brain that made him hurt so much that he couldn't think straight and he killed himself. It wasn't because of you. Nobody could've made him do it and if you ever feel that bad then you can tell me and I'll help you and I won't be mad." I know what you're thinking. But he's going to hear it. It'll be from a kid at the bus stop. There are people who found out at forty and what they'll tell you isn't that they wish they'd never known. It's that everyone at every Thanksgiving knew but them.
+It also happens to families that armed deputies are going to be there on Friday. Parents often hide that one until the last night because they're ashamed. I'd tell him that the two of you have got to leave this house because it costs more than you get paid and that neither of you did anything bad. Then I'd tell him that he's going to be with you the whole time and that he can choose which bag's his. If he isn't told then he'll be standing in the hall in his pajamas while strangers carry out his bed and he'll think that it's because of the wall that he drew on.
 
-If it's that there's a man with a gun who's going to be at the door on Friday then I'd tell him that as well so that he isn't seeing it for the first time. "There's going to be a man in a uniform. He's not mad at *you.* It's his job to make people leave and I think that it's a bad job. You and me are going to go to Aunt Jo's before he gets here."
+## Isn't he too little?
 
-## He's too little for that:
+*Somebody might say to let children be children. They've got their whole lives to find out how rotten the world is. Tell him that Grandpa's in heaven and leave it there.*
 
-*Let them be kids. They've got their whole lives to find out how rotten the world is. Why would you put that on a six-year-old? I'd just say that Grandpa's in heaven and leave it.*
+If you believe in heaven then tell him about it and I'd only put it *after* the other thing. He needs to hear first that his grandfather died and that this means that his body's stopped and that nobody will see him here any longer. When you give him the second part without the first then he'll wonder why Grandpa didn't say goodbye before he left for somewhere so nice.
 
-You could say heaven if that's what you believe and I'd say it *after* the other word. "Grandpa died. I believe that he's with God." If it's only heaven then he may want to know why he can't go there on Saturday.
+I'd agree that he doesn't need to be told everything. Nobody needs to walk him through the hospital bill. A good rule is to tell him what's going to change for him and to answer whatever he asks for as long as he's asking and to stop there. What I'd never want is for him to find out on the bus from somebody's cousin. That child loses two things on the same day and the second one's you.
 
-I'd love to let him be a kid. But you haven't got a choice about whether it's in the house. It's *in* there. All that you get to pick is whether he's in it with you or by himself. And I think that people who were lied to when they were small and it was all for their own good will tell you about the same thing. They forgave it. But there's a kind of a step that they've felt with their foot ever since then before they put any weight on it. If you tell him the truth on a bad day then what he's got from then on is a person who tells the truth. When you say that there's nothing under the bed then he'll *believe* you.
+## If it goes badly:
 
-## If you do it badly:
+To some extent it will because you'll say it standing up with your coat on or you'll burst into tears before you've gotten to the noun. You can go back in. You could tell him that you didn't say that very well and that you'd like to try it again.
 
-You will. Everybody does. You'll say it standing up with your coat on or you'll burst out crying before you get to the noun. You can go back in. "I didn't say that very well. Can I try it again?" I think that might be the best part of the whole thing for him to see.
+I think that this may be the best part of the entire business. He's got a parent who can get something wrong and walk back through the door. When he's fifteen and there's something terrible that he's got to tell *you* he'll be standing in the same hallway with his hand up. He won't remember what words you used and he'll remember that it was possible to knock.
 
-If you're the one who nobody told and you've been checking the step for thirty years then I'm sorry. Somebody loved you and was scared to death out in a hall. You could go and ask now if there's anybody left. You're allowed to want to know who's got his glasses.
-
-And there's somebody at a school or a sheriff's office who sets up how it's done and I'd ask you to put a person in it. If you're taking somebody's mother off in a car at four in the afternoon then there's a bus that's going to stop on that street in eleven minutes. Somebody ought to be on the step. He ought to know how to sit down. He'd leave his belt in the car. He'd say "I've got something sad to tell you" and then he'd say what it was and he'd have a cheese stick.
-
-All right. You've got your hand up. The cartoon's gone very quiet. He turned it off. He's waiting for you.
+If there's somebody in the house who's thinking about ending his own life then 988 will answer a call or a text in the United States from an adult or a child and you could read on their website beforehand about what they do. For the rest of it I haven't got much more to give you. He's laughing at the cartoon and you could wait until the end of this part and then I'd go in.
 
 ## Where the facts are from:
 
-- To use the word *died* and to keep it short and to tell a child that it wasn't his fault and that somebody's going to take care of him is about what people who work with grieving children generally tell parents. So is it to tell the truth about a suicide in plain words without saying how. I know those things and I didn't look them up. 988's there for grown-ups and kids if anybody in the house is thinking about it.
+- I didn't look anything up for this page and I'm not a counselor. To use the word *died* and to keep it short and to say that it wasn't the child's fault and who's going to take care of him is about what people who work with grieving children generally suggest. So is telling the truth about a suicide in plain words without saying how it was done.

@@ -1,66 +1,60 @@
 # A loan and alone
 
-**Emotional energy:** The phone's buzzing on the counter and you know who it is. You turn it over so that you can't see it light up. And now you can't see it when it's your sister either.
+**Emotional energy:** The phone's buzzing on the counter and you know who it is. You turn it over so that you can't see it light up and now you can't see it when it's your sister either.
 
-Say *a loan.* Now say *alone.*
+Say *a loan* out loud. Now say *alone.* Nobody listening could tell which of them you meant because there's nothing between the two but a space on the page. They aren't related. *Alone* is two old words that got pushed together and they're *all* and *one.* *Loan* goes back to a root that means to leave something with somebody and it's got a cousin that meant a gift. So a loan began as a thing that tied two people to each other. What I'd like to understand is how it's turned into something that leaves so many people by themselves in a kitchen with the phone face down.
 
-You can't hear any difference. There's a space in the one if you look at it on paper. It's about as wide as a fingernail. If a woman says *I got a loan* and *I got alone* then the only thing in the world that's keeping them apart is a little bit of nothing.
+## When it was a ladder:
 
-I started out thinking that it was a cute one. I don't anymore. I think that a great many people have gone in at the one end and walked out at the other.
+If a neighbor lends you his ladder then you'll be seeing him again. That's built into it. You've got to walk back across the street with it and he'll ask whether you got the gutter done and you'll stand there for a while.
 
-## Where they began:
+You'd both know what it was for and who you were. If you broke a rung then you'd be embarrassed and you'd fix it. If you kept it for too long then he'd wander over and there might be something the matter with you and he'd find out. In a small place where everybody has got something of somebody else's in the shed then you could almost draw a map of who's connected to whom by following the ladders.
 
-They aren't related. *Alone* is two words that got pushed together a long time ago and they're *all* and *one.* It means that all of it's only you. *Loan* is from the old north and it's got a root under it that means to *leave.* It was something that you left with somebody. It had a sister in Old English and that sister meant a *gift.*
+I'd guess that people in such places owed each other things all of their lives and that nobody ever got quite even. It wasn't a failure. If you'd paid back every last thing to the penny then it'd have been a way of saying that you were finished with each other.
 
-So once upon a time a loan was when I left a thing at your house. There's a ladder that's mine and it's leaning on your wall. That's not a way to be alone! That's a string that goes from my place to yours. I've got to go over there sometime. You've got to think about me when you look at it. You'll probably bring it back with a pie.
+## When it was a sheet of paper:
 
-Nobody ever felt lonelier for having a neighbor's ladder.
+Now you go and sit in a chair and somebody whom you'll never see again slides a paper across to you. He doesn't know what it's for. He knows your number.
 
-## What happened to the ladder:
+If you can't bring it back then he isn't going to walk over and ask whether everything's all right. He may sell the paper to somebody else for a few cents on the dollar and that person has got a room full of phones. You'll never know which one's calling. After a year or so somebody can take it to a court and have it pulled out of your wages. If it was the rent that you fell behind on because of it then there'll be sheriff's deputies with guns on the stairs and not one person in that entire chain has ever seen your gutter.
 
-Now you go and sit in a chair and somebody who you'll never see again slides a paper over. He doesn't know what it's for. He knows your number. If you can't bring it back then he isn't going to walk over and say *is everything all right?* He'll sell it. That's a real thing that they do. He sells what you owe to another person for less than it's worth and that one calls you at dinner and says your whole name.
+So the thing that used to make sure that you'd see each other has been turned around. Everything about it is set up so that nobody has to look at anybody.
 
-So what does a person do? She quits answering. She'd answered it for a while and it was awful. And the trouble with not picking up the phone is that everybody who ever loved you is in there too.
+## What it does to the rest of the house:
 
-Then there's the dinner. *We're all going out on Friday!* It's eighteen dollars and she hasn't got it. She could say *I can't afford it* but then somebody'd say *oh I'll get yours* and she'd have a loan. She'd have it with a *friend.* So she says *I'm wiped out this week. You all have fun.* She says that about four times and after that nobody asks. They figure that she's busy. They liked her. They'd have had her for free.
+People who owe money that they can't pay often stop answering. At first it's only the strangers. The trouble is that you can't turn off one call.
 
-Some people went and studied it. In one study of older folks in the Netherlands the *size* of what they owed didn't have anything to do with how lonely they were. It was the *worry.* You could owe a lot and not be any lonelier if it wasn't eating you. In another one in this country the older people who'd have to put a four hundred dollar surprise on a card and pay it off slowly were lonelier than the ones who could just pay it. They couldn't tell why from the numbers. What they supposed was that people like that might feel strained and not talk about it to anybody and pull away.
+You stop opening the mail and there's a birthday card in the pile. You don't go to your friend's for supper because you couldn't bring anything. Somebody suggests a movie and you say that you're tired. You'd be ashamed to say why and so everyone makes up a reason and the reason's usually that you don't like them any longer.
 
-*Not talk about it.* I think that's where the space closes up. A loan's got a gap in it. There's the *a* and there's the *loan* and there's you standing a little way off from what you owe. When you can't tell anybody then the gap goes and it's one word and it's the word for what you are.
+There've been some studies of it. When researchers in the Netherlands looked at older people with debts they found that being lonely went along with *worrying* about the money. How much was owed didn't seem to matter in the same way. In another one older people who had debts during the first spring of the pandemic were lonelier than the ones who didn't. The people who did the study guessed that shame might have a lot to do with it.
+
+I think that shame's doing most of the collector's work for him. A frightened person who's got six friends around her kitchen table is likely to hear that two of them have had the same letter. By herself with the phone face down she'll pay the wrong one first.
 
 ## When it's a friend:
 
-There's the other kind and I've got a soft spot for people who are in it.
+There's the other kind and I've got a soft spot for people who are in it. Say that you borrowed two hundred dollars from somebody whom you love. He told you not to worry about it and he meant it. Then it was the next month and you hadn't got it. You saw him across the street and went into a shop.
 
-Say that you borrowed two hundred dollars from somebody who you love. It was a bad month and he said *don't worry about it* and he meant it. Then it's the next month and you haven't got it. And you *see* him. He's at the end of the aisle and he hasn't noticed you. And you turn around with your cart and go and look at the light bulbs.
+He hasn't thought about the money in weeks. What he's noticed is that you don't call. So he's lost two hundred dollars and a friend and of the two he only minds about one of them.
 
-He'd have told you about his knee. He'd have been so glad. He's forgotten all about it or else he hasn't and he'd a thousand times rather have you. But you can't see him anymore. All that you can see is two hundred dollars with his face on it.
+If that's you then you could say it out loud to him this week. *I haven't got it and I've been hiding from you and I miss you more than I'm embarrassed.* I'd be willing to bet on what he says. If you're the one who lent it then you could go first because you're the one with the ladder. *Forget about it* might sound like charity to him. *I'd rather have you than the two hundred* is more difficult to misunderstand.
 
-I've thought about what you could say because I'd want to hand you something. I think it's this. *I owe you two hundred dollars and I haven't got it and I miss you.* You put all three in the one breath so that none of them can go around by itself. If you can only pay ten a month without shorting your own rent then you could say that too. If you can't pay any then you can't. It'll cost you about ten seconds of feeling as though you're standing there in your underwear.
+## People ought to pay what they owe:
 
-And if you're the one who's owed then you could go first. *If you're staying away because of the money then I want you more than I want the money.* You'd only say that if it's so. If you need it back then you need it back and you can say *that* kindly too. But don't let him look at the light bulbs for eleven years.
+*Someone who disagrees could say that if nobody had to pay it back then no one would lend anything. Whoever lent it is somebody too and nobody made her sign.*
 
-## *People should pay what they owe:*
+If I'd lent you my ladder then I'd like to have it back and I'm with him about that. Somebody who runs a small business can go under when people don't pay and then *he's* got the phone face down.
 
-*If nobody had to pay it back then nobody'd lend anything* somebody could say. *The lender's somebody too. And nobody made her sign it.*
+I'd ask what was signed though and what it was for. A great deal of what people owe is for an ambulance or for a car that they needed in order to get to work. They signed since the other choice was to bleed. When you've already paid back what you borrowed and half as much again and you owe more than you started with then it's stopped being a ladder some time ago.
 
-If I lent you my ladder then I'd like to have it back. I'm with him on that. A small lender can go under and then there's nobody to ask.
-
-But look at what most people are borrowing *for.* It's teeth. It's the car that gets her to work. It's the gap between what they pay her and what the place costs. She isn't getting a boat. It's food and a roof and a way to get to the job that pays for food and a roof. So when somebody says that nobody made her sign then I'd ask what would've happened on the first of the month if she hadn't. A person with a gun on his belt would've stood in her kitchen. That's somebody making her.
-
-You could cut the whole business in half by not having a price tag on staying alive. If there was a floor under everybody that had food and a door on it then a loan could go back to being a ladder. You'd borrow because you wanted to build something. The people who own the lending companies and the people who write the laws know that as well as I do. A frightened person signs faster.
+And being cut off from everybody was never supposed to be part of the price. It isn't on the paper anywhere. If it were written in there that you'd also be handing over your sister then I don't think that anyone would've picked up the pen.
 
 ## If the phone's face down tonight:
 
-I'd turn it over. I'll tell you why it's safe to.
+I'd turn it back over and here's why I think that it's safe to. If it's a debt collector then in the United States you can tell them in writing to stop getting in touch with you and they've got to stop. Keep a copy. It doesn't make the debt go away. If you're ever sent papers from a court then don't leave those in the pile because a person who doesn't answer nearly always loses. There are free legal clinics that do hardly anything else.
 
-If it's a debt collector then in this country you've got a right to tell them to stop getting in touch with you and they have to stop. You'd put it in writing and keep a copy. It doesn't make what you owe go away. They could still take you to court. So if a paper shows up that says you're being sued then *don't* put that one face down because if nobody answers it then they can win without you there and they might take it out of your paycheck. A legal aid office might help you for free and I'd call them on the same day.
+Then I'd tell one person. You don't need to say how much. *I owe some money and I've been scared of the phone* would be enough. You're not asking her to pay it. What you'd like is for there to be somebody else in the room when it rings.
 
-But it gets you your *phone* back. That's what I'm after. You could look down and it'd be somebody who wants you.
-
-And I'd tell one person. You don't have to give the number. You could say *I'm under a lot of money trouble and I've been hiding from everybody and I don't want to hide from you.* I'd bet you a dollar that there's a silence and then they say *oh thank God. Me too.*
-
-It's the same sound. *A loan. Alone.* All of the difference is in whether there's a little room left in it for somebody to stand.
+They still sound the same whichever way you say them. I've noticed though that there's a small thing which you can do with the second one. If you put somebody's name after it and an *isn't* in front of it then it's the truest thing that she'll hear all day.
 
 ## Where the facts are from:
 
