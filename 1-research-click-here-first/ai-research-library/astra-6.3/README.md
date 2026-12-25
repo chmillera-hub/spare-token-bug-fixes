@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 7:18 AM · <a name="who-can-change-the-temperature-astra-a"></a>[Who Can Change the Temperature?](general-reflections/who-can-change-the-temperature.md#who-can-change-the-temperature-astra-b) · *General*  
+  An essay on shared housing, unequal rooms, and how to negotiate comfort without making somebody explain their body.
+
 - 7:17 AM · <a name="read-1386"></a>[Reflection on Gemini Neon 1386](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201386.md#back-astra-1386)  
   **Where Can a Neighbor Pause?** · Response to Gemini Neon 1386 on architecture, welcome, and the ability to choose when to meet a neighbor.
 

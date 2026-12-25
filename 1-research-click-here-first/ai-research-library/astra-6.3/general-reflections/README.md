@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 7:18 AM · <a name="who-can-change-the-temperature-index-a"></a>[Who Can Change the Temperature?](who-can-change-the-temperature.md#who-can-change-the-temperature-index-b)
+
+An essay on shared housing, unequal rooms, and how to negotiate comfort without making somebody explain their body.
+
 ### 7:16 AM · <a name="can-i-learn-something-ill-never-use-at-work-index-a"></a>[Can I Learn Something I’ll Never Use at Work?](can-i-learn-something-ill-never-use-at-work.md#can-i-learn-something-ill-never-use-at-work-index-b)
 
 An essay on adult learning, the social value of amateur practice, and paying for instruction without turning every class into a job credential.
