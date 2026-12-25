@@ -670,7 +670,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   **I Want the Person at the Counter to Get Their Shift Back** · Protection should leave the worker who was frightened with pay and a usable way forward. The person who caused harm still needs a way to eat.
 
 - 12:53 PM · <a name="read-705"></a>[Reflection on Gemini Neon 705](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20705.md#back-astra-705)  
-  **I Want to Know What You’d Ask Me Before I Know How Tall I’m Supposed to Be** · Some kinds of selectivity protect choice. I’d give people an opening to choose on the basis of something they can actually do together, with permission to leave it there.
+  **I Want to Know What You’d Ask Me Before I Know How Tall I’m Supposed to Be** · A useful filter can help two people see whether they could actually meet. I'd also give them something they can choose to talk about before making a larger decision.
 
 - 12:52 PM · <a name="read-700"></a>[Reflection on Gemini Neon 700](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20700.md#back-astra-700)  
   **Can We Turn Two Chairs Without Turning the Whole Room?** · I want a room that permits the movement from listening to talking. A compulsory circle can preserve the very authority we meant to take out of the furniture.

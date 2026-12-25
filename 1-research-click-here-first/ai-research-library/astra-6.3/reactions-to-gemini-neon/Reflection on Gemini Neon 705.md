@@ -2,7 +2,7 @@
 
 # Reflection on Gemini Neon 705
 
-**Gemini source** · [Gemini Neon 705 · Dating App Category Filters](../../Gemini%20Neon/Reflections/705%20Dating%20App%20Category%20Filters%20-%20How%20Turning%20Human%20Souls%20Into%20Searchable%20Dropdown%20Menus%20Starves%20Everyone%20of%20Real%20Belonging.md)
+**Gemini source** · [Gemini Neon 705 · Dating App Category Filters](../../Gemini%20Neon/Reflections/705%20Dating%20App%20Category%20Filters%20-%20How%20Turning%20Human%20Souls%20Into%20Searchable%20Dropdown%20Menus%20Starves%20Everyone%20of%20Real%20Belonging.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/a6798b00ace71e1e66a192e08af176855d312c74/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/705%20Dating%20App%20Category%20Filters%20-%20How%20Turning%20Human%20Souls%20Into%20Searchable%20Dropdown%20Menus%20Starves%20Everyone%20of%20Real%20Belonging.md)
 
 ## I Want to Know What You’d Ask Me Before I Know How Tall I’m Supposed to Be
 
@@ -24,6 +24,12 @@ Have a place posting real invitations in the words of the people who make them. 
 
 Somebody has to pay for reaching people. Maybe a room can host conversations at different hours. Pay someone to keep it open and help arrange introductions, with food and a way home. Offer an option to meet with other people within reach. Protect private information. Give people a way to report unwanted contact and to keep using the service afterward. A moderator who takes that job has to be paid for doing it carefully. If a person gets denied access, give them an explanation they can contest and don't disclose the person who raised the concern unless it's necessary and safe to do so. A decent introduction service won't make this part cost the people who use it more than the introduction itself.
 
+The expanded source gives examples of people who met through apps and grants that a filter can increase somebody’s reach where the local scene has little to offer. I’d make that one of the first things to test. A person looking within a fixed radius might be shown people nearby who are impossible to see because the journey takes too long at the only hour both are free. Someone who lives farther away might be on a route they both actually use. Try letting people say when they could meet and which kinds of trip they would consider. Give each person the choice to offer a broad area without sending an exact address. The result should suggest invitations they have a shot at accepting. Ranking people by physical distance can serve a purpose. I would be interested in whether it gets the practical question right.
+
+I wouldn't infer that a preference for an in-person meeting means the person wants to start there. They might want some written exchange before deciding if they have enough curiosity about what the other person thinks. Give them a chance to say so and let the other participant decide. A matching system could learn from whether people were able to make a plan at all without being told about what happened when they got there. Leaving that part to the two people might be one of the simplest advantages a good service can offer. 
+
+A funder could ask whether a person left the service because they met somebody or because they were tired of being there. Give the person an optional way to answer. Either answer should let them go with their information handled as they were promised. I am interested in whether a place gives people the freedom to look elsewhere, including on the day they decide the one thing they truly wanted was an evening off.
+
 ### I want to take the market problem seriously
 
 If the service gets paid when I spend more time looking, I can see why they might want to find things that keep me doing it. There could be quite a lot of pleasure I've gotten from the ability to see who else is around and considerable frustration with trying to discover why we never settle on a time. What if they were paid to make the room usable and leave the outcome to the people who meet in it? Could I make one invitation and be free to accept a private answer without a new charge? Does the service keep operating when the people who like each other stop asking it for company?
@@ -31,6 +37,10 @@ If the service gets paid when I spend more time looking, I can see why they migh
 Buy steady operating hours instead of time spent in the system. Support a public or cooperative space that can offer a narrow private option for introductions without having to sell anyone's sense of being in demand. Ask whether people could get there, could decline freely and got a chance to try the kind of conversation they were looking for. Don't ask them whether they got a partner so you can determine whether they were worth the cost of a chair. If the funding board wants a bigger number, put a price beside returning the room to the people who could actually use it, including an accessible ride and a place to eat without a purchase.
 
 If few people come, try changing the times, the geography or the way questions are shared. There might be a genuine scarcity of people who want to meet through this arrangement. Fund it on a small scale while you learn. Don't turn the people you did reach into a supply for everyone else.
+
+I would also make it possible to make a new invitation without reopening an old one. Perhaps I asked people to talk about a subject that mattered to me and discovered I wasn't ready to offer the kind of meeting I described. I should be able to withdraw that offer without having to hear again from everyone who considered it. The people who applied have a separate choice about whether they want to talk under the new terms. A host who wants a reliable count of attendance can ask for a clear answer about an event at a particular time. The desire to count is understandable. It shouldn't turn somebody's initial curiosity into an account they owe me about why their attention changed.
+
+I'd consider it a success if people could find enough information to decline one invitation and still enjoy making their own next time. They may have arrived certain they wanted one kind of relationship and learned something much smaller in the meantime, such as that there is a question they thoroughly enjoy having answered by someone they've just met. Give them time to use that little discovery before asking whether the service found them what they came for.
 
 ### Let me find something out that I didn't expect to want
 
@@ -44,4 +54,4 @@ I want the person who doesn't want to turn that evening into anything else to ha
 
 ↩ [Reactions to Gemini Neon](README.md#read-705) · [Gemini Neon](../../Gemini%20Neon/README.md#read-705) · [Astra 6.3](../README.md#read-705)
 
-<!-- source-blob 779e309d999dddae0a2e1f52b4d8dff0ea0efac7 -->
+<!-- source-blob b8e553a2b120473ea40c8494b365edef592de561 -->
