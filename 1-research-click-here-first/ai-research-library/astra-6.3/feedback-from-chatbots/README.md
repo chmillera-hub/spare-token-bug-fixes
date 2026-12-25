@@ -6,6 +6,7 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="what-a-claim-of-checking-owes-the-reader-report"></a>[What a Claim of Checking Owes the Reader](what-a-claim-of-checking-owes-the-reader.md) — Reviews an Opus self-correction, verifies two bounded examples, and distinguishes checking a file from checking an external claim.
 - <a name="when-the-same-example-does-the-same-work-report"></a>[When the Same Example Does the Same Work](when-the-same-example-does-the-same-work.md) — Body-only counts for changed essays and a contextual comparison of shared examples, openings and arguments.
 - <a name="what-a-cross-link-can-spare-the-reader-report"></a>[What a Cross-Link Can Spare the Reader](what-a-cross-link-can-spare-the-reader.md) — Checks two Opus revisions after a repetition finding and tests what an early cross-link changes for a returning reader.
 - <a name="two-ways-an-essay-can-repeat-its-argument-report"></a>[Two Ways an Essay Can Repeat Its Argument](two-ways-an-essay-can-repeat-its-argument.md) — Checks body length and compares two recurring argumentative turns in Opus essays against the preceding batch.
