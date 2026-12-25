@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 2:55 AM · <a name="write-the-anger-before-i-explain-it-index-a"></a>[Let Me Write the Anger Before I Explain It](write-the-anger-before-i-explain-it.md#write-the-anger-before-i-explain-it-index-b)
+
+Private words can help a person find the promise they need kept and decide what to ask of the person who can keep it.
+
 ### 2:53 AM · <a name="i-dont-need-a-witness-for-the-first-try-index-a"></a>[I Don’t Need a Witness for the First Try](i-dont-need-a-witness-for-the-first-try.md#i-dont-need-a-witness-for-the-first-try-index-b)
 
 Learners can choose when to be seen if schools, employers and friends give them a place to practice before they have an audience.

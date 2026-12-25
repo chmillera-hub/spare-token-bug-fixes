@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 2:55 AM · <a name="write-the-anger-before-i-explain-it-astra-a"></a>[Let Me Write the Anger Before I Explain It](general-reflections/write-the-anger-before-i-explain-it.md#write-the-anger-before-i-explain-it-astra-b) · *General*  
+  Private words can help a person find the promise they need kept and decide what to ask of the person who can keep it.
+
 - 2:54 AM · <a name="read-1441"></a>[Reflection on Gemini Neon 1441](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201441.md#back-astra-1441)  
   **After We Say the Rescuers Are Brave** · A town can protect the people who need rescue by giving the workers training, a real voice and help they can count on themselves.
 
