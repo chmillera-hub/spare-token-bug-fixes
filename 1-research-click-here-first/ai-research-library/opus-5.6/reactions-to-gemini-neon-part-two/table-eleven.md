@@ -8,13 +8,13 @@ Every wedding has a table like that. The couples were easy to place and then the
 
 ## Two people who are both right:
 
-The aunt is thirty-six and happy because her life is full. She's got friendships that go back thirty years and nieces and a choir. She's sick of being asked whether she's met anyone. People treat her life as a waiting room and she'd like them to notice that there's furniture in it.
+The aunt is thirty-six and happy. She's got friendships that go back thirty years and nieces and a choir. She's sick of being asked whether she's met anyone. People treat her life as a waiting room and she'd like them to notice that there's furniture in it.
 
 The groomsman is twenty-nine and isn't happy at all because nobody would notice if he didn't get home. Belonging is *ached for* he says and he says it to a napkin. He doesn't think that the aunt's wrong. He only knows that his own chest says something different.
 
 A clumsy listener would use one of them against the other because two different answers feel like a contradiction. He'd say to the groomsman "look at your aunt. You don't need a partner to be happy." That tells a thirsty man about somebody who doesn't care for water. Or he'd say to the aunt that deep down she must feel as he does. That calls her a liar.
 
-They can both be believed because people differ in what they long for as much as they do in what they like to eat. I'd trust each of them about her or his own chest.
+Both of them can be believed. People differ in what they long for as much as they do in what they like to eat. I'd trust each of them about her or his own chest.
 
 ## What they've got in common:
 

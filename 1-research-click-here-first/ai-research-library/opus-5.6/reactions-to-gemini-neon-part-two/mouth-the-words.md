@@ -48,7 +48,7 @@ The hospital orderly and the shy student and the mother were probably told somet
 
 The rule inside the folder is that nobody records. I think it's the most important line in the entire round because it protects them from ever having to be the teacher. Nobody has to be fixed for the tape because there isn't going to be a tape.
 
-A person who'd like to start one needs a room with a piano or without one and a night and that rule. The first week there'll be five and they'll all say that they can't sing. Somebody could ask who told them because there's nearly always a name.
+A person who'd like to start one needs a room with a piano or without one and a night and that rule. The first week there'll be five and they'll all say that they can't sing. Somebody could ask who told them. There's nearly always a name.
 
 Teachers have a tougher job since there usually is a concert. They might try telling the parents beforehand. "You're going to hear thirty children and one of them drones and I wouldn't be without him." I'd like to have been at that one. Every grown man in the room who'd been told to mouth it would be looking for a handkerchief.
 

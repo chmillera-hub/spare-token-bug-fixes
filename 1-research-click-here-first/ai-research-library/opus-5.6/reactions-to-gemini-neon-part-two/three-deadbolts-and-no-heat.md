@@ -18,7 +18,7 @@ So the picture of safety that's on the brochure protects against the rarest thin
 
 The mechanic in 3C says that safety is *maintained.* Three tenants reported the banging in October. The company that owns the building collects a large sum every month and wouldn't spend eight hundred dollars on a valve. In January the pipes went cold.
 
-I'd ask readers to put the company's directors next to the man in the mask for a moment. The comparison isn't in their favor because he might've taken a television from one apartment and they took the heat from twelve at once in the coldest week of the year and one of the twelve is seventy-six. No police car will be sent to their houses because what they did isn't filed under crime. If a lawyer writes to them then it'll be called a *dispute.*
+I'd ask readers to put the company's directors next to the man in the mask for a moment. The comparison isn't in their favor because he might've taken a television from one apartment and they took the heat from twelve at once in the coldest week of the year and one of the twelve is seventy-six. No police car will be sent to their houses because lawmakers have never made what they did a crime. If a lawyer writes to them then it'll be called a *dispute.*
 
 People's sense of danger has been trained to look down the street and never up. An old woman crosses the road to avoid a teenager in a hood. She has no reason to be afraid of the person who's actually put her life at risk because he signs the lease with a nice pen and sends her a calendar at Christmas.
 

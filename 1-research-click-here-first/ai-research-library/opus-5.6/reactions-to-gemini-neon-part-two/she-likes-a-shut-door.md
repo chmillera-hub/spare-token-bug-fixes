@@ -8,7 +8,7 @@ She works in surgical intensive care. For twelve hours at a time she's inside ot
 
 ## She's already in the village:
 
-Look at how she lives before looking at her door because the order matters. She gives blood every eight weeks. She shovels an old neighbor's steps before sunrise and doesn't leave a note. She holds the hands of ten frightened people a day. A chart of who gives what on that street would have her near the top because she gives before anybody's awake to see it.
+Look at how she lives before looking at her door. She gives blood every eight weeks. She shovels an old neighbor's steps before sunrise and doesn't leave a note. She holds the hands of ten frightened people a day. A chart of who gives what on that street would have her near the top because she gives before anybody's awake to see it.
 
 What she's asking for is a place where nobody needs her. I think that people who love company sometimes hear that as a wall because for them a shut door has been the sad thing in the story. A shut door is something else to her because it's the only hour of the week with nothing in it that might die.
 

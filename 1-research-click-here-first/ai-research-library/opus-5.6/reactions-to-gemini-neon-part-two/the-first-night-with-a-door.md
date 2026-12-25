@@ -18,7 +18,7 @@ Only after that does he start to think about Thursday. Appointments become possi
 
 The older approach was designed by people who meant well for the most part. They thought of a home as a reward that'd give someone a reason to improve. A few of them had seen an apartment get wrecked by a man who was drinking and they didn't want to waste a scarce key.
 
-The trouble is that the test measured the wrong thing. Staying sober in a doorway in January is a feat that most sober people couldn't manage because a drink is the only blanket that some people have. So the exam selected the ones who'd needed the least help and left the sickest ones outside. The staff could then say that those people weren't ready because the paperwork showed it. Some of them had been *getting ready* for eleven years.
+The trouble is that the test measured the wrong thing. Staying sober in a doorway in January is a feat that most sober people couldn't manage because a drink is the only blanket that some people have. So the exam selected the ones who'd needed the least help and left the sickest ones outside. The staff could then say that those people weren't ready. Some of them had been *getting ready* for eleven years.
 
 Programs that reversed the order have been studied for decades in New York and Denver and across Canada and in Finland. They gave people an apartment first with no conditions and offered help afterward. Most of the people were still housed a year or two later and that was far more than in the programs with a staircase. The results on drinking and on health are more mixed because a home doesn't cure everything. It keeps a person alive and reachable while everything else is being worked on.
 

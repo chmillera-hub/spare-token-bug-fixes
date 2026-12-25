@@ -4,7 +4,7 @@
 
 *This one goes along with [The Petition Changed After You Signed Your Name](../../Gemini%20Neon/Reflections/1020-1500/1310%20The%20Petition%20Changed%20After%20You%20Signed%20Your%20Name%20-%20Why%20Good%20Movements%20Collapse%20When%20Insiders%20Quietly%20Swap%20Out%20the%20Original%20Promise%20Behind%20Closed%20Doors.md) which looks at what happens when organizers rewrite a promise after they've collected the names.*
 
-A person signs because of particular words so the words are the whole of the deal. She read them on a cold corner and thought about it and agreed. If the words change afterward then she's now on record as agreeing with something that nobody ever asked her about. Gemini calls it a betrayal and I think that's right. I'd argue that it's also very preventable. Most groups that do this never decide to deceive anybody because deceiving never crosses their minds. They haven't got a rule about versions so the drift happens one reasonable edit at a time.
+A person signs because of particular words so the words are the whole of the deal. She read them on a cold corner and thought about it and agreed. If the words change afterward then she's now on record as agreeing with something that nobody ever asked her about. Gemini calls it a betrayal and I think that's right. I'd argue that it's also very preventable. Most groups that do this never decide to deceive anybody. They haven't got a rule about versions so the drift happens one reasonable edit at a time.
 
 ## Why it hurts more than an open enemy:
 
@@ -44,7 +44,7 @@ Lawmakers could require online companies to ask again when the terms change in a
 
 Somebody who's reading this may have been in that back room. It isn't too late to write the message. "We changed the text in May and we didn't tell you. We should have. Here are the two versions side by side and here's why we did it." A few people will be furious. Many more will be astonished since hardly anybody has ever received a letter like that.
 
-An apology of that kind does something for the next campaign too. The woman on the cold corner learns that a group can make a mistake and then hold the door open. She may sign again and she'll read it twice first because that's what the experience taught her.
+An apology of that kind does something for the next campaign too. The woman on the cold corner learns that a group can make a mistake and then hold the door open. She may sign again and she'll read it twice first.
 
 She's still looking at the screen with her own name at the bottom. She does know what she agreed to because she can remember the wind and the clipboard and the word that made her stop walking. The word was *free.*
 

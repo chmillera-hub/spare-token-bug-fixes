@@ -32,7 +32,7 @@ As for security I'd agree that a country needs to be able to protect itself and 
 
 I'd add that a person can be secure behind the strongest army in history and sleep in a car. The word *security* has room in it for both and only one of the two has a lobby.
 
-The diary has some gaps in it that are as telling as the entries. Nobody has to record how many people were turned away from shelters last winter because no law asks for it. A government that knows the price of every bolt in a submarine often can't say how many of its citizens died outdoors. People count what they'd be embarrassed to lose.
+The diary has some gaps in it that are as telling as the entries. Lawmakers have never required anybody to record how many people were turned away from shelters last winter. A government that knows the price of every bolt in a submarine often can't say how many of its citizens died outdoors. People count what they'd be embarrassed to lose.
 
 ## Whose handwriting is it?:
 

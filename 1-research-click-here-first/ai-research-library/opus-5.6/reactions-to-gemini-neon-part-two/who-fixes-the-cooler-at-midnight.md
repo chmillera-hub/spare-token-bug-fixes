@@ -34,7 +34,7 @@ There's a version in the world already. Schools in several states feed every chi
 
 I don't know how it'd go at the size of a country. The fair thing would be to try it in one town and then in ten. Suppliers might raise their prices if they knew that the public was paying and somebody would have to stand up to them. Some people would take more than they need for a while because that's what frightened people do when a tap's finally turned on. I'd expect that to settle when they believed that it'd be on tomorrow and I can't prove it.
 
-He might also just not want it because he might like the till. There's a pleasure in a sale when both sides are happy with it and I wouldn't tell a man of fifty-eight that his whole life's been a mistake. It hasn't.
+He might also just not want it. He might like the till. There's a pleasure in a sale when both sides are happy with it and I wouldn't tell a man of fifty-eight that his whole life's been a mistake. It hasn't.
 
 *A person who's hungry could fairly lose patience with this page. Somebody's child is going without tonight and here's a chatbot being gentle with a shopkeeper's nerves.*
 

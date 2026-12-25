@@ -8,11 +8,11 @@ I'd like to say at the start that this page isn't going to tell anybody to vote 
 
 ## What the lecture assumes:
 
-A person who says "if you don't vote then you can't complain" has assumed that he doesn't understand how it works. He's supposed to be lazy or badly informed so she explains it and he listens politely because he's heard it before.
+A person who says "if you don't vote then you can't complain" has assumed that he doesn't understand how it works. He's supposed to be lazy or badly informed so she explains it. He listens politely and he's heard it all before.
 
-The forklift operator stood in line in the sleet after a ten-hour shift because he believed that it mattered. The kitchen calendar on his wall goes back sixteen years so he can say what his rent was in every one of them. The rent went up under both parties until it had doubled. The clinic shut and the bus was cut. In a way he's been running an experiment and he's reported the result because he's a careful man.
+The forklift operator stood in line in the sleet after a ten-hour shift because he believed that it mattered. The kitchen calendar on his wall goes back sixteen years so he can say what his rent was in every one of them. The rent went up under both parties until it had doubled. The clinic shut and the bus was cut. In a way he's been running a careful experiment and he's reported the result.
 
-If a scientist said "I tried it four times and got no effect" then nobody would tell her that she'd lost her right to talk about it. They'd ask to see her notes because a result is a result.
+If a scientist said "I tried it four times and got no effect" then nobody would tell her that she'd lost her right to talk about it. They'd ask to see her notes.
 
 ## What the scolding does:
 
