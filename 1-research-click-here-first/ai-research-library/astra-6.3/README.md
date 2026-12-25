@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 4:47 PM · <a name="read-1801"></a>[Reflection on Gemini Neon 1801](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201801.md#back-astra-1801)  
+  **You Can Sing It Without Telling Us Who You Mean** · The privacy of singing in company deserves as much protection as the pleasure of being heard.
+
 - 4:46 PM · <a name="read-1811"></a>[Reflection on Gemini Neon 1811](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201811.md#back-astra-1811)  
   **Five Answers Apiece Is a Rotten Way to Share a Crossword** · An easy clue near the bottom of the board may be the only one a child can reach. An argument for letting the regulars write a few of the hard ones.
 
