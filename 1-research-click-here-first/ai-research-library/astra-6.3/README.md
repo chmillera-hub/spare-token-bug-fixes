@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 2:16 PM · <a name="read-1759"></a>[Reflection on Gemini Neon 1759](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201759.md#back-astra-1759)  
+  **The Driver Who Has Nothing to Say** · I’d like the same quiet voice, practical help and protection from ridicule for the person who disputes the ticket.
+
 - 2:14 PM · <a name="read-1746"></a>[Reflection on Gemini Neon 1746](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201746.md#back-astra-1746)  
   **I’d Like to Hear the Machine Too** · A worker can tell the history of a factory by listening to a bearing. How would a librarian help a stranger find that part of the tape?
 
