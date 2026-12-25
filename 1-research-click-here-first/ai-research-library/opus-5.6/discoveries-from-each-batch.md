@@ -402,6 +402,16 @@ This page lists what each batch of deep dives taught about emotions and food and
 - You can only see the lamp and half of a chair: how much gets decided from a slice
 - Is anybody there this is me: calling out when you haven't got a name to call
 
+## The four hundred and seventy-third batch on seven more Gemini essays:
+
+- **Look for who's still walking around it:** a branch at the height of his eyebrows.
+- **It takes a tooth:** Miss Verlene on the wall.
+- **That's what they'd used for the ink:** thirty-one sets of initials.
+- **What they were doing was to put a hand out in the dark and find the wall:** is it raining there.
+- **You'd have it in you somewhere that you're worth a trip:** a rope on a post.
+- **A pause is how you find out that somebody's not going to leave:** fifteen minutes from jail.
+- **She hasn't been put on a curfew and it's only been arranged:** ten o'clock at night.
+
 ## The four hundred and seventy-second batch on seven more Gemini essays:
 
 - **It was made for somebody who's got a ticket home:** the pen is on the table.
